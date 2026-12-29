@@ -1,7 +1,7 @@
-# <Game title> English translation
+# Agarest Senki Mariage (PSP) English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
-that build the patch.
+Unofficial English fan translation of **Agarest Senki Mariage** (アガレスト戦記 Mariage, PSP, Compile Heart, 2012): the
+source text and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -13,13 +13,12 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue / story | Not started |
+| Menus, items, skills, system messages | Not started |
+| Title screen, logos, graphics with text | Not started |
+| Credits roll | Not started |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: see [Issues](../../issues).
 
 ## What's here
 
@@ -40,11 +39,11 @@ Known issues: <none known / see [Issues](../../issues)>.
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
+git clone https://github.com/mtlgames/agarest-senki-mariage-en
+cd agarest-senki-mariage-en
+# copy your dump (NPJH-50639) to: rom/Agarest Senki Mariage.iso
+#   (1640071168 bytes, SHA-1 ef4c61536ffbda170e9ff79213c61c41d2d9ff21; the build refuses any other dump, see rom.sha1)
+python -X utf8 build.py                                # -> build/agarest_mariage_en.iso
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
@@ -56,8 +55,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
+Tools and English translation: MIT. The original Japanese text in `script/` is Compile Heart's and is included only so
+the translation can be checked against it. Agarest Senki Mariage is (c) Compile Heart; this project is not affiliated with them.
 Do not share patched ROMs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.
