@@ -6,6 +6,7 @@ Run `git config core.hooksPath tools/hooks` once per clone.
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py` -> build/agarest_mariage_en.iso (verified dump, no edits yet). Identity test: `python -X utf8 -m pytest -q tests/test_identity.py`.
+- Markers: `python -X utf8 tools/markers.py build`, capture the three routes in `docs/re/markers.md`, then `python -X utf8 tools/markers.py check`. Box limits in `docs/boxes.tsv`.
 - Check:    `python -X utf8 tools/check.py` (tests; the pre-commit hook runs this; add `batches.py check` in phase 6)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/agarest_mariage_en.iso --out work/qa/smoke --timeout 3000 --route tools/routes/boot.txt --smoke` (ends on the prologue text, 1,668 frames, ~10 s)
 - Warp:     `python -X utf8 tools/debug/warp.py regen tools/debug/scenes.tsv --iso build/agarest_mariage_en.iso --out work/states --jobs 4 --resume --sav-cases "work/saves/test_*"` (single scene: `warp.py SCENE`; ad-hoc: `--script-id`/`--dungeon-id`/`--town-id`/`--battle-id`; viewer: `tools/debug/viewer.py`; save editor: `tools/debug/save.py`). Never ask the user to play to a scene.

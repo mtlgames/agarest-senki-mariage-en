@@ -256,9 +256,12 @@ class Game(psp.Run):
                 raw = g.rd_cstr(r["a2"], 256)
                 if not raw:
                     return
-                rx, ry = struct.unpack("<HH", g.rd(r["a1"], 4))
             except RuntimeError:
                 return
+            if not r["a1"]:
+                raise RuntimeError(f"null text cache rectangle from {r['ra'] - g.load:#x} "
+                                   f"for {r['a2']:#x} {raw!r}")
+            rx, ry = struct.unpack("<HH", g.rd(r["a1"], 4))
             if raw in seen:
                 return
             seen.add(raw)

@@ -1,33 +1,33 @@
-# PROVISIONAL stress widths. A dash means this group still needs a marker shot.
 # group	wrap	line_max	shot	note
-dialogue	none	32	-	32 decoded characters per line, 2 lines
-tag	none	12	-	-
-choice	none	30	-	-
-notice	none	36	-	-
-area	none	18	-	-
-party	none	10	-	-
-enemy	none	18	-	-
-item	none	18	-	-
-trait	none	18	-	-
-detail	stored	64	-	-
-bestiary_name	none	18	-	-
-bestiary_description	stored	66	-	-
-credit_left	none	18	-	Paired
-credit_right	none	26	-	Paired
-credit_single	none	46	-	Solo
-endings_title	none	32	-	-
-events_title	none	28	-	-
-quests_title	none	18	-	-
-quests_client	none	24	-	-
-quests_description	stored	28	-	-
-tutorial_page	stored	50	-	-
-answer	none	6	-	-
-button	none	12	-	-
-help	stored	60	-	-
-stat	none	3	-	-
-condition	none	24	-	-
-category	none	14	-	-
-firmware	stored	36	-	-
-prompt	stored	38	-	-
-label	none	18	-	-
-xmb	none	32	-	-
+dialogue	px	32	work/qa/markers/tour/affinity/f011.png	7XZ/7Y0 x74..330, 32 decoded characters per line, 2 lines. Reserve the page arrow.
+tag	px	12	work/qa/markers/tour/town_cafe_talk/f000.png	2XK 96 px at 8, centered in 110 px plate. Japanese uses compressed glyphs.
+choice	px	26	work/qa/markers/tour/affinity/f017.png	7Y5/7Y6 x139..341 in centered options
+notice	px	26	work/qa/markers/tour/notice/f000.png	ICR..ICU four rows in script 385, x151..330
+area	none	18	work/qa/markers/tour/menu_gallery_monster/f000.png	2SA habitat x176..296
+party	none	10	work/qa/markers/tour/menu_status/f000.png	0FY x16..82 before Lv
+enemy	none	18	work/qa/markers/tour/battle_command/f001.png	0GG x17..123 above target health bar
+item	none	18	work/qa/markers/tour/menu_equip/f000.png	0M6 x37..159 before quantity. Also gear, item and skill lists.
+trait	none	18	work/qa/markers/tour/trait/f003.png	208 x271..383 in reinforcement tree
+detail	px	64	work/qa/markers/tour/menu_skill/f001.png	18D x12..455 at 7 px. Two stored lines, original long lines use tighter spacing.
+bestiary_name	none	18	work/qa/markers/tour/menu_gallery_monster/f001.png	000 x62..184. Detail at f000.
+bestiary_description	stored	66	work/qa/markers/tour/menu_gallery_monster/f001.png	001 x12..469 first line, second limited to 46
+credit_left	none	18	work/qa/markers/tour/credits/f000.png	09X x62..194 in a paired row
+credit_right	none	26	work/qa/markers/tour/credits/f000.png	09Y x206..400 in a paired row
+credit_single	none	46	work/qa/markers/tour/credits/f002.png	0BC x62..407 in a solo row
+endings_title	px	26	work/qa/markers/tour/menu_gallery_ending/f000.png	2BC x160..323
+events_title	px	26	work/qa/markers/tour/menu_gallery_illust/f000.png	2BN x160..323 beside number. The end marker disappeared at 28 without wrapping.
+quests_title	none	18	work/qa/markers/tour/town_guild_quest/f000.png	2HM x53..176 before EVENT
+quests_client	none	24	work/qa/markers/tour/town_guild_quest/f000.png	2HN x256..420 above description
+quests_description	px	26	work/qa/markers/tour/town_guild_quest/f000.png	2HO x256..434 seven lines
+tutorial_page	px	50	work/qa/markers/tour/town_tutorial/f000.png	3K0 eight lines x66..415 at 7 px. Character cap and picture indent also apply.
+answer	none	6	work/qa/markers/tour/town_guild_quest/f001.png	2UX and 2UY beside cursor
+button	px	8	work/qa/markers/tour/trait/f003.png	2RA and 2RB x343..388 and x423..471
+help	stored	60	work/qa/markers/details/help/f001.png	2QL x12..427 beside shop selection
+stat	none	3	work/qa/markers/tour/menu_status/f000.png	2LE, 2LF etc. concatenated with stat values
+condition	px	24	work/qa/markers/details/restriction/f001.png	2MJ right aligned at x470. Reserve room for stats on the left.
+category	none	14	work/qa/markers/tour/battle_skill/f000.png	2OY 14 cells in the Skill popup. See also 2N3 in menu_skill.
+shop	px	8	work/qa/markers/tour/town_shop/f000.png	2NP..2NR x37..89 in 78 px popup
+firmware	px	36	work/qa/markers/details/save_info/f005.png	2VG description in PSP save details, x175..392
+prompt	px	26	work/qa/markers/tour/town_inn/f000.png	2QQ x160..336 after price. Up to 30 characters assembled.
+label	px	18	work/qa/markers/tour/town_shrine_reinforce/f001.png	2U1 x182..301 in 148 px box
+firmware_title	none	29	work/qa/markers/details/save_info/f005.png	2VC game title x180..370. SFO copy checked separately by game.status.

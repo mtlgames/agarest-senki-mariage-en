@@ -14,3 +14,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `emulator-qa.md` §PPSSPP: `psp.Run.wait_stop` resets the socket timeout on every incoming WebSocket event (such as game log messages), so a hung route never trips `s.settimeout`; track a wall-clock deadline inside `Game.run()` after `super().__init__` acquires the emulator slot.
 - `platform-psp.md` §Image: verify by full ISO path. The firmware updater in SYSDIR/UPDATE has its own EBOOT.BIN and PARAM.SFO and can silently replace the game entries in a basename lookup.
 - `pipeline.md` §Width gate: Mariage has 32 decoded glyph slots per dialogue line at 0x8f5a0 and 64 glyph objects per box at 0x8f598. The half-width font alone lets a single 42-letter probe look plausible and the second line crash.
+- `pipeline.md` §Width gate: the menu width array at 0x136d8c has 31 entries before its count at +0x7c. Preserve tutorial gaps in screen cells too. The game draws NEW on top of the text.
+- `emulator-qa.md` §PPSSPP: a frame-3 restore resets game RAM and leaves savedata on the memory stick. Put save-writing branches last and start each new tour on a clean stick.

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build in progress. Keep the Japanese identity image separate from `build/marker3.iso`.
+- **Phase:** 6. Translation and graphics work has yet to start.
 - **Done:**
   - Phase 0: repo wired (hook, guard, doctor gate), build/check/smoke commands, PPSSPP headless selfcheck, boot route to prologue text, owner's rulings in `docs/decisions.md`.
   - Phase 1: full verified RE in `docs/re/` (`disc-and-archives.md`, `compression.md`, `text.md`, `font.md`, `graphics.md`) and initial official English spellings in `glossary.md`:
@@ -25,9 +25,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - The no-edit path preserves the signed EBOOT and stored PGD extents. Updating these for changed executable strings or install data remains insertion work. Keep `build_identity` independent of translated builds.
   - Phase 4: `python -X utf8 -m pytest -q tests/test_extract.py` passed 5/5. Committed source format in `script/` has 42,551 entries (48,489 counting duplicate tables) in 553 files. All 1,793,286 source bytes roundtrip. The original ISO and the matching local `work/re/EBOOT.ELF` are required for this gate.
     - `tools/extract.py`, `tools/mariage_text.py` and `tools/tbl.py` cover 508 VM scripts, 43 distinct tables (81 physical), 461 executable entries and the XMB title. See `docs/re/text.md` §4 for the JSON, pointer units, [n] vs [lf], aliases and 17 data rows. The 383-string recon count missed short labels, punctuation, and text adjacent to binary data.
-  - Phase 5 in progress. `python -X utf8 tools/markers.py build` uses the local ELF and pyeboot, updates UMD resources only and leaves the install bundle alone. Boot with a fresh memstick. Both marker ISOs read back all 551 logical pools, including all copies, and the XMB title. 42,534 unique markers plus 17 preserved constants. Four marker regression tests and 24/24 project tests passed. Initial measurements in `docs/boxes.tsv` are provisional until the tour passes. See `docs/re/markers.md`.
-- **Next:** finish phase 5 marker tour, verify the native ASCII font and measure each variant in-game. No English translations yet.
-- **Open bugs:** earlier marker images stalled in the town tutorial and at two 42-character dialogue lines. See the PCs, test images and renderer limits in `docs/re/markers.md`. Re-test on marker3.
+  - Phase 5 passed. `python -X utf8 tools/markers.py check` exited 0 on `build/agarest_mariage_markers.iso` (30 Dec 2026 18:39 AEDT, SHA-1 `a0aebe71564bf43f0af4d477f725f132e70ad817`). Verified 551 logical pools and every mirrored copy, signed executable hash and title. 42,534 unique markers and 17 preserved constants. The UTF-8 text scans and boxes.py reported zero problems. All 25 project tests passed.
+    - PPSSPP captured 32 measured groups in `docs/boxes.tsv` plus the dungeon and four glyph screens. Smoke reached the original prologue graphic in 1,668 frames (108 s, `work/qa/markers/smoke/final.png`). The previous dialogue, tutorial and dungeon failures were resolved by fitting probes to the renderer. See `docs/re/markers.md` for reproduction and limits. The XMB title is verified through metadata. Only the UMD path with a fresh memory stick was tested.
+- **Next:** implement the phase 6 batch adapter and check, then script translation, graphics redraws and independent review. Use `tools/markers.py` for box assignment, formatted widths and line limits. Keep the native half-width font. Dialogue holds 32 decoded characters per line, two lines per page. Preserve tutorial gaps and full names. Widen the 12-cell nameplate if necessary. The backslash code displays a yen sign.
+- **Open bugs:** no outstanding marker crashes on the tested routes. Check fixed ELF slots, resident data growth, longest names and composite prompts again on the English build. The optional install bundle still holds original data. Keep it separate from UMD testing.
 - **Waiting on the user:**
   - Not blocking: windowed PPSSPP boots the game and its keyboard bindings are set, but no key press was tested: that needs the window in front, which takes over the desktop. Start `tools/ppsspp/PPSSPPWindows64.exe`, load the ISO, press X or Space once.
   - Not blocking: the dump's SHA-1 was not compared with Redump.

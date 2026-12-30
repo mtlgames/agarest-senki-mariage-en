@@ -62,8 +62,7 @@ def pool(data, doc, texts, vm):
     return out
 
 
-def executable(doc, texts):
-    import pyeboot
+def patch_elf(doc, texts):
     elf = bytearray(extract.ELF.read_bytes())
     if hashlib.sha1(elf).hexdigest() != "a33cfaa0c03c62db34c0159387bd286485be28ac":
         raise ValueError("expected original v1.01 EBOOT.ELF")
@@ -74,6 +73,12 @@ def executable(doc, texts):
         if elf[start:start + len(original) + 1] != original + b"\0" or len(raw) > len(original):
             raise ValueError(f"{row['id']}: wrong ELF source or slot overflow")
         elf[start:start + len(original)] = raw.ljust(len(original), b"\0")
+    return bytes(elf)
+
+
+def executable(doc, texts):
+    import pyeboot
+    elf = patch_elf(doc, texts)
     with tempfile.TemporaryDirectory() as tmp:
         src, dst = Path(tmp, "game.elf"), Path(tmp, "game.bin")
         src.write_bytes(elf)
@@ -146,7 +151,7 @@ def build(out, docs, texts):
     return hashlib.sha256(changes["/PSP_GAME/SYSDIR/EBOOT.BIN"]).hexdigest()
 
 
-def verify(iso, docs, texts):
+def verify(iso, docs, texts, scan=None):
     """Follow the actual disc indexes back to each pool and compare by pointer site."""
     files = {}
     with iso.open("rb") as f:
@@ -161,6 +166,8 @@ def verify(iso, docs, texts):
     title, = docs["title"]["entries"]
     if sfo[span.start:span.end] != encode(texts[title["id"]]):
         raise ValueError("XMB title readback mismatch")
+    if scan:
+        scan("PARAM.SFO", sfo)
     master = files["10.DAT"]
     slots = dat.Index.read(master).unpack(master)
     parts = {10: slots}
@@ -169,6 +176,8 @@ def verify(iso, docs, texts):
     seen = set()
 
     def check(name, data, spans):
+        if scan:
+            scan(name, data)
         for span, row in zip(spans, docs[name]["entries"], strict=True):
             if span.ptr != row["ptr"] or data[span.start:span.end] != encode(texts[row["id"]]):
                 raise ValueError(f"{row['id']}: disc readback mismatch")

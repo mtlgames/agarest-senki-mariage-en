@@ -65,6 +65,7 @@ def test_marker_inventory():
                 continue
             used.add(key)
             sample = markers.marker(row, markers.token(len(seen)), widths[key])
+            markers.check_fit(row, sample, widths[key])
             raw = insert.payload(row, sample)
             if row["box"] == "system":
                 assert len(raw) <= len(insert.encode(row["jp"]))
@@ -73,3 +74,15 @@ def test_marker_inventory():
     assert len(seen) == 42534 and used == widths.keys()
     assert len(excluded) == 17
     assert all(not r["jp"].strip() or r["offset"] in mt.PUNCTUATION for r in excluded)
+
+
+def test_runtime_line_limits():
+    row = {"id": "fixture", "box": "town_line", "jp": "A", "status": "todo", "offset": 0}
+    with pytest.raises(ValueError, match="dialogue character"):
+        markers.check_fit(row, "A" * 33, 64)
+    row.update(box="bestiary_description", jp="A[n]B")
+    with pytest.raises(ValueError, match="47 cells > 46"):
+        markers.check_fit(row, "A" * 66 + "[n]" + "B" * 47, 66)
+    row.update(box="system", jp="%s %d %d", offset=0x183cd4)
+    with pytest.raises(ValueError, match="37 cells > 36"):
+        markers.check_fit(row, "X" * 18 + "%s%d%d", 36)
