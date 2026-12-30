@@ -53,6 +53,12 @@ def test_tutorial_lines_count_characters_and_descriptions_never_squeeze(font):
         english.fit(font, "x" * 24, 18, "id", "detail")
 
 
+def test_an_event_name_plate_grows_and_a_town_list_does_not():
+    name = {"id": "x", "offset": 0, "jp": "怪盗シャッフル", "status": "done"}
+    assert english.limits(name | {"box": "event"}) == [len("Phantom Thief Shuffle")]
+    assert english.limits(name | {"box": "town_speaker"}) == [12]
+
+
 def test_wrap_keeps_forced_breaks():
     assert cells.wrap("one two[n]three", 5) == ["one", "two", "three"]
     assert cells.wrap("a" * 42 + " b") == ["a" * 42, "b"]

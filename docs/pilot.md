@@ -13,6 +13,8 @@ prologue fix, which only `smoke/` has; `a/`, `b/` and `c/` are earlier. This is 
 | Battle command, dungeon | `a/` | ok |
 | Dialogue with name plates (scripts 145, 214) and the school sign | `c/tag_phantom/`, `c/sign/` | ok |
 | Longest name plates, `town_0080c7` Scholar's Brother and `town_008352` Old Ex-Adventurer | `tags/sheet.png` | both fit inside the plate; the limit is the measured 12 columns (`docs/boxes.tsv`) |
+| Event name plates with the full names (Sacred Princess Yiris, Phantom Thief Shuffle) | `r2/yiris/`; `../plate2/sheet.png` (names put into the Japanese disc) | the plate grows with the name |
+| Status screen, "Sacred Treasure Skill" button | `r3/status/` | fits, no text cache miss; 21 plain columns stopped the game (`docs/re/font.md`, section 5) |
 | Monster gallery | `d/gallery/` | ok; showed that the third copy of `ドロップ条件` (`t0052`) was missing from `gfx/index.json` |
 | Opening film, whole | `c/movie/`, `c/movie_sheet.png` | English credits and logo, no broken frames |
 | Staff credits | `b/credits/` | ok |

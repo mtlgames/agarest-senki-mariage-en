@@ -109,11 +109,12 @@ class Game(psp.Run):
         self.load = mods[-1]["address"]
         self.f = 0
 
-    def hook(self, vaddr, fn):
-        """Register a breakpoint callback fn(game, regs) at EBOOT vaddr (not a delay slot)."""
+    def hook(self, vaddr, fn, condition=None):
+        """Register a breakpoint callback fn(game, regs) at EBOOT vaddr (not a delay slot). condition: a PPSSPP expression
+        such as "[s2+0xb4]==0"; the emulator tests it itself, so a busy address stays fast."""
         addr = self.load + vaddr
         self.hooks[addr] = fn
-        self.ws.call("cpu.breakpoint.add", address=addr, enabled=True)
+        self.ws.call("cpu.breakpoint.add", address=addr, enabled=True, **({"condition": condition} if condition else {}))
 
     def unhook(self, vaddr):
         addr = self.load + vaddr

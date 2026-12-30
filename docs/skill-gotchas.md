@@ -16,3 +16,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - `pipeline.md` §Width gate: Mariage has 32 decoded glyph slots per dialogue line at 0x8f5a0 and 64 glyph objects per box at 0x8f598. The half-width font alone lets a single 42-letter probe look plausible and the second line crash.
 - `pipeline.md` §Width gate: the menu width array at 0x136d8c has 31 entries before its count at +0x7c. Preserve tutorial gaps in screen cells too. The game draws NEW on top of the text.
 - `emulator-qa.md` §PPSSPP: a frame-3 restore resets game RAM and leaves savedata on the memory stick. Put save-writing branches last and start each new tour on a clean stick.
+- `pipeline.md` §Width gate: a marker string only proves the room it fills. Mariage's 12-column name plate and 36-column save text were the markers' own lengths; the plate grows with the name. Before shortening a term, read the code that places it.
+- `assets/batches.py` `chapter_texts`: a repeat (`same`) was skipped even when its English differed from the first one's, so nobody read it. Compare the English, and make the phase check run `unseen()`.
+- `emulator-qa.md` §PPSSPP: `cpu.breakpoint.add` takes a `condition` ("[s2+0xb4]==0") the emulator tests itself; a callback on a busy address is too slow to reach a scene.

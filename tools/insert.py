@@ -53,6 +53,9 @@ TWO_LINES = {
     0x84c8: (0x8fb10010, 0x34020001),  # li v0,1
     0x84cc: (0x8fbf0014, 0x8fb10010),  # lw s1,16(sp)
 }
+# The Status screen's header gives each button hint the room of its Japanese (docs/re/font.md, section 5). "Sacred Treasure
+# Skill" takes 18 columns of 6 px: start its icon 101 px left of where the next hint's room begins instead of 54.
+HINTS = {0x9e180: (0x3c044258, 0x3c0442ca)}  # lui a0,54.0f -> 101.0f
 
 
 def pool(data, doc, texts, vm):
@@ -155,7 +158,7 @@ def patch_elf(doc, texts):
                 at = (hi << 16) + (lo ^ 0x8000) - 0x8000
             if elf[mt.PH0 + at:mt.PH0 + at + len(raw)] != raw:
                 raise ValueError(f"{row['id']}: executable readback mismatch")
-    for address, (old, new) in TWO_LINES.items():
+    for address, (old, new) in (TWO_LINES | HINTS).items():
         if struct.unpack_from("<I", elf, mt.PH0 + address)[0] != old:
             raise ValueError(f"unexpected code at {address:#x}")
         struct.pack_into("<I", elf, mt.PH0 + address, new)

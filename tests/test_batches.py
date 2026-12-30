@@ -56,6 +56,27 @@ def test_boxes_repeats_and_merge(repo, capsys):
     assert [e["en"] for e in stored] == ["Rain is here.", ""]
 
 
+def test_a_repeat_with_other_english_is_read_too(repo):
+    synopsis = repo / "synopsis.md"
+    synopsis.write_text("## One\nscripts: vm001-vm002 db06\n", encoding="utf-8")
+    (repo / "fix.tsv").write_text("vm001_a\tRain came.\nvm001_c\tYeah.\nvm001_d\tYes.\ndb06_a\tSword\n", encoding="utf-8")
+    assert batches.main(["fix", "fix.tsv"]) == 0
+    (text,), lost = batches.chapter_texts(synopsis)[0].values(), batches.chapter_texts(synopsis)[1]
+    assert "vm002_a" not in text and "END - 4 entries" in text and not lost
+    batches.pairs([], repo / "work/review/b001.txt", ids=("vm001_a", "vm001_c", "vm001_d", "db06_a"))
+    report = repo / "work/review/b001.md"
+    for said in ("", "### Assessment\nok, 3 entries read"):  # no report to the end: its pairs file counts for nothing
+        report.write_text(said, encoding="utf-8")
+        assert batches.unreported() and len(batches.unseen()) == 4
+    report.write_text("### Assessment\nok, 4 entries read", encoding="utf-8")
+    assert not batches.unreported() and not batches.unseen()
+    (repo / "fix.tsv").write_text("vm002_a\tRain left.\n", encoding="utf-8")
+    assert batches.main(["fix", "fix.tsv"]) == 0
+    text, = batches.chapter_texts(synopsis)[0].values()
+    assert ">> vm002_a |" in text and "END - 5 entries" in text
+    assert batches.unseen() == {"vm002_a"}
+
+
 def test_width(repo):
     entries = batches.index()
     talk, item = entries["vm001_a"], entries["db06_a"]

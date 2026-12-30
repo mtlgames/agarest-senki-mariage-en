@@ -41,3 +41,13 @@ Both fonts live inside **`10.DAT[1]`** AND are **duplicated identically in `02.D
 - **Native 8×16 half-width ASCII works out of the box everywhere** — giving 2× the character capacity of 16×16 Japanese with zero engine changes!
 - If any narrow UI fields (menus, item/skill names, equipment restrictions) still benefit from proportional **VWF**, every cached string passes through `0x12e8cc` (width) and `0x117d84` (blit), making a VWF hook straightforward if Phase 5 box measurements call for it.
 - Keep `U+2460` (`①`), `U+2461` (`②`), `U+2462` (`③`), `U+2463` (`④`) mapped cleanly in `tbl` / text tools (for English, `①` becomes words like "God"/"Archdemon"/"Sacred", while `②`=`♡`, `③`=`♥` can stay as `②`/`③` or standard `♥`).
+
+## 5. Boxes that follow their text (verified in the running game)
+
+- **Event name plate, `0x8dc34` and `0x8ed60`:** the plate is `max(columns, 10) * 8 + 33` px wide, so it grows with the name.
+  21 columns ("Phantom Thief Shuffle", 201 px) fit beside a portrait on either side. The town talk list has a fixed width.
+- **Button hints in the header, `0x9ddfc`:** each hint has its place written in the code, with the room its Japanese needs, at 6 px a
+  column. A longer label needs its icon moved: `insert.HINTS`.
+- **Text cache strips, `0x101ce8`:** a string takes the first free strip at least as wide as itself. The Status
+  screen's header draws from a pool of 16 px (268) and 144 px (84) strips: a string over 18 columns finds none, the game
+  writes to a null rectangle and stops. Other pools have wider ones (descriptions, events). `python -X utf8 tools/debug/text_cache.py SCENE --iso ISO` names such strings.

@@ -33,7 +33,7 @@
     2192
    ],
    "jp": "　　　　　　＜Item＞[n]　　　　　　所持しているアイテムを使用します。[n]　　　　　　＜Guard＞[n]　　　　　　防御して受けるダメージを軽減します。[n]　　　　　　＜Escape＞[n]　　　　　　一定の確率でバトルから逃走できます。[n]　　　　　　イベントバトルなど一部のバトルでは[n]　　　　　　逃走できない場合があります。",
-   "en": "　　　　　　<Item>[n]　　　　　　Use an item you carry.[n]　　　　　　<Guard>[n]　　　　　　Defend to reduce damage.[n]　　　　　　<Escape>[n]　　　　　　A chance to flee battle.[n]　　　　　　Event battles and some[n]　　　　　　others allow no escape.",
+   "en": "　　　　　　<Item>[n]　　　　　　Use an item you carry.[n]　　　　　　<Guard>[n]　　　　　　Defend to reduce damage.[n]　　　　　　<Escape>[n]　　　　　　A chance to flee battle.[n]　　　　　　Some fights, like event[n]　　　　　　battles, may bar escape.",
    "box": "tutorial_page",
    "status": "done"
   },
@@ -121,7 +121,7 @@
     10576
    ],
    "jp": "　　　　　　　　　　　必殺技は①器スキルの中でも、[n]　　　　　　　　　　　より強力な攻撃スキルです。[n]　　　　　　　　　　　個人で使用するものと複数人で[n]　　　　　　　　　　　使用するものがあります。[n]　　　　　　　　　　　複数人で使用するものは、参加[n]するキャラクターの行動順に関係なく使用できますが、[n]参加したキャラクター全員のGPを消費します。[n]参加したヒロインの好感度が上昇します。",
-   "en": "　　　　　　　　　　　Special Attacks are[n]　　　　　　　　　　　powerful Sacred[n]　　　　　　　　　　　Treasure Skills.[n]　　　　　　　　　　　Some need one user,[n]　　　　　　　　　　　some need a group.[n]The latter ignore turn order,[n]cost GP from all who join, and[n]raise the heroines' affection.",
+   "en": "　　　　　　　　　　　Special Attacks are[n]　　　　　　　　　　　powerful Sacred[n]　　　　　　　　　　　Treasure Skills.[n]　　　　　　　　　　　Some are solo.[n]　　　　　　　　　　　Group moves ignore[n]turn order. Each user pays GP.[n]Only heroines who take part[n]gain affection.",
    "box": "tutorial_page",
    "status": "done"
   },
@@ -143,7 +143,7 @@
     12672
    ],
    "jp": "　　　　　　　　　　　方向キーの上下で①器の力を　[n]　　　　　　　　　　　送るポイントを決めて、[n]　　　　　　　　　　　○ボタンで決定してください。[n]　　　　　　　　　　　うまく①器の力を送ることが[n]　　　　　　　　　　　できるとヒロインの気持ちが[n]高揚し、画面にハートのエフェクトが広がります。[n]最大まで高揚するとヒロインが纏っていた羽衣が一段階[n]消滅します。バトル中の消滅段階も増えます。",
-   "en": "　　　　　　　　　　　Press up or down to[n]　　　　　　　　　　　aim your Sacred[n]　　　　　　　　　　　Treasure's power.[n]　　　　　　　　　　　Press O to confirm.[n]　　　　　　　　　　　If it works, hearts[n]fill the screen as her mood[n]soars. At its peak, her Robe[n]vanishes a stage, battle too.",
+   "en": "　　　　　　　　　　　Press up or down to[n]　　　　　　　　　　　aim your Sacred[n]　　　　　　　　　　　Treasure's power.[n]　　　　　　　　　　　Press O to confirm.[n]　　　　　　　　　　　Hearts show her joy[n]rising. At its peak, her Robe[n]fades one stage and gains an[n]extra stage in battle.",
    "box": "tutorial_page",
    "status": "done"
   },
@@ -209,7 +209,7 @@
     18960
    ],
    "jp": "　　　　　　　　　バトルフィールドの属性効果は、[n]　　　　　　　　　全てのキャラクターに影響します。[n]↑の属性耐性がアップ、↓の属性耐性がダウンします。[n]＜ワンポイントアドバイス＞[n]ダンジョンごとに敵やバトルフィールドの属性の傾向が[n]異なります。敵の攻撃属性や弱点属性に合ったインナー[n]装備やロール配置にすることで、バトルを有利に進める[n]ことができるようになります。",
-   "en": "　　　　　　　　　The field's elements[n]　　　　　　　　　affect everyone.[n]Arrows show resistance up/down[n]<Quick Tip>[n]Enemy and field elements[n]vary by dungeon. Set Innerwear[n]and Roles to suit enemy attack[n]and weak elements for an edge.",
+   "en": "　　　　　　　　　The field's elements[n]　　　　　　　　　affect everyone.[n]Arrows show resistance up/down[n]<Quick Tip>[n]Enemy and field elements vary[n]by dungeon. Pick Innerwear and[n]Roles to counter enemy attacks[n]and exploit their weaknesses.",
    "box": "tutorial_page",
    "status": "done"
   },
@@ -220,7 +220,7 @@
     20008
    ],
    "jp": "　　　　　　　　　　　敵のスキルや属性耐性などは、[n]　　　　　　　　　　　メインメニューのギャラリーに[n]　　　　　　　　　　　あるモンスター図鑑で確認する[n]　　　　　　　　　　　ことができます。[n]　　　　　　　　　　　バトル中もコマンド選択時に[n]△ボタンを押すことで属性耐性や状態異常耐性を確認[n]することができます。これらを活用してバトルが有利に[n]なるようなインナー装備やロール配置を考えましょう。",
-   "en": "　　　　　　　　　　　View enemy skills,[n]　　　　　　　　　　　resistances etc. in[n]　　　　　　　　　　　the Gallery monster[n]　　　　　　　　　　　encyclopedia.[n]　　　　　　　　　　　In battle, when you[n]pick a command, press Triangle[n]to see resistances. Plan your[n]Innerwear and Roles with this.",
+   "en": "　　　　　　　　　　　Check enemy skills[n]　　　　　　　　　　　and resistances in[n]　　　　　　　　　　　the main menu's[n]　　　　　　　　　　　Monster Gallery.[n]　　　　　　　　　　　At command select,[n]Triangle shows elemental and[n]ailment resistances. Use these[n]to pick Innerwear and Roles.",
    "box": "tutorial_page",
    "status": "done"
   },

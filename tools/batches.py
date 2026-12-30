@@ -4,8 +4,9 @@
                                                           untranslated JP (of the script files whose name matches)
     python -X utf8 tools/batches.py check [bNNN ...] [--overflow-out FILE]   a batch's output; with no batch, the whole
                                                           phase: lint, story chapters written from the script of
-                                                          today with passing verdicts, a report for every pairs file,
-                                                          and the graphics survey (gfx.py check);
+                                                          today with passing verdicts, a finished report for every pairs
+                                                          file, no text nobody has read as it stands, and the graphics
+                                                          survey (gfx.py check);
                                                           FILE: only the lines over their box, for
                                                           a fit agent to shorten and `fix` to apply
     python -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, then write the English into script/
@@ -64,9 +65,6 @@ VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "君": "-kun", "様": "-sama", "さま": "-sama",
               "殿": "-dono", "どの": "-dono"}
-# Glossary terms too long for one kind of box: (first JP form, box) -> what that box alone may show (docs/decisions.md D13)
-SHORT = {("姫①", "tag"): "Princess Yiris", ("怪盗シャッフル", "tag"): "Phantom Shuffle", ("①器", "button"): "Sacred Skill",
-         ("アガレスト戦記", "firmware"): "Agarest War Mariage install data"}
 NEWLINE = "[n]"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 LISTS = set()
@@ -275,8 +273,7 @@ def problems(entry, en, terms):
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_plain, j) for j in jps)
-        if hit and en != SHORT.get((jps[0], entry.get("box"))) and not any(" ".join(e.split()).lower() in en_terms
-                                                                           for e in ens):
+        if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)
         if not jps:  # a Phrasing rule from play: any case, phrases that start or end in punctuation too
@@ -502,12 +499,11 @@ def story_read():
     return read
 
 
-def unseen(out):
-    """Ids of the translated entries whose English of today no other pairs file in work/review/ and no current story
-    chapter has shown, one per different text."""
-    open_ = {f"{p.name}.hashes" for p in unreported()}
-    seen = {tuple(r[:2]) for f in (ROOT / "work/review").glob("*.txt.hashes") if f.name not in open_ | {f"{out.name}.hashes"}
-            for r in read_tsv(f)}
+def unseen(out=None):
+    """Ids of the translated entries whose English of today no other pairs file in work/review/ (out: the one about to be
+    written) and no current story chapter has shown, one per different text."""
+    skip = {f"{p.name}.hashes" for p in unreported()} | ({f"{out.name}.hashes"} if out else set())
+    seen = {tuple(r[:2]) for f in (ROOT / "work/review").glob("*.txt.hashes") if f.name not in skip for r in read_tsv(f)}
     story_ = story_read()
     done = {k: (e["jp"], e["en"]) for k, e in index().items() if e.get("jp") and e.get("en")}
     read = {line for k, line in done.items() if (k, digest(line[1])) in seen or (k, flat(line[1])) in story_}
@@ -555,13 +551,14 @@ def pairs(names, out, lang2=None, ids=()):
 
 def chapter_texts(synopsis):
     """{file name: text} of the story pass, `>> id | speaker | JP` / EN in story order (story() maps them), and the ids in
-    no chapter. A line `-- lead ラルク` starts lines only that choice of the player shows, `-- everyone` ends them."""
-    placed, texts = set(), {}
+    no chapter. A line `-- lead ラルク` starts lines only that choice of the player shows, `-- everyone` ends them. A repeat
+    is left out only while it reads like the first one."""
+    placed, texts, now = set(), {}, index()
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         rows, branch, count = [], "", 0
         for e in entries:
-            if "same" in e:
+            if "same" in e and e["en"] == now[e["same"]]["en"]:
                 continue
             if e.get("branch", "") != branch:
                 branch = e.get("branch", "")
@@ -570,7 +567,7 @@ def chapter_texts(synopsis):
             count += 1
         texts[f"{n:02d}_{slug}.txt"] = "".join(rows) + f"## END - {count} entries\n"
         placed |= {entry_key(e) for e in entries}
-    return texts, [k for k, e in index().items() if e.get("jp") and k not in placed]
+    return texts, [k for k, e in now.items() if e.get("jp") and k not in placed]
 
 
 def chapters(synopsis, out):
@@ -589,15 +586,21 @@ def chapters(synopsis, out):
 
 
 def check_reviews():
-    """The story files are the script of today, each has a verdict that passes, and every review was finished."""
+    """The story files are the script of today, each is in the manifest with a verdict that passes, every review was
+    finished, and somebody has read every text as it stands."""
     from skill import SKILL
     story_ = ROOT / "work/qa/story"
+    manifest = story_ / "manifest.tsv"
+    judged = {Path(r[1]).name for r in read_tsv(manifest)} if manifest.exists() else set()
     texts, lost = chapter_texts(ROOT / "docs/synopsis.md")
     files = {p.name: p.read_text(encoding="utf-8") for p in (story_ / "chapters").glob("*.txt")}
     bad = [f"{name}: chapter file is not the script of today" for name in sorted(texts.keys() | files.keys())
            if texts.get(name) != files.get(name)]
     bad += [f"{key}: in no chapter" for key in lost]
-    bad += [f"{p.name}: no report" for p in unreported()]
+    bad += [f"{name}: chapter not in the manifest" for name in sorted(texts.keys() - judged)]
+    bad += [f"{name}: in the manifest, but no such chapter" for name in sorted(judged - texts.keys())]
+    bad += [f"{p.name}: no finished report" for p in unreported()]
+    bad += [f"{key}: nobody has read its English of today" for key in sorted(unseen())]
     print(f"{len(texts)} chapters, {len(bad)} problems")
     print("\n".join(bad[:40]))
     gate = [sys.executable, "-X", "utf8", f"{SKILL}/scripts/qa_gate.py", "check", "work/qa/story/manifest.tsv",
@@ -606,8 +609,13 @@ def check_reviews():
 
 
 def unreported():
-    """Pairs files handed to a reviewer whose report never came."""
-    return [p for p in sorted((ROOT / "work/review").glob("*.txt")) if not p.with_suffix(".md").exists()]
+    """Pairs files handed to a reviewer whose report never came, or lacks the assessment that names the entry count of the
+    file's last line: the reviewer didn't read to the end."""
+    def finished(path):
+        report, end = path.with_suffix(".md"), re.search(r"## END - (\d+) entries\s*$", path.read_text(encoding="utf-8"))
+        said = report.read_text(encoding="utf-8").partition("### Assessment")[2] if report.exists() else ""
+        return end and re.search(rf"\b{end[1]}\b", said.replace(",", ""))
+    return [p for p in sorted((ROOT / "work/review").glob("*.txt")) if not finished(p)]
 
 
 def fit(text, box=None, key=None):

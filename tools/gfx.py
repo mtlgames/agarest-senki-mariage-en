@@ -29,6 +29,7 @@ TEXTURE = bytes.fromhex("01310010 32210010")
 DEPTH = {3: 32, 4: 4, 5: 8}
 ICON_SLOT = 70  # 00.DAT: the PNG icons of the game's save data
 SAVE_ICONS = "icon_save", "icon_clear", "icon_install"
+ICON_SIZE = 144, 80
 
 
 class Texture:
@@ -289,11 +290,11 @@ def icons():
 
 
 def survey():
-    """Every texture and film the graphics survey names in docs/re/graphics.md, ranges spelled out."""
+    """Every texture, film and icon the graphics survey names in docs/re/graphics.md, ranges spelled out."""
     text, ids = (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8"), set()
     for first, last in re.findall(r"`([tex]\d{4})(?:`?\.\.`?[tex]?(\d{4}))?`", text):
         ids |= {f"{first[0]}{n:04}" for n in range(int(first[1:]), int(last or first[1:]) + 1)}
-    return ids | {f"{n:02}.DAT" for n in range(4, 9)}
+    return ids | {f"{n:02}.DAT" for n in range(4, 9)} | {"icon_game", *SAVE_ICONS}
 
 
 def strips(leaf, at):
@@ -334,6 +335,9 @@ def check():
             bad.append(f"{key}: no such texture")
         elif list(Image.open(path).size) != index[key]["size"]:
             bad.append(f"{key}: {Image.open(path).size}, texture {index[key]['size']}")
+    for path in ICONS.glob("*.png"):
+        if (size := Image.open(path).size) != ICON_SIZE:
+            bad.append(f"{path.stem}: {size}, icon {ICON_SIZE}")
     listed, kept = ({line.split("\t")[0]: line.split("\t")[1] for line in (ROOT / f"gfx/{name}.tsv").read_text(encoding="utf-8").splitlines()[1:]}
                     for name in ("text", "kept"))
     bad += [f"{key}: kept without a reason" for key, reason in kept.items() if not reason.strip()]

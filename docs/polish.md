@@ -17,8 +17,8 @@ script fail while a line is open. Findings fixed the day they were raised are no
 - [x] vm119_000b38, vm122_0027d6, vm131_0010c0, vm168_0014be - waived: the bear is A-KUMA everywhere (`glossary.md`).
 - [x] vm481_001682 - waived: Almana's title follows in the next box.
 - [x] town_00aa2d - waived: "Captain of the Guard" needs 14 of 12 columns; "Guard Captain" says the same.
-- [x] system_181688, system_1816b8, system_18160c, system_1816d0, system_1816e8 - waived: buttons of 8 columns; "Terms" covers
-  reward and conditions.
+- [x] system_181688, system_1816b8, system_1816d0, system_1816e8 - waived: buttons of 8 columns; "Terms" covers reward and
+  conditions.
 - [x] town_007ee3, town_0080c7, town_008352, town_009124 - waived: name plates of 12 columns; whole words, no abbreviation.
 
 Item and skill names where the suggested one does not fit 18 columns even at the narrowest letters. Each is complete words
@@ -29,4 +29,6 @@ and keeps the image of the Japanese:
   db14_0044bf, db14_00452b - waived: the "infinity, seven sins, doom" weapon set, shortened the same way throughout.
 - [x] db15_001e36, db15_001eb8, db15_001f3a, db15_0020c0, db15_00286f, db15_0028b5, db15_0028fb - waived: Ice Queen's and
   Undine Queen's War, Duel and Arms Dance; Undine Princess's Medley, Waltz and Rondo.
-- [x] quests_001990, quests_001ab9, quests_002c9d - waived: quest titles of 18 columns.
+- [x] quests_001990, quests_001ab9, quests_002c9d - waived: quest titles of 18 columns. The log says "Frozen Prayer Stone 1"
+  and "2"; the notice of quest 1, with 26 columns, says "Craft a Frozen Prayer Stone 1" (vm072_007244, vm115_001e8a,
+  vm122_00189e).
