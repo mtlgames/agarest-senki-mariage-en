@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15467
+   "voice": 15467,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm496_000622",
@@ -28,7 +29,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17387
+   "voice": 17387,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm496_00064a",
@@ -79,7 +81,8 @@
    "en": "Are you two okay already!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm496_0006e6",
@@ -91,7 +94,8 @@
    "en": "Huh!? You're all... But how???",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm496_00071e",
@@ -248,7 +252,8 @@
    "en": "We've got every last Orb now. So there's only one thing left to do, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm496_000990",
@@ -272,7 +277,8 @@
    "en": "Get past the Fell Sanctum and beat the Archdemon! ...You're all ready, yeah?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm496_0009ea",
@@ -296,7 +302,8 @@
    "en": "Now that we have all the Orbs, there's just one thing left to do, isn't there?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm496_000a4c",
@@ -320,7 +327,8 @@
    "en": "We cross the Fell Sanctum and beat the Archdemon! ...Everyone's ready, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm496_000aa8",

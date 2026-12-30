@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17130
+   "voice": 17130,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm407_0002d0",
@@ -40,7 +41,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17141
+   "voice": 17141,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm407_000318",
@@ -65,7 +67,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17152
+   "voice": 17152,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm407_000378",
@@ -78,7 +81,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17144
+   "voice": 17144,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm407_00039a",
@@ -103,7 +107,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17145
+   "voice": 17145,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm407_0003de",
@@ -128,7 +133,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17146
+   "voice": 17146,
+   "branch": "lead シエラ"
   }
  ]
 }

@@ -107,17 +107,54 @@ def check_vm(data, rows, texts):
                 raise ValueError(f"{row['id']}: disc readback mismatch")
 
 
+def point(elf, row, to):
+    """Every pointer of an executable string to its new offset. The text shares one 64 KB page, so of a HI16/LO16 pair
+    only the low half changes and other code may keep using the high one."""
+    page = lambda offset: (offset + 0x8000) >> 16
+    if page(to) != page(row["offset"]):
+        raise ValueError(f"{row['id']}: moved to another page")
+    for p in row["ptr"]:
+        if isinstance(p, int):
+            struct.pack_into("<I", elf, mt.PH0 + p, to)
+        else:
+            struct.pack_into("<H", elf, mt.PH0 + p[1], to & 0xffff)
+
+
 def patch_elf(doc, texts):
     elf = bytearray(extract.ELF.read_bytes())
     if hashlib.sha1(elf).hexdigest() != "a33cfaa0c03c62db34c0159387bd286485be28ac":
         raise ValueError("expected original v1.01 EBOOT.ELF")
+    room, moved = [], []  # room: (start, end) left over in the slots
     for row in doc["entries"]:
         start = mt.PH0 + row["offset"]
         original = encode(row["jp"])
         raw = payload(row, texts[row["id"]])
-        if elf[start:start + len(original) + 1] != original + b"\0" or len(raw) > len(original):
-            raise ValueError(f"{row['id']}: wrong ELF source or slot overflow")
+        if elf[start:start + len(original) + 1] != original + b"\0":
+            raise ValueError(f"{row['id']}: wrong ELF source")
+        used = len(raw) + 1
+        if len(raw) > len(original):
+            moved.append((raw + b"\0", row))
+            raw, used = b"", 0
         elf[start:start + len(original)] = raw.ljust(len(original), b"\0")
+        room.append((start + used + -(start + used) % 4, start + len(original) + 1))
+    for raw, row in sorted(moved, key=lambda m: (-len(m[0]), m[1]["offset"])):
+        fits = [(b - a, a, b) for a, b in room if b - a >= len(raw)]
+        if not fits or not row["ptr"]:
+            raise ValueError(f"{row['id']}: no room to move it to")
+        _, a, b = min(fits)
+        room[room.index((a, b))] = (a + len(raw) + -len(raw) % 4, b)
+        elf[a:a + len(raw)] = raw
+        point(elf, row, a - mt.PH0)
+    for row in doc["entries"]:
+        raw = payload(row, texts[row["id"]]) + b"\0"
+        for p in row["ptr"]:
+            if isinstance(p, int):
+                at = mt.u32(elf, mt.PH0 + p)
+            else:
+                hi, lo = (struct.unpack_from("<H", elf, mt.PH0 + a)[0] for a in p)
+                at = (hi << 16) + (lo ^ 0x8000) - 0x8000
+            if elf[mt.PH0 + at:mt.PH0 + at + len(raw)] != raw:
+                raise ValueError(f"{row['id']}: executable readback mismatch")
     for address, (old, new) in TWO_LINES.items():
         if struct.unpack_from("<I", elf, mt.PH0 + address)[0] != old:
             raise ValueError(f"unexpected code at {address:#x}")
@@ -155,7 +192,7 @@ def replace_font(pack, old, new):
     return index.pack(parts)[1]
 
 
-def archives(files, docs, texts, font=None):
+def archives(files, docs, texts, font=None, art=False):
     master = dat.Index.read(files["10.DAT"])
     slots = master.unpack(files["10.DAT"])
     indexes = {}
@@ -193,14 +230,29 @@ def archives(files, docs, texts, font=None):
         old = fonts(files)[0]
         slots[1] = replace_font(slots[1], old, font)
         parts[2][0] = replace_font(parts[2][0], old, font)
+    if art:
+        import gfx
+        for (n, i), changes in gfx.edits(files).items():
+            if n == 10:
+                slots[i] = gfx.patch(slots[i], changes)
+            else:
+                if n not in parts:
+                    indexes[n] = dat.Index.read(slots[4 + n], external=True)
+                    parts[n] = indexes[n].unpack(files[dat.EXTERNAL[n]])
+                parts[n][i] = gfx.patch_packed(dat.EXTERNAL[n], i, parts[n][i], changes)
+        parts[0][gfx.ICON_SLOT] = gfx.patch_icons(parts[0][gfx.ICON_SLOT])
     result = {}
     for n, index in indexes.items():
         slots[4 + n], result[dat.EXTERNAL[n]] = index.pack(parts[n])
+    if art:
+        import opmovie
+        result[opmovie.MOVIE] = opmovie.build(files[opmovie.MOVIE])
     result["10.DAT"] = master.pack(slots)[1]
     return {"/PSP_GAME/USRDIR/" + k: v for k, v in result.items()}
 
 
-def build(out, docs, texts, font=None):
+def build(out, docs, texts, font=None, art=False):
+    """font: the full-width font leaf; art: put the redrawn graphics in too."""
     if out.resolve() == extract.ISO.resolve() or (out.exists() and out.samefile(extract.ISO)):
         raise ValueError("refusing to overwrite the source disc")
     files = extract.read_disc()
@@ -213,7 +265,10 @@ def build(out, docs, texts, font=None):
     sfo[span.start:span.start + 128] = raw.ljust(128, b"\0")
     struct.pack_into("<I", sfo, span.ptr[0] - 8, len(raw))
     mt.title_span(sfo)
-    changes = archives(files, docs, texts, font)
+    changes = archives(files, docs, texts, font, art)
+    if art:
+        import gfx
+        changes["/PSP_GAME/ICON0.PNG"] = (gfx.ICONS / "icon_game.png").read_bytes()
     changes["/PSP_GAME/PARAM.SFO"] = sfo
     changes["/PSP_GAME/SYSDIR/EBOOT.BIN"] = executable(docs["system"], texts)
     out.parent.mkdir(parents=True, exist_ok=True)

@@ -40,7 +40,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15063
+   "voice": 15063,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm384_000428",
@@ -53,7 +54,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20322
+   "voice": 20322,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm384_000438",
@@ -213,7 +215,8 @@
    "en": "Yeah, let's do that.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm384_000666",
@@ -225,7 +228,8 @@
    "en": "Mm-hm, let's.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm384_000680",

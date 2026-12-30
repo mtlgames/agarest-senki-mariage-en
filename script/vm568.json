@@ -92,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19559
+   "voice": 19559,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_001228",
@@ -105,7 +106,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19956
+   "voice": 19956,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_00124e",
@@ -130,7 +132,8 @@
    "en": "So you just got out of the bath. Did I barge in at a bad time?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_001282",
@@ -154,7 +157,8 @@
    "en": "Oh, you just got out of the bath! Am I bothering you?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_0012c4",
@@ -226,7 +230,8 @@
    "en": "Ah, so that's why you didn't hear me.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_0013d4",
@@ -238,7 +243,8 @@
    "en": "Oh, so that's why you couldn't hear me.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_001402",
@@ -324,7 +330,8 @@
    "en": "You can sense enemy attacks 'cause of that great beastfolk hearing, right, Saika?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_00150c",
@@ -348,7 +355,8 @@
    "en": "Bet the tail's good for something, too. Like, core balance, or angles, or...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_001582",
@@ -372,7 +380,8 @@
    "en": "You can tell when an enemy attacks because of your great beastfolk hearing, Saika!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_0015f0",
@@ -396,7 +405,8 @@
    "en": "Doesn't your tail do something, too? Like your core balance, or angles...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_001662",
@@ -506,7 +516,8 @@
    "en": "C'mon, you don't have to hide 'em. They're pink, and they're tiny...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_0017ec",
@@ -530,7 +541,8 @@
    "en": "Like little seashells. They're cute, I'm tellin' ya.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_001846",
@@ -542,7 +554,8 @@
    "en": "Aww, you don't need to hide them! They're so pink, and so tiny...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_001874",
@@ -566,7 +579,8 @@
    "en": "They're cute, like little seashells. I might even be a bit jealous.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_0018ce",
@@ -701,7 +715,8 @@
    "en": "My bad, Saika! I swear I'll never touch your ears just for kicks again!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_001a72",
@@ -725,7 +740,8 @@
    "en": "C'mon, please forgive me!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_001ac2",
@@ -737,7 +753,8 @@
    "en": "Sorry, Saika! I'll never, ever touch your ears just for fun again!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_001af0",
@@ -761,7 +778,8 @@
    "en": "I'm really, truly sorry!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_001b40",
@@ -798,7 +816,8 @@
    "en": "Yeah, harakiri, tempura, whatever you want! I'll do it!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_001bbe",
@@ -822,7 +841,8 @@
    "en": "Uh-huh, uh-huh! Harakiri, tempura, I'll do anything at all!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_001c1a",
@@ -846,7 +866,8 @@
    "en": "Phew... Looks like she forgave me, somehow.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_001c7a",
@@ -858,7 +879,8 @@
    "en": "(Still, her ears, huh...? Never would've guessed that was her weak spot.)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_001cb8",
@@ -871,7 +893,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19959
+   "voice": 19959,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_001cec",
@@ -883,7 +906,8 @@
    "en": "(But her ears, huh...? I wouldn't have expected that to be her weak point.)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_001d26",
@@ -943,7 +967,8 @@
    "en": "(No good. Forget it... If I think about it too much, I'll want to touch 'em again...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm568_001e28",
@@ -967,7 +992,8 @@
    "en": "(Oh no... Now I'm suddenly starting to feel embarrassed, too...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm568_001e9a",

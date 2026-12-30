@@ -26,7 +26,8 @@
    "en": "(The sword!? ...What is this...? I'm... blacking out...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm497_0005e2",
@@ -50,7 +51,8 @@
    "en": "(The sword!? ...Huh? Wait, whaaat??? Everything's... going dim...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm497_000656",
@@ -96,7 +98,7 @@
     850
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -132,7 +134,7 @@
     886
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -156,7 +158,7 @@
     914
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -192,7 +194,7 @@
     950
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -228,7 +230,7 @@
     986
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -254,7 +256,8 @@
    "en": "What's wrong... Hero-kun?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm497_0008c2",
@@ -266,7 +269,8 @@
    "en": "What's wrong... Hero-chan?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm497_0008ee",
@@ -302,7 +306,8 @@
    "en": "She was calling us. Said she's got something to tell us.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm497_00095c",
@@ -326,7 +331,8 @@
    "en": "We've gotta go to the last one... the seventh shrine!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm497_0009ae",
@@ -350,7 +356,8 @@
    "en": "She was calling out to us. She has something she wants to tell us, so...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm497_0009fe",
@@ -374,7 +381,8 @@
    "en": "So we have to go to the last one... the seventh shrine...!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm497_000a58",

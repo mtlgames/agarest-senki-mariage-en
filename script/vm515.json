@@ -51,7 +51,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16864
+   "voice": 16864,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm515_0002ce",
@@ -64,7 +65,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17189
+   "voice": 17189,
+   "branch": "lead シエラ"
   }
  ]
 }

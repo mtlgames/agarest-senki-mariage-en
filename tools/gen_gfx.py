@@ -212,21 +212,25 @@ def levelup(image, arg, en):
     return out
 
 
-TINY = {"N": "101 111 111 111 101", "U": "101 101 101 101 111", "L": "100 100 100 100 111",
-        "A": "010 101 111 101 101", "B": "110 101 110 101 110", "S": "011 100 010 001 110"}
+TINY = {"N": "101 111 111 111 101", "u": "000 101 101 101 111", "l": "1 1 1 1 1", "A": "010 101 111 101 101",
+        "B": "110 101 110 101 110", "S": "011 100 010 001 110", "O": "111 101 101 101 111", "R": "110 101 110 101 101"}
 
 
 def resist(image, arg, en):
     data = np.array(image)
     for left, text, colour in ((0, en[0], (235, 235, 245)), (17, en[1], (255, 235, 170))):
-        data[102:122, left:left + 14] = 0
-        cell = data[104:116, left:left + 12]
-        cell[:] = 0
-        for i, letter in enumerate(text):
-            for y, bits in enumerate(TINY[letter].split()):
-                for x, bit in enumerate(bits):
-                    if bit == "1":
-                        cell[3 + y, 4 * i + x] = (*colour, 255)
+        data[106:121, left:left + 14] = 0
+        cell = data[106:118, left:left + 13]
+        lines = text.split("/")  # a long word is stacked: the game draws 12 x 12 pixels
+        for n, line in enumerate(lines):
+            top, at = (3 if len(lines) == 1 else 6 * n), 1
+            for letter in line:
+                rows = TINY[letter].split()
+                for y, bits in enumerate(rows):
+                    for x, bit in enumerate(bits):
+                        if bit == "1":
+                            cell[top + y, at + x] = (*colour, 255)
+                at += len(rows[0]) + 1
         solid = cell[..., 3] == 255
         ring = np.array(Image.fromarray(solid.astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(3))) > 0
         cell[ring & ~solid] = (40, 36, 80, 255)
@@ -277,13 +281,13 @@ def prologue(key, image, en):
         ink[:, 470:] = False  # a white block other sprites use
     data[ink] = 0
     out = Image.fromarray(data)
-    # the Japanese line rows: 24 px apart, a blank line is 8 px
-    y = 3
+    # the strips the game draws, 304x16 at x 88 (gfx.strips): 24 px apart, a blank line is 8 px
+    y = 0
     for line in en:
         if not line:
             y += 8
             continue
-        cover = mask(image.size, line, (0, y, 480, 24), SERIF, 17)
+        cover = mask(image.size, line, (88, y, 304, 16), SERIF, 14)
         paint(out, cover, (255, 255, 255))
         y += 24
     if y > image.height:
@@ -378,13 +382,81 @@ def icon(image, arg, en):
     return out.convert("RGB")
 
 
-KEYED = {"prompt": prompt, "chapter": chapter, "prologue": prologue}
+def tutorial(key, image, en):
+    """A screenshot of the game, shrunk: gfx/tutorial.tsv gives its text at screen scale (480x272)."""
+    data = np.array(image)
+    solid = np.nonzero(data[:, 60, 3])[0]  # a purple and a white line frame the picture
+    box = 2, solid[0] + 2, 149, solid[-1] - 1
+    zoom = np.array([(box[2] - box[0]) / 480, (box[3] - box[1]) / 272])
+    layer = Image.new("RGBA", (480, 272))
+    draw = ImageDraw.Draw(layer)
+    for line in (gfx.ROOT / "gfx/tutorial.tsv").read_text(encoding="utf-8").splitlines()[1:]:
+        k, left, middle, right, colour, text = line.split("\t")
+        if k != key:
+            continue
+        (x0, y0), (x1, y1) = (np.array([[int(left), int(middle) - 9], [int(right), int(middle) + 9]]) * zoom).round().astype(int)
+        area = data[max(y0, 0) + box[1]:y1 + box[1]]
+        x0, x1 = x0 + box[0], x1 + box[0]
+        # each row takes the colour beside it, from the side that looks more like the text's own background
+        sides = [np.median(area[:, a:b], 1, keepdims=True) for a, b in ((x0 - 2, x0), (x1, x1 + 2)) if a >= box[0] and b <= box[2]]
+        area[:, x0:x1] = min(sides, key=lambda s: np.percentile(np.abs(area[:, x0:x1] - s).sum(2), 25, 1).sum())
+        if text != "-":
+            draw.text((int(left), int(middle)), text, f"#{colour}", typeset.font(NARROW, 16), "lm")
+    out = Image.fromarray(data)
+    small = layer.convert("RGBa").resize((box[2] - box[0], box[3] - box[1]), Image.LANCZOS).convert("RGBA")
+    out.alpha_composite(small, box[:2])
+    return out
+
+
+def sign(key, image, en):
+    """The school's name on a slanted gold plate. The second copy is the first at half size, mirrored and faded at the edge."""
+    import cv2
+    big = np.array(Image.open(gfx.ORIG / "t0665.png").convert("RGB"))
+    turn = cv2.getRotationMatrix2D((101, 187), -48.2, 1) + [[0, 0, 59], [0, 0, -127]]  # the plate upright, 340 x 120
+    plate = cv2.warpAffine(big, turn, (340, 120), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).astype(float)
+    left, top, right, bottom = 23, 33, 323, 91
+    # the bare gold: from the strip above the letters to the one below; past the ornaments, towards the plate's end
+    end, u = np.median(plate[45:80, 324:328], (0, 1)), np.arange(340)
+    under = np.stack([np.interp(u, [*u[12:278], 326], [*np.median(plate[88:91], 0)[12:278, c], end[c]]) for c in range(3)], 1)
+    over = np.stack([np.interp(u, [*u[48:278], 326], [*np.median(plate[33:36], 0)[48:278, c], end[c]]) for c in range(3)], 1)
+    over[:48] = over[48] + under[:48] - under[48]
+    over, under = (cv2.GaussianBlur(a[None], (0, 0), 5)[0] for a in (over, under))
+    down = ((np.arange(top, bottom) - top) / (bottom - top - 1))[:, None, None]
+    clean = plate.copy()
+    clean[top:bottom, left:right] = ((1 - down) * over + down * under)[:, left:right].clip(0, 255)
+    picture = Image.fromarray(clean.round().astype(np.uint8)).convert("RGBA")
+    for text, box, size in ((en[0], (110, 35, 120, 18), 16), (en[1], (30, 52, 280, 38), 34)):
+        cover = mask(picture.size, text, box, SERIF, size)
+        paint(picture, grown(cover), (158, 104, 62))
+        paint(picture, cover, (254, 236, 160))
+    new = np.array(picture.convert("RGB"))
+    back = cv2.invertAffineTransform(turn)
+    share = np.zeros((120, 340), np.float32)
+    share[top:bottom, left:right] = 1
+    share = cv2.warpAffine(cv2.GaussianBlur(share, (3, 3), 0), back, (512, 512))[..., None]
+    done = big + share * (cv2.warpAffine(new, back, (512, 512), flags=cv2.INTER_CUBIC).astype(float) - big)
+    if key == "x0204":
+        half = np.float64([[.5, 0, 15.86], [0, .5, 15.87]])
+
+        def small(a):
+            return cv2.warpAffine(cv2.GaussianBlur(a.astype(np.float32), (0, 0), .7), half, image.size, borderMode=cv2.BORDER_REFLECT)
+        old, big = np.array(image.convert("RGB")).astype(float), big.astype(float)
+        before, fade = 255 - small(big)[30:200], np.ones(image.width)
+        for x in range(24):
+            fade[x] = min(1, ((255 - old[30:200, x]) * before[:, x]).sum() / (before[:, x] ** 2).sum())
+        share = np.minimum(small(share)[..., None], 1)
+        share[:, 180:] = 0  # the border mode mirrors the plate there too
+        done = old + share * (255 - fade[None, :, None] * (255 - small(done)) - old)
+    return Image.fromarray(done.round().clip(0, 255).astype(np.uint8))
+
+
+KEYED = {"prompt": prompt, "chapter": chapter, "prologue": prologue, "tutorial": tutorial, "sign": sign}
 
 
 def main(kinds):
     done = 0
     for key, kind, arg, en in rows():
-        if kinds and kind not in kinds:
+        if kinds and kind not in kinds or kind == "movie":  # tools/opmovie.py
             continue
         image = Image.open(gfx.ORIG / f"{key}.png").convert("RGBA")
         out = KEYED[kind](key, image, en) if kind in KEYED else globals()[kind](image, arg, en)

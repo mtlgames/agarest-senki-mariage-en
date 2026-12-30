@@ -14,7 +14,8 @@
    "en": "(I don't feel great about barging into a place that's off-limits, but...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm428_0005ae",
@@ -38,7 +39,8 @@
    "en": "Dangerous or not, this is the only route left.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm428_000614",
@@ -51,7 +53,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18030
+   "voice": 18030,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm428_00063a",
@@ -63,7 +66,8 @@
    "en": "(I'm sorry for just barging into a place that's off-limits...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm428_00067a",
@@ -87,7 +91,8 @@
    "en": "But this is all we've got left!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm428_0006c4",
@@ -100,7 +105,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17190
+   "voice": 17190,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm428_0006f6",
@@ -225,7 +231,8 @@
    "en": "Oh, but... if we leave it like this, whoever comes by later's gonna get in.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm428_000896",
@@ -249,7 +256,8 @@
    "en": "Oh, but... if we leave it like this, somebody else might wander in by mistake.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm428_0008f8",
@@ -310,7 +318,8 @@
    "en": "Sure, I'll give you a whole bunch of rewards later.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm428_0009be",
@@ -334,7 +343,8 @@
    "en": "There, there, Geolette. Good girl, good girl! ♪",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm428_0009fe",
@@ -370,7 +380,8 @@
    "en": "C'mon, let's hurry!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm428_000a3c",
@@ -382,7 +393,8 @@
    "en": "Okay, let's hurry!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm428_000a58",

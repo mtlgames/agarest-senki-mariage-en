@@ -58,7 +58,7 @@ def archive_leaves(files):
 
 def read_disc():
     check_rom.check()
-    names = {"10.DAT", *dat.EXTERNAL[:4]}
+    names = {"08.DAT", "10.DAT", *dat.EXTERNAL[:4]}
     paths = {"/PSP_GAME/USRDIR/" + n: n for n in names}
     paths["/PSP_GAME/PARAM.SFO"] = "PARAM.SFO"
     files = {}
@@ -161,8 +161,10 @@ def document(block, table, lang="en"):
 
 
 def add_pages(doc, block, names):
-    """Dialogue context for translators: the first line of a box gets speaker (and voice id), the rest its id."""
+    """Dialogue context for translators: the first line of a box gets speaker (and voice id, and the player's choice it
+    depends on), the rest its id."""
     rows = {p: e for e in doc["entries"] for p in e["ptr"]}
+    branches = mt.vm_branches(block.data)
     for lines, speaker, voice, shares in mt.vm_pages(block.data):
         first = rows[lines[0]]
         if shares:
@@ -174,8 +176,27 @@ def add_pages(doc, block, names):
         first["speaker"] = speaker
         if voice:
             first["voice"] = voice
+        if label := branch(branches[lines[0]], names):
+            first["branch"] = label
         for p in lines[1:]:
             rows[p]["page"] = first["id"]
+
+
+def branch(tests, names):
+    """The lead, wife or Maiden a line is for, e.g. `lead ラルク; wife not 薫華`; empty for a shared line."""
+    out, chosen = [], {variable for variable, _, holds in tests if holds}
+    for variable, value, holds in tests:
+        if variable in chosen and not holds and variable != 0x3e:
+            continue
+        if variable == 0x3e:
+            text = "lead " + ("ラルク" if (value == 0) == holds else "シエラ")
+        elif variable in (0x3c, 0x3d) and names.get(value):
+            text = ("wife " if variable == 0x3c else "Maiden ") + ("" if holds else "not ") + names[value]
+        else:
+            continue
+        if text not in out:
+            out.append(text)
+    return "; ".join(out)
 
 
 def add_talk(doc, block, names):
@@ -228,9 +249,28 @@ def dump(out, lang):
     print(f"{len(docs)} files, {sum(len(d['entries']) for d in docs.values())} entries in {out}")
 
 
+def refresh():
+    """Set the fields add_pages reads off the scripts in the committed script/vm*.json; the English stays."""
+    sources = {b.name: b for b in blocks()}
+    names = speaker_names(document(sources["speakers"], codec(sources.values())))
+    keys, changed = ("speaker", "voice", "page", "lines", "branch"), 0
+    for name, block in sources.items():
+        if not name.startswith("vm"):
+            continue
+        path = SCRIPT / f"{name}.json"
+        old = json.loads(path.read_text(encoding="utf-8"))
+        new = {**old, "entries": [{k: v for k, v in e.items() if k not in keys} for e in old["entries"]]}
+        add_pages(new, block, names)
+        if new != old:
+            path.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+            changed += 1
+    print(f"{changed} files changed")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--context", action="store_true", help="only refresh speaker, voice, page, lines and branch in script/")
     parser.add_argument("--out", type=Path, default=SCRIPT)
     parser.add_argument("--lang", default="en")
     args = parser.parse_args()
-    dump(args.out, args.lang)
+    refresh() if args.context else dump(args.out, args.lang)

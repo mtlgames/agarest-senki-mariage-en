@@ -70,10 +70,10 @@ def test_roundtrip_and_coverage(sources):
 
 
 def test_page_context_matches_bytecode(sources):
-    """speaker, voice, page and lines are read off the scripts, never edited by hand."""
+    """speaker, voice, page, lines and branch are read off the scripts, never edited by hand."""
     table = extract.codec(sources.values())
     names = extract.speaker_names(extract.document(sources["speakers"], table))
-    keys = ("speaker", "voice", "page", "lines")
+    keys = ("speaker", "voice", "page", "lines", "branch")
     for name, b in sources.items():
         talk = name in ("town", "dungeon0", "dungeon1")
         if name.startswith("vm") or talk:

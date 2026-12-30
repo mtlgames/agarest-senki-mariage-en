@@ -92,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20604
+   "voice": 20604,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_0009fc",
@@ -117,7 +118,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20203
+   "voice": 20203,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_000a44",
@@ -154,7 +156,8 @@
    "en": "Well, y'know, it was eating at Saika that she's half Neocolom and half human.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_000abe",
@@ -178,7 +181,8 @@
    "en": "Well, you know how Saika was upset about being half Neocolom and half human?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_000b2c",
@@ -226,7 +230,8 @@
    "en": "Pia, you told us about yours right from the get-go, remember?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_000be4",
@@ -250,7 +255,8 @@
    "en": "Pia, you told us about yours at the very beginning, didn't you?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_000c32",
@@ -310,7 +316,8 @@
    "en": "...Sorry if that was outta line!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_000ce2",
@@ -322,7 +329,8 @@
    "en": "...I'm so sorry if that upset you!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_000d1a",
@@ -383,7 +391,8 @@
    "en": "Yeah?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_000dd6",
@@ -395,7 +404,8 @@
    "en": "Is it really?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_000de6",
@@ -624,7 +634,8 @@
    "en": "So that's what happened...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_001124",
@@ -636,7 +647,8 @@
    "en": "Oh, so that's it...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_001144",
@@ -710,7 +722,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18131
+   "voice": 18131,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_00124c",
@@ -723,7 +736,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19894
+   "voice": 19894,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_001266",
@@ -771,7 +785,8 @@
    "en": "Huh, so when you break that seal, that's when you're really going all out, Pia...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_001326",
@@ -795,7 +810,8 @@
    "en": "(Even sealed, she's got that much magic. Yeah, it probably would be dangerous.)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_001380",
@@ -819,7 +835,8 @@
    "en": "Ohh, so undoing the seal is when you get really serious, Pia...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_0013e2",
@@ -843,7 +860,8 @@
    "en": "(Her magic's that strong even while it's sealed. It really might be dangerous.)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_001446",
@@ -904,7 +922,8 @@
    "en": "Y-Yeah.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_0014e8",
@@ -916,7 +935,8 @@
    "en": "U-Uh-huh.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_0014f6",
@@ -953,7 +973,8 @@
    "en": "I'm gonna head back to my room now... See ya!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_001564",
@@ -978,7 +999,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20204
+   "voice": 20204,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_0015aa",
@@ -1015,7 +1037,8 @@
    "en": "For somebody as green as Hero-kun... was that a bit too... exciting?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm571_00161a",
@@ -1039,7 +1062,8 @@
    "en": "For somebody as green as Hero-chan... was that a bit too... exciting?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm571_001674",

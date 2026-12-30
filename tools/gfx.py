@@ -8,6 +8,7 @@ A place is [archive number, slot, nested slots.., byte offset in that leaf]. A r
 its own (16 or 256 colours).
 """
 import json
+import re
 import struct
 import sys
 from pathlib import Path
@@ -26,16 +27,20 @@ ICONS = ROOT / "gfx/icons"
 ORIG = ROOT / "work/gfx/orig"
 TEXTURE = bytes.fromhex("01310010 32210010")
 DEPTH = {3: 32, 4: 4, 5: 8}
+ICON_SLOT = 70  # 00.DAT: the PNG icons of the game's save data
+SAVE_ICONS = "icon_save", "icon_clear", "icon_install"
 
 
 class Texture:
+    """A picture, or the first tile of one stored in several (t0665, whose sign lies in it)."""
+
     def __init__(self, chunk):
         self.raw = bytes(chunk)
-        tiles, _, _, head, clut = struct.unpack_from("<5I", chunk, 16)
+        _, _, _, head, clut = struct.unpack_from("<5I", chunk, 16)
         _, self.w, self.h, _, _, self.at, size, psm = struct.unpack_from("<I4H3I", chunk, head)
         swizzle, stride = struct.unpack_from("<2H", chunk, head + 32)
-        if tiles != 1 or psm not in DEPTH:
-            raise ValueError(f"unsupported texture: {tiles} tiles, psm {psm}")
+        if psm not in DEPTH:
+            raise ValueError(f"unsupported texture: psm {psm}")
         self.bits = DEPTH[psm]
         self.row = stride * self.bits // 8
         self.rows = size // self.row
@@ -139,14 +144,14 @@ def unpacked(name, i, part):
     return lz.decompress(part, lz.chunk_key(name, i)) if part[:8] == lz.MAGIC else (part, None)
 
 
-def disc(files):
-    """(archive number, slot, unpacked part) wherever textures sit."""
+def disc(files, only=None):
+    """(archive number, slot, unpacked part) wherever textures sit, or in the slots of only."""
     slots = dat.Index.read(files["10.DAT"]).unpack(files["10.DAT"])
     yield 10, 1, slots[1]
     for n in (1, 2, 3):
         name = dat.EXTERNAL[n]
         for i, part in enumerate(dat.Index.read(slots[4 + n], external=True).unpack(files[name])):
-            if part:
+            if part and (only is None or (n, i) in only):
                 yield n, i, unpacked(name, i, part)[0]
 
 
@@ -163,7 +168,9 @@ def scan():
             head = struct.unpack_from("<I", chunk, 28)[0]
             tiles = struct.unpack_from("<I", chunk, 16)[0]
             size = struct.unpack_from("<2H", chunk, head + 4)
-            places.setdefault((size, tiles, chunk[head + 16:]), []).append(place)
+            # By picture, not bytes: copies of one picture can order their palettes differently.
+            picture = Texture(chunk).image().tobytes() if tiles == 1 else chunk[head + 16:]
+            places.setdefault((size, tiles, picture), []).append(place)
     for (size, tiles, _), copies in places.items():
         for place in copies:
             name = f"{place[0]:02}.DAT" + "".join(f"[{i}]" for i in place[1:-1])
@@ -205,14 +212,14 @@ def edits(files):
         parts[n] = dat.Index.read(slots[4 + n], external=True).unpack(files[dat.EXTERNAL[n]])
     cache = {}
     for key, png in drawn().items():
-        new = None
+        new = {}
         for n, i, *path, at in index[key]["places"]:
             if (n, i) not in cache:
                 cache[n, i] = parts[n][i] if n == 10 else unpacked(dat.EXTERNAL[n], i, parts[n][i])[0]
-            if new is None:
-                texture = Texture(chunk_at(leaf_at(cache[n, i], path), at))
-                new = texture.replace(Image.open(png))
-            out.setdefault((n, i), {})[*path, at] = new
+            chunk = bytes(chunk_at(leaf_at(cache[n, i], path), at))
+            if chunk not in new:
+                new[chunk] = Texture(chunk).replace(Image.open(png))
+            out.setdefault((n, i), {})[*path, at] = new[chunk]
     return out
 
 
@@ -238,6 +245,15 @@ def patch_packed(name, i, part, changes):
     return new if seed is None else lz.compress(bytes(new), lz.chunk_key(name, i), seed)
 
 
+def patch_icons(part):
+    raw, seed = unpacked(dat.EXTERNAL[0], ICON_SLOT, part)
+    pack = dat.Index.read(raw)
+    icons = pack.unpack(raw)
+    icons[:len(SAVE_ICONS)] = [(ICONS / f"{name}.png").read_bytes() for name in SAVE_ICONS]
+    new = pack.pack(icons)[1]
+    return new if seed is None else lz.compress(bytes(new), lz.chunk_key(dat.EXTERNAL[0], ICON_SLOT), seed)
+
+
 def export(ids):
     import extract
     index = json.loads(INDEX.read_text(encoding="utf-8"))
@@ -247,11 +263,10 @@ def export(ids):
         n, i, *path = index[key]["places"][0]
         want.setdefault((n, i), []).append((key, path))
     done = 0
-    for n, i, part in disc(extract.read_disc()):
+    for n, i, part in disc(extract.read_disc(), want):
         for key, (*path, at) in want.get((n, i), ()):
-            if index[key]["tiles"] == 1:
-                Texture(chunk_at(leaf_at(part, path), at)).image().save(ORIG / f"{key}.png")
-                done += 1
+            Texture(chunk_at(leaf_at(part, path), at)).image().save(ORIG / f"{key}.png")
+            done += 1
     for key, data in icons().items():
         (ORIG / f"{key}.png").write_bytes(data)
     print(f"{done} originals and 4 icons in {ORIG}")
@@ -262,9 +277,9 @@ def icons():
     import extract
     files = extract.read_disc()
     slots = dat.Index.read(files["10.DAT"]).unpack(files["10.DAT"])
-    pack = dat.Index.read(slots[4], external=True).unpack(files[dat.EXTERNAL[0]])[70]
-    pack = unpacked(dat.EXTERNAL[0], 70, pack)[0]
-    out = dict(zip(("icon_save", "icon_clear", "icon_install"), dat.Index.read(pack).unpack(pack)))
+    pack = dat.Index.read(slots[4], external=True).unpack(files[dat.EXTERNAL[0]])[ICON_SLOT]
+    pack = unpacked(dat.EXTERNAL[0], ICON_SLOT, pack)[0]
+    out = dict(zip(SAVE_ICONS, dat.Index.read(pack).unpack(pack)))
     with extract.ISO.open("rb") as iso:
         for path, sector, size, _ in iso9660.listing(iso):
             if path == "/PSP_GAME/ICON0.PNG":
@@ -273,17 +288,67 @@ def icons():
     return {key: bytes(data) for key, data in out.items()}
 
 
+def survey():
+    """Every texture and film the graphics survey names in docs/re/graphics.md, ranges spelled out."""
+    text, ids = (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8"), set()
+    for first, last in re.findall(r"`([tex]\d{4})(?:`?\.\.`?[tex]?(\d{4}))?`", text):
+        ids |= {f"{first[0]}{n:04}" for n in range(int(first[1:]), int(last or first[1:]) + 1)}
+    return ids | {f"{n:02}.DAT" for n in range(4, 9)}
+
+
+def strips(leaf, at):
+    """[(x, y, w, h)] an animation leaf draws from its texture at this offset."""
+    count = struct.unpack_from("<I", leaf, 128)[0]
+    for head in struct.unpack_from(f"<{count}I", leaf, 140):
+        if struct.unpack_from("<I", leaf, head + 8)[0] == at:
+            return [struct.unpack_from("<4h", leaf, head + 32 + 12 * i)
+                    for i in range(struct.unpack_from("<I", leaf, head + 20)[0])]
+    raise ValueError(f"no strips for the texture at {at:#x}")
+
+
+def cropped(index, out):
+    """Redraws of animation textures with ink the game's strips leave out, where the original has none."""
+    import extract
+    want, bad = {}, []
+    for key in (k for k in out if k[0] == "e" and k in index):
+        n, i, *path = index[key]["places"][0]
+        want.setdefault((n, i), []).append((key, path))
+    for n, i, part in disc(extract.read_disc(), want):
+        for key, (*path, at) in want.get((n, i), ()):
+            leaf = bytes(leaf_at(part, path))
+            old, new = (np.asarray(im.convert("RGBA"))[..., 3] > 40
+                        for im in (Texture(chunk_at(leaf, at)).image(), Image.open(out[key])))
+            for x, y, w, h in strips(leaf, at):
+                old[y:y + h, x:x + w] = new[y:y + h, x:x + w] = False
+            # a part-used texture such as e0219 has other drawing code: its original is outside the strips too
+            if old.mean() < 0.01 and (new & ~old).sum() > 16:
+                bad.append(f"{key}: {(new & ~old).sum()} pixels outside the strips the game draws")
+    return bad
+
+
 def check():
     index, bad, out = json.loads(INDEX.read_text(encoding="utf-8")), [], drawn()
+    bad += cropped(index, out)
     for key, path in out.items():
-        if key not in index or index[key]["tiles"] != 1:
+        if key not in index:
             bad.append(f"{key}: no such texture")
         elif list(Image.open(path).size) != index[key]["size"]:
             bad.append(f"{key}: {Image.open(path).size}, texture {index[key]['size']}")
-    survey = [line.split("\t")[:2] for line in (ROOT / "gfx/text.tsv").read_text(encoding="utf-8").splitlines()[1:]]
-    left = [key for key, kind in survey if key not in out and not (kind.startswith("icon") and (ICONS / f"{key}.png").exists())]
-    print(f"{len(out)} redrawn, {len(bad)} wrong {bad[:5]}, {len(left)} of the survey left {left[:20]}")
+    listed, kept = ({line.split("\t")[0]: line.split("\t")[1] for line in (ROOT / f"gfx/{name}.tsv").read_text(encoding="utf-8").splitlines()[1:]}
+                    for name in ("text", "kept"))
+    bad += [f"{key}: kept without a reason" for key, reason in kept.items() if not reason.strip()]
+    bad += [f"{key}: both redrawn and kept" for key in listed.keys() & kept.keys()]
+    made = {"icon": lambda key: (ICONS / f"{key}.png").exists(), "movie": lambda key: movie_made()}
+    left = [key for key, kind in listed.items() if not made.get(kind.split(":")[0], out.__contains__)(key)]
+    left += sorted(survey() - listed.keys() - kept.keys())
+    print(f"{len(out)} redrawn, {len(kept)} kept, {len(bad)} wrong {bad[:5]}, {len(left)} of the survey left {left[:20]}")
     return bool(bad or left)
+
+
+def movie_made():
+    import extract
+    import opmovie
+    return opmovie.target(extract.read_disc()[opmovie.MOVIE]).exists()
 
 
 if __name__ == "__main__":

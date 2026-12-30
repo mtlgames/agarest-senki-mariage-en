@@ -214,7 +214,8 @@
    "en": "(So that's what happened...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm558_000990",
@@ -226,7 +227,8 @@
    "en": "(I had no idea...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm558_0009b6",
@@ -238,7 +240,8 @@
    "en": "When she heard Felicia-sama had a baby boy, Mother wrote to congratulate her...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm558_0009ee",
@@ -262,7 +265,8 @@
    "en": "...and asked if she could have the girl's name. Felicia-sama said yes, so I got it!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm558_000a5a",
@@ -286,7 +290,8 @@
    "en": "So... if you go by who named us, we're sort of like brother and sister.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm558_000abe",
@@ -311,7 +316,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 19120
+   "voice": 19120,
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm558_000b28",
@@ -335,7 +341,8 @@
    "en": "...is that you feel like a big brother to me?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm558_000b92",
@@ -348,7 +355,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19121
+   "voice": 19121,
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm558_000bbe",
@@ -360,7 +368,8 @@
    "en": "When she heard Felicia-sama had her baby, Mother wrote to congratulate her...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm558_000bf8",
@@ -384,7 +393,8 @@
    "en": "...and asked if she could have the other name. Felicia-sama said yes, so I got it!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm558_000c66",
@@ -408,7 +418,8 @@
    "en": "So... since the same person named us, we're kind of like sisters!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm558_000cca",
@@ -432,7 +443,8 @@
    "en": "Then... does that make you the big sister, Geolette?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm558_000d2a",
@@ -456,7 +468,8 @@
    "en": "But I'm the one who's always getting her head patted by you, Hero-sama...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm558_000d7c",
@@ -481,7 +494,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 19778
+   "voice": 19778,
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm558_000dd6",
@@ -494,7 +508,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19779
+   "voice": 19779,
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm558_000e0e",
@@ -579,7 +594,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19122
+   "voice": 19122,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm558_000f60",
@@ -603,7 +619,8 @@
    "en": "...but if you and me meeting like this, Geolette, as Hero and Maiden...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm558_000fc2",
@@ -628,7 +645,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19780
+   "voice": 19780,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm558_00102e",
@@ -652,7 +670,8 @@
    "en": "...if meeting you like this, Geolette, the two of us as Hero and Maiden...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm558_001096",
@@ -713,7 +732,8 @@
    "en": "Guess we've gotta be grateful, huh?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm558_001158",
@@ -725,7 +745,8 @@
    "en": "We should be thankful, shouldn't we?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm558_001174",

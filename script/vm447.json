@@ -14,7 +14,8 @@
    "en": "So Star Point's up ahead, huh?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm447_0006b0",
@@ -26,7 +27,8 @@
    "en": "So Star Point is just past here.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm447_0006e2",
@@ -233,7 +235,8 @@
    "en": "What do you mean?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm447_0009ca",
@@ -245,7 +248,8 @@
    "en": "How do you mean?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm447_0009e6",
@@ -582,7 +586,8 @@
    "en": "For now, let's just focus on getting to Star Point.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm447_000ee4",
@@ -594,7 +599,8 @@
    "en": "First things first. Let's head for Star Point, okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   }
  ]
 }

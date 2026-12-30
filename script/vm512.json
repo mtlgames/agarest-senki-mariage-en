@@ -26,7 +26,8 @@
    "en": "All right, let's go!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm512_00123c",
@@ -38,7 +39,8 @@
    "en": "All right, let's go!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm512_001252",
@@ -64,7 +66,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15953
+   "voice": 15953,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm512_001288",
@@ -89,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17629
+   "voice": 17629,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm512_0012c0",
@@ -635,7 +639,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "リフル",
-   "voice": 15960
+   "voice": 15960,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm512_001a1e",
@@ -659,7 +664,8 @@
    "en": "Please, Ciela! Take Riffle along with you, too!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "リフル"
+   "speaker": "リフル",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm512_001a72",
@@ -743,7 +749,8 @@
    "en": "I know. But even if we send her back, I bet she won't quit doing crazy stuff.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm512_001b94",
@@ -767,7 +774,8 @@
    "en": "So it's way better if she just sticks with us from the start.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm512_001bfe",
@@ -791,7 +799,8 @@
    "en": "I know that. But even if we send her home, I don't think she'll stop being reckless.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm512_001c66",
@@ -815,7 +824,8 @@
    "en": "So it's gotta be much better to have her come along with us from the start, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm512_001cd6",
@@ -875,7 +885,8 @@
    "en": "You'll promise me that, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm512_001daa",
@@ -887,7 +898,8 @@
    "en": "It's a promise, okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm512_001dc4",

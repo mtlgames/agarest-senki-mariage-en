@@ -92,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19185
+   "voice": 19185,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm565_0008f4",
@@ -117,7 +118,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19812
+   "voice": 19812,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm565_000930",
@@ -238,7 +240,8 @@
    "en": "Your mother is Arietta-san, right? I met her once, when I was little.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm565_000b2c",
@@ -262,7 +265,8 @@
    "en": "We were visiting the graves of my mother and the others.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm565_000b92",
@@ -274,7 +278,8 @@
    "en": "She hugged me and patted my head, I think. It's all kinda hazy, but I remember.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm565_000bc4",
@@ -298,7 +303,8 @@
    "en": "She hugged me and patted my head. It's all fuzzy, but I remember it.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm565_000c28",
@@ -322,7 +328,8 @@
    "en": "So that's how you met...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm565_000c7a",
@@ -335,7 +342,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19187
+   "voice": 19187,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm565_000c96",
@@ -347,7 +355,8 @@
    "en": "You knew you'd be a Maiden from when you were that little, huh...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm565_000cca",
@@ -372,7 +381,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19813
+   "voice": 19813,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm565_000d02",
@@ -384,7 +394,8 @@
    "en": "To think you'd made up your mind to be a Maiden when you were that little...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm565_000d36",
@@ -529,7 +540,8 @@
    "en": "Don't tell me you and your mom are still fighting even now?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm565_000f42",
@@ -553,7 +565,8 @@
    "en": "Then, are you and your mother... still not on speaking terms?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm565_000f94",
@@ -832,7 +845,8 @@
    "en": "I see... Yeah, that's a good mom you've got.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm565_001380",
@@ -844,7 +858,8 @@
    "en": "I see... Yeah, she's a wonderful mother.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm565_0013b4",

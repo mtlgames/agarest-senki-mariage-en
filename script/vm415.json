@@ -148,7 +148,8 @@
    "en": "So you know your volcanoes, Geolette? Kinda didn't expect that...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm415_000612",
@@ -172,7 +173,8 @@
    "en": "You sure know a lot about volcanoes, Geolette! That's a bit of a surprise...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm415_000668",

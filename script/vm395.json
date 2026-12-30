@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16883
+   "voice": 16883,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm395_0007f4",
@@ -39,7 +40,8 @@
    "en": "Let's keep this up and charge right on through!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm395_000848",
@@ -52,7 +54,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17133
+   "voice": 17133,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm395_000876",
@@ -76,7 +79,8 @@
    "en": "I hope we can keep zooming along just like this! ♪",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm395_0008c6",
@@ -333,7 +337,8 @@
    "en": "Probably... because word of Hero-kun... reached the Archdemon's ears?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm395_000c30",
@@ -357,7 +362,8 @@
    "en": "Probably... because word of Hero-chan... reached the Archdemon's ears?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm395_000c8e",
@@ -465,7 +471,8 @@
    "en": "Well, yeah, I guess so.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm395_000df0",
@@ -477,7 +484,8 @@
    "en": "Well, that's true, but...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm395_000e1c",
@@ -609,7 +617,8 @@
    "en": "...we shall leave no blade of grass unturned. Is that understood, Larc?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm395_001034",
@@ -633,7 +642,8 @@
    "en": "...we shall leave no blade of grass unturned. Is that understood, Ciela?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm395_001088",
@@ -657,7 +667,8 @@
    "en": "Yeah, yeah, I got it... Man, this is gonna be a long haul.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm395_0010ce",
@@ -681,7 +692,8 @@
    "en": "Okaaay... But geez, I'm worried about what's ahead of us.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm395_00110e",

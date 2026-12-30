@@ -92,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19525
+   "voice": 19525,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm560_0008ca",
@@ -105,7 +106,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19933
+   "voice": 19933,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm560_0008f2",
@@ -154,7 +156,8 @@
    "en": "...It appears that my senior at the dojo nominated me.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm560_000988",
@@ -166,7 +169,8 @@
    "en": "It was your mother... who nominated me, or so I am told.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "wife 薫華"
   },
   {
    "id": "vm560_0009c2",
@@ -178,7 +182,8 @@
    "en": "Nominated...? You can do that!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm560_0009fa",
@@ -190,7 +195,8 @@
    "en": "She nominated you...? Is that even allowed?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm560_000a32",
@@ -408,7 +414,8 @@
    "en": "Saika, you seem to have a lot against Kunka-san of the last generation...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm560_000d54",
@@ -432,7 +439,8 @@
    "en": "Seems like you've got a lot against my mom, Saika, but...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm560_000db0",
@@ -456,7 +464,8 @@
    "en": "I can tell you're holding a lot against my mama, Saika, but...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm560_000e10",
@@ -504,7 +513,8 @@
    "en": "Running her down like that... Honestly, I don't think it's right, y'know?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm560_000ed2",
@@ -528,7 +538,8 @@
    "en": "Being that hard on her... Honestly, I don't think it's very nice.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm560_000f1a",
@@ -601,7 +612,8 @@
    "en": "Aren't you insulting every one of them, too?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm560_00103c",
@@ -613,7 +625,8 @@
    "en": "Doesn't that mean you're insulting all of them, too?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm560_001074",
@@ -687,7 +700,8 @@
    "en": "My bad for taking up your time. See ya...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm560_001174",
@@ -711,7 +725,8 @@
    "en": "Sorry for taking up your time. Bye, then...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm560_0011ac",

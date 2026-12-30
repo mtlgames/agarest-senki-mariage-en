@@ -141,7 +141,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "キュプラ",
-   "voice": 16084
+   "voice": 16084,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000a44",
@@ -166,7 +167,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "キュプラ",
-   "voice": 17663
+   "voice": 17663,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm523_000aaa",
@@ -191,7 +193,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16085
+   "voice": 16085,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000afe",
@@ -204,7 +207,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 17664
+   "voice": 17664,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm523_000b24",
@@ -242,7 +246,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16087
+   "voice": 16087,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000bac",
@@ -255,7 +260,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16088
+   "voice": 16088,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000be4",
@@ -268,7 +274,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17666
+   "voice": 17666,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm523_000c1c",
@@ -281,7 +288,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16089
+   "voice": 16089,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000c54",
@@ -306,7 +314,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16090
+   "voice": 16090,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000ca8",
@@ -331,7 +340,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16091
+   "voice": 16091,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000ce8",
@@ -344,7 +354,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16093
+   "voice": 16093,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000d10",
@@ -369,7 +380,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16094
+   "voice": 16094,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000d72",
@@ -382,7 +394,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16095
+   "voice": 16095,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000da0",
@@ -407,7 +420,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16096
+   "voice": 16096,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000df4",
@@ -420,7 +434,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16098
+   "voice": 16098,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000e16",
@@ -445,7 +460,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16099
+   "voice": 16099,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000e7a",
@@ -470,7 +486,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16100
+   "voice": 16100,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000ece",
@@ -483,7 +500,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16101
+   "voice": 16101,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm523_000efa",
@@ -508,7 +526,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 17667
+   "voice": 17667,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm523_000f68",
@@ -533,7 +552,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17668
+   "voice": 17668,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm523_000fc4",
@@ -546,7 +566,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 17670
+   "voice": 17670,
+   "branch": "lead シエラ"
   }
  ]
 }

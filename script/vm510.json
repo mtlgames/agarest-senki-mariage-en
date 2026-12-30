@@ -14,7 +14,8 @@
    "en": "I'm back, and I've got it on loan. This is... the Mirage Mirror.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm510_000442",
@@ -38,7 +39,8 @@
    "en": "The Mirage Mirror... They let me borrow it! ♪",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm510_0004a6",
@@ -100,7 +102,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16864
+   "voice": 16864,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm510_00057c",
@@ -125,7 +128,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17189
+   "voice": 17189,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm510_0005e2",

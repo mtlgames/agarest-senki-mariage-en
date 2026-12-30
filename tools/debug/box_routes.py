@@ -103,10 +103,12 @@ def tour(names, dst):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=ROOT / "tour")
+    parser.add_argument("--iso", default=ISO)
     parser.add_argument("--one")
     parser.add_argument("--tour", action="store_true")
     parser.add_argument("scenes", nargs="*")
     args = parser.parse_args()
+    ISO = args.iso
     if args.one:
         sys.exit(run(args.one, args.out))
     if args.tour:
@@ -114,7 +116,7 @@ if __name__ == "__main__":
 
     def launch(name):
         return subprocess.call([sys.executable, "-X", "utf8", __file__, "--one", name,
-                                "--out", args.out], timeout=3000)
+                                "--iso", ISO, "--out", args.out], timeout=3000)
 
     with ThreadPoolExecutor(4) as pool:
         sys.exit(max(pool.map(launch, args.scenes or [*EXTRA, "glyphs"])))

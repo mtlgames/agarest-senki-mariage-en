@@ -92,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19632
+   "voice": 19632,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_00135c",
@@ -117,7 +118,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20010
+   "voice": 20010,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_0013b2",
@@ -189,7 +191,8 @@
    "en": "(Man... what's that awesome smell? It's got my stomach in a death grip...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_0014a8",
@@ -213,7 +216,8 @@
    "en": "(What is this...? This yummy smell is grabbing my tummy and won't let go...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_001514",
@@ -263,7 +267,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20681
+   "voice": 20681,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_0015ae",
@@ -276,7 +281,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20011
+   "voice": 20011,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_0015ca",
@@ -300,7 +306,8 @@
    "en": "All this... You made it, Saika?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_00163c",
@@ -312,7 +319,8 @@
    "en": "Saika, did you make... all of this?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_00166e",
@@ -348,7 +356,8 @@
    "en": "You see, Larc... you seemed to be interested in Yamato cooking.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_0016de",
@@ -372,7 +381,8 @@
    "en": "You see, Ciela... you seemed to be interested in Yamato cooking.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_00173a",
@@ -494,7 +504,8 @@
    "en": "Smells great... Yeah, dip this nori stuff in it and the flavor really pops!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_001902",
@@ -519,7 +530,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20013
+   "voice": 20013,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_001966",
@@ -567,7 +579,8 @@
    "en": "...By the way, Larc, I see you can use chopsticks.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_001a1c",
@@ -591,7 +604,8 @@
    "en": "...By the way, Ciela, I see you can use chopsticks.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_001a66",
@@ -652,7 +666,8 @@
    "en": "That's all we ate, all summer. At least I learned how to hold chopsticks.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_001b28",
@@ -676,7 +691,8 @@
    "en": "It was all we ever had in summer! So I ended up learning how to hold chopsticks.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_001b8e",
@@ -748,7 +764,8 @@
    "en": "Maybe she taught me to use chopsticks 'cause Mom was from Yiris Island.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm576_001cb6",
@@ -772,7 +789,8 @@
    "en": "Maybe she taught me to use chopsticks because Mama was from Yiris Island.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm576_001d22",
@@ -796,7 +814,8 @@
    "en": "\"At least give the child that much...\" I guess that was Cupra's motherly heart.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife 薫華"
   },
   {
    "id": "vm576_001d7c",
@@ -821,7 +840,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 19636
+   "voice": 19636,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm576_001dc8",
@@ -953,7 +973,8 @@
    "en": "Damn, that's good!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_001f42",
@@ -966,7 +987,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20014
+   "voice": 20014,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_001f56",
@@ -991,7 +1013,8 @@
    "en": "That one-of-a-kind aroma, that rich taste... Man, it makes me sigh...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_001f9e",
@@ -1015,7 +1038,8 @@
    "en": "This special aroma, this richness... Aah, I can't help but sigh...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_001fec",
@@ -1075,7 +1099,8 @@
    "en": "Huh, makes sense.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_0020bc",
@@ -1087,7 +1112,8 @@
    "en": "Ooh, I get it.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_0020d0",
@@ -1123,7 +1149,8 @@
    "en": "Nah, it was seriously good. You'll make a great wife someday, Saika.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_002146",
@@ -1147,7 +1174,8 @@
    "en": "Oh, come on, it was the best! You'll make a wonderful wife, Saika!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_0021a0",
@@ -1184,7 +1212,8 @@
    "en": "It's just, uh... That one thing, man...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm576_00221a",
@@ -1208,7 +1237,8 @@
    "en": "It's just, um... That one thing, though...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm576_002256",

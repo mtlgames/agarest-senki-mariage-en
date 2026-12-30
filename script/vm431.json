@@ -76,7 +76,8 @@
    "en": "Titania... So it's NEO-BUTCHER!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_0012f2",
@@ -88,7 +89,8 @@
    "en": "Titania... You mean, NEO-BUTCHER!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_001326",
@@ -527,7 +529,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20847
+   "voice": 20847,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_001982",
@@ -539,7 +542,8 @@
    "en": "Titania... you're...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_0019ae",
@@ -590,7 +594,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16232
+   "voice": 16232,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_001a50",
@@ -603,7 +608,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17232
+   "voice": 17232,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_001a66",
@@ -835,7 +841,8 @@
    "en": "That girl... She's blaming herself for everything. Just like Larc used to...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_001e1a",
@@ -859,7 +866,8 @@
    "en": "That girl... She's blaming herself for everything. Just like Ciela used to...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_001e80",
@@ -945,7 +953,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 18057
+   "voice": 18057,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_001fac",
@@ -958,7 +967,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17194
+   "voice": 17194,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_001fe0",
@@ -1043,7 +1053,8 @@
    "en": "What I can do for her. No... what I've gotta do for her.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_00210c",
@@ -1067,7 +1078,8 @@
    "en": "The thing I can do for her. No... the thing I have to do for her.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_002182",
@@ -1092,7 +1104,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 15316
+   "voice": 15316,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_0021ce",
@@ -1105,7 +1118,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 17323
+   "voice": 17323,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_0021e2",
@@ -1118,7 +1132,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18059
+   "voice": 18059,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_002210",
@@ -1143,7 +1158,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17197
+   "voice": 17197,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_002276",
@@ -1192,7 +1208,8 @@
    "en": "But this is our first and last all-out fight! No grudges past this point, period.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_002348",
@@ -1216,7 +1233,8 @@
    "en": "Can you take those terms?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_00239c",
@@ -1228,7 +1246,8 @@
    "en": "But win or lose, no hard feelings! From here on, absolutely no more grudges.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_0023d6",
@@ -1252,7 +1271,8 @@
    "en": "You can accept that, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_00242c",
@@ -1312,7 +1332,8 @@
    "en": "(Yeah... I used to think that too. But now, y'know...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_00251e",
@@ -1336,7 +1357,8 @@
    "en": "(I think there might be another way to settle this. And that's why...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_002582",
@@ -1360,7 +1382,8 @@
    "en": "(Uh-huh... I used to think so too. But now, you know...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_0025f4",
@@ -1384,7 +1407,8 @@
    "en": "(I think maybe there's a different way to settle it. So that's why...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_002658",
@@ -1409,7 +1433,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18061
+   "voice": 18061,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm431_0026ca",
@@ -1422,7 +1447,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17198
+   "voice": 17198,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm431_0026fe",

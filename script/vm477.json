@@ -91,7 +91,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18670
+   "voice": 18670,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm477_000778",
@@ -104,7 +105,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18671
+   "voice": 18671,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm477_0007b6",
@@ -408,7 +410,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18687
+   "voice": 18687,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm477_000b38",
@@ -433,7 +436,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18688
+   "voice": 18688,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm477_000b7e",

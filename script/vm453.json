@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16399
+   "voice": 16399,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm453_00139e",
@@ -28,7 +29,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19959
+   "voice": 19959,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm453_0013c6",
@@ -76,7 +78,8 @@
    "en": "Stand up straight, Larc. You are the Hero, whatever else you may be.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm453_001484",
@@ -100,7 +103,8 @@
    "en": "Stand up straight, Ciela. You are the Hero, whatever else you may be.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm453_0014e4",
@@ -221,7 +225,8 @@
    "en": "Urk, you're right...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm453_0016b4",
@@ -233,7 +238,8 @@
    "en": "Uh-oh, they really are...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm453_0016d4",
@@ -259,7 +265,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18238
+   "voice": 18238,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm453_001720",
@@ -272,7 +279,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17237
+   "voice": 17237,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm453_001758",
@@ -333,7 +341,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19188
+   "voice": 19188,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm453_00184e",
@@ -346,7 +355,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19814
+   "voice": 19814,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm453_001888",
@@ -447,7 +457,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16127
+   "voice": 16127,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm453_0019e0",
@@ -472,7 +483,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17687
+   "voice": 17687,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm453_001a22",
@@ -703,7 +715,8 @@
    "en": "By Dad, and Mom, and the others...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm453_001d98",
@@ -715,7 +728,8 @@
    "en": "By Papa, and Mama, and everyone...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm453_001dbe",
@@ -883,7 +897,8 @@
    "en": "(I thought I kinda got how amazing Dad, Mom and the others were, but...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm453_002090",
@@ -907,7 +922,8 @@
    "en": "(...now it's really hit me all over again. Being a Hero is... incredible...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm453_002102",
@@ -931,7 +947,8 @@
    "en": "(I'm gonna be... just like Dad...!!)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm453_002174",
@@ -943,7 +960,8 @@
    "en": "(I thought I sort of knew how amazing Papa, Mama and the others were, but...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm453_0021a8",
@@ -967,7 +985,8 @@
    "en": "(...it feels like it's only truly sunk in now. Heroes really are... amazing...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm453_00221e",
@@ -991,7 +1010,8 @@
    "en": "(I want to be like Papa and the others, too...!!)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm453_002294",
@@ -1052,7 +1072,8 @@
    "en": "I want you, their son, to see that for yourself.",
    "box": "dialogue",
    "status": "done",
-   "speaker": ""
+   "speaker": "",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm453_0023b2",
@@ -1064,7 +1085,8 @@
    "en": "I want you, their daughter, to see that for yourself.",
    "box": "dialogue",
    "status": "done",
-   "speaker": ""
+   "speaker": "",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm453_0023f0",

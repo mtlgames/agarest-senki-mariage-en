@@ -100,7 +100,8 @@
    "en": "And what of your own senses, Larc? Do they tell you anything?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ティタニア"
+   "speaker": "ティタニア",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm472_000fe2",
@@ -124,7 +125,8 @@
    "en": "And what of your own senses, Ciela? Do they tell you anything?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ティタニア"
+   "speaker": "ティタニア",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm472_00102a",
@@ -729,7 +731,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルクたち",
-   "voice": 18349
+   "voice": 18349,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm472_001976",
@@ -753,7 +756,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 18347
+   "voice": 18347,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm472_0019b2",
@@ -829,7 +833,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18131
+   "voice": 18131,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm472_001abe",
@@ -854,7 +859,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18943
+   "voice": 18943,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm472_001b10",

@@ -380,7 +380,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "キュプラ",
-   "voice": 15600
+   "voice": 15600,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm502_002650",
@@ -404,7 +405,8 @@
    "en": "Stop, Ciela-chan!? Don't kill Riffle-chan!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm502_0026b0",
@@ -489,7 +491,8 @@
    "en": "(Is this really... all I can do...?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm502_0027fa",
@@ -501,7 +504,8 @@
    "en": "(Is there really... no other way...?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm502_002834",
@@ -664,7 +668,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15603
+   "voice": 15603,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm502_002a8a",
@@ -677,7 +682,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17398
+   "voice": 17398,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm502_002abc",
@@ -689,7 +695,8 @@
    "en": "(Sword... these are my \"feelings\"...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm502_002af6",
@@ -702,7 +709,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15604
+   "voice": 15604,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm502_002b10",
@@ -715,7 +723,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17399
+   "voice": 17399,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm502_002b50",
@@ -728,7 +737,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17400
+   "voice": 17400,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm502_002b64",
@@ -856,7 +866,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 15612
+   "voice": 15612,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm502_002d02",
@@ -881,7 +892,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 15705
+   "voice": 15705,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm502_002d6c",
@@ -1435,7 +1447,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15627
+   "voice": 15627,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm502_003628",
@@ -1460,7 +1473,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17401
+   "voice": 17401,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm502_003676",
@@ -1498,7 +1512,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15629
+   "voice": 15629,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm502_0036e6",
@@ -1523,7 +1538,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15630
+   "voice": 15630,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm502_003758",
@@ -1548,7 +1564,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15631
+   "voice": 15631,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm502_0037b4",
@@ -1573,7 +1590,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17402
+   "voice": 17402,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm502_003812",
@@ -1598,7 +1616,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17403
+   "voice": 17403,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm502_003884",
@@ -1623,7 +1642,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17404
+   "voice": 17404,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm502_0038e4",
@@ -1660,7 +1680,8 @@
    "en": "(What you said to me back there, Dad... I'm never... ever gonna forget it...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm502_00396a",
@@ -1685,7 +1706,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17405
+   "voice": 17405,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm502_0039e2",

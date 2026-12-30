@@ -26,7 +26,8 @@
    "en": "What is it, Larc?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm483_001174",
@@ -39,7 +40,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 17248
+   "voice": 17248,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm483_001194",
@@ -51,7 +53,8 @@
    "en": "I'm picking up an Orb... Yeah, no mistake. Looks like the last one's in here.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm483_0011c8",
@@ -75,7 +78,8 @@
    "en": "I can sense an Orb... Yep, I'm sure of it. The very last one is in here!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm483_00122c",
@@ -136,7 +140,8 @@
    "en": "Yeah. But looks like someone's not gonna hand it over that easy.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm483_0012f2",
@@ -160,7 +165,8 @@
    "en": "Uh-huh. But I don't think somebody wants to just give it to us.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm483_001346",
@@ -294,7 +300,8 @@
    "en": "Yeah, I figured it'd be something like that.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm483_001558",
@@ -306,7 +313,8 @@
    "en": "So that's how it is. I just knew it.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm483_001584",
@@ -660,7 +668,8 @@
    "en": "Easy, Titania.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm483_001a80",
@@ -672,7 +681,8 @@
    "en": "Calm down, Titania.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm483_001aa2",
@@ -685,7 +695,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 18083
+   "voice": 18083,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm483_001ab6",
@@ -698,7 +709,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 17202
+   "voice": 17202,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm483_001aca",
@@ -710,7 +722,8 @@
    "en": "I'll take on your anger. I'll make him pay for all your hurt and grief!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm483_001af8",
@@ -734,7 +747,8 @@
    "en": "So how about you leave this to me? Beating the Archdemon...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm483_001b5c",
@@ -758,7 +772,8 @@
    "en": "...is the Hero's job!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm483_001b9c",
@@ -770,7 +785,8 @@
    "en": "Let me carry your anger for you. The sadness, the bitterness, every last bit.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm483_001bd0",
@@ -794,7 +810,8 @@
    "en": "So won't you leave this to me? Because beating the Archdemon...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm483_001c30",
@@ -818,7 +835,8 @@
    "en": "...is what a Hero's for!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm483_001c76",
@@ -975,7 +993,8 @@
    "en": "Eclipse!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm483_001e9c",
@@ -988,7 +1007,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17253
+   "voice": 17253,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm483_001eb2",

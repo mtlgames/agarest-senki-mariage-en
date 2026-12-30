@@ -104,7 +104,8 @@
    "en": "(Whoa... Her guard's up sky-high...④)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_001194",
@@ -116,7 +117,8 @@
    "en": "(I was ready for this, but man, it's rough...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_0011d2",
@@ -129,7 +131,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16723
+   "voice": 16723,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_0011f2",
@@ -153,7 +156,8 @@
    "en": "(Ugh... She's totally on her guard...④)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_00125e",
@@ -165,7 +169,8 @@
    "en": "(I knew it was coming, but geez, this is harsh...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_00129e",
@@ -178,7 +183,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17059
+   "voice": 17059,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_0012be",
@@ -215,7 +221,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16724
+   "voice": 16724,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_001334",
@@ -240,7 +247,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17060
+   "voice": 17060,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_00139e",
@@ -379,7 +387,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16731
+   "voice": 16731,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_001538",
@@ -404,7 +413,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 17064
+   "voice": 17064,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_001586",
@@ -429,7 +439,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16732
+   "voice": 16732,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_0015be",
@@ -454,7 +465,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17065
+   "voice": 17065,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_0015fc",
@@ -543,7 +555,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16737
+   "voice": 16737,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_001734",
@@ -568,7 +581,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17068
+   "voice": 17068,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_001778",
@@ -593,7 +607,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16738
+   "voice": 16738,
+   "branch": "wife not 薫華; lead ラルク"
   },
   {
    "id": "vm556_0017c0",
@@ -618,7 +633,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17069
+   "voice": 17069,
+   "branch": "wife not 薫華; lead シエラ"
   },
   {
    "id": "vm556_001828",
@@ -643,7 +659,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16739
+   "voice": 16739,
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm556_001894",
@@ -668,7 +685,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16740
+   "voice": 16740,
+   "branch": "wife not 薫華; lead ラルク"
   },
   {
    "id": "vm556_0018e2",
@@ -681,7 +699,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17070
+   "voice": 17070,
+   "branch": "wife not 薫華; lead シエラ"
   },
   {
    "id": "vm556_0018f8",
@@ -694,7 +713,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16741
+   "voice": 16741,
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm556_001930",
@@ -719,7 +739,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16742
+   "voice": 16742,
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm556_001996",
@@ -744,7 +765,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16743
+   "voice": 16743,
+   "branch": "wife not 薫華; lead ラルク"
   },
   {
    "id": "vm556_0019fa",
@@ -769,7 +791,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17071
+   "voice": 17071,
+   "branch": "wife not 薫華; lead シエラ"
   },
   {
    "id": "vm556_001a60",
@@ -794,7 +817,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17073
+   "voice": 17073,
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm556_001aae",
@@ -819,7 +843,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16745
+   "voice": 16745,
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm556_001b02",
@@ -844,7 +869,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16746
+   "voice": 16746,
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm556_001b68",
@@ -869,7 +895,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16747
+   "voice": 16747,
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm556_001bce",
@@ -894,7 +921,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16748
+   "voice": 16748,
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm556_001c18",
@@ -907,7 +935,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16749
+   "voice": 16749,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_001c4a",
@@ -920,7 +949,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16750
+   "voice": 16750,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm556_001c76",
@@ -933,7 +963,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17074
+   "voice": 17074,
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm556_001c9c",
@@ -946,7 +977,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16751
+   "voice": 16751,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_001cb0",
@@ -959,7 +991,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16752
+   "voice": 16752,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm556_001cc6",
@@ -972,7 +1005,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16753
+   "voice": 16753,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm556_001ce6",
@@ -997,7 +1031,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17075
+   "voice": 17075,
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm556_001d2e",
@@ -1010,7 +1045,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17076
+   "voice": 17076,
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm556_001d4a",
@@ -1035,7 +1071,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16754
+   "voice": 16754,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_001da4",
@@ -1048,7 +1085,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16755
+   "voice": 16755,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_001dd6",
@@ -1073,7 +1111,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16756
+   "voice": 16756,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm556_001e36",
@@ -1098,7 +1137,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17077
+   "voice": 17077,
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm556_001e90",
@@ -1123,7 +1163,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16757
+   "voice": 16757,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_001ec0",
@@ -1136,7 +1177,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16758
+   "voice": 16758,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm556_001eda",
@@ -1161,7 +1203,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17078
+   "voice": 17078,
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm556_001f22",
@@ -1186,7 +1229,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17079
+   "voice": 17079,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_001f7e",
@@ -1211,7 +1255,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16760
+   "voice": 16760,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_001fc2",
@@ -1224,7 +1269,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16761
+   "voice": 16761,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm556_001fee",
@@ -1249,7 +1295,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16762
+   "voice": 16762,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm556_00203a",
@@ -1274,7 +1321,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16763
+   "voice": 16763,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm556_002088",
@@ -1299,7 +1347,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17080
+   "voice": 17080,
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm556_0020da",
@@ -1324,7 +1373,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17081
+   "voice": 17081,
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm556_002126",
@@ -1349,7 +1399,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17082
+   "voice": 17082,
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm556_00217a",
@@ -1374,7 +1425,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16764
+   "voice": 16764,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_0021b2",
@@ -1387,7 +1439,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16765
+   "voice": 16765,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_0021de",
@@ -1412,7 +1465,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16766
+   "voice": 16766,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_00222c",
@@ -1425,7 +1479,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16767
+   "voice": 16767,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_002260",
@@ -1450,7 +1505,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17084
+   "voice": 17084,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_00228a",
@@ -1463,7 +1519,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16769
+   "voice": 16769,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_0022c2",
@@ -1488,7 +1545,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16770
+   "voice": 16770,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_00232a",
@@ -1513,7 +1571,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16771
+   "voice": 16771,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_00238a",
@@ -1538,7 +1597,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16772
+   "voice": 16772,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_0023d4",
@@ -1551,7 +1611,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16773
+   "voice": 16773,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_0023f6",
@@ -1564,7 +1625,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16774
+   "voice": 16774,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_002424",
@@ -1589,7 +1651,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16775
+   "voice": 16775,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_00247e",
@@ -1614,7 +1677,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16776
+   "voice": 16776,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_0024d4",
@@ -1639,7 +1703,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17085
+   "voice": 17085,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_002528",
@@ -1652,7 +1717,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17086
+   "voice": 17086,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_00255a",
@@ -1677,7 +1743,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17087
+   "voice": 17087,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_0025b8",
@@ -1702,7 +1769,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17088
+   "voice": 17088,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_00261c",
@@ -1865,7 +1933,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16783
+   "voice": 16783,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm556_002822",
@@ -1890,7 +1959,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17089
+   "voice": 17089,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm556_00284e",
@@ -1928,7 +1998,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16785
+   "voice": 16785,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_0028ac",
@@ -1953,7 +2024,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16786
+   "voice": 16786,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm556_002904",
@@ -1978,7 +2050,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16787
+   "voice": 16787,
+   "branch": "wife 薫華"
   }
  ]
 }

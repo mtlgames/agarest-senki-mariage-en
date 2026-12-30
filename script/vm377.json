@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15069
+   "voice": 15069,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm377_0006ec",
@@ -28,7 +29,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16965
+   "voice": 16965,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm377_000712",
@@ -153,7 +155,8 @@
    "en": "(Well, excuse me... for being a greenhorn...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm377_0008b8",
@@ -165,7 +168,8 @@
    "en": "(Fine, so I'm a greenhorn... So there!)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm377_0008f0",
@@ -278,7 +282,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ドーズ",
-   "voice": 15079
+   "voice": 15079,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm377_000a9a",
@@ -303,7 +308,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ドーズ",
-   "voice": 15659
+   "voice": 15659,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm377_000aec",
@@ -341,7 +347,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15081
+   "voice": 15081,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm377_000b42",
@@ -354,7 +361,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15082
+   "voice": 15082,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm377_000b7c",
@@ -379,7 +387,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16967
+   "voice": 16967,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm377_000bd6",
@@ -392,7 +401,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16968
+   "voice": 16968,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm377_000c0e",
@@ -417,7 +427,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "Ａ－ＫＵＭＡ",
-   "voice": 15083
+   "voice": 15083,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm377_000c64",
@@ -430,7 +441,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "Ａ－ＫＵＭＡ",
-   "voice": 16969
+   "voice": 16969,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm377_000c98",

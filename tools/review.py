@@ -23,7 +23,7 @@ sys.path.append(str(ROOT / "tools"))
 from skill import SCRIPTS
 
 AGENT = "codex"
-JOBS = 4
+JOBS = 8  # the agent works on its own servers
 STORY = ROOT / "work/qa/story"
 POLISH = ROOT / "docs/polish.md"
 RECHECK = """This chapter was reviewed before and its English changed since. Read it all again and judge:

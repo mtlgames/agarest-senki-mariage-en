@@ -39,7 +39,8 @@
    "en": "But we've gotta pick one, or it looks like we're not getting any further.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm427_0004f6",
@@ -63,7 +64,8 @@
    "en": "Let me hear what you all think.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm427_00054a",
@@ -75,7 +77,8 @@
    "en": "But if we don't choose one or the other, we can't go on from here, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm427_000576",
@@ -99,7 +102,8 @@
    "en": "Which one do you all think is better?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm427_0005d2",
@@ -258,7 +262,8 @@
    "en": "A thorny problem... What will you do, Larc?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm427_00083e",
@@ -270,7 +275,8 @@
    "en": "A thorny problem... What will you do, Ciela?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm427_000876",
@@ -319,7 +325,8 @@
    "en": "...I figure our odds are still better there than slogging on with no trail.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm427_000908",
@@ -343,7 +350,8 @@
    "en": "...I think we've still got a better chance there than where there's no path at all.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm427_00096a",

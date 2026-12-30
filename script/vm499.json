@@ -38,7 +38,8 @@
    "en": "You knew we were coming?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm499_002014",
@@ -50,7 +51,8 @@
    "en": "You knew that we'd be coming?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm499_002048",
@@ -247,7 +249,7 @@
     3480
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -283,7 +285,7 @@
     3516
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -307,7 +309,7 @@
     3544
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -343,7 +345,7 @@
     3580
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -379,7 +381,7 @@
     3616
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -415,7 +417,7 @@
     3652
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -451,7 +453,7 @@
     3688
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -487,7 +489,7 @@
     3802
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -523,7 +525,7 @@
     3838
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -559,7 +561,7 @@
     3874
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -595,7 +597,7 @@
     3910
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -631,7 +633,7 @@
     3946
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -752,7 +754,7 @@
     4466
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -788,7 +790,7 @@
     4502
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -824,7 +826,7 @@
     4538
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -848,7 +850,7 @@
     4566
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -862,7 +864,8 @@
    "en": "(So that's what happened...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm499_0029f0",
@@ -874,7 +877,8 @@
    "en": "(I had no idea...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm499_002a16",
@@ -883,7 +887,7 @@
     4690
    ],
    "jp": "（魔①エクリプスは‥‥‥",
-   "en": "(The Archdemon Eclipse... is the child of Yiris-sama and the first Hero.)",
+   "en": "(The Archdemon Eclipse... was born to the Sacred Princess-sama and the first Hero.)",
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ"
@@ -1414,7 +1418,8 @@
    "en": "What the heck was that, at the end...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm499_0032ae",
@@ -1426,7 +1431,8 @@
    "en": "What was that just now, at the very end...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm499_0032da",
@@ -1608,7 +1614,8 @@
    "en": "You knew this would happen, and you still showed us that \"memory\"!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm499_00351c",
@@ -1620,7 +1627,8 @@
    "en": "You showed us that \"memory\", even knowing this would happen to you!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm499_00355a",
@@ -1838,7 +1846,8 @@
    "en": "Doze is right, Cupra. So c'mon, let's do whatever we can do.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm499_003824",
@@ -1862,7 +1871,8 @@
    "en": "Doze is right, Cupra. So let's do what we can, okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm499_00388a",
@@ -1934,7 +1944,8 @@
    "en": "She'll get me now, not Dad. But, even so...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm499_003978",
@@ -1958,7 +1969,8 @@
    "en": "I can't just leave her there! So I'm gonna go help her!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm499_0039b4",
@@ -1982,7 +1994,8 @@
    "en": "Papa's not here now, there's only me. But, still...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm499_003a0e",
@@ -2006,7 +2019,8 @@
    "en": "I can't just leave her like that! So we've got to go and save her!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm499_003a4a",
@@ -2031,7 +2045,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "キュプラ",
-   "voice": 15536
+   "voice": 15536,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm499_003a98",
@@ -2055,7 +2070,8 @@
    "en": "Ciela-chan... Thank you...!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm499_003ad4",

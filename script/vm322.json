@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 10162
+   "voice": 10162,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm322_000bd2",
@@ -40,7 +41,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 10163
+   "voice": 10163,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm322_000bf8",
@@ -53,7 +55,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 10734
+   "voice": 10734,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm322_000c20",
@@ -78,7 +81,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 10735
+   "voice": 10735,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm322_000c52",
@@ -338,7 +342,7 @@
     2734
    ],
    "jp": "薫華たちの分まで、薫華たちの赤ちゃんの",
-   "en": "Please grant our baby's wishes... with Kunka's and Rain's share added on, too...",
+   "en": "Please grant our baby's wishes... Baby can have Kunka's and Rain's wishes, too...",
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",

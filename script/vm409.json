@@ -149,7 +149,8 @@
    "en": "It's fine, let's go by land. We've gotta look for the \"Orbs\" anyway.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm409_0007ce",
@@ -173,7 +174,8 @@
    "en": "Besides, I figure we're not strong enough yet to take on the Archdemon.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm409_000832",
@@ -197,7 +199,8 @@
    "en": "Gotta get our training in with some real fights.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm409_00088a",
@@ -209,7 +212,8 @@
    "en": "That's okay, let's go by land! We have to look for the \"Orbs\", too.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm409_0008aa",
@@ -233,7 +237,8 @@
    "en": "Besides, I don't think we're strong enough to face the Archdemon yet.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm409_000914",
@@ -257,7 +262,8 @@
    "en": "We need lots more practice in real battles!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm409_00096c",
@@ -270,7 +276,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 19527
+   "voice": 19527,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm409_000986",
@@ -294,7 +301,8 @@
    "en": "I agree with Ciela. There seem to be many monsters in this area as well.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm409_0009d4",
@@ -428,7 +436,8 @@
    "en": "For now, let's try the closer one first, then settle on our final route.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm409_000baa",
@@ -452,7 +461,8 @@
    "en": "Why don't we try the closer one first, and then pick our final route?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm409_000c16",

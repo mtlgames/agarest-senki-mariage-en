@@ -147,7 +147,8 @@
    "en": "Now, now, Hero-kun. Think too hard... and you lose?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm440_000950",
@@ -171,7 +172,8 @@
    "en": "Now, now, Hero-chan. Think too hard... and you lose?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm440_000996",
@@ -195,7 +197,8 @@
    "en": "But if we don't get to the bottom of it, the same thing could happen again...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm440_0009ee",
@@ -219,7 +222,8 @@
    "en": "But if we don't clear this up, won't we be in trouble...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm440_000a48",
@@ -292,7 +296,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19539
+   "voice": 19539,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm440_000b48",
@@ -317,7 +322,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19939
+   "voice": 19939,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm440_000b92",

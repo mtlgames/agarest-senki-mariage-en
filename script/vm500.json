@@ -14,7 +14,8 @@
    "en": "(Rainbow Sword... I'm asking you...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm500_000476",
@@ -26,7 +27,8 @@
    "en": "(Show me the way... to Riffle-san!)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm500_0004b6",
@@ -38,7 +40,8 @@
    "en": "(Please... Rainbow Sword...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm500_0004ea",
@@ -50,7 +53,8 @@
    "en": "(Lead us... to where Riffle-san is!)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm500_000524",
@@ -124,7 +128,8 @@
    "en": "(Hang in there, Riffle-san!)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm500_00060e",
@@ -136,7 +141,8 @@
    "en": "(We'll be right there, Riffle-san!)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   }
  ]
 }

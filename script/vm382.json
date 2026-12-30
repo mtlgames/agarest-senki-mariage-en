@@ -14,7 +14,8 @@
    "en": "So, everyone, let me say it properly. I'm counting on you from here on.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm382_000be0",
@@ -38,7 +39,8 @@
    "en": "So, everybody, let me say it again. I'm counting on all of you!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm382_000c2a",
@@ -125,7 +127,8 @@
    "en": "Yeah, about that... Here, take a look at this sword.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm382_000d08",
@@ -149,7 +152,8 @@
    "en": "Well, about that... Could you all look at this sword for me?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm382_000d4c",
@@ -501,7 +505,8 @@
    "en": "Incomplete or not, Hero-kun was strong. Pia and everyone know that...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm382_0011fa",
@@ -525,7 +530,8 @@
    "en": "Incomplete or not, Hero-chan was strong. Pia and everyone know that...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm382_00125a",
@@ -646,7 +652,8 @@
    "en": "Do you know where the Orbs are... Larc?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm382_0013b8",
@@ -670,7 +677,8 @@
    "en": "Do you know where the Orbs are... Ciela?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm382_001400",
@@ -694,7 +702,8 @@
    "en": "Sorry, I don't know exactly where. But...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm382_001448",
@@ -718,7 +727,8 @@
    "en": "Once we get close, this sword will tell us. The Orbs pull at each other.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm382_001494",
@@ -742,7 +752,8 @@
    "en": "So there's no way we'll ever miss one.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm382_0014fe",
@@ -754,7 +765,8 @@
    "en": "Sorry, I don't know the exact places. But, you see...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm382_00152c",
@@ -778,7 +790,8 @@
    "en": "Once we get close, this sword will tell us. The Orbs pull at each other.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm382_001578",
@@ -802,7 +815,8 @@
    "en": "So I promise we'll never, ever walk past one!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm382_0015e2",

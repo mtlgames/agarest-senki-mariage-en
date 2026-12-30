@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17017
+   "voice": 17017,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm400_000572",
@@ -28,7 +29,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17142
+   "voice": 17142,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm400_000588",
@@ -88,7 +90,8 @@
    "en": "Yeah, some trees got snapped at the root. Must've trashed everything in reach.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm400_000656",
@@ -112,7 +115,8 @@
    "en": "Yeah, some trees are snapped right at the root. Like something just went wild.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm400_0006bc",
@@ -149,7 +153,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19551
+   "voice": 19551,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm400_000712",
@@ -162,7 +167,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17193
+   "voice": 17193,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm400_000726",
@@ -259,7 +265,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19552
+   "voice": 19552,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm400_00089a",
@@ -272,7 +279,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17222
+   "voice": 17222,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm400_0008ce",
@@ -297,7 +305,8 @@
    "en": "You don't just see the damage. You care about the forest in a much bigger way.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm400_000918",
@@ -322,7 +331,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16211
+   "voice": 16211,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm400_000988",
@@ -346,7 +356,8 @@
    "en": "Do not just stand there admiring me. As the Hero, kindly follow my example!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm400_0009ec",
@@ -370,7 +381,8 @@
    "en": "Yeah, I'll do that. I've gotta learn to see things from a wider angle.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm400_000a4a",
@@ -395,7 +407,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 17468
+   "voice": 17468,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm400_000ab0",
@@ -407,7 +420,8 @@
    "en": "I mean, you're really worried for this forest, enough to get mad about it!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm400_000ade",
@@ -431,7 +445,8 @@
    "en": "And I think that's really nice.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm400_000b42",
@@ -444,7 +459,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 17072
+   "voice": 17072,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm400_000b76",
@@ -469,7 +485,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20420
+   "voice": 20420,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm400_000bd6",

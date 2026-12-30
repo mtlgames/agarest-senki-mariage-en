@@ -26,7 +26,8 @@
    "en": "Pia told us to hold on a sec, but what the heck is she up to?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm437_000608",
@@ -50,7 +51,8 @@
    "en": "Pia said to wait a minute, but what do you think she's going to do?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm437_000668",
@@ -305,7 +307,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15015
+   "voice": 15015,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm437_0009f2",
@@ -330,7 +333,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16937
+   "voice": 16937,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm437_000a50",
@@ -439,7 +443,8 @@
    "en": "Yeah, got it...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm437_000ba4",
@@ -451,7 +456,8 @@
    "en": "Mm, okay...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm437_000bc4",

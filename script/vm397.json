@@ -39,7 +39,8 @@
    "en": "Hold it right there! Just who the heck are you, man!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm397_000c26",
@@ -63,7 +64,8 @@
    "en": "Wait just a minute! Who in the world are you!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm397_000c6c",
@@ -100,7 +102,8 @@
    "en": "We heard it in town. There's a gang of bandits operating around here...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm397_000ce6",
@@ -124,7 +127,8 @@
    "en": "We heard it from the people in town. A bandit gang's been showing up here...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm397_000d38",
@@ -453,7 +457,8 @@
    "en": "But didn't Dad's party beat the Boss and wipe you guys out!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm397_0011b8",
@@ -477,7 +482,8 @@
    "en": "But I thought Papa and the others beat your Boss and finished you off!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm397_00121a",
@@ -743,7 +749,8 @@
    "en": "I'll have my revenge for it by striking you down, his son!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "隊長・パストラム"
+   "speaker": "隊長・パストラム",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm397_0015f2",
@@ -767,7 +774,8 @@
    "en": "I'll have my revenge for it by striking you down, his daughter!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "隊長・パストラム"
+   "speaker": "隊長・パストラム",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm397_001646",
@@ -915,7 +923,8 @@
    "en": "Dammit...!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm397_00181c",
@@ -927,7 +936,8 @@
    "en": "That's just...!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm397_001832",
@@ -940,7 +950,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 18057
+   "voice": 18057,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm397_00185e",
@@ -965,7 +976,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17194
+   "voice": 17194,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm397_0018a8",
@@ -989,7 +1001,8 @@
    "en": "Yeah, I know.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm397_0018e0",
@@ -1001,7 +1014,8 @@
    "en": "Mm-hm, I know...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm397_001902",
@@ -1013,7 +1027,8 @@
    "en": "Damn you, NEO-BUTCHER... You wanna fight me? Then you got it!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm397_001920",
@@ -1037,7 +1052,8 @@
    "en": "Ooh, that NEO-BUTCHER... If it's a fight you want, I'll give you one!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm397_001970",

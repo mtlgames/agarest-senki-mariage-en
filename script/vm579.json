@@ -103,7 +103,8 @@
    "en": "(Hm... Is that Pia again?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_000d50",
@@ -115,7 +116,8 @@
    "en": "(Oh... Could it be Pia again?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_000d84",
@@ -128,7 +130,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20645
+   "voice": 20645,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_000dbc",
@@ -153,7 +156,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20231
+   "voice": 20231,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_000e2c",
@@ -204,7 +208,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20648
+   "voice": 20648,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_000eca",
@@ -217,7 +222,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20233
+   "voice": 20233,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_000ef6",
@@ -230,7 +236,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20649
+   "voice": 20649,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_000f24",
@@ -255,7 +262,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20234
+   "voice": 20234,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_000f6e",
@@ -305,7 +313,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20651
+   "voice": 20651,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_001000",
@@ -330,7 +339,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20235
+   "voice": 20235,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_001058",
@@ -368,7 +378,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20653
+   "voice": 20653,
+   "branch": "wife not パニーニャ; lead ラルク"
   },
   {
    "id": "vm579_0010e8",
@@ -393,7 +404,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20236
+   "voice": 20236,
+   "branch": "wife not パニーニャ; lead シエラ"
   },
   {
    "id": "vm579_001136",
@@ -418,7 +430,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20654
+   "voice": 20654,
+   "branch": "wife パニーニャ; lead ラルク"
   },
   {
    "id": "vm579_00118c",
@@ -443,7 +456,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20237
+   "voice": 20237,
+   "branch": "wife パニーニャ; lead シエラ"
   },
   {
    "id": "vm579_0011da",
@@ -481,7 +495,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20656
+   "voice": 20656,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_00124c",
@@ -506,7 +521,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20238
+   "voice": 20238,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_0012a6",
@@ -632,7 +648,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20662
+   "voice": 20662,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_00147e",
@@ -657,7 +674,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20241
+   "voice": 20241,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_0014e0",
@@ -682,7 +700,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20663
+   "voice": 20663,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_001534",
@@ -695,7 +714,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20664
+   "voice": 20664,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_00155c",
@@ -708,7 +728,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20665
+   "voice": 20665,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_00158e",
@@ -733,7 +754,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20666
+   "voice": 20666,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_0015e4",
@@ -746,7 +768,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20242
+   "voice": 20242,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_0015f8",
@@ -759,7 +782,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20667
+   "voice": 20667,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_001626",
@@ -772,7 +796,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20243
+   "voice": 20243,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_001658",
@@ -798,7 +823,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20669
+   "voice": 20669,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_0016ac",
@@ -811,7 +837,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20244
+   "voice": 20244,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_0016cc",
@@ -823,7 +850,8 @@
    "en": "(Panina-san really means the world to Pia, huh...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not パニーニャ; lead ラルク"
   },
   {
    "id": "vm579_0016fe",
@@ -847,7 +875,8 @@
    "en": "(Pia really did love Panina-san with all her heart...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not パニーニャ; lead シエラ"
   },
   {
    "id": "vm579_001760",
@@ -871,7 +900,8 @@
    "en": "(My mom really meant the world to Pia, huh...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife パニーニャ; lead ラルク"
   },
   {
    "id": "vm579_0017c0",
@@ -895,7 +925,8 @@
    "en": "(So Pia really, truly loved my Mama, too...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife パニーニャ; lead シエラ"
   },
   {
    "id": "vm579_001822",
@@ -919,7 +950,8 @@
    "en": "(She's shaking so hard... No way I can leave her like this...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_001872",
@@ -944,7 +976,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20670
+   "voice": 20670,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_0018c6",
@@ -968,7 +1001,8 @@
    "en": "(I know... how it feels...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_00191a",
@@ -981,7 +1015,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20245
+   "voice": 20245,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_00193a",
@@ -1019,7 +1054,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20672
+   "voice": 20672,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_00199c",
@@ -1044,7 +1080,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20673
+   "voice": 20673,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_0019ec",
@@ -1069,7 +1106,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20246
+   "voice": 20246,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_001a46",
@@ -1094,7 +1132,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20247
+   "voice": 20247,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_001aa6",
@@ -1119,7 +1158,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20674
+   "voice": 20674,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm579_001afe",
@@ -1132,7 +1172,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20248
+   "voice": 20248,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm579_001b36",
@@ -1145,7 +1186,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20675
+   "voice": 20675,
+   "branch": "wife not パニーニャ; lead ラルク"
   },
   {
    "id": "vm579_001b6e",
@@ -1170,7 +1212,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20249
+   "voice": 20249,
+   "branch": "wife not パニーニャ; lead シエラ"
   },
   {
    "id": "vm579_001bce",
@@ -1195,7 +1238,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20676
+   "voice": 20676,
+   "branch": "wife パニーニャ; lead ラルク"
   },
   {
    "id": "vm579_001c30",
@@ -1220,7 +1264,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20250
+   "voice": 20250,
+   "branch": "wife パニーニャ; lead シエラ"
   },
   {
    "id": "vm579_001c9e",

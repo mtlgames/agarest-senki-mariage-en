@@ -27,7 +27,8 @@
    "en": "All right... We took down the Archdemon's Vanguard!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm475_001358",
@@ -39,7 +40,8 @@
    "en": "We did it... We beat the Archdemon's Vanguard!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm475_001390",
@@ -265,7 +267,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 15104
+   "voice": 15104,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm475_00164e",
@@ -290,7 +293,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17243
+   "voice": 17243,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm475_001692",
@@ -354,7 +358,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15108
+   "voice": 15108,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm475_00171c",
@@ -379,7 +384,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17244
+   "voice": 17244,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm475_001770",
@@ -477,7 +483,8 @@
    "en": "No... That was nothing but a phantom.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm475_0018b4",
@@ -489,7 +496,8 @@
    "en": "Uh-uh... That was just a phantom...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm475_0018e0",

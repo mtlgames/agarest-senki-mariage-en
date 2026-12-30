@@ -509,7 +509,8 @@
    "en": "Did Dad and Mom know about that?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm467_001bb8",
@@ -533,7 +534,8 @@
    "en": "Did Papa and Mama know about it?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm467_001bf4",
@@ -702,7 +704,8 @@
    "en": "(So that's what happened...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm467_001e3a",
@@ -714,7 +717,8 @@
    "en": "(I had no idea...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm467_001e60",
@@ -1019,7 +1023,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ドーズ",
-   "voice": 16972
+   "voice": 16972,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm467_0022ae",
@@ -1031,7 +1036,8 @@
    "en": "Hmm... And you, Ciela? You as well?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm467_0022e2",
@@ -1043,7 +1049,8 @@
    "en": "I'd like to think so, yeah. But I also figure I've still got a ways to go.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm467_00230e",
@@ -1067,7 +1074,8 @@
    "en": "Well, I think I do. But I also think I'm still not there yet, you know?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm467_002366",
@@ -1104,7 +1112,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18343
+   "voice": 18343,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm467_0023c4",
@@ -1117,7 +1126,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17240
+   "voice": 17240,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm467_0023ec",

@@ -92,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19534
+   "voice": 19534,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_001644",
@@ -105,7 +106,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19936
+   "voice": 19936,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_001672",
@@ -130,7 +132,8 @@
    "en": "Nah, I was about to go out, too. Wanna take a stroll around town together?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_0016ba",
@@ -154,7 +157,8 @@
    "en": "No, I just had some free time, too. Want to go wander around town together?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_001712",
@@ -191,7 +195,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19536
+   "voice": 19536,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_001768",
@@ -203,7 +208,8 @@
    "en": "You only just left home, so you don't really know your way around here, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_00179a",
@@ -228,7 +234,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19937
+   "voice": 19937,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_0017e6",
@@ -240,7 +247,8 @@
    "en": "You've only just left home, so you hardly know this town yet, do you?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_001818",
@@ -361,7 +369,8 @@
    "en": "Tch, what's her deal...? I was only trying to be nice, man.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_0019ae",
@@ -386,7 +395,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19938
+   "voice": 19938,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_0019f6",
@@ -423,7 +433,8 @@
    "en": "Doze... You were watching that?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_001a6e",
@@ -435,7 +446,8 @@
    "en": "Doze...! Oh no, you saw that?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_001a9a",
@@ -483,7 +495,8 @@
    "en": "Yikes... She did that to you, Doze? Man, that's one prickly personality...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_001b6e",
@@ -507,7 +520,8 @@
    "en": "Whoa... She'd go that far with you, Doze? She might be a hard case...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_001bcc",
@@ -556,7 +570,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19539
+   "voice": 19539,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_001c80",
@@ -569,7 +584,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19939
+   "voice": 19939,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_001cba",
@@ -582,7 +598,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "キュプラ",
-   "voice": 19540
+   "voice": 19540,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_001cee",
@@ -594,7 +611,8 @@
    "en": "Ciela-chan, dear, have you seen Saika-chan?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_001d22",
@@ -606,7 +624,8 @@
    "en": "Huh...? I saw her go out, but... you mean she's not back yet?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_001d56",
@@ -630,7 +649,8 @@
    "en": "Huh...? I did see her leave, but... she still hasn't come home?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_001daa",
@@ -703,7 +723,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19541
+   "voice": 19541,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_001e5a",
@@ -716,7 +737,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19940
+   "voice": 19940,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_001e88",
@@ -742,7 +764,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19543
+   "voice": 19543,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_001ed2",
@@ -755,7 +778,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19942
+   "voice": 19942,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_001ef8",
@@ -779,7 +803,8 @@
    "en": "What're you doing, way out here at the edge of town...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_001f46",
@@ -791,7 +816,8 @@
    "en": "What were you doing? All the way out here at the edge of town...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_001f7e",
@@ -816,7 +842,8 @@
    "en": "Wait... Were you crying?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_001fda",
@@ -828,7 +855,8 @@
    "en": "Have you... been crying?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_002006",
@@ -852,7 +880,8 @@
    "en": "Don't lie. Your eyes are all red.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_002068",
@@ -864,7 +893,8 @@
    "en": "No fibbing! I can see your eyes are red!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_0020a0",
@@ -888,7 +918,8 @@
    "en": "Did something happen!? You're not hurt anywhere, are you!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_0020ce",
@@ -912,7 +943,8 @@
    "en": "What happened!? You didn't get hurt anywhere, did you!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_002118",
@@ -949,7 +981,8 @@
    "en": "If somebody did something to you, don't hide it. I'll go beat 'em up for you...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_002194",
@@ -973,7 +1006,8 @@
    "en": "If somebody did something to you, don't hide it! I'll go teach them a lesson...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_0021fa",
@@ -1071,7 +1105,8 @@
    "en": "Oh, that's all...? Don't scare me like that, maaan!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_002370",
@@ -1083,7 +1118,8 @@
    "en": "Oh, is that all...? I was so worriiied!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_0023a8",
@@ -1107,7 +1143,8 @@
    "en": "Well, I'm glad you're safe.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_0023f6",
@@ -1120,7 +1157,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19548
+   "voice": 19548,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_00240c",
@@ -1132,7 +1170,8 @@
    "en": "Well, as long as you're safe. Dinner's just about ready, I hear.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_00242c",
@@ -1157,7 +1196,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19944
+   "voice": 19944,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_002468",
@@ -1182,7 +1222,8 @@
    "en": "It's your punishment for worrying me.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_0024bc",
@@ -1194,7 +1235,8 @@
    "en": "I'm gonna get you back to everybody, so don't you dare let go, got it?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm561_0024f4",
@@ -1219,7 +1261,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19945
+   "voice": 19945,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_002552",
@@ -1231,7 +1274,8 @@
    "en": "I'll take you all the way back to everyone, so... okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm561_002586",

@@ -38,7 +38,8 @@
    "en": "Why is it... that I feel like I just lost big-time...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm463_00080c",
@@ -62,7 +63,8 @@
    "en": "Why is it... that I feel like I just lost big-time...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm463_000860",
@@ -87,7 +89,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17999
+   "voice": 17999,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm463_0008be",
@@ -99,7 +102,8 @@
    "en": "Hero-chan... Better luck next time?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm463_0008e6",
@@ -124,7 +128,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15072
+   "voice": 15072,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm463_00094a",
@@ -137,7 +142,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19847
+   "voice": 19847,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm463_000970",
@@ -250,7 +256,8 @@
    "en": "Guess it won't get buried again for a good long while now.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm463_000af2",
@@ -262,7 +269,8 @@
    "en": "Now we don't have to worry about it getting buried for ages, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm463_000b30",
@@ -322,7 +330,8 @@
    "en": "And so, Larc, from here on the job is yours.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm463_000c04",
@@ -346,7 +355,8 @@
    "en": "And so, Ciela, from here on it is a job for all of us.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm463_000c4c",
@@ -371,7 +381,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19153
+   "voice": 19153,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm463_000c8e",
@@ -396,7 +407,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19779
+   "voice": 19779,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm463_000cd2",

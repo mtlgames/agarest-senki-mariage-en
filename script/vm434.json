@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 18092
+   "voice": 18092,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm434_000d96",
@@ -39,7 +40,8 @@
    "en": "I have been waiting for you... Hero Ciela...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ティタニア"
+   "speaker": "ティタニア",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm434_000ddc",
@@ -245,7 +247,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15242
+   "voice": 15242,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm434_001040",
@@ -258,7 +261,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17519
+   "voice": 17519,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm434_001054",
@@ -380,7 +384,8 @@
    "en": "Pastram...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm434_0011ba",
@@ -392,7 +397,8 @@
    "en": "Pastram-san...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm434_0011da",
@@ -527,7 +533,8 @@
    "en": "Say whaaat!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm434_0013b6",
@@ -540,7 +547,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20304
+   "voice": 20304,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm434_0013cc",
@@ -816,7 +824,8 @@
    "en": "I'm telling you, I don't remember it!? I was seriously dying, man!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm434_0017c0",
@@ -840,7 +849,8 @@
    "en": "I keep saying I don't remember!? I was, like, really truly dying, you know!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm434_001820",

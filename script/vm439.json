@@ -76,7 +76,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15877
+   "voice": 15877,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm439_000da4",
@@ -89,7 +90,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17585
+   "voice": 17585,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm439_000dbe",
@@ -137,7 +139,8 @@
    "en": "Now that you mention it, yeah, you're right.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm439_000e72",
@@ -149,7 +152,8 @@
    "en": "Huh, come to think of it, you might be right.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm439_000ea4",
@@ -393,7 +397,8 @@
    "en": "Awesome work, Geolette.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm439_001198",
@@ -405,7 +410,8 @@
    "en": "Way to go, Geolette! ♪",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm439_0011c0",
@@ -602,7 +608,8 @@
    "en": "Larc, that is no monster! But make no mistake... it is an enemy!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm439_00142c",
@@ -626,7 +633,8 @@
    "en": "Ciela, that is no monster! But make no mistake... it is an enemy!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm439_001496",

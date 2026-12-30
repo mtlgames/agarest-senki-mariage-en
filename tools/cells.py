@@ -2,8 +2,8 @@
 
 The engine draws ASCII in 8 px cells and everything else in 16 px cells, and stores 32 characters per dialogue line.
 - pack(): two letters per full-width cell, so a line shows WIDE columns with at most 32 characters.
-- squeeze(): the string drawn with the font's own letters at their ink width, cut into 16 px cells, for names and
-  labels wider than their box.
+- squeeze(): the string drawn with the font's own letters at their ink width, or condensed if that is still too wide, cut
+  into 16 px cells, for names and labels wider than their box.
 Codepoints: letter pairs take symbols, squeezed strings take kanji. Both keep the UTF-8 decoder and tables unchanged.
 """
 import struct
@@ -14,6 +14,7 @@ CHARS = 32  # decoded characters per dialogue line
 WIDE = 42  # columns per dialogue line: x74..410, left of the page arrow
 KEEP = set("①②③④♪♡♥☆★°×→←↑↓‥…　")  # symbols the English text may use as themselves
 SPACE = 4  # px, squeezed
+SHARES = 1, .82, .68  # letter widths squeeze() may use, widest first
 
 
 def charmap(elf, ph0=0xc0):
@@ -54,7 +55,7 @@ class Font:
         for c, rows in self.letters.items():
             used = [x for x in range(8) if any(row[x] > 3 for row in rows)]
             self.ink[c] = (used[0], used[-1] + 1) if used else (0, SPACE - 1)
-        self.pairs, self.cells = {}, {}
+        self.pairs, self.cells, self.slim = {}, {}, {}
 
     def draw(self, cp, rows):
         at = HEAD + FULL * self.glyphs[cp]
@@ -94,12 +95,27 @@ class Font:
     def width(self, text):
         return squeezed(self.ink, text)
 
-    def squeeze(self, text):
+    def tight(self, c, share):
+        """A letter's inked rows, resampled to share of their width."""
+        if (c, share) not in self.slim:
+            a, b = self.ink[c]
+            old, new = b - a, slim(b - a, share)
+            rows = [row[a:b] for row in self.letters[c]]
+            if new < old:  # area average, lifted so thin strokes keep their weight
+                step = old / new
+                part = [[max(0, min((x + 1) * step, s + 1) - max(x * step, s)) / step for s in range(old)]
+                        for x in range(new)]
+                rows = [[min(15, round(1.25 * sum(n * p for n, p in zip(row, mix)))) for mix in part] for row in rows]
+            self.slim[c, share] = rows
+        return self.slim[c, share]
+
+    def squeeze(self, text, room=None):
+        """room: pixels to stay within; the letters are as wide as that allows."""
+        share = next((s for s in SHARES if room is None or squeezed(self.ink, text, s) <= room), SHARES[-1])
         rows = [[] for _ in range(16)]
         for c in text:
-            a, b = self.ink[c]
-            for y in range(16):
-                rows[y] += self.letters[c][y][a:b] + [0]
+            for y, row in enumerate(self.tight(c, share)):
+                rows[y] += row + [0]
         out = ""
         for x in range(0, len(rows[0]) - 1, 16):
             cell = tuple(tuple((row[x:x + 16] + [0] * 16)[:16]) for row in rows)
@@ -122,9 +138,13 @@ def common_pairs(lines, limit):
     return {p: n for n, p in enumerate(sorted(count, key=lambda p: (-count[p], p))[:limit])}
 
 
-def squeezed(ink, text):
+def slim(width, share):
+    return width if width <= 3 else max(3, round(width * share))
+
+
+def squeezed(ink, text, share=1):
     """Pixels of the squeezed string."""
-    return sum(b - a + 1 for a, b in (ink[c] for c in text)) - 1
+    return sum(slim(b - a, share) + 1 for a, b in (ink[c] for c in text)) - 1
 
 
 def columns_of(text):

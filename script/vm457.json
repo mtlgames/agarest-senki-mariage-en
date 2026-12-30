@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19491
+   "voice": 19491,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm457_0005a0",
@@ -28,7 +29,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20023
+   "voice": 20023,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm457_0005de",
@@ -100,7 +102,8 @@
    "en": "You're not gonna pray, Doze?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm457_0006d0",
@@ -112,7 +115,8 @@
    "en": "Aren't you going to pray too, Doze?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm457_0006f8",
@@ -356,7 +360,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18058
+   "voice": 18058,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm457_000a34",
@@ -369,7 +374,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17139
+   "voice": 17139,
+   "branch": "lead シエラ"
   }
  ]
 }

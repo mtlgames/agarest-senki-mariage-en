@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17039
+   "voice": 17039,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_001fe2",
@@ -28,7 +29,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17143
+   "voice": 17143,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_00200a",
@@ -523,7 +525,8 @@
    "en": "My name's Larc. Rain was my dad.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_00261e",
@@ -547,7 +550,8 @@
    "en": "I'm Rain's daughter. My name is Ciela.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_00265a",
@@ -644,7 +648,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "リフル",
-   "voice": 15552
+   "voice": 15552,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_00278e",
@@ -656,7 +661,8 @@
    "en": "Thank you... Ciela...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "リフル"
+   "speaker": "リフル",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_0027ba",
@@ -996,7 +1002,8 @@
    "en": "Until we cleansed the Sacred Princess's shrines and made a link to the surface...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_002cce",
@@ -1020,7 +1027,8 @@
    "en": "Because we cleansed the Sacred Princess's shrines and made a link to the surface?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_002d34",
@@ -1056,7 +1064,8 @@
    "en": "Dad and the others did!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_002dba",
@@ -1068,7 +1077,8 @@
    "en": "Papa and the others did!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_002dd0",
@@ -1558,7 +1568,8 @@
    "en": "(Dad's \"feelings\"... From here on, I'll be the one to carry them, okay...?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_003534",
@@ -1582,7 +1593,8 @@
    "en": "Riffle-san, tell me, what do I gotta do to save you!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_003584",
@@ -1606,7 +1618,8 @@
    "en": "(Papa's \"feelings\"... I'm going to carry them on from here, all right...?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_0035e8",
@@ -1630,7 +1643,8 @@
    "en": "Riffle-san, how can we save you? Please, tell me!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_003644",
@@ -1959,7 +1973,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15570
+   "voice": 15570,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_003b16",
@@ -1984,7 +1999,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17390
+   "voice": 17390,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_003b72",
@@ -2008,7 +2024,8 @@
    "en": "Larc-chan...!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_003bcc",
@@ -2020,7 +2037,8 @@
    "en": "Ciela-chan...!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_003bee",
@@ -2069,7 +2087,8 @@
    "en": "...Sorry I yelled. But I'm dead serious. It's just...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_003c72",
@@ -2094,7 +2113,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15572
+   "voice": 15572,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_003cde",
@@ -2106,7 +2126,8 @@
    "en": "...Sorry I shouted at you. But I really mean it. Because...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_003d0a",
@@ -2131,7 +2152,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17392
+   "voice": 17392,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_003d80",
@@ -2229,7 +2251,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15573
+   "voice": 15573,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_003f14",
@@ -2242,7 +2265,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17393
+   "voice": 17393,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_003f40",
@@ -2267,7 +2291,8 @@
    "en": "...And hey, Riffle-san. Dad and Mom said it, didn't they?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_003f8e",
@@ -2291,7 +2316,8 @@
    "en": "...And you know, Riffle-san, Papa and Mama said it, didn't they?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_003ff6",
@@ -2339,7 +2365,8 @@
    "en": "Then that makes her my big sister!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_0040bc",
@@ -2351,7 +2378,8 @@
    "en": "Then Pelche-san is my big sis!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_0040de",
@@ -2387,7 +2415,8 @@
    "en": "I was just a little kid. There was no way I could protect Dad and Mom...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_004150",
@@ -2411,7 +2440,8 @@
    "en": "I was so tiny back then. I couldn't do a thing to protect Papa and Mama...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_0041c8",
@@ -2447,7 +2477,8 @@
    "en": "Anything at all! If there's something I can do, then I've just gotta do it!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_00427c",
@@ -2471,7 +2502,8 @@
    "en": "To protect my family... just like Dad and Mom did!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_0042e2",
@@ -2495,7 +2527,8 @@
    "en": "Anything's fine! If there's something I can do, I just have to do it!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_004354",
@@ -2519,7 +2552,8 @@
    "en": "To protect my family... the same way Papa and Mama did!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_0043ae",
@@ -2544,7 +2578,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ドーズ",
-   "voice": 15575
+   "voice": 15575,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_004406",
@@ -2557,7 +2592,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ドーズ",
-   "voice": 17394
+   "voice": 17394,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_00442c",
@@ -2666,7 +2702,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 18041
+   "voice": 18041,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_0045b2",
@@ -2690,7 +2727,8 @@
    "en": "Besides... if she's Hero-chan's sister... that makes her my future... sister-in-law?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_00461e",
@@ -2896,7 +2934,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "リフル",
-   "voice": 15576
+   "voice": 15576,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm501_00491a",
@@ -2920,7 +2959,8 @@
    "en": "Th-ank you... thank... you... Ciela...!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "リフル"
+   "speaker": "リフル",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm501_00495e",

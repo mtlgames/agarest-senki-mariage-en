@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18040
+   "voice": 18040,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm471_000856",
@@ -28,7 +29,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17157
+   "voice": 17157,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm471_00087e",
@@ -124,7 +126,8 @@
    "en": "Man, this place really doesn't make you wanna go in.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm471_0009de",
@@ -136,7 +139,8 @@
    "en": "How do I put it... It's not very inviting, is it?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm471_000a10",
@@ -208,7 +212,8 @@
    "en": "Like you'd ever find treasure that easily.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm471_000b22",
@@ -232,7 +237,8 @@
    "en": "But treasure's never that easy to find, geez...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm471_000b66",
@@ -439,7 +445,8 @@
    "en": "Wait, Pastram, so this is where you first met Titania's dad!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm471_000e2c",
@@ -463,7 +470,8 @@
    "en": "Then this is where you and Titania's papa met, Pastram-san!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm471_000e9e",
@@ -704,7 +712,8 @@
    "en": "Great, we're counting on you.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm471_001224",
@@ -716,7 +725,8 @@
    "en": "Okay! Thanks for doing this.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   }
  ]
 }

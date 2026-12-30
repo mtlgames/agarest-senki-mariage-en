@@ -116,7 +116,8 @@
    "en": "Urk!? I knew I couldn't shake off the fatigue lately, but it's that bad...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_000a6c",
@@ -140,7 +141,8 @@
    "en": "Oh, no!? I knew I'd been tired lately, but I didn't think it was that bad...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_000ad6",
@@ -188,7 +190,8 @@
    "en": "Huh... Then can I ask you to do it?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_000ba0",
@@ -200,7 +203,8 @@
    "en": "Ooh... Then maybe I'll take you up on that!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_000bce",
@@ -274,7 +278,8 @@
    "en": "P-Pia's special... energy drink...!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_000cb0",
@@ -286,7 +291,8 @@
    "en": "C-Cake, on the sly... a whole one...!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_000cf0",
@@ -298,7 +304,8 @@
    "en": "It works, but that stuff is seriously potent, so I can't really recommend it.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_000d22",
@@ -322,7 +329,8 @@
    "en": "Later, I'll make you something nutritious that's easy on the stomach!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_000d72",
@@ -346,7 +354,8 @@
    "en": "I know how you feel, but for us girls it's deadly stuff, so take it easy, okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_000dda",
@@ -370,7 +379,8 @@
    "en": "Or later, you'll look at the scale... and cry, you know?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_000e4a",
@@ -383,7 +393,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16196
+   "voice": 16196,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_000e7c",
@@ -396,7 +407,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19889
+   "voice": 19889,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_000eba",
@@ -457,7 +469,8 @@
    "en": "Ga-gi-gu-ge-gooooh!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_000f90",
@@ -469,7 +482,8 @@
    "en": "Hyaaah!? Have mercyyy!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_000fca",
@@ -506,7 +520,8 @@
    "en": "Ugorugah!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_001028",
@@ -519,7 +534,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19890
+   "voice": 19890,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_001060",
@@ -556,7 +572,8 @@
    "en": "Hgyiii!? Hgyiiiiiii!?!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_0010ea",
@@ -569,7 +586,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19891
+   "voice": 19891,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_001124",
@@ -593,7 +611,8 @@
    "en": "Geolette... shows no mercy...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_001180",
@@ -606,7 +625,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19892
+   "voice": 19892,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_0011ae",
@@ -655,7 +675,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20681
+   "voice": 20681,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_00126a",
@@ -667,7 +688,8 @@
    "en": "Thanks, Geolette. I feel way better now.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_00128c",
@@ -692,7 +714,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19893
+   "voice": 19893,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_0012de",
@@ -704,7 +727,8 @@
    "en": "Thank you, Geolette! I really do feel so much better.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_001300",
@@ -766,7 +790,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19121
+   "voice": 19121,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm582_0013e4",
@@ -791,7 +816,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19894
+   "voice": 19894,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm582_00142c",

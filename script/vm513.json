@@ -40,7 +40,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17569
+   "voice": 17569,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm513_00037c",
@@ -53,7 +54,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17193
+   "voice": 17193,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm513_000390",
@@ -161,7 +163,8 @@
    "en": "Fine by me. That's how we've made it through every rough spot so far.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm513_000520",
@@ -185,7 +188,8 @@
    "en": "No use griping about it. C'mon... let's move!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm513_000580",
@@ -209,7 +213,8 @@
    "en": "That's okay. It's how we've gotten through all those tough places up till now!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm513_0005ca",
@@ -233,7 +238,8 @@
    "en": "No point in grumbling, nope, nope! ♪ Come on... let's go!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm513_000632",

@@ -39,7 +39,8 @@
    "en": "...there are lots of old places here. Kinda gives off a faded feel.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm433_0008b8",
@@ -63,7 +64,8 @@
    "en": "...there are so many old houses. It feels a little bit faded, huh?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm433_000900",
@@ -209,7 +211,8 @@
    "en": "Still, that freak cold wave, man... Didn't think it'd be trouble here too.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm433_000b04",
@@ -233,7 +236,8 @@
    "en": "But wow, that freak cold wave... So people over here are having trouble too, huh?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm433_000b54",
@@ -631,7 +635,8 @@
    "en": "Whether it's the Archdemon's doing or not, no way we can just leave it.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm433_0010d6",
@@ -655,7 +660,8 @@
    "en": "We've gotta at least find the cause, or the towns'll be totally cut off.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm433_001142",
@@ -679,7 +685,8 @@
    "en": "Whether the Archdemon did it or not, we can't just leave things like this.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm433_00119c",
@@ -703,7 +710,8 @@
    "en": "If we don't at least find the cause, the towns will lose touch completely!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm433_001208",
@@ -765,7 +773,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16864
+   "voice": 16864,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm433_001308",
@@ -790,7 +799,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17204
+   "voice": 17204,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm433_001368",

@@ -14,7 +14,8 @@
    "en": "(Made it back somehow... but the Maidens are all still feeling down...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm488_00042a",
@@ -38,7 +39,8 @@
    "en": "(I managed to get back on my feet, thanks to Dad and Mom, but...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm488_000490",
@@ -62,7 +64,8 @@
    "en": "(I get why the others can't shake it off, though. I really do...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm488_0004f2",
@@ -86,7 +89,8 @@
    "en": "('Cause... he wasn't lying. Those were the facts.)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm488_00054a",
@@ -110,7 +114,8 @@
    "en": "(Damn it! What do I gotta do to cheer them all up...!?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm488_000596",
@@ -134,7 +139,8 @@
    "en": "(We did make it home somehow... but everyone's still feeling so low...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm488_0005f6",
@@ -158,7 +164,8 @@
    "en": "(Papa and Mama helped me pick myself back up, but...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm488_00065c",
@@ -182,7 +189,8 @@
    "en": "(I know just how the others feel, not being able to get over it...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm488_0006be",
@@ -206,7 +214,8 @@
    "en": "(I mean... it wasn't a lie or anything. It really is true.)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm488_000718",
@@ -230,7 +239,8 @@
    "en": "(Ohh... What am I supposed to do!?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm488_000770",
@@ -242,7 +252,8 @@
    "en": "(Crap... The Orb's acting up!?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm488_0007a2",
@@ -254,7 +265,8 @@
    "en": "(Oh no... The Orb!?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm488_0007d4",
@@ -267,7 +279,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15229
+   "voice": 15229,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm488_0007e2",
@@ -280,7 +293,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17283
+   "voice": 17283,
+   "branch": "lead シエラ"
   }
  ]
 }

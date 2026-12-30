@@ -343,7 +343,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16681
+   "voice": 16681,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm419_001326",
@@ -368,7 +369,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20311
+   "voice": 20311,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm419_00137a",
@@ -392,7 +394,8 @@
    "en": "He's strong enough to look down on us. There's no mistaking that.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm419_0013da",
@@ -416,7 +419,8 @@
    "en": "He really is strong enough to look down on us. That much is for sure.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm419_00144a",
@@ -550,7 +554,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16864
+   "voice": 16864,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm419_00163c",
@@ -563,7 +568,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17204
+   "voice": 17204,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm419_001658",
@@ -600,7 +606,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "キュプラ",
-   "voice": 18328
+   "voice": 18328,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm419_0016e6",
@@ -624,7 +631,8 @@
    "en": "I'm just so relieved that Ciela managed to pull through.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm419_001728",

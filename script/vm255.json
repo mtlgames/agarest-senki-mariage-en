@@ -591,7 +591,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 6780
+   "voice": 6780,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm255_00275e",
@@ -616,7 +617,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 5387
+   "voice": 5387,
+   "branch": "wife not ファルシア"
   },
   {
    "id": "vm255_0027c8",

@@ -13,7 +13,9 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 ## How to read
 - A box that repeats an earlier one is left out, so a reply may seem missing.
 - `speaker` is the tag in the game's own data and can be wrong there: judge the line, never the tag.
-- `ラルク/シエラ` pairs are alternatives (Larc, then Ciela); so are lines per wife or Maiden. Never a dialogue.
+- A line `-- lead ラルク` starts lines only the player's choice shows (lead Larc or Ciela, `wife ファルシア`, `Maiden 彩華`, or
+  `not` one of them); the next `--` line ends them, `-- everyone` for lines all players see. Blocks for different
+  choices are alternatives, never a dialogue: judge each with the shared lines around it.
 - `③` draws ♥, `②` ♡, `④` a sweat drop.
 - Where the Japanese mixes innuendo or bodies with childhood, a baby or a small child, the English is a harmless joke on
   purpose: never "restore" it.

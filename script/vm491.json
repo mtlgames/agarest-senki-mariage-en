@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18732
+   "voice": 18732,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm491_000afe",
@@ -40,7 +41,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18759
+   "voice": 18759,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm491_000b46",
@@ -65,7 +67,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18773
+   "voice": 18773,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm491_000b84",
@@ -90,7 +93,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18733
+   "voice": 18733,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm491_000be8",
@@ -103,7 +107,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 18760
+   "voice": 18760,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm491_000c20",
@@ -116,7 +121,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 18774
+   "voice": 18774,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm491_000c58",
@@ -129,7 +135,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18734
+   "voice": 18734,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm491_000c84",
@@ -154,7 +161,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18742
+   "voice": 18742,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm491_000cc6",
@@ -192,7 +200,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18736
+   "voice": 18736,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm491_000d30",
@@ -217,7 +226,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18737
+   "voice": 18737,
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm491_000d96",
@@ -230,7 +240,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18738
+   "voice": 18738,
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm491_000db6",
@@ -243,7 +254,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18743
+   "voice": 18743,
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm491_000df0",
@@ -256,7 +268,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18744
+   "voice": 18744,
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm491_000e10",
@@ -269,7 +282,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 18761
+   "voice": 18761,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm491_000e42",
@@ -294,7 +308,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 18762
+   "voice": 18762,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm491_000eac",
@@ -307,7 +322,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 18763
+   "voice": 18763,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm491_000ecc",
@@ -320,7 +336,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 18766
+   "voice": 18766,
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm491_000f04",
@@ -333,7 +350,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 18767
+   "voice": 18767,
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm491_000f24",
@@ -346,7 +364,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 18775
+   "voice": 18775,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm491_000f4c",
@@ -371,7 +390,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 18776
+   "voice": 18776,
+   "branch": "wife パニーニャ; lead ラルク"
   },
   {
    "id": "vm491_000fae",
@@ -384,7 +404,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 18777
+   "voice": 18777,
+   "branch": "wife パニーニャ; lead ラルク"
   },
   {
    "id": "vm491_000fce",
@@ -397,7 +418,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 18780
+   "voice": 18780,
+   "branch": "wife パニーニャ; lead シエラ"
   },
   {
    "id": "vm491_001008",
@@ -410,7 +432,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 18781
+   "voice": 18781,
+   "branch": "wife パニーニャ; lead シエラ"
   },
   {
    "id": "vm491_001028",
@@ -423,7 +446,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18739
+   "voice": 18739,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm491_001060",
@@ -448,7 +472,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18745
+   "voice": 18745,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm491_0010c6",
@@ -473,7 +498,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18740
+   "voice": 18740,
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm491_001120",
@@ -498,7 +524,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18746
+   "voice": 18746,
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm491_001176",
@@ -523,7 +550,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18741
+   "voice": 18741,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm491_0011cc",
@@ -536,7 +564,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 18764
+   "voice": 18764,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm491_0011fe",
@@ -561,7 +590,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 18769
+   "voice": 18769,
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm491_001262",
@@ -586,7 +616,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 18765
+   "voice": 18765,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm491_0012c2",
@@ -599,7 +630,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 18778
+   "voice": 18778,
+   "branch": "wife パニーニャ; lead ラルク"
   },
   {
    "id": "vm491_0012ea",
@@ -624,7 +656,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 18782
+   "voice": 18782,
+   "branch": "wife パニーニャ; lead シエラ"
   },
   {
    "id": "vm491_001340",
@@ -649,7 +682,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 18779
+   "voice": 18779,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm491_001396",
@@ -662,7 +696,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18747
+   "voice": 18747,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm491_0013bc",
@@ -687,7 +722,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18770
+   "voice": 18770,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm491_0013fe",
@@ -712,7 +748,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18783
+   "voice": 18783,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm491_00144a",
@@ -762,7 +799,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 18749
+   "voice": 18749,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm491_0014f6",
@@ -775,7 +813,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 18771
+   "voice": 18771,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm491_001528",
@@ -788,7 +827,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 18784
+   "voice": 18784,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm491_00155a",
@@ -801,7 +841,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18750
+   "voice": 18750,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm491_001582",
@@ -814,7 +855,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 18772
+   "voice": 18772,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm491_0015a2",
@@ -827,7 +869,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18785
+   "voice": 18785,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm491_0015ca",
@@ -840,7 +883,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18751
+   "voice": 18751,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm491_0015f2",
@@ -853,7 +897,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 18752
+   "voice": 18752,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm491_00161a",

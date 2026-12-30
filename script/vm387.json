@@ -282,7 +282,8 @@
    "en": "Wait, is everybody nak... Mmph!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm387_0010a4",
@@ -294,7 +295,8 @@
    "en": "I judged this to be a matter of delicacy, and have covered your eyes.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "Ａ－ＫＵＭＡ"
+   "speaker": "Ａ－ＫＵＭＡ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm387_0010d8",
@@ -318,7 +320,8 @@
    "en": "Indeed. Best spare him the temptation.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm387_00111a",
@@ -331,7 +334,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19171
+   "voice": 19171,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm387_00113c",
@@ -343,7 +347,8 @@
    "en": "And Cupra's weaving them... So pretty... like a rainbow spilling over...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm387_001170",
@@ -586,7 +591,8 @@
    "en": "By the way... he did not, um... see all of that just now... did he...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm387_0014d8",
@@ -610,7 +616,8 @@
    "en": "No cause for concern... See?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm387_001530",
@@ -623,7 +630,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16083
+   "voice": 16083,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm387_001550",
@@ -636,7 +644,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16860
+   "voice": 16860,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm387_00157e",
@@ -648,7 +657,8 @@
    "en": "What a relief...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm387_00159e",
@@ -660,7 +670,8 @@
    "en": "To Pia, that's... a shame, maybe?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm387_0015c6",
@@ -673,7 +684,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19171
+   "voice": 19171,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm387_0015f4",
@@ -685,7 +697,8 @@
    "en": "No fair, no fair... Everybody but me gets a cool transformation...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm387_001632",
@@ -709,7 +722,8 @@
    "en": "I want to get super strong in a flash, too!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm387_00169a",
@@ -721,7 +735,8 @@
    "en": "Well, you had best get busy and gather those Orbs.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm387_0016ce",
@@ -733,7 +748,8 @@
    "en": "Awww, that's no fuuun!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   }
  ]
 }

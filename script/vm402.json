@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16869
+   "voice": 16869,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm402_000aee",
@@ -39,7 +40,8 @@
    "en": "I guess this is the \"Elder Tree\"? But...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm402_000b30",
@@ -223,7 +225,8 @@
    "en": "I bet this monster's what's eating up the tree. Here, take a good look.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm402_000d5c",
@@ -247,7 +250,8 @@
    "en": "The bark's all melted to mush wherever this thing's crawled.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm402_000dbc",
@@ -271,7 +275,8 @@
    "en": "I think this monster is the one eating up the tree. See? Look closely.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm402_000e1c",
@@ -295,7 +300,8 @@
    "en": "Everywhere it crawled, the bark's gone all melty and gooey.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm402_000e76",
@@ -502,7 +508,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16864
+   "voice": 16864,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm402_00113e",
@@ -526,7 +533,8 @@
    "en": "Time for some pest control!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm402_00116a",
@@ -539,7 +547,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17196
+   "voice": 17196,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm402_001184",
@@ -563,7 +572,8 @@
    "en": "Let's go squash us a bug!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm402_0011ba",

@@ -14,7 +14,8 @@
    "en": "So the last Hero's party had their first fight with that monster here, huh?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm460_0006b8",
@@ -38,7 +39,8 @@
    "en": "That monster here was the last Hero's party's very first opponent, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm460_000728",
@@ -185,7 +187,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17569
+   "voice": 17569,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm460_00091e",
@@ -198,7 +201,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17157
+   "voice": 17157,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm460_00092e",
@@ -320,7 +324,8 @@
    "en": "Yeah, maybe...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm460_000a92",
@@ -333,7 +338,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17139
+   "voice": 17139,
+   "branch": "lead シエラ"
   }
  ]
 }

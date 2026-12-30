@@ -40,12 +40,12 @@ Spellings follow the 2019 PC release (Steam achievements and store page), docs/d
 | エギーユ | Aiguille | - | boss: 嘆き/慨嘆の = the Lamenting | - |
 | アグリオス | Agrios | - | boss of Mt. Rauea | - |
 | エクリプス | Eclipse | - | the Archdemon | - |
-| 魔① / 魔神 | Archdemon / Eclipse | - | ① = the game's own glyph for 神; "Eclipse" alone only in the 13-column bestiary list | - |
+| 魔① / 魔神 | Archdemon | - | ① = the game's own glyph for 神 | - |
 | リベロス | Riberos | - | M. 首領 = Boss; dark elf leader of BUTCHER | - |
 | パストラム | Pastram | - | M. orc; 隊長 = Captain; pastrami joke | Pastrami |
 | ブッチャー戦闘員 | Butcher Grunt | - | squeal ブヒ = "Oink!" | - |
 | イーリス | Yiris | - | goddess; イーリス島 = Yiris Island | Iris, Eeris |
-| 姫① / 姫神 | Sacred Princess / Yiris | - | Yiris's title: Sacred Princess Yiris; "Yiris" alone only on the 13-column name tag | Princess God |
+| 姫① / 姫神 | Sacred Princess | - | Yiris's title: Sacred Princess Yiris | Princess God |
 | アルマナ | Almana | - | a goddess: 慈神 = Goddess of Mercy; 神さま of the Church = the Goddess | - |
 | レニオン | Renion | - | 最高神 = Supreme God | Reonion |
 | 緋扇 | Hiogi | - | M. old swordmaster, Kunka's and Saika's teacher | Hisen |
@@ -94,7 +94,7 @@ Dungeon names follow the PC release's achievements where they name them.
 | 虹の剣 | Rainbow Sword / Rainbow Blade | - | everyday name of the same sword | - |
 | 勇者 | Hero | - | title, capital H. 勇者さま = Hero-sama; 勇者くん/ちゃん = Hero-kun/-chan | - |
 | 乙女 | Maiden | - | title, capital M | - |
-| ①器 / 神器 | Sacred Treasure / Treasure | - | game texture; "Treasure" alone only on 8-14 column buttons | - |
+| ①器 / 神器 | Sacred Treasure | - | game texture | - |
 | 魔器 | Demonic Treasure | - | | - |
 | 羽衣 | Robe | - | 姫①の羽衣 = Sacred Princess's Robe | Plumage |
 | 宝珠 | Orb | - | 虹の宝珠 = Rainbow Orb | - |
@@ -112,7 +112,7 @@ Dungeon names follow the PC release's achievements where they name them.
 | 煌めきの金糸 | Shiny Gold Thread | 18 | | - |
 | 闇の坩堝 | Crucible of Darkness | - | | - |
 | 世界の記憶 | World's Memory / World's Memories | - | 管理者 = Administrator, 番人 = Guardian | - |
-| 怪盗シャッフル | Phantom Thief Shuffle / Shuffle | - | "Shuffle" alone only on the 13-column name tag; 怪傑シャッフル = Shuffle the Avenger | - |
+| 怪盗シャッフル | Phantom Thief Shuffle | - | 怪傑シャッフル = Shuffle the Avenger | - |
 | 虹を架ける者 | Bridger of the Rainbow | - | prophecy title | - |
 | くるクル☆あいアイ | KuruKuru AiAi | - | choco-banana shop chain | - |
 | バナナ大使 | Banana Ambassador | - | | - |
@@ -130,7 +130,7 @@ Dungeon names follow the PC release's achievements where they name them.
 | ディフェンダー | Defender | - | role (game texture) | - |
 | サポーター | Supporter | - | role (game texture) | - |
 | コンダクター | Conductor | - | role (game texture) | - |
-| インナー | Innerwear / Inner | - | equipment slot; "Inner" alone only on 8-column buttons | - |
+| インナー | Innerwear | - | equipment slot | - |
 | マリオネイト | Marioneit | - | swapping people and automata; the game's own header spells it so | Marionate |
 | 治療院 | infirmary | - | the Church's | clinic |
 | 魂の伴侶 | soulmate | - | | - |
@@ -144,7 +144,7 @@ Dungeon names follow the PC release's achievements where they name them.
 - Ailments: バーサーク Berserk, 眠り Sleep, 封印 Seal, スロー Slow, 毒 Poison, 泥固 Mudlock, 凍結 Freeze, 炎傷 Burn, 電痺 Shock, 戦闘不能 KO, 即死 Instant Death.
 - 威力 Power, 異常 Ailment, 物理攻撃 Physical Attack, 魔法攻撃 Magic Attack, 物理防御 Physical Defense, 魔法防御 Magic Defense, 単体 Single, 全体 All, 味方 ally, 敵 enemy, 自分 self.
 - Tiers: 涙/水/石/風/雨 of a healing family = Tear/Water/Stone/Wind/Rain. 上級 = High. 弱/中/強 = Weak/Medium/Strong. 小/中/大 = Small/Medium/Large. ハイ・ = High, エクス・ = Ex.
-- Material families: 素 Essence, 塊 Mass, 結晶 Crystal. 魔法布 Magic Cloth, 上級魔法布 High Magic Cloth, 神布 Divine Cloth. パウダー Powder, コア Core, プレート Plate, 玉 Sphere.
+- Material families: 素 Essence, 塊 Mass, 結晶 Crystal. 魔法布 Magic Cloth, 上級魔法布 High Magic Cloth (the colour first: Brown High Magic Cloth), 神布 Divine Cloth. パウダー Powder, コア Core, プレート Plate, 玉 Sphere.
 - Loanword skill names keep their English: シャインスピア Shine Spear, シャインスレイ Shine Slay, ティンクル Twinkle, オラトリオ Oratorio, セイント Saint, クローク Cloak. Japanese sword and dance techniques get English with the numbering kept short: 風ノ型壱の刃・椛風 = Wind 1: Maple Gale.
 - Innerwear named for stars and flowers: the star's or flower's English name.
 - System words, in dialogue too: 好感度 / 愛情度 affection, 合成 combine, 強化 reinforce, 受注 / 報告 / 解除 accept / report /

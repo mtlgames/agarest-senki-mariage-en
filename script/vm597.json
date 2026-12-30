@@ -92,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20737
+   "voice": 20737,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm597_000b1e",
@@ -117,7 +118,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20303
+   "voice": 20303,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm597_000b66",
@@ -166,7 +168,8 @@
    "en": "Huh, sounds like fun.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm597_000c14",
@@ -178,7 +181,8 @@
    "en": "Ooh, that sounds fun!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm597_000c30",
@@ -287,7 +291,8 @@
    "en": "I seriously have to pick from those!? What kind of fortune-telling is this...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm597_000dde",
@@ -311,7 +316,8 @@
    "en": "I really have to choose from those!? They're all bloody...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm597_000e2c",
@@ -360,7 +366,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20740
+   "voice": 20740,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm597_000ee6",
@@ -384,7 +391,8 @@
    "en": "It's a sad thing that Hero-chan's adventures have ended here...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm597_000f4a",
@@ -408,7 +416,8 @@
    "en": "Don't end 'em! Sheesh... Guess I've got no choice.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm597_000f90",
@@ -432,7 +441,8 @@
    "en": "Don't end them on meee! Geez... Fine, have it your way.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm597_000fda",
@@ -543,7 +553,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20740
+   "voice": 20740,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm597_001152",
@@ -567,7 +578,8 @@
    "en": "It's a sad thing that Hero-chan's adventures have...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm597_00119e",
@@ -688,7 +700,8 @@
    "en": "Yeah, yeah, I get beheaded anyway, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm597_00136e",
@@ -700,7 +713,8 @@
    "en": "Okay, okay, I get beheaded again, don't I?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm597_0013ac",
@@ -772,7 +786,8 @@
    "en": "Man, I'm suddenly beat... I'm heading back to get some sleep...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm597_0014c0",
@@ -796,7 +811,8 @@
    "en": "Now I'm completely worn out... I'm going back to get some sleep...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm597_00150c",

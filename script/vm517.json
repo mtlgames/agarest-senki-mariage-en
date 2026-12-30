@@ -269,7 +269,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16864
+   "voice": 16864,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_001638",
@@ -294,7 +295,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17204
+   "voice": 17204,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_00168a",
@@ -343,7 +345,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15965
+   "voice": 15965,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_001712",
@@ -356,7 +359,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17632
+   "voice": 17632,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_00172c",
@@ -392,7 +396,8 @@
    "en": "Yeah, you bet it is. Besides...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_001770",
@@ -404,7 +409,8 @@
    "en": "We made Riffle-san a promise.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_0017a4",
@@ -416,7 +422,8 @@
    "en": "Yeah, and besides...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_0017c0",
@@ -428,7 +435,8 @@
    "en": "We promised Riffle-san, you know.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_0017f8",
@@ -716,7 +724,7 @@
     2696
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -752,7 +760,7 @@
     2732
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -788,7 +796,7 @@
     2768
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -852,7 +860,8 @@
    "en": "As I keep telling you, saying such things only puts more pressure on Larc...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_001da4",
@@ -876,7 +885,8 @@
    "en": "As I keep telling you, saying such things only puts more pressure on Ciela...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_001df8",
@@ -900,7 +910,8 @@
    "en": "Don't worry. Stuff like that's not gonna crush me anymore.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_001e3a",
@@ -924,7 +935,8 @@
    "en": "It's all right. I won't let that kind of thing crush me anymore.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_001e8c",
@@ -949,7 +961,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20642
+   "voice": 20642,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_001edc",
@@ -962,7 +975,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20227
+   "voice": 20227,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_001ef6",
@@ -974,7 +988,8 @@
    "en": "Yiris-sama said it too, didn't she? That she leaves everything... to us.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_001f28",
@@ -998,7 +1013,8 @@
    "en": "So all that's left is to do whatever we can. That's how I see it.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_001f86",
@@ -1022,7 +1038,8 @@
    "en": "They gave us their strength and put their hopes in us. I can't run from that.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_001fe6",
@@ -1046,7 +1063,8 @@
    "en": "Dunno if I can live up to it all, but I'm gonna take this as far as I can go!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_002052",
@@ -1070,7 +1088,8 @@
    "en": "Yiris-sama said so too, remember? That she's leaving everything... to us.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_0020b8",
@@ -1094,7 +1113,8 @@
    "en": "So all that's left is to do whatever we can. That's how I see it.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_002116",
@@ -1118,7 +1138,8 @@
    "en": "They gave us their strength and trusted us with their hopes. I can't run away!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_002176",
@@ -1142,7 +1163,8 @@
    "en": "I'm scared I'll let everyone down, but I'll go as far as I can. Just watch me!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_0021de",
@@ -1166,7 +1188,8 @@
    "en": "Larc...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "レイン"
+   "speaker": "レイン",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_00222a",
@@ -1178,7 +1201,8 @@
    "en": "Ciela...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "レイン"
+   "speaker": "レイン",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_00223e",
@@ -1191,7 +1215,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15969
+   "voice": 15969,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_002272",
@@ -1216,7 +1241,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17633
+   "voice": 17633,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_0022c0",
@@ -1397,7 +1423,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15984
+   "voice": 15984,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_0023a0",
@@ -1410,7 +1437,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15985
+   "voice": 15985,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm517_0023ba",
@@ -1423,7 +1451,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17641
+   "voice": 17641,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_0023ca",
@@ -1436,7 +1465,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17642
+   "voice": 17642,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm517_0023e4",

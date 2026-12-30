@@ -139,7 +139,7 @@
     2896
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -175,7 +175,7 @@
     2932
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -211,7 +211,7 @@
     2968
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -248,7 +248,7 @@
     3018
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -322,7 +322,7 @@
     3116
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -358,7 +358,7 @@
     3162
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -407,7 +407,7 @@
     3220
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -431,7 +431,7 @@
     3248
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -480,7 +480,7 @@
     3316
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -516,7 +516,7 @@
     3352
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -552,7 +552,7 @@
     3388
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -613,7 +613,7 @@
     3454
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -649,7 +649,7 @@
     3490
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -724,7 +724,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 10342
+   "voice": 10342,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm329_001f00",
@@ -749,7 +750,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 10343
+   "voice": 10343,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm329_001f66",
@@ -762,7 +764,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 10346
+   "voice": 10346,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm329_001f9e",
@@ -787,7 +790,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "レイン",
-   "voice": 10347
+   "voice": 10347,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm329_002010",
@@ -800,7 +804,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 10350
+   "voice": 10350,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm329_002044",
@@ -813,7 +818,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 10884
+   "voice": 10884,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm329_002078",
@@ -826,7 +832,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 11297
+   "voice": 11297,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm329_0020ac",
@@ -1016,7 +1023,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 10360
+   "voice": 10360,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm329_00232a",
@@ -1029,7 +1037,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 10361
+   "voice": 10361,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm329_002346",
@@ -1054,7 +1063,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 10362
+   "voice": 10362,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm329_002398",
@@ -1079,7 +1089,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 10363
+   "voice": 10363,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm329_0023fc",
@@ -1104,7 +1115,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 10364
+   "voice": 10364,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm329_002456",
@@ -1129,7 +1141,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 10365
+   "voice": 10365,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm329_0024ae",
@@ -1154,7 +1167,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 10886
+   "voice": 10886,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm329_00250a",
@@ -1167,7 +1181,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 10887
+   "voice": 10887,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm329_002532",
@@ -1192,7 +1207,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 10888
+   "voice": 10888,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm329_002598",
@@ -1217,7 +1233,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 10889
+   "voice": 10889,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm329_0025fe",
@@ -1242,7 +1259,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 10890
+   "voice": 10890,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm329_002658",
@@ -1267,7 +1285,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 11299
+   "voice": 11299,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm329_0026b8",
@@ -1280,7 +1299,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 11300
+   "voice": 11300,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm329_0026ea",
@@ -1305,7 +1325,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 11301
+   "voice": 11301,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm329_00274a",
@@ -1330,7 +1351,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 11302
+   "voice": 11302,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm329_0027b4",
@@ -1343,7 +1365,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 11303
+   "voice": 11303,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm329_0027e0",
@@ -1368,7 +1391,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 11304
+   "voice": 11304,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm329_00283a",

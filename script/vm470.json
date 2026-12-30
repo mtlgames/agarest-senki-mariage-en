@@ -51,7 +51,8 @@
    "en": "Hey, Titania, how about you say a prayer once in a while too?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm470_0007ae",
@@ -75,7 +76,8 @@
    "en": "You know, Titania, you could try praying once in a while too!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm470_0007fc",
@@ -208,7 +210,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18040
+   "voice": 18040,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm470_00097c",
@@ -221,7 +224,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17157
+   "voice": 17157,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm470_0009a4",
@@ -246,7 +250,8 @@
    "en": "You were taking forever, so I stayed behind to wait for you... Hang on...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm470_0009f6",
@@ -270,7 +275,8 @@
    "en": "You just weren't coming back, so I stayed and waited... Wait, what...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm470_000a5e",
@@ -548,7 +554,8 @@
    "en": "I won't tell.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm470_000df2",
@@ -560,7 +567,8 @@
    "en": "I won't, I promise!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm470_000e08",
@@ -596,7 +604,8 @@
    "en": "I'll wait for you.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm470_000e6c",
@@ -608,7 +617,8 @@
    "en": "I'll be right here waiting... okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm470_000e98",

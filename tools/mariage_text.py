@@ -142,6 +142,41 @@ def vm_pages(data):
     return pages
 
 
+def vm_branches(data):
+    """{push address of a string: [(variable, value, holds)]}: the tests of a script variable it stands behind.
+
+    `if` is push variable, push value, == or !=, 0x39 to the else part, which the last jump of the first part skips.
+    `switch` stores the variable (0x33 mode 7), then compares it: push value, 0x14, 0x38 to the case; 0x37 to the rest."""
+    words = struct.unpack_from(f"<{u32(data, 16)}H", data)
+    ops = list(vm_ops(words))
+    before = {pc + len(code): code for pc, code in ops}
+    spans, cases, variable = [], [], None
+
+    def number(code):
+        mode = code[0] >> 6 & 63
+        return code[1] if mode in (3, 10) else (code[0] >> 12) - 1 if mode == 11 else None
+
+    for i, (pc, code) in enumerate(ops):
+        op, last = code[0] & 63, [c for _, c in ops[max(i - 3, 0):i]]
+        if code[0] & 0xfff == 0x1f3:
+            variable = last[-1][1] if last[-1][0] & 0xfff == 0x32 else None
+        elif op == 0x38 and last[-1][0] & 63 == 0x14 and last[-2][0] & 63 == 0x32:
+            cases.append((code[1], number(last[-2])))
+        elif op == 0x37 and cases:
+            starts = sorted({at for at, _ in cases} | {code[1]})
+            if variable is not None:
+                spans += [(at, starts[starts.index(at) + 1], variable, value, True) for at, value in cases if at < code[1]]
+            cases = []
+        elif op == 0x39 and last[0][0] & 0xfff == 0x32 and last[1][0] & 63 == 0x32 and last[2][0] & 63 in (0xc, 0xd):
+            equal, var, value, other = last[2][0] & 63 == 0xc, last[0][1], number(last[1]), code[1]
+            spans.append((pc, other, var, value, equal))
+            jump = before.get(other)
+            if jump and jump[0] & 63 == 0x37 and jump[1] > other:
+                spans.append((other, jump[1], var, value, not equal))
+    return {2 * pc: [test for first, end, *test in spans if first <= pc < end and test[1] is not None]
+            for pc, code in ops if code[0] & 0xfff == 0x172}
+
+
 # Source paths relative to USRDIR. One logical table can have multiple copies.
 def tables():
     for i, stride in {0: 68, 1: 156, 6: 88, 8: 88, 10: 88, 12: 52,

@@ -117,7 +117,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16637
+   "voice": 16637,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_00113c",
@@ -142,7 +143,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16648
+   "voice": 16648,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_00119c",
@@ -155,7 +157,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16661
+   "voice": 16661,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_0011be",
@@ -180,7 +183,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17031
+   "voice": 17031,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_00121e",
@@ -205,7 +209,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17032
+   "voice": 17032,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_001284",
@@ -218,7 +223,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17033
+   "voice": 17033,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_0012a6",
@@ -343,7 +349,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16666
+   "voice": 16666,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_00147e",
@@ -368,7 +375,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17034
+   "voice": 17034,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_0014d4",
@@ -491,7 +499,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17035
+   "voice": 17035,
+   "branch": "wife not ファルシア"
   },
   {
    "id": "vm555_0016b4",
@@ -504,7 +513,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16670
+   "voice": 16670,
+   "branch": "wife not ファルシア"
   },
   {
    "id": "vm555_0016d6",
@@ -517,7 +527,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16671
+   "voice": 16671,
+   "branch": "wife not ファルシア"
   },
   {
    "id": "vm555_0016f6",
@@ -542,7 +553,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16672
+   "voice": 16672,
+   "branch": "wife not ファルシア"
   },
   {
    "id": "vm555_00174a",
@@ -567,7 +579,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17036
+   "voice": 17036,
+   "branch": "wife not ファルシア"
   },
   {
    "id": "vm555_0017c0",
@@ -592,7 +605,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16674
+   "voice": 16674,
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm555_001818",
@@ -617,7 +631,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17037
+   "voice": 17037,
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm555_001872",
@@ -642,7 +657,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16675
+   "voice": 16675,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_0018b2",
@@ -667,7 +683,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16676
+   "voice": 16676,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_001912",
@@ -680,7 +697,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16677
+   "voice": 16677,
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm555_00193e",
@@ -693,7 +711,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16678
+   "voice": 16678,
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm555_001972",
@@ -718,7 +737,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17038
+   "voice": 17038,
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm555_0019c8",
@@ -731,7 +751,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17040
+   "voice": 17040,
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm555_0019fc",
@@ -756,7 +777,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16679
+   "voice": 16679,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_001a54",
@@ -781,7 +803,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16680
+   "voice": 16680,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_001aae",
@@ -794,7 +817,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17041
+   "voice": 17041,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_001ac2",
@@ -807,7 +831,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16682
+   "voice": 16682,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_001aea",
@@ -832,7 +857,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16683
+   "voice": 16683,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_001b44",
@@ -857,7 +883,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17042
+   "voice": 17042,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_001b86",
@@ -870,7 +897,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16685
+   "voice": 16685,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_001bba",
@@ -895,7 +923,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16686
+   "voice": 16686,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_001c10",
@@ -920,7 +949,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16687
+   "voice": 16687,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_001c7a",
@@ -945,7 +975,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17043
+   "voice": 17043,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_001cb6",
@@ -983,7 +1014,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16690
+   "voice": 16690,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_001d58",
@@ -996,7 +1028,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16691
+   "voice": 16691,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_001d90",
@@ -1021,7 +1054,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17044
+   "voice": 17044,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_001dfa",
@@ -1034,7 +1068,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17045
+   "voice": 17045,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_001e32",
@@ -1059,7 +1094,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16692
+   "voice": 16692,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_001e92",
@@ -1084,7 +1120,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17046
+   "voice": 17046,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_001efc",
@@ -1109,7 +1146,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16693
+   "voice": 16693,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_001f3c",
@@ -1122,7 +1160,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17047
+   "voice": 17047,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_001f4a",
@@ -1210,7 +1249,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16697
+   "voice": 16697,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_00209c",
@@ -1223,7 +1263,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17048
+   "voice": 17048,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_0020da",
@@ -1249,7 +1290,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16699
+   "voice": 16699,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_002124",
@@ -1274,7 +1316,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16700
+   "voice": 16700,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_002178",
@@ -1287,7 +1330,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17049
+   "voice": 17049,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_0021aa",
@@ -1312,7 +1356,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17051
+   "voice": 17051,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_0021f8",
@@ -1338,7 +1383,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16702
+   "voice": 16702,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_00223a",
@@ -1363,7 +1409,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16703
+   "voice": 16703,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_00228e",
@@ -1376,7 +1423,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17052
+   "voice": 17052,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_0022c2",
@@ -1401,7 +1449,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17053
+   "voice": 17053,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_002316",
@@ -1666,7 +1715,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16716
+   "voice": 16716,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm555_002658",
@@ -1691,7 +1741,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17057
+   "voice": 17057,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm555_0026a6",
@@ -1767,7 +1818,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16720
+   "voice": 16720,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_00275a",
@@ -1792,7 +1844,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 16721
+   "voice": 16721,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm555_0027a8",

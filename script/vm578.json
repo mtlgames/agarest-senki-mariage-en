@@ -103,7 +103,8 @@
    "en": "You volunteered to be a Maiden, Pia, and Yiris-sama gave you the nod, huh?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_000b4e",
@@ -127,7 +128,8 @@
    "en": "Pia, you asked to be a Maiden yourself, and Yiris-sama accepted you, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_000bba",
@@ -165,7 +167,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20638
+   "voice": 20638,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_000c16",
@@ -178,7 +181,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20226
+   "voice": 20226,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_000c2a",
@@ -310,7 +314,8 @@
    "en": "What Panina-san left undone...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not パニーニャ; lead ラルク"
   },
   {
    "id": "vm578_000e24",
@@ -322,7 +327,8 @@
    "en": "What Panina-san left undone...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not パニーニャ; lead シエラ"
   },
   {
    "id": "vm578_000e5c",
@@ -334,7 +340,8 @@
    "en": "What Mom left undone...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife パニーニャ; lead ラルク"
   },
   {
    "id": "vm578_000e88",
@@ -346,7 +353,8 @@
    "en": "What Mama left undone...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife パニーニャ; lead シエラ"
   },
   {
    "id": "vm578_000eb0",
@@ -358,7 +366,8 @@
    "en": "And that'd be... taking down the Archdemon, huh?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_000ee8",
@@ -370,7 +379,8 @@
    "en": "You mean... defeating the Archdemon, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_000f1c",
@@ -480,7 +490,8 @@
    "en": "The Archdemon returned and killed the last Hero-sama and her dear Maiden friend...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "wife not パニーニャ"
   },
   {
    "id": "vm578_00108c",
@@ -504,7 +515,8 @@
    "en": "The Archdemon came back and killed her beloved Hero-sama before her very eyes...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm578_0010f2",
@@ -552,7 +564,8 @@
    "en": "Easy, Pia. I know how you feel, but this isn't like you.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_0011aa",
@@ -576,7 +589,8 @@
    "en": "Whoa, whoa, Pia! I know how you feel, but calm down!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_001204",
@@ -613,7 +627,8 @@
    "en": "So you became a Maiden to carry on your big sister's will. That it, Pia?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_00129e",
@@ -637,7 +652,8 @@
    "en": "So, Pia, you became a Maiden because you wanted to carry out her last wishes?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_00130a",
@@ -757,7 +773,8 @@
    "en": "So that's your resolve as a Maiden, huh, Pia?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_001506",
@@ -769,7 +786,8 @@
    "en": "But, y'know... isn't it rough on you?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_00153a",
@@ -781,7 +799,8 @@
    "en": "So that's your resolve as a Maiden, Pia...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_001568",
@@ -805,7 +824,8 @@
    "en": "But, um... isn't it hard for you?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_0015ae",
@@ -829,7 +849,8 @@
    "en": "If you keep giving everything you've got to that alone, won't you burn out?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_0015ea",
@@ -853,7 +874,8 @@
    "en": "If you just keep devoting your whole self to that, won't it wear you out?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_001656",
@@ -878,7 +900,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20642
+   "voice": 20642,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_0016bc",
@@ -891,7 +914,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20227
+   "voice": 20227,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_0016f0",
@@ -903,7 +927,8 @@
    "en": "Well, duh! To me, Pia, you're...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_001712",
@@ -927,7 +952,8 @@
    "en": "A friend I really care about.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_00175a",
@@ -940,7 +966,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20228
+   "voice": 20228,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_001786",
@@ -964,7 +991,8 @@
    "en": "And a really dear friend!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_0017de",
@@ -988,7 +1016,8 @@
    "en": "H-Hey, c'mon...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_001832",
@@ -1000,7 +1029,8 @@
    "en": "U-Um, listen, you...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_00184e",
@@ -1013,7 +1043,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20643
+   "voice": 20643,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_001888",
@@ -1025,7 +1056,8 @@
    "en": "Heheh, but... thanks, Hero-chan.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_0018c6",
@@ -1110,7 +1142,8 @@
    "en": "Teasing Hero-kun, especially... It's addictive?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_0019f6",
@@ -1122,7 +1155,8 @@
    "en": "Teasing Hero-chan, especially... It's addictive?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_001a36",
@@ -1134,7 +1168,8 @@
    "en": "Seriously, cut that out already!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm578_001a64",
@@ -1146,7 +1181,8 @@
    "en": "Aww, geez, I'm not your toyyy!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm578_001a9e",

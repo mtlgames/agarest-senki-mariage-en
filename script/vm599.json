@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20805
+   "voice": 20805,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_001bde",
@@ -40,7 +41,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20806
+   "voice": 20806,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_001c4a",
@@ -53,7 +55,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20346
+   "voice": 20346,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_001c6c",
@@ -78,7 +81,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20347
+   "voice": 20347,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_001cd2",
@@ -180,7 +184,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20812
+   "voice": 20812,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_001e4a",
@@ -205,7 +210,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20349
+   "voice": 20349,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_001eae",
@@ -293,7 +299,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20816
+   "voice": 20816,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_001ff8",
@@ -306,7 +313,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20817
+   "voice": 20817,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002030",
@@ -331,7 +339,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20818
+   "voice": 20818,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_00209a",
@@ -356,7 +365,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20350
+   "voice": 20350,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_0020f4",
@@ -369,7 +379,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20352
+   "voice": 20352,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_00212c",
@@ -394,7 +405,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20353
+   "voice": 20353,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_002198",
@@ -495,7 +507,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20823
+   "voice": 20823,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_0022e4",
@@ -520,7 +533,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20355
+   "voice": 20355,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_00234a",
@@ -570,7 +584,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20825
+   "voice": 20825,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_0023c0",
@@ -595,7 +610,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20356
+   "voice": 20356,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_0023f6",
@@ -619,7 +635,8 @@
    "en": "(That was careless of me... From where Titania's standing...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002432",
@@ -643,7 +660,8 @@
    "en": "(...we're the Hero's party, and she must've felt that she's not one of us.)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_00249e",
@@ -667,7 +685,8 @@
    "en": "(I went and hurt her... I've got to apologize properly later.)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_0024fe",
@@ -691,7 +710,8 @@
    "en": "......",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002540",
@@ -703,7 +723,8 @@
    "en": "(If... if only Titania were a Maiden too...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002560",
@@ -727,7 +748,8 @@
    "en": "(...then she could laugh more and be happier, together with everyone.)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_0025c6",
@@ -752,7 +774,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20357
+   "voice": 20357,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_002620",
@@ -777,7 +800,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20358
+   "voice": 20358,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_002666",
@@ -790,7 +814,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20359
+   "voice": 20359,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_0026a0",
@@ -848,7 +873,7 @@
     4624
    ],
    "jp": "姫①イーリス",
-   "en": "Yiris",
+   "en": "Princess Yiris",
    "box": "event",
    "status": "done"
   },
@@ -863,7 +888,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20827
+   "voice": 20827,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002736",
@@ -876,7 +902,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20360
+   "voice": 20360,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_00276a",
@@ -889,7 +916,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20828
+   "voice": 20828,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_0027a2",
@@ -902,7 +930,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20829
+   "voice": 20829,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_0027c8",
@@ -915,7 +944,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20830
+   "voice": 20830,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_0027ea",
@@ -928,7 +958,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20831
+   "voice": 20831,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002816",
@@ -953,7 +984,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20832
+   "voice": 20832,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002870",
@@ -978,7 +1010,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20833
+   "voice": 20833,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_0028be",
@@ -991,7 +1024,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20361
+   "voice": 20361,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_0028e6",
@@ -1004,7 +1038,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20363
+   "voice": 20363,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_002912",
@@ -1029,7 +1064,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20364
+   "voice": 20364,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_00296c",
@@ -1054,7 +1090,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20365
+   "voice": 20365,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_0029d2",
@@ -1079,7 +1116,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20366
+   "voice": 20366,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_002a2e",
@@ -1193,7 +1231,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20839
+   "voice": 20839,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002bd6",
@@ -1218,7 +1257,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20367
+   "voice": 20367,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_002c30",
@@ -1230,7 +1270,8 @@
    "en": "(I have no idea why, but have I become ridiculously strong???)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ティタニア"
+   "speaker": "ティタニア",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_002c62",
@@ -1255,7 +1296,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20840
+   "voice": 20840,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002cbc",
@@ -1280,7 +1322,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20368
+   "voice": 20368,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_002d12",
@@ -1293,7 +1336,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20841
+   "voice": 20841,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002d28",
@@ -1306,7 +1350,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20369
+   "voice": 20369,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_002d3c",
@@ -1319,7 +1364,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20842
+   "voice": 20842,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002d7a",
@@ -1344,7 +1390,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20370
+   "voice": 20370,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_002df4",
@@ -1382,7 +1429,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20844
+   "voice": 20844,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002e88",
@@ -1395,7 +1443,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20845
+   "voice": 20845,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002ec0",
@@ -1420,7 +1469,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20846
+   "voice": 20846,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002f18",
@@ -1445,7 +1495,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20847
+   "voice": 20847,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002f64",
@@ -1458,7 +1509,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20848
+   "voice": 20848,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002f92",
@@ -1471,7 +1523,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20849
+   "voice": 20849,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002fbe",
@@ -1484,7 +1537,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20850
+   "voice": 20850,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002fc2",
@@ -1497,7 +1551,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20851
+   "voice": 20851,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_002ffa",
@@ -1522,7 +1577,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20852
+   "voice": 20852,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_00305c",
@@ -1547,7 +1603,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20853
+   "voice": 20853,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_00309e",
@@ -1572,7 +1629,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20854
+   "voice": 20854,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_0030f2",
@@ -1597,7 +1655,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20855
+   "voice": 20855,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_00313e",
@@ -1622,7 +1681,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20856
+   "voice": 20856,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_00317e",
@@ -1647,7 +1707,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20857
+   "voice": 20857,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_0031d0",
@@ -1672,7 +1733,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20858
+   "voice": 20858,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_003218",
@@ -1685,7 +1747,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20859
+   "voice": 20859,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_003226",
@@ -1698,7 +1761,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20860
+   "voice": 20860,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_003254",
@@ -1723,7 +1787,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20861
+   "voice": 20861,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm599_00329a",
@@ -1736,7 +1801,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20372
+   "voice": 20372,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_0032ce",
@@ -1761,7 +1827,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20374
+   "voice": 20374,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_003320",
@@ -1786,7 +1853,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20375
+   "voice": 20375,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_003374",
@@ -1799,7 +1867,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20376
+   "voice": 20376,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_0033a2",
@@ -1812,7 +1881,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20377
+   "voice": 20377,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_0033d6",
@@ -1837,7 +1907,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20378
+   "voice": 20378,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_003422",
@@ -1862,7 +1933,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20379
+   "voice": 20379,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_00348c",
@@ -1875,7 +1947,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20380
+   "voice": 20380,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm599_0034c0",
@@ -1900,7 +1973,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 20381
+   "voice": 20381,
+   "branch": "lead シエラ"
   }
  ]
 }

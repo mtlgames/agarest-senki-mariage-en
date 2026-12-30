@@ -62,5 +62,5 @@ def test_width(repo):
     assert not batches.width_problems(talk, "x" * 42 + " " + "y" * 42)
     assert batches.width_problems(talk, "x" * 42 + " " + "y" * 43)
     assert batches.width_problems(entries["vm001_c"], "two[n]lines")
-    assert not batches.width_problems(item, "x" * 24)  # 24 * 6 - 1 px squeezed in 144
-    assert batches.width_problems(item, "x" * 25)
+    assert not batches.width_problems(item, "x" * 36)  # 36 * 4 - 1 px at the narrowest squeeze in 144
+    assert batches.width_problems(item, "x" * 37)

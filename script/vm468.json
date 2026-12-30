@@ -52,7 +52,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20604
+   "voice": 20604,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm468_0003c6",
@@ -65,7 +66,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20203
+   "voice": 20203,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm468_0003e2",
@@ -137,7 +139,8 @@
    "en": "Yeah... No point going any further yet...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm468_0004de",
@@ -161,7 +164,8 @@
    "en": "Right... There's no use going on just yet, huh...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm468_000520",

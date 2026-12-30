@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17569
+   "voice": 17569,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm414_0004d4",
@@ -27,7 +28,8 @@
    "en": "Hey, isn't this a shrine to Yiris-sama?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm414_000506",
@@ -40,7 +42,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17157
+   "voice": 17157,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm414_000528",
@@ -52,7 +55,8 @@
    "en": "This is one of Yiris-sama's shrines, isn't it?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm414_000556",
@@ -89,7 +93,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 18032
+   "voice": 18032,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm414_0005e4",
@@ -101,7 +106,8 @@
    "en": "That's our Hero-chan... Eagle eyes?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm414_000616",
@@ -114,7 +120,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16681
+   "voice": 16681,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm414_00064e",
@@ -139,7 +146,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17041
+   "voice": 17041,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm414_0006b0",
@@ -236,7 +244,8 @@
    "en": "Dad and the others did...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm414_000818",
@@ -248,7 +257,8 @@
    "en": "Papa and everybody...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm414_000832",

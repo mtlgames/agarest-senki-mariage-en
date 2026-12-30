@@ -88,7 +88,8 @@
    "en": "Pay it no mind. More importantly, Larc...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm438_000650",
@@ -112,7 +113,8 @@
    "en": "Pay it no mind. More importantly, Ciela...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm438_000682",
@@ -149,7 +151,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15645
+   "voice": 15645,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm438_0006ee",
@@ -162,7 +165,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17196
+   "voice": 17196,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm438_000720",

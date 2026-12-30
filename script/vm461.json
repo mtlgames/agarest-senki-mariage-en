@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19121
+   "voice": 19121,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm461_000dea",
@@ -40,7 +41,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17203
+   "voice": 17203,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm461_000e4c",
@@ -395,7 +397,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19122
+   "voice": 19122,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm461_00139a",
@@ -407,7 +410,8 @@
    "en": "C'mon, Saika, you too!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm461_0013ba",
@@ -420,7 +424,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17139
+   "voice": 17139,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm461_0013d4",
@@ -432,7 +437,8 @@
    "en": "Come on, Saika, join us!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm461_0013f6",

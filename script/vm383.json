@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16847
+   "voice": 16847,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm383_0004f0",
@@ -39,7 +40,8 @@
    "en": "I was worried they'd be freaking out more, what with the monster attack.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm383_000554",
@@ -64,7 +66,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17120
+   "voice": 17120,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm383_000594",
@@ -88,7 +91,8 @@
    "en": "I was scared they'd all be in a panic because of the monster attack.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm383_0005f8",
@@ -186,7 +190,8 @@
    "en": "Charms with Hero-kun's face on them... For sale?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm383_00070a",
@@ -210,7 +215,8 @@
    "en": "Charms with Hero-chan's face on them... For sale?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm383_000754",
@@ -284,7 +290,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16091
+   "voice": 16091,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm383_00080e",
@@ -309,7 +316,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20214
+   "voice": 20214,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm383_000858",

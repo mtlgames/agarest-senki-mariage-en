@@ -92,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20153
+   "voice": 20153,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_001274",
@@ -128,7 +129,8 @@
    "en": "What the heck is it?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_0012f6",
@@ -140,7 +142,8 @@
    "en": "Geez... What is this about?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_001316",
@@ -225,7 +228,8 @@
    "en": "O-Okay...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001412",
@@ -237,7 +241,8 @@
    "en": "O-Okay...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_001428",
@@ -275,7 +280,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20524
+   "voice": 20524,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001472",
@@ -288,7 +294,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20154
+   "voice": 20154,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_00148c",
@@ -324,7 +331,8 @@
    "en": "Pia shared some magic with you, so right now, Hero-kun should see them, too?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001506",
@@ -348,7 +356,8 @@
    "en": "Pia shared some magic with you, so right now, Hero-chan should see them, too?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_001562",
@@ -372,7 +381,8 @@
    "en": "Yeah, I see 'em all right. They're shining like crazy. It's like they're dancing.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_0015aa",
@@ -396,7 +406,8 @@
    "en": "Uh-huh, I can see them! They're so sparkly, it's like they're dancing!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_0015f8",
@@ -457,7 +468,8 @@
    "en": "Hero-kun found them, so they're glad... Very... very glad...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_0016d6",
@@ -481,7 +493,8 @@
    "en": "Hero-chan found them, so they're glad... Very... very glad...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_00172a",
@@ -541,7 +554,8 @@
    "en": "(I bet they've helped me out a whole bunch of times, too...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001806",
@@ -565,7 +579,8 @@
    "en": "Pia, do you see spirits all the time?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001866",
@@ -577,7 +592,8 @@
    "en": "(They must have come to my rescue lots and lots of times, too...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_001898",
@@ -601,7 +617,8 @@
    "en": "Pia, can you always see the spirits?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_0018f4",
@@ -698,7 +715,8 @@
    "en": "I see...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001a6c",
@@ -710,7 +728,8 @@
    "en": "Huh...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_001a7c",
@@ -771,7 +790,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20678
+   "voice": 20678,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001b5e",
@@ -795,7 +815,8 @@
    "en": "That's 'cause you're talking to the spirits!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001bb8",
@@ -808,7 +829,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20156
+   "voice": 20156,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_001bf0",
@@ -832,7 +854,8 @@
    "en": "You were talking with the spirits!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_001c4a",
@@ -868,7 +891,8 @@
    "en": "Ha, hahaha...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001cc6",
@@ -880,7 +904,8 @@
    "en": "Anyway, if that's how it is, could you tell 'em something for me?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001cf4",
@@ -904,7 +929,8 @@
    "en": "Hahaha... Sorry...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_001d4e",
@@ -916,7 +942,8 @@
    "en": "Anyway, if that's how it works, could you give them a message for me?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm563_001d7c",
@@ -965,7 +992,8 @@
    "en": "...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001e06",
@@ -977,7 +1005,8 @@
    "en": "What's wrong?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001e1c",
@@ -989,7 +1018,8 @@
    "en": "It's... nothing. Pia didn't... mean it like that...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001e3c",
@@ -1013,7 +1043,8 @@
    "en": "???",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001e6e",
@@ -1025,7 +1056,8 @@
    "en": "Just talking to them... It has nothing at all to do with Hero-kun. Really, truly...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001ea0",
@@ -1050,7 +1082,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 20528
+   "voice": 20528,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001ef0",
@@ -1074,7 +1107,8 @@
    "en": "Ah, hey... Pia! Did you actually tell 'em for me!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm563_001f36",

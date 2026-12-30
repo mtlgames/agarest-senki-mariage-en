@@ -27,7 +27,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 10367
+   "voice": 10367,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm330_000b78",
@@ -52,7 +53,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ファルシア",
-   "voice": 10368
+   "voice": 10368,
+   "branch": "wife ファルシア"
   },
   {
    "id": "vm330_000bc4",
@@ -65,7 +67,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 10891
+   "voice": 10891,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm330_000bec",
@@ -90,7 +93,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "薫華",
-   "voice": 10892
+   "voice": 10892,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm330_000c22",
@@ -103,7 +107,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 11306
+   "voice": 11306,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm330_000c3e",
@@ -128,7 +133,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "パニーニャ",
-   "voice": 11307
+   "voice": 11307,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm330_000c8c",
@@ -142,7 +148,8 @@
    "status": "done",
    "lines": 1,
    "speaker": "",
-   "voice": 10369
+   "voice": 10369,
+   "branch": "wife ファルシア; lead ラルク"
   },
   {
    "id": "vm330_000cb4",
@@ -154,7 +161,8 @@
    "en": "Ciela... You're Ciela...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ファルシア"
+   "speaker": "ファルシア",
+   "branch": "wife ファルシア; lead シエラ"
   },
   {
    "id": "vm330_000cdc",
@@ -168,7 +176,8 @@
    "status": "done",
    "lines": 1,
    "speaker": "",
-   "voice": 10893
+   "voice": 10893,
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm330_000d08",
@@ -180,7 +189,8 @@
    "en": "Ciela... Your name's Ciela...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "薫華"
+   "speaker": "薫華",
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm330_000d34",
@@ -194,7 +204,8 @@
    "status": "done",
    "lines": 1,
    "speaker": "",
-   "voice": 11308
+   "voice": 11308,
+   "branch": "wife パニーニャ; lead ラルク"
   },
   {
    "id": "vm330_000d5c",
@@ -206,7 +217,8 @@
    "en": "Ciela... You're our Ciela...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "パニーニャ"
+   "speaker": "パニーニャ",
+   "branch": "wife パニーニャ; lead シエラ"
   }
  ]
 }

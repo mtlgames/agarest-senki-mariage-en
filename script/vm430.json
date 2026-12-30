@@ -28,7 +28,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17968
+   "voice": 17968,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm430_0004f8",
@@ -41,7 +42,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17173
+   "voice": 17173,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm430_000520",
@@ -65,7 +67,8 @@
    "en": "Nah, it's not that. I just kinda thought I heard a voice.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm430_000570",
@@ -89,7 +92,8 @@
    "en": "Uh-uh, that's not it. I just thought I heard a voice or something.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm430_0005c0",
@@ -125,7 +129,8 @@
    "en": "There's nobody here but us, so I bet I was just hearing things. Yeah.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm430_000634",
@@ -149,7 +154,8 @@
    "en": "Nobody's here except us, so I'm sure it was just my imagination. Uh-huh.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm430_000698",
@@ -235,7 +241,8 @@
    "en": "Haha! Well, let's watch our step and keep going.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm430_0007c6",
@@ -247,7 +254,8 @@
    "en": "Ahaha! Well, let's be careful and keep going, okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm430_0007fe",

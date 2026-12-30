@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19491
+   "voice": 19491,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm482_000646",
@@ -28,7 +29,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20023
+   "voice": 20023,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm482_000684",
@@ -102,7 +104,8 @@
    "en": "Honestly, Larc! We are in the middle of a prayer. Do be quiet...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm482_00075e",
@@ -126,7 +129,8 @@
    "en": "Honestly, Ciela! We are in the middle of a prayer. Do be quiet...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm482_0007a8",

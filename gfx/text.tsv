@@ -103,8 +103,8 @@ t0556	prompt	強制エンカウント	Force Encounter
 t0576	area	エリア	Area
 x0264	effect	属性効果	Elements
 e0224	levelup	Levlup!	Level up!
-t0050	resist	無|吸	NUL|ABS
-t0626	resist	無|吸	NUL|ABS
+t0050	resist	無|吸	Null|ABS/ORB
+t0626	resist	無|吸	Null|ABS/ORB
 x0034	card	レイン	Rain
 x0035	card	ファルシア	Felicia
 x0036	card	薫華	Kunka
@@ -130,3 +130,14 @@ icon_game	icon:23	アガレスト戦記	AGAREST WAR
 icon_save	icon:13	アガレスト戦記	AGAREST WAR
 icon_clear	icon:13	アガレスト戦記	AGAREST WAR
 icon_install	icon:13	アガレスト戦記	AGAREST WAR
+x0015	tutorial	スクリーンショット	gfx/tutorial.tsv
+x0018	tutorial	スクリーンショット	gfx/tutorial.tsv
+x0019	tutorial	スクリーンショット	gfx/tutorial.tsv
+x0020	tutorial	スクリーンショット	gfx/tutorial.tsv
+x0023	tutorial	スクリーンショット	gfx/tutorial.tsv
+x0024	tutorial	スクリーンショット	gfx/tutorial.tsv
+x0025	tutorial	スクリーンショット	gfx/tutorial.tsv
+t0665	sign	超立アガレスト学園	Ultra-Elite|Agarest Academy
+x0204	sign	超立アガレスト学園	Ultra-Elite|Agarest Academy
+x0027	tutorial	コールドエッジⅡ	gfx/tutorial.tsv
+08.DAT	movie	オープニング主題歌, CV: 声優名, タイトルロゴ	tools/opmovie.py

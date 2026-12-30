@@ -87,7 +87,8 @@
    "en": "Yeah, yeah, I know. But man, I'm totally beat today.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm381_0005e8",
@@ -111,7 +112,8 @@
    "en": "I'm just gonna crawl into bed and...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm381_000642",
@@ -123,7 +125,8 @@
    "en": "I know, I know! But I'm all worn out for today, really.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm381_00067c",
@@ -147,7 +150,8 @@
    "en": "Time to hop into bed and have some lovely dreams...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm381_0006d4",
@@ -195,7 +199,8 @@
    "en": "Those girls are just as tired as you are, you know. And they are girls, after all.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm381_000790",
@@ -219,7 +224,8 @@
    "en": "Taking good care of them is how a boy shows what he's made of.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm381_0007e2",
@@ -243,7 +249,8 @@
    "en": "Those girls are just as tired as you are, you know.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm381_000848",
@@ -255,7 +262,8 @@
    "en": "Taking good care of them is a leader's responsibility.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm381_000874",

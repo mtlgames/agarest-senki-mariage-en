@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16862
+   "voice": 16862,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm389_0009c0",
@@ -27,7 +28,8 @@
    "en": "Hero-chan... Look there!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm389_0009e2",
@@ -39,7 +41,8 @@
    "en": "Yeah, that's an Orb! No doubt about it!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm389_000a1c",
@@ -51,7 +54,8 @@
    "en": "Yes, it's an Orb! It really, truly is!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm389_000a5a",
@@ -112,7 +116,8 @@
    "en": "What's with this guy...? It's like he's standing watch over the Orb.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm389_000b34",
@@ -136,7 +141,8 @@
    "en": "But it's not like a monster could do anything with one of those!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm389_000b88",
@@ -160,7 +166,8 @@
    "en": "What is that thing...? It's acting like it's the Orb's guard.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm389_000bd6",
@@ -184,7 +191,8 @@
    "en": "But monsters can't do anything to an Orb, can they!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm389_000c2a",
@@ -233,7 +241,8 @@
    "en": "To get in Hero-kun's way... when he goes to take it? It's here... as a guard!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm389_000cf4",
@@ -257,7 +266,8 @@
    "en": "To get in Hero-chan's way... when she goes to take it? It's here... as a guard!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm389_000d60",
@@ -355,7 +365,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16864
+   "voice": 16864,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm389_000ea4",
@@ -379,7 +390,8 @@
    "en": "We're gonna beat this thing and get that Orb! Lend me a hand, guys!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm389_000ef4",
@@ -404,7 +416,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17123
+   "voice": 17123,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm389_000f32",
@@ -428,7 +441,8 @@
    "en": "Let's beat this thing and get the Orb! Everybody, please help me out!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm389_000f86",

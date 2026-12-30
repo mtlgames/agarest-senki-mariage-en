@@ -186,7 +186,8 @@
    "en": "Then we'll just have to do it for 'em!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm549_00094c",
@@ -198,7 +199,8 @@
    "en": "Then how about we go and do it?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm549_000980",
@@ -357,7 +359,8 @@
    "en": "Don't worry, Saika. I'm done with charging in like an idiot.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm549_000bd8",
@@ -381,7 +384,8 @@
    "en": "We'll take our time and face it head-on. Call it a test of our strength... yeah?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm549_000c46",
@@ -405,7 +409,8 @@
    "en": "You don't have to worry, Saika. No more reckless charges from me, promise!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm549_000ca0",
@@ -429,7 +434,8 @@
    "en": "Let's settle in and take it on bit by bit. It'll test our strength, too... okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm549_000d12",
@@ -502,7 +508,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16681
+   "voice": 16681,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm549_000e20",
@@ -527,7 +534,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17041
+   "voice": 17041,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm549_000e5c",

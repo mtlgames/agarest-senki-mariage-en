@@ -315,7 +315,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19536
+   "voice": 19536,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_001826",
@@ -327,7 +328,8 @@
    "en": "Still, if you really could do something like that, it'd be one heck of a trick.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_00185a",
@@ -352,7 +354,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20446
+   "voice": 20446,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_0018a4",
@@ -364,7 +367,8 @@
    "en": "But if you really could do that, it'd be an amazing trick, wouldn't it?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_0018d8",
@@ -570,7 +574,8 @@
    "en": "If Pia's getting this worked up over it, she must be pretty sure of her act.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_001ba0",
@@ -594,7 +599,8 @@
    "en": "Don't worry. I don't think anything weird's gonna happen.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_001c0a",
@@ -618,7 +624,8 @@
    "en": "Pia's getting so worked up over it, she must be really sure she can do it!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_001c5e",
@@ -642,7 +649,8 @@
    "en": "No need to worry! I'm sure it won't turn into anything funny.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_001cc4",
@@ -935,7 +943,8 @@
    "en": "That's great and all, but Geolette's in a real fix over there...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_002080",
@@ -959,7 +968,8 @@
    "en": "That's nice, but... um, Geolette's kind of in big trouble over there...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_0020dc",
@@ -1021,7 +1031,8 @@
    "en": "Good grief... Hero-kun, go and lure Sai-nyan away.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_0021a6",
@@ -1045,7 +1056,8 @@
    "en": "Good grief... Hero-chan, go and lure Sai-nyan away.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_0021fa",
@@ -1081,7 +1093,8 @@
    "en": "G-Got it... Saika! Here, come on over here, okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_002270",
@@ -1105,7 +1118,8 @@
    "en": "G-Got it... Saika! Here, come on over here, okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_0022be",
@@ -1129,7 +1143,8 @@
    "en": "Race me, Saika! You and me, right now!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_002318",
@@ -1141,7 +1156,8 @@
    "en": "Let's have a race, you against me!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_002346",
@@ -1167,7 +1183,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19377
+   "voice": 19377,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_00237a",
@@ -1191,7 +1208,8 @@
    "en": "Man, gimme a break from the piggyback already...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_0023ca",
@@ -1204,7 +1222,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20447
+   "voice": 20447,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_0023ea",
@@ -1228,7 +1247,8 @@
    "en": "Can we pleeease be done with the piggyback now...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_002434",
@@ -1267,7 +1287,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16196
+   "voice": 16196,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_00248e",
@@ -1280,7 +1301,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20448
+   "voice": 20448,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_0024a2",
@@ -1390,7 +1412,8 @@
    "en": "Quit nodding to yourself and hurry up and turn those two back, will ya!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_002610",
@@ -1414,7 +1437,8 @@
    "en": "Stop looking so convinced and change those two back this minuuute!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_002666",
@@ -1475,7 +1499,8 @@
    "en": "What will become of Hero-kun? Pia is personally... very curious?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_002716",
@@ -1499,7 +1524,8 @@
    "en": "What will become of Hero-chan? Pia is personally... very curious?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_00276e",
@@ -1524,7 +1550,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19384
+   "voice": 19384,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_0027b6",
@@ -1537,7 +1564,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20451
+   "voice": 20451,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_0027d8",
@@ -1623,7 +1651,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19386
+   "voice": 19386,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_0028b2",
@@ -1648,7 +1677,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20452
+   "voice": 20452,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_00290c",
@@ -1707,7 +1737,8 @@
    "en": "Wh-What's up with you all? Why're you huddled in the corner like that?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_00299a",
@@ -1731,7 +1762,8 @@
    "en": "Wh-What's wrong, everybody? You're all squished into the corner...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_0029ee",
@@ -1829,7 +1861,8 @@
    "en": "Y-Yeah...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm600_002b76",
@@ -1842,7 +1875,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20453
+   "voice": 20453,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm600_002bae",

@@ -100,7 +100,8 @@
    "en": "I'll go drag her back!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm416_0009b8",
@@ -112,7 +113,8 @@
    "en": "I'll go and bring her back!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm416_0009e0",
@@ -136,7 +138,8 @@
    "en": "Hey, Geolette!? You can't just go running off on your own...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm416_000a14",
@@ -160,7 +163,8 @@
    "en": "...What's up? Did you find something?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm416_000a7e",
@@ -172,7 +176,8 @@
    "en": "Come on, Geolette!? You mustn't go off by yourself like that...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm416_000a9e",
@@ -196,7 +201,8 @@
    "en": "...What's wrong? Was there something here?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm416_000b04",
@@ -233,7 +239,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17680
+   "voice": 17680,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm416_000b94",
@@ -246,7 +253,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17162
+   "voice": 17162,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm416_000bbc",
@@ -416,7 +424,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19546
+   "voice": 19546,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm416_000e76",
@@ -429,7 +438,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19943
+   "voice": 19943,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm416_000eb0",
@@ -514,7 +524,8 @@
    "en": "(So that's the secret behind Geolette's superpower, huh...?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm416_00102c",
@@ -538,7 +549,8 @@
    "en": "(So that's the secret of how Geolette got so strong...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm416_001088",
@@ -611,7 +623,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16688
+   "voice": 16688,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm416_00119a",
@@ -636,7 +649,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17043
+   "voice": 17043,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm416_0011ec",
@@ -672,7 +686,8 @@
    "en": "Well, you had your reasons. I'll let you off the hook this time.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm416_001258",
@@ -696,7 +711,8 @@
    "en": "But next time, no running off all of a sudden, got it?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm416_0012ac",
@@ -720,7 +736,8 @@
    "en": "Well, with a reason like that, I'll forgive you just this once.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm416_0012f2",
@@ -744,7 +761,8 @@
    "en": "But you mustn't go dashing off out of nowhere again, okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm416_001346",
@@ -804,7 +822,8 @@
    "en": "...Right, let's hurry on back! ♪",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm416_00142a",
@@ -816,7 +835,8 @@
    "en": "...Okay, time to hurry back! ♪",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm416_001450",

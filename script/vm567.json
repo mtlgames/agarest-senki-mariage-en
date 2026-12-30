@@ -92,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19551
+   "voice": 19551,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_001266",
@@ -105,7 +106,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19946
+   "voice": 19946,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_00129e",
@@ -165,7 +167,8 @@
    "en": "Oh, then she'd be up toward the mountains. All right... Guess I'll go see.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_001360",
@@ -189,7 +192,8 @@
    "en": "Up toward the mountains, then! Okaaay, I'm gonna go take a peek! ♪",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_00139e",
@@ -261,7 +265,8 @@
    "en": "(Is that one of 'em? I mean... Isn't it cold? Doesn't it hurt?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_0014c0",
@@ -285,7 +290,8 @@
    "en": "(Is that one of them? It looks so cold, and like it really, really hurts...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_00152c",
@@ -321,7 +327,8 @@
    "en": "(So that's all part of the training, huh?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_0015a2",
@@ -334,7 +341,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19552
+   "voice": 19552,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_0015b8",
@@ -346,7 +354,8 @@
    "en": "(Maybe that's all part of the training, too.)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_0015ea",
@@ -359,7 +368,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19947
+   "voice": 19947,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_001604",
@@ -384,7 +394,8 @@
    "en": "Whoa!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_001628",
@@ -396,7 +407,8 @@
    "en": "Eeeek!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_001638",
@@ -409,7 +421,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 19554
+   "voice": 19554,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_00165a",
@@ -421,7 +434,8 @@
    "en": "Oh, it is only you, Ciela.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_00167c",
@@ -433,7 +447,8 @@
    "en": "I-I sure wasn't expecting to get slashed at outta nowhere...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_0016aa",
@@ -457,7 +472,8 @@
    "en": "I-I didn't expect you to come slashing at me out of the bluuue...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_0016f8",
@@ -577,7 +593,8 @@
    "en": "...!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_001882",
@@ -590,7 +607,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 19555
+   "voice": 19555,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_00189e",
@@ -602,7 +620,8 @@
    "en": "No, I mean... Uhhh...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_0018ca",
@@ -615,7 +634,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 19556
+   "voice": 19556,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_0018ea",
@@ -627,7 +647,8 @@
    "en": "Y-Your clothes went see-through... I can see... all sorts of... stuff...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_001916",
@@ -652,7 +673,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 19557
+   "voice": 19557,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_00195a",
@@ -665,7 +687,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19949
+   "voice": 19949,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_00198e",
@@ -690,7 +713,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 19950
+   "voice": 19950,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_0019d4",
@@ -715,7 +739,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19951
+   "voice": 19951,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_001a1a",
@@ -727,7 +752,8 @@
    "en": "This is a fine chance. Why not try the waterfall? No... in fact, you must!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_001a4c",
@@ -752,7 +778,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19953
+   "voice": 19953,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_001aa0",
@@ -777,7 +804,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 19558
+   "voice": 19558,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_001af8",
@@ -789,7 +817,8 @@
    "en": "I'll cut you dowwwn!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_001b18",
@@ -801,7 +830,8 @@
    "en": "Wh-What happened to training your mind!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm567_001b46",
@@ -813,7 +843,8 @@
    "en": "It's f-f-freezing! So cooold! It huuurts! Waaaah, I can't take any mooore!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_001b84",
@@ -838,7 +869,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 19954
+   "voice": 19954,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm567_001bee",
@@ -863,7 +895,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19955
+   "voice": 19955,
+   "branch": "lead シエラ"
   }
  ]
 }

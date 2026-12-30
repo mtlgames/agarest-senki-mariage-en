@@ -14,7 +14,8 @@
    "en": "(Was that... Dad and Mom's memory?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm394_000946",
@@ -38,7 +39,8 @@
    "en": "(Just now... was that a memory of Papa and Mama?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm394_000990",
@@ -74,7 +76,8 @@
    "en": "(They're coming through... The Heroes' Souls, and Dad and Mom's feelings...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm394_000a04",
@@ -98,7 +101,8 @@
    "en": "(They're melting into me... turning into strength!)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm394_000a80",
@@ -110,7 +114,8 @@
    "en": "(It's reaching me... The Heroes' Souls, and Papa and Mama's powerful feelings...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm394_000aba",
@@ -134,7 +139,8 @@
    "en": "(It's all melting inside me... and becoming my strength!)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm394_000b34",
@@ -159,7 +165,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 16871
+   "voice": 16871,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm394_000b86",
@@ -172,7 +179,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 17126
+   "voice": 17126,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm394_000bc4",
@@ -185,7 +193,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16872
+   "voice": 16872,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm394_000be6",
@@ -198,7 +207,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16873
+   "voice": 16873,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm394_000c12",
@@ -223,7 +233,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16874
+   "voice": 16874,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm394_000c6c",
@@ -236,7 +247,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17127
+   "voice": 17127,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm394_000c8e",
@@ -249,7 +261,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17128
+   "voice": 17128,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm394_000cba",
@@ -274,7 +287,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17131
+   "voice": 17131,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm394_000d1a",
@@ -350,7 +364,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16878
+   "voice": 16878,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm394_000e1e",
@@ -375,7 +390,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17132
+   "voice": 17132,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm394_000e80",
@@ -436,7 +452,8 @@
    "en": "(Dad, Mom... I promise you...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm394_000f14",
@@ -460,7 +477,8 @@
    "en": "(Papa, Mama... I'm going to do my best...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm394_000f5c",

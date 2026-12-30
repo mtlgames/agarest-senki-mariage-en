@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16853
+   "voice": 16853,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_003562",
@@ -40,7 +41,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17147
+   "voice": 17147,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0035b0",
@@ -296,7 +298,8 @@
    "en": "Still, they sure got the place booming again in no time, huh?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_00395c",
@@ -320,7 +323,8 @@
    "en": "But wow, they made it this lively again in such a short time!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0039a6",
@@ -491,7 +495,8 @@
    "en": "Yeah, you might be right.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_003be2",
@@ -503,7 +508,8 @@
    "en": "Yeah, maybe that's it!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_003bfc",
@@ -709,7 +715,8 @@
    "en": "Is that all right with you, Larc-chan?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_003ec4",
@@ -721,7 +728,8 @@
    "en": "Is that all right with you, Ciela-chan?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_003eec",
@@ -734,7 +742,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20678
+   "voice": 20678,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_003f12",
@@ -747,7 +756,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17572
+   "voice": 17572,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_003f32",
@@ -796,7 +806,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17217
+   "voice": 17217,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_003fe0",
@@ -809,7 +820,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17148
+   "voice": 17148,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_004000",
@@ -821,7 +833,8 @@
    "en": "Pardon the intrusion, Larc-chan, dear.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_00402e",
@@ -833,7 +846,8 @@
    "en": "Pardon the intrusion, Ciela-chan, dear.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_00405c",
@@ -845,7 +859,8 @@
    "en": "Cupra? And Doze, too... What's up, you two coming here together?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_00408e",
@@ -869,7 +884,8 @@
    "en": "Don't tell me... I'm in for a lecture!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_0040e8",
@@ -881,7 +897,8 @@
    "en": "Cupra? And Doze, too... What brings you both here together?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_00411a",
@@ -905,7 +922,8 @@
    "en": "Don't tell me... I'm in for a lecture!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_004168",
@@ -1002,7 +1020,8 @@
    "en": "Yeah, that's what I heard.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_004284",
@@ -1014,7 +1033,8 @@
    "en": "Uh-huh, that's what she told us.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0042a4",
@@ -1026,7 +1046,8 @@
    "en": "Kunka-san, one of the last Maidens, was from \"Yiris Island\" too, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not 薫華; lead ラルク"
   },
   {
    "id": "vm408_0042d8",
@@ -1050,7 +1071,8 @@
    "en": "And wasn't Kunka-san, one of the last Maidens, from \"Yiris Island\" too?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not 薫華; lead シエラ"
   },
   {
    "id": "vm408_004340",
@@ -1074,7 +1096,8 @@
    "en": "She trained in the same sword school as my mom, yeah? She said so herself...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm408_0043ac",
@@ -1098,7 +1121,8 @@
    "en": "She learned the sword at the same school as Mama, right? She told us so...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm408_004406",
@@ -1183,7 +1207,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ドーズ",
-   "voice": 17239
+   "voice": 17239,
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm408_00450a",
@@ -1207,7 +1232,8 @@
    "en": "They learned the sword under the same human master.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm408_004566",
@@ -1219,7 +1245,8 @@
    "en": "Indeed, there was no tie of blood, but it seems Kunka took a liking to her.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "wife 薫華"
   },
   {
    "id": "vm408_004592",
@@ -1243,7 +1270,8 @@
    "en": "I have been told that Kunka thought of Saika as a little sister.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ドーズ"
+   "speaker": "ドーズ",
+   "branch": "wife 薫華"
   },
   {
    "id": "vm408_0045ee",
@@ -1267,7 +1295,8 @@
    "en": "Saika-chan is that master's adopted daughter. Kunka-chan was older, so she...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "wife not 薫華"
   },
   {
    "id": "vm408_00463e",
@@ -1291,7 +1320,8 @@
    "en": "Saika-chan was adopted by the dojo's master. Kunka-chan was older, so she...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "wife 薫華"
   },
   {
    "id": "vm408_00469e",
@@ -1340,7 +1370,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15409
+   "voice": 15409,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_00473c",
@@ -1352,7 +1383,8 @@
    "en": "Man, she never wants to say a word about herself.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_004762",
@@ -1377,7 +1409,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17360
+   "voice": 17360,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0047ae",
@@ -1389,7 +1422,8 @@
    "en": "Geez, Saika never, ever wants to talk about herself.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0047d0",
@@ -1618,7 +1652,8 @@
    "en": "Hold on!? Why would something like that...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_004ae6",
@@ -1642,7 +1677,8 @@
    "en": "Wait a second!? How could that happen...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_004b22",
@@ -1729,7 +1765,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 15877
+   "voice": 15877,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_004c48",
@@ -1742,7 +1779,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17585
+   "voice": 17585,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_004c68",
@@ -1755,7 +1793,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17264
+   "voice": 17264,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_004c8a",
@@ -1779,7 +1818,8 @@
    "en": "Hero-chan... please! Stop Geo-tan and Sai-nyan!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_004ce2",
@@ -1938,7 +1978,8 @@
    "en": "Knock it off, Geolette!? You can't hit her for real!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_004ef2",
@@ -1962,7 +2003,8 @@
    "en": "No, Geolette!? You mustn't hit her with all your strength!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_004f40",
@@ -2012,7 +2054,8 @@
    "en": "You okay, Saika? You're not hurt or...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_004fc2",
@@ -2037,7 +2080,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20850
+   "voice": 20850,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_004ffc",
@@ -2136,7 +2180,8 @@
    "en": "Saika... what in the world are you...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_005118",
@@ -2148,7 +2193,8 @@
    "en": "Saika... just what are you...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_005146",
@@ -2174,7 +2220,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "キュプラ",
-   "voice": 17330
+   "voice": 17330,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_005180",
@@ -2198,7 +2245,8 @@
    "en": "Go after her, Ciela! She mustn't be left alone right now!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0051de",
@@ -2270,7 +2318,8 @@
    "en": "C'mon, let's go back, Saika. Everybody's worried...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_00528a",
@@ -2294,7 +2343,8 @@
    "en": "Let's go back, okay, Saika? Everyone's worried about you...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0052c6",
@@ -2879,7 +2929,8 @@
    "en": "But that's all in the past, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_005afa",
@@ -2891,7 +2942,8 @@
    "en": "But that was all a long time ago, wasn't it?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_005b2e",
@@ -2903,7 +2955,8 @@
    "en": "Once you came to the island, you had your master, and Kunka-san...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not 薫華; lead ラルク"
   },
   {
    "id": "vm408_005b5c",
@@ -2927,7 +2980,8 @@
    "en": "Once you came to the island, you had your master, and Kunka-san...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not 薫華; lead シエラ"
   },
   {
    "id": "vm408_005baa",
@@ -2951,7 +3005,8 @@
    "en": "Once you came to the island, you had your master, and my mom...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife 薫華; lead ラルク"
   },
   {
    "id": "vm408_005bf8",
@@ -2975,7 +3030,8 @@
    "en": "After you came to the island, there was your master, and my mama...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife 薫華; lead シエラ"
   },
   {
    "id": "vm408_005c48",
@@ -2999,7 +3055,8 @@
    "en": "And they were good to you, weren't they?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_005c8e",
@@ -3023,7 +3080,8 @@
    "en": "And they were really kind to you, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_005cca",
@@ -3277,7 +3335,8 @@
    "en": "You're nothing like me!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "wife 薫華"
   },
   {
    "id": "vm408_00607a",
@@ -3290,7 +3349,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20354
+   "voice": 20354,
+   "branch": "wife 薫華"
   },
   {
    "id": "vm408_006082",
@@ -3302,7 +3362,8 @@
    "en": "It must be... that Hero blood of yours.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "wife 薫華"
   },
   {
    "id": "vm408_0060bc",
@@ -3314,7 +3375,8 @@
    "en": "You look just like any other human... You're not stuck in between like me...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "wife 薫華"
   },
   {
    "id": "vm408_0060e2",
@@ -3338,7 +3400,8 @@
    "en": "You're so blessed... You could never know how it feels to be born wrong!!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "wife 薫華"
   },
   {
    "id": "vm408_00613e",
@@ -3362,7 +3425,8 @@
    "en": "...!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife 薫華"
   },
   {
    "id": "vm408_006180",
@@ -3460,7 +3524,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17445
+   "voice": 17445,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_0062a4",
@@ -3473,7 +3538,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17156
+   "voice": 17156,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0062c4",
@@ -3497,7 +3563,8 @@
    "en": "That's the one thing you can't say... I'm begging you...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_006300",
@@ -3521,7 +3588,8 @@
    "en": "You know that much yourself, don't you?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_006344",
@@ -3545,7 +3613,8 @@
    "en": "You mustn't ever say that, not that... Please...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0063a0",
@@ -3569,7 +3638,8 @@
    "en": "You know that deep down, don't you, Saika?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0063ea",
@@ -3605,7 +3675,8 @@
    "en": "I'm sorry I acted all shocked and hurt you. That was wrong... Sorry.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_00645e",
@@ -3629,7 +3700,8 @@
    "en": "I'm not saying what you went through back then doesn't still hurt.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_0064b6",
@@ -3653,7 +3725,8 @@
    "en": "But listen, Saika... From right here, everything from now on...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_0064fe",
@@ -3677,7 +3750,8 @@
    "en": "That's all up to you, y'know?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_006552",
@@ -3689,7 +3763,8 @@
    "en": "I'm sorry I got so surprised and hurt you. I really, truly am...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_006586",
@@ -3713,7 +3788,8 @@
    "en": "And I'd never say that what happened back then doesn't still hurt.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0065e6",
@@ -3737,7 +3813,8 @@
    "en": "But you know, Saika... Starting here and now, whatever comes next...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_006630",
@@ -3761,7 +3838,8 @@
    "en": "It all depends on you, okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_006684",
@@ -3786,7 +3864,8 @@
    "en": "If it's stuff to scream about, I've got every bit as much as you do.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_0066c0",
@@ -3810,7 +3889,8 @@
    "en": "Just 'cause I was born into the Hero's line, my dad and mom got killed.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_006720",
@@ -3834,7 +3914,8 @@
    "en": "If you want things to scream about, I've got tons and tons of them, too.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_006784",
@@ -3858,7 +3939,8 @@
    "en": "Papa and Mama got killed, all because I was born into the Hero's bloodline.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_0067e4",
@@ -3906,7 +3988,8 @@
    "en": "I'm telling you straight, I don't remember getting one damn thing out of it.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_0068b2",
@@ -3930,7 +4013,8 @@
    "en": "And honestly, I can't remember it doing me the teeniest bit of good!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_00690c",
@@ -3967,7 +4051,8 @@
    "en": "But I had... Doze and Cupra there for me.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_00695c",
@@ -3991,7 +4076,8 @@
    "en": "They're not the same as Dad and Mom. They both knew that full well, and still...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_0069bc",
@@ -4015,7 +4101,8 @@
    "en": "But, you know, I had... Doze and Cupra with me.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_006a0c",
@@ -4039,7 +4126,8 @@
    "en": "They're not the same as Papa and Mama. They both understood that, and even so...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_006a66",
@@ -4087,7 +4175,8 @@
    "en": "But don't go wishing you were me, okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_006b10",
@@ -4099,7 +4188,8 @@
    "en": "You had somebody too, Saika. You must've. Just think back real hard.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_006b42",
@@ -4123,7 +4213,8 @@
    "en": "But don't be jealous of me, all right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_006b9e",
@@ -4135,7 +4226,8 @@
    "en": "You had someone like that too, Saika. If you think back carefully, you'll see.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_006bd2",
@@ -4221,7 +4313,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18058
+   "voice": 18058,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_006d0c",
@@ -4246,7 +4339,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17139
+   "voice": 17139,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_006d66",
@@ -4295,7 +4389,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 17490
+   "voice": 17490,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_006e34",
@@ -4319,7 +4414,8 @@
    "en": "I'm... sor... ry, Ciela... Ciela, I'm so... sorry...!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_006e96",
@@ -4367,7 +4463,8 @@
    "en": "I'm fine, don't sweat it... But you gotta apologize to everyone, yeah?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_006f44",
@@ -4391,7 +4488,8 @@
    "en": "It's okay, I don't mind... But you need to tell everyone you're sorry, okay?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_006f94",
@@ -4746,7 +4844,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17569
+   "voice": 17569,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm408_00745e",
@@ -4759,7 +4858,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17157
+   "voice": 17157,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm408_007484",

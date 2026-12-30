@@ -172,7 +172,8 @@
    "en": "Maybe better be on guard... Right, Hero-kun?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm449_0007d2",
@@ -196,7 +197,8 @@
    "en": "Maybe better be on guard... Right, Hero-chan?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm449_000818",
@@ -233,7 +235,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17968
+   "voice": 17968,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm449_000858",
@@ -246,7 +249,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17173
+   "voice": 17173,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm449_00086c",
@@ -258,7 +262,8 @@
    "en": "What are you spacing out for, Larc!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm449_0008aa",
@@ -270,7 +275,8 @@
    "en": "What are you spacing out for, Ciela!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm449_0008e8",
@@ -307,7 +313,8 @@
    "en": "Nah, it's nothing. Guess I just zoned out for a sec.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm449_000968",
@@ -331,7 +338,8 @@
    "en": "No, no, it's nothing. My head was just in the clouds for a bit.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm449_0009b6",

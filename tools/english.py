@@ -22,9 +22,9 @@ PAIRS = 330  # letter pairs offered to dialogue: every symbol glyph not in cells
 WIDTHS = {line.split("\t")[0]: int(line.split("\t")[2])
           for line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf8").splitlines()
           if line and not line.startswith("#")}
-ENGLISH = {"tag": 13}  # columns on the English build, where they differ from the marker measurements
 # Never squeezed: together these texts would take three times the glyphs the font can spare.
-PLAIN = {"bestiary_description", "detail", "quests_description", "tutorial_page"}
+# The PSP's own save screen draws "firmware" texts with its own font.
+PLAIN = {"bestiary_description", "detail", "quests_description", "tutorial_page", "firmware", "firmware_title"}
 
 
 def load():
@@ -34,7 +34,7 @@ def load():
 def limits(row):
     """Columns of 8 px for each stored line of a row that isn't VM dialogue."""
     key = markers.group(row)
-    width = ENGLISH.get(key, WIDTHS[key])
+    width = WIDTHS[key]
     out = []
     for i, line in enumerate(re.split(r"\[n\]|\[lf\]", row["jp"])):
         limit = width
@@ -60,9 +60,9 @@ def fit(font, line, limit, name, key):
         return line
     odd = [c for c in line if c not in font.ink]
     plain = key in PLAIN
-    if plain or odd or font.width(line) > 8 * limit:
+    if plain or odd or cells.squeezed(font.ink, line, cells.SHARES[-1]) > 8 * limit:
         raise ValueError(f"{name}: {line!r} is over {limit} columns{'' if plain else ', squeezed too'}")
-    return font.squeeze(line)
+    return font.squeeze(line, 8 * limit)
 
 
 def finish(docs, font):
@@ -118,7 +118,7 @@ def build(out, docs=None):
     font = make_font(docs, *insert.fonts(insert.extract.read_disc()))
     texts = finish(docs, font)
     print(f"{len(font.pairs)} letter pairs, {len(font.cells)} squeezed cells of {len(font.kanji)}")
-    insert.build(out, docs, texts, font.full)
+    insert.build(out, docs, texts, font.full, art=True)
     insert.verify(out, docs, texts)
 
 

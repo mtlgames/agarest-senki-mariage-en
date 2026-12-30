@@ -92,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16788
+   "voice": 16788,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_000f52",
@@ -117,7 +118,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17090
+   "voice": 17090,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_000f94",
@@ -155,7 +157,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16790
+   "voice": 16790,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_00100a",
@@ -180,7 +183,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17091
+   "voice": 17091,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_001046",
@@ -218,7 +222,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16792
+   "voice": 16792,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_0010b4",
@@ -243,7 +248,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16793
+   "voice": 16793,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_001112",
@@ -256,7 +262,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17092
+   "voice": 17092,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_001144",
@@ -281,7 +288,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17093
+   "voice": 17093,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_0011a2",
@@ -307,7 +315,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16795
+   "voice": 16795,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_0011f6",
@@ -332,7 +341,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17095
+   "voice": 17095,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_00124e",
@@ -370,7 +380,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16797
+   "voice": 16797,
+   "branch": "wife not パニーニャ"
   },
   {
    "id": "vm557_0012e0",
@@ -394,7 +405,8 @@
    "en": "(One of the previous generation's Maidens who fought alongside Dad...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not パニーニャ; lead ラルク"
   },
   {
    "id": "vm557_001344",
@@ -419,7 +431,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16798
+   "voice": 16798,
+   "branch": "wife not パニーニャ; lead ラルク"
   },
   {
    "id": "vm557_0013aa",
@@ -444,7 +457,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16799
+   "voice": 16799,
+   "branch": "wife not パニーニャ; lead ラルク"
   },
   {
    "id": "vm557_00140a",
@@ -468,7 +482,8 @@
    "en": "(One of the previous generation's Maidens who fought alongside Papa...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not パニーニャ; lead シエラ"
   },
   {
    "id": "vm557_001458",
@@ -493,7 +508,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17096
+   "voice": 17096,
+   "branch": "wife not パニーニャ; lead シエラ"
   },
   {
    "id": "vm557_0014be",
@@ -518,7 +534,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17097
+   "voice": 17097,
+   "branch": "wife not パニーニャ; lead シエラ"
   },
   {
    "id": "vm557_00151e",
@@ -543,7 +560,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16800
+   "voice": 16800,
+   "branch": "wife not パニーニャ"
   },
   {
    "id": "vm557_001566",
@@ -556,7 +574,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16803
+   "voice": 16803,
+   "branch": "wife not パニーニャ; lead ラルク"
   },
   {
    "id": "vm557_00157a",
@@ -581,7 +600,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17098
+   "voice": 17098,
+   "branch": "wife not パニーニャ; lead シエラ"
   },
   {
    "id": "vm557_0015b6",
@@ -605,7 +625,8 @@
    "en": "(Huh? Wait a sec...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not パニーニャ; lead ラルク"
   },
   {
    "id": "vm557_00160c",
@@ -617,7 +638,8 @@
    "en": "(Hm? Hold on a minute...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not パニーニャ; lead シエラ"
   },
   {
    "id": "vm557_00163a",
@@ -629,7 +651,8 @@
    "en": "(If she's known a Maiden from the previous generation since childhood...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife not パニーニャ"
   },
   {
    "id": "vm557_001674",
@@ -654,7 +677,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16805
+   "voice": 16805,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm557_0016d2",
@@ -679,7 +703,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17099
+   "voice": 17099,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm557_001714",
@@ -692,7 +717,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16807
+   "voice": 16807,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm557_001748",
@@ -717,7 +743,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16808
+   "voice": 16808,
+   "branch": "wife パニーニャ; lead ラルク"
   },
   {
    "id": "vm557_001790",
@@ -742,7 +769,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17100
+   "voice": 17100,
+   "branch": "wife パニーニャ; lead シエラ"
   },
   {
    "id": "vm557_0017cc",
@@ -767,7 +795,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17101
+   "voice": 17101,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm557_001826",
@@ -779,7 +808,8 @@
    "en": "(Huh? Wait a sec...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife パニーニャ; lead ラルク"
   },
   {
    "id": "vm557_001854",
@@ -791,7 +821,8 @@
    "en": "(If she's been around since way back, like a little sister to Mom, then...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife パニーニャ; lead ラルク"
   },
   {
    "id": "vm557_00188e",
@@ -815,7 +846,8 @@
    "en": "(Hm? Hold on a minute...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife パニーニャ; lead シエラ"
   },
   {
    "id": "vm557_0018e8",
@@ -827,7 +859,8 @@
    "en": "(If she's known Mama for ages, like a little sister to her, that means...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "wife パニーニャ; lead シエラ"
   },
   {
    "id": "vm557_001920",
@@ -852,7 +885,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16810
+   "voice": 16810,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_001972",
@@ -877,7 +911,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17102
+   "voice": 17102,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_0019c4",
@@ -902,7 +937,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16811
+   "voice": 16811,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_001a24",
@@ -927,7 +963,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17103
+   "voice": 17103,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_001a84",
@@ -952,7 +989,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16812
+   "voice": 16812,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_001acc",
@@ -965,7 +1003,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16813
+   "voice": 16813,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_001b00",
@@ -990,7 +1029,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17104
+   "voice": 17104,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_001b4e",
@@ -1003,7 +1043,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17106
+   "voice": 17106,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_001b82",
@@ -1191,7 +1232,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16821
+   "voice": 16821,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_001e28",
@@ -1216,7 +1258,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17109
+   "voice": 17109,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_001e8e",
@@ -1291,7 +1334,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16824
+   "voice": 16824,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_001f86",
@@ -1304,7 +1348,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16825
+   "voice": 16825,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_001fac",
@@ -1329,7 +1374,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17110
+   "voice": 17110,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_001ff2",
@@ -1342,7 +1388,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17111
+   "voice": 17111,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_002018",
@@ -1417,7 +1464,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16828
+   "voice": 16828,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_002140",
@@ -1430,7 +1478,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17112
+   "voice": 17112,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_002174",
@@ -1456,7 +1505,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16830
+   "voice": 16830,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_0021da",
@@ -1481,7 +1531,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17113
+   "voice": 17113,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_002238",
@@ -1531,7 +1582,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16832
+   "voice": 16832,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_0022ec",
@@ -1544,7 +1596,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17114
+   "voice": 17114,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_00231e",
@@ -1570,7 +1623,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16834
+   "voice": 16834,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_002366",
@@ -1595,7 +1649,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17115
+   "voice": 17115,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_0023b2",
@@ -1620,7 +1675,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16835
+   "voice": 16835,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm557_0023f2",
@@ -1645,7 +1701,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 17119
+   "voice": 17119,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm557_00243e",
@@ -1670,7 +1727,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16836
+   "voice": 16836,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm557_00249e",
@@ -1695,7 +1753,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 16837
+   "voice": 16837,
+   "branch": "wife パニーニャ"
   },
   {
    "id": "vm557_0024e6",

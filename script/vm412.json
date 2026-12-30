@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17636
+   "voice": 17636,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm412_000386",
@@ -40,7 +41,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17160
+   "voice": 17160,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm412_0003ee",
@@ -228,7 +230,8 @@
    "en": "...No choice, then. Let's go back.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm412_000640",
@@ -240,7 +243,8 @@
    "en": "Well, there's nothing we can do, then. Let's go back for now...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm412_000662",

@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "隊長・パストラム",
-   "voice": 16896
+   "voice": 16896,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_001298",
@@ -39,7 +40,8 @@
    "en": "Snrrrrgh...! You little lasses, every bit as infuriating as the last lot!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "隊長・パストラム"
+   "speaker": "隊長・パストラム",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_0012fe",
@@ -115,7 +117,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16900
+   "voice": 16900,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_0013e4",
@@ -127,7 +130,8 @@
    "en": "(It's... a girl...?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_00140c",
@@ -316,7 +320,8 @@
    "en": "(Titania... The daughter... of the evil Boss... Dad beat...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_00169e",
@@ -340,7 +345,8 @@
    "en": "(Titania... So she's the daughter... of that evil Boss Papa's party beat...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_001704",
@@ -378,7 +384,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16911
+   "voice": 16911,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_001780",
@@ -391,7 +398,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17136
+   "voice": 17136,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_0017a2",
@@ -429,7 +437,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 16913
+   "voice": 16913,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_0017fa",
@@ -454,7 +463,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ティタニア",
-   "voice": 17137
+   "voice": 17137,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_001848",
@@ -479,7 +489,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16914
+   "voice": 16914,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_001884",
@@ -492,7 +503,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17138
+   "voice": 17138,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_001892",
@@ -895,7 +907,8 @@
    "en": "Larc, Hero of this age! Next time, I'll finish you off myself!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "隊長・パストラム"
+   "speaker": "隊長・パストラム",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_001de8",
@@ -919,7 +932,8 @@
    "en": "Ciela, Hero of this age! Next time, I'll finish you off myself!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "隊長・パストラム"
+   "speaker": "隊長・パストラム",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_001e46",
@@ -1064,7 +1078,8 @@
    "en": "That Titania girl's the same as me, y'know?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_00204c",
@@ -1076,7 +1091,8 @@
    "en": "She's trying like mad to carry on her dad's dream...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_00207a",
@@ -1100,7 +1116,8 @@
    "en": "That Titania girl, she's just like me.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_0020d6",
@@ -1112,7 +1129,8 @@
    "en": "She's trying so hard to carry on her father's dream, isn't she...?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_002104",
@@ -1149,7 +1167,8 @@
    "en": "(And the one who made it come to that... was my dad...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_002168",
@@ -1173,7 +1192,8 @@
    "en": "(And the ones who made it come to that... were Papa and the others...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_0021ce",
@@ -1198,7 +1218,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 15364
+   "voice": 15364,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_002210",
@@ -1211,7 +1232,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "彩華",
-   "voice": 17561
+   "voice": 17561,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_002224",
@@ -1223,7 +1245,8 @@
    "en": "You'd better not brood over it too much, Larc-chan, dear.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_002252",
@@ -1247,7 +1270,8 @@
    "en": "You'd better not brood over it too much, Ciela-chan, dear.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_002294",
@@ -1320,7 +1344,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16994
+   "voice": 16994,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm398_002382",
@@ -1345,7 +1370,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17139
+   "voice": 17139,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm398_0023d6",

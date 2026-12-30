@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19491
+   "voice": 19491,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm435_00053c",
@@ -28,7 +29,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20023
+   "voice": 20023,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm435_00057a",
@@ -41,7 +43,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ピアディナ",
-   "voice": 15344
+   "voice": 15344,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm435_0005b4",
@@ -53,7 +56,8 @@
    "en": "Hero-chan... seriously sharp eyes... Color me impressed?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm435_0005f2",
@@ -186,7 +190,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19122
+   "voice": 19122,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm435_00084c",
@@ -211,7 +216,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19899
+   "voice": 19899,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm435_000894",

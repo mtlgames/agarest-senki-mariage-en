@@ -91,7 +91,8 @@
    "en": "The potpourri's done? For real?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm583_000988",
@@ -103,7 +104,8 @@
    "en": "Is the potpourri really ready?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm583_0009b4",
@@ -140,7 +142,8 @@
    "en": "Whoa... You made this little bag too, Geolette?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm583_000a24",
@@ -153,7 +156,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19895
+   "voice": 19895,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm583_000a62",
@@ -201,7 +205,8 @@
    "en": "Yours is honey-colored, huh... Yeah, we match.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm583_000b1e",
@@ -213,7 +218,8 @@
    "en": "Yours is the color of honey... Yep, we're matching!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm583_000b56",
@@ -322,7 +328,8 @@
    "en": "Yeah, I'd love to!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm583_000cb4",
@@ -335,7 +342,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19898
+   "voice": 19898,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm583_000cce",
@@ -348,7 +356,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19491
+   "voice": 19491,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm583_000cfc",
@@ -360,7 +369,8 @@
    "en": "Wooow, this looks so fancy...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm583_000d2e",
@@ -447,7 +457,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20604
+   "voice": 20604,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm583_000e3c",
@@ -471,7 +482,8 @@
    "en": "Hey, the cookies on this plate... You didn't...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm583_000e8e",
@@ -567,7 +579,8 @@
    "en": "Huh, I get it...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm583_000fe0",
@@ -580,7 +593,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19900
+   "voice": 19900,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm583_000ffa",
@@ -592,7 +606,8 @@
    "en": "(Geolette's always worrying that she's not girly enough, but y'know...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm583_00102c",
@@ -616,7 +631,8 @@
    "en": "(Geolette always worries that she isn't very girlish, but...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm583_001092",
@@ -714,7 +730,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 16600
+   "voice": 16600,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm583_001200",
@@ -738,7 +755,8 @@
    "en": "Thanks, Geolette.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm583_001250",
@@ -751,7 +769,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19901
+   "voice": 19901,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm583_001276",
@@ -775,7 +794,8 @@
    "en": "Thank you, Geolette.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm583_0012d0",

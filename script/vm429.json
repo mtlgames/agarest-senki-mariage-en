@@ -15,7 +15,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18037
+   "voice": 18037,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm429_000706",
@@ -28,7 +29,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17191
+   "voice": 17191,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm429_000734",
@@ -343,7 +345,8 @@
    "en": "I bet they were the real Heroes... those people.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm429_000bfa",
@@ -367,7 +370,8 @@
    "en": "Those people... They really were true Heroes, weren't they?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm429_000c50",
@@ -440,7 +444,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18038
+   "voice": 18038,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm429_000d70",
@@ -453,7 +458,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17192
+   "voice": 17192,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm429_000d9c",

@@ -112,7 +112,8 @@
    "en": "(No way... Did he pick this fight ready to be cut down by me from the start!?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_000eaa",
@@ -136,7 +137,8 @@
    "en": "(He couldn't have... He started this fight meaning to be struck down all along!?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_000f1e",
@@ -406,7 +408,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 18021
+   "voice": 18021,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_001358",
@@ -431,7 +434,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17187
+   "voice": 17187,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_0013ca",
@@ -504,7 +508,8 @@
    "en": "It's already settled, isn't it? If it was in the heat of battle, that's one thing...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_0014e6",
@@ -528,7 +533,8 @@
    "en": "But just killing someone who can't fight back? I can't do that, and I don't wanna!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_00154c",
@@ -552,7 +558,8 @@
    "en": "The fight's over, isn't it? Sometimes people die in battle, but...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_0015ac",
@@ -576,7 +583,8 @@
    "en": "Killing someone who can't fight back? I can't do it, and I don't want to!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_001612",
@@ -600,7 +608,8 @@
    "en": "Larc-chan...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_001666",
@@ -612,7 +621,8 @@
    "en": "Ciela-chan...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_001682",
@@ -624,7 +634,8 @@
    "en": "I'm not trying to say the battles Dad and Mom and the others fought were wrong...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_0016b6",
@@ -648,7 +659,8 @@
    "en": "But if words can get through to someone, I'd rather we didn't kill each other.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_00171e",
@@ -672,7 +684,8 @@
    "en": "Otherwise, we're doing the exact same thing as the Archdemon, aren't we?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_00177e",
@@ -696,7 +709,8 @@
    "en": "I don't mean the battles Papa and Mama and everyone fought were wrong or anything...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_0017de",
@@ -720,7 +734,8 @@
    "en": "But if someone can understand us with words, it's way better not to kill, right?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_001846",
@@ -744,7 +759,8 @@
    "en": "If we killed them anyway, how would we be any different from the Archdemon!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_0018ac",
@@ -928,7 +944,8 @@
    "en": "Yeah... But letting them go was pretty much just me being selfish.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_001b30",
@@ -952,7 +969,8 @@
    "en": "Uh-huh... But it was selfish of me to let them go without asking you all.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_001b94",
@@ -1025,7 +1043,8 @@
    "en": "Hero-kun's the leader... so, approved?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_001cc8",
@@ -1037,7 +1056,8 @@
    "en": "Hero-chan's the leader... so, approved?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_001d06",
@@ -1158,7 +1178,8 @@
    "en": "I know.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_001e96",
@@ -1170,7 +1191,8 @@
    "en": "I'm not gonna hide behind pretty words. If there's ever no other way left...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm426_001ec4",
@@ -1194,7 +1216,8 @@
    "en": "I know.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_001f10",
@@ -1206,7 +1229,8 @@
    "en": "I won't hide behind nice words, okay? If there's really no other way...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm426_001f42",

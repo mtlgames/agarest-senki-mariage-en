@@ -92,7 +92,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19408
+   "voice": 19408,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_00147e",
@@ -105,7 +106,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19845
+   "voice": 19845,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_0014b2",
@@ -143,7 +145,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 19410
+   "voice": 19410,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_00151e",
@@ -167,7 +170,8 @@
    "en": "I'll be right back!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_00155a",
@@ -179,7 +183,8 @@
    "en": "Oh, they're selling pretty cloth! Is it all right if I buy a little?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ジオレット"
+   "speaker": "ジオレット",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_001580",
@@ -203,7 +208,8 @@
    "en": "Sure, go ahead.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_0015c8",
@@ -215,7 +221,8 @@
    "en": "Okay, go ahead! Wow... They have all kinds of things, don't they?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_0015dc",
@@ -240,7 +247,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ジオレット",
-   "voice": 19411
+   "voice": 19411,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_001620",
@@ -276,7 +284,8 @@
    "en": "You make a whole lot of stuff yourself, huh, Geolette?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_0016b2",
@@ -300,7 +309,8 @@
    "en": "Me, I usually just buy what I need. Making it myself's too much trouble.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_00170a",
@@ -324,7 +334,8 @@
    "en": "You make so many things all by yourself, don't you, Geolette?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_00176a",
@@ -348,7 +359,8 @@
    "en": "I'm no good at sewing, or any of that fiddly, fussy little stuff...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_0017c2",
@@ -384,7 +396,8 @@
    "en": "That's really girly, y'know? It's kinda cute. I think I like that.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_001860",
@@ -408,7 +421,8 @@
    "en": "That's so nice and girly! It's just so cute, I wish I could be like that.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_0018d0",
@@ -446,7 +460,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19413
+   "voice": 19413,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_00194a",
@@ -459,7 +474,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19846
+   "voice": 19846,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_001966",
@@ -495,7 +511,8 @@
    "en": "(Are they taking me off to the other side? Man, what a short life it was...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_001a0a",
@@ -519,7 +536,8 @@
    "en": "(Am I being taken away to the next world? I guess it was a short life...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_001a6c",
@@ -555,7 +573,8 @@
    "en": "(I mean, something soft's going boing, boing against my arm...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_001afa",
@@ -579,7 +598,8 @@
    "en": "(Wh-What's this...!? I-I'm, I'm surging with powerrr!?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_001b46",
@@ -603,7 +623,8 @@
    "en": "(Wait, there's something soft bouncing, boing, boing, against my arm...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_001bac",
@@ -628,7 +649,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19414
+   "voice": 19414,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_001bec",
@@ -641,7 +663,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 19847
+   "voice": 19847,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_001c00",
@@ -678,7 +701,8 @@
    "en": "Geolette... Wait, are you carrying me in your arms!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_001c74",
@@ -702,7 +726,8 @@
    "en": "Geolette... Eeeek! You're carrying me like a princess!?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_001cc6",
@@ -798,7 +823,8 @@
    "en": "No, I mean... This is pretty darn embarrassing...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_001e1c",
@@ -822,7 +848,8 @@
    "en": "No, um... This is awfully embarrassing, you know...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_001e68",
@@ -895,7 +922,8 @@
    "en": "I get that, but... a princess carry, for a guy, is kinda... y'know...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_001f78",
@@ -919,7 +947,8 @@
    "en": "I get that... but stiiill...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_001fcc",
@@ -931,7 +960,8 @@
    "en": "(Geolette's face is so close, her arms are strong, and she's weirdly dashing...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_001ffe",
@@ -955,7 +985,8 @@
    "en": "(If only I couldn't feel her chest...)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_002064",
@@ -967,7 +998,8 @@
    "en": "(Eek, eek, eeek!? My head feels like it's going to boil ooover!?)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_00209c",
@@ -1089,7 +1121,8 @@
    "en": "(Breast... in... peace......)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm572_00226a",
@@ -1101,7 +1134,8 @@
    "en": "(Going... bust......)",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm572_002298",

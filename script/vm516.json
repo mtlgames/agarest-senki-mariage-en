@@ -232,7 +232,8 @@
    "en": "Is something the matter, Larc?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm516_000ace",
@@ -244,7 +245,8 @@
    "en": "Is something the matter, Ciela?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "彩華"
+   "speaker": "彩華",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm516_000af6",
@@ -306,7 +308,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 20524
+   "voice": 20524,
+   "branch": "lead ラルク"
   },
   {
    "id": "vm516_000bcc",
@@ -319,7 +322,8 @@
    "box": "dialogue",
    "status": "done",
    "speaker": "ラルク/シエラ",
-   "voice": 17143
+   "voice": 17143,
+   "branch": "lead シエラ"
   },
   {
    "id": "vm516_000bfe",
@@ -458,7 +462,8 @@
    "en": "Dad...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm516_000dc4",
@@ -470,7 +475,8 @@
    "en": "Papa...",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm516_000dd4",
@@ -482,7 +488,8 @@
    "en": "Can't lose now, can we... Hero-kun?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm516_000e02",
@@ -494,7 +501,8 @@
    "en": "Can't lose now, can we... Hero-chan?",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ピアディナ"
+   "speaker": "ピアディナ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm516_000e34",

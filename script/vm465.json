@@ -335,7 +335,8 @@
    "en": "Larc-san, your parents and their friends saved Phekda time and again.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "若き領主"
+   "speaker": "若き領主",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm465_0011e4",
@@ -370,7 +371,8 @@
    "en": "Ciela-san, your parents and their friends saved Phekda time and again.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "若き領主"
+   "speaker": "若き領主",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm465_00125e",
@@ -536,7 +538,8 @@
    "en": "...and he even came all the way to your parents' wedding, Larc-chan.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm465_0014bc",
@@ -560,7 +563,8 @@
    "en": "...and he even came all the way to your parents' wedding, Ciela-chan.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "キュプラ"
+   "speaker": "キュプラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm465_00151c",
@@ -609,7 +613,8 @@
    "en": "If I get the chance, I gotta go see him and say thanks.",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm465_0015c8",
@@ -633,7 +638,8 @@
    "en": "If I get the chance, I'll have to say hello and thank him!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm465_001610",

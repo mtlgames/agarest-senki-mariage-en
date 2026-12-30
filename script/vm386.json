@@ -195,7 +195,8 @@
    "en": "Then we gotta take it back from the monsters, no matter what!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead ラルク"
   },
   {
    "id": "vm386_00064c",
@@ -219,7 +220,8 @@
    "en": "Well then, we just have to get it back from those monsters, don't we!",
    "box": "dialogue",
    "status": "done",
-   "speaker": "ラルク/シエラ"
+   "speaker": "ラルク/シエラ",
+   "branch": "lead シエラ"
   },
   {
    "id": "vm386_00069c",
