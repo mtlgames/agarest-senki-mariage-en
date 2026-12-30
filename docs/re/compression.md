@@ -55,7 +55,9 @@ out_size = (sz3 << 24) | (sz2 << 16) | (sz1 << 8) | sz0
       ```
     - Copy `length` bytes from `out[out_pos - dist]` one byte at a time (supports overlapping RLE copies).
 
-## Recompression notes (for Phase 3 / Phase 7)
+## Recompression (verified by `tests/test_identity.py`)
 
-- Compression is simple 256-byte-window LZSS (match length 2..17). Greedy longest-match (preferring nearest on ties) with exact XOR scrambling and `b0` seed reproduces valid compressed blocks cleanly; verify byte-exact or decompress-equal roundtrip on all 508 `00.DAT` scripts in Phase 3.
-- Note that `total_size` at `0x08` is padded to 4-byte alignment (with zero bytes) and the checksum at `0x0c` is `sum_u32(out[0x10 : total_size])`.
+- The decoder accepts distances 1–256. The original **encoder searches 1–255**. Including distance 256 changes a match at unpacked offset 6939 in `00.DAT[72]`.
+- Use greedy longest-match (2–17 bytes), prefer nearest on ties and allow overlapping matches. Keep the original `b0` seed per chunk. An unused upper length nibble and unused flag bits are zero before masking.
+- Pad with zeros to a multiple of four, then write `total_size` and the sum of the little-endian words from offset 16 to that end. Sector padding belongs to the parent archive.
+- `tools/mariage_lz.py` regenerated all **776/776** compressed chunks byte for byte. The full rebuild also repacks the nested archives inside the 268 compressed non-script entries before compression.

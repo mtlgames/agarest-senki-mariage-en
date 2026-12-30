@@ -2,6 +2,9 @@
 
 One line each: the skill reference file it belongs in, then the fact.
 
+- `pipeline.md` §Identity: Mariage's LZ decoder accepts a 256-byte distance but its encoder stops at 255. Restricting the search to 255 reproduced all 776 streams.
+- `platform-psp.md`: re-signing an unchanged ELF with pyeboot gave identical decrypted bytes and a different signed EBOOT. Retain the original signed file for identity tests.
+
 - `emulator-qa.md` §PPSSPP: `psp.py` starts its `--timeout` clock before it waits for an emulator slot (`emu.py`'s own path starts it after), so a queued run exits 124 with no shots as soon as it gets the slot. Worked around with `--timeout 3000`; skill not changed.
 - `setup.md`: windowed PPSSPP v2.0.2 started minimized stops at "Failed initializing graphics ... No backbuffers" and writes `FailedGraphicsBackends.txt` (delete it); start it with SW_SHOWNOACTIVATE instead.
 - `setup.md`: commit PPSSPP's `controls.ini`, not `ppsspp.ini`: the latter holds a MAC address and local paths.

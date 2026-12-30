@@ -2,11 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started (2. Debug tool done 2026-12-30). Last build: no edits yet, equals the dump.
+- **Phase:** 4. Extract, not started (3. Identity build passed 2026-12-30). Last build matches the Japanese dump.
 - **Done:**
   - Phase 0: repo wired (hook, guard, doctor gate), build/check/smoke commands, PPSSPP headless selfcheck, boot route to prologue text, owner's rulings in `docs/decisions.md`.
   - Phase 1: full verified RE in `docs/re/` (`disc-and-archives.md`, `compression.md`, `text.md`, `font.md`, `graphics.md`) and initial official English spellings in `glossary.md`:
-    - `EBOOT.BIN`: `~PSP` PRX ELF (`pyeboot.decrypt` / `sign` byte-exact roundtrip); 383 UTF-8 JP strings in `.rodata` (`0x17d7d0..0x185dc8`); `BOOT.BIN` all zeros.
+    - `EBOOT.BIN`: `~PSP` PRX ELF (only the decrypted ELF roundtrips exactly through signing). 383 UTF-8 JP strings in `.rodata` (`0x17d7d0..0x185dc8`). `BOOT.BIN` all zeros.
     - `INSDIR/GAME.DAT`: PGD (drm_type=1, key_index=1, `mac80=True`) = exact concatenation `00.DAT || 01.DAT || 02.DAT || 03.DAT`.
     - `10.DAT`: master TOC for `00..03.DAT` and `SV00..03.DAT`, resident fonts/UI (`10.DAT[1] == 02.DAT[0]`), and 65 database tables (`10.DAT[13]`, 14 with UTF-8 text).
     - Compression (`01 03 00 10`, `EBOOT` `0x12a170`): custom XOR+LZSS with 4 keys (`0xc5ba`, `0x5e7a`, `0x9831`, `0xa9d2`), verified 776/776 files decompressed with 0 failures; `01xxxx10` header checksum (`+0x0c`) is exact `sum_u32` mod `2^32`.
@@ -19,7 +19,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `save.py` + `save_layout.md` + `ppsspp-plain-save.ini`: mapped plain `DATA.BIN` (`0xBB90` B, no internal checksum) and verified edited saves (`work/saves/test_rich`, `work/saves/test_max`) cold-boot via Title -> Continue with matching RAM gold and party level.
     - `viewer.py`: injects arbitrary UTF-8 strings via `FN_ADD_DLG_LINE` (`0x008498`) into the game's real dialogue box, captures shots and `TEXT <id>` logs for `textcover.py` (verified 3/3 strings in-game).
     - `tests/test_debug_tools.py`: unit tests covering `scenes.tsv`, `save.py`, and `viewer.py` (`tools/check.py`: 5/5 passed).
-- **Next:** phase 3 (Identity build). Implement unpack/repack for `10.DAT`, `00..03.DAT`, `01 03 00 10` XOR+LZSS compressor, `EBOOT.BIN` (`pyeboot`), `INSDIR/GAME.DAT` (PGD), and `build.py` ISO9660 repack with zero edits, plus an automated identity test proving the rebuilt ISO is byte-identical to `rom/Agarest Senki Mariage.iso`.
+  - Phase 3: `python -X utf8 -m pytest -q tests/test_identity.py` passed. `build.build_identity` rebuilds 821 inline packs and eight external indexes, recompresses 776/776 chunks and reinserts all 29 ISO files. The entire 1,640,071,168-byte ISO matches the verified dump (SHA-1 `ef4c61536ffbda170e9ff79213c61c41d2d9ff21`).
+    - `tools/check.py` passed 15/15. The rebuilt ISO cold-booted in PPSSPP to the Japanese prologue (1,668 frames, `work/qa/smoke/final.png`).
+    - Reuse `build.unpack`, `tools/mariage_dat.py` (`Index.read`, `unpack`, `pack`) and `tools/mariage_lz.py` (`decompress` returns bytes and seed). The encoder searches 255 bytes. `01010010` has a different size convention from `01010410`.
+    - The no-edit path preserves the signed EBOOT and stored PGD extents. Updating these for changed executable strings or install data remains insertion work. Keep `build_identity` independent of translated builds.
+- **Next:** phase 4 (Extract). Read `docs/re/text.md`, port the VM walker and table parsers from the recon notes to repo tools, extract the script and other text to `script/`, and prove byte roundtrips and full original-range coverage including duplicates, system strings and metadata.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Not blocking: windowed PPSSPP boots the game and its keyboard bindings are set, but no key press was tested: that needs the window in front, which takes over the desktop. Start `tools/ppsspp/PPSSPPWindows64.exe`, load the ISO, press X or Space once.

@@ -29,7 +29,7 @@ Unpacked with `tools/iso9660.py x "rom/Agarest Senki Mariage.iso" work/iso`:
 
 - Encrypted `~PSP` header, tag `0xD91613F0`, type 2.
 - `pyeboot.decrypt` yields a **2,084,617-byte** relocatable PSP PRX ELF (`e_type = 0xFFA0`, `e_machine = 0x08` MIPS Allegrex, `e_entry = 0xF7FF4`).
-- `pyeboot.sign(elf, out, "1")` followed by `pyeboot.decrypt` roundtrips **byte-for-byte identical** (`2,084,960` bytes signed, exact ELF match after decrypt).
+- `pyeboot.sign(elf, out, "1")` followed by `pyeboot.decrypt` yields the same **ELF** (both SHA-1 `a33cfaa0c03c62db34c0159387bd286485be28ac`). The two 2,084,960-byte **signed files differ** (original SHA-1 starts `b739c97d`, re-signed sample `2e68f789`). The identity build retains the original signed file.
 - Program headers:
   - `PH[0]` (`PT_LOAD`, RXW): file `0x0000c0`, vaddr `0x000000`, `filesz = memsz = 0x19905c`
     - `SH[1]` `.text`: vaddr `0x000000..0x17cab4` (file `0xc0..0x17cb74`)
@@ -61,15 +61,15 @@ Every major resource block starts with a 16-byte header:
 |---|---|---|
 | `0x00` | 4 B | Magic/type: `01 01 04 10` or `01 01 00 10` (archive), `01 02 00 10` (VM script), `01 03 00 10` (compressed), `01 22 10 10` (bitmap font), `01 31 00 10` (texture/model) |
 | `0x04` | 4 B | Subtype: `01 00 00 10` (archive), `02 00 00 10` (VM), `03 00 00 10` (LZSS), `22 00 00 10` (font), `32 21 00 10` (2D texture), `33/35/36 21 00 10` (3D model/anim) |
-| `0x08` | u32 | Size: for archives (`0101`), total size incl. header; for `0122`/`0131`, payload size excl. 16-byte header; for `0102`/`0103`, total size incl. header |
-| `0x0C` | u32 | For archives (`0101`): payload size (`total - 0x10`). For `0122`/`0131`/`0103`/`0102`: **little-endian `u32` sum mod `2^32`** (verified 0-diff): `sum_u32(buf[0x10 : 0x10 + sz])` for `0122`/`0131`, `sum_u32(buf[0x10 : psz])` for `0103`, `sum_u32(buf[0x14 : dsz])` for `0102` |
+| `0x08` | u32 | Size including header for `01010410`, `0102` and `0103`. For `01010010`, physical size **plus 16**. For `0122`/`0131`, payload size excluding header. |
+| `0x0C` | u32 | For archives (`0101`), value at `0x08` minus 16. For `0122`/`0131`/`0103`/`0102`, **little-endian `u32` sum mod `2^32`** (verified 0-diff): `sum_u32(buf[0x10 : 0x10 + sz])` for `0122`/`0131`, `sum_u32(buf[0x10 : psz])` for `0103`, `sum_u32(buf[0x14 : dsz])` for `0102` |
 
 ### Archive TOC format (`01 01 04 10` / `01 01 00 10`, verified at `EBOOT` `0x12bd80`)
 
 Immediately following the 16-byte header (or at offset `0x00` for standalone TOCs inside `10.DAT[4..11]`):
 
 - `+0x02` (`u16`): `shift` (alignment unit = `1 << shift`; typically `0x800` for disc `.DAT`s, `0x20` or `0x10` for nested packs)
-- `+0x04` (`u32`): `total_units` (archive size in `1 << shift` units)
+- `+0x04` (`u32`): `total_units` (archive size in `1 << shift` units). Zero for all 159 `01010010` packs. Use the physical size from chunk offset `0x0C` for those, including the header.
 - `+0x10` (`u32`): `entry_count`
 - `+0x14` (`u32`): `table_offset` (relative to archive start, i.e. `0x38` when preceded by the 16-byte chunk header, `0x28` in standalone TOCs)
 - Each TOC entry is **8 bytes**:
@@ -94,3 +94,11 @@ When `EBOOT.ELF` loads `10.DAT[4..11]` into RAM, it packs each entry into a sing
 | `4..11` | `0x148000..0x169fff` | various | Master TOCs for `00.DAT` (622), `01.DAT` (3,393), `02.DAT` (745), `03.DAT` (74), `SV00.DAT` (133), `SV01.DAT` (3,955), `SV02.DAT` (1,386), `SV03.DAT` (5,894) |
 | `13` | `0x16a000` | `0x049800` | Master game database archive (65 sub-tables; 14 contain UTF-8 text) |
 | `3, 12, 14` | — | 0 | Empty |
+
+## 5. No-edit rebuild (verified by `tests/test_identity.py`)
+
+`build.build_identity` reads all 29 files directly from the verified ISO. `tools/mariage_dat.py` rebuilds 821 inline packs (including `10.DAT`) and eight external indexes, regenerating offsets, lengths, alignment and size fields. Empty entries keep their index. Each rebuilt DAT must match its source before insertion. The two size conventions above are visible in `01.DAT[2132]` and its child `[0]`.
+
+The install bundle is split at its 0x90-byte header, the four stored DAT boundaries and the 16-byte-per-block tag table. The build preserves those bytes verbatim and checks the extent sizes. This tests placement only. Later changes to installed assets need a corresponding install update. Keep the no-edit comparison separate when adding translation edits.
+
+The ISO9660 writer reinserts every file and rewrites the directory locations, file lengths and volume size. The regression compares the entire disc including inter-file gaps. Run `python -X utf8 -m pytest -q tests/test_identity.py` with the original dump in `rom/`.
