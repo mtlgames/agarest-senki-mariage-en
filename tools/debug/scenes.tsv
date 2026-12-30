@@ -1,0 +1,63 @@
+# Agarest Senki Mariage (PSP) debug scene list for tools/debug/warp.py
+# Columns: scene<TAB>kind<TAB>arg<TAB>proof<TAB>keys<TAB>settle
+# Kinds: boot, title, title_mode, script, town, prebattle, dungeon, battle
+# Proof: comma-separated file=DAT:IDX, mode=N, gIDX=VAL, boot=N
+# Keys: semicolon-separated button names, 'wait N', 'tut N', or '-'
+
+# --- Cold boot, title, prologue, chapter cards, events, endings, credits ---
+legal_notice	boot	0	file=3:7	-	120
+title	title	0	mode=1,file=3:0	-	60
+title_difficulty	title	0	mode=1,file=3:0	circle	60
+title_option	title	0	file=3:5	down;down;circle	90
+title_install	title	0	mode=1,file=3:0	down;down;down;circle	90
+prologue	prologue	0	mode=1,file=3:0	-	300
+card_ch1	script	77	file=0:77,file=2:474	-	120
+card_ch2	script	262	file=0:262,file=2:475	-	120
+card_ch3	script	375	file=0:375,file=2:476	-	120
+event_ch1_intro	script	77	file=0:77	wait 90;circle;wait 60;circle;wait 60;circle;wait 60;circle	90
+event_choice	script	265	file=0:265	wait 120;circle;wait 60;circle	90
+event_ch3_ending	script	540	file=0:540	wait 120;circle;wait 60;circle	90
+game_over	title_mode	3	mode=3,file=3:6	-	240
+credits	title_mode	25	mode=25,file=2:66	-	1200
+
+# --- Towns & all 5 town facilities (incl. open shop/quest/cafe entries) ---
+town_tutorial	town	0:tut	mode=18,file=2:1	-	60
+town_alcor	town	0	mode=18,g31=0	-	60
+town_dubhe	town	1	mode=18,file=2:14	-	60
+town_inn	town	0	mode=18	circle	60
+town_shop	town	0	mode=18,file=2:60	down;circle	90
+town_shop_buy	town	0	mode=18,file=2:60	down;circle;wait 60;circle;wait 60;circle	60
+town_shop_sell	town	0	mode=18,file=2:60	down;circle;wait 60;down;circle;wait 60;circle	60
+town_shop_compose	town	0	mode=18,file=2:60	down;circle;wait 60;down;down;circle	60
+town_shrine	town	0	mode=18,file=2:61	down;down;circle	90
+town_shrine_reinforce	town	0	mode=18,file=2:61	down;down;circle;wait 60;circle	60
+town_guild	town	0	mode=18,file=2:62	down;down;down;circle	90
+town_guild_quest	town	0	mode=18,file=2:62	down;down;down;circle;wait 60;circle	60
+town_cafe	town	0	mode=18,file=2:64	down;down;down;down;circle	90
+town_cafe_talk	town	0	mode=18,file=2:64	down;down;down;down;circle;wait 60;circle	90
+
+# --- Main Menu & every submenu (incl. open list/bestiary/gallery entries) ---
+menu_main	town	0	mode=18,file=2:2	start	60
+menu_status	town	0	mode=18,file=2:2	start;wait 60;circle;wait 60;circle	60
+menu_equip	town	0	mode=18,file=2:2	start;wait 60;circle;wait 60;circle;wait 60;down;down;circle	60
+menu_item	town	0	mode=18,file=2:2	start;wait 60;down;circle;wait 60;circle	60
+menu_skill	town	0	mode=18,file=2:2	start;wait 60;down;down;circle;wait 60;circle	60
+menu_role	town	0	mode=18,file=2:56	start;wait 60;down;down;down;circle	60
+menu_quest	town	0	mode=18,file=2:63	down;down;down;circle;wait 60;circle;wait 60;circle;wait 30;up;circle;wait 60;circle;wait 30;cross;wait 30;cross;wait 60;start;wait 60;down;down;down;down;circle	60
+menu_gallery	town	0	mode=18,file=3:1	start;wait 60;down;down;down;down;down;circle	60
+menu_gallery_monster	town	0	mode=18,file=3:2	start;wait 60;down;down;down;down;down;circle;wait 60;circle;wait 60;circle	60
+menu_gallery_illust	town	0	mode=18,file=3:3	start;wait 60;down;down;down;down;down;circle;wait 60;down;circle	60
+menu_gallery_ending	town	0	mode=18,file=3:4	start;wait 60;down;down;down;down;down;circle;wait 60;down;down;circle	60
+menu_option	town	0	mode=18,file=3:5	start;wait 60;down;down;down;down;down;down;circle	60
+menu_save	town	0	mode=18,file=0:70	start;wait 60;down;down;down;down;down;down;down;circle	90
+menu_load	town	0	mode=18,file=0:70	start;wait 60;down;down;down;down;down;down;down;down;circle	90
+
+# --- Dungeons, pre-battle prep, and battle screens ---
+dungeon_slumber	dungeon	2	mode=16,file=2:724	-	180
+dungeon_abyss	dungeon	3	mode=16,file=2:725	-	180
+dungeon_spire	dungeon	19	mode=16,file=2:741	-	180
+prebattle_menu	prebattle	0	mode=24,file=2:2	-	180
+battle_tutorial	battle	1	mode=17,file=2:1	-	240
+battle_command	battle	1	mode=17	wait 240;tut 4	60
+battle_skill	battle	1	mode=17	wait 240;tut 4;down;circle	60
+battle_item	battle	1	mode=17	wait 240;tut 4;down;down;circle	60

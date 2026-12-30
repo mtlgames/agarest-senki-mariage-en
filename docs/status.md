@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool, not started (1. Research and recon done 2026-12-30). Last build: no edits yet, equals the dump.
+- **Phase:** 3. Identity build, not started (2. Debug tool done 2026-12-30). Last build: no edits yet, equals the dump.
 - **Done:**
   - Phase 0: repo wired (hook, guard, doctor gate), build/check/smoke commands, PPSSPP headless selfcheck, boot route to prologue text, owner's rulings in `docs/decisions.md`.
   - Phase 1: full verified RE in `docs/re/` (`disc-and-archives.md`, `compression.md`, `text.md`, `font.md`, `graphics.md`) and initial official English spellings in `glossary.md`:
@@ -13,7 +13,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Text: UTF-8 everywhere; 508 `00.DAT` VM scripts (`01 02 00 10`, `EBOOT` `0x12d9ac`) walked 508/508 with 0 bad ops, 37,893 strings, 0 uncovered bytes; all database/menu/gallery tables use 32-bit relative offsets to tail string pools (noted 3× duplicate speaker table in `02.DAT[59/64/68][0]` and 19× duplicate dungeon text in `02.DAT[723..741][20][0..1]`). Custom deity kanji/icons on `①` (`U+2460`), `②` (`♡`), `③` (`♥`), `④` (`💧`).
     - Font: native 4bpp 16×16 JP (`10.DAT[1][0]`, 3,712 glyphs, page table `0x192350`) + native 4bpp **8×16 half-width ASCII** (`10.DAT[1][1]`, 96 glyphs, table `0x192750`); `0x12e8cc` and `0x117d84` already render ASCII at 8 px width!
     - Graphics survey (`docs/re/graphics.md`): decoded all 4,742 standalone `32210010` textures (1,073 unique) + 1,107 embedded `0021ee03` textures (232 unique) + PNGs + 5 PSMF movies, visually inspected at 1:1 and backstopped with `ocr_jp.py`; catalogued every Japanese graphic element (incl. prologue `03.DAT[0][5]`, legal notice `03.DAT[7][0]`, 3 chapter cards `02.DAT[474..476]`, title logos, 13 party cards, menus, 18 dungeon banners, gallery/options).
-- **Next:** phase 2 (Debug tool). Build a PPSSPP WebSocket warp/scene-state tool (`tools/debug/warp.py` + `tools/debug/scenes.tsv`, following `gloria-union-en/tools/debug/warp.py`) that reaches any scenario script (`00.DAT[72..620]`), menu, battle, dungeon, chapter card, ending, and credits from a cold boot, plus save-editing test cases and a string viewer. Starting points in `EBOOT.ELF`: script loader at `0x0059b4..0x005c00`, VM at `0x12d72c..0x12e808`, game state / font manager in `PH[1]`.
+  - Phase 2: PPSSPP WebSocket debug tool suite in `tools/debug/`:
+    - `mariage.py`: EBOOT-relative WebSocket driver with breakpoints (`FN_BOOT_CHECK`, `FN_TITLE_EXIT`, `FN_NG_INIT_END`, `FN_TOWN_LOAD`, `FN_LOAD_SCRIPT_IDX`, `FN_ADD_DLG_LINE`, `FN_BLIT_UTF8`), `unlock_all()`, `set_god_mode()`, `set_dungeon_spawn()`, `set_battle_encounter()`, and post-slot wall-clock deadline.
+    - `warp.py` + `scenes.tsv`: 50 cold-boot scenes (legal notice, title + submenus, prologue, chapter 1–3 cards, intro/choice/ending events, game over, scrolling credits, towns + all 5 facilities + open entries, main menu + all subscreens/galleries/monster detail/equip/quest report, dungeons, pre-battle menu, battle tutorial/command/skill/item) plus ad-hoc `--script-id`/`--dungeon-id`/`--town-id`/`--battle-id`, `--god`, `--text-log`; `warp.py regen` passed **52/52** (50/50 scenes with `.ppst` + unique non-blank `.png`, 0 duplicates, + 2/2 edited saves).
+    - `save.py` + `save_layout.md` + `ppsspp-plain-save.ini`: mapped plain `DATA.BIN` (`0xBB90` B, no internal checksum) and verified edited saves (`work/saves/test_rich`, `work/saves/test_max`) cold-boot via Title -> Continue with matching RAM gold and party level.
+    - `viewer.py`: injects arbitrary UTF-8 strings via `FN_ADD_DLG_LINE` (`0x008498`) into the game's real dialogue box, captures shots and `TEXT <id>` logs for `textcover.py` (verified 3/3 strings in-game).
+    - `tests/test_debug_tools.py`: unit tests covering `scenes.tsv`, `save.py`, and `viewer.py` (`tools/check.py`: 5/5 passed).
+- **Next:** phase 3 (Identity build). Implement unpack/repack for `10.DAT`, `00..03.DAT`, `01 03 00 10` XOR+LZSS compressor, `EBOOT.BIN` (`pyeboot`), `INSDIR/GAME.DAT` (PGD), and `build.py` ISO9660 repack with zero edits, plus an automated identity test proving the rebuilt ISO is byte-identical to `rom/Agarest Senki Mariage.iso`.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Not blocking: windowed PPSSPP boots the game and its keyboard bindings are set, but no key press was tested: that needs the window in front, which takes over the desktop. Start `tools/ppsspp/PPSSPPWindows64.exe`, load the ISO, press X or Space once.

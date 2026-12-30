@@ -8,7 +8,7 @@ Run `git config core.hooksPath tools/hooks` once per clone.
 - Build:    `python -X utf8 build.py` -> build/agarest_mariage_en.iso (checks the dump against `rom.sha1` first; no edits yet, so the output equals the dump)
 - Check:    `python -X utf8 tools/check.py` (tests; the pre-commit hook runs this; add `batches.py check` in phase 6)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/agarest_mariage_en.iso --out work/qa/smoke --timeout 3000 --route tools/routes/boot.txt --smoke` (ends on the prologue text, 1,668 frames, ~10 s)
-- Warp:     not written yet (phase 2; PPSSPP has no Lua, so follow gloria-union-en's `tools/debug/warp.py` over the WebSocket debugger). Never ask the user to play to a scene.
+- Warp:     `python -X utf8 tools/debug/warp.py regen tools/debug/scenes.tsv --iso build/agarest_mariage_en.iso --out work/states --jobs 4 --resume --sav-cases "work/saves/test_*"` (single scene: `warp.py SCENE`; ad-hoc: `--script-id`/`--dungeon-id`/`--town-id`/`--battle-id`; viewer: `tools/debug/viewer.py`; save editor: `tools/debug/save.py`). Never ask the user to play to a scene.
 - Release:  `python -X utf8 tools/release.py` (patch + verify; not written yet: phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Unpack for RE: `python -X utf8 tools/iso9660.py x "rom/Agarest Senki Mariage.iso" work/iso`
