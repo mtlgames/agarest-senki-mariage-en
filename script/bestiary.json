@@ -66,7 +66,7 @@
     304
    ],
    "jp": "粘液状のモンスター。世界の至る所で見かけるが、生息している場所ごと[n]に様々な特性を持つ。粘性が高く、物理攻撃に強い。",
-   "en": "A gooey monster seen all over the world, with traits that vary by[n]habitat. Very viscous and resists physical attacks.",
+   "en": "A gooey monster seen worldwide, whose traits vary by its habitat.[n]Very viscous and resists physical attacks.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -88,7 +88,7 @@
     452
    ],
    "jp": "魔に染まった妖精モンスター。小さい体とは裏腹に、強烈な一撃と魔法で[n]襲いかかってくる。",
-   "en": "A fairy monster corrupted by evil. Despite its tiny body, it attacks[n]with fierce blows and magic.",
+   "en": "A fairy monster corrupted by evil. Despite its tiny body, it[n]attacks with fierce blows and magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -154,7 +154,7 @@
     896
    ],
    "jp": "ブタモンスターであるオーク種のなかでも、最下層の種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
-   "en": "The lowest tribe among the orcs, a species of pig monster. Its thick[n]natural fat makes it a shield for other monsters.",
+   "en": "The lowest tribe of the orcs, a species of pig monster.[n]Its thick natural fat shields other monsters.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -176,7 +176,7 @@
     1044
    ],
    "jp": "岩の裂け目を住処にするモンスター。猛毒の毒腺を持ち、獲物の体内に[n]毒を送り、徐々に弱らせてからゆっくりと狩る。",
-   "en": "A monster that lives in rock crevices. It injects prey with deadly[n]venom, weakens it bit by bit, then hunts at leisure.",
+   "en": "A monster that lives in rock crevices. It injects deadly venom[n]to weaken prey slowly, then hunts at leisure.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -198,7 +198,7 @@
     1192
    ],
    "jp": "世界に満ちる地の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
-   "en": "A crystal monster infused with the earth element that fills the world.[n]Strong in magic, it shrugs off weak physical attacks.",
+   "en": "A crystal monster imbued with the earth element filling the world.[n]Strong in magic, immune to weak physical hits.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -220,7 +220,7 @@
     1340
    ],
    "jp": "風の元素を操る下級の悪魔モンスター。その強大な力から発せられる[n]魔法は、一瞬にして全滅する危険がある。",
-   "en": "A low-tier demon monster that controls the wind element. Its mighty[n]magic can wipe out a whole party in an instant.",
+   "en": "A low-tier demon monster that wields the wind element. Its mighty[n]magic can instantly wipe out a whole party.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -264,7 +264,7 @@
     1636
    ],
    "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
-   "en": "A skeletal monster. True to its undead nature, it casts a curse that[n]slows the movements of those it attacks.",
+   "en": "A skeletal monster. True to its undead nature, it casts a curse[n]that slows the movements of those it attacks.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -308,7 +308,7 @@
     1932
    ],
    "jp": "魔法により作り出された風を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
-   "en": "A wind-wielding monster made by magic. Mighty spells turn all to ash,[n]and its strong barrier makes it hard to slay by magic.",
+   "en": "A conjured, wind-wielding monster. Mighty spells turn all to ash.[n]Strong barriers make it hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -352,7 +352,7 @@
     2228
    ],
    "jp": "水辺を住処としたネコリス種。モンスターの割には愛らしい姿をしている[n]が、人間にとって脅威であることに変わりはない。",
-   "en": "A Nekoris breed that lives by the water. Adorable for a monster, but[n]still a threat to humans all the same.",
+   "en": "A Nekoris breed that lives by the water. Adorable for a monster,[n]but still a threat to humans all the same.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -374,7 +374,7 @@
     2376
    ],
    "jp": "水辺を住処にしている魚タイプのモンスター。獲物が群れている所を襲う[n]ことが多く、全体攻撃には注意が必要。",
-   "en": "A fish monster that lives by the water. It often strikes where prey[n]flocks together, so beware of attacks that hit all.",
+   "en": "A fish monster that lives by the water. It often strikes where[n]prey flocks, so beware attacks that hit all.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -418,7 +418,7 @@
     2672
    ],
    "jp": "水辺に咲く花に擬態した中級の植物モンスター。長い触手で獲物を捕ら[n]え、丸呑みする危険なモンスター。",
-   "en": "A mid-tier plant monster posing as a waterside flower. A dangerous foe[n]that grabs prey in long tentacles and gulps it whole.",
+   "en": "A dangerous mid-tier plant monster posing as a waterside flower.[n]Its long tentacles grab prey to swallow whole.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -440,7 +440,7 @@
     2820
    ],
    "jp": "灼熱の鎧型モンスター。重量級の鎧から繰り出される攻撃は、一撃で相手[n]を叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
-   "en": "A scorching suit of armor whose heavyweight blows crush foes in one[n]hit. So hard that physical attacks barely work.",
+   "en": "A scorching suit of armor whose heavy blows crush foes in one hit.[n]So hard that physical attacks barely work.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -462,7 +462,7 @@
     2968
    ],
    "jp": "乾燥した地域に適応した下級の植物モンスター。特筆する能力は持って[n]いないが、油断すると思わぬ痛手を被ることもある。",
-   "en": "A low-tier plant monster adapted to dry regions. No abilities worth[n]noting, but drop your guard and it can hurt you badly.",
+   "en": "A low-tier plant monster adapted to dry lands. No notable skills,[n]but drop your guard and it can hurt you badly.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -484,7 +484,7 @@
     3116
    ],
    "jp": "砂漠を住処にするモンスター。猛毒の毒腺を持ち、獲物の体内に毒を[n]送り、徐々に弱らせてからゆっくりと狩る。",
-   "en": "A monster that lives in the desert. It injects prey with deadly[n]venom, weakens it bit by bit, then hunts at leisure.",
+   "en": "A monster that lives in the desert. It injects deadly venom[n]to weaken prey slowly, then hunts at leisure.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -528,7 +528,7 @@
     3412
    ],
    "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
-   "en": "A skeletal monster. True to its undead nature, it casts a curse that[n]slows the movements of those it attacks.",
+   "en": "A skeletal monster. True to its undead nature, it casts a curse[n]that slows the movements of those it attacks.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -550,7 +550,7 @@
     3560
    ],
    "jp": "魔法により作り出された風を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
-   "en": "A wind-wielding monster made by magic. Mighty spells turn all to ash,[n]and its strong barrier makes it hard to slay by magic.",
+   "en": "A conjured, wind-wielding monster. Mighty spells turn all to ash.[n]Strong barriers make it hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -594,7 +594,7 @@
     3856
    ],
    "jp": "火山を住処にする魚タイプの亜種モンスター。獲物が群れている所を襲う[n]ことが多く、全体攻撃には注意が必要。",
-   "en": "A fish monster subspecies that lives in volcanoes. It often strikes[n]where prey flocks, so beware of attacks that hit all.",
+   "en": "A volcano-dwelling fish monster subspecies. It often strikes where[n]prey flocks, so beware attacks that hit all.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -660,7 +660,7 @@
     4300
    ],
    "jp": "動物の腐敗した死骸を取り込んで巨大化した、水の性質を持つスライム。[n]粘性の高さが自己修復に寄っているため、比較的物理攻撃は効きやすい。",
-   "en": "A water slime grown huge on rotting carcasses. Its thick slime aids[n]self-repair, so physical attacks work fairly well.",
+   "en": "A water slime grown huge on rotting carcasses. Its viscosity aids[n]healing, so physical attacks work fairly well.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -704,7 +704,7 @@
     4596
    ],
    "jp": "世界に満ちる光の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
-   "en": "A crystal monster infused with the light element that fills the world.[n]Strong in magic, it shrugs off weak physical attacks.",
+   "en": "A crystal monster imbued with the light element filling the world.[n]Strong in magic, immune to weak physical hits.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -748,7 +748,7 @@
     4892
    ],
    "jp": "鎧型のモンスター。重量級の鎧から繰り出される攻撃は、一撃で相手を[n]叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
-   "en": "A monster suit of armor whose heavyweight blows crush foes in one[n]hit. So hard that physical attacks barely work.",
+   "en": "A monster suit of armor whose heavy blows crush foes in one hit.[n]So hard that physical attacks barely work.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -770,7 +770,7 @@
     5040
    ],
    "jp": "大型の翼をもつ肉食モンスター。獲物の死角となる頭上から鋭い爪と牙で[n]襲いかかり、一瞬にして生命を食いちぎる。",
-   "en": "A large winged carnivore. It swoops from the blind spot overhead and[n]tears out life in a flash with sharp claws and fangs.",
+   "en": "A large winged carnivore. From the blind spot overhead, its sharp[n]claws and fangs tear out life in a flash.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -814,7 +814,7 @@
     5336
    ],
    "jp": "ブタモンスターであるオーク種における戦士タイプの種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
-   "en": "A warrior tribe among the orcs, a species of pig monster. Its thick[n]natural fat makes it a shield for other monsters.",
+   "en": "A warrior tribe of the orcs, a species of pig monster.[n]Its thick natural fat shields other monsters.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -836,7 +836,7 @@
     5484
    ],
    "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
-   "en": "A skeletal monster. True to its undead nature, it casts a curse that[n]slows the movements of those it attacks.",
+   "en": "A skeletal monster. True to its undead nature, it casts a curse[n]that slows the movements of those it attacks.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -858,7 +858,7 @@
     5632
    ],
    "jp": "魔法により作り出された闇を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
-   "en": "A dark-wielding monster made by magic. Mighty spells turn all to ash,[n]and its strong barrier makes it hard to slay by magic.",
+   "en": "A conjured, dark-wielding monster. Mighty spells turn all to ash.[n]Strong barriers make it hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -880,7 +880,7 @@
     5780
    ],
    "jp": "金色に輝く甲殻を持つ天の蠍。大きなハサミが獲物を追い詰める。[n]毒の針を受けて生きていられるものはいない。",
-   "en": "A scorpion of the heavens with a shining golden shell. Its big pincers[n]corner prey. None survive its venomous stinger.",
+   "en": "A scorpion of heaven with a shining golden shell. Its big pincers[n]corner prey. None survive its venomous sting.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -902,7 +902,7 @@
     5928
    ],
    "jp": "火山を住処としたネコリス種。モンスターの割には愛らしい姿をしている[n]が、人間にとって脅威であることに変わりはない。",
-   "en": "A Nekoris breed that lives in volcanoes. Adorable for a monster, but[n]still a threat to humans all the same.",
+   "en": "A Nekoris breed that lives in volcanoes. Adorable for a monster,[n]but still a threat to humans all the same.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -924,7 +924,7 @@
     6076
    ],
    "jp": "ブタモンスターであるオーク種のなかでも、好戦的な種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
-   "en": "A warlike tribe among the orcs, a species of pig monster. Its thick[n]natural fat makes it a shield for other monsters.",
+   "en": "A warlike tribe of the orcs, a species of pig monster.[n]Its thick natural fat shields other monsters.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -968,7 +968,7 @@
     6372
    ],
    "jp": "灼熱の鎧型モンスター。重量級の鎧から繰り出される攻撃は、一撃で相手[n]を叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
-   "en": "A scorching suit of armor whose heavyweight blows crush foes in one[n]hit. So hard that physical attacks barely work.",
+   "en": "A scorching suit of armor whose heavy blows crush foes in one hit.[n]So hard that physical attacks barely work.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -990,7 +990,7 @@
     6520
    ],
    "jp": "魔力を自在に操る巨大な魔法モンスター。あまりに強い嘆きは、世界の[n]バランスをも変動させる。やはり、魔法で滅することは難しい。",
-   "en": "A giant magic monster that wields mana at will. Its vast lament tips[n]the world's balance. Also hard to slay by magic.",
+   "en": "A giant magic monster wielding mana at will. Its vast lament tips[n]the world's balance. Hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1012,7 +1012,7 @@
     6668
    ],
    "jp": "暗い洞窟を住処とすることで、地の性質を持つようになったスライム種。[n]粘性が高く、物理攻撃に強い。",
-   "en": "A slime breed that gained earth properties by living in dark caves.[n]Very viscous and resists physical attacks.",
+   "en": "A slime breed that gained earth properties by living in dim caves.[n]Very viscous and resists physical attacks.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1034,7 +1034,7 @@
     6816
    ],
    "jp": "中級の植物モンスター。長い触手で獲物を捕らえ、丸呑みする危険な[n]モンスター。羽衣の力を削ぐ力も持っている。",
-   "en": "A dangerous mid-tier plant monster that grabs prey in long tentacles[n]and gulps it whole. It can also sap the Robe's power.",
+   "en": "A dangerous mid-tier plant monster whose long tentacles grab prey[n]to swallow whole. It can sap the Robe's power.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1100,7 +1100,7 @@
     7260
    ],
    "jp": "あらゆるものを溶かす酸を吐き、なんでも飲み込むミミズタイプの[n]モンスター。見た目からは想像できない魔法に注意。",
-   "en": "An earthworm monster that spits all-dissolving acid and swallows[n]anything. Beware its magic, which its looks belie.",
+   "en": "An earthworm monster that spits all-dissolving acid and swallows[n]anything. Beware the magic its looks belie.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1122,7 +1122,7 @@
     7408
    ],
    "jp": "世界に満ちる水の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
-   "en": "A crystal monster infused with the water element that fills the world.[n]Strong in magic, it shrugs off weak physical attacks.",
+   "en": "A crystal monster imbued with the water element filling the world.[n]Strong in magic, immune to weak physical hits.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1144,7 +1144,7 @@
     7556
    ],
    "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
-   "en": "A skeletal monster. True to its undead nature, it casts a curse that[n]slows the movements of those it attacks.",
+   "en": "A skeletal monster. True to its undead nature, it casts a curse[n]that slows the movements of those it attacks.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1166,7 +1166,7 @@
     7704
    ],
    "jp": "魔法により作り出された水を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
-   "en": "A water-wielding monster made by magic. Mighty spells turn all to ash,[n]and its strong barrier makes it hard to slay by magic.",
+   "en": "A conjured, water-wielding monster. Mighty spells turn all to ash.[n]Strong barriers make it hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1188,7 +1188,7 @@
     7852
    ],
    "jp": "モンスターの中でも最上位種に属する竜種のモンスター。並大抵の力では[n]抵抗することすらままならない。",
-   "en": "A monster of dragonkind, the very highest order of monsters. Ordinary[n]strength cannot even put up a fight against it.",
+   "en": "A monster of dragonkind, the highest order of monsters. Ordinary[n]strength cannot even put up a fight.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1210,7 +1210,7 @@
     8000
    ],
    "jp": "怒り猛る巨獣モンスター。自慢の両腕からの力任せの攻撃だけでなく[n]魔法も使いこなす。",
-   "en": "A giant beast monster wild with rage. It not only attacks with the[n]brute force of its prized arms, but uses magic too.",
+   "en": "A giant beast monster wild with rage. Its prized arms strike[n]with brute force, and it wields magic too.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1254,7 +1254,7 @@
     8296
    ],
    "jp": "岩山を住処にする魚タイプの変種モンスター。獲物が群れている所を襲う[n]ことが多く、全体攻撃には注意が必要。",
-   "en": "A mutant fish monster that lives on rocky mountains. It often strikes[n]where prey flocks, so beware of attacks that hit all.",
+   "en": "A mutant fish monster from rocky mountains. It often strikes where[n]prey flocks, so beware attacks that hit all.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1298,7 +1298,7 @@
     8592
    ],
    "jp": "大型の翼をもつ肉食モンスター。獲物の死角となる頭上から鋭い爪と牙で[n]襲いかかり、一瞬にして生命を食いちぎる。",
-   "en": "A large winged carnivore. It swoops from the blind spot overhead and[n]tears out life in a flash with sharp claws and fangs.",
+   "en": "A large winged carnivore. From the blind spot overhead, its sharp[n]claws and fangs tear out life in a flash.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1320,7 +1320,7 @@
     8740
    ],
    "jp": "巨大な牛頭モンスター。見た目通りのパワーファイターで、その斧から[n]繰り出される一撃は、一瞬にして全滅の危機に陥る。",
-   "en": "A giant ox-headed monster. Every bit the power fighter it looks, it[n]can bring a whole party to ruin with one axe blow.",
+   "en": "A giant ox-headed monster. Every bit the power fighter it looks.[n]One axe blow can bring a whole party to ruin.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1364,7 +1364,7 @@
     9036
    ],
    "jp": "樹海を住処にするモンスター。猛毒の毒腺を持ち、獲物の体内に毒を[n]送り、徐々に弱らせてからゆっくりと狩る。",
-   "en": "A monster that lives in the sea of trees. It injects prey with deadly[n]venom, weakens it bit by bit, then hunts at leisure.",
+   "en": "A monster of dense woodland. It injects prey with deadly venom,[n]weakens it bit by bit, then hunts at leisure.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1408,7 +1408,7 @@
     9332
    ],
    "jp": "樹海に生息する巨獣モンスター。自慢の両腕からの力任せの攻撃だけで[n]なく、魔法も使いこなす。",
-   "en": "A giant beast monster of the sea of trees. It not only attacks with the[n]brute force of its prized arms, but uses magic too.",
+   "en": "A giant beast of dense woodland. Its prized arms strike with brute[n]force, and it wields magic as well.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1430,7 +1430,7 @@
     9480
    ],
    "jp": "鈍く光る甲殻を持つ死の蠍。大きなハサミが獲物を追い詰める。毒の針を[n]受けて生きていられるものはいない。",
-   "en": "A scorpion of death with a dully gleaming shell. Its big pincers[n]corner prey. None survive its venomous stinger.",
+   "en": "A scorpion of death with a dully gleaming shell. Its big pincers[n]corner prey. None survive its venomous sting.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1474,7 +1474,7 @@
     9776
    ],
    "jp": "ブタモンスターであるオーク種のなかでも、陰湿的な種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
-   "en": "A devious tribe among the orcs, a species of pig monster. Its thick[n]natural fat makes it a shield for other monsters.",
+   "en": "A devious tribe of the orcs, a species of pig monster.[n]Its thick natural fat shields other monsters.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1496,7 +1496,7 @@
     9924
    ],
    "jp": "漆黒の鎧型モンスター。重量級の鎧から繰り出される攻撃は、一撃で相手[n]を叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
-   "en": "A jet-black suit of armor whose heavyweight blows crush foes in one[n]hit. So hard that physical attacks barely work.",
+   "en": "A jet-black suit of armor whose heavy blows crush foes in one hit.[n]So hard that physical attacks barely work.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1518,7 +1518,7 @@
     10072
    ],
    "jp": "動物の腐敗した死骸を取り込んで巨大化した、闇の性質を持つスライム。[n]粘性の高さが自己修復に寄っているため、比較的物理攻撃は効きやすい。",
-   "en": "A dark slime grown huge on rotting carcasses. Its thick slime aids[n]self-repair, so physical attacks work fairly well.",
+   "en": "A dark slime grown huge on rotting carcasses. Its viscosity aids[n]healing, so physical attacks work fairly well.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1540,7 +1540,7 @@
     10220
    ],
    "jp": "魔法により作り出された光を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
-   "en": "A light-wielding monster made by magic. Mighty spells turn all to ash,[n]and its strong barrier makes it hard to slay by magic.",
+   "en": "A conjured, light-wielding monster. Mighty spells turn all to ash.[n]Strong barriers make it hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1562,7 +1562,7 @@
     10368
    ],
    "jp": "神殿に住み着いた魚タイプのモンスター。獲物が群れている所を襲うこと[n]が多く、全体攻撃には注意が必要。",
-   "en": "A fish monster that has settled in temples. It often strikes where prey[n]flocks together, so beware of attacks that hit all.",
+   "en": "A fish monster that has settled in temples. It often strikes where[n]prey flocks, so beware attacks that hit all.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1584,7 +1584,7 @@
     10516
    ],
    "jp": "世界に満ちる光の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
-   "en": "A crystal monster infused with the light element that fills the world.[n]Strong in magic, it shrugs off weak physical attacks.",
+   "en": "A crystal monster imbued with the light element filling the world.[n]Strong in magic, immune to weak physical hits.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1606,7 +1606,7 @@
     10664
    ],
    "jp": "魔力を自在に操る巨大な魔法モンスター。あまりに強い魔力は、世界の[n]バランスをも変動させる。やはり、魔法で滅することは難しい。",
-   "en": "A giant magic monster that wields mana at will. Its vast mana tips[n]the world's balance. Also hard to slay by magic.",
+   "en": "A giant magic monster wielding mana at will. Its vast mana tips[n]the world's balance. Hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1628,7 +1628,7 @@
     10812
    ],
    "jp": "モンスターの中でも最上位種に属する竜種のモンスター。並大抵の力では[n]抵抗することすらままならない。",
-   "en": "A monster of dragonkind, the very highest order of monsters. Ordinary[n]strength cannot even put up a fight against it.",
+   "en": "A monster of dragonkind, the highest order of monsters. Ordinary[n]strength cannot even put up a fight.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1650,7 +1650,7 @@
     10960
    ],
    "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
-   "en": "A skeletal monster. True to its undead nature, it casts a curse that[n]slows the movements of those it attacks.",
+   "en": "A skeletal monster. True to its undead nature, it casts a curse[n]that slows the movements of those it attacks.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1716,7 +1716,7 @@
     11404
    ],
    "jp": "魔法により作り出されたモンスター。強力な魔法を操り、すべてを灰燼に[n]帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
-   "en": "A monster made by magic. Its mighty spells turn all to ash, and[n]its strong barrier makes it hard to slay by magic.",
+   "en": "A monster conjured by magic. Its mighty spells turn all to ash.[n]Strong barriers make it hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1826,7 +1826,7 @@
     12144
    ],
    "jp": "金色に輝く、光の性質を持つスライム種。粘性が高く、物理攻撃に強い。[n]名前にゴールドがついているが、別に金でできているわけではない。",
-   "en": "A shining gold slime breed with light properties. Very viscous and[n]resists physical attacks. Not actually made of gold.",
+   "en": "A shining gold slime breed with light properties. Very viscous and[n]resists physical attacks. Gold in name only.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1870,7 +1870,7 @@
     12440
    ],
    "jp": "闇を住処としたネコリス種。モンスターの割には愛らしい姿をしている[n]が、人間にとって脅威であることに変わりはない。",
-   "en": "A Nekoris breed that lives in darkness. Adorable for a monster, but[n]still a threat to humans all the same.",
+   "en": "A Nekoris breed that lives in darkness. Adorable for a monster,[n]but still a threat to humans all the same.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1892,7 +1892,7 @@
     12588
    ],
    "jp": "世界に満ちる闇の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
-   "en": "A crystal monster infused with the dark element that fills the world.[n]Strong in magic, it shrugs off weak physical attacks.",
+   "en": "A crystal monster imbued with the dark element filling the world.[n]Strong in magic, immune to weak physical hits.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1936,7 +1936,7 @@
     12884
    ],
    "jp": "漆黒の鎧型モンスター。重量級の鎧から繰り出される攻撃は、一撃で相手[n]を叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
-   "en": "A jet-black suit of armor whose heavyweight blows crush foes in one[n]hit. So hard that physical attacks barely work.",
+   "en": "A jet-black suit of armor whose heavy blows crush foes in one hit.[n]So hard that physical attacks barely work.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1958,7 +1958,7 @@
     13032
    ],
    "jp": "高熱の場所に生息する吸血モンスター。特殊な音波は感覚を狂わす効果[n]がある。",
-   "en": "A bloodsucking monster that lives in places of intense heat. Its[n]special sound waves throw the senses into disorder.",
+   "en": "A bloodsucking monster that lives in places of intense heat. Its[n]special sound waves disorder the senses.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -1980,7 +1980,7 @@
     13180
    ],
    "jp": "ブタモンスターであるオーク種における戦士タイプの上位種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
-   "en": "A higher warrior tribe of the orcs, a species of pig monster. Its thick[n]natural fat makes it a shield for other monsters.",
+   "en": "A higher warrior tribe of the orcs, a species of pig monster.[n]Its thick natural fat shields other monsters.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2002,7 +2002,7 @@
     13328
    ],
    "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
-   "en": "A skeletal monster. True to its undead nature, it casts a curse that[n]slows the movements of those it attacks.",
+   "en": "A skeletal monster. True to its undead nature, it casts a curse[n]that slows the movements of those it attacks.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2024,7 +2024,7 @@
     13476
    ],
    "jp": "魔法により作り出された火を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
-   "en": "A fire-wielding monster made by magic. Mighty spells turn all to ash,[n]and its strong barrier makes it hard to slay by magic.",
+   "en": "A conjured, fire-wielding monster. Mighty spells turn all to ash.[n]Strong barriers make it hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2046,7 +2046,7 @@
     13624
    ],
    "jp": "地を住処としたネコリス種。モンスターの割には愛らしい姿をしている[n]が、人間にとって脅威であることに変わりはない。",
-   "en": "A Nekoris breed that lives in the earth. Adorable for a monster, but[n]still a threat to humans all the same.",
+   "en": "A Nekoris breed that lives in the earth. Adorable for a monster,[n]but still a threat to humans all the same.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2112,7 +2112,7 @@
     14068
    ],
    "jp": "鎧型のモンスター。重量級の鎧から繰り出される攻撃は、一撃で相手を[n]叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
-   "en": "A monster suit of armor whose heavyweight blows crush foes in one[n]hit. So hard that physical attacks barely work.",
+   "en": "A monster suit of armor whose heavy blows crush foes in one hit.[n]So hard that physical attacks barely work.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2200,7 +2200,7 @@
     14660
    ],
    "jp": "世界に満ちる水の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
-   "en": "A crystal monster infused with the water element that fills the world.[n]Strong in magic, it shrugs off weak physical attacks.",
+   "en": "A crystal monster imbued with the water element filling the world.[n]Strong in magic, immune to weak physical hits.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2222,7 +2222,7 @@
     14808
    ],
    "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
-   "en": "A skeletal monster. True to its undead nature, it casts a curse that[n]slows the movements of those it attacks.",
+   "en": "A skeletal monster. True to its undead nature, it casts a curse[n]that slows the movements of those it attacks.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2244,7 +2244,7 @@
     14956
    ],
    "jp": "魔法により作り出された風を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
-   "en": "A wind-wielding monster made by magic. Mighty spells turn all to ash,[n]and its strong barrier makes it hard to slay by magic.",
+   "en": "A conjured, wind-wielding monster. Mighty spells turn all to ash.[n]Strong barriers make it hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2266,7 +2266,7 @@
     15104
    ],
    "jp": "ブタモンスターであるオーク種における最上位種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
-   "en": "The highest tribe of the orcs, a species of pig monster. Its thick[n]natural fat makes it a shield for other monsters.",
+   "en": "The highest tribe of the orcs, a species of pig monster.[n]Its thick natural fat shields other monsters.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2288,7 +2288,7 @@
     15252
    ],
    "jp": "空中を泳ぐ魚タイプのモンスター。獲物が群れている所を襲うこと[n]が多く、全体攻撃には注意が必要。",
-   "en": "A fish monster that swims through the air. It often strikes where prey[n]flocks together, so beware of attacks that hit all.",
+   "en": "A fish monster that swims through the air. It often strikes where[n]prey flocks, so beware attacks that hit all.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2354,7 +2354,7 @@
     15696
    ],
    "jp": "伝説の名を冠する蛇モンスター。猛毒の毒腺を持ち、獲物の体内に毒を[n]送り、徐々に弱らせてからゆっくりと狩る。",
-   "en": "A snake monster with a name of legend. It injects prey with deadly[n]venom, weakens it bit by bit, then hunts at leisure.",
+   "en": "A snake monster with a name of legend. It injects deadly venom[n]to weaken prey slowly, then hunts at leisure.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2420,7 +2420,7 @@
     16140
    ],
    "jp": "闇を自在に操る妖精モンスター。小さい体とは裏腹に、強烈な一撃と[n]魔法で襲いかかってくる。",
-   "en": "A fairy monster with full command of darkness. Despite its tiny body,[n]it attacks with fierce blows and magic.",
+   "en": "A fairy monster with full command of darkness. Despite its tiny[n]body, it attacks with fierce blows and magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2442,7 +2442,7 @@
     16288
    ],
    "jp": "漆黒の鎧型モンスター。重量級の鎧から繰り出される攻撃は、一撃で相手[n]を叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
-   "en": "A jet-black suit of armor whose heavyweight blows crush foes in one[n]hit. So hard that physical attacks barely work.",
+   "en": "A jet-black suit of armor whose heavy blows crush foes in one hit.[n]So hard that physical attacks barely work.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2464,7 +2464,7 @@
     16436
    ],
    "jp": "暗く劣悪な環境に好んで生息するために、、闇の性質を持つようになった[n]スライム種。粘性が高く、物理攻撃に強い。",
-   "en": "A slime breed that gained dark properties by favoring dark, foul[n]places. Very viscous and resists physical attacks.",
+   "en": "A slime breed that gained dark properties in its dim, foul haunts.[n]Very viscous and resists physical attacks.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2486,7 +2486,7 @@
     16584
    ],
    "jp": "世界に満ちる火の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
-   "en": "A crystal monster infused with the fire element that fills the world.[n]Strong in magic, it shrugs off weak physical attacks.",
+   "en": "A crystal monster imbued with the fire element filling the world.[n]Strong in magic, immune to weak physical hits.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2508,7 +2508,7 @@
     16732
    ],
    "jp": "魔力を自在に操る巨大な魔法モンスター。あまりに強い魔力は、世界の[n]バランスをも変動させる。やはり、魔法で滅することは難しい。",
-   "en": "A giant magic monster that wields mana at will. Its vast mana tips[n]the world's balance. Also hard to slay by magic.",
+   "en": "A giant magic monster wielding mana at will. Its vast mana tips[n]the world's balance. Hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2530,7 +2530,7 @@
     16880
    ],
    "jp": "この世界のものではない、どこからか来た、赤い殺人機械。[n]これを前にして生き延びるのは難しい。",
-   "en": "A red killing machine, not of this world, come from who knows where.[n]Few who face it live to tell the tale.",
+   "en": "A red killing machine, not of this world, come from who knows[n]where. Few who face it live to tell the tale.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2552,7 +2552,7 @@
     17028
    ],
    "jp": "火の元素を司る妖精モンスター。纏う炎は触れた者を焼き続け、放たれる[n]怒りは一瞬にして全てを灰にする。",
-   "en": "A fairy monster that rules the fire element. The flames it wears burn[n]all who touch it. Its rage turns all to ash in a flash.",
+   "en": "A fairy monster ruling the fire element. Its flame cloak burns all[n]it touches. Its rage turns all to ash at once.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2574,7 +2574,7 @@
     17176
    ],
    "jp": "地の元素を司る上位の悪魔モンスター。その強大な力から発せられる[n]魔法は一瞬にして、全滅する危険がある。",
-   "en": "A high-ranking demon monster that rules the earth element. Its mighty[n]magic can wipe out a whole party in an instant.",
+   "en": "A high-tier demon monster that rules the earth element. Its mighty[n]magic can instantly wipe out a whole party.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2596,7 +2596,7 @@
     17324
    ],
    "jp": "風の元素を司る風の女王騎士。かのものが操る風を前にして、己の力を[n]十全に発揮するのは難しい。",
-   "en": "The queen knight of wind, who rules the wind element. Before the winds[n]she commands, few can fight at their full strength.",
+   "en": "The queen knight of wind, who rules the wind element. Before her[n]winds, few can fight at their full strength.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2618,7 +2618,7 @@
     17472
    ],
    "jp": "水の元素を司る巨獣モンスター。自慢の両腕からの力任せの攻撃だけで[n]なく、全てを凍らせる冷気を前に命の灯は長くは持たない。",
-   "en": "A giant beast that rules the water element. Beyond the brute force of[n]its prized arms, its freezing cold soon takes lives.",
+   "en": "A giant beast that rules the water element. Its prized arms strike[n]with brute force, and its icy cold soon kills.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2662,7 +2662,7 @@
     17768
    ],
    "jp": "魔物の群れのボスで、獲物をいたぶることを好む。[n]ヌシを殺して、森一帯を魔物のすみかにしてしまった。",
-   "en": "The boss of a monster horde, who loves to torment his prey. He killed[n]the forest's guardian and made it a monsters' den.",
+   "en": "A monster horde's boss, who loves to torment prey. He killed the[n]forest's guardian and made it a monsters' den.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2684,7 +2684,7 @@
     17916
    ],
    "jp": "地面に巣を作って潜み、近付く者を捕食する巨大なクモの魔物。[n]醜い外見とは裏腹に、その糸は極上の品として取引される。",
-   "en": "A giant spider that lurks in its underground nest and eats all who[n]come near. Ugly, but its silk sells as a luxury.",
+   "en": "A giant spider lurking in its underground nest to eat any who come[n]near. Ugly, but its silk sells as a luxury.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2706,7 +2706,7 @@
     18064
    ],
    "jp": "「魔①の尖兵」の一体で、「恨み」の思念の化身。[n]魔①に逆らった者たちの魂を集めて作られている。",
-   "en": "One of the Archdemon's Vanguard, the embodiment of rancor. Made from the[n]gathered souls of those who defied the Archdemon.",
+   "en": "One of the Archdemon's Vanguard, the embodiment of rancor. Made[n]from gathered souls of those who defied him.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2728,7 +2728,7 @@
     18212
    ],
    "jp": "「雨祈の雫」を核に、水の精霊をとりこんで変異した魔物。[n]周囲の水分を吸収し、体力を回復する能力を持っている。",
-   "en": "A mutant monster that took in water spirits, with the Rainprayer Drop[n]at its core. It absorbs nearby moisture to heal itself.",
+   "en": "A monster mutated by taking in water spirits. The Rainprayer Drop[n]is its core. Absorbs nearby moisture to heal.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2750,7 +2750,7 @@
     18360
    ],
    "jp": "「魔①の尖兵」の一体で、「怒り」の思念の化身。[n]大地の熱を操り、砂漠を灼熱地獄に変えていた。",
-   "en": "One of the Archdemon's Vanguard, the embodiment of wrath. It wielded[n]the earth's heat and made the desert a burning hell.",
+   "en": "One of the Archdemon's Vanguard, the embodiment of wrath. Used the[n]earth's heat to make the desert a fiery hell.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2794,7 +2794,7 @@
     18656
    ],
    "jp": "「魔①の尖兵」の一体で、「嘆き」の思念の化身。[n]尖兵の中では一番知能が高く、聖域の番人を任されている。",
-   "en": "One of the Archdemon's Vanguard, the embodiment of lament. The most[n]intelligent of them, trusted to guard the sanctum.",
+   "en": "One of the Archdemon's Vanguard, the embodiment of lament. The[n]smartest of all, trusted to guard the sanctum.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2816,7 +2816,7 @@
     18804
    ],
    "jp": "通称「覇王体」　勇者たちに倒されるが、その身体は器にしかすぎず[n]復活を予言して消えていった‥‥‥。",
-   "en": "Known as the Overlord Form. Defeated by the Heroes, but the body was[n]a mere vessel. It vanished foretelling its return...",
+   "en": "Known as the Overlord Form. The Hero's party slew it, but the body[n]was a vessel. It vanished, vowing to return...",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2838,7 +2838,7 @@
     18952
    ],
    "jp": "魔①の命で、魂の継承直前の勇者たちを襲った魔物。[n]魔①の影響で強い闇の力に染まっている。",
-   "en": "A monster sent by the Archdemon to attack the Heroes just before the[n]Soul Succession. Steeped in his strong dark power.",
+   "en": "A monster the Archdemon sent at the Hero's party just before the[n]Soul Succession. Steeped in his dark power.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2860,7 +2860,7 @@
     19100
    ],
    "jp": "魔①の命で、魂の継承直前の勇者たちを襲った魔物。[n]魔①の影響で強い闇の力に染まっている。",
-   "en": "A monster sent by the Archdemon to attack the Heroes just before the[n]Soul Succession. Steeped in his strong dark power.",
+   "en": "A monster the Archdemon sent at the Hero's party just before the[n]Soul Succession. Steeped in his dark power.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2882,7 +2882,7 @@
     19248
    ],
    "jp": "街を襲った魔物の一団のボス。[n]人々を処刑することで勇者を誘い出し抹殺しようとした。",
-   "en": "The boss of a band of monsters that attacked the town. Tried to lure[n]out and kill the Hero by executing people.",
+   "en": "The boss of a monster band that attacked the town. Tried to lure[n]out and kill the Hero by executing people.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2904,7 +2904,7 @@
     19396
    ],
    "jp": "「宝珠」の行方を追って放たれた魔物の一体。[n]宝珠を求めてやってくる勇者たちを迎え撃つ役目も担う。",
-   "en": "One of the monsters sent to track down the Orbs. It also intercepts[n]the Hero's party when they come looking for them.",
+   "en": "One of the monsters sent to find the Orbs. It also intercepts the[n]Hero's party when they come looking for them.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2926,7 +2926,7 @@
     19544
    ],
    "jp": "樹を食い荒らす害虫が魔物化したもの。[n]窮地に追い込まれるほど荒ぶって怖ろしい力を発揮する。",
-   "en": "A tree-devouring pest that turned into a monster. The more it is[n]cornered, the wilder and more fearsome it gets.",
+   "en": "A tree-devouring pest turned monster. The more it is cornered, the[n]wilder and more fearsome it gets.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2948,7 +2948,7 @@
     19692
    ],
    "jp": "再生・強化された「魔①の尖兵」[n]とんでもなく頑強なうえ、強烈な灼熱の一撃には用心が必要。",
-   "en": "One of the Archdemon's Vanguard, revived and strengthened. Absurdly[n]tough, with a fierce, searing blow to beware of.",
+   "en": "One of the Archdemon's Vanguard, revived stronger. Absurdly tough,[n]with a fierce, searing blow to beware of.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2970,7 +2970,7 @@
     19840
    ],
    "jp": "正体不明の機械兵器。[n]「槍氷連峰」に異常寒波をもたらしていた。",
-   "en": "A mechanical weapon of unknown origin.[n]It brought abnormal cold to the Frost Mountains.",
+   "en": "A mechanical weapon of unknown origin. It brought abnormal cold to[n]the Frost Mountains.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -2992,7 +2992,7 @@
     19988
    ],
    "jp": "「星の岩棚」の番人。[n]「管理者」の命により、勇者たちの力量を試すために襲い掛かった。",
-   "en": "The guardian of Star Point. On the Administrator's orders, it[n]attacked the Hero's party to test their strength.",
+   "en": "The Guardian of Star Point. The Administrator ordered it to attack[n]the Hero's party to test their strength.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3014,7 +3014,7 @@
     20136
    ],
    "jp": "再生・強化された「魔①の尖兵」[n]樹海の闇のるつぼから出現し、主人公たちに襲いかかった。",
-   "en": "One of the Archdemon's Vanguard, revived and strengthened. Attacked[n]the heroes from the woodland's Crucible of Darkness.",
+   "en": "One of the Archdemon's Vanguard, revived stronger. Attacked the[n]heroes from the woodland Crucible of Darkness.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3036,7 +3036,7 @@
     20284
    ],
    "jp": "再生・強化された「魔①の尖兵」[n]最後の宝珠をえさに、塔の最上階へ主人公たちをおびきよせた。",
-   "en": "One of the Archdemon's Vanguard, revived and strengthened. It used the[n]last Orb as bait to lure the heroes to the tower's top.",
+   "en": "One of the Archdemon's Vanguard, revived stronger. Used the last[n]Orb as bait to lure the heroes atop the tower.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3058,7 +3058,7 @@
     20432
    ],
    "jp": "倒された尖兵たちを融合・再生した「堕ちたる聖域」の最後の番人。[n]おぞましくも怖ろしい姿をしている。",
-   "en": "The last guardian of the Fell Sanctum, fused and reborn from the slain[n]Vanguard. A hideous and terrifying sight.",
+   "en": "The last guardian of the Fell Sanctum, fused and reborn from slain[n]Vanguard. A hideous and terrifying sight.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3080,7 +3080,7 @@
     20580
    ],
    "jp": "「魔①の尖兵」を模して造られた魔物。元となった尖兵ほどの力はないが[n]それでも脅威であることには変わりない。",
-   "en": "A monster modeled on the Archdemon's Vanguard. Not as strong as the[n]original Vanguard, but still a threat all the same.",
+   "en": "A monster modeled on the Archdemon's Vanguard. Not as strong as[n]the originals, but a threat all the same.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3102,7 +3102,7 @@
     20728
    ],
    "jp": "「魔①の尖兵」を模して造られた魔物。元となった尖兵ほどの力はないが[n]それでも脅威であることには変わりない。",
-   "en": "A monster modeled on the Archdemon's Vanguard. Not as strong as the[n]original Vanguard, but still a threat all the same.",
+   "en": "A monster modeled on the Archdemon's Vanguard. Not as strong as[n]the originals, but a threat all the same.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3124,7 +3124,7 @@
     20876
    ],
    "jp": "「魔①の尖兵」を模して造られた魔物。元となった尖兵ほどの力はないが[n]それでも脅威であることには変わりない。",
-   "en": "A monster modeled on the Archdemon's Vanguard. Not as strong as the[n]original Vanguard, but still a threat all the same.",
+   "en": "A monster modeled on the Archdemon's Vanguard. Not as strong as[n]the originals, but a threat all the same.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3146,7 +3146,7 @@
     21024
    ],
    "jp": "魔①の呪いにより、魔物と化してしまった有翅妖精（レムロリアン）。[n]ミザールの治療院を壊滅させた。",
-   "en": "A winged fairy (Lemurorian) turned into a monster by the Archdemon's[n]curse. She destroyed the infirmary in Mizar.",
+   "en": "A winged fairy (Lemurorian) turned monster by the Archdemon's[n]curse. She destroyed the infirmary in Mizar.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3168,7 +3168,7 @@
     21172
    ],
    "jp": "通称「憑依体」　少女の身体を憑代に復活し、暴虐の限りをつくした。[n]その言動は不安定で狂気に満ちている。",
-   "en": "Known as the Possessed Form. Revived in a girl's body, it ran riot with[n]cruelty. Its words and deeds are unstable and mad.",
+   "en": "Known as the Possessed Form. Revived in a girl's body for a cruel[n]rampage. Unstable and mad in word and deed.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3190,7 +3190,7 @@
     21320
    ],
    "jp": "通称「魂（ソウル）体」　憑代から引きはがされた魔①の魂そのもの。[n]負の感情をほとばしらせ荒ぶっている。",
-   "en": "Known as the Soul Form. The Archdemon's very soul, torn from its[n]vessel. It rages as dark emotions pour out of it.",
+   "en": "Known as the Soul Form. The Archdemon's very soul, torn from its[n]vessel. Dark emotions pour out as it rages.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3212,7 +3212,7 @@
     21468
    ],
    "jp": "この世界のものではない、どこからか来た、白い殺人機械。[n]これを前にして生き延びるのは難しい。",
-   "en": "A white killing machine, not of this world, come from who knows where.[n]Few who face it live to tell the tale.",
+   "en": "A white killing machine, not of this world, come from who knows[n]where. Few who face it live to tell the tale.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3234,7 +3234,7 @@
     21616
    ],
    "jp": "妖精の頂点に君臨する女王。その魔力は全てを飲み込み、あらゆるものを[n]寄せ付けない。どのような強者も、女王の前では跪く。",
-   "en": "The queen who reigns over all fairies. Her mana swallows everything[n]and lets nothing near. Even the mighty kneel to her.",
+   "en": "The queen who reigns over all fairies. Her mana swallows all and[n]lets none near. Even the mighty kneel to her.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3256,7 +3256,7 @@
     21764
    ],
    "jp": "悪魔モンスターの最高位。その強大な力から発せられる魔法は、一瞬に[n]して全滅する危険がある。",
-   "en": "The highest rank of demon monster. The magic unleashed by its mighty[n]power can wipe out a whole party in an instant.",
+   "en": "The highest rank of demon monster. Magic unleashed by its might[n]can wipe out a whole party in an instant.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3278,7 +3278,7 @@
     21912
    ],
    "jp": "戦いにおいて常に先陣を切る戦乙女。敵陣に切り込み、相手を蹂躙する。[n]その勇ましさにおいて右に出る者はいない。",
-   "en": "A battle maiden who always leads the charge. She cuts into enemy lines[n]and tramples her foes. None can match her valor.",
+   "en": "A battle maiden who always leads the charge. She cuts into enemy[n]lines and tramples foes, her valor unmatched.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3300,7 +3300,7 @@
     22060
    ],
    "jp": "竜種モンスターの最高位。この世界において最強の生物。見事討伐できた[n]なら、それは世界最強の証。",
-   "en": "The highest of the dragon monsters and the strongest creature in this[n]world. Slaying it proves you the world's strongest.",
+   "en": "The highest dragon monster, the strongest creature in this world.[n]Slaying it proves you the world's strongest.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3344,7 +3344,7 @@
     22356
    ],
    "jp": "凍てついた鎧を持つモンスター。突然変異か、物理攻撃だけでなく魔法[n]攻撃もかなり効きにくい。",
-   "en": "A monster in frozen armor. Perhaps due to a mutation, not only[n]physical but magic attacks too have little effect.",
+   "en": "A monster in frozen armor. Perhaps a mutant, it strongly resists[n]not only physical attacks but also magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3366,7 +3366,7 @@
     22504
    ],
    "jp": "魔法により作り出されたモンスター。強力な魔法を操り、すべてを灰燼に[n]帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
-   "en": "A monster made by magic. Its mighty spells turn all to ash, and[n]its strong barrier makes it hard to slay by magic.",
+   "en": "A monster made by magic. Its mighty spells turn all to ash. Strong[n]barriers make it hard to slay by magic.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3388,7 +3388,7 @@
     22652
    ],
    "jp": "灼熱の巨獣モンスター。自慢の両腕からの力任せの攻撃だけでなく[n]魔法も使いこなす。",
-   "en": "A scorching giant beast monster. It not only attacks with the brute[n]force of its prized arms, but uses magic too.",
+   "en": "A scorching giant beast monster. Attacks not only with the brute[n]force of its prized arms, but with magic too.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3410,7 +3410,7 @@
     22800
    ],
    "jp": "魔力を自在に操る巨大な魔法モンスター。あまりに強い冷気は、世界の[n]バランスをも変動させる。魔法だけでなく物理でも滅することは難しい。",
-   "en": "A giant magic monster that wields mana at will. Its vast cold tips the[n]world's balance. Hard to slay by magic or by force.",
+   "en": "A giant monster, master of mana. Its vast cold tips the world's[n]balance. Hard to slay by magic or by force.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3432,7 +3432,7 @@
     22948
    ],
    "jp": "大型の翼をもつ肉食モンスター。獲物の死角となる頭上から鋭い爪と牙で[n]襲いかかり、一瞬にして生命を食いちぎる。",
-   "en": "A large winged carnivore. It swoops from the blind spot overhead and[n]tears out life in a flash with sharp claws and fangs.",
+   "en": "A large winged carnivore. From the blind spot overhead, its sharp[n]claws and fangs tear out life in a flash.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3454,7 +3454,7 @@
     23096
    ],
    "jp": "悪の秘密結社「BUTCHER」の行動隊長。[n]オーク族にして人間の言葉を操るほか、変装が得意。",
-   "en": "Field captain of the evil secret society BUTCHER. An orc who speaks[n]the human tongue and is good at disguises.",
+   "en": "Field captain of the evil secret society BUTCHER. An orc fluent[n]in the human tongue and good at disguises.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3476,7 +3476,7 @@
     23244
    ],
    "jp": "悪の秘密結社「NEO-BUTCHER」の行動隊長。[n]首領ティタニアを補佐し、先代首領の仇討ちを悲願とする。",
-   "en": "Field captain of the evil secret society NEO-BUTCHER. Assists its Boss,[n]Titania, and longs to avenge the former Boss.",
+   "en": "Field captain of the evil secret society NEO-BUTCHER. Assists Boss[n]Titania and longs to avenge the former Boss.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3520,7 +3520,7 @@
     23540
    ],
    "jp": "悪の秘密結社「BUTCHER」の構成員。[n]鍛え抜かれた肉体派精鋭。早寝早起きを欠かさない。",
-   "en": "A member of the evil secret society BUTCHER. A highly trained[n]elite of pure muscle. Always early to bed and to rise.",
+   "en": "A member of the evil secret society BUTCHER. A highly trained[n]elite of pure muscle. Keeps early hours daily.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3564,7 +3564,7 @@
     23836
    ],
    "jp": "悪の秘密結社「BUTCHER」の構成員。[n]鍛え抜かれた肉体派精鋭。得意な運動は反復横跳び。",
-   "en": "A member of the evil secret society BUTCHER. A highly trained[n]elite of pure muscle. Best sport: side-step drills.",
+   "en": "A member of the evil secret society BUTCHER. A highly trained[n]elite of pure muscle. Best sport: side-steps.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3586,7 +3586,7 @@
     23984
    ],
    "jp": "悪の秘密結社「BUTCHER」の構成員。[n]鍛え抜かれた肉体派精鋭。飲み水にはちょっとうるさい。",
-   "en": "A member of the evil secret society BUTCHER. A highly trained[n]elite of pure muscle. A bit fussy about drinking water.",
+   "en": "A member of the evil secret society BUTCHER. A highly trained[n]elite of pure muscle. A bit picky about water.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3630,7 +3630,7 @@
     24280
    ],
    "jp": "悪の秘密結社「BUTCHER」の構成員。[n]鍛え抜かれた肉体派精鋭。最近少しやせ気味なのが悩み。",
-   "en": "A member of the evil secret society BUTCHER. A highly trained[n]elite of pure muscle. Frets about getting a bit thin.",
+   "en": "A member of the evil secret society BUTCHER. A highly trained[n]elite of pure muscle. Fears he's getting thin.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3674,7 +3674,7 @@
     24576
    ],
    "jp": "悪の秘密結社「NEO-BUTCHER」の構成員。[n]自慢のボディーに磨きをかけた肉体派精鋭。好きな筋肉は大胸筋。　　",
-   "en": "A member of the evil secret society NEO-BUTCHER. A muscle elite who[n]polished his prized body. Favorite muscle: the pecs. ",
+   "en": "A member of the evil secret society NEO-BUTCHER. A muscle elite[n]with a prized, polished body. Loves his pecs. ",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3718,7 +3718,7 @@
     24872
    ],
    "jp": "悪の秘密結社「NEO-BUTCHER」の構成員。[n]魔法を操る秀才メンバー。分数の計算という偉業を達成した。",
-   "en": "A brainy, magic-wielding member of the evil secret society[n]NEO-BUTCHER. Achieved the great feat of fractions.",
+   "en": "A brainy, magic-wielding member of the evil secret society[n]NEO-BUTCHER. Achieved a great feat: fractions.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3740,7 +3740,7 @@
     25020
    ],
    "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
-   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one and great luck will come... they say.",
+   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one for great luck... they say.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3762,7 +3762,7 @@
     25168
    ],
    "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
-   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one and great luck will come... they say.",
+   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one for great luck... they say.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3784,7 +3784,7 @@
     25316
    ],
    "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
-   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one and great luck will come... they say.",
+   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one for great luck... they say.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3806,7 +3806,7 @@
     25464
    ],
    "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
-   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one and great luck will come... they say.",
+   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one for great luck... they say.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3828,7 +3828,7 @@
     25612
    ],
    "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
-   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one and great luck will come... they say.",
+   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one for great luck... they say.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3850,7 +3850,7 @@
     25760
    ],
    "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
-   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one and great luck will come... they say.",
+   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one for great luck... they say.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3872,7 +3872,7 @@
     25908
    ],
    "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
-   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one and great luck will come... they say.",
+   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one for great luck... they say.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3894,7 +3894,7 @@
     26056
    ],
    "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
-   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one and great luck will come... they say.",
+   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one for great luck... they say.",
    "box": "bestiary_description",
    "status": "done"
   },
@@ -3916,7 +3916,7 @@
     26204
    ],
    "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
-   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one and great luck will come... they say.",
+   "en": "A rare monster of which only a fixed number exist. Fiercer than it[n]looks. Slay one for great luck... they say.",
    "box": "bestiary_description",
    "status": "done"
   }

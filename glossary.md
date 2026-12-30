@@ -46,7 +46,7 @@ Spellings follow the 2019 PC release (Steam achievements and store page), docs/d
 | ブッチャー戦闘員 | Butcher Grunt | - | squeal ブヒ = "Oink!" | - |
 | イーリス | Yiris | - | goddess; イーリス島 = Yiris Island | Iris, Eeris |
 | 姫① / 姫神 | Sacred Princess / Yiris | - | Yiris's title: Sacred Princess Yiris; "Yiris" alone only on the 13-column name tag | Princess God |
-| アルマナ | Almana | - | 慈神 = God of Mercy | - |
+| アルマナ | Almana | - | a goddess: 慈神 = Goddess of Mercy; 神さま of the Church = the Goddess | - |
 | レニオン | Renion | - | 最高神 = Supreme God | Reonion |
 | 緋扇 | Hiogi | - | M. old swordmaster, Kunka's and Saika's teacher | Hisen |
 | アリエッタ | Arietta | - | Felicia's friend, Geolette's mother | - |
@@ -70,7 +70,6 @@ Dungeon names follow the PC release's achievements where they name them.
 | 奈落の顎 / アギト | Hell Maw | - | official | - |
 | ラスタ・バレー | Raster Valley | - | official | Rasta |
 | メルネ湖沼 | Meren Marsh | - | official | - |
-| ネコリス | Nekoris | - | monster (cat + squirrel) | Nekolis |
 | ズーラ砂漠 | Zula Desert | - | official | - |
 | ラウエア山 | Mt. Rauea | - | official "Rauea Mountain" | Lauea |
 | 堕ちたる聖域 | Fell Sanctum | - | official; 虹の聖域 = Rainbow Sanctum | - |
@@ -100,7 +99,8 @@ Dungeon names follow the PC release's achievements where they name them.
 | 羽衣 | Robe | - | 姫①の羽衣 = Sacred Princess's Robe | Plumage |
 | 宝珠 | Orb | - | 虹の宝珠 = Rainbow Orb | - |
 | 「想い」 | feeling | - | the game's key word, in quotes: always "feelings" | - |
-| 継承 | Succession / succeed / inherit | - | passing on the Souls; kills the parents | - |
+| ネコリス | Nekoris | - | monster (cat + squirrel) | Nekolis |
+| 継承 | Succession / succeed / inherit / pass on / passing | - | passing on the Souls; kills the parents | - |
 | ソウル | Soul | - | 魂 = soul | - |
 | 衣心念身 | Unification | - | the rite (official "Unification System") | - |
 | 尖兵 | Vanguard | - | Eclipse's creations | - |

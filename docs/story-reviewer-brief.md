@@ -12,6 +12,7 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 
 ## How to read
 - A box that repeats an earlier one is left out, so a reply may seem missing.
+- `speaker` is the tag in the game's own data and can be wrong there: judge the line, never the tag.
 - `ラルク/シエラ` pairs are alternatives (Larc, then Ciela); so are lines per wife or Maiden. Never a dialogue.
 - `③` draws ♥, `②` ♡, `④` a sweat drop.
 - Where the Japanese mixes innuendo or bodies with childhood, a baby or a small child, the English is a harmless joke on

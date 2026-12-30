@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics work has yet to start.
+- **Phase:** 7. Insert, fit, check: not started. Phase 6 is done.
 - **Done:**
   - Phase 0: repo wired (hook, guard, doctor gate), build/check/smoke commands, PPSSPP headless selfcheck, boot route to prologue text, owner's rulings in `docs/decisions.md`.
   - Phase 1: full verified RE in `docs/re/` (`disc-and-archives.md`, `compression.md`, `text.md`, `font.md`, `graphics.md`) and initial official English spellings in `glossary.md`:
@@ -27,8 +27,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/extract.py`, `tools/mariage_text.py` and `tools/tbl.py` cover 508 VM scripts, 43 distinct tables (81 physical), 461 executable entries and the XMB title. See `docs/re/text.md` §4 for the JSON, pointer units, [n] vs [lf], aliases and 17 data rows. The 383-string recon count missed short labels, punctuation, and text adjacent to binary data.
   - Phase 5 passed. `python -X utf8 tools/markers.py check` exited 0 on `build/agarest_mariage_markers.iso` (30 Dec 2026 18:39 AEDT, SHA-1 `a0aebe71564bf43f0af4d477f725f132e70ad817`). Verified 551 logical pools and every mirrored copy, signed executable hash and title. 42,534 unique markers and 17 preserved constants. The UTF-8 text scans and boxes.py reported zero problems. All 25 project tests passed.
     - PPSSPP captured 32 measured groups in `docs/boxes.tsv` plus the dungeon and four glyph screens. Smoke reached the original prologue graphic in 1,668 frames (108 s, `work/qa/markers/smoke/final.png`). The previous dialogue, tutorial and dungeon failures were resolved by fitting probes to the renderer. See `docs/re/markers.md` for reproduction and limits. The XMB title is verified through metadata. Only the UMD path with a fresh memory stick was tested.
-- **Next:** implement the phase 6 batch adapter and check, then script translation, graphics redraws and independent review. Use `tools/markers.py` for box assignment, formatted widths and line limits. Keep the native half-width font. Dialogue holds 32 decoded characters per line, two lines per page. Preserve tutorial gaps and full names. Widen the 12-cell nameplate if necessary. The backslash code displays a yen sign.
-- **Open bugs:** no outstanding marker crashes on the tested routes. Check fixed ELF slots, resident data growth, longest names and composite prompts again on the English build. The optional install bundle still holds original data. Keep it separate from UMD testing.
+  - Phase 6 passed. `python -X utf8 tools/batches.py check` exits 0: 29,522 entries, 0 problems. The whole script is in English in `script/`; `lint` is clean.
+    - Reviewed by codex (`tools/review.py`): every batch, then all 25 story chapters. `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts` passes. After a script edit run `batches.py chapters`, `qa_gate.py init`, then `review.py recheck CHAPTER ..` for the chapters `todo` lists. Waived findings: `docs/polish.md` (all ticked).
+    - Graphics: `python -X utf8 tools/gfx.py check` reports 127 redrawn, 0 wrong, 0 of the survey left; four save/install icons in `gfx/icons/`. Kept as they are: `docs/decisions.md` D12.
+- **Next (phase 7):**
+  1. `python -X utf8 tools/english.py OUT.iso` builds the English disc. The whole script encodes (133 of 365 letter-pair glyphs, 1,111 of 1,559 squeezed cells) and the DAT text goes in, but the build stops in `insert.patch_elf`: 31 of 461 EBOOT strings are longer than their slot, padding counted (108 bytes in all; the first is `system_17dd58`). Strings may use the zero padding after them (check that nothing points there); relocate the rest, every one has a pointer. No finished English ISO exists yet, so nothing in English has been seen in the emulator.
+  2. The build does not use the graphics yet: wire `gfx.edits` / `gfx.patch` and `gfx/icons/` into `insert.archives`.
+  3. `build.py` still writes the untouched disc to `build/agarest_mariage_en.iso`: make it the English build and keep `build_identity` for its test.
+  4. The optional install bundle `INSDIR/GAME.DAT` still holds the Japanese archives (`docs/re/disc-and-archives.md` §3).
+  5. Tutorial page graphics `x0015`, `x0018`-`x0020`, `x0023`-`x0025` are screenshots of the game: recapture them from the English build.
+- **Limits to keep:** dialogue 2 lines of 42 columns, 32 stored characters a line. Descriptions, quest text and tutorial pages are never squeezed (`english.PLAIN`): squeezing them needed 5,841 cells. Tutorial lines count 30 characters in a 50-column box, so their indents stay full-width blanks. The backslash code draws a yen sign.
+- **Open bugs:** none known on the marker disc. Check resident data growth, the longest names, the 12-cell nameplate and assembled prompts on the English build. An earlier stress disc stopped the CPU at 0x891bdc8 in `menu_equip` and `menu_item` (text cache overflow): test both.
 - **Waiting on the user:**
   - Not blocking: windowed PPSSPP boots the game and its keyboard bindings are set, but no key press was tested: that needs the window in front, which takes over the desktop. Start `tools/ppsspp/PPSSPPWindows64.exe`, load the ISO, press X or Space once.
   - Not blocking: the dump's SHA-1 was not compared with Redump.

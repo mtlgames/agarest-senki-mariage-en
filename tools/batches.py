@@ -128,8 +128,8 @@ def lines(en):
 
 def width(line, entry):
     """8 px columns, squeezed for labels when only that fits (english.fit)."""
-    wide = cells.columns_of(line)
-    if entry.get("box") == "dialogue" or not line or any(c not in ink() for c in line):
+    wide = english.wide(line, entry.get("box"))
+    if entry.get("box") in ("dialogue", *english.PLAIN) or not line or any(c not in ink() for c in line):
         return wide
     return min(wide, -(-cells.squeezed(ink(), line) // 8))
 
@@ -184,7 +184,7 @@ def story(synopsis):
 
 
 def encodable(char):
-    return " " <= char <= "~" or char in "②③④♪"
+    return " " <= char <= "~" or char in "②③④♪\u3000"  # the wide blank indents tutorial pages
 # ---- end of ADAPTER ----
 
 

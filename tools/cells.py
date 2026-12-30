@@ -70,11 +70,13 @@ class Font:
         return chr(self.pairs[two])
 
     def pack(self, line, common):
-        """A line over CHARS characters: replace as few letter pairs as needed, common ones first."""
+        """A line over CHARS characters: replace as few letter pairs as needed, common ones first; a line with too few of
+        those gets pairs of its own while pair() has glyphs left."""
         spare = len(line) - CHARS
         if spare <= 0:
             return line
-        spots = sorted((common[line[i:i + 2]], i) for i in range(len(line) - 1) if line[i:i + 2] in common)
+        two = [line[i:i + 2] for i in range(len(line) - 1)]
+        spots = sorted((common.get(p, len(common)), i) for i, p in enumerate(two) if set(p) <= self.letters.keys())
         taken = set()
         for _, i in spots:
             if len(taken) == spare:

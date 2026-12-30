@@ -27,7 +27,8 @@ Symbols copied as they are: `♪`, `③` (♥), `②` (♡), `④` (sweat drop).
   long word at the break wastes columns. 42: one line only.
 - Other forms: every line has its own limit (`26/26/26`), and the number of lines must stay the same: keep every
   `[n]`, a line may be left empty. Reflow the text over the lines freely. The game can squeeze letters, so `check` accepts
-  about a quarter more than the limit; use that only when the full wording needs it.
+  about a quarter more than the limit; use that only when the full wording needs it. Descriptions (`66/46`, `64`, tutorial
+  and quest text) are never squeezed: their limit is exact.
 - Copy `%d`, `%s`, `[lf]` in the original order. A leading or trailing blank in the Japanese stays.
 
 ## Validate

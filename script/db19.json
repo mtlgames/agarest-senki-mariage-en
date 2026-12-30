@@ -22,7 +22,7 @@
     88
    ],
    "jp": "自分の風耐性が50以上の時、MPが毎ターン10％回復する",
-   "en": "Restores 10% MP each turn if your Wind resistance is 50 or higher",
+   "en": "Restores 10% MP each turn if Wind resistance is 50 or higher",
    "box": "db19_description",
    "status": "done"
   },
@@ -44,7 +44,7 @@
     168
    ],
    "jp": "自分の火耐性が50以上の時、与ダメージが50％上昇する",
-   "en": "Raises damage dealt by 50% if your Fire resistance is 50 or higher",
+   "en": "Raises damage dealt by 50% if Fire resistance is 50 or higher",
    "box": "db19_description",
    "status": "done"
   },
@@ -66,7 +66,7 @@
     248
    ],
    "jp": "自分の地耐性が50以上の時、被ダメージが30％減少する",
-   "en": "Reduces damage taken by 30% if your Earth resistance is 50 or higher",
+   "en": "Reduces damage taken by 30% if Earth resistance is 50 or higher",
    "box": "db19_description",
    "status": "done"
   },
@@ -88,7 +88,7 @@
     328
    ],
    "jp": "自分の水耐性が50以上の時、次の行動までの待ち時間が20％減少する",
-   "en": "Cuts turn wait time by 20% if your Water resistance is 50 or higher",
+   "en": "Cuts turn wait time by 20% if Water resistance is 50 or higher",
    "box": "db19_description",
    "status": "done"
   },
@@ -121,7 +121,7 @@
     488
    ],
    "jp": "戦闘フィールドの地属性度がプラスの時パラメータが度数により上昇",
-   "en": "While the battlefield's Earth level is positive, stats rise with that level",
+   "en": "Stats rise with the battlefield's Earth level while positive",
    "box": "db19_description",
    "status": "done"
   },
@@ -132,7 +132,7 @@
     568
    ],
    "jp": "戦闘フィールドの水属性度がプラスの時パラメータが度数により上昇",
-   "en": "While the battlefield's Water level is positive, stats rise with that level",
+   "en": "Stats rise with the battlefield's Water level while positive",
    "box": "db19_description",
    "status": "done"
   },
@@ -143,7 +143,7 @@
     648
    ],
    "jp": "戦闘フィールドの火属性度がプラスの時パラメータが度数により上昇",
-   "en": "While the battlefield's Fire level is positive, stats rise with that level",
+   "en": "Stats rise with the battlefield's Fire level while positive",
    "box": "db19_description",
    "status": "done"
   },
@@ -154,7 +154,7 @@
     728
    ],
    "jp": "戦闘フィールドの風属性度がプラスの時パラメータが度数により上昇",
-   "en": "While the battlefield's Wind level is positive, stats rise with that level",
+   "en": "Stats rise with the battlefield's Wind level while positive",
    "box": "db19_description",
    "status": "done"
   },
@@ -231,7 +231,7 @@
     1044
    ],
    "jp": "炎道歩行術",
-   "en": "Flame Path Walking",
+   "en": "Flaming Path Walk",
    "box": "db19_name",
    "status": "done"
   },
@@ -275,7 +275,7 @@
     1204
    ],
    "jp": "電磁道歩行術",
-   "en": "Electric Path Walking",
+   "en": "Electrified Path Walk",
    "box": "db19_name",
    "status": "done"
   },
@@ -508,7 +508,7 @@
     1928
    ],
    "jp": "通常攻撃後、同じ敵に対して一定確率で再度通常攻撃を行う",
-   "en": "A normal attack may trigger a second normal attack on the same enemy",
+   "en": "A normal attack may trigger a second one on the same enemy",
    "box": "db19_description",
    "status": "done"
   },
@@ -552,7 +552,7 @@
     2088
    ],
    "jp": "敵の攻撃を受けた時、一定確率で通常攻撃で反撃する",
-   "en": "When attacked by an enemy, chance to counter with a normal attack",
+   "en": "Chance to counter an enemy's attack with a normal attack",
    "box": "db19_description",
    "status": "done"
   },
@@ -618,7 +618,7 @@
     2328
    ],
    "jp": "味方の通常攻撃後、行動順に関係なく低確率で通常攻撃で攻撃する",
-   "en": "Low chance to follow an ally's normal attack with your own, even out of turn",
+   "en": "Low chance of a normal attack after an ally's, even out of turn",
    "box": "db19_description",
    "status": "done"
   },
@@ -662,7 +662,7 @@
     2488
    ],
    "jp": "攻撃対象の中で最も弱い属性で攻撃した場合に、クリティカル率が上がる",
-   "en": "Critical rate rises when attacking with the target's weakest element",
+   "en": "Critical rate rises on attacks with the target's weakest element",
    "box": "db19_description",
    "status": "done"
   },
@@ -706,7 +706,7 @@
     2648
    ],
    "jp": "サポーターのHP回復スキルを受けるとMPも3回復する",
-   "en": "Also restores 3 MP when healed by a Supporter's HP recovery skill",
+   "en": "Also restores 3 MP when a Supporter's skill restores your HP",
    "box": "db19_description",
    "status": "done"
   },
@@ -728,7 +728,7 @@
     2728
    ],
    "jp": "サポーターのHP回復スキルを受けるとMPも6回復する",
-   "en": "Also restores 6 MP when healed by a Supporter's HP recovery skill",
+   "en": "Also restores 6 MP when a Supporter's skill restores your HP",
    "box": "db19_description",
    "status": "done"
   },
@@ -750,7 +750,7 @@
     2808
    ],
    "jp": "サポーターのHP回復スキルを受けるとMPも9回復する",
-   "en": "Also restores 9 MP when healed by a Supporter's HP recovery skill",
+   "en": "Also restores 9 MP when a Supporter's skill restores your HP",
    "box": "db19_description",
    "status": "done"
   },
@@ -772,7 +772,7 @@
     2888
    ],
    "jp": "サポーターのHP回復スキルを受けるとMPも12回復する",
-   "en": "Also restores 12 MP when healed by a Supporter's HP recovery skill",
+   "en": "Also restores 12 MP when a Supporter's skill restores your HP",
    "box": "db19_description",
    "status": "done"
   },
@@ -794,7 +794,7 @@
     2968
    ],
    "jp": "サポーターのHP回復スキルを受けるとMPも15回復する",
-   "en": "Also restores 15 MP when healed by a Supporter's HP recovery skill",
+   "en": "Also restores 15 MP when a Supporter's skill restores your HP",
    "box": "db19_description",
    "status": "done"
   },
@@ -1067,7 +1067,7 @@
     4968
    ],
    "jp": "戦闘不能になるダメージを受けた時、一定確率でHP1で耐える[n]1戦闘につき1回だけ発動　毒・泥固・凍結・炎傷・電痺には無効",
-   "en": "Chance to survive with 1 HP when taking damage that would cause KO[n]Once per battle  Ineffective against Poison, Mudlock, Freeze, Burn, Shock",
+   "en": "Chance to survive with 1 HP when damage would cause KO[n]Once a battle  Not against Poison, Mudlock, Freeze, Burn, Shock",
    "box": "db19_description",
    "status": "done"
   },
@@ -1764,7 +1764,7 @@
     7928
    ],
    "jp": "ADVANTAGE ATTACKが発生し、味方のバトル開始時における行動順が有利に[n]なる",
-   "en": "ADVANTAGE ATTACKs occur, giving allies a better place in the turn[n]order at the start of battle",
+   "en": "ADVANTAGE ATTACKs occur, giving allies a better place in the[n]turn order at the start of battle",
    "box": "db19_description",
    "status": "done"
   },
@@ -1944,7 +1944,7 @@
     8728
    ],
    "jp": "攻撃を受けた時、低確率で攻撃者の待ち時間を倍にする",
-   "en": "When attacked, you have a small chance to double the attacker's wait time",
+   "en": "When attacked, small chance to double the attacker's wait time",
    "box": "db19_description",
    "status": "done"
   },

@@ -23,6 +23,8 @@ WIDTHS = {line.split("\t")[0]: int(line.split("\t")[2])
           for line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf8").splitlines()
           if line and not line.startswith("#")}
 ENGLISH = {"tag": 13}  # columns on the English build, where they differ from the marker measurements
+# Never squeezed: together these texts would take three times the glyphs the font can spare.
+PLAIN = {"bestiary_description", "detail", "quests_description", "tutorial_page"}
 
 
 def load():
@@ -39,20 +41,27 @@ def limits(row):
         if key == "bestiary_description" and i:
             limit = 46
         elif key == "tutorial_page":
-            limit = min(30, width)
+            limit = 30  # characters: wide()
         elif key == "prompt" and i and line in ("は　い", "いいえ"):
             limit = 6
         out.append(limit)
     return out
 
 
-def fit(font, line, limit, name):
+def wide(line, key):
+    """What a line takes of limits(): columns, but on a tutorial page the characters, while its columns fit the box."""
+    columns = cells.columns_of(line)
+    return len(line) if key == "tutorial_page" and columns <= WIDTHS[key] else columns
+
+
+def fit(font, line, limit, name, key):
     """The line as it is, or squeezed when only that fits."""
-    if cells.columns_of(line) <= limit:
+    if wide(line, key) <= limit:
         return line
     odd = [c for c in line if c not in font.ink]
-    if odd or font.width(line) > 8 * limit:
-        raise ValueError(f"{name}: {line!r} is over {limit} columns, squeezed too")
+    plain = key in PLAIN
+    if plain or odd or font.width(line) > 8 * limit:
+        raise ValueError(f"{name}: {line!r} is over {limit} columns{'' if plain else ', squeezed too'}")
     return font.squeeze(line)
 
 
@@ -79,7 +88,10 @@ def finish(docs, font):
                 room = limits(row)
                 if len(parts) // 2 + 1 != len(room):
                     raise ValueError(f"{row['id']}: changed the number of lines")
-                parts[::2] = [fit(font, line, limit, row["id"]) for line, limit in zip(parts[::2], room)]
+                key = markers.group(row)
+                was = re.split(markers.BREAK, row["jp"])[::2]  # a line left empty: see blank above
+                parts[::2] = [fit(font, line, limit, row["id"], key) or (" " if jp else "")
+                              for line, limit, jp in zip(parts[::2], room, was)]
                 texts[row["id"]] = "".join(parts)
     common = cells.common_pairs([line for _, lines in english for line in lines], PAIRS)
     for ids, lines in english:

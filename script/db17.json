@@ -24,7 +24,7 @@
     4728
    ],
    "jp": "魔法攻撃／単体／火　異常：バーサーク　威力：300+RLv×8",
-   "en": "Magic Attack / Single / Fire  Ailment: Berserk  Power: 300+RLv x8",
+   "en": "Magic Attack/Single/Fire  Ailment: Berserk  Power: 300+RLv x8",
    "box": "db17_description",
    "status": "done"
   },
@@ -48,7 +48,7 @@
     4808
    ],
    "jp": "魔法攻撃／単体／火　異常：バーサーク　威力：900+RLv×8",
-   "en": "Magic Attack / Single / Fire  Ailment: Berserk  Power: 900+RLv x8",
+   "en": "Magic Attack/Single/Fire  Ailment: Berserk  Power: 900+RLv x8",
    "box": "db17_description",
    "status": "done"
   },
@@ -72,7 +72,7 @@
     4888
    ],
    "jp": "魔法攻撃／単体／火　異常：バーサーク　威力：1500+RLv×8",
-   "en": "Magic Attack / Single / Fire  Ailment: Berserk  Power: 1500+RLv x8",
+   "en": "Magic Attack/Single/Fire  Ailment: Berserk  Power: 1500+RLv x8",
    "box": "db17_description",
    "status": "done"
   },
@@ -262,7 +262,7 @@
     5448
    ],
    "jp": "バトルフィールドの火属性を強化し、水属性を弱化する",
-   "en": "Strengthens the battlefield's Fire element and weakens its Water element",
+   "en": "Strengthens the battlefield's Fire element and weakens its Water",
    "box": "db17_description",
    "status": "done"
   },
@@ -322,7 +322,7 @@
     5608
    ],
    "jp": "敵全体の火属性を増幅し、水属性を縮小する",
-   "en": "Amplifies the Fire element of all enemies and reduces their Water element",
+   "en": "Amplifies all enemies' Fire element and reduces their Water",
    "box": "db17_description",
    "status": "done"
   },
@@ -521,7 +521,7 @@
     9288
    ],
    "jp": "味方全体のHPを100％回復し、戦闘不能を含む全ての状態異常を治療する",
-   "en": "Restores 100% HP to all allies and cures all ailments, including KO",
+   "en": "Restores 100% HP to all allies and cures all ailments, even KO",
    "box": "db17_description",
    "status": "done"
   },
@@ -543,7 +543,7 @@
     1848
    ],
    "jp": "魔法攻撃／単体／地　異常：泥固　威力：250+RLv×6",
-   "en": "Magic Attack / Single / Earth  Ailment: Mudlock  Power: 250+RLv x6",
+   "en": "Magic Attack/Single/Earth  Ailment: Mudlock  Power: 250+RLv x6",
    "box": "db17_description",
    "status": "done"
   },
@@ -565,7 +565,7 @@
     1928
    ],
    "jp": "魔法攻撃／単体／地　異常：泥固　威力：800+RLv×6",
-   "en": "Magic Attack / Single / Earth  Ailment: Mudlock  Power: 800+RLv x6",
+   "en": "Magic Attack/Single/Earth  Ailment: Mudlock  Power: 800+RLv x6",
    "box": "db17_description",
    "status": "done"
   },
@@ -587,7 +587,7 @@
     2008
    ],
    "jp": "魔法攻撃／単体／地　異常：泥固　威力：1400+RLv×6",
-   "en": "Magic Attack / Single / Earth  Ailment: Mudlock  Power: 1400+RLv x6",
+   "en": "Magic Attack/Single/Earth  Ailment: Mudlock  Power: 1400+RLv x6",
    "box": "db17_description",
    "status": "done"
   },
@@ -633,7 +633,7 @@
     6728
    ],
    "jp": "バトルフィールドの地属性を強化し、風属性を弱化する",
-   "en": "Strengthens the battlefield's Earth element and weakens its Wind element",
+   "en": "Strengthens the battlefield's Earth element and weakens its Wind",
    "box": "db17_description",
    "status": "done"
   },
@@ -657,7 +657,7 @@
     6888
    ],
    "jp": "敵全体の地属性を増幅し、風属性を縮小する",
-   "en": "Amplifies the Earth element of all enemies and reduces their Wind element",
+   "en": "Amplifies all enemies' Earth element and reduces their Wind",
    "box": "db17_description",
    "status": "done"
   },
@@ -837,7 +837,7 @@
     7688
    ],
    "jp": "バトルフィールドの風属性を強化し、地属性を弱化する",
-   "en": "Strengthens the battlefield's Wind element and weakens its Earth element",
+   "en": "Strengthens the battlefield's Wind element and weakens its Earth",
    "box": "db17_description",
    "status": "done"
   },
@@ -861,7 +861,7 @@
     7848
    ],
    "jp": "敵全体の風属性を増幅し、地属性を縮小する",
-   "en": "Amplifies the Wind element of all enemies and reduces their Earth element",
+   "en": "Amplifies all enemies' Wind element and reduces their Earth",
    "box": "db17_description",
    "status": "done"
   },
@@ -970,7 +970,7 @@
     4008
    ],
    "jp": "魔法攻撃／単体／水　異常：凍結　威力：200+RLv×7",
-   "en": "Magic Attack / Single / Water  Ailment: Freeze  Power: 200+RLv x7",
+   "en": "Magic Attack/Single/Water  Ailment: Freeze  Power: 200+RLv x7",
    "box": "db17_description",
    "status": "done"
   },
@@ -993,7 +993,7 @@
     4088
    ],
    "jp": "魔法攻撃／単体／水　異常：凍結　威力：700+RLv×7",
-   "en": "Magic Attack / Single / Water  Ailment: Freeze  Power: 700+RLv x7",
+   "en": "Magic Attack/Single/Water  Ailment: Freeze  Power: 700+RLv x7",
    "box": "db17_description",
    "status": "done"
   },
@@ -1016,7 +1016,7 @@
     4168
    ],
    "jp": "魔法攻撃／単体／水　異常：凍結　威力：1700+RLv×7",
-   "en": "Magic Attack / Single / Water  Ailment: Freeze  Power: 1700+RLv x7",
+   "en": "Magic Attack/Single/Water  Ailment: Freeze  Power: 1700+RLv x7",
    "box": "db17_description",
    "status": "done"
   },
@@ -1106,7 +1106,7 @@
     9368
    ],
    "jp": "バトルフィールドの水属性を強化し、火属性を弱化する",
-   "en": "Strengthens the battlefield's Water element and weakens its Fire element",
+   "en": "Strengthens the battlefield's Water element and weakens its Fire",
    "box": "db17_description",
    "status": "done"
   },
@@ -1130,7 +1130,7 @@
     9528
    ],
    "jp": "敵全体の水属性を増幅し、火属性を縮小する",
-   "en": "Amplifies the Water element of all enemies and reduces their Fire element",
+   "en": "Amplifies all enemies' Water element and reduces their Fire",
    "box": "db17_description",
    "status": "done"
   },
@@ -1262,7 +1262,7 @@
     8088
    ],
    "jp": "魔法攻撃／単体／水　異常：眠り　威力：1500+RLv×6",
-   "en": "Magic Attack / Single / Water  Ailment: Sleep  Power: 1500+RLv x6",
+   "en": "Magic Attack/Single/Water  Ailment: Sleep  Power: 1500+RLv x6",
    "box": "db17_description",
    "status": "done"
   },
@@ -1273,7 +1273,7 @@
     8168
    ],
    "jp": "魔法攻撃／単体／水　異常：凍結　威力：200+RLv×6",
-   "en": "Magic Attack / Single / Water  Ailment: Freeze  Power: 200+RLv x6",
+   "en": "Magic Attack/Single/Water  Ailment: Freeze  Power: 200+RLv x6",
    "box": "db17_description",
    "status": "done"
   },
@@ -1284,7 +1284,7 @@
     8248
    ],
    "jp": "魔法攻撃／単体／水　異常：凍結　威力：700+RLv×6",
-   "en": "Magic Attack / Single / Water  Ailment: Freeze  Power: 700+RLv x6",
+   "en": "Magic Attack/Single/Water  Ailment: Freeze  Power: 700+RLv x6",
    "box": "db17_description",
    "status": "done"
   },
@@ -1295,7 +1295,7 @@
     8328
    ],
    "jp": "魔法攻撃／単体／水　異常：凍結　威力：1300+RLv×6",
-   "en": "Magic Attack / Single / Water  Ailment: Freeze  Power: 1300+RLv x6",
+   "en": "Magic Attack/Single/Water  Ailment: Freeze  Power: 1300+RLv x6",
    "box": "db17_description",
    "status": "done"
   },

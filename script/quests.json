@@ -36,7 +36,7 @@
     84
    ],
    "jp": "仕事に必要な素材が足りなくて[n]困っています。[n]「うたたねの森」で手に入る物[n]なのですが、最近は魔物がうろ[n]つくようになったせいで、自分[n]では採りに行けません。[n]どなたかお願いできませんか？",
-   "en": "I am in trouble: I lack the[n]materials I need for my work.[n]They can be found in Dozy[n]Forest, but with monsters[n]prowling there of late, I[n]can't gather them myself.[n]Would someone please help?",
+   "en": "I am in trouble, short of[n]materials for my work.[n]Dozy Forest has them, but[n]with monsters prowling[n]there of late, I can't[n]gather them myself.[n]Would someone please help?",
    "box": "quests_description",
    "status": "done"
   },
@@ -58,7 +58,7 @@
     156
    ],
    "jp": "また仕事に必要な素材が不足し[n]て困っています。[n]今度の素材はとても美しい糸で[n]「奈落の顎」のどこかにあると[n]いわれています。[n]どなたかご協力をお願いできま[n]せんか？",
-   "en": "Once again I am short of[n]materials for my work.[n]This time I need a very[n]beautiful thread, said to be[n]somewhere in Hell Maw.[n]Would someone please lend[n]me a hand?",
+   "en": "Once again I am short of[n]materials for my work.[n]This time I need a very[n]beautiful thread, said to[n]be somewhere in Hell Maw.[n]Would someone please lend[n]me a hand?",
    "box": "quests_description",
    "status": "done"
   },
@@ -91,7 +91,7 @@
     228
    ],
    "jp": "「奈落の顎」でしか手に入らな[n]い素材が、今後きっと品薄にな[n]るだろうとわたし予想するネ！[n]今のウチに集められるだけ集め[n]ておきたいカラ、取ってきて欲[n]しいヨ。[n]モチロン報酬はそれなりネ！",
-   "en": "A material you only get in[n]Hell Maw will soon be scarce,[n]this I predict, yes yes![n]I want to stock up all I can[n]while I can, so you go fetch[n]for me, okay? Reward is very[n]decent, of course!",
+   "en": "A material only found in[n]Hell Maw will soon be[n]scarce, I predict, yes![n]I want all I can get now,[n]so you go fetch for me,[n]okay? Reward is very[n]decent, of course!",
    "box": "quests_description",
    "status": "done"
   },
@@ -124,7 +124,7 @@
     300
    ],
    "jp": "「ドゥーベ」から「奈落の顎」[n]方面へ少し行った所に、おびた[n]だしい量の毒キノコが繁殖して[n]いるのを発見してしまった！[n]こいつは、空気中に毒の胞子を[n]大量にとばす危険なやつだ。[n]ぜひとも駆除を頼みたい！",
-   "en": "A little way from Dubhe toward[n]Hell Maw, I found a horrific[n]number of poison mushrooms[n]growing! They're a dangerous[n]kind that fills the air with[n]toxic spores. Please, you must[n]exterminate them!",
+   "en": "A little way from Dubhe[n]toward Hell Maw, I found a[n]horrific growth of poison[n]mushrooms! A dangerous[n]kind, filling the air with[n]toxic spores. I beg you,[n]exterminate them!",
    "box": "quests_description",
    "status": "done"
   },
@@ -160,7 +160,7 @@
     372
    ],
    "jp": "ううむ、今一つ納得いく装飾が[n]できん‥‥‥。[n]一服しようと思ったが、材料を[n]切らしてたんじゃった‥‥‥。[n]だれか、持ってきてくれんか？[n]そうしたら、儂のコレクション[n]と貴重な素材をやろう。",
-   "en": "Hrmm, I just can't make a[n]decoration I'm happy with...[n]Thought I'd have a smoke, but[n]I'm out of the makings...[n]Won't someone bring me some?[n]You'll get a piece from my[n]collection and rare materials.",
+   "en": "Hrmm, no decoration I make[n]pleases me... Fancied a[n]smoke, but I'm out of the[n]makings... Won't someone[n]bring some? I'll give you[n]rare materials and a piece[n]from my collection.",
    "box": "quests_description",
    "status": "done"
   },
@@ -195,7 +195,7 @@
     444
    ],
    "jp": "さっき冒険者さんが、貴重なア[n]イテムを探すからって言って、[n]「奈落の顎」に行っちゃったん[n]です。魔物が出て危ないからと[n]止めたんですけど聞いてくれな[n]くて‥‥‥。心配なので、様子[n]を見てきていただけませんか。",
-   "en": "An adventurer just left for[n]Hell Maw to look for a rare[n]item. I tried to stop him,[n]since there are monsters, but[n]he wouldn't listen...[n]I'm worried. Could you please[n]go and see if he's all right?",
+   "en": "An adventurer just left to[n]find a rare item in Hell[n]Maw. I tried to stop him,[n]as monsters roam there,[n]but he wouldn't listen...[n]I'm worried. Could you[n]please check on him?",
    "box": "quests_description",
    "status": "done"
   },
@@ -228,7 +228,7 @@
     516
    ],
    "jp": "今年は天候不順で、みんな楽し[n]みにしてたお菓子の材料が手に[n]入らなくなっているの。[n]魔物からも同じ風味がするもの[n]が取れるから、手に入れたなら[n]譲って欲しいんですけど、お願[n]いできませんか？",
-   "en": "With this year's bad weather,[n]I can't get an ingredient for[n]the sweets everyone's been[n]looking forward to. Monsters[n]drop something with the same[n]flavor, so if you get any,[n]could you let me have it?",
+   "en": "Bad weather this year left[n]me without an ingredient[n]for the sweets everyone[n]looks forward to. Monsters[n]drop one with that flavor,[n]so if you get any, could[n]you let me have it?",
    "box": "quests_description",
    "status": "done"
   },
@@ -261,7 +261,7 @@
     588
    ],
    "jp": "世界に散らばる珍しい物を集め[n]続けて幾星霜‥‥‥今までなぜ[n]この魅力に気づけなかったのか[n]悔やむ毎日だ‥‥‥。[n]冒険者の諸君、ぜひとも最高の[n]状態のものを頼むよ。[n]もちろん、謝礼は弾もう。",
-   "en": "For years I have collected[n]rarities from around the[n]world... How could I have[n]overlooked this one's charm?[n]Adventurers, bring me one[n]in the finest condition.[n]I shall pay handsomely.",
+   "en": "For years I have collected[n]rarities from around the[n]world... How could I have[n]missed this one's charm?[n]Adventurers, bring me one[n]in the finest condition.[n]I shall pay handsomely.",
    "box": "quests_description",
    "status": "done"
   },
@@ -294,7 +294,7 @@
     660
    ],
    "jp": "最近「メルネ湖沼」に、今まで[n]以上に凶暴な魔物が現れたとの[n]報告がありました。[n]非常に危険な任務ですが、退治[n]を買って出てくださる勇敢な方[n]を募集いたします！",
-   "en": "We have had reports of a[n]monster in Meren Marsh, more[n]ferocious than any before it.[n]The job is very dangerous,[n]but we are looking for brave[n]souls willing to slay it!",
+   "en": "We have had reports of a[n]monster in Meren Marsh,[n]fiercer than any before.[n]The job is very dangerous,[n]but we seek brave souls[n]willing to slay it!",
    "box": "quests_description",
    "status": "done"
   },
@@ -327,7 +327,7 @@
     732
    ],
    "jp": "最近「ズーラ砂漠」の魔物が活[n]性化しているようなんだ。[n]砂漠越えする輩も珍しいだろう[n]が、それで商売したいって人間[n]もいるのさ。[n]安全確保のために退治してほし[n]いんだが、誰か頼めないか？",
-   "en": "The monsters in Zula Desert[n]have been getting restless.[n]Not many folks cross the[n]desert, but some of us want to[n]make a living that way.[n]Could someone clear them out[n]to keep the route safe?",
+   "en": "Zula Desert's monsters[n]have been restless lately.[n]Not many cross the desert,[n]but some of us want to[n]make a living that way.[n]Could someone clear them[n]out to make it safe?",
    "box": "quests_description",
    "status": "done"
   },
@@ -349,7 +349,7 @@
     804
    ],
    "jp": "ああ、もう！せっかくまたお会[n]いできたのに、あのお方ったら[n]今度は「メルネ湖沼」に向かっ[n]てしまうなんて‥‥‥。[n]危険だといくら止めても聞いて[n]くれなくて‥‥‥どうか、様子[n]を見てきてください！",
-   "en": "Oh, honestly! We'd only just[n]met again, and now he's gone[n]off to Meren Marsh, of all[n]places... I told him over and[n]over that it's dangerous, but[n]he won't listen... Please, go[n]and see if he's all right!",
+   "en": "Oh, honestly! We only just[n]met again, and now he's[n]off to Meren Marsh! I told[n]him over and over that[n]it's dangerous, but he[n]won't listen... Please, go[n]and see if he's all right!",
    "box": "quests_description",
    "status": "done"
   },
@@ -382,7 +382,7 @@
     876
    ],
    "jp": "超高温・超高圧のもとで精製さ[n]れる稀少鉱石を求めています。[n]活火山の「ラウエア山」ならば[n]条件も揃っているので、きっと[n]見つかると思いますが‥‥‥。[n]協力していただければ、御礼は[n]はずみますよ。",
-   "en": "I seek a rare ore refined[n]under extreme heat and[n]pressure. Mt. Rauea, being an[n]active volcano, has the right[n]conditions, so I am sure it[n]can be found there... Help me,[n]and I will reward you richly.",
+   "en": "I seek a rare ore refined[n]under extreme heat and[n]pressure. Mt. Rauea, an[n]active volcano, has the[n]right conditions, so it[n]must be there... Help me,[n]and I shall pay you well.",
    "box": "quests_description",
    "status": "done"
   },
@@ -404,7 +404,7 @@
     948
    ],
    "jp": "ラウエア山の噴火を鎮めるため[n]には「雨祈の雫」をより強力な[n]マジックアイテムにする必要が[n]あるわ。[n]そのためにはたくさんの素材が[n]必要になるから、まずはこれを[n]頑張って集めてきて欲しいの。",
-   "en": "To calm Mt. Rauea's eruption,[n]we have to make a stronger[n]magic item out of the[n]Rainprayer Drop. That takes a[n]lot of materials, so first,[n]I'd like you to do your best[n]and gather these for me.",
+   "en": "To calm Mt. Rauea's[n]eruption, we must turn the[n]Rainprayer Drop into a[n]stronger magic item. That[n]takes a lot of materials,[n]so first, do your best and[n]gather these for me.",
    "box": "quests_description",
    "status": "done"
   },
@@ -426,7 +426,7 @@
     1020
    ],
    "jp": "次に必要な素材はこれよ。[n]これらの素材が集まれば、強化[n]に必要なものが全てそろうわ。[n]この街のためにも、歪められた[n]精霊たちを元に戻すためにも、[n]もうひと頑張りして「氷結の祈[n]石」を完成させましょう！",
-   "en": "Here's what we need next. Once[n]you have these, we'll have all[n]it takes to reinforce it.[n]For this town, and to restore[n]the warped spirits, let's push[n]a little more and finish the[n]Frozen Prayer Stone!",
+   "en": "Here's what we need next,[n]the last of what it takes[n]to reinforce it. For this[n]town, and to restore the[n]warped spirits, let's push[n]a bit more and finish the[n]Frozen Prayer Stone!",
    "box": "quests_description",
    "status": "done"
   },
@@ -459,7 +459,7 @@
     1092
    ],
    "jp": "火山の噴火が治まったのに、ま[n]だ地震が続いてるから、毎晩怖[n]くて眠れないの‥‥‥。[n]砂漠の砂嵐が急に静かになった[n]とか誰かが言ってたし、なにか[n]天変地異の前触れかもしれない[n]から、誰か調べて！お願い！",
-   "en": "The volcano stopped erupting,[n]but there are still quakes, and[n]I'm too scared to sleep...[n]Someone said the desert storm[n]went quiet all of a sudden.[n]Maybe a disaster is coming, so[n]somebody check! Please!",
+   "en": "The volcano stopped, but[n]there are still quakes and[n]I'm too scared to sleep...[n]I heard the desert storm[n]suddenly went quiet too.[n]Maybe a disaster's coming![n]Somebody check! Please!",
    "box": "quests_description",
    "status": "done"
   },
@@ -481,7 +481,7 @@
     1164
    ],
    "jp": "自分で言うのもなんじゃが、儂[n]の最高傑作となるであろう作品[n]のヒントが閃いた！[n]じゃが、素材の予備が切れての[n]‥‥‥誰か仕入れを頼めんか？[n]代わりに試作品として作ったも[n]のと、貴重な素材をやろう。",
-   "en": "If I do say so myself, I've[n]had a flash of insight for[n]what'll be my masterpiece![n]But I'm out of spares... Will[n]someone stock up for me? I'll[n]give you a prototype I made[n]and some rare materials.",
+   "en": "A flash of insight! This[n]will be my masterpiece, if[n]I do say so myself! But[n]I'm out of spares... Will[n]someone stock up for me?[n]I'll give you a prototype[n]and some rare materials.",
    "box": "quests_description",
    "status": "done"
   },
@@ -517,7 +517,7 @@
     1236
    ],
    "jp": "初めて旅立ちを迎える冒険者の[n]皆様へ。[n]自分が冒険に十分な力をお持ち[n]かどうか、試してみませんか？[n]まずは第一試練として、提示し[n]た品を採ってきてください。",
-   "en": "To all adventurers about to[n]set out for the first time:[n]why not test whether you are[n]strong enough for adventure?[n]As your first trial, please[n]gather the items listed.",
+   "en": "To adventurers setting out[n]for the first time: why[n]not test if you are strong[n]enough for adventure? As[n]your first trial, please[n]gather the items listed.",
    "box": "quests_description",
    "status": "done"
   },
@@ -539,7 +539,7 @@
     1308
    ],
    "jp": "旅立ちを迎える冒険者の皆様、[n]自分が冒険に十分な力をお持ち[n]かどうか、試してみませんか？[n]第二の試練は、提示した魔物の[n]退治です。[n]命の危険を感じたらすぐ戻って[n]来てくださいね！",
-   "en": "To all adventurers about to[n]set out: why not test whether[n]you are strong enough? The[n]second trial is to slay the[n]monsters listed. If you feel[n]your life is in danger, come[n]straight back, please!",
+   "en": "To adventurers setting[n]out: why not test if you[n]are strong enough? Your[n]second trial is to slay[n]the monsters listed. Come[n]straight back if your life[n]is in danger, please!",
    "box": "quests_description",
    "status": "done"
   },
@@ -561,7 +561,7 @@
     1380
    ],
    "jp": "旅立ちを迎える冒険者の皆様、[n]自分が冒険に十分な力をお持ち[n]かどうか、試してみませんか？[n]第三の試練は‥‥‥[n]こちらに提示された品を採って[n]きてください。[n]最後の試練です、頑張って！",
-   "en": "To all adventurers about to[n]set out: why not test whether[n]you are strong enough?[n]The third trial is...[n]Please gather the items[n]listed here. This is the last[n]trial, so do your best!",
+   "en": "To adventurers setting[n]out: why not test if you[n]are strong enough?[n]The third trial is...[n]Please gather the items[n]listed here. It's the last[n]trial, so do your best!",
    "box": "quests_description",
    "status": "done"
   },
@@ -583,7 +583,7 @@
     1452
    ],
    "jp": "最近この付近で、強盗団に乗合[n]馬車が襲われる事件が多発し、[n]大変な損害がでております。[n]腕に覚えのある皆様は事件解決[n]に協力をお願いいたします。[n]なお、強盗団は森を根城に活動[n]しているものと思われます。",
-   "en": "Of late, a gang of bandits has[n]robbed coach after coach in[n]this area, with heavy losses.[n]We ask all with skill at arms[n]to help resolve this matter.[n]The gang is believed to have[n]its den in the forest.",
+   "en": "Of late, a bandit gang has[n]robbed coach after coach[n]nearby, with heavy losses.[n]We ask all with skill at[n]arms to help resolve this.[n]The gang's den is believed[n]to be in the forest.",
    "box": "quests_description",
    "status": "done"
   },
@@ -616,7 +616,7 @@
     1524
    ],
    "jp": "私の夫が、「神殿」に隠された[n]謎を解き明かすんだ！と言って[n]出て行ってしまったんです。[n]また、傷だらけで帰ってくるん[n]じゃないかと心配で‥‥‥。[n]どうか、見つけて連れ戻して来[n]てくださいませんか。",
-   "en": "My husband ran off, saying[n]he'll solve the riddle hidden[n]in the temple! I'm so worried[n]he'll come home covered in[n]wounds again... Please, could[n]you find him and bring him[n]back to me?",
+   "en": "My husband ran off, saying[n]he'll solve the riddle[n]hidden in the temple! I'm[n]so worried he'll come home[n]covered in wounds again...[n]Please, could you find him[n]and bring him back to me?",
    "box": "quests_description",
    "status": "done"
   },
@@ -649,7 +649,7 @@
     1596
    ],
    "jp": "おうおうおう、今年もこの季節[n]がやってきたなぁ！[n]ドドンと夜空に大輪の花を咲か[n]せるのが俺の仕事、なんだが‥[n]‥‥材料が足りねえんだな。[n]台地でとれるから、ちょっくら[n]調達してきてくれねえかい？",
-   "en": "Hey, hey, hey! It's that time[n]of year again! Boom! Big ol'[n]flowers blooming in the night[n]sky, that's my job! Only...[n]I'm short on materials, see.[n]You get 'em on the plateau, so[n]how's about fetching me some?",
+   "en": "Hey, hey, hey! It's that[n]time of year again! Boom![n]Big ol' flowers blooming[n]in the night sky, that's[n]my job! Only, I'm short on[n]materials. The plateau's[n]got 'em, so fetch me some?",
    "box": "quests_description",
    "status": "done"
   },
@@ -682,7 +682,7 @@
     1668
    ],
    "jp": "「ゲデヒト台地」の魔物と「ベ[n]ルデ岩洞」の魔物から採れる素[n]材をいくつか採ってきて。[n]でも、このことは一切他言無用[n]よ‥‥‥それを使って何をする[n]かって？それは、知らない方が[n]身のためよ。フフフ‥‥‥。",
-   "en": "Get me some materials from the[n]monsters of Gedecht Plateau[n]and Verde Cave. But not a[n]word of this to anyone...[n]What will I do with them? You[n]are better off not knowing.[n]Heh heh heh...",
+   "en": "Get me materials from the[n]monsters of Gedecht[n]Plateau and Verde Cave.[n]Not a word to anyone...[n]What will I do with them?[n]You are better off not[n]knowing. Heh heh heh...",
    "box": "quests_description",
    "status": "done"
   },
@@ -716,7 +716,7 @@
     1740
    ],
    "jp": "ここ最近、貯水池の周囲であや[n]しい集団が目撃されています。[n]大切な水源におかしなことをさ[n]れないように、貯水池のまわり[n]を巡回警備してくれる方を若干[n]名募集中です。",
-   "en": "A suspicious group has been[n]seen around the reservoir of[n]late. We need a few people to[n]patrol the area, so that[n]nothing strange is done to[n]our precious water source.",
+   "en": "Of late, a suspicious[n]group has been seen around[n]the reservoir. We need a[n]few people to patrol it,[n]so nothing strange is done[n]to our vital water source.",
    "box": "quests_description",
    "status": "done"
   },
@@ -738,7 +738,7 @@
     1812
    ],
    "jp": "当街近辺に凶悪な魔物が出現し[n]街道を行き交う人々の危険が増[n]しています。[n]街や旅人の安全を確保するため[n]にも、魔物の討伐をお願いでき[n]る強者を募集中です。",
-   "en": "Vicious monsters now appear[n]near our town, endangering[n]travelers on the road. We[n]seek strong fighters to slay[n]them and keep our town and[n]its travelers safe.",
+   "en": "Vicious monsters now roam[n]near our town, endangering[n]travelers on the road. To[n]keep town and travelers[n]safe, we seek strong[n]fighters to slay them.",
    "box": "quests_description",
    "status": "done"
   },
@@ -760,7 +760,7 @@
     1884
    ],
    "jp": "最高傑作を追い求めて２０年。[n]何か、何かが足りんのじゃ‥‥[n]そうだ！人の作品をみて刺激を[n]受けるのはどうじゃ！？[n]これぞというものを持ってきて[n]くれた者には、儂のコレクショ[n]ンと貴重な素材をやるぞい。",
-   "en": "Twenty years I've chased my[n]masterpiece. Something's still[n]missing... Aha! Perhaps other[n]artists' work will inspire me![n]Bring me something special[n]and I'll give you my collection[n]and some rare materials!",
+   "en": "Twenty years chasing my[n]masterpiece, yet something[n]is missing... Aha! Might[n]others' art inspire me?[n]Bring me something special[n]and my collection and some[n]rare materials are yours!",
    "box": "quests_description",
    "status": "done"
   },
@@ -793,7 +793,7 @@
     1956
    ],
    "jp": "あの、僕には幼馴染の許嫁がい[n]るんだけど‥‥‥今度、彼女が[n]好きな石で作った首飾りを結婚[n]の証に贈りたいんだ。[n]でも、石のある場所には魔物が[n]いっぱいだから‥‥‥代わりに[n]採ってきてくれないかな？",
-   "en": "Um, I'm engaged to my dear[n]childhood friend... As proof[n]of marriage, I want to give her[n]a necklace of the stone she[n]loves. But the place it's found[n]is full of monsters... Could[n]you go and get it for me?",
+   "en": "Um, my childhood friend[n]and I are engaged... As[n]proof of marriage, I want[n]to give her a necklace of[n]her favorite stone, but[n]monsters swarm the site...[n]Could you get it for me?",
    "box": "quests_description",
    "status": "done"
   },
@@ -826,7 +826,7 @@
     2028
    ],
    "jp": "俺は、珍獣をハントするために[n]冒険者になって、世界中の珍獣[n]を捕まえてきたんだ。[n]この近くにある「槍氷連峰」に[n]も珍獣がいるらしいから、どち[n]らが多くハントできるか、勝負[n]しないかい？",
-   "en": "I took up adventuring to hunt[n]rare beasts, and I've caught[n]them all over the world.[n]I hear there are some in the[n]Frost Mountains near here, so[n]how about a contest to see[n]which of us can hunt more?",
+   "en": "I took up adventuring to[n]hunt rare beasts, and have[n]worldwide. I hear the[n]Frost Mountains nearby[n]have some. How about a[n]contest to see which of us[n]can hunt more?",
    "box": "quests_description",
    "status": "done"
   },
@@ -837,7 +837,7 @@
     2092
    ],
    "jp": "岩棚の魔物退治",
-   "en": "Ledge Monster Hunt",
+   "en": "Star Point Hunt",
    "box": "quests_title",
    "status": "done"
   },
@@ -859,7 +859,7 @@
     2100
    ],
    "jp": "ミザールからメラクへと拓けた[n]山道には、まだまだ魔物が多く[n]物流の妨げになっています。[n]冒険者の皆様には、これの駆除[n]をお願いいたします。[n]我こそは、という強者の応募を[n]お待ちしております。",
-   "en": "The mountain road cleared[n]from Mizar to Merak still has[n]many monsters, which hinder[n]trade. We ask all adventurers[n]to help exterminate them.[n]If you think you are strong[n]enough, we await you.",
+   "en": "The new mountain road from[n]Mizar to Merak still has[n]many monsters, hindering[n]trade. Adventurers, please[n]help exterminate them. If[n]you think you are strong[n]enough, we await you.",
    "box": "quests_description",
    "status": "done"
   },
@@ -892,7 +892,7 @@
     2172
    ],
    "jp": "私には世界一のファッションデ[n]ザイナーになるという夢があり[n]ます！その第一歩として、今度[n]開かれるコンテストに出場する[n]ための服の素材が、どうしても[n]必要なんです！私の夢に力を貸[n]していただけませんか？",
-   "en": "My dream is to become the best[n]fashion designer in the world![n]My first step is to enter an[n]upcoming contest, but I need[n]these materials to make my[n]outfit! Could you help make[n]my dream come true?",
+   "en": "I dream of becoming the[n]world's best fashion[n]designer! My first step is[n]an upcoming contest, but I[n]need these materials for[n]my outfit! Could you help[n]make my dream come true?",
    "box": "quests_description",
    "status": "done"
   },
@@ -914,7 +914,7 @@
     2244
    ],
    "jp": "「槍氷連峰」に行ってくるって[n]父さんが出て行っちゃったの！[n]「最後を飾るのにふさわしい」[n]とかなんとか言ってたから余計[n]に心配で‥‥‥魔物に襲われる[n]前に連れ戻して！お願い！",
-   "en": "Dad went off to the Frost[n]Mountains! He said something[n]like \"a fitting place for my[n]grand finale\", so I'm even[n]more worried... Bring him back[n]before he's attacked! Please!",
+   "en": "Dad went off to the Frost[n]Mountains! He mentioned \"a[n]fitting place for my grand[n]finale\"! I'm so worried...[n]Bring him back before[n]monsters get him! Please!",
    "box": "quests_description",
    "status": "done"
   },
@@ -947,7 +947,7 @@
     2316
    ],
    "jp": "村で疫病が流行って大変困って[n]おりますじゃ。[n]薬をつくろうにも、材料がなか[n]なか手に入らず途方に暮れてお[n]ります‥‥‥。[n]お礼はしますので、どなたか、[n]どうか、お助け下され‥‥‥。",
-   "en": "A plague is spreading in our[n]village, and we are in dire[n]straits. We would make a cure,[n]but the ingredients are so[n]hard to get, we are at a loss.[n]I shall reward you, so please,[n]somebody, please help us...",
+   "en": "A plague grips our village[n]and we are in dire need.[n]We would make a cure, but[n]its ingredients are so[n]hard to get, we despair...[n]I shall reward you, so[n]somebody, please help...",
    "box": "quests_description",
    "status": "done"
   },
@@ -980,7 +980,7 @@
     2388
    ],
    "jp": "あとは‥‥この素材さえあれば[n]私の研究は完成するはずだ。[n]「魔物を退ける強力な結界」[n]いよいよ、それが実を結ぶ日が[n]やってくる。[n]人々が魔物に怯えて暮らす日々[n]もこれで終わりを告げるのだ！",
-   "en": "Now... with just this material,[n]my research will be complete.[n]\"A strong barrier to repel[n]monsters\": the day it bears[n]fruit is coming at last. No[n]more shall people live their[n]days in fear of monsters!",
+   "en": "Now... just this material,[n]and my research is done.[n]\"A strong barrier to repel[n]monsters\" is at last about[n]to bear fruit. No longer[n]shall people live in fear[n]of monsters!",
    "box": "quests_description",
    "status": "done"
   },
@@ -1013,7 +1013,7 @@
     2460
    ],
    "jp": "またしてもやられた！最近ウチ[n]の畑が、魔物に荒らされ放題で[n]育てた作物が台無しだ！[n]魔物はどうやら街の北東にある[n]塔から来ているようだが‥‥‥[n]誰ぞ、もう畑を荒らさんように[n]退治してきてくれまいか？",
-   "en": "They got us again! Monsters[n]keep ravaging our field these[n]days, and our crops are[n]ruined! They seem to be from[n]the tower northeast of town...[n]Won't somebody slay them so[n]they leave our field alone?",
+   "en": "They got us again! Lately[n]monsters ravage our field[n]and ruin our crops! They[n]seem to come from the[n]tower northeast of town...[n]Won't somebody slay them[n]to spare our field?",
    "box": "quests_description",
    "status": "done"
   },
@@ -1046,7 +1046,7 @@
     2532
    ],
    "jp": "弟が、私の病を治す薬を採りに[n]塔へ行って、そのまま帰らぬ人[n]となりました‥‥‥。[n]弟の最期は一緒に行った友人が[n]看取ってくれましたが、私は悔[n]しくてたまりません‥‥‥どう[n]か、弟の仇を討ってください！",
-   "en": "My little brother went to the[n]tower for medicine to cure me.[n]He died there... A friend who[n]went with him stayed by his[n]side until the end. I can't[n]bear how unfair it all is...[n]Please, avenge my brother!",
+   "en": "My little brother died at[n]the tower, seeking a cure[n]for me... The friend he[n]went with was at his side[n]to the last, but I can't[n]bear how unfair it is...[n]Please, avenge my brother!",
    "box": "quests_description",
    "status": "done"
   },
@@ -1068,7 +1068,7 @@
     2604
    ],
    "jp": "最高傑作の完成まで、あと一息[n]なんじゃが、最後の決め手に欠[n]けておる‥‥‥そこでもう一度[n]これぞという作品と、素材を調[n]達してきてくれんか？[n]手伝ってくれたら、礼に完成し[n]た儂の最高傑作をやろう！",
-   "en": "My masterpiece is a step from[n]done, but it lacks that final[n]touch... So could you get me[n]one more truly fine work, and[n]the materials too? Help me,[n]and in thanks, my finished[n]masterpiece is yours!",
+   "en": "My masterpiece is nearly[n]done, but it lacks that[n]final touch... Could you[n]get me one more fine work[n]and the materials? In[n]thanks, my finished[n]masterpiece is yours!",
    "box": "quests_description",
    "status": "done"
   },
@@ -1101,7 +1101,7 @@
     2676
    ],
    "jp": "【注：勇者一行限定！！】[n]私と一緒に「星の岩棚」へ向か[n]っていただきます。[n]詳細については、直接お話しい[n]たしますわ‥‥‥。",
-   "en": "(Note: Hero's party only!!)[n]You will accompany me to[n]Star Point.[n]I shall tell you the details[n]in person...",
+   "en": "(Note: Hero's party[n]only!!) You will accompany[n]me to Star Point. I shall[n]tell you the details in[n]person...",
    "box": "quests_description",
    "status": "done"
   },
@@ -1134,7 +1134,7 @@
     2748
    ],
    "jp": "休眠状態でおったのを無理やり[n]起こされたせいで、乏しい魔力[n]をたくさん使うてしまったでは[n]ないか。[n]停止する前に、散らばっておる[n]わらわの身体部品を探し出し、[n]必ずここへ持ってくるのじゃ。",
-   "en": "You woke me from dormancy by[n]force, and see how much of my[n]scant magic power it cost me![n]Before I shut down, find the[n]scattered parts of my body,[n]and be certain to bring them[n]back here to me.",
+   "en": "You forced me from slumber[n]and it cost me so much of[n]my scant magic power![n]Before I shut down, find[n]my scattered body parts,[n]and be certain to bring[n]them back here to me.",
    "box": "quests_description",
    "status": "done"
   }

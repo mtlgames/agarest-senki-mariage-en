@@ -7,6 +7,7 @@ import pytest
 
 sys.path.append(str(Path(__file__).resolve().parents[1] / "tools"))
 import cells
+import english
 import insert
 import mariage_lz as lz
 import mariage_text as mt
@@ -41,6 +42,15 @@ def test_squeeze_width_and_reuse(font):
     out = font.squeeze(text)
     assert len(out) == -(-font.width(text) // 16)
     assert font.squeeze(text) == out and len(font.cells) == len(out)
+
+
+def test_tutorial_lines_count_characters_and_descriptions_never_squeeze(font):
+    page = "\u3000" * 6 + "x" * 24
+    assert english.wide(page, "tutorial_page") == 30 and english.fit(font, page, 30, "id", "tutorial_page") == page
+    assert english.wide("\u3000" * 22 + "x" * 7, "tutorial_page") == 51  # over the 50-column box
+    assert len(english.fit(font, "x" * 24, 18, "id", "item")) == 9
+    with pytest.raises(ValueError):
+        english.fit(font, "x" * 24, 18, "id", "detail")
 
 
 def test_wrap_keeps_forced_breaks():

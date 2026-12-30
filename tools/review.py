@@ -4,6 +4,8 @@
                                        pairs file, <group>.md the report
     python -X utf8 tools/review.py story [CHAPTER ..]   chapters with no current verdict (qa_gate.py): report to
                                        work/qa/story/reports/<chapter>.md, verdict to work/qa/story/verdicts/
+    python -X utf8 tools/review.py recheck [CHAPTER ..]   the same after fixes, with the report before (kept in
+                                       reports/last/) and docs/polish.md's waivers
     python -X utf8 tools/review.py fixes GROUP|CHAPTER ..   the suggested lines of a report as work/review/fix_<name>.tsv, Minors too:
                                        rows for `batches.py fix`; a file that exists is kept (hand-edited)
 
@@ -23,6 +25,13 @@ from skill import SCRIPTS
 AGENT = "codex"
 JOBS = 4
 STORY = ROOT / "work/qa/story"
+POLISH = ROOT / "docs/polish.md"
+RECHECK = """This chapter was reviewed before and its English changed since. Read it all again and judge:
+1. Each Critical and Important finding of the earlier report: is the problem gone? The fix may word it differently. A waived
+   finding (the WAIVED list gives the reason) is settled: don't raise it again.
+2. The changed lines where they stand: does each follow from its neighbours?
+3. Anything else only when it is Critical, or Important beyond doubt: a player would misread the story or a joke or big moment
+   fails. Wording you would merely prefer is Minor."""
 DOCS = ("glossary.md", "docs/style-reference.md", "docs/synopsis.md")
 ISSUE = re.compile(r"^[-*\s]*`?(?:>> )?((?:[a-z]+\d*|bestiary|credits)_[0-9a-f]{4,6})`?(.*)$")
 
@@ -32,20 +41,23 @@ def run(*args, **more):
                           capture_output=True, **more)
 
 
-def ask(brief, text, report):
+def ask(brief, text, report, *more):
     """The report, reviewed once. Raises when the agent gives none or didn't read to the end."""
     if not report.exists():
         parts = [(ROOT / brief).read_text(encoding="utf-8"),
-                 "Everything you need is in this message; open no files. Reports without the END count are rejected."]
+                 "Everything you need is in this message; open no files. Reports without the END count are rejected.", *more]
         parts += [f"===== {name} =====\n{(ROOT / name).read_text(encoding='utf-8')}" for name in DOCS]
         body = text.read_text(encoding="utf-8")
         parts.append(f"===== THE TEXT TO REVIEW: {text.name} =====\n{body}")
         report.parent.mkdir(parents=True, exist_ok=True)
         part = report.with_suffix(".part")
         done = run(Path(SCRIPTS) / "review_agent.py", AGENT, "--out", part, "--timeout", "3000", input="\n\n".join(parts))
-        if done.returncode or "### Assessment" not in part.read_text(encoding="utf-8"):
+        said = part.read_text(encoding="utf-8") if part.exists() else ""
+        said = re.sub(r"^#+ Assessment", "### Assessment", said, flags=re.M)  # the level qa_gate.py looks for
+        if done.returncode or "### Assessment" not in said:
             raise RuntimeError(f"{report.stem}: {done.stdout[-300:]} {done.stderr[-300:]}")
-        part.replace(report)
+        report.write_text(said, encoding="utf-8", newline="\n")
+        part.unlink()
     return report
 
 
@@ -60,12 +72,22 @@ def batches(group):
     return ask("docs/reviewer-brief.md", text, text.with_suffix(".md"))
 
 
-def story(chapter):
-    report = ask("docs/story-reviewer-brief.md", STORY / f"chapters/{chapter}.txt", STORY / f"reports/{chapter}.md")
+def story(chapter, *more):
+    report = ask("docs/story-reviewer-brief.md", STORY / f"chapters/{chapter}.txt", STORY / f"reports/{chapter}.md", *more)
     done = run(Path(SCRIPTS) / "qa_gate.py", "verdict", report, STORY / f"verdicts/{chapter}.tsv")
     if done.returncode:
         raise RuntimeError(done.stdout + done.stderr)
     return report
+
+
+def recheck(chapter):
+    """The chapter read again after its fixes, with the report they came from and what was waived."""
+    report, last = STORY / f"reports/{chapter}.md", STORY / f"reports/last/{chapter}.md"
+    if report.exists():
+        last.parent.mkdir(exist_ok=True)
+        report.replace(last)
+    return story(chapter, RECHECK, f"===== THE EARLIER REPORT =====\n{last.read_text(encoding='utf-8')}",
+                 f"===== WAIVED =====\n{POLISH.read_text(encoding='utf-8')}")
 
 
 def issues(report):
@@ -91,16 +113,17 @@ def fixes(groups):
 
 
 def main(args):
-    if len(args) < 1 or args[0] not in ("batches", "story", "fixes"):
+    jobs = {"batches": batches, "story": story, "recheck": recheck}
+    if len(args) < 1 or args[0] not in (*jobs, "fixes"):
         sys.exit(__doc__)
     what, names = args[0], args[1:]
     if what == "fixes":
         return fixes(names)
-    if what == "story" and not names:
+    if what != "batches" and not names:
         names = [p.stem for p in sorted((STORY / "chapters").glob("*.txt"))]
     failed = 0
     with ThreadPoolExecutor(JOBS) as pool:
-        for name, job in [(n, pool.submit(batches if what == "batches" else story, n)) for n in names]:
+        for name, job in [(n, pool.submit(jobs[what], n)) for n in names]:
             try:
                 found = [level for level, *_ in issues(job.result())]
                 print(name, {level: found.count(level) for level in sorted(set(found))}, flush=True)

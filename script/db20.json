@@ -2801,7 +2801,7 @@
     30168
    ],
    "jp": "魔法攻撃／全体／地　トラップ攻撃[n]味方がマイナス耐性の属性攻撃を受けると発動する",
-   "en": "Magic Attack / All / Earth[n]Trap Attack  Triggers when an ally is hit by an element it's weak to",
+   "en": "Magic Attack / All / Earth[n]Trap Attack  Triggers when an element hits an ally weak to it",
    "box": "db20_description",
    "status": "done"
   },
@@ -2824,7 +2824,7 @@
     31928
    ],
    "jp": "魔法攻撃／全体／水　トラップ攻撃　バトルフィールドの属性を変動する[n]と発動する　バトルフィールドの水属性を弱化し、火属性を強化する",
-   "en": "Magic Attack / All / Water  Weakens battlefield Water, boosts Fire[n]Trap Attack  Triggers when the battlefield's elements change",
+   "en": "Magic Attack / All / Water  Weakens field Water, boosts Fire[n]Trap Attack  Triggers when the battlefield's elements change",
    "box": "db20_description",
    "status": "done"
   },
@@ -2903,7 +2903,7 @@
     32248
    ],
    "jp": "魔法攻撃／単体／風　トラップ攻撃[n]味方がマイナス耐性の属性攻撃を受けると発動する",
-   "en": "Magic Attack / Single / Wind[n]Trap Attack  Triggers when an ally is hit by an element it's weak to",
+   "en": "Magic Attack / Single / Wind[n]Trap Attack  Triggers when an element hits an ally weak to it",
    "box": "db20_description",
    "status": "done"
   },
@@ -2939,7 +2939,7 @@
     31288
    ],
    "jp": "魔法攻撃／単体／光　トラップ攻撃[n]味方がマイナス耐性の属性攻撃を受けると発動する",
-   "en": "Magic Attack / Single / Light[n]Trap Attack  Triggers when an ally is hit by an element it's weak to",
+   "en": "Magic Attack / Single / Light[n]Trap Attack  Triggers when an element hits an ally weak to it",
    "box": "db20_description",
    "status": "done"
   },
@@ -2961,7 +2961,7 @@
     30808
    ],
    "jp": "魔法攻撃／全体／光　トラップ攻撃　バトルフィールドの属性を変動する[n]と発動する　バトルフィールドの光属性を弱化し、闇属性を強化する",
-   "en": "Magic Attack / All / Light  Weakens battlefield Light, boosts Dark[n]Trap Attack  Triggers when the battlefield's elements change",
+   "en": "Magic Attack / All / Light  Weakens field Light, boosts Dark[n]Trap Attack  Triggers when the battlefield's elements change",
    "box": "db20_description",
    "status": "done"
   },
@@ -3080,7 +3080,7 @@
     34088
    ],
    "jp": "魔法攻撃／全体／闇　トラップ攻撃　バトルフィールドの属性を変動する[n]と発動する　バトルフィールドの闇属性を弱化し、光属性を強化する",
-   "en": "Magic Attack / All / Dark  Weakens battlefield Dark, boosts Light[n]Trap Attack  Triggers when the battlefield's elements change",
+   "en": "Magic Attack / All / Dark  Weakens field Dark, boosts Light[n]Trap Attack  Triggers when the battlefield's elements change",
    "box": "db20_description",
    "status": "done"
   },
@@ -3124,7 +3124,7 @@
     31528
    ],
    "jp": "魔法攻撃／全体／闇　トラップ攻撃[n]味方がマイナス耐性の属性攻撃を受けると発動する",
-   "en": "Magic Attack / All / Dark[n]Trap Attack  Triggers when an ally is hit by an element it's weak to",
+   "en": "Magic Attack / All / Dark[n]Trap Attack  Triggers when an element hits an ally weak to it",
    "box": "db20_description",
    "status": "done"
   },
@@ -3202,7 +3202,7 @@
     31848
    ],
    "jp": "魔法攻撃／全体／水　トラップ攻撃[n]味方がマイナス耐性の属性攻撃を受けると発動する",
-   "en": "Magic Attack / All / Water[n]Trap Attack  Triggers when an ally is hit by an element it's weak to",
+   "en": "Magic Attack / All / Water[n]Trap Attack  Triggers when an element hits an ally weak to it",
    "box": "db20_description",
    "status": "done"
   },
@@ -3319,7 +3319,7 @@
     34248
    ],
    "jp": "魔法攻撃／全体／火　トラップ攻撃　バトルフィールドの属性を変動する[n]と発動する　バトルフィールドの火属性を弱化し、水属性を強化する",
-   "en": "Magic Attack / All / Fire  Weakens battlefield Fire, boosts Water[n]Trap Attack  Triggers when the battlefield's elements change",
+   "en": "Magic Attack / All / Fire  Weakens field Fire, boosts Water[n]Trap Attack  Triggers when the battlefield's elements change",
    "box": "db20_description",
    "status": "done"
   },

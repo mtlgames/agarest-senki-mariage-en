@@ -195,7 +195,7 @@
     648
    ],
    "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：500+RLv×4[n]敵がコマンドタイプのスキルを使用すると発動する",
-   "en": "Magic Attack / Single / Earth  Ailment: Mudlock  Trap  Power: 500+RLv x4[n]Triggers when an enemy uses a command-type skill",
+   "en": "Magic Attack / Single / Earth  Mudlock  Trap  Power: 500+RLv x4[n]Triggers when an enemy uses a command-type skill",
    "box": "db18_description",
    "status": "done"
   },
@@ -218,7 +218,7 @@
     728
    ],
    "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：1400+RLv×4[n]敵がコマンドタイプのスキルを使用すると発動する",
-   "en": "Magic Attack / Single / Earth  Ailment: Mudlock  Trap  Power: 1400+RLv x4[n]Triggers when an enemy uses a command-type skill",
+   "en": "Magic Attack / Single / Earth  Mudlock  Trap  Power: 1400+RLv x4[n]Triggers when an enemy uses a command-type skill",
    "box": "db18_description",
    "status": "done"
   },
@@ -241,7 +241,7 @@
     808
    ],
    "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：2400+RLv×4[n]敵がコマンドタイプのスキルを使用すると発動する",
-   "en": "Magic Attack / Single / Earth  Ailment: Mudlock  Trap  Power: 2400+RLv x4[n]Triggers when an enemy uses a command-type skill",
+   "en": "Magic Attack / Single / Earth  Mudlock  Trap  Power: 2400+RLv x4[n]Triggers when an enemy uses a command-type skill",
    "box": "db18_description",
    "status": "done"
   },
@@ -459,7 +459,7 @@
     1608
    ],
    "jp": "魔法攻撃／単体／水　異常：封印　トラップ　威力：500+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
-   "en": "Magic Attack / Single / Water  Ailment: Seal  Trap  Power: 500+RLv x5[n]Triggers when an enemy uses a command-type skill",
+   "en": "Magic Attack / Single / Water  Seal  Trap  Power: 500+RLv x5[n]Triggers when an enemy uses a command-type skill",
    "box": "db18_description",
    "status": "done"
   },
@@ -481,7 +481,7 @@
     1688
    ],
    "jp": "魔法攻撃／単体／水　異常：封印　トラップ　威力：1400+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
-   "en": "Magic Attack / Single / Water  Ailment: Seal  Trap  Power: 1400+RLv x5[n]Triggers when an enemy uses a command-type skill",
+   "en": "Magic Attack / Single / Water  Seal  Trap  Power: 1400+RLv x5[n]Triggers when an enemy uses a command-type skill",
    "box": "db18_description",
    "status": "done"
   },
@@ -503,7 +503,7 @@
     1768
    ],
    "jp": "魔法攻撃／単体／水　異常：封印　トラップ　威力：2400+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
-   "en": "Magic Attack / Single / Water  Ailment: Seal  Trap  Power: 2400+RLv x5[n]Triggers when an enemy uses a command-type skill",
+   "en": "Magic Attack / Single / Water  Seal  Trap  Power: 2400+RLv x5[n]Triggers when an enemy uses a command-type skill",
    "box": "db18_description",
    "status": "done"
   },
@@ -538,7 +538,7 @@
     2568
    ],
    "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：500+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
-   "en": "Magic Attack / Single / Earth  Ailment: Mudlock  Trap  Power: 500+RLv x5[n]Triggers when an enemy uses a command-type skill",
+   "en": "Magic Attack / Single / Earth  Mudlock  Trap  Power: 500+RLv x5[n]Triggers when an enemy uses a command-type skill",
    "box": "db18_description",
    "status": "done"
   },
@@ -549,7 +549,7 @@
     2648
    ],
    "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：1400+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
-   "en": "Magic Attack / Single / Earth  Ailment: Mudlock  Trap  Power: 1400+RLv x5[n]Triggers when an enemy uses a command-type skill",
+   "en": "Magic Attack / Single / Earth  Mudlock  Trap  Power: 1400+RLv x5[n]Triggers when an enemy uses a command-type skill",
    "box": "db18_description",
    "status": "done"
   },
@@ -560,7 +560,7 @@
     2728
    ],
    "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：2400+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
-   "en": "Magic Attack / Single / Earth  Ailment: Mudlock  Trap  Power: 2400+RLv x5[n]Triggers when an enemy uses a command-type skill",
+   "en": "Magic Attack / Single / Earth  Mudlock  Trap  Power: 2400+RLv x5[n]Triggers when an enemy uses a command-type skill",
    "box": "db18_description",
    "status": "done"
   },
@@ -582,7 +582,7 @@
     3528
    ],
    "jp": "魔法攻撃／全体／水　異常：スロー　トラップ　威力：2400+RLv×4[n]敵がコマンドタイプのスキルを使用すると発動する",
-   "en": "Magic Attack / All / Water  Ailment: Slow  Trap  Power: 2400+RLv x4[n]Triggers when an enemy uses a command-type skill",
+   "en": "Magic Attack / All / Water  Slow  Trap  Power: 2400+RLv x4[n]Triggers when an enemy uses a command-type skill",
    "box": "db18_description",
    "status": "done"
   },
@@ -1000,7 +1000,7 @@
     5208
    ],
    "jp": "【リフル】マジックで対象のMP、お金、アイテムのいずれかを1つ盗む",
-   "en": "(Riffle) Magic trick that steals either MP, money, or an item from the target",
+   "en": "(Riffle) Magic trick steals the target's MP, money, or item",
    "box": "db18_description",
    "status": "done"
   },
@@ -1046,7 +1046,7 @@
     5368
    ],
    "jp": "【リフル】マジックで味方1体のHPを30％回復するトラップを設置[n]味方のいずれかのHP量が50％以下になることで発動する",
-   "en": "(Riffle) Magic trick that sets a trap restoring 30% HP to one ally[n]Triggers when any ally's HP falls to 50% or less",
+   "en": "(Riffle) Magic trick sets a trap restoring 30% HP to one ally[n]Triggers when any ally's HP falls to 50% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1069,7 +1069,7 @@
     5448
    ],
    "jp": "【リフル】マジックで味方1体のHPを60％回復するトラップを設置[n]味方のいずれかのHP量が25％以下になることで発動する",
-   "en": "(Riffle) Magic trick that sets a trap restoring 60% HP to one ally[n]Triggers when any ally's HP falls to 25% or less",
+   "en": "(Riffle) Magic trick sets a trap restoring 60% HP to one ally[n]Triggers when any ally's HP falls to 25% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1092,7 +1092,7 @@
     5528
    ],
    "jp": "【リフル】マジックで味方全体のHPを30％回復するトラップを設置[n]味方のいずれかのHP量が50％以下になることで発動する",
-   "en": "(Riffle) Magic trick that sets a trap restoring 30% HP to all allies[n]Triggers when any ally's HP falls to 50% or less",
+   "en": "(Riffle) Magic trick sets a trap restoring 30% HP to all allies[n]Triggers when any ally's HP falls to 50% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1115,7 +1115,7 @@
     5608
    ],
    "jp": "【リフル】マジックで味方全体のHPを50％回復するトラップを設置[n]味方のいずれかのHP量が25％以下になることで発動する",
-   "en": "(Riffle) Magic trick that sets a trap restoring 50% HP to all allies[n]Triggers when any ally's HP falls to 25% or less",
+   "en": "(Riffle) Magic trick sets a trap restoring 50% HP to all allies[n]Triggers when any ally's HP falls to 25% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1138,7 +1138,7 @@
     5688
    ],
    "jp": "【リフル】マジックで戦闘不能の味方1体をHP100％の状態で復帰させる[n]トラップを設置　味方のいずれかが戦闘不能になることで発動する",
-   "en": "(Riffle) Magic trick that sets a trap reviving one ally from KO with 100% HP[n]Triggers when any ally is KO'd",
+   "en": "(Riffle) Magic trick sets a trap reviving one ally with 100% HP[n]Triggers when any ally is KO'd",
    "box": "db18_description",
    "status": "done"
   },
@@ -1160,7 +1160,7 @@
     5768
    ],
    "jp": "【リフル】練習中のマジック　何が起こるかわからない",
-   "en": "(Riffle) A magic trick still being practiced. No telling what will happen",
+   "en": "(Riffle) Magic trick still being practiced. Anything may happen",
    "box": "db18_description",
    "status": "done"
   },
@@ -1182,7 +1182,7 @@
     5848
    ],
    "jp": "【ティタニア】戦闘員が対象のMP、お金、アイテムのいずれかを1つ盗む",
-   "en": "(Titania) A Butcher Grunt steals MP, money, or an item from the target",
+   "en": "(Titania) A Butcher Grunt steals the target's MP, money, or item",
    "box": "db18_description",
    "status": "done"
   },
@@ -1204,7 +1204,7 @@
     6008
    ],
    "jp": "【ティタニア】戦闘員が味方1体のHPを30％回復するトラップを設置[n]味方のいずれかのHP量が50％以下になることで発動する",
-   "en": "(Titania) A Butcher Grunt sets a trap restoring 30% HP to one ally[n]Triggers when any ally's HP falls to 50% or less",
+   "en": "(Titania) A Butcher Grunt's trap restores 30% HP to one ally[n]Triggers when any ally's HP falls to 50% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1215,7 +1215,7 @@
     6088
    ],
    "jp": "【ティタニア】戦闘員が味方1体のHPを60％回復するトラップを設置[n]味方のいずれかのHP量が25％以下になることで発動する",
-   "en": "(Titania) A Butcher Grunt sets a trap restoring 60% HP to one ally[n]Triggers when any ally's HP falls to 25% or less",
+   "en": "(Titania) A Butcher Grunt's trap restores 60% HP to one ally[n]Triggers when any ally's HP falls to 25% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1226,7 +1226,7 @@
     6168
    ],
    "jp": "【ティタニア】戦闘員が味方全体のHPを30％回復するトラップを設置[n]味方のいずれかのHP量が50％以下になることで発動する",
-   "en": "(Titania) A Butcher Grunt sets a trap restoring 30% HP to all allies[n]Triggers when any ally's HP falls to 50% or less",
+   "en": "(Titania) A Butcher Grunt's trap restores 30% HP to all allies[n]Triggers when any ally's HP falls to 50% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1237,7 +1237,7 @@
     6248
    ],
    "jp": "【ティタニア】戦闘員が味方全体のHPを50％回復するトラップを設置[n]味方のいずれかのHP量が25％以下になることで発動する",
-   "en": "(Titania) A Butcher Grunt sets a trap restoring 50% HP to all allies[n]Triggers when any ally's HP falls to 25% or less",
+   "en": "(Titania) A Butcher Grunt's trap restores 50% HP to all allies[n]Triggers when any ally's HP falls to 25% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1248,7 +1248,7 @@
     6328
    ],
    "jp": "【ティタニア】戦闘員が戦闘不能の味方1体をHP100％の状態で復帰[n]させるトラップを設置　味方のいずれかが戦闘不能になることで発動する",
-   "en": "(Titania) A Butcher Grunt sets a trap reviving one ally with 100% HP[n]Triggers when any ally is KO'd",
+   "en": "(Titania) A Butcher Grunt's trap revives one ally with 100% HP[n]Triggers when any ally is KO'd",
    "box": "db18_description",
    "status": "done"
   },
