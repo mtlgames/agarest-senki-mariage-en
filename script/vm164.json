@@ -13,7 +13,9 @@
    "jp": "ここは「神殿」‥‥‥だったのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6033
   },
   {
    "id": "vm164_0006ac",
@@ -24,7 +26,9 @@
    "jp": "ええ、そうよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6034
   },
   {
    "id": "vm164_0006c0",
@@ -35,7 +39,8 @@
    "jp": "かつて、ここは「虹の聖域」と呼ばれていた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_0006ac"
   },
   {
    "id": "vm164_0006fe",
@@ -46,7 +51,8 @@
    "jp": "慈神アルマナさまの代行者たる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm164_00072a",
@@ -57,7 +63,8 @@
    "jp": "姫①イーリスさまのお住まいだった場所",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_0006fe"
   },
   {
    "id": "vm164_000762",
@@ -68,7 +75,8 @@
    "jp": "今は‥‥‥ご覧の有り様だけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm164_000790",
@@ -79,7 +87,8 @@
    "jp": "魔①が、無茶苦茶にしたんだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm164_0007bc",
@@ -90,7 +99,9 @@
    "jp": "ひどいです‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6035
   },
   {
    "id": "vm164_0007d6",
@@ -101,7 +112,8 @@
    "jp": "ねえねえ、どうしてイーリスさまは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm164_000808",
@@ -112,7 +124,8 @@
    "jp": "魔①の好きにさせたのだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_0007d6"
   },
   {
    "id": "vm164_00082e",
@@ -123,7 +136,8 @@
    "jp": "やめなさい！　って、止めてくれたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm164_000862",
@@ -134,7 +148,8 @@
    "jp": "よかったのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_00082e"
   },
   {
    "id": "vm164_00087e",
@@ -145,7 +160,8 @@
    "jp": "魔①エクリプスが現れるより前に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm164_0008ac",
@@ -156,7 +172,8 @@
    "jp": "イーリスさまは、天に帰っていたのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_00087e"
   },
   {
    "id": "vm164_0008e0",
@@ -167,7 +184,9 @@
    "jp": "にゃんで？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 6037
   },
   {
    "id": "vm164_0008f0",
@@ -178,7 +197,9 @@
    "jp": "う‥‥‥そ、それは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6038
   },
   {
    "id": "vm164_000916",
@@ -189,7 +210,8 @@
    "jp": "そのあたりのことは「教会」の教えでも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm164_00094e",
@@ -200,7 +222,8 @@
    "jp": "よくわかってないんですよ、薫華さん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000916"
   },
   {
    "id": "vm164_000982",
@@ -211,7 +234,8 @@
    "jp": "わかっているのは、なにがしかの罰を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm164_0009b6",
@@ -222,7 +246,8 @@
    "jp": "受ける形で、イーリスさまは去って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000982"
   },
   {
    "id": "vm164_0009e8",
@@ -233,7 +258,8 @@
    "jp": "今は天のどこかに閉じ込められている",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm164_000a1c",
@@ -244,7 +270,8 @@
    "jp": "それぐらいしかわからないんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_0009e8"
   },
   {
    "id": "vm164_000a4a",
@@ -255,7 +282,8 @@
    "jp": "だから、イーリスさまの想い人であった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm164_000a82",
@@ -266,7 +294,8 @@
    "jp": "「虹の剣」の勇者が、代わりとなって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000a4a"
   },
   {
    "id": "vm164_000ab6",
@@ -277,7 +306,8 @@
    "jp": "魔①に挑んだ、って俺は聞いてる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm164_000ae4",
@@ -288,7 +318,8 @@
    "jp": "そんな「勇者」を助けるために",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm164_000b10",
@@ -299,7 +330,8 @@
    "jp": "イーリスさまが、遣わしたのが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000ae4"
   },
   {
    "id": "vm164_000b3c",
@@ -310,7 +342,8 @@
    "jp": "「姫①の羽衣」と、それを纏った",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm164_000b6a",
@@ -321,7 +354,8 @@
    "jp": "３人の乙女たちなのよね～♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000b3c"
   },
   {
    "id": "vm164_000b92",
@@ -332,7 +366,9 @@
    "jp": "ふむ、キュプラは部外者なのに詳しいな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 6039
   },
   {
    "id": "vm164_000bcc",
@@ -343,7 +379,8 @@
    "jp": "ええ、このあたりはおとぎ話なんかでも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm164_000c04",
@@ -354,7 +391,8 @@
    "jp": "伝えられている有名な話ですもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000bcc"
   },
   {
    "id": "vm164_000c32",
@@ -365,7 +403,9 @@
    "jp": "リフルも知ってるゾ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6040
   },
   {
    "id": "vm164_000c52",
@@ -376,7 +416,8 @@
    "jp": "ほう‥‥‥興味深いな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm164_000c72",
@@ -387,7 +428,8 @@
    "jp": "つけ加えるなら、囚われたイーリスさまを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm164_000cac",
@@ -398,7 +440,8 @@
    "jp": "哀れんだ、アルマナさまの手助けで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000c72"
   },
   {
    "id": "vm164_000cde",
@@ -409,7 +452,8 @@
    "jp": "「羽衣」は地上へと送り届けられたの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm164_000d12",
@@ -420,7 +464,8 @@
    "jp": "慈神の信徒の皆さんが、私たちを助けて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm164_000d4a",
@@ -431,7 +476,8 @@
    "jp": "くれてるのも、その経緯からなんですよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000d12"
   },
   {
    "id": "vm164_000d82",
@@ -442,7 +488,9 @@
    "jp": "なるほどね～‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 6041
   },
   {
    "id": "vm164_000d9e",
@@ -453,7 +501,8 @@
    "jp": "魔①とイーリスさまの間に、なにか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm164_000dd0",
@@ -464,7 +513,8 @@
    "jp": "あったことは間違いないんだろうな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000d9e"
   },
   {
    "id": "vm164_000e02",
@@ -475,7 +525,8 @@
    "jp": "でも今は、それを論じるよりも先に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm164_000e34",
@@ -486,7 +537,8 @@
    "jp": "やらなくちゃならないことがある",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000e02"
   },
   {
    "id": "vm164_000e62",
@@ -497,7 +549,9 @@
    "jp": "ええ、そうね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6042
   },
   {
    "id": "vm164_000e76",
@@ -508,7 +562,8 @@
    "jp": "魔①をやっつけて、みんなが笑顔に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm164_000ea8",
@@ -519,7 +574,8 @@
    "jp": "なれるようにするのだっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000e76"
   },
   {
    "id": "vm164_000ece",
@@ -530,7 +586,8 @@
    "jp": "「勇者」と「乙女」は、そのために",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm164_000f00",
@@ -541,7 +598,8 @@
    "jp": "　選ばれ、支えられているんですものね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm164_000ece"
   },
   {
    "id": "vm164_000f38",
@@ -552,7 +610,9 @@
    "jp": "さあ、先に進もう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6043
   }
  ]
 }

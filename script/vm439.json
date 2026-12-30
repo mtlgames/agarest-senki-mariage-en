@@ -13,7 +13,9 @@
    "jp": "見てください、あそこ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 18104
   },
   {
    "id": "vm439_000cf8",
@@ -24,7 +26,8 @@
    "jp": "きっと宝珠だよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm439_000d12",
@@ -35,7 +38,8 @@
    "jp": "雪の中に埋もれていたんだね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_000cf8"
   },
   {
    "id": "vm439_000d3a",
@@ -46,7 +50,8 @@
    "jp": "凍りついてなくて、本当によかったわぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm439_000d72",
@@ -57,7 +62,8 @@
    "jp": "‥‥‥不可解？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm439_000d88",
@@ -68,7 +74,9 @@
    "jp": "どうしたんだ、ピア",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15877
   },
   {
    "id": "vm439_000da4",
@@ -79,7 +87,9 @@
    "jp": "どうしたの、ピア",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17585
   },
   {
    "id": "vm439_000dbe",
@@ -90,7 +100,8 @@
    "jp": "この山からの寒波のせいで、ピアたち",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm439_000df2",
@@ -101,7 +112,8 @@
    "jp": "ぐるっと回り道してきた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_000dbe"
   },
   {
    "id": "vm439_000e1e",
@@ -112,7 +124,8 @@
    "jp": "その原因が不明のまま？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm439_000e40",
@@ -123,7 +136,8 @@
    "jp": "言われてみれば、たしかにそうだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm439_000e72",
@@ -134,7 +148,8 @@
    "jp": "言われてみれば、たしかにそうかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm439_000ea4",
@@ -145,7 +160,8 @@
    "jp": "「宝珠」が原因かと思ってた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm439_000ed6",
@@ -156,7 +172,8 @@
    "jp": "けど、そうじゃなかった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_000ea4"
   },
   {
    "id": "vm439_000f02",
@@ -167,7 +184,8 @@
    "jp": "それに、魔物がいない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm439_000f24",
@@ -178,7 +196,8 @@
    "jp": "他の場所には、見張りがいたのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_000f02"
   },
   {
    "id": "vm439_000f52",
@@ -189,7 +208,8 @@
    "jp": "不自然‥‥‥イヤな予感‥‥‥ひしひし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm439_000f8a",
@@ -200,7 +220,8 @@
    "jp": "気にしすぎじゃありませんの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm439_000fb6",
@@ -211,7 +232,8 @@
    "jp": "まあ、仮にそうだったとしても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_000f8a"
   },
   {
    "id": "vm439_000fe2",
@@ -222,7 +244,8 @@
    "jp": "ちゃっちゃと取ってきてしまえば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm439_001010",
@@ -233,7 +256,8 @@
    "jp": "問題ないですわよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_000fe2"
   },
   {
    "id": "vm439_00102a",
@@ -244,7 +268,8 @@
    "jp": "ティタちんっ、軽率‥‥‥！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm439_001056",
@@ -255,7 +280,8 @@
    "jp": "だいじょ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm439_00106c",
@@ -266,7 +292,9 @@
    "jp": "きゃああぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18070
   },
   {
    "id": "vm439_001088",
@@ -277,7 +305,9 @@
    "jp": "お嬢ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 16901
   },
   {
    "id": "vm439_001098",
@@ -288,7 +318,9 @@
    "jp": "間に合えええぇぇ～っ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18105
   },
   {
    "id": "vm439_0010be",
@@ -299,7 +331,8 @@
    "jp": "ティタニア、だいじょうぶ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm439_0010e6",
@@ -310,7 +343,8 @@
    "jp": "た、助かりましたわぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm439_00110e",
@@ -321,7 +355,8 @@
    "jp": "しっかりつかまっててね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm439_001134",
@@ -332,7 +367,8 @@
    "jp": "‥‥‥たあぁぁーっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_00110e"
   },
   {
    "id": "vm439_001154",
@@ -343,7 +379,9 @@
    "jp": "ひゃわわっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18106
   },
   {
    "id": "vm439_00116a",
@@ -354,7 +392,8 @@
    "jp": "よくやってくれたよ、ジオレット",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm439_001198",
@@ -365,7 +404,8 @@
    "jp": "でかしたわよ、ジオレット♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm439_0011c0",
@@ -376,7 +416,9 @@
    "jp": "えへへ、あとでもっと褒めてね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18107
   },
   {
    "id": "vm439_0011ee",
@@ -387,7 +429,8 @@
    "jp": "見て！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm439_0011fc",
@@ -398,7 +441,8 @@
    "jp": "なんなの、この不気味な鉄の塊は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm439_00122a",
@@ -409,7 +453,9 @@
    "jp": "「自律式拠点防衛兵器」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 18108
   },
   {
    "id": "vm439_001256",
@@ -420,7 +466,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 18312
   },
   {
    "id": "vm439_00125e",
@@ -431,7 +479,8 @@
    "jp": "ははっ‥‥‥当然の帰結ではないか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm439_001292",
@@ -442,7 +491,8 @@
    "jp": "わらわが、ここで稼動している以上",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_00125e"
   },
   {
    "id": "vm439_0012c4",
@@ -453,7 +503,8 @@
    "jp": "「来た道」が存在しておらぬほうが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm439_0012f6",
@@ -464,7 +515,8 @@
    "jp": "論理的には不自然じゃもの、な",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_0012c4"
   },
   {
    "id": "vm439_001322",
@@ -475,7 +527,8 @@
    "jp": "ドーズ‥‥‥もしかして、これ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm439_001356",
@@ -486,7 +539,9 @@
    "jp": "言うな、キュプラ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15534
   },
   {
    "id": "vm439_001372",
@@ -497,7 +552,8 @@
    "jp": "わらわの事情は、わらわの事情じゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm439_0013a4",
@@ -508,7 +564,8 @@
    "jp": "あやつらの事情とは関係ないのじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_001372"
   },
   {
    "id": "vm439_0013d6",
@@ -519,7 +576,8 @@
    "jp": "それでよい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm439_0013e6",
@@ -530,7 +588,9 @@
    "jp": "ドーズ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 18112
   },
   {
    "id": "vm439_0013fa",
@@ -541,7 +601,8 @@
    "jp": "ラルクよ、そいつは魔物ではない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm439_00142c",
@@ -552,7 +613,8 @@
    "jp": "じゃがな‥‥間違いなく「敵」じゃ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_0013fa"
   },
   {
    "id": "vm439_001464",
@@ -563,7 +625,8 @@
    "jp": "シエラよ、そいつは魔物ではない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm439_001496",
@@ -574,7 +637,8 @@
    "jp": "じゃがな‥‥間違いなく「敵」じゃ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_001464"
   },
   {
    "id": "vm439_0014ce",
@@ -585,7 +649,8 @@
    "jp": "放っておけば、この世界に必ず害を為す",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm439_001506",
@@ -596,7 +661,8 @@
    "jp": "遠慮はいらん！　徹底的に叩き潰せ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm439_0014ce"
   },
   {
    "id": "vm439_00153e",
@@ -607,7 +673,8 @@
    "jp": "‥‥‥わかった！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   }
  ]
 }

@@ -13,7 +13,8 @@
    "jp": "‥‥‥‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm370_000b5c",
@@ -24,7 +25,9 @@
    "jp": "はじめまして‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10367
   },
   {
    "id": "vm370_000b78",
@@ -35,7 +38,8 @@
    "jp": "私たちの‥‥‥赤ちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm370_000b5c"
   },
   {
    "id": "vm370_000ba4",
@@ -46,7 +50,9 @@
    "jp": "あなたの名前は‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10368
   },
   {
    "id": "vm370_000bc4",
@@ -57,7 +63,9 @@
    "jp": "えへへ、はじめましてなのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10891
   },
   {
    "id": "vm370_000bec",
@@ -68,7 +76,8 @@
    "jp": "赤ちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm370_000bc4"
   },
   {
    "id": "vm370_000c02",
@@ -79,7 +88,9 @@
    "jp": "キミの名前はね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10892
   },
   {
    "id": "vm370_000c22",
@@ -90,7 +101,9 @@
    "jp": "はじめまして‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11306
   },
   {
    "id": "vm370_000c3e",
@@ -101,7 +114,8 @@
    "jp": "私たちの‥‥‥赤ちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm370_000c22"
   },
   {
    "id": "vm370_000c6a",
@@ -112,7 +126,9 @@
    "jp": "あなたの名前はね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11307
   },
   {
    "id": "vm370_000c8c",
@@ -123,7 +139,10 @@
    "jp": "ラルク‥‥‥ラルクよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "lines": 1,
+   "speaker": "",
+   "voice": 10369
   },
   {
    "id": "vm370_000cb4",
@@ -134,7 +153,8 @@
    "jp": "シエラ‥‥‥シエラよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm370_000cdc",
@@ -145,7 +165,10 @@
    "jp": "ラルク‥‥‥ラルクだよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "lines": 1,
+   "speaker": "",
+   "voice": 10893
   },
   {
    "id": "vm370_000d08",
@@ -156,7 +179,8 @@
    "jp": "シエラ‥‥‥シエラだよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm370_000d34",
@@ -167,7 +191,10 @@
    "jp": "ラルク‥‥‥ラルクよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "lines": 1,
+   "speaker": "",
+   "voice": 11308
   },
   {
    "id": "vm370_000d5c",
@@ -178,7 +205,8 @@
    "jp": "シエラ‥‥‥シエラよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   }
  ]
 }

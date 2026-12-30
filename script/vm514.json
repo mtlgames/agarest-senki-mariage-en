@@ -13,7 +13,9 @@
    "jp": "‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15205
   },
   {
    "id": "vm514_0003f2",
@@ -24,7 +26,9 @@
    "jp": "きゃ‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17191
   },
   {
    "id": "vm514_00040c",
@@ -35,7 +39,9 @@
    "jp": "魔①の‥‥‥「尖兵」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 15963
   },
   {
    "id": "vm514_000434",
@@ -46,7 +52,9 @@
    "jp": "うわわわ‥‥‥っ、なんかコイツって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18347
   },
   {
    "id": "vm514_000468",
@@ -57,7 +65,8 @@
    "jp": "色んな魔物の寄せ集めみたいだよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm514_000434"
   },
   {
    "id": "vm514_00049c",
@@ -68,7 +77,8 @@
    "jp": "ぶっちゃけ‥‥‥キモい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm514_0004c2",
@@ -79,7 +89,8 @@
    "jp": "それだけ、魔①も必死なのでしょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm514_0004f4",
@@ -90,7 +101,8 @@
    "jp": "臆することなど、ありません！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm514_0004c2"
   },
   {
    "id": "vm514_000520",
@@ -101,7 +113,9 @@
    "jp": "ああ！　いくぞ、みんな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15965
   },
   {
    "id": "vm514_000546",
@@ -112,7 +126,9 @@
    "jp": "うん‥‥‥みんな、いくよっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17630
   }
  ]
 }

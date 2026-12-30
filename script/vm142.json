@@ -13,7 +13,9 @@
    "jp": "‥‥‥！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5443
   },
   {
    "id": "vm142_00048a",
@@ -24,7 +26,9 @@
    "jp": "こんなところにもイーリスさまのほこらが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5444
   },
   {
    "id": "vm142_0004c4",
@@ -35,7 +39,8 @@
    "jp": "あるんだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm142_00048a"
   },
   {
    "id": "vm142_0004d4",
@@ -46,7 +51,9 @@
    "jp": "こうやって俺たちが見つけられるのも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5445
   },
   {
    "id": "vm142_000508",
@@ -57,7 +64,8 @@
    "jp": "イーリスさまのご加護があるからなのかな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm142_0004d4"
   },
   {
    "id": "vm142_000542",
@@ -68,7 +76,9 @@
    "jp": "おおっ、そういうことか！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5447
   },
   {
    "id": "vm142_000568",
@@ -79,7 +89,9 @@
    "jp": "人の来ない場所で祀られているのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5448
   },
   {
    "id": "vm142_00059a",
@@ -90,7 +102,8 @@
    "jp": "お寂しいでしょうね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm142_000568"
   },
   {
    "id": "vm142_0005b6",
@@ -101,7 +114,9 @@
    "jp": "そうよね‥‥‥きれいにしていって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5449
   },
   {
    "id": "vm142_0005e8",
@@ -112,7 +127,8 @@
    "jp": "あげましょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm142_0005b6"
   },
   {
    "id": "vm142_0005fc",
@@ -123,7 +139,9 @@
    "jp": "イーリスさま、このような場所では",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5450
   },
   {
    "id": "vm142_00062e",
@@ -134,7 +152,8 @@
    "jp": "舞を奉納する者も多くはないでしょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm142_0005fc"
   },
   {
    "id": "vm142_000662",
@@ -145,7 +164,9 @@
    "jp": "つたない芸ではございますが、この私めが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5451
   },
   {
    "id": "vm142_00069c",
@@ -156,7 +177,8 @@
    "jp": "ひと差し、舞わせていただきます‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm142_000662"
   },
   {
    "id": "vm142_0006d4",
@@ -167,7 +189,9 @@
    "jp": "‥‥‥きっと、そんな素晴らしい舞を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5452
   },
   {
    "id": "vm142_000708",
@@ -178,7 +202,8 @@
    "jp": "見せてもらったら、イーリスさまも喜ぶよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm142_0006d4"
   },
   {
    "id": "vm142_000742",
@@ -189,7 +214,9 @@
    "jp": "‥‥‥だと、いいけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5453
   },
   {
    "id": "vm142_000764",
@@ -200,7 +227,9 @@
    "jp": "それじゃ、行こうか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5454
   }
  ]
 }

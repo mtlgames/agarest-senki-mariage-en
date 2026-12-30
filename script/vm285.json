@@ -13,7 +13,9 @@
    "jp": "‥‥‥里帰り、ですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10215
   },
   {
    "id": "vm285_000320",
@@ -24,7 +26,9 @@
    "jp": "ああ、お腹の子のことを考えると、どうかな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10216
   },
   {
    "id": "vm285_00035e",
@@ -35,7 +39,8 @@
    "jp": "とも思いはしたんだけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm285_000320"
   },
   {
    "id": "vm285_00038a",
@@ -46,7 +51,8 @@
    "jp": "安定してきたこの機会を逃すと、逆に難しく",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm285_0003c8",
@@ -57,7 +63,8 @@
    "jp": "なるかもしれないな‥‥‥って思ってさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm285_00038a"
   },
   {
    "id": "vm285_000400",
@@ -68,7 +75,8 @@
    "jp": "どう思う？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm285_000410",
@@ -79,7 +87,8 @@
    "jp": "そうだね‥‥‥私も、お世話になった人たち",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm285_00044e",
@@ -90,7 +99,8 @@
    "jp": "に、ちゃんと挨拶はしておきたいかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm285_000410"
   },
   {
    "id": "vm285_000482",
@@ -101,7 +111,8 @@
    "jp": "身体のほうは‥‥‥うん、平気だと思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm285_0004ba",
@@ -112,7 +123,8 @@
    "jp": "順調だって、お医者さまも言ってくれたし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm285_000482"
   },
   {
    "id": "vm285_0004f4",
@@ -123,7 +135,8 @@
    "jp": "吐き気とかも、最近はおさまってきたもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm285_00052e",
@@ -134,7 +147,8 @@
    "jp": "そっか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm285_000542",
@@ -145,7 +159,8 @@
    "jp": "けど、無茶はするなよ？　つらかったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm285_00057a",
@@ -156,7 +171,8 @@
    "jp": "遠慮せずに、俺に言うんだぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm285_000542"
   },
   {
    "id": "vm285_0005a6",
@@ -167,7 +183,8 @@
    "jp": "うん、お医者さまと相談してみる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm285_0005d4",
@@ -178,7 +195,8 @@
    "jp": "それから、予定を決めようね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm285_0005a6"
   },
   {
    "id": "vm285_0005fc",
@@ -189,7 +207,8 @@
    "jp": "ふふっ、楽しみが増えちゃった♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm285_00062a",
@@ -200,7 +219,8 @@
    "jp": "（すごく喜んでくれてる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm285_00064c",
@@ -211,7 +231,8 @@
    "jp": "　うん、誘ってみてよかったな）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm285_00062a"
   }
  ]
 }

@@ -13,7 +13,8 @@
    "jp": "借り受けてきたよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm510_000442",
@@ -24,7 +25,8 @@
    "jp": "これが‥‥‥「蜃気楼の鏡」だ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm510_000428"
   },
   {
    "id": "vm510_00046e",
@@ -35,7 +37,8 @@
    "jp": "「蜃気楼の鏡」‥‥‥借りてきたよっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm510_0004a6",
@@ -46,7 +49,8 @@
    "jp": "やったーっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm510_0004ba",
@@ -57,7 +61,8 @@
    "jp": "これで、あの先に行けるんですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm510_0004e8",
@@ -68,7 +73,9 @@
    "jp": "ん‥‥‥けど、魔①も‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20639
   },
   {
    "id": "vm510_000510",
@@ -79,7 +86,8 @@
    "jp": "黙って通しては‥‥‥くれなさげ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm510_0004e8"
   },
   {
    "id": "vm510_000542",
@@ -90,7 +98,9 @@
    "jp": "ああ、全力で阻止しようとしてくるはずだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16864
   },
   {
    "id": "vm510_00057c",
@@ -101,7 +111,8 @@
    "jp": "みんな、くれぐれも気をつけてくれよな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm510_000542"
   },
   {
    "id": "vm510_0005b4",
@@ -112,7 +123,9 @@
    "jp": "うん、絶対に邪魔してくると思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17189
   },
   {
    "id": "vm510_0005e2",
@@ -123,7 +136,8 @@
    "jp": "みんな、くれぐれも気をつけてね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm510_0005b4"
   },
   {
    "id": "vm510_000610",
@@ -134,7 +148,9 @@
    "jp": "はいっ、勇者さま！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "乙女たち",
+   "voice": 15951
   },
   {
    "id": "vm510_00062c",

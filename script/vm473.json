@@ -13,7 +13,8 @@
    "jp": "宝珠の気配‥‥‥こっちだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm473_0005ca",
@@ -24,7 +25,8 @@
    "jp": "宝珠の気配‥‥‥こっちね！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm473_0005f2",
@@ -35,7 +37,8 @@
    "jp": "確証もなしに踏み込んだわりには",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm473_000620",
@@ -46,7 +49,8 @@
    "jp": "意外とあっさり見つかりましたね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_0005f2"
   },
   {
    "id": "vm473_000652",
@@ -57,7 +61,9 @@
    "jp": "でも、どうせまた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20607
   },
   {
    "id": "vm473_000674",
@@ -68,7 +74,8 @@
    "jp": "魔物が、ちょっかいかけてくる予感？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000652"
   },
   {
    "id": "vm473_0006a8",
@@ -79,7 +86,8 @@
    "jp": "もはや、お決まりだもんね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm473_0006ce",
@@ -90,7 +98,8 @@
    "jp": "お前たち、あまり気を緩めるでないぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm473_000702",
@@ -101,7 +110,8 @@
    "jp": "ここは魔物の巣窟なんだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm473_00072a",
@@ -112,7 +122,8 @@
    "jp": "何が起きても不思議じゃないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000702"
   },
   {
    "id": "vm473_000756",
@@ -123,7 +134,8 @@
    "jp": "自信をもつのはよいけれど、慢心は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm473_000788",
@@ -134,7 +146,8 @@
    "jp": "絶対にいけません！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000756"
   },
   {
    "id": "vm473_0007a4",
@@ -145,7 +158,8 @@
    "jp": "はい、ごめんなさい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm473_0007ca",
@@ -156,7 +170,8 @@
    "jp": "軽率でした‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm473_0007e4",
@@ -167,7 +182,8 @@
    "jp": "深く‥‥‥猛省‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm473_000804",
@@ -178,7 +194,8 @@
    "jp": "こらこら、そんなにしょげるなよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm473_000832",
@@ -189,7 +206,8 @@
    "jp": "逆に調子が出なくなっちまうぜ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000804"
   },
   {
    "id": "vm473_000860",
@@ -200,7 +218,8 @@
    "jp": "んもう、そんなにしょげないでってば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm473_000894",
@@ -211,7 +230,8 @@
    "jp": "逆に調子が出なくなっちゃうでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000860"
   },
   {
    "id": "vm473_0008c8",
@@ -222,7 +242,8 @@
    "jp": "ラルクちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm473_0008e4",
@@ -233,7 +254,8 @@
    "jp": "シエラちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm473_000900",
@@ -244,7 +266,8 @@
    "jp": "キュプラたちもさ、軽口くらいは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm473_00092e",
@@ -255,7 +278,8 @@
    "jp": "かんべんしてやってくれよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000900"
   },
   {
    "id": "vm473_000954",
@@ -266,7 +290,8 @@
    "jp": "ここまで旅を続けてきたんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm473_00097c",
@@ -277,7 +302,8 @@
    "jp": "みんな、それぐらいわかってるさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000954"
   },
   {
    "id": "vm473_0009aa",
@@ -288,7 +314,9 @@
    "jp": "さあ、行こう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18358
   },
   {
    "id": "vm473_0009c0",
@@ -299,7 +327,8 @@
    "jp": "キュプラたちもさ、軽口くらいは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm473_0009ee",
@@ -310,7 +339,8 @@
    "jp": "大目に見てほしいなあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_0009c0"
   },
   {
    "id": "vm473_000a0e",
@@ -321,7 +351,8 @@
    "jp": "ここまで旅を続けてきたんだもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm473_000a3c",
@@ -332,7 +363,8 @@
    "jp": "みんな、それぐらいわかってるって♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000a0e"
   },
   {
    "id": "vm473_000a70",
@@ -343,7 +375,9 @@
    "jp": "さあ、行きましょ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17241
   },
   {
    "id": "vm473_000a8c",
@@ -354,7 +388,8 @@
    "jp": "今さらじゃが‥‥‥あやつ、しっかり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm473_000ac0",
@@ -365,7 +400,8 @@
    "jp": "乙女たちを率いるようになったな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000a8c"
   },
   {
    "id": "vm473_000aee",
@@ -376,7 +412,8 @@
    "jp": "ええ、なんだか今‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm473_000b10",
@@ -387,7 +424,8 @@
    "jp": "レインくんの姿がだぶって見えたわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000aee"
   },
   {
    "id": "vm473_000b42",
@@ -398,7 +436,8 @@
    "jp": "宝珠が揃ってきたせいなのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm473_000b6a",
@@ -409,7 +448,8 @@
    "jp": "あやつ自身の成長なのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000b42"
   },
   {
    "id": "vm473_000b8c",
@@ -420,7 +460,8 @@
    "jp": "今ひとつ、定かではないがな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm473_000bb4",
@@ -431,7 +472,8 @@
    "jp": "きっと‥‥‥両方よ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm473_000bd0",
@@ -442,7 +484,8 @@
    "jp": "私は、そう思っているわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm473_000bb4"
   },
   {
    "id": "vm473_000bf2",
@@ -453,7 +496,9 @@
    "jp": "うむ‥‥‥かもしれぬな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15980
   }
  ]
 }

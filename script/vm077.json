@@ -13,7 +13,9 @@
    "jp": "はぁ、はぁ、はぁ‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5012
   },
   {
    "id": "vm077_0003b2",
@@ -24,7 +26,9 @@
    "jp": "だいじょうぶか、ファルシア？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5013
   },
   {
    "id": "vm077_0003de",
@@ -35,7 +39,9 @@
    "jp": "だいっ、だいじょうぶ‥‥‥っ、ですっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5014
   },
   {
    "id": "vm077_000418",
@@ -46,7 +52,8 @@
    "jp": "はぁっ、はっ、はぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm077_0003de"
   },
   {
    "id": "vm077_000440",
@@ -57,7 +64,8 @@
    "jp": "（強がっちゃいるけど、どう見ても走るのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm077_00047e",
@@ -68,7 +76,8 @@
    "jp": "　限界だ。だったら‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm077_000440"
   },
   {
    "id": "vm077_0004a6",
@@ -79,7 +88,9 @@
    "jp": "ここで迎え撃つ！　どのみち、いつまでも逃げ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5015
   },
   {
    "id": "vm077_0004e6",
@@ -90,7 +101,8 @@
    "jp": "きれるような相手じゃなさそうだしな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm077_0004a6"
   },
   {
    "id": "vm077_00051a",
@@ -101,7 +113,9 @@
    "jp": "ブフルルルルルルルゥ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 5016
   },
   {
    "id": "vm077_000546",
@@ -112,7 +126,9 @@
    "jp": "レイン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5017
   },
   {
    "id": "vm077_00055a",
@@ -123,7 +139,9 @@
    "jp": "俺の後ろに隠れるんだ、ファルシア",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5018
   },
   {
    "id": "vm077_00058c",
@@ -134,7 +152,8 @@
    "jp": "援護のほう、よろしく頼むよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm077_00055a"
   },
   {
    "id": "vm077_0005b4",
@@ -145,7 +164,9 @@
    "jp": "はいっ、勇者さま！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5019
   }
  ]
 }

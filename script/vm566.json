@@ -90,7 +90,9 @@
    "jp": "あれ、勇者さま",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19193
   },
   {
    "id": "vm566_001b4e",
@@ -101,7 +103,8 @@
    "jp": "もしかして、ボクに用事でした？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001b38"
   },
   {
    "id": "vm566_001b7c",
@@ -112,7 +115,9 @@
    "jp": "いや、遊びにきただけなんだけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19194
   },
   {
    "id": "vm566_001bae",
@@ -123,7 +128,8 @@
    "jp": "ジオレット、今から出かけるのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001b7c"
   },
   {
    "id": "vm566_001bdc",
@@ -134,7 +140,9 @@
    "jp": "ううん、遊びにきただけだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19816
   },
   {
    "id": "vm566_001c04",
@@ -145,7 +153,8 @@
    "jp": "ジオレット、今から出かけるとこだった？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001bdc"
   },
   {
    "id": "vm566_001c3e",
@@ -156,7 +165,9 @@
    "jp": "はい、ちょっとお買い物に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19195
   },
   {
    "id": "vm566_001c64",
@@ -167,7 +178,8 @@
    "jp": "よかったら、勇者さまもどうですか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001c3e"
   },
   {
    "id": "vm566_001c96",
@@ -178,7 +190,9 @@
    "jp": "へへへっ、とっても素敵な場所を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19196
   },
   {
    "id": "vm566_001cc4",
@@ -189,7 +203,8 @@
    "jp": "見つけちゃったんですよー♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001c96"
   },
   {
    "id": "vm566_001cec",
@@ -200,7 +215,9 @@
    "jp": "どうせ暇だったしな　面白そうだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19197
   },
   {
    "id": "vm566_001d1e",
@@ -211,7 +228,8 @@
    "jp": "うん、つきあわせてもらおうか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001cec"
   },
   {
    "id": "vm566_001d4a",
@@ -222,7 +240,9 @@
    "jp": "うん、どうせ暇だったし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19817
   },
   {
    "id": "vm566_001d76",
@@ -233,7 +253,8 @@
    "jp": "面白そうだから一緒に行くね！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001d4a"
   },
   {
    "id": "vm566_001da2",
@@ -244,7 +265,9 @@
    "jp": "ぜい、ぜい、ぜい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19818
   },
   {
    "id": "vm566_001dc4",
@@ -255,7 +278,9 @@
    "jp": "‥‥‥って、なんで買い物するのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19820
   },
   {
    "id": "vm566_001df6",
@@ -266,7 +291,8 @@
    "jp": "本格的な登山をするハメに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001dc4"
   },
   {
    "id": "vm566_001e24",
@@ -277,7 +303,9 @@
    "jp": "ほら、つきました！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19200
   },
   {
    "id": "vm566_001e40",
@@ -288,7 +316,8 @@
    "jp": "ここですよ、こーこっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001e24"
   },
   {
    "id": "vm566_001e62",
@@ -299,7 +328,9 @@
    "jp": "‥‥‥「ハニカミ養蜂場」？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19821
   },
   {
    "id": "vm566_001e8a",
@@ -310,7 +341,9 @@
    "jp": "ですですっ、街の人から聞いたんですけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19202
   },
   {
    "id": "vm566_001ec4",
@@ -321,7 +354,8 @@
    "jp": "ここのハチミツが、もう絶品だそうで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001e8a"
   },
   {
    "id": "vm566_001ef8",
@@ -332,7 +366,9 @@
    "jp": "ボク、甘いのだぁーい好きだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19203
   },
   {
    "id": "vm566_001f26",
@@ -343,7 +379,8 @@
    "jp": "どーしても食べてみたかったんですよっ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001ef8"
   },
   {
    "id": "vm566_001f5e",
@@ -354,7 +391,9 @@
    "jp": "なるほどな、山の中にあるってのも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19204
   },
   {
    "id": "vm566_001f90",
@@ -365,7 +404,8 @@
    "jp": "こういうことなら納得できる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001f5e"
   },
   {
    "id": "vm566_001fb8",
@@ -376,7 +416,9 @@
    "jp": "なるほどね、山の中にあるってのも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19822
   },
   {
    "id": "vm566_001fea",
@@ -387,7 +429,8 @@
    "jp": "こういうことなら納得‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_001fb8"
   },
   {
    "id": "vm566_002012",
@@ -398,7 +441,9 @@
    "jp": "さ、入りましょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19205
   },
   {
    "id": "vm566_00202c",
@@ -409,7 +454,9 @@
    "jp": "ハチミツたっぷりのミルクとマドレーヌ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19206
   },
   {
    "id": "vm566_002064",
@@ -420,7 +467,8 @@
    "jp": "とっても美味しかったですよねっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_00202c"
   },
   {
    "id": "vm566_002096",
@@ -431,7 +479,9 @@
    "jp": "ああ、たしかに絶品だったよな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19207
   },
   {
    "id": "vm566_0020c2",
@@ -442,7 +492,8 @@
    "jp": "それは満足なんだけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002096"
   },
   {
    "id": "vm566_0020ea",
@@ -453,7 +504,9 @@
    "jp": "うん、たしかに絶品だったよね！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19823
   },
   {
    "id": "vm566_002118",
@@ -464,7 +517,8 @@
    "jp": "それは満足なんだけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_0020ea"
   },
   {
    "id": "vm566_002140",
@@ -475,7 +529,9 @@
    "jp": "なんですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19208
   },
   {
    "id": "vm566_002154",
@@ -486,7 +542,9 @@
    "jp": "そんなでっかいハチミツの壺を担いで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19209
   },
   {
    "id": "vm566_002188",
@@ -497,7 +555,8 @@
    "jp": "よく平気だな、ジオレット‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002154"
   },
   {
    "id": "vm566_0021b6",
@@ -508,7 +567,9 @@
    "jp": "そんなでっかいハチミツの壺を担いで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19824
   },
   {
    "id": "vm566_0021ea",
@@ -519,7 +580,8 @@
    "jp": "重たくないの？　ジオレット‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_0021b6"
   },
   {
    "id": "vm566_00221c",
@@ -530,7 +592,9 @@
    "jp": "だぁってぇ～、あんまり美味しくって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19210
   },
   {
    "id": "vm566_002250",
@@ -541,7 +605,8 @@
    "jp": "気に入っちゃったんですもん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_00221c"
   },
   {
    "id": "vm566_002278",
@@ -552,7 +617,9 @@
    "jp": "持って帰って、大事に大事に舐めるんです♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19211
   },
   {
    "id": "vm566_0022b6",
@@ -563,7 +630,9 @@
    "jp": "そんなの背負って旅するつもりかよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19212
   },
   {
    "id": "vm566_0022ee",
@@ -574,7 +643,9 @@
    "jp": "そんなの背負って旅するつもり！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19825
   },
   {
    "id": "vm566_002320",
@@ -585,7 +656,9 @@
    "jp": "大丈夫ですよっ♪　ボク、体力には自信あるし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19213
   },
   {
    "id": "vm566_002360",
@@ -596,7 +669,8 @@
    "jp": "これぐらいで動きが鈍ったりもしませんから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002320"
   },
   {
    "id": "vm566_00239e",
@@ -607,7 +681,9 @@
    "jp": "‥‥‥ほらっ！　えいっ！　えいっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19214
   },
   {
    "id": "vm566_0023d6",
@@ -618,7 +694,9 @@
    "jp": "お、おいっ！？　こんな下り坂で、バタバタ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19215
   },
   {
    "id": "vm566_002414",
@@ -629,7 +707,8 @@
    "jp": "暴れたりなんかしたら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_0023d6"
   },
   {
    "id": "vm566_00243c",
@@ -640,7 +719,9 @@
    "jp": "あ、うわっ！？　こんな下り坂で、バタバタ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19826
   },
   {
    "id": "vm566_00247a",
@@ -651,7 +732,8 @@
    "jp": "暴れたりなんかしたら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_00243c"
   },
   {
    "id": "vm566_0024a2",
@@ -662,7 +744,9 @@
    "jp": "‥‥‥きゃっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19216
   },
   {
    "id": "vm566_0024bc",
@@ -673,7 +757,9 @@
    "jp": "ああ、いわんこっちゃない‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19227
   },
   {
    "id": "vm566_0024ea",
@@ -684,7 +770,9 @@
    "jp": "ああ、やっぱり‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19827
   },
   {
    "id": "vm566_00250a",
@@ -695,7 +783,9 @@
    "jp": "あううう‥‥‥っ、ハチミツがぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19238
   },
   {
    "id": "vm566_002544",
@@ -706,7 +796,9 @@
    "jp": "そんなことより、ケガとかしてないか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19249
   },
   {
    "id": "vm566_00257e",
@@ -717,7 +809,9 @@
    "jp": "そんなことより、ケガとかしてない！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19828
   },
   {
    "id": "vm566_0025b6",
@@ -728,7 +822,9 @@
    "jp": "平気ですぅ‥‥‥でも、グスン‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19260
   },
   {
    "id": "vm566_0025ee",
@@ -739,7 +835,8 @@
    "jp": "ハチミツぅ‥‥‥こぼれちゃったよぉ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_0025b6"
   },
   {
    "id": "vm566_00262c",
@@ -750,7 +847,8 @@
    "jp": "（まともに頭からかぶったからな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm566_002664",
@@ -761,7 +859,8 @@
    "jp": "　すっかり、ベトベトでドロドロだ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_00262c"
   },
   {
    "id": "vm566_0026a2",
@@ -772,7 +871,8 @@
    "jp": "（まともに頭からかぶったもんね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm566_0026da",
@@ -783,7 +883,8 @@
    "jp": "　すっかり、ベトベトでドロドロ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_0026a2"
   },
   {
    "id": "vm566_002714",
@@ -794,7 +895,8 @@
    "jp": "（日に当たってキラキラしてて、甘い匂いが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm566_002752",
@@ -805,7 +907,8 @@
    "jp": "　ぷぅんと漂ってきて‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002714"
   },
   {
    "id": "vm566_00277e",
@@ -816,7 +919,9 @@
    "jp": "‥‥‥じゃなくって！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19829
   },
   {
    "id": "vm566_0027a0",
@@ -827,7 +932,9 @@
    "jp": "ほら、ともかく拭かないと‥‥‥って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19831
   },
   {
    "id": "vm566_0027d4",
@@ -838,7 +945,8 @@
    "jp": "ジオレットっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_0027a0"
   },
   {
    "id": "vm566_0027ee",
@@ -849,7 +957,9 @@
    "jp": "あむっ‥‥‥んちゅ、ちゅるるる‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19293
   },
   {
    "id": "vm566_002828",
@@ -860,7 +970,8 @@
    "jp": "‥‥‥っはぁ♪　うん、やっぱり美味しっ③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_0027ee"
   },
   {
    "id": "vm566_002866",
@@ -871,7 +982,9 @@
    "jp": "呑気に舐めてる場合じゃないだろっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19305
   },
   {
    "id": "vm566_00289a",
@@ -882,7 +995,9 @@
    "jp": "呑気に舐めてる場合じゃないでしょっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19832
   },
   {
    "id": "vm566_0028d2",
@@ -893,7 +1008,9 @@
    "jp": "むぅーっ、だって、勿体ないじゃないですか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19316
   },
   {
    "id": "vm566_002910",
@@ -904,7 +1021,8 @@
    "jp": "せっかくの美味しいハチミツ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_0028d2"
   },
   {
    "id": "vm566_002942",
@@ -915,7 +1033,9 @@
    "jp": "地面にこぼれちゃった分はダメでも、手とかに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19327
   },
   {
    "id": "vm566_002982",
@@ -926,7 +1046,8 @@
    "jp": "ついたのなら、ぎりぎりセーフ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002942"
   },
   {
    "id": "vm566_0029b6",
@@ -937,7 +1058,9 @@
    "jp": "んなワケないだろっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19339
   },
   {
    "id": "vm566_0029d8",
@@ -948,7 +1071,8 @@
    "jp": "ほら早く、下の川で洗い流してくるんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_0029b6"
   },
   {
    "id": "vm566_002a10",
@@ -959,7 +1083,9 @@
    "jp": "んなワケな～いっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19833
   },
   {
    "id": "vm566_002a30",
@@ -970,7 +1096,8 @@
    "jp": "ほら早く、下の川で洗い流してきて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002a10"
   },
   {
    "id": "vm566_002a62",
@@ -981,7 +1108,9 @@
    "jp": "えぇ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19350
   },
   {
    "id": "vm566_002a76",
@@ -992,7 +1121,9 @@
    "jp": "そ、そんな哀しい仔犬のような目で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19834
   },
   {
    "id": "vm566_002aa8",
@@ -1003,7 +1134,8 @@
    "jp": "見たって、ダメなものはダメっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002a76"
   },
   {
    "id": "vm566_002ad6",
@@ -1014,7 +1146,9 @@
    "jp": "やぁ～んっ、せめてあとひと口ぃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19372
   },
   {
    "id": "vm566_002b0e",
@@ -1025,7 +1159,9 @@
    "jp": "ふぇ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19383
   },
   {
    "id": "vm566_002b1c",
@@ -1036,7 +1172,9 @@
    "jp": "養蜂場のハチが、ニオイにつられて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19390
   },
   {
    "id": "vm566_002b4e",
@@ -1047,7 +1185,8 @@
    "jp": "集まってきたんだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002b1c"
   },
   {
    "id": "vm566_002b70",
@@ -1058,7 +1197,9 @@
    "jp": "急げ、ジオレット！　そのままだと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19391
   },
   {
    "id": "vm566_002ba2",
@@ -1069,7 +1210,8 @@
    "jp": "ハチミツ泥棒として刺されちまうぞ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002b70"
   },
   {
    "id": "vm566_002bda",
@@ -1080,7 +1222,9 @@
    "jp": "養蜂場のハチが、ニオイにつられて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19835
   },
   {
    "id": "vm566_002c0c",
@@ -1091,7 +1235,8 @@
    "jp": "集まってきたみたい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002bda"
   },
   {
    "id": "vm566_002c32",
@@ -1102,7 +1247,9 @@
    "jp": "急いで、ジオレット！　そのままだと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19836
   },
   {
    "id": "vm566_002c66",
@@ -1113,7 +1260,8 @@
    "jp": "ハチミツ泥棒だ、って刺されちゃうよ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002c32"
   },
   {
    "id": "vm566_002ca0",
@@ -1124,7 +1272,9 @@
    "jp": "ひゃああああぁぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19392
   },
   {
    "id": "vm566_002cc6",
@@ -1135,7 +1285,9 @@
    "jp": "ぐすっ‥‥‥ぼくのハチミツぅ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19393
   },
   {
    "id": "vm566_002cfa",
@@ -1146,7 +1298,8 @@
    "jp": "まだ、ちょっぴりしか舐めてないのにぃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002cc6"
   },
   {
    "id": "vm566_002d32",
@@ -1157,7 +1310,9 @@
    "jp": "ううぅ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19394
   },
   {
    "id": "vm566_002d48",
@@ -1168,7 +1323,9 @@
    "jp": "‥‥‥よし、ハチミツのほうはすっかり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19395
   },
   {
    "id": "vm566_002d80",
@@ -1179,7 +1336,8 @@
    "jp": "綺麗に洗い流し終わったみたいだな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002d48"
   },
   {
    "id": "vm566_002db4",
@@ -1190,7 +1348,9 @@
    "jp": "‥‥‥あ、ハチミツのほうはすっかり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19837
   },
   {
    "id": "vm566_002de8",
@@ -1201,7 +1361,8 @@
    "jp": "綺麗に洗い流し終わったみたいね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002db4"
   },
   {
    "id": "vm566_002e1a",
@@ -1212,7 +1373,9 @@
    "jp": "うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19396
   },
   {
    "id": "vm566_002e2a",
@@ -1223,7 +1386,9 @@
    "jp": "ほれ、さっきの小屋でタオル買ってきた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19397
   },
   {
    "id": "vm566_002e62",
@@ -1234,7 +1399,8 @@
    "jp": "これで、身体を拭くんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002e2a"
   },
   {
    "id": "vm566_002e84",
@@ -1245,7 +1411,9 @@
    "jp": "びしょ濡れのまんまじゃ、カゼひくぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19398
   },
   {
    "id": "vm566_002ebc",
@@ -1256,7 +1424,9 @@
    "jp": "ほら、さっきの小屋でタオル買ってきたよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19838
   },
   {
    "id": "vm566_002ef6",
@@ -1267,7 +1437,8 @@
    "jp": "これで、身体を拭いて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002ebc"
   },
   {
    "id": "vm566_002f16",
@@ -1278,7 +1449,9 @@
    "jp": "びしょ濡れのまんまじゃ、カゼひくでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19839
   },
   {
    "id": "vm566_002f54",
@@ -1289,7 +1462,9 @@
    "jp": "‥‥‥ぐすっ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19399
   },
   {
    "id": "vm566_002f68",
@@ -1300,7 +1475,9 @@
    "jp": "それとついでに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19400
   },
   {
    "id": "vm566_002f88",
@@ -1311,7 +1488,8 @@
    "jp": "サイズは大幅ダウンだけど‥‥‥ほら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002f68"
   },
   {
    "id": "vm566_002fbc",
@@ -1322,7 +1500,9 @@
    "jp": "それとついでに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19840
   },
   {
    "id": "vm566_002fdc",
@@ -1333,7 +1513,8 @@
    "jp": "サイズは大幅ダウンだけど‥‥‥はい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_002fbc"
   },
   {
    "id": "vm566_003010",
@@ -1344,7 +1525,9 @@
    "jp": "これって‥‥‥あのお店のハチミツ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19401
   },
   {
    "id": "vm566_003044",
@@ -1355,7 +1538,9 @@
    "jp": "今の手持ちじゃ、それが限界だったんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19402
   },
   {
    "id": "vm566_00307c",
@@ -1366,7 +1551,8 @@
    "jp": "全然、物足りないかもしれないけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_003044"
   },
   {
    "id": "vm566_0030b0",
@@ -1377,7 +1563,9 @@
    "jp": "だから、もう泣くなよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19403
   },
   {
    "id": "vm566_0030d0",
@@ -1388,7 +1576,9 @@
    "jp": "今の手持ちじゃ、それが限界だったから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19842
   },
   {
    "id": "vm566_003108",
@@ -1399,7 +1589,8 @@
    "jp": "全然、物足りないかもしれないけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_0030d0"
   },
   {
    "id": "vm566_00313a",
@@ -1410,7 +1601,9 @@
    "jp": "だから、もう泣いちゃダメだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19843
   },
   {
    "id": "vm566_003166",
@@ -1421,7 +1614,9 @@
    "jp": "うわあぁぁ～んっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19404
   },
   {
    "id": "vm566_003182",
@@ -1432,7 +1627,8 @@
    "jp": "ありがとうっ、勇者さまぁ～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_003166"
   },
   {
    "id": "vm566_0031b0",
@@ -1443,7 +1639,9 @@
    "jp": "ちょ‥‥‥ジオ‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19844
   },
   {
    "id": "vm566_0031d8",
@@ -1454,7 +1652,8 @@
    "jp": "うぎゅ、く、くるし‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_0031b0"
   },
   {
    "id": "vm566_003206",
@@ -1465,7 +1664,9 @@
    "jp": "ボクっ、ボクっ、大事に舐めますからっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19406
   },
   {
    "id": "vm566_003240",
@@ -1476,7 +1677,8 @@
    "jp": "ああ、勇者さまのくれたハチミツ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm566_003206"
   },
   {
    "id": "vm566_003278",
@@ -1487,7 +1689,9 @@
    "jp": "えへへっ、すっごく‥‥‥嬉しい‥‥‥っ③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19407
   }
  ]
 }

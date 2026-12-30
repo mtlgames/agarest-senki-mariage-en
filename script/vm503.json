@@ -13,7 +13,8 @@
    "jp": "ただいま‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_00092a",
@@ -24,7 +25,8 @@
    "jp": "おかえりなさい、勇者さま♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm503_000952",
@@ -35,7 +37,8 @@
    "jp": "「蜃気楼の鏡」は、首尾よく",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm503_00097a",
@@ -46,7 +49,8 @@
    "jp": "　借り受けられましたか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_000952"
   },
   {
    "id": "vm503_0009a0",
@@ -57,7 +61,9 @@
    "jp": "いや、それがさ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18028
   },
   {
    "id": "vm503_0009c0",
@@ -68,7 +74,9 @@
    "jp": "いや、それなんだけどね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17188
   },
   {
    "id": "vm503_0009ec",
@@ -79,7 +87,9 @@
    "jp": "条件を出されたですって～！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 15641
   },
   {
    "id": "vm503_000a18",
@@ -90,7 +100,8 @@
    "jp": "味方だって、言っていたのに！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_0009ec"
   },
   {
    "id": "vm503_000a46",
@@ -101,7 +112,8 @@
    "jp": "ティタちん‥‥‥どうどう、落ち着いて？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm503_000a80",
@@ -112,7 +124,8 @@
    "jp": "いや、怒るようなことじゃないんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000ab2",
@@ -123,7 +136,8 @@
    "jp": "むしろ、俺は納得してるんだからさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_000a80"
   },
   {
    "id": "vm503_000ae4",
@@ -134,7 +148,8 @@
    "jp": "いや、怒るようなことじゃないんだって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000b1c",
@@ -145,7 +160,8 @@
    "jp": "むしろ、あたしは納得してるんだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_000ae4"
   },
   {
    "id": "vm503_000b4e",
@@ -156,7 +172,8 @@
    "jp": "どういう条件なのですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm503_000b74",
@@ -167,7 +184,8 @@
    "jp": "心残りのないように‥‥‥だよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000ba0",
@@ -178,7 +196,8 @@
    "jp": "心残りのないように‥‥‥だって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000bce",
@@ -189,7 +208,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19476
   },
   {
    "id": "vm503_000bd6",
@@ -200,7 +221,8 @@
    "jp": "前領主さまと会った時に、言われたんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000c0e",
@@ -211,7 +233,8 @@
    "jp": "父さんたちが最後の戦いに向かった時",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000c42",
@@ -222,7 +245,8 @@
    "jp": "見送るしかなかった、あの人は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_000c0e"
   },
   {
    "id": "vm503_000c6e",
@@ -233,7 +257,8 @@
    "jp": "前領主さまと会った時に、言われたの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000ca2",
@@ -244,7 +269,8 @@
    "jp": "パパたちが最後の戦いに向かった時",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000cd4",
@@ -255,7 +281,8 @@
    "jp": "見送るしかなかった、あの人は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_000ca2"
   },
   {
    "id": "vm503_000d00",
@@ -266,7 +293,8 @@
    "jp": "ずっと、悔いていたんだって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000d28",
@@ -277,7 +305,8 @@
    "jp": "もっと、何かをしてあげることが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000d56",
@@ -288,7 +317,8 @@
    "jp": "できたんじゃないか、って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_000d28"
   },
   {
    "id": "vm503_000d84",
@@ -299,7 +329,9 @@
    "jp": "あ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 16983
   },
   {
    "id": "vm503_000d92",
@@ -310,7 +342,8 @@
    "jp": "必要だから貸し与えた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000db2",
@@ -321,7 +354,8 @@
    "jp": "それは、正しいことではあったけれど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_000d92"
   },
   {
    "id": "vm503_000de6",
@@ -332,7 +366,8 @@
    "jp": "結果として、自分のしたことは、若者を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000e1e",
@@ -343,7 +378,8 @@
    "jp": "死地へと追いたてたのではないか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_000de6"
   },
   {
    "id": "vm503_000e4c",
@@ -354,7 +390,8 @@
    "jp": "そう言って、謝罪されたよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000e7a",
@@ -365,7 +402,8 @@
    "jp": "そう言って、謝罪されたの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000ea8",
@@ -376,7 +414,8 @@
    "jp": "あの御方は、温厚なお人柄だったから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm503_000edc",
@@ -387,7 +426,8 @@
    "jp": "ずっと、気にかけていらしたのね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_000ea8"
   },
   {
    "id": "vm503_000f14",
@@ -398,7 +438,8 @@
    "jp": "まして、心から祝福をした若夫婦が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm503_000f46",
@@ -409,7 +450,8 @@
    "jp": "あのような形で、亡き者とされたのでは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_000f14"
   },
   {
    "id": "vm503_000f7e",
@@ -420,7 +462,8 @@
    "jp": "屈託とて、残ろうというものじゃな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm503_000fb0",
@@ -431,7 +474,8 @@
    "jp": "いつでも「蜃気楼の鏡」は渡せる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_000fde",
@@ -442,7 +486,8 @@
    "jp": "でも、ただ急ぐだけじゃなくって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_000fb0"
   },
   {
    "id": "vm503_00100c",
@@ -453,7 +498,8 @@
    "jp": "悔いの残らぬよう、もう一度",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_001034",
@@ -464,7 +510,8 @@
    "jp": "色々なことを見つめてほしい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_00100c"
   },
   {
    "id": "vm503_00105c",
@@ -475,7 +522,8 @@
    "jp": "やり残したことの全てをやり終えたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_001090",
@@ -486,7 +534,8 @@
    "jp": "もう一度、尋ねてきてほしい‥‥‥って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_00105c"
   },
   {
    "id": "vm503_0010c8",
@@ -497,7 +546,8 @@
    "jp": "最後通牒みたいで、なんだかイヤですわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm503_001102",
@@ -508,7 +558,8 @@
    "jp": "実際、そうだと思う‥‥‥最終決戦だし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm503_00113a",
@@ -519,7 +570,9 @@
    "jp": "揺らぐことなき、強き「想い」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15642
   },
   {
    "id": "vm503_00116e",
@@ -530,7 +583,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm503_001176",
@@ -541,7 +595,8 @@
    "jp": "かつて、魔①打倒に向かった時",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm503_0011a2",
@@ -552,7 +607,8 @@
    "jp": "過去の勇者たちの足跡にて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_001176"
   },
   {
    "id": "vm503_0011c8",
@@ -563,7 +619,8 @@
    "jp": "先代たちが、告げられた言葉じゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm503_0011f6",
@@ -574,7 +631,8 @@
    "jp": "それだけが唯一、魔①の暗き情念に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm503_001228",
@@ -585,7 +643,8 @@
    "jp": "対抗できる「魂」の強さの源となるもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_0011f6"
   },
   {
    "id": "vm503_001260",
@@ -596,7 +655,9 @@
    "jp": "あの子たちは、それを見いだして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15644
   },
   {
    "id": "vm503_00128e",
@@ -607,7 +668,8 @@
    "jp": "決戦の地へと向かっていったのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_001260"
   },
   {
    "id": "vm503_0012bc",
@@ -618,7 +680,8 @@
    "jp": "（揺るがぬ‥‥‥強き「想い」‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm503_0012f4",
@@ -629,7 +692,8 @@
    "jp": "おぬしたちが習う必要があるかどうかは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm503_00132c",
@@ -640,7 +704,8 @@
    "jp": "正直、わらわには判断がつかん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_0012f4"
   },
   {
    "id": "vm503_001358",
@@ -651,7 +716,8 @@
    "jp": "が‥‥‥立ち止まって、考えてみるのも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm503_001390",
@@ -662,7 +728,8 @@
    "jp": "時には必要だというのには、賛成じゃな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_001358"
   },
   {
    "id": "vm503_0013c8",
@@ -673,7 +740,9 @@
    "jp": "うん、俺もそう思ってる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15645
   },
   {
    "id": "vm503_0013ea",
@@ -684,7 +753,8 @@
    "jp": "みんなも、少しだけ考えてみてくれ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_0013c8"
   },
   {
    "id": "vm503_00141c",
@@ -695,7 +765,9 @@
    "jp": "うん、あたしもそう思うよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17407
   },
   {
    "id": "vm503_001442",
@@ -706,7 +778,8 @@
    "jp": "みんなも、少しだけ考えてみて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm503_00141c"
   }
  ]
 }

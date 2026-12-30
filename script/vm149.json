@@ -13,7 +13,9 @@
    "jp": "ぐぬぬぬっ、またしても‥‥‥ッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5612
   },
   {
    "id": "vm149_00151a",
@@ -24,7 +26,9 @@
    "jp": "野郎共ッ、撤退じゃ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5613
   },
   {
    "id": "vm149_00153c",
@@ -35,7 +39,9 @@
    "jp": "ブヒイイィィ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 5614
   },
   {
    "id": "vm149_00155c",
@@ -46,7 +52,9 @@
    "jp": "逃がすものか！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5615
   },
   {
    "id": "vm149_001572",
@@ -57,7 +65,9 @@
    "jp": "深追いは危険よ、レイン！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5616
   },
   {
    "id": "vm149_001598",
@@ -68,7 +78,8 @@
    "jp": "あいつらだけなら、まだしも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001572"
   },
   {
    "id": "vm149_0015c0",
@@ -79,7 +90,8 @@
    "jp": "首領・リベロスってのが、出てきたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm149_0015f4",
@@ -90,7 +102,8 @@
    "jp": "今の私たちじゃ、まだ太刀打ちできないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_0015c0"
   },
   {
    "id": "vm149_00162e",
@@ -101,7 +114,9 @@
    "jp": "く‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5617
   },
   {
    "id": "vm149_00163e",
@@ -112,7 +127,8 @@
    "jp": "しかるべき形で決着をつけるのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm149_00166c",
@@ -123,7 +139,8 @@
    "jp": "それよりも、今はリフルのことが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm149_00169a",
@@ -134,7 +151,8 @@
    "jp": "心配だよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_00166c"
   },
   {
    "id": "vm149_0016b0",
@@ -145,7 +163,9 @@
    "jp": "リフル‥‥‥どうしたらいいんだろウ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5618
   },
   {
    "id": "vm149_0016e8",
@@ -156,7 +176,8 @@
    "jp": "騙された挙げ句ニ、いっぱい泥棒をしテ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm149_001720",
@@ -167,7 +188,8 @@
    "jp": "たくさんの人ニ、迷惑をかけテ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_0016e8"
   },
   {
    "id": "vm149_001754",
@@ -178,7 +200,9 @@
    "jp": "うう‥‥‥っ、どうしたら‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5619
   },
   {
    "id": "vm149_001786",
@@ -189,7 +213,8 @@
    "jp": "全てを話したうえで、罪を償うしか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm149_0017b8",
@@ -200,7 +225,8 @@
    "jp": "ないって、私は思います‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001786"
   },
   {
    "id": "vm149_0017e4",
@@ -211,7 +237,8 @@
    "jp": "見逃してあげることはできるけど、でも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm149_00181c",
@@ -222,7 +249,8 @@
    "jp": "それじゃ貴方は、自分を許せないよね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_0017e4"
   },
   {
    "id": "vm149_001854",
@@ -233,7 +261,9 @@
    "jp": "‥‥‥（こくん）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5620
   },
   {
    "id": "vm149_00186e",
@@ -244,7 +274,8 @@
    "jp": "幸いといったらどうかもだけど、盗品は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm149_0018a6",
@@ -255,7 +286,8 @@
    "jp": "ほとんど手つかずのまま、残ってたわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_00186e"
   },
   {
    "id": "vm149_0018da",
@@ -266,7 +298,8 @@
    "jp": "これを返して、みんなに謝りましょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm149_001912",
@@ -277,7 +310,8 @@
    "jp": "許してもらえるかどうかは、ともかく",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_0018da"
   },
   {
    "id": "vm149_001946",
@@ -288,7 +322,8 @@
    "jp": "それできっと、リフルちゃんの気持ちも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm149_00197e",
@@ -299,7 +334,8 @@
    "jp": "少しは楽になると思うから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001946"
   },
   {
    "id": "vm149_0019ac",
@@ -310,7 +346,9 @@
    "jp": "ごめんなさイっ！　ごめんなさイっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5621
   },
   {
    "id": "vm149_0019e4",
@@ -321,7 +359,9 @@
    "jp": "「怪盗シャッフル」の捕縛、ご苦労さまです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "警備隊長",
+   "voice": 5623
   },
   {
    "id": "vm149_001a22",
@@ -343,7 +383,9 @@
    "jp": "そのことなんですが、その‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5624
   },
   {
    "id": "vm149_001a5e",
@@ -354,7 +396,8 @@
    "jp": "事情は、うかがっております",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "警備隊長"
   },
   {
    "id": "vm149_001a86",
@@ -365,7 +408,8 @@
    "jp": "が、致し方ない事情があったとはいえ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001a5e"
   },
   {
    "id": "vm149_001aba",
@@ -387,7 +431,8 @@
    "jp": "罪は罪です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "警備隊長"
   },
   {
    "id": "vm149_001ad8",
@@ -398,7 +443,8 @@
    "jp": "無条件で放免はできません",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001ac8"
   },
   {
    "id": "vm149_001afe",
@@ -420,7 +466,8 @@
    "jp": "そんな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm149_001b20",
@@ -431,7 +478,9 @@
    "jp": "‥‥‥ですが、非は我々にも存在します",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "警備隊長",
+   "voice": 5625
   },
   {
    "id": "vm149_001b58",
@@ -453,7 +502,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5626
   },
   {
    "id": "vm149_001b6e",
@@ -464,7 +515,8 @@
    "jp": "外見が異なるからといって、差別意識で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "警備隊長"
   },
   {
    "id": "vm149_001ba6",
@@ -475,7 +527,8 @@
    "jp": "異種族の皆さんと接していた風潮",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001b6e"
   },
   {
    "id": "vm149_001bd4",
@@ -497,7 +550,8 @@
    "jp": "それが彼女を追いつめてしまったことを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "警備隊長"
   },
   {
    "id": "vm149_001c1a",
@@ -508,7 +562,8 @@
    "jp": "領主さまは、悔いておられます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001be2"
   },
   {
    "id": "vm149_001c46",
@@ -530,7 +585,9 @@
    "jp": "じゃあ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5627
   },
   {
    "id": "vm149_001c68",
@@ -541,7 +598,9 @@
    "jp": "申し出の件、了承いたしました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "警備隊長",
+   "voice": 5628
   },
   {
    "id": "vm149_001c94",
@@ -563,7 +622,8 @@
    "jp": "「怪盗シャッフル」こと、リフルは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "警備隊長"
   },
   {
    "id": "vm149_001cd4",
@@ -574,7 +634,8 @@
    "jp": "「勇者」レインの管轄にて更正させる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001ca2"
   },
   {
    "id": "vm149_001d08",
@@ -596,7 +657,8 @@
    "jp": "しかるべき形にて反省が認められた時",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "警備隊長"
   },
   {
    "id": "vm149_001d4a",
@@ -607,7 +669,8 @@
    "jp": "全ての罪を許す、と‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001d16"
   },
   {
    "id": "vm149_001d70",
@@ -629,7 +692,9 @@
    "jp": "よかったですね、勇者さまっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5629
   },
   {
    "id": "vm149_001daa",
@@ -640,7 +705,8 @@
    "jp": "ああ、あとは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm149_001dc6",
@@ -651,7 +717,9 @@
    "jp": "うんっ、やるよッ！　リフルに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5630
   },
   {
    "id": "vm149_001df2",
@@ -662,7 +730,8 @@
    "jp": "勇者さまたちのお手伝いをさせテ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001dc6"
   },
   {
    "id": "vm149_001e26",
@@ -673,7 +742,9 @@
    "jp": "ふたつ返事で引き受けていいの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5631
   },
   {
    "id": "vm149_001e54",
@@ -684,7 +755,9 @@
    "jp": "私たちの旅は、魔物との戦いの連続",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5632
   },
   {
    "id": "vm149_001e86",
@@ -695,7 +768,8 @@
    "jp": "それも今から向かおうとしているのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001e54"
   },
   {
    "id": "vm149_001eba",
@@ -706,7 +780,9 @@
    "jp": "魔①の本拠地‥‥‥生きて帰って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5634
   },
   {
    "id": "vm149_001ee8",
@@ -717,7 +793,8 @@
    "jp": "これるかの保証もないのよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001eba"
   },
   {
    "id": "vm149_001f10",
@@ -728,7 +805,9 @@
    "jp": "わかってル‥‥‥つもりだヨ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5635
   },
   {
    "id": "vm149_001f42",
@@ -739,7 +818,9 @@
    "jp": "でも、リフルは、みんなのためニ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5636
   },
   {
    "id": "vm149_001f70",
@@ -750,7 +831,8 @@
    "jp": "何かがしたいノ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001f42"
   },
   {
    "id": "vm149_001f8a",
@@ -761,7 +843,9 @@
    "jp": "ただの罪滅ぼしだけじゃないんダ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5637
   },
   {
    "id": "vm149_001fb8",
@@ -772,7 +856,8 @@
    "jp": "このまま、魔①を放っておいたラ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001f8a"
   },
   {
    "id": "vm149_001fe6",
@@ -783,7 +868,9 @@
    "jp": "ペルチェが元気になってモ、おびえて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5638
   },
   {
    "id": "vm149_00201a",
@@ -794,7 +881,8 @@
    "jp": "暮らさなくちゃいけなくなル‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_001fe6"
   },
   {
    "id": "vm149_00204c",
@@ -805,7 +893,9 @@
    "jp": "リフル、そんなのはイヤだヨ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5639
   },
   {
    "id": "vm149_002078",
@@ -816,7 +906,8 @@
    "jp": "あの子ガ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_00204c"
   },
   {
    "id": "vm149_00208e",
@@ -827,7 +918,9 @@
    "jp": "笑っテ、安心しテ、暮らしていける世界",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5640
   },
   {
    "id": "vm149_0020c6",
@@ -838,7 +931,8 @@
    "jp": "そのために、がんばりたいノ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_00208e"
   },
   {
    "id": "vm149_0020f2",
@@ -849,7 +943,9 @@
    "jp": "そっか‥‥‥リフルは、本当に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5641
   },
   {
    "id": "vm149_00211e",
@@ -860,7 +956,8 @@
    "jp": "ペルチェのことが大好きなんだねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_0020f2"
   },
   {
    "id": "vm149_002150",
@@ -871,7 +968,9 @@
    "jp": "「乙女」に負けない立派な覚悟だって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5642
   },
   {
    "id": "vm149_002184",
@@ -882,7 +981,8 @@
    "jp": "俺は思うけど、どうかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_002150"
   },
   {
    "id": "vm149_0021aa",
@@ -893,7 +993,9 @@
    "jp": "んもぉ‥‥‥一応、念を押しただけよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5643
   },
   {
    "id": "vm149_0021de",
@@ -904,7 +1006,8 @@
    "jp": "最初から、拒むつもりなんてないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_0021aa"
   },
   {
    "id": "vm149_002210",
@@ -915,7 +1018,9 @@
    "jp": "だいじょうぶよ　直接には戦えなくたって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5646
   },
   {
    "id": "vm149_00224a",
@@ -926,7 +1031,8 @@
    "jp": "みんなをお手伝いすることはできるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_002210"
   },
   {
    "id": "vm149_002282",
@@ -937,7 +1043,9 @@
    "jp": "私たちと一緒に、がんばりましょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5647
   },
   {
    "id": "vm149_0022b6",
@@ -948,7 +1056,9 @@
    "jp": "まあ、気楽にやるのじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5648
   },
   {
    "id": "vm149_0022d8",
@@ -959,7 +1069,9 @@
    "jp": "‥‥‥うンっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5649
   },
   {
    "id": "vm149_0022ee",
@@ -970,7 +1082,9 @@
    "jp": "お待たせしましたっ！　この街の「教会」を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5650
   },
   {
    "id": "vm149_00232c",
@@ -981,7 +1095,8 @@
    "jp": "通じて、お手紙を送っておきましたよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_0022ee"
   },
   {
    "id": "vm149_002360",
@@ -992,7 +1107,8 @@
    "jp": "準備が整い次第、ペルチェちゃんは「教会」の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm149_0023a0",
@@ -1003,7 +1119,8 @@
    "jp": "治療院に迎え入れてもらえるはずです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_002360"
   },
   {
    "id": "vm149_0023d4",
@@ -1014,7 +1131,9 @@
    "jp": "ありがとウ、ファルシア‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5652
   },
   {
    "id": "vm149_002400",
@@ -1025,7 +1144,9 @@
    "jp": "ペルチェにも、きちんと話をしなくちゃな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5653
   },
   {
    "id": "vm149_00243e",
@@ -1036,7 +1157,9 @@
    "jp": "う、うン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5654
   },
   {
    "id": "vm149_002454",
@@ -1047,7 +1170,8 @@
    "jp": "不安なのはわかるけど、こればっかりは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm149_00248c",
@@ -1058,7 +1182,8 @@
    "jp": "リフルの口から伝えないとダメだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_002454"
   },
   {
    "id": "vm149_0024ba",
@@ -1069,7 +1194,8 @@
    "jp": "俺たちもついていくから、だから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm149_0024e8",
@@ -1080,7 +1206,8 @@
    "jp": "勇気を出して‥‥‥な？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm149_0024ba"
   },
   {
    "id": "vm149_00250a",
@@ -1091,7 +1218,9 @@
    "jp": "‥‥‥（こくん）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5658
   }
  ]
 }

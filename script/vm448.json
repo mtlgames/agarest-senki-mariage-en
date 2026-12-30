@@ -13,7 +13,9 @@
    "jp": "ここが「星の岩棚」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 18180
   },
   {
    "id": "vm448_00048c",
@@ -24,7 +26,8 @@
    "jp": "ティタニアちゃんのお父さんが言ってたとおり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm448_0004cc",
@@ -35,7 +38,8 @@
    "jp": "洞窟がいっぱい並んでいるわねぇ～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm448_00048c"
   },
   {
    "id": "vm448_0004fe",
@@ -46,7 +50,8 @@
    "jp": "ハチさんの巣みたいかも？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm448_000524",
@@ -57,7 +62,8 @@
    "jp": "風が吹いてる‥‥‥うん、間違いないよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm448_00055e",
@@ -68,7 +74,8 @@
    "jp": "この穴、向こう側につながってる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm448_000524"
   },
   {
    "id": "vm448_00058c",
@@ -79,7 +86,8 @@
    "jp": "ならば、ひたすらに進むのみですわ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm448_0005c0",
@@ -90,7 +98,8 @@
    "jp": "「神々の聖地」って話だけど、具体的に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm448_0005f8",
@@ -101,7 +110,8 @@
    "jp": "　どんなものなんだろう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm448_0005c0"
   },
   {
    "id": "vm448_00061e",
@@ -112,7 +122,8 @@
    "jp": "「神々の聖地」だって話だけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm448_00064a",
@@ -123,7 +134,8 @@
    "jp": "　具体的にどんなものなのかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm448_00061e"
   },
   {
    "id": "vm448_000678",
@@ -134,7 +146,9 @@
    "jp": "そこは不明‥‥‥神についての記述は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17995
   },
   {
    "id": "vm448_0006ac",
@@ -145,7 +159,8 @@
    "jp": "ひどく古いし、どこか曖昧で‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm448_000678"
   },
   {
    "id": "vm448_0006de",
@@ -156,7 +171,8 @@
    "jp": "そもそも記録されること自体、神々は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm448_000712",
@@ -167,7 +183,8 @@
    "jp": "極度に嫌ってるみたい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm448_0006de"
   },
   {
    "id": "vm448_000734",
@@ -178,7 +195,8 @@
    "jp": "人間というものは、際限なく物事を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm448_000766",
@@ -189,7 +207,8 @@
    "jp": "知りたがる性質じゃからのう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm448_000734"
   },
   {
    "id": "vm448_00078e",
@@ -200,7 +219,8 @@
    "jp": "下手に知恵をつけられてはかなわんと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm448_0007c2",
@@ -211,7 +231,8 @@
    "jp": "神々とやらも思っておるのじゃろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm448_00078e"
   },
   {
    "id": "vm448_0007f4",
@@ -222,7 +243,8 @@
    "jp": "実際に「魔器」と呼ばれる武器の中には",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm448_00082c",
@@ -233,7 +255,8 @@
    "jp": "神を殺すことを想定して作られたような",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm448_0007f4"
   },
   {
    "id": "vm448_000864",
@@ -244,7 +267,8 @@
    "jp": "とんでもない品物もあるらしいし、ね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm448_000898",
@@ -255,7 +279,8 @@
    "jp": "それ、本当なのか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm448_0008b8",
@@ -266,7 +291,8 @@
    "jp": "それ、本当なの！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm448_0008d4",
@@ -277,7 +303,8 @@
    "jp": "どうかしら～？　現物があるって話は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm448_000908",
@@ -288,7 +315,8 @@
    "jp": "すくなくとも、私は知らないわねえ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm448_0008d4"
   },
   {
    "id": "vm448_00093a",
@@ -299,7 +327,8 @@
    "jp": "でも、そういう発想自体が出てくる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm448_00096c",
@@ -310,7 +339,8 @@
    "jp": "時点で、ドーズの言ったことは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm448_00093a"
   },
   {
    "id": "vm448_000998",
@@ -321,7 +351,8 @@
    "jp": "正しいのかもしれないわね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm448_0009c6",
@@ -332,7 +363,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   }
  ]
 }

@@ -90,7 +90,9 @@
    "jp": "あわわわっ！？　ゆっ、勇者さまっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7961
   },
   {
    "id": "vm215_0011b0",
@@ -101,7 +103,9 @@
    "jp": "‥‥‥なんで、そんなとこに隠れてるんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7962
   },
   {
    "id": "vm215_0011ee",
@@ -112,7 +116,9 @@
    "jp": "の、のぞいちゃダメぇっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7963
   },
   {
    "id": "vm215_001216",
@@ -123,7 +129,9 @@
    "jp": "あ、もしかして着替え中だったのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7964
   },
   {
    "id": "vm215_00124a",
@@ -134,7 +142,8 @@
    "jp": "ノックはしたんだけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001216"
   },
   {
    "id": "vm215_001272",
@@ -145,7 +154,9 @@
    "jp": "そ、そうじゃないんですっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7965
   },
   {
    "id": "vm215_00129e",
@@ -156,7 +167,8 @@
    "jp": "えっと、えっと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001272"
   },
   {
    "id": "vm215_0012be",
@@ -167,7 +179,9 @@
    "jp": "ちゃんと出てきますから、その‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7966
   },
   {
    "id": "vm215_0012f2",
@@ -178,7 +192,8 @@
    "jp": "絶対に、笑ったりしないでくださいね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_0012be"
   },
   {
    "id": "vm215_00132a",
@@ -189,7 +204,9 @@
    "jp": "わ、わかった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7967
   },
   {
    "id": "vm215_001346",
@@ -200,7 +217,8 @@
    "jp": "？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm215_001350",
@@ -211,7 +229,9 @@
    "jp": "ああっ、やっぱり見てるぅ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7968
   },
   {
    "id": "vm215_001382",
@@ -222,7 +242,8 @@
    "jp": "見られちゃってるぅ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001350"
   },
   {
    "id": "vm215_0013aa",
@@ -233,7 +254,9 @@
    "jp": "いや、別に見られて恥じるような部分",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7969
   },
   {
    "id": "vm215_0013de",
@@ -244,7 +267,8 @@
    "jp": "なんて、皆無に見えるんだが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_0013aa"
   },
   {
    "id": "vm215_001410",
@@ -255,7 +279,9 @@
    "jp": "そんなはずがないですっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7970
   },
   {
    "id": "vm215_001438",
@@ -266,7 +292,8 @@
    "jp": "絶対にバレてるはずなんですぅっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001410"
   },
   {
    "id": "vm215_00146c",
@@ -277,7 +304,9 @@
    "jp": "他のみんなと比べて、絶対に私だけが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7971
   },
   {
    "id": "vm215_0014a0",
@@ -288,7 +317,8 @@
    "jp": "ぽっちゃりさんなはずなんですぅ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_00146c"
   },
   {
    "id": "vm215_0014da",
@@ -299,7 +329,9 @@
    "jp": "‥‥‥は？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7972
   },
   {
    "id": "vm215_0014ea",
@@ -310,7 +342,9 @@
    "jp": "キュプラさんに服を作ってもらうために",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7973
   },
   {
    "id": "vm215_001522",
@@ -321,7 +355,8 @@
    "jp": "採寸をした時‥‥‥気づいちゃったんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_0014ea"
   },
   {
    "id": "vm215_00155c",
@@ -332,7 +367,9 @@
    "jp": "私、絶対に太ってるんです！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7974
   },
   {
    "id": "vm215_001584",
@@ -343,7 +380,8 @@
    "jp": "特に下半身なんて最悪なんですっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_00155c"
   },
   {
    "id": "vm215_0015b6",
@@ -354,7 +392,9 @@
    "jp": "いや、そんなことないだろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7975
   },
   {
    "id": "vm215_0015de",
@@ -365,7 +405,9 @@
    "jp": "パニーニャあたりと比べても、あんまり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7976
   },
   {
    "id": "vm215_001616",
@@ -376,7 +418,8 @@
    "jp": "変わらないくらいじゃあ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_0015de"
   },
   {
    "id": "vm215_001642",
@@ -387,7 +430,9 @@
    "jp": "バランスの問題なんですっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7977
   },
   {
    "id": "vm215_00166a",
@@ -398,7 +443,9 @@
    "jp": "パニーニャさんは手足も長くって、胸も",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7978
   },
   {
    "id": "vm215_0016a2",
@@ -409,7 +456,8 @@
    "jp": "豊かで、非の打ち所がないもの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_00166a"
   },
   {
    "id": "vm215_0016d6",
@@ -420,7 +468,9 @@
    "jp": "でも、太ってるってほどじゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7979
   },
   {
    "id": "vm215_001708",
@@ -431,7 +481,9 @@
    "jp": "太ってます！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7980
   },
   {
    "id": "vm215_00171c",
@@ -442,7 +494,9 @@
    "jp": "完璧なスタイルのパニーニャさんも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7981
   },
   {
    "id": "vm215_00174e",
@@ -453,7 +507,8 @@
    "jp": "スレンダー薫華さんも、いいバランスで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_00171c"
   },
   {
    "id": "vm215_001786",
@@ -464,7 +519,9 @@
    "jp": "私みたいに、お尻だけ大きいなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7983
   },
   {
    "id": "vm215_0017b8",
@@ -475,7 +532,8 @@
    "jp": "みっともない体型じゃないんですっ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001786"
   },
   {
    "id": "vm215_0017ea",
@@ -486,7 +544,9 @@
    "jp": "おしっ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7984
   },
   {
    "id": "vm215_0017fe",
@@ -497,7 +557,8 @@
    "jp": "（言われてみれば‥‥‥そんな気も‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm215_00183c",
@@ -508,7 +569,9 @@
    "jp": "ほらぁ！？　やっぱり見てるぅ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7985
   },
   {
    "id": "vm215_001874",
@@ -519,7 +582,9 @@
    "jp": "そりゃ、そんなこと言われたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7986
   },
   {
    "id": "vm215_0018a0",
@@ -530,7 +595,8 @@
    "jp": "ついつい見ちゃうのも当然だって！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001874"
   },
   {
    "id": "vm215_0018d4",
@@ -541,7 +607,9 @@
    "jp": "うううぅぅ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7987
   },
   {
    "id": "vm215_0018ee",
@@ -552,7 +620,8 @@
    "jp": "（これは相当、気にしてるなあ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm215_001926",
@@ -563,7 +632,9 @@
    "jp": "別にさ、お尻が大きめだっていっても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7988
   },
   {
    "id": "vm215_00195a",
@@ -574,7 +645,8 @@
    "jp": "みっともないってワケじゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001926"
   },
   {
    "id": "vm215_001988",
@@ -585,7 +657,9 @@
    "jp": "大きめだってことは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7989
   },
   {
    "id": "vm215_0019ae",
@@ -596,7 +670,8 @@
    "jp": "否定して、くれないんですね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001988"
   },
   {
    "id": "vm215_0019e0",
@@ -607,7 +682,8 @@
    "jp": "（しまった！？　ヤブヘビだった！？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm215_001a18",
@@ -618,7 +694,9 @@
    "jp": "決めました‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7990
   },
   {
    "id": "vm215_001a32",
@@ -629,7 +707,8 @@
    "jp": "私、断固として決めちゃいましたよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001a18"
   },
   {
    "id": "vm215_001a64",
@@ -640,7 +719,9 @@
    "jp": "アヒルちゃんみたいに、みっともない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7991
   },
   {
    "id": "vm215_001a98",
@@ -651,7 +732,8 @@
    "jp": "おっきなお尻とはおさらばです‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001a64"
   },
   {
    "id": "vm215_001acc",
@@ -662,7 +744,9 @@
    "jp": "ダイエット大作戦、始まりですっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7992
   },
   {
    "id": "vm215_001b00",
@@ -673,7 +757,9 @@
    "jp": "お、おいっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7993
   },
   {
    "id": "vm215_001b16",
@@ -684,7 +770,9 @@
    "jp": "見ててね、レイン‥‥‥私、絶対に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7994
   },
   {
    "id": "vm215_001b48",
@@ -695,7 +783,8 @@
    "jp": "見栄えのいいお尻の女の子になるから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001b16"
   },
   {
    "id": "vm215_001b80",
@@ -706,7 +795,9 @@
    "jp": "さっそく、ヒップアップの運動ですっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7995
   },
   {
    "id": "vm215_001bb8",
@@ -717,7 +808,8 @@
    "jp": "ささ、出て行ってください！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001b80"
   },
   {
    "id": "vm215_001be0",
@@ -728,7 +820,9 @@
    "jp": "やれやれ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7996
   },
   {
    "id": "vm215_001bf6",
@@ -739,7 +833,8 @@
    "jp": "（言い出したらきかないのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm215_001c1e",
@@ -750,7 +845,8 @@
    "jp": "　昔のまんまだな‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001bf6"
   },
   {
    "id": "vm215_001c44",
@@ -761,7 +857,8 @@
    "jp": "（‥‥‥っていうか、昔からファルシアって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm215_001c82",
@@ -772,7 +869,8 @@
    "jp": "　ああいう体型だったような‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001c44"
   },
   {
    "id": "vm215_001cb6",
@@ -783,7 +881,8 @@
    "jp": "（よそう‥‥‥下手に指摘したら、ますます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm215_001cf4",
@@ -794,7 +893,8 @@
    "jp": "　ムキになるに決まってるしな‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm215_001cb6"
   },
   {
    "id": "vm215_001d2c",
@@ -805,7 +905,8 @@
    "jp": "（頃合いを見て‥‥‥フォローしてやろう）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

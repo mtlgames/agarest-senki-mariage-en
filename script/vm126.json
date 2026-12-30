@@ -13,7 +13,8 @@
    "jp": "（「雨祈の雫」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm126_000496",
@@ -24,7 +25,8 @@
    "jp": "　これが効いてくれればいいんだが‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm126_000476"
   },
   {
    "id": "vm126_0004d4",
@@ -35,7 +37,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm126_0004e8",
@@ -46,7 +49,9 @@
    "jp": "火が‥‥‥消えていく",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7591
   },
   {
    "id": "vm126_000508",
@@ -57,7 +62,9 @@
    "jp": "やった～っ！　これで通れるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7592
   },
   {
    "id": "vm126_000534",
@@ -68,7 +75,9 @@
    "jp": "苦労して取ってきた甲斐があったわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7593
   },
   {
    "id": "vm126_000568",
@@ -79,7 +88,8 @@
    "jp": "なるほど、こういうことであったか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm126_00059a",
@@ -90,7 +100,8 @@
    "jp": "かような炎ごときに難儀をするとは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm126_0005cc",
@@ -101,7 +112,8 @@
    "jp": "やはり、人間とは不便じゃのう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm126_00059a"
   },
   {
    "id": "vm126_0005f8",
@@ -112,7 +124,8 @@
    "jp": "でも、だからこそ、こういった道具を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm126_00062c",
@@ -123,7 +136,8 @@
    "jp": "使ったり、造り出したりできるのよ～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm126_0005f8"
   },
   {
    "id": "vm126_000660",
@@ -134,7 +148,8 @@
    "jp": "ドーズちゃんも、きっとそうやって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm126_000692",
@@ -145,7 +160,8 @@
    "jp": "誕生したんでしょ？　違うかしら？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm126_000660"
   },
   {
    "id": "vm126_0006c4",
@@ -156,7 +172,8 @@
    "jp": "ふむ‥‥‥一理あるのう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm126_0006e6",
@@ -167,7 +184,9 @@
    "jp": "それじゃあ、みんな、先を急ごう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7594
   }
  ]
 }

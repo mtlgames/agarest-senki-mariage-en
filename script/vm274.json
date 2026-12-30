@@ -13,7 +13,9 @@
    "jp": "うわぁ、お花が咲いてる！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10090
   },
   {
    "id": "vm274_00129c",
@@ -24,7 +26,8 @@
    "jp": "森で暮らしてると、こういうので",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_0012ca",
@@ -35,7 +38,8 @@
    "jp": "季節を感じられていいよなあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_00129c"
   },
   {
    "id": "vm274_0012f2",
@@ -46,7 +50,8 @@
    "jp": "昔　花冠をどのくらい早く作れるかで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm274_001326",
@@ -57,7 +62,8 @@
    "jp": "競争したよね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_0012f2"
   },
   {
    "id": "vm274_00133c",
@@ -68,7 +74,8 @@
    "jp": "ああ、強引にやらされたっけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_001364",
@@ -79,7 +86,8 @@
    "jp": "手先の器用さじゃ勝てないのにな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_00133c"
   },
   {
    "id": "vm274_001392",
@@ -90,7 +98,8 @@
    "jp": "そんなこと言わないで、ねえ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm274_0013ba",
@@ -101,7 +110,8 @@
    "jp": "もう一度やってみない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_001392"
   },
   {
    "id": "vm274_0013dc",
@@ -112,7 +122,8 @@
    "jp": "うーん‥‥‥あ、そうだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_001402",
@@ -123,7 +134,8 @@
    "jp": "本気で競争なら、なにか賭けようぜ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_001436",
@@ -134,7 +146,8 @@
    "jp": "そしたら、俺もやる気が出るし♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_001402"
   },
   {
    "id": "vm274_001464",
@@ -145,7 +158,8 @@
    "jp": "いいよ？　花冠作るのだったら、私が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm274_001498",
@@ -156,7 +170,8 @@
    "jp": "負けるはずないもん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_001464"
   },
   {
    "id": "vm274_0014b4",
@@ -167,7 +182,8 @@
    "jp": "じゃあ、勝ったほうが負けたほうに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_0014e6",
@@ -178,7 +194,8 @@
    "jp": "ひとつだけ命令できるってことで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_0014b4"
   },
   {
    "id": "vm274_001514",
@@ -189,7 +206,8 @@
    "jp": "うん‥‥‥それじゃあ、いくよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm274_001542",
@@ -200,7 +218,8 @@
    "jp": "よーい‥‥‥どんっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_001514"
   },
   {
    "id": "vm274_001562",
@@ -211,7 +230,9 @@
    "jp": "う、うそぉ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10091
   },
   {
    "id": "vm274_00157c",
@@ -222,7 +243,8 @@
    "jp": "私が負けちゃうなんて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_001562"
   },
   {
    "id": "vm274_0015a4",
@@ -233,7 +255,8 @@
    "jp": "花冠の作り方は、私が１から教えて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm274_0015d6",
@@ -244,7 +267,8 @@
    "jp": "あげたのに‥‥‥なんで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_0015a4"
   },
   {
    "id": "vm274_001602",
@@ -255,7 +279,8 @@
    "jp": "手先の器用さってのは、そのまま",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_001630",
@@ -266,7 +291,8 @@
    "jp": "サバイバルで有利になるからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_001602"
   },
   {
    "id": "vm274_00165c",
@@ -277,7 +303,8 @@
    "jp": "「勇者」修行で、徹底的に鍛えたんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_001690",
@@ -288,7 +315,8 @@
    "jp": "昔の俺じゃあないってことさ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_00165c"
   },
   {
    "id": "vm274_0016bc",
@@ -299,7 +327,8 @@
    "jp": "聞いてないよぉ～～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm274_0016e2",
@@ -310,7 +339,8 @@
    "jp": "ズルイぃ～～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_0016bc"
   },
   {
    "id": "vm274_0016fe",
@@ -321,7 +351,8 @@
    "jp": "で、俺が勝ったら何でも言うこと聞いて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_001736",
@@ -332,7 +363,8 @@
    "jp": "くれるんだって？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_0016fe"
   },
   {
    "id": "vm274_001750",
@@ -343,7 +375,9 @@
    "jp": "あう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10092
   },
   {
    "id": "vm274_001760",
@@ -354,7 +388,8 @@
    "jp": "さあ、何してもらおうかなあ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_00178c",
@@ -365,7 +400,8 @@
    "jp": "あ、あの‥‥‥そのぉ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm274_0017b4",
@@ -376,7 +412,8 @@
    "jp": "お手柔らかにして‥‥‥ね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_00178c"
   },
   {
    "id": "vm274_0017dc",
@@ -387,7 +424,9 @@
    "jp": "ご‥‥‥ご主人さまぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10093
   },
   {
    "id": "vm274_001804",
@@ -398,7 +437,8 @@
    "jp": "ゴハン‥‥‥できました‥‥‥ニャン③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_0017dc"
   },
   {
    "id": "vm274_00183c",
@@ -409,7 +449,8 @@
    "jp": "うむ、ご苦労",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_001850",
@@ -420,7 +461,8 @@
    "jp": "ねえ、そろそろ許してよぉ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm274_001878",
@@ -431,7 +473,8 @@
    "jp": "ダメダメ、今日一日は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_001898",
@@ -442,7 +485,8 @@
    "jp": "ファルシアはメイドさんなんだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_001878"
   },
   {
    "id": "vm274_0018ca",
@@ -453,7 +497,8 @@
    "jp": "ご主人さまに口答えするなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_0018f6",
@@ -464,7 +509,8 @@
    "jp": "もっての他だぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_0018ca"
   },
   {
    "id": "vm274_001910",
@@ -475,7 +521,9 @@
    "jp": "だ、だってぇ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10094
   },
   {
    "id": "vm274_00192c",
@@ -486,7 +534,8 @@
    "jp": "ただでさえ、恥ずかしいのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_001910"
   },
   {
    "id": "vm274_001954",
@@ -497,7 +546,8 @@
    "jp": "ニャン、とか‥‥‥ううぅ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm274_001982",
@@ -508,7 +558,8 @@
    "jp": "顔が燃えちゃいそうだよぉ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_001954"
   },
   {
    "id": "vm274_0019ae",
@@ -519,7 +570,8 @@
    "jp": "泣き言は言わない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_0019c8",
@@ -530,7 +582,8 @@
    "jp": "ほら、おかわり頼むよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_0019ae"
   },
   {
    "id": "vm274_0019e8",
@@ -541,7 +594,8 @@
    "jp": "か、かしこまりました‥‥‥ニャン",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm274_001a1a",
@@ -552,7 +606,8 @@
    "jp": "がんばったメイドさんには、あとで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm274_001a4c",
@@ -563,7 +618,8 @@
    "jp": "ご褒美をあげるから‥‥‥な？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm274_001a1a"
   },
   {
    "id": "vm274_001a78",
@@ -574,7 +630,8 @@
    "jp": "ご主人さま‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm274_001a92",
@@ -585,7 +642,9 @@
    "jp": "えへへ‥‥‥がんばるニャン③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10095
   }
  ]
 }

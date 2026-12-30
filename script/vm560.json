@@ -90,7 +90,9 @@
    "jp": "彩華、ちょっといいか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19525
   },
   {
    "id": "vm560_0008ca",
@@ -101,7 +103,9 @@
    "jp": "ねえ、彩華、ちょっといい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19933
   },
   {
    "id": "vm560_0008f2",
@@ -112,7 +116,9 @@
    "jp": "何ですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19526
   },
   {
    "id": "vm560_000902",
@@ -123,7 +129,8 @@
    "jp": "彩華が乙女になったきっかけって何なのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_00093c",
@@ -134,7 +141,8 @@
    "jp": "興味あるんだけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000902"
   },
   {
    "id": "vm560_000956",
@@ -145,7 +153,8 @@
    "jp": "‥‥‥姉弟子に指名されたようです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm560_000988",
@@ -156,7 +165,8 @@
    "jp": "貴方のお母さまが‥‥‥指名したそうです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm560_0009c2",
@@ -167,7 +177,8 @@
    "jp": "指名って‥‥‥そんなのできるのか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_0009fa",
@@ -178,7 +189,8 @@
    "jp": "指名するって‥‥‥そんなのありなの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000a32",
@@ -189,7 +201,9 @@
    "jp": "イーリスさまがお告げに現れた時には",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19527
   },
   {
    "id": "vm560_000a66",
@@ -200,7 +214,8 @@
    "jp": "そうおっしゃっていました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000a32"
   },
   {
    "id": "vm560_000a8c",
@@ -211,7 +226,8 @@
    "jp": "「後は任せたのだっ♪」と伝言つきで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm560_000ac0",
@@ -222,7 +238,8 @@
    "jp": "まったく‥‥‥困った人です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000a8c"
   },
   {
    "id": "vm560_000ae8",
@@ -233,7 +250,8 @@
    "jp": "ははは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000afc",
@@ -244,7 +262,8 @@
    "jp": "まあ、魔①を倒しきれなかった原因の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm560_000b30",
@@ -255,7 +274,8 @@
    "jp": "ひとつは、姉弟子の未熟さなのでしょうし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000afc"
   },
   {
    "id": "vm560_000b6a",
@@ -266,7 +286,8 @@
    "jp": "妹弟子として、尻ぬぐいをしろということで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm560_000ba8",
@@ -277,7 +298,8 @@
    "jp": "選ばれたのかもしれませんね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000b6a"
   },
   {
    "id": "vm560_000bd0",
@@ -288,7 +310,8 @@
    "jp": "それ以外には、私が「乙女」に選ばれる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm560_000c08",
@@ -299,7 +322,8 @@
    "jp": "理由なんて、心当たりがありませんから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000bd0"
   },
   {
    "id": "vm560_000c40",
@@ -310,7 +334,9 @@
    "jp": "そうかなあ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19934
   },
   {
    "id": "vm560_000c54",
@@ -321,7 +347,8 @@
    "jp": "いくら、指名があったからって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000c40"
   },
   {
    "id": "vm560_000c80",
@@ -332,7 +359,8 @@
    "jp": "彩華にそれだけの資質がなかったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000cb2",
@@ -343,7 +371,8 @@
    "jp": "イーリスさまも、選ばないと思うけど？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000c80"
   },
   {
    "id": "vm560_000cea",
@@ -354,7 +383,8 @@
    "jp": "でも、姉弟子だって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm560_000d10",
@@ -365,7 +395,8 @@
    "jp": "それだよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000d20",
@@ -376,7 +407,8 @@
    "jp": "彩華は、先代の薫華さんにいろいろと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000d54",
@@ -387,7 +419,8 @@
    "jp": "含むところがあるみたいだけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000d20"
   },
   {
    "id": "vm560_000d82",
@@ -398,7 +431,8 @@
    "jp": "彩華は、俺の母さんにいろいろと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000db0",
@@ -409,7 +443,8 @@
    "jp": "含むところがあるみたいだけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000d82"
   },
   {
    "id": "vm560_000dde",
@@ -420,7 +455,8 @@
    "jp": "彩華は、あたしのママにいろいろと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000e10",
@@ -431,7 +467,8 @@
    "jp": "含むところがあるみたいだけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000dde"
   },
   {
    "id": "vm560_000e3e",
@@ -442,7 +479,8 @@
    "jp": "「乙女」の一員だった以上は、それなりに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000e78",
@@ -453,7 +491,8 @@
    "jp": "　抜きんでた何かがあったはずなんだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000e3e"
   },
   {
    "id": "vm560_000eb0",
@@ -464,7 +503,8 @@
    "jp": "あんまりこき下ろすのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000ed2",
@@ -475,7 +515,8 @@
    "jp": "正直、どうかって思うぜ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000eb0"
   },
   {
    "id": "vm560_000ef8",
@@ -486,7 +527,8 @@
    "jp": "あんまりこき下ろすのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000f1a",
@@ -497,7 +539,8 @@
    "jp": "正直、どうかなあと思うよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000ef8"
   },
   {
    "id": "vm560_000f40",
@@ -508,7 +551,9 @@
    "jp": "それは‥‥‥貴方が知らないだけで！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19529
   },
   {
    "id": "vm560_000f78",
@@ -519,7 +564,8 @@
    "jp": "それは認めるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000f8e",
@@ -530,7 +576,8 @@
    "jp": "でも、その理屈だと彩華自身だけじゃなくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_000fcc",
@@ -541,7 +588,8 @@
    "jp": "ジオレットやピア、歴代の「乙女」たちまで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_000f8e"
   },
   {
    "id": "vm560_00100a",
@@ -552,7 +600,8 @@
    "jp": "侮辱してるってことにならないか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_00103c",
@@ -563,7 +612,8 @@
    "jp": "侮辱してるってことになっちゃわない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_001074",
@@ -574,7 +624,9 @@
    "jp": "それは‥‥‥そんな、つもりじゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19530
   },
   {
    "id": "vm560_0010ac",
@@ -585,7 +637,8 @@
    "jp": "こ、言葉のアヤですっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm560_0010d2",
@@ -596,7 +649,8 @@
    "jp": "揚げ足とって、喜ばないでくださいっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_0010ac"
   },
   {
    "id": "vm560_00110a",
@@ -607,7 +661,9 @@
    "jp": "わかったよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19935
   },
   {
    "id": "vm560_001124",
@@ -618,7 +674,8 @@
    "jp": "そういうことなら、別にもういい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_00110a"
   },
   {
    "id": "vm560_001152",
@@ -629,7 +686,8 @@
    "jp": "時間とらせて、悪かった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_001174",
@@ -640,7 +698,8 @@
    "jp": "じゃあな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_001152"
   },
   {
    "id": "vm560_00118a",
@@ -651,7 +710,8 @@
    "jp": "時間とらせて、ごめんね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm560_0011ac",
@@ -662,7 +722,8 @@
    "jp": "じゃあ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_00118a"
   },
   {
    "id": "vm560_0011c0",
@@ -673,7 +734,9 @@
    "jp": "あ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19532
   },
   {
    "id": "vm560_0011ce",
@@ -684,7 +747,8 @@
    "jp": "なによ‥‥‥別に、私だって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm560_001200",
@@ -695,7 +759,8 @@
    "jp": "そんなの、わかってるのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_0011ce"
   },
   {
    "id": "vm560_00122e",
@@ -706,7 +771,9 @@
    "jp": "姉さまが、本当は‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19533
   },
   {
    "id": "vm560_001250",
@@ -717,7 +784,8 @@
    "jp": "私の将来を心配してたことぐらい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm560_00122e"
   }
  ]
 }

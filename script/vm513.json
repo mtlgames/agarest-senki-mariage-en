@@ -13,7 +13,9 @@
    "jp": "あららら？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15962
   },
   {
    "id": "vm513_000356",
@@ -24,7 +26,8 @@
    "jp": "むぅ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm513_000366",
@@ -35,7 +38,9 @@
    "jp": "どうしたんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17569
   },
   {
    "id": "vm513_00037c",
@@ -46,7 +51,9 @@
    "jp": "どうしたの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17193
   },
   {
    "id": "vm513_000390",
@@ -57,7 +64,8 @@
    "jp": "前に来た時と様子が違っているのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm513_0003c2",
@@ -68,7 +76,8 @@
    "jp": "前より一層、荒れてるカンジ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm513_000390"
   },
   {
    "id": "vm513_0003f4",
@@ -79,7 +88,8 @@
    "jp": "あちこちが壊れている‥‥‥いや",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm513_000422",
@@ -90,7 +100,8 @@
    "jp": "壊されておるのか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm513_0003f4"
   },
   {
    "id": "vm513_000444",
@@ -101,7 +112,8 @@
    "jp": "それどころか、構造からして変わって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm513_000478",
@@ -112,7 +124,8 @@
    "jp": "しまっておるようじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm513_000444"
   },
   {
    "id": "vm513_000498",
@@ -123,7 +136,8 @@
    "jp": "わらわたちの記憶は当てにせぬほうが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm513_0004cc",
@@ -134,7 +148,8 @@
    "jp": "むしろ、よいかもしれぬな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm513_000498"
   },
   {
    "id": "vm513_0004f2",
@@ -145,7 +160,8 @@
    "jp": "いいさ、今までだってそうやって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm513_000520",
@@ -156,7 +172,8 @@
    "jp": "いくつもの難所を越えてきたんだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm513_0004f2"
   },
   {
    "id": "vm513_000552",
@@ -167,7 +184,8 @@
    "jp": "四の五の言ってても仕方がないさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm513_000580",
@@ -178,7 +196,8 @@
    "jp": "さあ‥‥‥進もう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm513_000552"
   },
   {
    "id": "vm513_00059c",
@@ -189,7 +208,8 @@
    "jp": "いいよ、今までだってそうやって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm513_0005ca",
@@ -200,7 +220,8 @@
    "jp": "いくつもの難所を越えてきたんだもん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm513_00059c"
   },
   {
    "id": "vm513_0005fe",
@@ -211,7 +232,8 @@
    "jp": "四の五の言ってても仕方がないない♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm513_000632",
@@ -222,7 +244,8 @@
    "jp": "さ‥‥‥進もう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm513_0005fe"
   }
  ]
 }

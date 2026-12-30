@@ -90,7 +90,9 @@
    "jp": "そういえば‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19117
   },
   {
    "id": "vm558_000812",
@@ -101,7 +103,9 @@
    "jp": "ん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19777
   },
   {
    "id": "vm558_00081a",
@@ -112,7 +116,8 @@
    "jp": "ボクの名前‥‥‥ジオレットって名前",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_00084e",
@@ -123,7 +128,8 @@
    "jp": "ファルシアさまが名付け親なんですよ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_00081a"
   },
   {
    "id": "vm558_000886",
@@ -134,7 +140,8 @@
    "jp": "え！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm558_000890",
@@ -145,7 +152,8 @@
    "jp": "母とふたりで、昔、考えたんだそうです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_0008c8",
@@ -156,7 +164,8 @@
    "jp": "男の子だったら、絶対にラルク",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_0008f4",
@@ -167,7 +176,8 @@
    "jp": "女の子だったら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_0008c8"
   },
   {
    "id": "vm558_000914",
@@ -178,7 +188,9 @@
    "jp": "シエラか、ジオレット‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19119
   },
   {
    "id": "vm558_00093c",
@@ -189,7 +201,8 @@
    "jp": "それを、母がおぼえていたんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000914"
   },
   {
    "id": "vm558_00096a",
@@ -200,7 +213,8 @@
    "jp": "（そうだったのか‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm558_000990",
@@ -211,7 +225,8 @@
    "jp": "（そうだったんだ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm558_0009b6",
@@ -222,7 +237,8 @@
    "jp": "ファルシアさまが、男の子を産んだって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_0009ee",
@@ -233,7 +249,8 @@
    "jp": "知った時に、母はお祝いの手紙の中で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_0009b6"
   },
   {
    "id": "vm558_000a22",
@@ -244,7 +261,8 @@
    "jp": "女の子の名前をもらってもいいか、って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_000a5a",
@@ -255,7 +273,8 @@
    "jp": "許可をとって、譲り受けたんだそうです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000a22"
   },
   {
    "id": "vm558_000a92",
@@ -266,7 +285,8 @@
    "jp": "じゃあ‥‥‥名付けの親的には",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm558_000abe",
@@ -277,7 +297,8 @@
    "jp": "俺たち、兄妹みたいなもんなんだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000a92"
   },
   {
    "id": "vm558_000af0",
@@ -288,7 +309,9 @@
    "jp": "あ、もしかして、ボクが「勇者」さまに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19120
   },
   {
    "id": "vm558_000b28",
@@ -299,7 +322,8 @@
    "jp": "撫でられるのが好きなのって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000af0"
   },
   {
    "id": "vm558_000b5a",
@@ -310,7 +334,8 @@
    "jp": "お兄ちゃんみたいに感じてるからかも？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_000b92",
@@ -321,7 +346,9 @@
    "jp": "ははっ、なんか‥‥‥照れるな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19121
   },
   {
    "id": "vm558_000bbe",
@@ -332,7 +359,8 @@
    "jp": "ファルシアさまが、赤ちゃんを産んだって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_000bf8",
@@ -343,7 +371,8 @@
    "jp": "知った時に、母はお祝いの手紙の中で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000bbe"
   },
   {
    "id": "vm558_000c2c",
@@ -354,7 +383,8 @@
    "jp": "もうひとつの名前をもらっていいか、って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_000c66",
@@ -365,7 +395,8 @@
    "jp": "許可をとって、譲り受けたんだそうです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000c2c"
   },
   {
    "id": "vm558_000c9e",
@@ -376,7 +407,8 @@
    "jp": "じゃあ‥‥‥名付けの親的には",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm558_000cca",
@@ -387,7 +419,8 @@
    "jp": "あたしたち、姉妹みたいなものなんだね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000c9e"
   },
   {
    "id": "vm558_000d02",
@@ -398,7 +431,8 @@
    "jp": "とすると‥‥‥ジオレットが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm558_000d2a",
@@ -409,7 +443,8 @@
    "jp": "お姉ちゃんなのかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000d02"
   },
   {
    "id": "vm558_000d4a",
@@ -420,7 +455,8 @@
    "jp": "でも、ボクはいつも「勇者」さまに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_000d7c",
@@ -431,7 +467,8 @@
    "jp": "撫で撫でされちゃってますし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000d4a"
   },
   {
    "id": "vm558_000dae",
@@ -442,7 +479,9 @@
    "jp": "逆なのかもしれないですよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19778
   },
   {
    "id": "vm558_000dd6",
@@ -453,7 +492,9 @@
    "jp": "うん、どっちにしても‥‥‥照れるね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19779
   },
   {
    "id": "vm558_000e0e",
@@ -464,7 +505,8 @@
    "jp": "そんなわけでして、ボクは余計に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_000e3c",
@@ -475,7 +517,8 @@
    "jp": "ファルシアさまに憧れたんですよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000e0e"
   },
   {
    "id": "vm558_000e6a",
@@ -486,7 +529,8 @@
    "jp": "逢ったこともない「乙女」からもらった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_000ea2",
@@ -497,7 +541,8 @@
    "jp": "すっごい誕生日のプレゼント‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000e6a"
   },
   {
    "id": "vm558_000ed4",
@@ -508,7 +553,8 @@
    "jp": "名前負けしないように、って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm558_000efc",
@@ -519,7 +565,8 @@
    "jp": "おかげで、がんばれたんですから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000ed4"
   },
   {
    "id": "vm558_000f2e",
@@ -530,7 +577,9 @@
    "jp": "うん‥‥‥俺は、あんまり運命とか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19122
   },
   {
    "id": "vm558_000f60",
@@ -541,7 +590,8 @@
    "jp": "信じるのは、好きじゃないんだけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000f2e"
   },
   {
    "id": "vm558_000f94",
@@ -552,7 +602,8 @@
    "jp": "俺とジオレットが、こんなふうに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm558_000fc2",
@@ -563,7 +614,8 @@
    "jp": "「勇者」と「乙女」として出会ったのが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000f94"
   },
   {
    "id": "vm558_000ffa",
@@ -574,7 +626,9 @@
    "jp": "うん‥‥‥あたし、あんまり運命とか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19780
   },
   {
    "id": "vm558_00102e",
@@ -585,7 +639,8 @@
    "jp": "信じるのは、好きじゃないんだけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_000ffa"
   },
   {
    "id": "vm558_001062",
@@ -596,7 +651,8 @@
    "jp": "あたしとジオレットが、こんなふうに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm558_001096",
@@ -607,7 +663,8 @@
    "jp": "「勇者」と「乙女」として出会ったのが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_001062"
   },
   {
    "id": "vm558_0010ce",
@@ -618,7 +675,8 @@
    "jp": "運命だっていうんなら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm558_0010f6",
@@ -629,7 +687,8 @@
    "jp": "それはそれで、すごいなって思うよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm558_0010ce"
   },
   {
    "id": "vm558_001128",
@@ -640,7 +699,9 @@
    "jp": "勇者さま‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19123
   },
   {
    "id": "vm558_00113e",
@@ -651,7 +712,8 @@
    "jp": "感謝しないとな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm558_001158",
@@ -662,7 +724,8 @@
    "jp": "感謝しなくちゃね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm558_001174",
@@ -673,7 +736,9 @@
    "jp": "うんっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19124
   }
  ]
 }

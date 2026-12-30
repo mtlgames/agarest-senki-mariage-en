@@ -13,7 +13,9 @@
    "jp": "この気配は‥‥‥「宝珠」？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17039
   },
   {
    "id": "vm501_001fe2",
@@ -24,7 +26,9 @@
    "jp": "この気配は‥‥‥「宝珠」？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17143
   },
   {
    "id": "vm501_00200a",
@@ -35,7 +39,9 @@
    "jp": "ちょっと待って！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 15537
   },
   {
    "id": "vm501_002024",
@@ -46,7 +52,8 @@
    "jp": "変ですよ、それ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00200a"
   },
   {
    "id": "vm501_002040",
@@ -57,7 +64,8 @@
    "jp": "だって「宝珠」なら、もう７つ揃って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm501_002074",
@@ -68,7 +76,8 @@
    "jp": "勇者さまの「虹の剣」に‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002040"
   },
   {
    "id": "vm501_0020a0",
@@ -79,7 +88,9 @@
    "jp": "なナつじャ‥‥‥なインだよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15538
   },
   {
    "id": "vm501_0020d2",
@@ -90,7 +101,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm501_0020da",
@@ -101,7 +113,9 @@
    "jp": "「虹の剣」にハね、もウひとツ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15539
   },
   {
    "id": "vm501_00210e",
@@ -112,7 +126,9 @@
    "jp": "見えナイ「透明」の「輝き」ガ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15540
   },
   {
    "id": "vm501_002142",
@@ -123,7 +139,8 @@
    "jp": "秘めラレて、イタんだヨ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00210e"
   },
   {
    "id": "vm501_00216e",
@@ -134,7 +151,9 @@
    "jp": "金色の魔物！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 15541
   },
   {
    "id": "vm501_002184",
@@ -145,7 +164,8 @@
    "jp": "さては、貴方がその「輝き」と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm501_0021b0",
@@ -156,7 +176,8 @@
    "jp": "やらを隠して‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002184"
   },
   {
    "id": "vm501_0021cc",
@@ -167,7 +188,9 @@
    "jp": "待って！　ティタニアちゃん！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15542
   },
   {
    "id": "vm501_0021fa",
@@ -178,7 +201,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18076
   },
   {
    "id": "vm501_002202",
@@ -189,7 +214,9 @@
    "jp": "リフルちゃん‥‥‥でしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15544
   },
   {
    "id": "vm501_00222a",
@@ -200,7 +227,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_00223e",
@@ -211,7 +239,8 @@
    "jp": "こわがらなくていいの！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm501_002260",
@@ -222,7 +251,8 @@
    "jp": "私には、ちゃんとわかってるもの！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00223e"
   },
   {
    "id": "vm501_002292",
@@ -233,7 +263,9 @@
    "jp": "あハ‥‥‥キュプラはやッパり、すゴイね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15545
   },
   {
    "id": "vm501_0022d0",
@@ -244,7 +276,9 @@
    "jp": "ひと目デ、見破らレちゃッタ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15546
   },
   {
    "id": "vm501_002302",
@@ -255,7 +289,8 @@
    "jp": "リフルちゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm501_00231c",
@@ -266,7 +301,8 @@
    "jp": "近づイチゃダメっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_00233c",
@@ -277,7 +313,8 @@
    "jp": "‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm501_00234a",
@@ -288,7 +325,8 @@
    "jp": "リフルはネ、もウ、昔ノりふるジャないノ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_002384",
@@ -299,7 +337,8 @@
    "jp": "魔物に‥‥‥なっチャっタかラ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00234a"
   },
   {
    "id": "vm501_0023b8",
@@ -310,7 +349,9 @@
    "jp": "知っておるぞ‥‥‥「視て」きたからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15547
   },
   {
    "id": "vm501_0023f0",
@@ -321,7 +362,9 @@
    "jp": "ドーズ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15548
   },
   {
    "id": "vm501_002404",
@@ -332,7 +375,8 @@
    "jp": "イーリスの導きで、我らは知らずにいた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm501_00243c",
@@ -343,7 +387,8 @@
    "jp": "過去の出来事を知ることができたのじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002404"
   },
   {
    "id": "vm501_002474",
@@ -354,7 +399,8 @@
    "jp": "レインたちの最期も含めて、な",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm501_0024a0",
@@ -365,7 +411,9 @@
    "jp": "そっカ‥‥‥勇者さマは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15549
   },
   {
    "id": "vm501_0024cc",
@@ -376,7 +424,8 @@
    "jp": "あの子の手に‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0024a0"
   },
   {
    "id": "vm501_0024e8",
@@ -387,7 +436,9 @@
    "jp": "ゴメン‥‥‥っ、ごめんネぇ‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15550
   },
   {
    "id": "vm501_002520",
@@ -398,7 +449,8 @@
    "jp": "気に病むでない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm501_002536",
@@ -409,7 +461,8 @@
    "jp": "レインは、ちゃんとわかってくれる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002520"
   },
   {
    "id": "vm501_002568",
@@ -420,7 +473,8 @@
    "jp": "それに、あやつの志はな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm501_00258a",
@@ -431,7 +485,8 @@
    "jp": "ここにいる「勇者」が受け継いでおる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002568"
   },
   {
    "id": "vm501_0025be",
@@ -442,7 +497,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_0025d2",
@@ -453,7 +509,9 @@
    "jp": "キミが、今ノ‥‥‥「勇者」さマ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15551
   },
   {
    "id": "vm501_002604",
@@ -464,7 +522,8 @@
    "jp": "ラルクと言います",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_00261e",
@@ -475,7 +534,8 @@
    "jp": "レインは、俺の父さんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002604"
   },
   {
    "id": "vm501_002644",
@@ -486,7 +546,8 @@
    "jp": "レインの娘です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_00265a",
@@ -497,7 +558,8 @@
    "jp": "シエラと言います",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002644"
   },
   {
    "id": "vm501_002674",
@@ -508,7 +570,8 @@
    "jp": "‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_002688",
@@ -519,7 +582,8 @@
    "jp": "だから、亡き父に代わって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_0026ae",
@@ -530,7 +594,8 @@
    "jp": "貴方のこと、助けにきました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002688"
   },
   {
    "id": "vm501_0026d6",
@@ -541,7 +606,8 @@
    "jp": "未熟者だから、こんなにも時間が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_002704",
@@ -552,7 +618,8 @@
    "jp": "かかっちゃったけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0026d6"
   },
   {
    "id": "vm501_00272a",
@@ -563,7 +630,8 @@
    "jp": "でモ‥‥‥ちゃント、きてクレた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_002762",
@@ -574,7 +642,9 @@
    "jp": "ありがトウ‥‥‥らるく‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15552
   },
   {
    "id": "vm501_00278e",
@@ -585,7 +655,8 @@
    "jp": "ありがトウ‥‥‥しえら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_0027ba",
@@ -596,7 +667,8 @@
    "jp": "魔①ノ憎悪の洗礼デ、リフルは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_0027e6",
@@ -607,7 +679,8 @@
    "jp": "魔物にサレて、暴れ回っテ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0027ba"
   },
   {
    "id": "vm501_002814",
@@ -618,7 +691,8 @@
    "jp": "この洞窟マデ‥‥‥逃げテキたノ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_00284c",
@@ -629,7 +703,8 @@
    "jp": "完全に魔物ニなっタラ、みんなノこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_002880",
@@ -640,7 +715,8 @@
    "jp": "傷つけチャウだろうッテ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00284c"
   },
   {
    "id": "vm501_0028ac",
@@ -651,7 +727,8 @@
    "jp": "洞窟の奥デ‥‥‥震えテいたノ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_0028e0",
@@ -662,7 +739,8 @@
    "jp": "つらかったろうな、それは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm501_00290e",
@@ -673,7 +751,9 @@
    "jp": "うン‥‥‥でもネ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15553
   },
   {
    "id": "vm501_002930",
@@ -684,7 +764,8 @@
    "jp": "この「輝き」がネ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_002952",
@@ -695,7 +776,8 @@
    "jp": "リフルのこと、助けてくレタんだヨ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002930"
   },
   {
    "id": "vm501_002984",
@@ -706,7 +788,8 @@
    "jp": "失われていた「虹の剣」の力‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm501_0029b6",
@@ -717,7 +800,8 @@
    "jp": "「透明」な「輝き」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002984"
   },
   {
    "id": "vm501_0029dc",
@@ -728,7 +812,8 @@
    "jp": "初耳だわ、そんな力が存在してたなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm501_002a14",
@@ -739,7 +824,9 @@
    "jp": "うン‥‥‥この「輝き」ハ、少しずつ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15555
   },
   {
    "id": "vm501_002a48",
@@ -750,7 +837,8 @@
    "jp": "失われてイッタものだかラ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002a14"
   },
   {
    "id": "vm501_002a76",
@@ -761,7 +849,8 @@
    "jp": "失われた‥‥‥何故に？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm501_002a98",
@@ -772,7 +861,9 @@
    "jp": "魔①に対スル、怒りや憎シミで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15556
   },
   {
    "id": "vm501_002ac4",
@@ -783,7 +874,8 @@
    "jp": "濁っていッテしまっタから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002a98"
   },
   {
    "id": "vm501_002af2",
@@ -794,7 +886,9 @@
    "jp": "あ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 15759
   },
   {
    "id": "vm501_002afc",
@@ -805,7 +899,8 @@
    "jp": "真実を「視た」今なら、得心できますわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm501_002b34",
@@ -816,7 +911,8 @@
    "jp": "イーリスの願いは、我が子を救うこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm501_002b68",
@@ -827,7 +923,8 @@
    "jp": "だけど、その子が魔①と化したことで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002b34"
   },
   {
    "id": "vm501_002b9c",
@@ -838,7 +935,8 @@
    "jp": "いつの間にか「勇者」と「魔①」の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm501_002bce",
@@ -849,7 +947,8 @@
    "jp": "戦いという形に、すり替わってしまった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002b9c"
   },
   {
    "id": "vm501_002c06",
@@ -860,7 +959,8 @@
    "jp": "そウ‥‥‥だけド、イーリスさまハ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_002c38",
@@ -871,7 +971,8 @@
    "jp": "天の牢獄に、閉じ込めラレテいるカラ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002c06"
   },
   {
    "id": "vm501_002c6c",
@@ -882,7 +983,8 @@
    "jp": "正すコトが、今まデ、できなカッタノ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_002ca0",
@@ -893,7 +995,8 @@
    "jp": "俺たちが、姫①のほこらを浄めて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_002cce",
@@ -904,7 +1007,8 @@
    "jp": "地上とのつながりを作ったから、か",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002ca0"
   },
   {
    "id": "vm501_002d00",
@@ -915,7 +1019,8 @@
    "jp": "あたしたちが、姫①のほこらを浄めて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_002d34",
@@ -926,7 +1031,8 @@
    "jp": "地上とのつながりを作ったから？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002d00"
   },
   {
    "id": "vm501_002d62",
@@ -937,7 +1043,8 @@
    "jp": "レインたちもネ‥‥‥同じコト、してたヨ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_002da0",
@@ -948,7 +1055,8 @@
    "jp": "父さんたちも！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_002dba",
@@ -959,7 +1067,8 @@
    "jp": "パパたちも！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_002dd0",
@@ -970,7 +1079,9 @@
    "jp": "うン‥‥‥そのおかげデ、ちょっぴりだけド",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15557
   },
   {
    "id": "vm501_002e0e",
@@ -981,7 +1092,8 @@
    "jp": "「①器」に「輝き」モ、戻ってキタ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002dd0"
   },
   {
    "id": "vm501_002e48",
@@ -992,7 +1104,8 @@
    "jp": "それガ、先代の魔①とノ決戦で見タ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_002e7a",
@@ -1003,7 +1116,8 @@
    "jp": "あの「輝き」だったんダヨ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002e48"
   },
   {
    "id": "vm501_002ea8",
@@ -1014,7 +1128,9 @@
    "jp": "なんと！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15628
   },
   {
    "id": "vm501_002eb8",
@@ -1025,7 +1141,8 @@
    "jp": "じゃあ、魔①の幻像や「闇の坩堝」を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm501_002eec",
@@ -1036,7 +1153,8 @@
    "jp": "消し去った、あの不思議な光も‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002eb8"
   },
   {
    "id": "vm501_002f20",
@@ -1047,7 +1165,8 @@
    "jp": "ワシやリベロスを、悪夢から目覚めさせて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm501_002f5a",
@@ -1058,7 +1177,8 @@
    "jp": "くれた、あの時の「羽衣」の光も‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002f20"
   },
   {
    "id": "vm501_002f92",
@@ -1069,7 +1189,9 @@
    "jp": "「透明な輝き」‥‥‥清らカナるソウルが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15558
   },
   {
    "id": "vm501_002fcc",
@@ -1080,7 +1202,8 @@
    "jp": "　紡グ‥‥‥本当の「①器」の力だヨ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_002f92"
   },
   {
    "id": "vm501_003000",
@@ -1091,7 +1214,8 @@
    "jp": "先代の「勇者」ト「乙女」のミンナが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_003034",
@@ -1102,7 +1226,8 @@
    "jp": "一生懸命、がんばッテくれタから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003000"
   },
   {
    "id": "vm501_003062",
@@ -1113,7 +1238,8 @@
    "jp": "ひたむきデ優しい、ソノ「想い」が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_003094",
@@ -1124,7 +1250,8 @@
    "jp": "「輝き」を、甦らセテくれタンダ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003062"
   },
   {
    "id": "vm501_0030c2",
@@ -1135,7 +1262,8 @@
    "jp": "リフルもネ‥‥‥コノ「輝き」の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_0030f0",
@@ -1146,7 +1274,8 @@
    "jp": "おカゲで、まだ正気でいラレてるノ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0030c2"
   },
   {
    "id": "vm501_003122",
@@ -1157,7 +1286,8 @@
    "jp": "（本当の‥‥‥「①器」の力‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003156",
@@ -1168,7 +1298,9 @@
    "jp": "そっカ‥‥‥キミたちも「輝ける」んだネ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15559
   },
   {
    "id": "vm501_003194",
@@ -1179,7 +1311,8 @@
    "jp": "うン‥‥‥なら、安心だヨ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003156"
   },
   {
    "id": "vm501_0031c2",
@@ -1190,7 +1323,9 @@
    "jp": "で‥‥‥先代の「輝き」が、何故ここに？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 16845
   },
   {
    "id": "vm501_0031fc",
@@ -1201,7 +1336,9 @@
    "jp": "多分ですが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15560
   },
   {
    "id": "vm501_003216",
@@ -1212,7 +1349,8 @@
    "jp": "先代の「勇者」さまのご遺志では？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0031fc"
   },
   {
    "id": "vm501_003248",
@@ -1223,7 +1361,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm501_003250",
@@ -1234,7 +1373,8 @@
    "jp": "「継承」すべきソウルを「宝珠」にこめて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm501_00328a",
@@ -1245,7 +1385,8 @@
    "jp": "　魔①の手から、逃そうとしたその時",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003250"
   },
   {
    "id": "vm501_0032be",
@@ -1256,7 +1397,8 @@
    "jp": "この「輝き」も、一緒に飛び去ったはず",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm501_0032f6",
@@ -1267,7 +1409,8 @@
    "jp": "だろうって、私は思うんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0032be"
   },
   {
    "id": "vm501_00331e",
@@ -1278,7 +1421,8 @@
    "jp": "そして‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm501_003332",
@@ -1289,7 +1433,9 @@
    "jp": "リフルさんを救うために、やってきた！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 15561
   },
   {
    "id": "vm501_00336a",
@@ -1300,7 +1446,8 @@
    "jp": "復活した魔①の正体を知ったことで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm501_00339c",
@@ -1311,7 +1458,8 @@
    "jp": "きっと、全てを悟って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00336a"
   },
   {
    "id": "vm501_0033c4",
@@ -1322,7 +1470,8 @@
    "jp": "リフルさんのこと、心配して",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm501_0033ec",
@@ -1333,7 +1482,8 @@
    "jp": "だから、助けにきてくれたんですよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0033c4"
   },
   {
    "id": "vm501_003420",
@@ -1344,7 +1494,9 @@
    "jp": "レインが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15563
   },
   {
    "id": "vm501_003436",
@@ -1355,7 +1507,8 @@
    "jp": "うん、レインくんなら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm501_00345e",
@@ -1366,7 +1519,8 @@
    "jp": "きっと、そうしたって私も思うわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003436"
   },
   {
    "id": "vm501_00348c",
@@ -1377,7 +1531,9 @@
    "jp": "うむ‥‥‥そういう男だったからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 17239
   },
   {
    "id": "vm501_0034be",
@@ -1388,7 +1544,9 @@
    "jp": "うん、ソウだネ‥‥‥そうだよネ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15564
   },
   {
    "id": "vm501_0034f6",
@@ -1399,7 +1557,8 @@
    "jp": "（父さんの「想い」‥‥‥ここからは、俺が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003534",
@@ -1410,7 +1569,8 @@
    "jp": "　引き継いでいくからね‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0034f6"
   },
   {
    "id": "vm501_003562",
@@ -1421,7 +1581,8 @@
    "jp": "リフルさん、どうすれば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003584",
@@ -1432,7 +1593,8 @@
    "jp": "あなたのことを助けられるんだ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003562"
   },
   {
    "id": "vm501_0035b6",
@@ -1443,7 +1605,8 @@
    "jp": "（パパの「想い」‥‥‥ここからは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_0035e8",
@@ -1454,7 +1617,8 @@
    "jp": "　あたしが引き継いでいくからね‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0035b6"
   },
   {
    "id": "vm501_003622",
@@ -1465,7 +1629,8 @@
    "jp": "リフルさん、どうすれば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003644",
@@ -1476,7 +1641,8 @@
    "jp": "あなたのことを助けられるの！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003622"
   },
   {
    "id": "vm501_003672",
@@ -1487,7 +1653,8 @@
    "jp": "無理だヨ‥‥‥うれしいケド、無理ナの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_0036aa",
@@ -1498,7 +1665,8 @@
    "jp": "あきらめちゃダメよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm501_0036cc",
@@ -1509,7 +1677,8 @@
    "jp": "キュプラも、知っテルでショ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_0036f8",
@@ -1520,7 +1689,8 @@
    "jp": "魔①ノ「呪い」は、凶悪デ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0036cc"
   },
   {
    "id": "vm501_003726",
@@ -1531,7 +1701,8 @@
    "jp": "ペルチェも、結局‥‥‥治らなかッタ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_00375a",
@@ -1542,7 +1713,8 @@
    "jp": "だからって！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm501_003770",
@@ -1553,7 +1725,9 @@
    "jp": "それニね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15565
   },
   {
    "id": "vm501_003786",
@@ -1564,7 +1738,8 @@
    "jp": "助けテほしカッタのは、リフルじゃナイ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003770"
   },
   {
    "id": "vm501_0037be",
@@ -1575,7 +1750,9 @@
    "jp": "ペルチェのことなノ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15567
   },
   {
    "id": "vm501_0037e4",
@@ -1586,7 +1763,8 @@
    "jp": "あ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm501_0037f2",
@@ -1597,7 +1775,8 @@
    "jp": "魔①の「器」にさレタことデ、あの子ノ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_00382a",
@@ -1608,7 +1787,8 @@
    "jp": "「呪い」は、無効になっテルはず‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0037f2"
   },
   {
    "id": "vm501_003862",
@@ -1619,7 +1799,8 @@
    "jp": "引き剥がすコトができレバ、助けラレる！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_00389c",
@@ -1630,7 +1811,8 @@
    "jp": "きっト、助けられるハズなんだヨ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003862"
   },
   {
    "id": "vm501_0038d0",
@@ -1641,7 +1823,8 @@
    "jp": "リフル‥‥‥おぬし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm501_0038f6",
@@ -1652,7 +1835,9 @@
    "jp": "お願イだヨっ！？　ペルチェを‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15568
   },
   {
    "id": "vm501_00392a",
@@ -1663,7 +1848,8 @@
    "jp": "アの子ノこトを、助けテあげテっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0038f6"
   },
   {
    "id": "vm501_00395e",
@@ -1674,7 +1860,8 @@
    "jp": "アの子ハ、なンにモ悪くナいンだヨっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_003996",
@@ -1685,7 +1872,8 @@
    "jp": "たダ、生まレつキ魔力が強クって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00395e"
   },
   {
    "id": "vm501_0039ce",
@@ -1696,7 +1884,8 @@
    "jp": "ソれダけデ、「魔①」に眼ヲつケらレて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_003a06",
@@ -1707,7 +1896,8 @@
    "jp": "たダ、「器」にサれルタめダけニ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0039ce"
   },
   {
    "id": "vm501_003a3e",
@@ -1718,7 +1908,8 @@
    "jp": "お父サンや、お母サンとモ、引キ離さレて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_003a78",
@@ -1729,7 +1920,8 @@
    "jp": "アんナにモ‥‥‥小さカっタのニ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003a3e"
   },
   {
    "id": "vm501_003ab2",
@@ -1740,7 +1932,9 @@
    "jp": "うウうウうウうウうゥぅ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15569
   },
   {
    "id": "vm501_003ae0",
@@ -1751,7 +1945,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003af4",
@@ -1762,7 +1957,9 @@
    "jp": "泣かないで、リフルさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15570
   },
   {
    "id": "vm501_003b16",
@@ -1773,7 +1970,8 @@
    "jp": "ペルチェさんのことは、俺が助けるから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003af4"
   },
   {
    "id": "vm501_003b50",
@@ -1784,7 +1982,9 @@
    "jp": "泣かないで、リフルさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17390
   },
   {
    "id": "vm501_003b72",
@@ -1795,7 +1995,8 @@
    "jp": "ペルチェさんは、あたしが助けるから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003b50"
   },
   {
    "id": "vm501_003baa",
@@ -1806,7 +2007,8 @@
    "jp": "ラルクちゃん‥‥‥！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm501_003bcc",
@@ -1817,7 +2019,8 @@
    "jp": "シエラちゃん‥‥‥！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm501_003bee",
@@ -1828,7 +2031,8 @@
    "jp": "おい、安請け合いなど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm501_003c16",
@@ -1839,7 +2043,9 @@
    "jp": "安請け合いじゃないッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17391
   },
   {
    "id": "vm501_003c38",
@@ -1850,7 +2056,8 @@
    "jp": "‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm501_003c46",
@@ -1861,7 +2068,8 @@
    "jp": "‥‥‥ゴメン、怒鳴ったりして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003c72",
@@ -1872,7 +2080,8 @@
    "jp": "でも、俺は本気なんだ　だって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003c46"
   },
   {
    "id": "vm501_003ca6",
@@ -1883,7 +2092,9 @@
    "jp": "その子は、きっと‥‥‥俺と同じだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15572
   },
   {
    "id": "vm501_003cde",
@@ -1894,7 +2105,8 @@
    "jp": "‥‥‥ゴメン、怒鳴ったりして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003d0a",
@@ -1905,7 +2117,8 @@
    "jp": "でも、あたしは本気だよ　だって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003cde"
   },
   {
    "id": "vm501_003d42",
@@ -1916,7 +2129,9 @@
    "jp": "その子は、きっと‥‥‥あたしと同じだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17392
   },
   {
    "id": "vm501_003d80",
@@ -1927,7 +2142,9 @@
    "jp": "あ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15139
   },
   {
    "id": "vm501_003d8e",
@@ -1938,7 +2155,8 @@
    "jp": "ちっちゃな頃に、もらえるはずだった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003dc2",
@@ -1949,7 +2167,8 @@
    "jp": "当たり前だけど、でも、大切で幸福な時間",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003d8e"
   },
   {
    "id": "vm501_003dfc",
@@ -1960,7 +2179,8 @@
    "jp": "「魔①」を巡る、憎しみと悲しみの「連鎖」",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003e3a",
@@ -1971,7 +2191,8 @@
    "jp": "　に巻き込まれて、それをとりあげられて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003dfc"
   },
   {
    "id": "vm501_003e74",
@@ -1982,7 +2203,8 @@
    "jp": "本当はつらいのに、泣いてわめきたいのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003eae",
@@ -1993,7 +2215,8 @@
    "jp": "ずっと我慢しながら、それでも笑っていた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003e74"
   },
   {
    "id": "vm501_003ee8",
@@ -2004,7 +2227,9 @@
    "jp": "俺には‥‥‥わかるんだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15573
   },
   {
    "id": "vm501_003f14",
@@ -2015,7 +2240,9 @@
    "jp": "あたし‥‥‥わかるもの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17393
   },
   {
    "id": "vm501_003f40",
@@ -2026,7 +2253,9 @@
    "jp": "あっ、アあァ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15574
   },
   {
    "id": "vm501_003f60",
@@ -2037,7 +2266,8 @@
    "jp": "‥‥‥っ　それにね、リフルさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003f8e",
@@ -2048,7 +2278,8 @@
    "jp": "父さんと母さんは、言ってたんでしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003f60"
   },
   {
    "id": "vm501_003fc8",
@@ -2059,7 +2290,8 @@
    "jp": "‥‥‥っ　それにね、リフルさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_003ff6",
@@ -2070,7 +2302,8 @@
    "jp": "パパとママは、言ってたんでしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_003fc8"
   },
   {
    "id": "vm501_00402a",
@@ -2081,7 +2314,8 @@
    "jp": "ペルチェさんを「家族」に迎えたい、って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_004064",
@@ -2092,7 +2326,8 @@
    "jp": "う‥‥‥ウン‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_004084",
@@ -2103,7 +2338,8 @@
    "jp": "だったら彼女は、俺の「姉さん」だよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_0040bc",
@@ -2114,7 +2350,8 @@
    "jp": "だったらペルチェさんは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_0040de",
@@ -2125,7 +2362,8 @@
    "jp": "あたしの「お姉ちゃん」だよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0040bc"
   },
   {
    "id": "vm501_00410a",
@@ -2136,7 +2374,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_004112",
@@ -2147,7 +2386,8 @@
    "jp": "父さんや母さんのことは、俺、ちっちゃくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_004150",
@@ -2158,7 +2398,8 @@
    "jp": "守ることなんてできなかったけれど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004112"
   },
   {
    "id": "vm501_00418a",
@@ -2169,7 +2410,8 @@
    "jp": "パパやママのことは、あたし、ちっちゃくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_0041c8",
@@ -2180,7 +2422,8 @@
    "jp": "守ることなんてできなかったけれど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00418a"
   },
   {
    "id": "vm501_004202",
@@ -2191,7 +2434,8 @@
    "jp": "でも‥‥‥今だったら、きっと何かができる！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_004242",
@@ -2202,7 +2446,8 @@
    "jp": "なんだっていい、できることがあるのなら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_00427c",
@@ -2213,7 +2458,8 @@
    "jp": "どうしても、俺は、それをやりたいんだ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004242"
   },
   {
    "id": "vm501_0042ba",
@@ -2224,7 +2470,8 @@
    "jp": "「家族」を守るために‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_0042e2",
@@ -2235,7 +2482,8 @@
    "jp": "　父さんと母さんが、そうしたように！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0042ba"
   },
   {
    "id": "vm501_00431a",
@@ -2246,7 +2494,8 @@
    "jp": "なんだっていい、できることがあるのなら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_004354",
@@ -2257,7 +2506,8 @@
    "jp": "あたし、どうしてもやりたいの！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00431a"
   },
   {
    "id": "vm501_004386",
@@ -2268,7 +2518,8 @@
    "jp": "「家族」を守るために‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_0043ae",
@@ -2279,7 +2530,8 @@
    "jp": "　パパやママが、そうしたように！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004386"
   },
   {
    "id": "vm501_0043e0",
@@ -2290,7 +2542,9 @@
    "jp": "ラルク‥‥‥おぬし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15575
   },
   {
    "id": "vm501_004406",
@@ -2301,7 +2555,9 @@
    "jp": "シエラ‥‥‥おぬし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 17394
   },
   {
    "id": "vm501_00442c",
@@ -2312,7 +2568,8 @@
    "jp": "勝手に決めちゃってゴメン、みんな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_00445e",
@@ -2323,7 +2580,8 @@
    "jp": "だけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00442c"
   },
   {
    "id": "vm501_004472",
@@ -2334,7 +2592,8 @@
    "jp": "言いわけは、聞きたくありませんよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm501_0044a4",
@@ -2345,7 +2604,8 @@
    "jp": "それに‥‥‥断る理由だって、ね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm501_0044d2",
@@ -2356,7 +2616,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_0044da",
@@ -2367,7 +2628,8 @@
    "jp": "「先代」さまたちのおかげで、ボクたちは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm501_004514",
@@ -2378,7 +2640,8 @@
    "jp": "　こうして、ここまでやって来れたんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0044da"
   },
   {
    "id": "vm501_00454c",
@@ -2389,7 +2652,8 @@
    "jp": "「恩返し」くらいは、しないとね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm501_00457e",
@@ -2400,7 +2664,9 @@
    "jp": "それに‥‥‥勇者くんのお姉さんなら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 18041
   },
   {
    "id": "vm501_0045b2",
@@ -2411,7 +2677,8 @@
    "jp": "ある意味、未来の‥‥‥お義姉さん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00457e"
   },
   {
    "id": "vm501_0045e6",
@@ -2422,7 +2689,8 @@
    "jp": "それに‥‥‥勇者ちゃんのお姉さんなら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm501_00461e",
@@ -2433,7 +2701,8 @@
    "jp": "ある意味、未来の‥‥‥お義姉さん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0045e6"
   },
   {
    "id": "vm501_004652",
@@ -2444,7 +2713,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm501_00465a",
@@ -2455,7 +2725,8 @@
    "jp": "他人事じゃない‥‥‥ＯＫ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm501_004682",
@@ -2466,7 +2737,9 @@
    "jp": "あ、ははは‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19894
   },
   {
    "id": "vm501_00469e",
@@ -2477,7 +2750,8 @@
    "jp": "余計な話題はともかく‥‥‥私としても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm501_0046d6",
@@ -2488,7 +2762,8 @@
    "jp": "今の話は聞き捨てならないものですわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00469e"
   },
   {
    "id": "vm501_00470a",
@@ -2499,7 +2774,8 @@
    "jp": "悪にも、悪なりの矜持というものがあります",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm501_004748",
@@ -2510,7 +2786,8 @@
    "jp": "無力な者を相手に、好き放題などという",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_00470a"
   },
   {
    "id": "vm501_004780",
@@ -2521,7 +2798,8 @@
    "jp": "そんな外道な振る舞い、虫酸が走りますわ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm501_0047be",
@@ -2532,7 +2810,8 @@
    "jp": "私は、絶対に認めませんことよ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004780"
   },
   {
    "id": "vm501_0047f0",
@@ -2543,7 +2822,8 @@
    "jp": "ありがとう、ティタニア",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_004812",
@@ -2554,7 +2834,8 @@
    "jp": "べ、別に‥‥‥安い同情をしているワケ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm501_00484a",
@@ -2565,7 +2846,8 @@
    "jp": "じゃあないんですからねっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004812"
   },
   {
    "id": "vm501_004876",
@@ -2576,7 +2858,8 @@
    "jp": "ただ‥‥‥その子のつらさは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm501_0048a8",
@@ -2587,7 +2870,8 @@
    "jp": "私にも、わかるつもりですから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004876"
   },
   {
    "id": "vm501_0048dc",
@@ -2598,7 +2882,8 @@
    "jp": "うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm501_0048ec",
@@ -2609,7 +2894,9 @@
    "jp": "アりガとウ、あリがトうネ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15576
   },
   {
    "id": "vm501_00491a",
@@ -2620,7 +2907,8 @@
    "jp": "ラルク‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_0048ec"
   },
   {
    "id": "vm501_004930",
@@ -2631,7 +2919,8 @@
    "jp": "アりガとウ、あリがトうネ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_00495e",
@@ -2642,7 +2931,8 @@
    "jp": "シエラ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004930"
   },
   {
    "id": "vm501_004974",
@@ -2653,7 +2943,8 @@
    "jp": "今の「乙女」ノみンなモ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm501_0049a0",
@@ -2664,7 +2955,8 @@
    "jp": "ほンとニ‥‥‥ありガトう‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004974"
   },
   {
    "id": "vm501_0049d2",
@@ -2675,7 +2967,9 @@
    "jp": "さア、借りていた「輝き」を返すヨ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15578
   },
   {
    "id": "vm501_004a06",
@@ -2686,7 +2980,9 @@
    "jp": "この「輝き」ト、キミたちノ「輝き」を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15579
   },
   {
    "id": "vm501_004a3e",
@@ -2697,7 +2993,8 @@
    "jp": "ひとつにシテ‥‥‥ペルチェを‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004a06"
   },
   {
    "id": "vm501_004a72",
@@ -2708,7 +3005,9 @@
    "jp": "待って！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15580
   },
   {
    "id": "vm501_004a82",
@@ -2719,7 +3018,9 @@
    "jp": "そんなことをしたら、貴方は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15581
   },
   {
    "id": "vm501_004aaa",
@@ -2730,7 +3031,8 @@
    "jp": "どうなるの、リフル！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004a82"
   },
   {
    "id": "vm501_004acc",
@@ -2741,7 +3043,9 @@
    "jp": "その「輝き」のおかげで、貴方は魔物に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15582
   },
   {
    "id": "vm501_004b04",
@@ -2752,7 +3056,8 @@
    "jp": "ならずにいられたんでしょう！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004acc"
   },
   {
    "id": "vm501_004b32",
@@ -2763,7 +3068,9 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15583
   },
   {
    "id": "vm501_004b3a",
@@ -2774,7 +3081,9 @@
    "jp": "ヨいノ、キュプラ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15584
   },
   {
    "id": "vm501_004b5c",
@@ -2785,7 +3094,8 @@
    "jp": "リフルはネ、嬉しイの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004b3a"
   },
   {
    "id": "vm501_004b84",
@@ -2796,7 +3106,9 @@
    "jp": "ペルチェのコとヲ、安心しテ任せラれル",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15585
   },
   {
    "id": "vm501_004bbc",
@@ -2807,7 +3119,8 @@
    "jp": "優しイ「勇者さま」に会エたカら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004b84"
   },
   {
    "id": "vm501_004bf4",
@@ -2818,7 +3131,9 @@
    "jp": "リフルさんっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17395
   },
   {
    "id": "vm501_004c0e",
@@ -2829,7 +3144,9 @@
    "jp": "さア‥‥‥受け取ッて！！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15587
   },
   {
    "id": "vm501_004c36",
@@ -2840,7 +3157,9 @@
    "jp": "あとは任せたヨ‥‥‥みんな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15589
   },
   {
    "id": "vm501_004c68",
@@ -2851,7 +3170,9 @@
    "jp": "最後に、もうひとつだケ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15590
   },
   {
    "id": "vm501_004c94",
@@ -2862,7 +3183,9 @@
    "jp": "リフルが、リフルで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15591
   },
   {
    "id": "vm501_004cba",
@@ -2873,7 +3196,8 @@
    "jp": "いられなクなっちゃったラ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm501_004c94"
   },
   {
    "id": "vm501_004ce8",
@@ -2884,7 +3208,9 @@
    "jp": "迷わずニ‥‥‥倒してッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15592
   }
  ]
 }

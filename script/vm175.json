@@ -13,7 +13,9 @@
    "jp": "ミザールの街？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6435
   },
   {
    "id": "vm175_001218",
@@ -24,7 +26,9 @@
    "jp": "うん　そこの治療院に入れば、きっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6436
   },
   {
    "id": "vm175_00124c",
@@ -35,7 +39,8 @@
    "jp": "ペルチェちゃんの病気もよくなるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001218"
   },
   {
    "id": "vm175_00127e",
@@ -46,7 +51,9 @@
    "jp": "ファルシアがネ、ペルチェのためニ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6437
   },
   {
    "id": "vm175_0012b0",
@@ -57,7 +64,8 @@
    "jp": "特別にお願いしてくれたんだヨ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_00127e"
   },
   {
    "id": "vm175_0012de",
@@ -68,7 +76,9 @@
    "jp": "う、うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6438
   },
   {
    "id": "vm175_0012f4",
@@ -79,7 +89,9 @@
    "jp": "ありがとう、ファルシアお姉ちゃん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6439
   },
   {
    "id": "vm175_001326",
@@ -90,7 +102,9 @@
    "jp": "‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6440
   },
   {
    "id": "vm175_001330",
@@ -101,7 +115,9 @@
    "jp": "本当は、魔①と決着をつけてから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6441
   },
   {
    "id": "vm175_00135e",
@@ -112,7 +128,8 @@
    "jp": "お見送りしてあげたかったんですけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001330"
   },
   {
    "id": "vm175_001392",
@@ -123,7 +140,9 @@
    "jp": "万が一のことを考えて、先に手続きを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6442
   },
   {
    "id": "vm175_0013c6",
@@ -134,7 +153,8 @@
    "jp": "済ませておきたかったんでしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001392"
   },
   {
    "id": "vm175_0013f8",
@@ -145,7 +165,9 @@
    "jp": "はい‥‥‥負けるつもりはないですけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6443
   },
   {
    "id": "vm175_001430",
@@ -156,7 +178,8 @@
    "jp": "それでも、絶対とは言い切れないから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_0013f8"
   },
   {
    "id": "vm175_001464",
@@ -167,7 +190,9 @@
    "jp": "せめて、できることだけは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6446
   },
   {
    "id": "vm175_001492",
@@ -178,7 +203,9 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 6447
   },
   {
    "id": "vm175_0014a6",
@@ -189,7 +216,9 @@
    "jp": "ねえ　リフルは、ペルチェと一緒に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 6448
   },
   {
    "id": "vm175_0014d8",
@@ -200,7 +229,8 @@
    "jp": "ついてってあげてもいいんだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_0014a6"
   },
   {
    "id": "vm175_001506",
@@ -211,7 +241,9 @@
    "jp": "レインたちには、薫華がうまいこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 6449
   },
   {
    "id": "vm175_001538",
@@ -222,7 +254,8 @@
    "jp": "言っといてあげるから‥‥‥ね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001506"
   },
   {
    "id": "vm175_001566",
@@ -233,7 +266,9 @@
    "jp": "ダメだヨ、薫華　それじゃア、約束を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6450
   },
   {
    "id": "vm175_00159a",
@@ -244,7 +279,8 @@
    "jp": "破っちゃうことになるもノ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001566"
   },
   {
    "id": "vm175_0015c0",
@@ -255,7 +291,9 @@
    "jp": "うにゃ、でもぉ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 6451
   },
   {
    "id": "vm175_0015e0",
@@ -266,7 +304,9 @@
    "jp": "それにネ、そのことについてハ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6452
   },
   {
    "id": "vm175_00160c",
@@ -277,7 +317,8 @@
    "jp": "もう、ペルチェと話をしてあるんだヨ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_0015e0"
   },
   {
    "id": "vm175_001640",
@@ -288,7 +329,9 @@
    "jp": "リフルは最後まデ、みんなを手伝うヨ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6453
   },
   {
    "id": "vm175_001674",
@@ -299,7 +342,8 @@
    "jp": "お手伝いしたくてモ、できない‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001640"
   },
   {
    "id": "vm175_0016a8",
@@ -310,7 +354,9 @@
    "jp": "ペルチェのぶんまで、がんばるノ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6454
   },
   {
    "id": "vm175_0016da",
@@ -321,7 +367,8 @@
    "jp": "それが、あの子のお願いだったかラ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_0016a8"
   },
   {
    "id": "vm175_00170c",
@@ -332,7 +379,9 @@
    "jp": "そっか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 6455
   },
   {
    "id": "vm175_001720",
@@ -343,7 +392,9 @@
    "jp": "‥‥‥ねぇ、勇者さま‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6457
   },
   {
    "id": "vm175_00174c",
@@ -354,7 +405,9 @@
    "jp": "なんだい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6458
   },
   {
    "id": "vm175_00175c",
@@ -365,7 +418,9 @@
    "jp": "ペルチェ‥‥‥どうしても、治療院に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6459
   },
   {
    "id": "vm175_001790",
@@ -376,7 +431,8 @@
    "jp": "行かなくちゃ、ダメなのかな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_00175c"
   },
   {
    "id": "vm175_0017c2",
@@ -387,7 +443,9 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6460
   },
   {
    "id": "vm175_0017d6",
@@ -398,7 +456,9 @@
    "jp": "ずっと、ここにいたら‥‥‥ダメなのかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6461
   },
   {
    "id": "vm175_001814",
@@ -409,7 +469,8 @@
    "jp": "発作で苦しくっても、ガマンするから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_0017d6"
   },
   {
    "id": "vm175_001852",
@@ -420,7 +481,9 @@
    "jp": "知らない場所になんて、行きたくない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6462
   },
   {
    "id": "vm175_00188a",
@@ -431,7 +494,8 @@
    "jp": "みんなと一緒じゃなきゃ、やだ！　って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001852"
   },
   {
    "id": "vm175_0018c2",
@@ -442,7 +506,9 @@
    "jp": "泣いて‥‥‥ダダこねたら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6463
   },
   {
    "id": "vm175_0018f0",
@@ -453,7 +519,8 @@
    "jp": "ダメ‥‥‥だよねぇ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_0018c2"
   },
   {
    "id": "vm175_001918",
@@ -464,7 +531,9 @@
    "jp": "どうして、そう思うんだい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6464
   },
   {
    "id": "vm175_001940",
@@ -475,7 +544,9 @@
    "jp": "だってぇ‥‥‥ペルチェは、迷惑ばかり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6465
   },
   {
    "id": "vm175_001978",
@@ -486,7 +557,8 @@
    "jp": "ずっと、ずっとかけてるからぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001940"
   },
   {
    "id": "vm175_0019b0",
@@ -497,7 +569,9 @@
    "jp": "ワガママいっちゃ、ダメなんだもん！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6466
   },
   {
    "id": "vm175_0019e4",
@@ -508,7 +582,8 @@
    "jp": "そんなこと‥‥‥したらぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_0019b0"
   },
   {
    "id": "vm175_001a16",
@@ -519,7 +594,9 @@
    "jp": "イヤな子に、なっちゃう‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6468
   },
   {
    "id": "vm175_001a44",
@@ -530,7 +607,8 @@
    "jp": "きっと、嫌われちゃうよぉ‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001a16"
   },
   {
    "id": "vm175_001a7c",
@@ -541,7 +619,9 @@
    "jp": "そうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6469
   },
   {
    "id": "vm175_001a90",
@@ -552,7 +632,8 @@
    "jp": "だから、ペルチェはずっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001a7c"
   },
   {
    "id": "vm175_001ab6",
@@ -563,7 +644,9 @@
    "jp": "俺たちの前では、いつも笑顔でいようと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6470
   },
   {
    "id": "vm175_001aee",
@@ -574,7 +657,8 @@
    "jp": "していたんだな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001ab6"
   },
   {
    "id": "vm175_001b08",
@@ -585,7 +669,9 @@
    "jp": "（嫌われるのがこわくて、必死で‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6471
   },
   {
    "id": "vm175_001b42",
@@ -596,7 +682,9 @@
    "jp": "ひっく、ひっく‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6472
   },
   {
    "id": "vm175_001b64",
@@ -607,7 +695,9 @@
    "jp": "ほら、おいで？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6473
   },
   {
    "id": "vm175_001b7a",
@@ -618,7 +708,9 @@
    "jp": "おにぃ‥‥‥ちゃあん‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6474
   },
   {
    "id": "vm175_001ba6",
@@ -629,7 +721,8 @@
    "jp": "ぐすっ、うっううう‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001b7a"
   },
   {
    "id": "vm175_001bce",
@@ -640,7 +733,9 @@
    "jp": "ペルチェが、いい子でいようとしたのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6475
   },
   {
    "id": "vm175_001c06",
@@ -651,7 +746,8 @@
    "jp": "間違ってないし、すごいなって思うよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001bce"
   },
   {
    "id": "vm175_001c3a",
@@ -662,7 +758,9 @@
    "jp": "でも、そのためにペルチェが無理をして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6476
   },
   {
    "id": "vm175_001c72",
@@ -673,7 +771,8 @@
    "jp": "笑えなくなるのは‥‥‥俺は、イヤだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001c3a"
   },
   {
    "id": "vm175_001caa",
@@ -684,7 +783,9 @@
    "jp": "それぐらいなら、ワガママを言われたり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6477
   },
   {
    "id": "vm175_001ce2",
@@ -695,7 +796,8 @@
    "jp": "ダダをこねられたほうが、ずっといい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001caa"
   },
   {
    "id": "vm175_001d16",
@@ -706,7 +808,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6479
   },
   {
    "id": "vm175_001d1e",
@@ -717,7 +821,9 @@
    "jp": "お互いのイヤな部分や、弱い部分も隠さず",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6480
   },
   {
    "id": "vm175_001d58",
@@ -728,7 +834,8 @@
    "jp": "見せあって、お互いに許しあって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001d1e"
   },
   {
    "id": "vm175_001d90",
@@ -739,7 +846,9 @@
    "jp": "こうやって甘えたり、甘えられたりして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6481
   },
   {
    "id": "vm175_001dc8",
@@ -750,7 +859,8 @@
    "jp": "「家族」って、そうなんじゃないのかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001d90"
   },
   {
    "id": "vm175_001e02",
@@ -761,7 +871,9 @@
    "jp": "かぞく‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6482
   },
   {
    "id": "vm175_001e18",
@@ -772,7 +884,9 @@
    "jp": "ああ、俺はペルチェの「家族」だよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6483
   },
   {
    "id": "vm175_001e4a",
@@ -783,7 +897,8 @@
    "jp": "みんなだってきっと、そのつもりでいる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001e18"
   },
   {
    "id": "vm175_001e82",
@@ -794,7 +909,9 @@
    "jp": "だから、遠慮しなくてもいいんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6484
   },
   {
    "id": "vm175_001eb0",
@@ -805,7 +922,8 @@
    "jp": "ずっと、いい子でいなくてもいいんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001e82"
   },
   {
    "id": "vm175_001ee4",
@@ -816,7 +934,9 @@
    "jp": "本当に行きたくないのなら、無理なんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6485
   },
   {
    "id": "vm175_001f1c",
@@ -827,7 +947,8 @@
    "jp": "しなくたっていいんだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001ee4"
   },
   {
    "id": "vm175_001f42",
@@ -838,7 +959,9 @@
    "jp": "ううん‥‥‥もう、いいの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6486
   },
   {
    "id": "vm175_001f68",
@@ -849,7 +972,9 @@
    "jp": "お兄ちゃんに言われて、わかったよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6487
   },
   {
    "id": "vm175_001f9a",
@@ -860,7 +985,8 @@
    "jp": "ペルチェは、ホントの気持ちを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001f68"
   },
   {
    "id": "vm175_001fc6",
@@ -871,7 +997,9 @@
    "jp": "ただ、誰かに聞いてほしかったの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6488
   },
   {
    "id": "vm175_001ff4",
@@ -882,7 +1010,8 @@
    "jp": "それだけなんだって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_001fc6"
   },
   {
    "id": "vm175_00201a",
@@ -893,7 +1022,9 @@
    "jp": "そっか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6490
   },
   {
    "id": "vm175_002024",
@@ -904,7 +1035,9 @@
    "jp": "ねえ、お兄ちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6491
   },
   {
    "id": "vm175_002046",
@@ -915,7 +1048,8 @@
    "jp": "もうひとつ、ワガママいっていい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_002024"
   },
   {
    "id": "vm175_002078",
@@ -926,7 +1060,9 @@
    "jp": "いってごらん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6492
   },
   {
    "id": "vm175_00208e",
@@ -937,7 +1073,9 @@
    "jp": "今夜だけ、一緒に寝てほしいの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6493
   },
   {
    "id": "vm175_0020ba",
@@ -948,7 +1086,8 @@
    "jp": "ずっと、手をつないでてほしいよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_00208e"
   },
   {
    "id": "vm175_0020e8",
@@ -959,7 +1098,9 @@
    "jp": "ああ、いいよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6494
   },
   {
    "id": "vm175_0020fc",
@@ -970,7 +1111,9 @@
    "jp": "ありがとう、お兄ちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6495
   },
   {
    "id": "vm175_002128",
@@ -981,7 +1124,8 @@
    "jp": "大好きだよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm175_0020fc"
   }
  ]
 }

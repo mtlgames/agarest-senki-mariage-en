@@ -13,7 +13,9 @@
    "jp": "この街はずいぶん栄えてるんだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7030
   },
   {
    "id": "vm089_00103a",
@@ -24,7 +26,8 @@
    "jp": "空気というか、活気が違う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_00100c"
   },
   {
    "id": "vm089_001060",
@@ -35,7 +38,8 @@
    "jp": "今までの街はのんびりした感じだった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm089_001094",
@@ -46,7 +50,8 @@
    "jp": "けど、生活のスピードが速いというか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_001060"
   },
   {
    "id": "vm089_0010c8",
@@ -57,7 +62,9 @@
    "jp": "そうですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7031
   },
   {
    "id": "vm089_0010d8",
@@ -68,7 +75,8 @@
    "jp": "みんな、真面目に働いてます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_0010c8"
   },
   {
    "id": "vm089_001100",
@@ -79,7 +87,8 @@
    "jp": "ここは職人たちの多い街だから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm089_00112c",
@@ -90,7 +99,8 @@
    "jp": "何か手に入れる時も便利よ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_001100"
   },
   {
    "id": "vm089_001152",
@@ -101,7 +111,9 @@
    "jp": "可愛い服や化粧品の質も全然違うし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7032
   },
   {
    "id": "vm089_001184",
@@ -112,7 +124,8 @@
    "jp": "買い込まなきゃね♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_001152"
   },
   {
    "id": "vm089_0011a0",
@@ -123,7 +136,8 @@
    "jp": "でも、こんなにセカセカしてたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm089_0011ce",
@@ -134,7 +148,8 @@
    "jp": "いつお昼寝するんだろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_0011a0"
   },
   {
    "id": "vm089_0011f0",
@@ -145,7 +160,8 @@
    "jp": "‥‥‥しないんじゃないか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm089_001218",
@@ -156,7 +172,9 @@
    "jp": "え～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7033
   },
   {
    "id": "vm089_001228",
@@ -167,7 +185,8 @@
    "jp": "ここは涼しいですから、お昼寝がなくても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm089_001262",
@@ -178,7 +197,8 @@
    "jp": "体力は減らないです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_001228"
   },
   {
    "id": "vm089_00127e",
@@ -189,7 +209,8 @@
    "jp": "そのへんでバナナもいで食べながら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm089_0012b0",
@@ -200,7 +221,8 @@
    "jp": "お昼寝したりは、ナシなのっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_00127e"
   },
   {
    "id": "vm089_0012de",
@@ -211,7 +233,8 @@
    "jp": "街中には、バナナの樹は生えてないわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm089_001316",
@@ -222,7 +245,8 @@
    "jp": "え～っ！？　がっくし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm089_00133e",
@@ -233,7 +257,8 @@
    "jp": "と、とりあえず行こう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm089_001366",
@@ -244,7 +269,9 @@
    "jp": "これから、どういうルートで旅を続けて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7034
   },
   {
    "id": "vm089_00139e",
@@ -255,7 +282,8 @@
    "jp": "いくのか考えないとな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_001366"
   },
   {
    "id": "vm089_0013c6",
@@ -266,7 +294,8 @@
    "jp": "それは、「メラク」方面に出てから考えても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm089_001404",
@@ -277,7 +306,8 @@
    "jp": "いいと思うわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_0013c6"
   },
   {
    "id": "vm089_001418",
@@ -288,7 +318,8 @@
    "jp": "メラクに行くと、何かあるの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm089_001444",
@@ -299,7 +330,8 @@
    "jp": "大きな街だし、便利な位置にあるんだと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm089_00147c",
@@ -310,7 +342,8 @@
    "jp": "思ったけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_001444"
   },
   {
    "id": "vm089_00148c",
@@ -321,7 +354,8 @@
    "jp": "へえ、そうなんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm089_0014a6",
@@ -332,7 +366,8 @@
    "jp": "それじゃ、さっさとそこを目指すにゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_00148c"
   },
   {
    "id": "vm089_0014da",
@@ -343,7 +378,8 @@
    "jp": "ただ、ドゥーベとメラクの間には",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm089_001508",
@@ -354,7 +390,8 @@
    "jp": "抜けるのが大変な峡谷があるのよね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_0014da"
   },
   {
    "id": "vm089_00153a",
@@ -365,7 +402,8 @@
    "jp": "でも、この‥‥‥「ラスタ・バレー」を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm089_001572",
@@ -376,7 +414,8 @@
    "jp": "越えるためには準備も必要みたいです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_00153a"
   },
   {
    "id": "vm089_0015a6",
@@ -387,7 +426,8 @@
    "jp": "越えた先にあるメラクも、ずいぶん暑い",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm089_0015de",
@@ -398,7 +438,8 @@
    "jp": "場所みたいですし　無理は禁物ですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_0015a6"
   },
   {
    "id": "vm089_001612",
@@ -409,7 +450,8 @@
    "jp": "ああ、そうだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm089_001628",
@@ -420,7 +462,8 @@
    "jp": "無理に急ごうと思わない方がいいかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm089_00165c",
@@ -431,7 +474,8 @@
    "jp": "知れない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_001628"
   },
   {
    "id": "vm089_00166a",
@@ -442,7 +486,8 @@
    "jp": "まずはラスタ・バレーを抜けられる程度に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm089_0016a4",
@@ -453,7 +498,8 @@
    "jp": "装備も調えないとな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_00166a"
   },
   {
    "id": "vm089_0016c0",
@@ -464,7 +510,8 @@
    "jp": "何だろう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm089_0016d6",
@@ -475,7 +522,8 @@
    "jp": "街の人たちが騒いでるぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_0016c0"
   },
   {
    "id": "vm089_0016fc",
@@ -486,7 +534,8 @@
    "jp": "ねえねえ、聞いた？　今までずっと霧が深くて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm089_00173c",
@@ -497,7 +546,8 @@
    "jp": "船も出せなかったっていう西の沖が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_0016fc"
   },
   {
    "id": "vm089_001776",
@@ -508,7 +558,8 @@
    "jp": "おう、最近たまに晴れたりするんだってな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm089_0017b4",
@@ -519,7 +570,8 @@
    "jp": "しかも、霧の向こうには‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_001776"
   },
   {
    "id": "vm089_0017e0",
@@ -530,7 +582,8 @@
    "jp": "「謎の島」が見えたとか見えないとか！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm089_001818",
@@ -541,7 +594,8 @@
    "jp": "今度晴れたら、船出してみるってうわさだよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_0017e0"
   },
   {
    "id": "vm089_001858",
@@ -552,7 +606,8 @@
    "jp": "（なぜだろう‥‥‥胸騒ぎがする）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm089_00188a",
@@ -563,7 +618,8 @@
    "jp": "（まるで、呼ばれているような‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm089_0018be",
@@ -574,7 +630,8 @@
    "jp": "　行かなければいけない、そんな気がする）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm089_00188a"
   }
  ]
 }

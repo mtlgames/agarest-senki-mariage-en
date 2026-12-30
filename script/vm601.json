@@ -90,7 +90,8 @@
    "jp": "陽のささない場所だから、わかりづらいけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_0024b6",
@@ -101,7 +102,8 @@
    "jp": "そろそろ夜になるみたいだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002478"
   },
   {
    "id": "vm601_0024de",
@@ -112,7 +114,8 @@
    "jp": "陽のささない場所だから、わかりづらいけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_00251c",
@@ -123,7 +126,8 @@
    "jp": "そろそろ夜になるみたいだね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0024de"
   },
   {
    "id": "vm601_002544",
@@ -134,7 +138,8 @@
    "jp": "風が冷たくなってきた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_00256c",
@@ -145,7 +150,8 @@
    "jp": "それだけじゃ‥‥‥ない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm601_002592",
@@ -156,7 +162,8 @@
    "jp": "魔物の気配も、強くなってきてる？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00256c"
   },
   {
    "id": "vm601_0025c4",
@@ -167,7 +174,8 @@
    "jp": "野宿をするにしても、見張りは常より",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm601_0025f8",
@@ -178,7 +186,8 @@
    "jp": "増やしたほうがよさそうですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0025c4"
   },
   {
    "id": "vm601_002624",
@@ -189,7 +198,9 @@
    "jp": "それなのだがな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18351
   },
   {
    "id": "vm601_002644",
@@ -200,7 +211,8 @@
    "jp": "もし、貴様たちが不快でないのならば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm601_002678",
@@ -211,7 +223,8 @@
    "jp": "我らの集落で、宿をとるのはどうだろう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002644"
   },
   {
    "id": "vm601_0026b2",
@@ -222,7 +235,8 @@
    "jp": "え、ホントに！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm601_0026cc",
@@ -233,7 +247,8 @@
    "jp": "人間の貴様たちからすれば、粗末で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm601_0026fe",
@@ -244,7 +259,8 @@
    "jp": "みすぼらしいブタ小屋かもしれぬが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0026cc"
   },
   {
    "id": "vm601_002730",
@@ -255,7 +271,8 @@
    "jp": "魔物におびえて眠るよりは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm601_002756",
@@ -266,7 +283,8 @@
    "jp": "それでも、マシであろうて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002730"
   },
   {
    "id": "vm601_00277c",
@@ -277,7 +295,8 @@
    "jp": "そんなこと思ってないって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_0027a4",
@@ -288,7 +307,8 @@
    "jp": "すごく、ありがたい申し出だよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00277c"
   },
   {
    "id": "vm601_0027d0",
@@ -299,7 +319,8 @@
    "jp": "余所者なのは、俺たちのほうなんだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_002804",
@@ -310,7 +331,8 @@
    "jp": "むしろ、恐縮するくらいさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0027d0"
   },
   {
    "id": "vm601_00282a",
@@ -321,7 +343,8 @@
    "jp": "そんなこと思ってないってば！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_002856",
@@ -332,7 +355,8 @@
    "jp": "すごく、ありがたいよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00282a"
   },
   {
    "id": "vm601_002876",
@@ -343,7 +367,8 @@
    "jp": "余所者なのは、あたしたちのほうなんだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_0028b0",
@@ -354,7 +379,8 @@
    "jp": "むしろ、恐縮しちゃうくらいだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002876"
   },
   {
    "id": "vm601_0028de",
@@ -365,7 +391,9 @@
    "jp": "ぬ‥‥‥ブヌゥ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18352
   },
   {
    "id": "vm601_002900",
@@ -376,7 +404,9 @@
    "jp": "私からも、是非お願いしますわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18353
   },
   {
    "id": "vm601_00292c",
@@ -387,7 +417,8 @@
    "jp": "パストラムさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002900"
   },
   {
    "id": "vm601_002942",
@@ -398,7 +429,9 @@
    "jp": "お嬢‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18354
   },
   {
    "id": "vm601_002952",
@@ -409,7 +442,8 @@
    "jp": "貴方や、戦闘員の皆さんには",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm601_00297a",
@@ -420,7 +454,8 @@
    "jp": "本当にお世話になっていますもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002952"
   },
   {
    "id": "vm601_0029a8",
@@ -431,7 +466,8 @@
    "jp": "ご家族の方にもきちんと挨拶して",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm601_0029d6",
@@ -442,7 +478,8 @@
    "jp": "お礼を言わせてくださいな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0029a8"
   },
   {
    "id": "vm601_0029fc",
@@ -453,7 +490,8 @@
    "jp": "わかりました‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm601_002a18",
@@ -464,7 +502,8 @@
    "jp": "そういうことならば‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0029fc"
   },
   {
    "id": "vm601_002a3e",
@@ -475,7 +514,9 @@
    "jp": "戦闘員の野郎どもッ！　一足先に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18355
   },
   {
    "id": "vm601_002a6c",
@@ -486,7 +527,8 @@
    "jp": "走って、里のオンナ共に伝えろッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002a3e"
   },
   {
    "id": "vm601_002a9e",
@@ -497,7 +539,8 @@
    "jp": "我が一族の恩人のご息女が、おみえに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm601_002ad2",
@@ -508,7 +551,8 @@
    "jp": "なった‥‥‥歓迎の支度をしろ、と！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002a9e"
   },
   {
    "id": "vm601_002b06",
@@ -519,7 +563,8 @@
    "jp": "ブヒイイィィ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員"
   },
   {
    "id": "vm601_002b26",
@@ -530,7 +575,8 @@
    "jp": "なんというカリスマ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm601_002b4c",
@@ -541,7 +587,8 @@
    "jp": "ティタちん、恐るべし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002b26"
   },
   {
    "id": "vm601_002b74",
@@ -552,7 +599,8 @@
    "jp": "いえ、その‥‥‥そういうつもりじゃあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm601_002bac",
@@ -563,7 +611,8 @@
    "jp": "なかったんですけど‥‥‥あう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002b74"
   },
   {
    "id": "vm601_002be0",
@@ -574,7 +623,9 @@
    "jp": "おかえんなさい、あんたっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 18356
   },
   {
    "id": "vm601_002c08",
@@ -585,7 +636,9 @@
    "jp": "おう、我らが留守をよく守ってくれたな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18357
   },
   {
    "id": "vm601_002c42",
@@ -596,7 +649,8 @@
    "jp": "感謝するぞ、我が妻よ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002c08"
   },
   {
    "id": "vm601_002c6a",
@@ -607,7 +661,8 @@
    "jp": "つまぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華たち"
   },
   {
    "id": "vm601_002c80",
@@ -629,7 +684,8 @@
    "jp": "あら、言っておりませんでしたっけ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm601_002cc2",
@@ -640,7 +696,8 @@
    "jp": "パストラムさんは、一族の長ですもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002c8e"
   },
   {
    "id": "vm601_002cf6",
@@ -651,7 +708,8 @@
    "jp": "当然のごとく、妻帯していますのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm601_002d28",
@@ -662,7 +720,8 @@
    "jp": "そりゃ言われてみれば、それが当然だって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_002d62",
@@ -673,7 +732,8 @@
    "jp": "ことぐらいは、わかるけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002d28"
   },
   {
    "id": "vm601_002d90",
@@ -684,7 +744,8 @@
    "jp": "（思いっきり、不意をつかれた気分だ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_002dc8",
@@ -695,7 +756,8 @@
    "jp": "そっか‥‥言われてみれば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_002dee",
@@ -706,7 +768,8 @@
    "jp": "それも当然だよね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002dc8"
   },
   {
    "id": "vm601_002e10",
@@ -717,7 +780,8 @@
    "jp": "お初にお目にかかります",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm601_002e32",
@@ -728,7 +792,8 @@
    "jp": "パストラムの家内でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002e10"
   },
   {
    "id": "vm601_002e5e",
@@ -739,7 +804,8 @@
    "jp": "夫が、いつもお世話になっております",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm601_002e92",
@@ -750,7 +816,8 @@
    "jp": "いえ、こちらこそ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm601_002eac",
@@ -761,7 +828,8 @@
    "jp": "パストラムさんには助けられてばかりで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002e92"
   },
   {
    "id": "vm601_002ee4",
@@ -772,7 +840,8 @@
    "jp": "ささ、お嬢はこちらへ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm601_002f0c",
@@ -783,7 +852,8 @@
    "jp": "おもだった者たちにお目見えをば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002ee4"
   },
   {
    "id": "vm601_002f3a",
@@ -794,7 +864,8 @@
    "jp": "え、ええ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm601_002f50",
@@ -805,7 +876,8 @@
    "jp": "ぶーっ、なんかティタニアだけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm601_002f7c",
@@ -816,7 +888,8 @@
    "jp": "特別扱いでズルイなぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002f50"
   },
   {
    "id": "vm601_002fa4",
@@ -827,7 +900,8 @@
    "jp": "ごめんなさいね　あの人は、ひとつのこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm601_002fde",
@@ -838,7 +912,8 @@
    "jp": "にしか頭の回らない、不器用者だから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_002fa4"
   },
   {
    "id": "vm601_003012",
@@ -849,7 +924,8 @@
    "jp": "いえ、お気になさらず",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm601_003032",
@@ -860,7 +936,8 @@
    "jp": "それより‥‥‥人間の言葉、お上手ですね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003012"
   },
   {
    "id": "vm601_003070",
@@ -871,7 +948,8 @@
    "jp": "あの人の言いつけで、集落の者たちはみな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm601_0030aa",
@@ -882,7 +960,8 @@
    "jp": "少しずつ勉強をしているんですよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003070"
   },
   {
    "id": "vm601_0030d8",
@@ -893,7 +972,8 @@
    "jp": "争うにしろ、共存するにしろ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm601_003100",
@@ -904,7 +984,8 @@
    "jp": "いずれ我らには必要になるから、と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0030d8"
   },
   {
    "id": "vm601_003132",
@@ -915,7 +996,8 @@
    "jp": "なるほど～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm601_003142",
@@ -926,7 +1008,8 @@
    "jp": "さあ、こちらへどうぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm601_003162",
@@ -937,7 +1020,8 @@
    "jp": "田舎の味で恐縮ですが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003142"
   },
   {
    "id": "vm601_003182",
@@ -948,7 +1032,8 @@
    "jp": "キノコの紅茶と、木の実の焼き菓子を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm601_0031b6",
@@ -959,7 +1044,8 @@
    "jp": "召し上がってくださいな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003182"
   },
   {
    "id": "vm601_0031d8",
@@ -970,7 +1056,8 @@
    "jp": "わーいっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm601_0031e8",
@@ -981,7 +1068,8 @@
    "jp": "ジオたん‥‥‥現金すぎ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm601_003214",
@@ -992,7 +1080,8 @@
    "jp": "ふむ、リベロスやティタニアを立てて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm601_003248",
@@ -1003,7 +1092,8 @@
    "jp": "あまり主張の見えぬ男であったが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003214"
   },
   {
    "id": "vm601_003276",
@@ -1014,7 +1104,8 @@
    "jp": "あやつも、指導者としては",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm601_00329c",
@@ -1025,7 +1116,8 @@
    "jp": "かなりの器をもっておったのじゃな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003276"
   },
   {
    "id": "vm601_0032ce",
@@ -1036,7 +1128,8 @@
    "jp": "うん、なんていうかさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_0032ee",
@@ -1047,7 +1140,8 @@
    "jp": "男として、いろいろ学ぶところがあるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0032ce"
   },
   {
    "id": "vm601_003326",
@@ -1058,7 +1152,8 @@
    "jp": "うん、なんていうかさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_003346",
@@ -1069,7 +1164,8 @@
    "jp": "いいお父さん、って感じだね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003326"
   },
   {
    "id": "vm601_00336e",
@@ -1080,7 +1176,9 @@
    "jp": "必勝祈願の儀式？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20424
   },
   {
    "id": "vm601_00338e",
@@ -1091,7 +1189,9 @@
    "jp": "うむ、我が一族に古来から伝わる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19287
   },
   {
    "id": "vm601_0033bc",
@@ -1102,7 +1202,8 @@
    "jp": "由緒正しき、出陣前の儀式なのである",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00338e"
   },
   {
    "id": "vm601_0033f0",
@@ -1113,7 +1214,9 @@
    "jp": "お嬢の決定によって、魔①を敵とみなし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19288
   },
   {
    "id": "vm601_003428",
@@ -1124,7 +1227,8 @@
    "jp": "共闘する間柄になったとはいえども‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0033f0"
   },
   {
    "id": "vm601_003462",
@@ -1135,7 +1239,9 @@
    "jp": "正直、お前たち「勇者」の一行に、根強い",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19289
   },
   {
    "id": "vm601_00349c",
@@ -1146,7 +1252,8 @@
    "jp": "不信感をもっている者たちは少なくない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003462"
   },
   {
    "id": "vm601_0034d4",
@@ -1157,7 +1264,9 @@
    "jp": "まあ、そりゃそうだろうな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19290
   },
   {
    "id": "vm601_003502",
@@ -1168,7 +1277,9 @@
    "jp": "まあ、確かにそうかもね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20425
   },
   {
    "id": "vm601_00352e",
@@ -1179,7 +1290,9 @@
    "jp": "が、それでは到底、魔①には勝てん！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19291
   },
   {
    "id": "vm601_003562",
@@ -1190,7 +1303,8 @@
    "jp": "信頼できぬ味方など、不安要素でしかない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00352e"
   },
   {
    "id": "vm601_00359c",
@@ -1201,7 +1315,9 @@
    "jp": "そこで、我が輩と愛妻が考えたのが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19292
   },
   {
    "id": "vm601_0035d6",
@@ -1212,7 +1328,9 @@
    "jp": "一族古来の祭事に、俺たちを参加させて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19295
   },
   {
    "id": "vm601_00360e",
@@ -1223,7 +1341,8 @@
    "jp": "信頼感を築いていこう、ってことだろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0035d6"
   },
   {
    "id": "vm601_003646",
@@ -1234,7 +1353,9 @@
    "jp": "一族古来の祭事に、あたしたちを参加させて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20426
   },
   {
    "id": "vm601_003684",
@@ -1245,7 +1366,8 @@
    "jp": "信頼感を築いていこう、ってことかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003646"
   },
   {
    "id": "vm601_0036bc",
@@ -1256,7 +1378,9 @@
    "jp": "うむ、そのとおり！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19296
   },
   {
    "id": "vm601_0036d8",
@@ -1267,7 +1391,8 @@
    "jp": "のみこみが早くて、助かるわい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0036bc"
   },
   {
    "id": "vm601_003704",
@@ -1278,7 +1403,9 @@
    "jp": "では、さっそく‥‥‥コレに着替えよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19297
   },
   {
    "id": "vm601_003738",
@@ -1289,7 +1416,9 @@
    "jp": "‥‥‥って、着替えっていったって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19298
   },
   {
    "id": "vm601_00376a",
@@ -1300,7 +1429,8 @@
    "jp": "布きれ一枚だけなんですけどっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003738"
   },
   {
    "id": "vm601_00379c",
@@ -1311,7 +1441,9 @@
    "jp": "って、これ‥‥‥服じゃなくって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20427
   },
   {
    "id": "vm601_0037ca",
@@ -1322,7 +1454,8 @@
    "jp": "ただの布きれなんですけど～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00379c"
   },
   {
    "id": "vm601_0037fc",
@@ -1333,7 +1466,9 @@
    "jp": "当たり前じゃ！　素っ裸に下帯一枚のみ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19299
   },
   {
    "id": "vm601_003836",
@@ -1344,7 +1479,8 @@
    "jp": "これぞ、真の戦士の最強礼装ぞっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0037fc"
   },
   {
    "id": "vm601_00386a",
@@ -1355,7 +1491,9 @@
    "jp": "わかんなくはないけどさぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19300
   },
   {
    "id": "vm601_003898",
@@ -1366,7 +1504,8 @@
    "jp": "みんなに、どん引きされるって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00386a"
   },
   {
    "id": "vm601_0038c4",
@@ -1377,7 +1516,9 @@
    "jp": "絶対に無理っ！　女の子なら恥ずかしくって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20429
   },
   {
    "id": "vm601_003902",
@@ -1388,7 +1529,8 @@
    "jp": "満場一致で、完全に否決だよぉ～っ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0038c4"
   },
   {
    "id": "vm601_00393a",
@@ -1399,7 +1541,9 @@
    "jp": "ブヒハハハハッ！　なぁーに、心配無用！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19301
   },
   {
    "id": "vm601_003974",
@@ -1410,7 +1554,8 @@
    "jp": "多少、布地の面積こそ増してはおるが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00393a"
   },
   {
    "id": "vm601_0039a8",
@@ -1421,7 +1566,9 @@
    "jp": "戦地に向かう勇士に、男女の区別なしッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19302
   },
   {
    "id": "vm601_0039e2",
@@ -1432,7 +1579,8 @@
    "jp": "例え、それがお嬢であろうとも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0039a8"
   },
   {
    "id": "vm601_003a16",
@@ -1443,7 +1591,9 @@
    "jp": "聖なる戦祭りには、ふさわしき格好にて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19303
   },
   {
    "id": "vm601_003a4e",
@@ -1454,7 +1604,8 @@
    "jp": "参加していただいておるのだッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003a16"
   },
   {
    "id": "vm601_003a80",
@@ -1465,7 +1616,9 @@
    "jp": "な、なんだってぇッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19304
   },
   {
    "id": "vm601_003aa2",
@@ -1476,7 +1629,9 @@
    "jp": "えええぇ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20430
   },
   {
    "id": "vm601_003abc",
@@ -1487,7 +1642,9 @@
    "jp": "魔①エクリプスを倒すと誓った‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19306
   },
   {
    "id": "vm601_003af0",
@@ -1498,7 +1655,8 @@
    "jp": "恐れ知らずの‥‥‥真の勇士たち‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003abc"
   },
   {
    "id": "vm601_003b28",
@@ -1509,7 +1667,9 @@
    "jp": "でてこいやァ～ッ！！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19307
   },
   {
    "id": "vm601_003b4a",
@@ -1520,7 +1680,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19308
   },
   {
    "id": "vm601_003b76",
@@ -1542,7 +1704,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19309
   },
   {
    "id": "vm601_003bb2",
@@ -1564,7 +1728,9 @@
    "jp": "（な、なんというカオス状態‥‥‥っ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19310
   },
   {
    "id": "vm601_003bfa",
@@ -1575,7 +1741,9 @@
    "jp": "（お立ち台に載った俺たちを、オークの群れが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19311
   },
   {
    "id": "vm601_003c3a",
@@ -1586,7 +1754,8 @@
    "jp": "　もちあげて、胴上げみたく運んでいく）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003bfa"
   },
   {
    "id": "vm601_003c74",
@@ -1597,7 +1766,9 @@
    "jp": "め、滅茶苦茶っ、揺れる‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19312
   },
   {
    "id": "vm601_003ca8",
@@ -1608,7 +1779,8 @@
    "jp": "つーか、男の俺がキツイってことは‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003c74"
   },
   {
    "id": "vm601_003ce6",
@@ -1619,7 +1791,9 @@
    "jp": "なにこれ？　ナニコレ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20431
   },
   {
    "id": "vm601_003d08",
@@ -1630,7 +1804,8 @@
    "jp": "（お立ち台に載ったあたしたちを、みんなで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_003d46",
@@ -1641,7 +1816,8 @@
    "jp": "　もちあげて胴上げみたく運んでいく‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003d08"
   },
   {
    "id": "vm601_003d86",
@@ -1652,7 +1828,9 @@
    "jp": "め、滅茶苦茶っ、揺れる‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20432
   },
   {
    "id": "vm601_003dba",
@@ -1663,7 +1841,8 @@
    "jp": "うわわっ、眼が回るぅ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003d86"
   },
   {
    "id": "vm601_003de6",
@@ -1674,7 +1853,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19313
   },
   {
    "id": "vm601_003e12",
@@ -1696,7 +1877,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19314
   },
   {
    "id": "vm601_003e4e",
@@ -1718,7 +1901,9 @@
    "jp": "うわわわわっ！？　お、落ちちゃうっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19315
   },
   {
    "id": "vm601_003e98",
@@ -1729,7 +1914,8 @@
    "jp": "やだぁっ、やだやだやだあぁ～っ！！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003e5e"
   },
   {
    "id": "vm601_003ed0",
@@ -1740,7 +1926,9 @@
    "jp": "（彩華とか、ガン泣きしてるし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19317
   },
   {
    "id": "vm601_003f04",
@@ -1751,7 +1939,8 @@
    "jp": "　うわ、色々と乱れまくりだけど‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003ed0"
   },
   {
    "id": "vm601_003f3e",
@@ -1762,7 +1951,9 @@
    "jp": "（多分、気にしてる余裕ないだろうなぁ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19318
   },
   {
    "id": "vm601_003f78",
@@ -1773,7 +1964,8 @@
    "jp": "（彩華とか、ガン泣きしてるし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_003fac",
@@ -1784,7 +1976,8 @@
    "jp": "　うわ、色々と乱れまくりだけど‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_003f78"
   },
   {
    "id": "vm601_003fe6",
@@ -1795,7 +1988,8 @@
    "jp": "（多分、気にしてる余裕ないよね‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_004020",
@@ -1806,7 +2000,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19319
   },
   {
    "id": "vm601_00404c",
@@ -1828,7 +2024,9 @@
    "jp": "あっははは、すっごくたーのしぃーっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19320
   },
   {
    "id": "vm601_004094",
@@ -1839,7 +2037,8 @@
    "jp": "そーれっ！　それそれぇーっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00405c"
   },
   {
    "id": "vm601_0040c2",
@@ -1850,7 +2049,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19321
   },
   {
    "id": "vm601_0040ee",
@@ -1872,7 +2073,9 @@
    "jp": "あのぉ～っ、あんまり揺するとぉ～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19322
   },
   {
    "id": "vm601_004136",
@@ -1883,7 +2086,8 @@
    "jp": "こ、こぼれちゃうんですけどぉ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0040fe"
   },
   {
    "id": "vm601_00416e",
@@ -1894,7 +2098,9 @@
    "jp": "（ジオレットはノリノリで、キュプラもまあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19323
   },
   {
    "id": "vm601_0041ac",
@@ -1905,7 +2111,8 @@
    "jp": "　割と取り乱してなさげ、だけど‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00416e"
   },
   {
    "id": "vm601_0041e6",
@@ -1916,7 +2123,8 @@
    "jp": "（ジオレットはノリノリで、キュプラもまあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_004224",
@@ -1927,7 +2135,8 @@
    "jp": "　割と取り乱してなさげ、だけど‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0041e6"
   },
   {
    "id": "vm601_00425e",
@@ -1938,7 +2147,9 @@
    "jp": "む、胸元のあたりは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20433
   },
   {
    "id": "vm601_004284",
@@ -1949,7 +2160,8 @@
    "jp": "暴れたい放題で、大変なことに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00425e"
   },
   {
    "id": "vm601_0042b8",
@@ -1960,7 +2172,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19325
   },
   {
    "id": "vm601_0042e4",
@@ -1982,7 +2196,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19326
   },
   {
    "id": "vm601_004320",
@@ -2004,7 +2220,9 @@
    "jp": "うおおぅっ！？　身体が‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 19328
   },
   {
    "id": "vm601_00435e",
@@ -2015,7 +2233,8 @@
    "jp": "吹っ飛んでぇ‥‥‥っ！？！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004330"
   },
   {
    "id": "vm601_00438a",
@@ -2026,7 +2245,9 @@
    "jp": "姿勢制御、全力サポート中‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 19330
   },
   {
    "id": "vm601_0043b8",
@@ -2037,7 +2258,8 @@
    "jp": "御主人様、しばしご辛抱を‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00438a"
   },
   {
    "id": "vm601_0043e6",
@@ -2048,7 +2270,9 @@
    "jp": "ううぅぅ‥‥‥三半規管、ズタボロ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 19331
   },
   {
    "id": "vm601_004424",
@@ -2059,7 +2283,8 @@
    "jp": "ぎ‥‥‥ぎぼち、悪い‥‥‥っ？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0043e6"
   },
   {
    "id": "vm601_004458",
@@ -2070,7 +2295,9 @@
    "jp": "（ドーズのことはアクマさんに任せとけば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19332
   },
   {
    "id": "vm601_004492",
@@ -2081,7 +2308,8 @@
    "jp": "　いいとしても、ピアはダウン寸前みたいだ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004458"
   },
   {
    "id": "vm601_0044d2",
@@ -2092,7 +2320,9 @@
    "jp": "（なんとか無事に、生き延びてくれ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19333
   },
   {
    "id": "vm601_004510",
@@ -2103,7 +2333,9 @@
    "jp": "（ドーズのことはアクマさんに任せとけば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19334
   },
   {
    "id": "vm601_00454a",
@@ -2114,7 +2346,8 @@
    "jp": "　いいとしても、ピアはダウン寸前みたい）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004510"
   },
   {
    "id": "vm601_004588",
@@ -2125,7 +2358,8 @@
    "jp": "（なんとか無事に、生き延びてね‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_0045c2",
@@ -2136,7 +2370,8 @@
    "jp": "（けど、誰よりも一番すごいのは‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm601_0045fc",
@@ -2147,7 +2382,9 @@
    "jp": "おーっほっほっほ！　皆さん、この私を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19335
   },
   {
    "id": "vm601_004634",
@@ -2158,7 +2395,8 @@
    "jp": "大いに讃えてくださいませっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0045fc"
   },
   {
    "id": "vm601_004662",
@@ -2169,7 +2407,9 @@
    "jp": "なぜならば、私の名前はティタニア！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19336
   },
   {
    "id": "vm601_004696",
@@ -2180,7 +2420,8 @@
    "jp": "今は亡き、首領リベロスの一人娘であり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004662"
   },
   {
    "id": "vm601_0046ce",
@@ -2191,7 +2432,9 @@
    "jp": "父に代わって、貴方がたに幸せな日々を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19337
   },
   {
    "id": "vm601_004706",
@@ -2202,7 +2445,8 @@
    "jp": "必ずもたらすと誓った者なのですから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0046ce"
   },
   {
    "id": "vm601_00473e",
@@ -2213,7 +2457,9 @@
    "jp": "おっ嬢っ！　おっ嬢っ！　おっ嬢っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19338
   },
   {
    "id": "vm601_004772",
@@ -2224,7 +2470,8 @@
    "jp": "おっ嬢っ！　おっ嬢っ！　おっ嬢っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00473e"
   },
   {
    "id": "vm601_0047a6",
@@ -2246,7 +2493,9 @@
    "jp": "ティタニアさまーっ、ご武運をーっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 19340
   },
   {
    "id": "vm601_0047ea",
@@ -2257,7 +2506,9 @@
    "jp": "ブッヒィーッ！　ブヒッ、ブヒヒィーッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 19341
   },
   {
    "id": "vm601_004828",
@@ -2268,7 +2519,9 @@
    "jp": "ティタねぇさまぁーっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 19342
   },
   {
    "id": "vm601_00484a",
@@ -2279,7 +2532,9 @@
    "jp": "ありがとう‥‥‥ありがとう、皆さんっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19343
   },
   {
    "id": "vm601_004884",
@@ -2290,7 +2545,8 @@
    "jp": "私‥‥‥必ず、勝ってまいりますから！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_00484a"
   },
   {
    "id": "vm601_0048be",
@@ -2301,7 +2557,9 @@
    "jp": "（俺たちからしたら、悪の秘密結社の女首領で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19344
   },
   {
    "id": "vm601_0048fe",
@@ -2312,7 +2570,8 @@
    "jp": "　かなり困ったヤツだけど、でも‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0048be"
   },
   {
    "id": "vm601_004938",
@@ -2323,7 +2582,9 @@
    "jp": "（ここにいる、オークたちにとっちゃあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19345
   },
   {
    "id": "vm601_004970",
@@ -2334,7 +2595,8 @@
    "jp": "　彼女こそ、真の「勇者」なのかもな）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004938"
   },
   {
    "id": "vm601_0049a8",
@@ -2345,7 +2607,9 @@
    "jp": "（‥‥‥あ、目が合った）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19346
   },
   {
    "id": "vm601_0049ce",
@@ -2356,7 +2620,9 @@
    "jp": "かっこいいぜーっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19347
   },
   {
    "id": "vm601_0049ea",
@@ -2367,7 +2633,8 @@
    "jp": "悪の「勇者」ティタニアーっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_0049ce"
   },
   {
    "id": "vm601_004a16",
@@ -2378,7 +2645,9 @@
    "jp": "な‥‥‥っ、ななななっ！？！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19348
   },
   {
    "id": "vm601_004a44",
@@ -2389,7 +2658,9 @@
    "jp": "べ、別に‥‥‥っ、貴方とお揃いで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19349
   },
   {
    "id": "vm601_004a76",
@@ -2400,7 +2671,8 @@
    "jp": "「勇者」呼ばわりされたって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004a44"
   },
   {
    "id": "vm601_004aa8",
@@ -2411,7 +2683,9 @@
    "jp": "う、嬉しくなんか‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19351
   },
   {
    "id": "vm601_004ad4",
@@ -2422,7 +2696,8 @@
    "jp": "ないん‥‥‥ですからね‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004aa8"
   },
   {
    "id": "vm601_004b08",
@@ -2433,7 +2708,9 @@
    "jp": "く、口笛とかっ、おやめなさいなっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19352
   },
   {
    "id": "vm601_004b40",
@@ -2444,7 +2721,8 @@
    "jp": "ああっ、もぉ、恥ずかしいぃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004b08"
   },
   {
    "id": "vm601_004b72",
@@ -2455,7 +2733,9 @@
    "jp": "あっははははっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19353
   },
   {
    "id": "vm601_004b8c",
@@ -2466,7 +2746,9 @@
    "jp": "さあ、シエラ殿も！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 20434
   },
   {
    "id": "vm601_004ba8",
@@ -2477,7 +2759,8 @@
    "jp": "お嬢に続いていただこう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004b8c"
   },
   {
    "id": "vm601_004bce",
@@ -2488,7 +2771,9 @@
    "jp": "う、ううう‥‥‥えーいっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20435
   },
   {
    "id": "vm601_004bf6",
@@ -2499,7 +2784,8 @@
    "jp": "こうなったら開き直ってやるっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004bce"
   },
   {
    "id": "vm601_004c28",
@@ -2510,7 +2796,9 @@
    "jp": "あたしの名はシエラ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20436
   },
   {
    "id": "vm601_004c48",
@@ -2521,7 +2809,9 @@
    "jp": "先代の勇者レインと‥‥‥羽衣の乙女",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20437
   },
   {
    "id": "vm601_004c7c",
@@ -2532,7 +2822,8 @@
    "jp": "ファルシアの娘っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004c48"
   },
   {
    "id": "vm601_004c98",
@@ -2543,7 +2834,9 @@
    "jp": "先代の勇者レインと‥‥‥羽衣の乙女",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20438
   },
   {
    "id": "vm601_004ccc",
@@ -2554,7 +2847,8 @@
    "jp": "薫華の娘っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004c98"
   },
   {
    "id": "vm601_004ce0",
@@ -2565,7 +2859,9 @@
    "jp": "先代の勇者レインと‥‥‥羽衣の乙女",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20440
   },
   {
    "id": "vm601_004d14",
@@ -2576,7 +2872,8 @@
    "jp": "パニーニャの娘っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004ce0"
   },
   {
    "id": "vm601_004d30",
@@ -2587,7 +2884,9 @@
    "jp": "どんなことがあっても、みんなに平和を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20441
   },
   {
    "id": "vm601_004d68",
@@ -2598,7 +2897,8 @@
    "jp": "もたらしてみせるからっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004d30"
   },
   {
    "id": "vm601_004d8e",
@@ -2609,7 +2909,9 @@
    "jp": "頑張るからね～っ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20442
   },
   {
    "id": "vm601_004dae",
@@ -2620,7 +2922,9 @@
    "jp": "応援、よろしくねぇ～～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20443
   },
   {
    "id": "vm601_004dd6",
@@ -2631,7 +2935,9 @@
    "jp": "ブーブーッ、勇者もがんばれ～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 20444
   },
   {
    "id": "vm601_004e08",
@@ -2642,7 +2948,9 @@
    "jp": "ブッヒィーッ！　ブヒッ、ブヒヒィーッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 19341
   },
   {
    "id": "vm601_004e46",
@@ -2653,7 +2961,9 @@
    "jp": "正義と悪の「勇者」パゥワー！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19354
   },
   {
    "id": "vm601_004e72",
@@ -2664,7 +2974,8 @@
    "jp": "両方備われば、即ち、最強に見えるッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004e46"
   },
   {
    "id": "vm601_004eac",
@@ -2675,7 +2986,9 @@
    "jp": "皆の者っ、あらん限りの声で讃えよ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19355
   },
   {
    "id": "vm601_004ee4",
@@ -2686,7 +2999,8 @@
    "jp": "そなたらの雄叫びを力に変えて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004eac"
   },
   {
    "id": "vm601_004f18",
@@ -2697,7 +3011,9 @@
    "jp": "魔①を滅ぼす者たちに、想いの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19356
   },
   {
    "id": "vm601_004f44",
@@ -2708,7 +3024,8 @@
    "jp": "全てを託し、見送るのだッ！！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm601_004f18"
   },
   {
    "id": "vm601_004f72",
@@ -2719,7 +3036,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19357
   },
   {
    "id": "vm601_004f9e",
@@ -2741,7 +3060,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19358
   },
   {
    "id": "vm601_004fda",
@@ -2763,7 +3084,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19359
   },
   {
    "id": "vm601_005016",
@@ -2785,7 +3108,9 @@
    "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "オークたち",
+   "voice": 19360
   },
   {
    "id": "vm601_005052",

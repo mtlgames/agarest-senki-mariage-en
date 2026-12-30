@@ -51,6 +51,21 @@ def vm_group(words, pc):
 
 
 def vm_spans(data):
+    base, refs = vm_refs(data)
+    return base, list(pool_spans(data, base, refs, vm=True))
+
+
+def vm_lines(data, start):
+    """A string as the patched dialogue handler reads it: the byte before it, if not 0, is the distance to a
+    second line (insert.TWO_LINES)."""
+    lines = [data[start:data.index(0, start)]]
+    if data[start - 1]:
+        second = start + data[start - 1]
+        lines.append(data[second:data.index(0, second)])
+    return lines
+
+
+def vm_refs(data):
     if data[:8] != VM_MAGIC or len(data) != u32(data, 8) or len(data) % 4:
         raise ValueError("bad VM header")
     if checksum(data[20:]) != u32(data, 12):
@@ -58,9 +73,17 @@ def vm_spans(data):
     base = u32(data, 16)
     if not 10 <= base <= len(data) // 2:
         raise ValueError("bad VM string base")
-    words = struct.unpack_from(f"<{base}H", data)
     refs = defaultdict(list)
-    pc = 10
+    words = struct.unpack_from(f"<{base}H", data)
+    for pc, code in vm_ops(words):
+        if code[0] & 0xfff == 0x172:
+            refs[2 * (base + ((code[0] >> 12) << 16) + code[1])].append((2 * pc, vm_group(words, pc)))
+    return 2 * base, refs
+
+
+def vm_ops(words):
+    """(word index, instruction words) through the whole code section."""
+    pc, base = 10, len(words)
     while pc < base:
         word = words[pc]
         op, mode = word & 63, word >> 6 & 63
@@ -76,11 +99,47 @@ def vm_spans(data):
             raise ValueError(f"unknown VM instruction {word:#06x} at word {pc:#x}")
         if pc + size > base:
             raise ValueError("truncated VM instruction")
-        if op == 0x32 and mode == 5:
-            offset = ((word >> 12) << 16) | words[pc + 1]
-            refs[2 * (base + offset)].append((2 * pc, vm_group(words, pc)))
+        yield pc, words[pc:pc + size]
         pc += size
-    return 2 * base, list(pool_spans(data, 2 * base, refs, vm=True))
+
+
+def vm_pages(data):
+    """Dialogue boxes: (push addresses of their lines, speaker, voice id or None, shares its box).
+    A page the script assembles from alternatives comes back as one page per line, marked as sharing.
+
+    Lines queue up through one script-local call until another call shows them. Its first argument is an index into
+    the speakers table (-1 for none), a pushed name ("ptr", address) or a script variable ("var", number)."""
+    base = u32(data, 16)
+    words = struct.unpack_from(f"<{base}H", data)
+    ops = list(vm_ops(words))
+
+    def value(code):
+        mode = code[0] >> 6 & 63
+        if mode == 11:
+            return (code[0] >> 12) - 1
+        if mode in (3, 10):
+            return struct.unpack("<h", struct.pack("<H", code[1]))[0]
+        return ("var", code[1]) if mode < 3 else None
+
+    pages, lines, add, voice, split = [], [], None, None, False
+    for i, (pc, code) in enumerate(ops):
+        if code[0] & 0xfff == 0x172 and vm_group(words, pc) == "dialogue":
+            lines.append(2 * pc)
+            add = ops[i + 1][1][1]
+        elif code[0] & 63 in (0x37, 0x38, 0x39):
+            split |= bool(lines)  # the script picks between lines (gems left, parts left): one page each
+        elif code[0] & 63 == 0x34:
+            args = code[0] >> 6
+            if lines and code[1] != add:
+                at, first = ops[i - args]
+                speaker = ("ptr", 2 * at) if first[0] & 0xfff == 0x172 else value(first)
+                pages += [([p], speaker, voice, True) for p in lines] if split else [(lines, speaker, voice, False)]
+                lines, voice, split = [], None, False
+            elif not lines and args == 1 and ops[i - 1][1][0] & 0xfff == 0x2b2 and ops[i - 1][1][1] >= 5000:
+                voice = value(ops[i - 1][1])
+    if lines:
+        raise ValueError(f"unshown dialogue at {lines[0]:#x}")
+    return pages
 
 
 # Source paths relative to USRDIR. One logical table can have multiple copies.

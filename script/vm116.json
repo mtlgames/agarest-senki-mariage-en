@@ -13,7 +13,9 @@
    "jp": "‥‥‥探索範囲外に離脱移動を確認",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7449
   },
   {
    "id": "vm116_00027c",
@@ -24,7 +26,9 @@
    "jp": "どちらへお出かけでございますか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7450
   },
   {
    "id": "vm116_0002aa",
@@ -35,7 +39,8 @@
    "jp": "お坊ちゃま、お嬢様",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm116_00027c"
   },
   {
    "id": "vm116_0002c6",
@@ -46,7 +51,9 @@
    "jp": "一度態勢を整えてから戻ってくるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7451
   },
   {
    "id": "vm116_0002f8",
@@ -57,7 +64,9 @@
    "jp": "左様でございますか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7452
   },
   {
    "id": "vm116_00031e",
@@ -68,7 +77,8 @@
    "jp": "では、私はここでお待ちいたしております",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm116_0002f8"
   },
   {
    "id": "vm116_000358",
@@ -79,7 +89,9 @@
    "jp": "行ってらっしゃいませ、お坊ちゃま、お嬢様",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7453
   },
   {
    "id": "vm116_000396",
@@ -90,7 +102,9 @@
    "jp": "お早いお帰りを‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7454
   }
  ]
 }

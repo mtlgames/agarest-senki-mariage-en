@@ -13,7 +13,8 @@
    "jp": "禁を犯し、この塔へと足を踏み入れし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm186_000514",
@@ -24,7 +25,8 @@
    "jp": "愚かなる者たちよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm186_0004e0"
   },
   {
    "id": "vm186_000536",
@@ -35,7 +37,8 @@
    "jp": "だが、今は汝らを勇者に連なる者と信じ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm186_00056e",
@@ -46,7 +49,8 @@
    "jp": "我が最後の願いを託す‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm186_000536"
   },
   {
    "id": "vm186_000596",
@@ -57,7 +61,8 @@
    "jp": "この塔にもたらされし災いを、どうか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm186_0005ca",
@@ -68,7 +73,8 @@
    "jp": "吹き払ってほしい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm186_000596"
   },
   {
    "id": "vm186_0005ec",
@@ -79,7 +85,8 @@
    "jp": "卑劣なる魔①によって、放たれた魔物",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm186_000620",
@@ -90,7 +97,8 @@
    "jp": "たちを殲滅し、この御座所を救ってほしい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm186_0005ec"
   },
   {
    "id": "vm186_00065a",
@@ -101,7 +109,8 @@
    "jp": "いつかこの地にお戻りになるであろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm186_00068e",
@@ -112,7 +121,8 @@
    "jp": "イーリスさまのために‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm186_00065a"
   },
   {
    "id": "vm186_0006b6",
@@ -123,7 +133,8 @@
    "jp": "力及ばず、ここに倒れた不甲斐なき番人を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm186_0006f0",
@@ -134,7 +145,8 @@
    "jp": "哀れと思うてくれるのであれば‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm186_0006b6"
   },
   {
    "id": "vm186_000724",
@@ -145,7 +157,8 @@
    "jp": "どうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm186_000738",
@@ -156,7 +169,8 @@
    "jp": "なんだ！？　虹の剣が光って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm186_00076a",
@@ -167,7 +181,9 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6569
   },
   {
    "id": "vm186_000772",
@@ -178,7 +194,8 @@
    "jp": "今のは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm186_000786",
@@ -189,7 +206,8 @@
    "jp": "番人‥‥‥多分、あのネプリナさんという",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm186_0007c0",
@@ -200,7 +218,8 @@
    "jp": "方の思念だと思います",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm186_000786"
   },
   {
    "id": "vm186_0007e0",
@@ -211,7 +230,8 @@
    "jp": "遺言、って‥‥‥ことね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm186_000802",
@@ -222,7 +242,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm186_000816",
@@ -233,7 +254,8 @@
    "jp": "先に進もう‥‥‥俺たちは、託されたんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm186_000850",
@@ -244,7 +266,8 @@
    "jp": "どこまでやれるかわからないけれど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm186_000882",
@@ -255,7 +278,8 @@
    "jp": "このままにはしておけない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm186_000850"
   },
   {
    "id": "vm186_0008aa",
@@ -266,7 +290,9 @@
    "jp": "はい、勇者さま！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "乙女たち",
+   "voice": 7231
   },
   {
    "id": "vm186_0008c4",

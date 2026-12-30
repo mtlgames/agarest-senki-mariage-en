@@ -13,7 +13,9 @@
    "jp": "これは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5427
   },
   {
    "id": "vm144_0003ea",
@@ -24,7 +26,8 @@
    "jp": "真っ赤でドロドロしたものが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm144_000412",
@@ -35,7 +38,8 @@
    "jp": "道をとおせんぼしてるのだ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm144_0003ea"
   },
   {
    "id": "vm144_00043e",
@@ -46,7 +50,8 @@
    "jp": "これも、魔①の仕業でしょうか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm144_00046c",
@@ -57,7 +62,9 @@
    "jp": "ううん、そうじゃないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5428
   },
   {
    "id": "vm144_00048e",
@@ -68,7 +75,8 @@
    "jp": "これは‥‥‥自然にできた溶岩溜まりね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm144_00046c"
   },
   {
    "id": "vm144_0004c6",
@@ -79,7 +87,8 @@
    "jp": "自然に？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm144_0004d4",
@@ -90,7 +99,8 @@
    "jp": "ええ、そうよ　多分、火山の影響とかで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm144_00050c",
@@ -101,7 +111,8 @@
    "jp": "地面の底からあふれだしてきたんだわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm144_0004d4"
   },
   {
    "id": "vm144_000540",
@@ -112,7 +123,8 @@
    "jp": "ねえ、ドーズちゃん　アクマさんの機能で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm144_00057a",
@@ -123,7 +135,8 @@
    "jp": "なんとかならないかしら～？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm144_000540"
   },
   {
    "id": "vm144_0005a2",
@@ -134,7 +147,8 @@
    "jp": "無茶ぶりも大概にせい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm144_0005c2",
@@ -145,7 +159,8 @@
    "jp": "さすがにこれは、どうにもならんぞよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm144_0005a2"
   },
   {
    "id": "vm144_0005f6",
@@ -156,7 +171,8 @@
    "jp": "下手にちょっかいを出したら、それこそ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm144_00062e",
@@ -167,7 +183,8 @@
    "jp": "火山が大爆発しかねんぞよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm144_0005f6"
   },
   {
    "id": "vm144_000654",
@@ -178,7 +195,9 @@
    "jp": "まあ、それでもよいなら‥‥‥ぐふふふふ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5429
   },
   {
    "id": "vm144_00068e",
@@ -189,7 +208,9 @@
    "jp": "や、やめてーっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5430
   },
   {
    "id": "vm144_0006aa",
@@ -200,7 +221,8 @@
    "jp": "まあ、やっぱり自然の力は偉大ってことね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm144_0006e4",
@@ -211,7 +233,8 @@
    "jp": "無理に逆らうことは、無謀ってこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm144_0006aa"
   },
   {
    "id": "vm144_000716",
@@ -222,7 +245,9 @@
    "jp": "仕方がない、別の道を探してみよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5431
   }
  ]
 }

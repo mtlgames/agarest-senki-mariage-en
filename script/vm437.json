@@ -13,7 +13,8 @@
    "jp": "‥‥‥‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm437_0005d4",
@@ -24,7 +25,8 @@
    "jp": "ちょっと待て、ってピアは言ったけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm437_000608",
@@ -35,7 +37,8 @@
    "jp": "一体、何をするつもりなんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_0005d4"
   },
   {
    "id": "vm437_000634",
@@ -46,7 +49,8 @@
    "jp": "ちょっと待て、ってピアは言ったけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm437_000668",
@@ -57,7 +61,8 @@
    "jp": "一体、何をするつもりなのかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_000634"
   },
   {
    "id": "vm437_000696",
@@ -68,7 +73,8 @@
    "jp": "雪の上に変な図形を描いたと思ったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm437_0006ca",
@@ -79,7 +85,8 @@
    "jp": "ブツブツ何かを言ってみたり‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_000696"
   },
   {
    "id": "vm437_0006fc",
@@ -90,7 +97,8 @@
    "jp": "きっと、精霊に接触をとろうと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm437_000728",
@@ -101,7 +109,8 @@
    "jp": "しているんじゃないかしら？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_0006fc"
   },
   {
    "id": "vm437_000750",
@@ -112,7 +121,8 @@
    "jp": "ほら、私が精霊力の異常の可能性に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm437_000782",
@@ -123,7 +133,8 @@
    "jp": "ついて、話したりしたから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_000750"
   },
   {
    "id": "vm437_0007b0",
@@ -134,7 +145,9 @@
    "jp": "そんなことできるの！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 16886
   },
   {
    "id": "vm437_0007d2",
@@ -145,7 +158,8 @@
    "jp": "普通じゃ無理ですけど、あの子の魔力は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm437_00080a",
@@ -156,7 +170,8 @@
    "jp": "私たちの中でも飛び抜けていますから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_0007d2"
   },
   {
    "id": "vm437_00083e",
@@ -167,7 +182,8 @@
    "jp": "できると思いますわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm437_00085a",
@@ -178,7 +194,8 @@
    "jp": "少なくとも、手順は正しいですもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_00083e"
   },
   {
    "id": "vm437_00088c",
@@ -189,7 +206,8 @@
    "jp": "貴方も、魔術には詳しいの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm437_0008b4",
@@ -200,7 +218,8 @@
    "jp": "エルフやシリアムの間では、古伝として",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm437_0008ec",
@@ -211,7 +230,8 @@
    "jp": "そういう知識が伝わってますのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_0008b4"
   },
   {
    "id": "vm437_00091a",
@@ -222,7 +242,8 @@
    "jp": "オネルテスの血を引く彼女も、また然り",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm437_000952",
@@ -233,7 +254,8 @@
    "jp": "そういうことなのでしょうね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_00091a"
   },
   {
    "id": "vm437_00097a",
@@ -244,7 +266,9 @@
    "jp": "へえ、すごいなあ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19437
   },
   {
    "id": "vm437_00099c",
@@ -255,7 +279,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm437_0009b0",
@@ -266,7 +291,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm437_0009c4",
@@ -277,7 +303,9 @@
    "jp": "ホントにどうしたんだよ、ドーズ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15015
   },
   {
    "id": "vm437_0009f2",
@@ -288,7 +316,8 @@
    "jp": "ここに来てから、おかしいぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_0009c4"
   },
   {
    "id": "vm437_000a1e",
@@ -299,7 +328,9 @@
    "jp": "ホントにどうしちゃったの、ドーズ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16937
   },
   {
    "id": "vm437_000a50",
@@ -310,7 +341,8 @@
    "jp": "ここに来てから、おかしいよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_000a1e"
   },
   {
    "id": "vm437_000a7c",
@@ -321,7 +353,8 @@
    "jp": "はは‥‥‥もしかすると、本当に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm437_000aaa",
@@ -332,7 +365,8 @@
    "jp": "機能がおかしくなってきたかや？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_000a7c"
   },
   {
    "id": "vm437_000ad8",
@@ -343,7 +377,9 @@
    "jp": "ええ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18941
   },
   {
    "id": "vm437_000aec",
@@ -354,7 +390,8 @@
    "jp": "冗談じゃ、阿呆",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm437_000b02",
@@ -365,7 +402,8 @@
    "jp": "Ａ－ＫＵＭＡに索敵させておるのだが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_000aec"
   },
   {
    "id": "vm437_000b36",
@@ -376,7 +414,8 @@
    "jp": "吹雪のせいか、感度が鈍い",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm437_000b5c",
@@ -387,7 +426,8 @@
    "jp": "しばらく集中させてくりゃれ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_000b36"
   },
   {
    "id": "vm437_000b84",
@@ -398,7 +438,8 @@
    "jp": "ああ、わかった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm437_000ba4",
@@ -409,7 +450,8 @@
    "jp": "うん、わかった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm437_000bc4",
@@ -420,7 +462,9 @@
    "jp": "（山頂に近づくほど、反応が強くなる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 18101
   },
   {
    "id": "vm437_000bf8",
@@ -431,7 +475,8 @@
    "jp": "　もはや、疑いようもない‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_000bc4"
   },
   {
    "id": "vm437_000c2a",
@@ -442,7 +487,8 @@
    "jp": "わらわは‥‥‥どうしたらよいのじゃ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm437_000c62",
@@ -453,7 +499,8 @@
    "jp": "のう、レインよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm437_000c2a"
   },
   {
    "id": "vm437_000c82",
@@ -464,7 +511,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   }
  ]
 }

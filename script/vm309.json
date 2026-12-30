@@ -13,7 +13,9 @@
    "jp": "にゃあ‥‥‥　お風呂終了なのだぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10603
   },
   {
    "id": "vm309_00051c",
@@ -24,7 +26,9 @@
    "jp": "こら、薫華、ちゃんと拭かないと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10604
   },
   {
    "id": "vm309_00054a",
@@ -35,7 +39,8 @@
    "jp": "カゼ引いちゃうぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm309_00051c"
   },
   {
    "id": "vm309_000566",
@@ -46,7 +51,9 @@
    "jp": "出てくる時に、ブルブルってしたから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10605
   },
   {
    "id": "vm309_00059a",
@@ -57,7 +64,8 @@
    "jp": "へっちゃらだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm309_000566"
   },
   {
    "id": "vm309_0005b4",
@@ -68,7 +76,9 @@
    "jp": "いいワケないだろ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10606
   },
   {
    "id": "vm309_0005d4",
@@ -79,7 +89,8 @@
    "jp": "まったく‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm309_0005b4"
   },
   {
    "id": "vm309_0005ea",
@@ -90,7 +101,9 @@
    "jp": "耳も尻尾も、まだ湿ってて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10607
   },
   {
    "id": "vm309_000610",
@@ -101,7 +114,8 @@
    "jp": "ぐっしょり濡れてるじゃないか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm309_0005ea"
   },
   {
    "id": "vm309_00063c",
@@ -112,7 +126,9 @@
    "jp": "うにゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10608
   },
   {
    "id": "vm309_000650",
@@ -123,7 +139,8 @@
    "jp": "じゃあ、レインが拭いて③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm309_00063c"
   },
   {
    "id": "vm309_000676",
@@ -134,7 +151,9 @@
    "jp": "‥‥‥お前",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10609
   },
   {
    "id": "vm309_000686",
@@ -145,7 +164,8 @@
    "jp": "最初っからそのつもりだったろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm309_000676"
   },
   {
    "id": "vm309_0006b4",
@@ -156,7 +176,9 @@
    "jp": "にゃはははっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10610
   },
   {
    "id": "vm309_0006ca",
@@ -167,7 +189,9 @@
    "jp": "まったく‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10611
   },
   {
    "id": "vm309_0006e0",
@@ -178,7 +202,9 @@
    "jp": "ふわぁ‥‥‥気持ちイイのだぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10612
   },
   {
    "id": "vm309_000714",
@@ -189,7 +215,9 @@
    "jp": "レインってば、毛繕いの天才だねっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10613
   },
   {
    "id": "vm309_000748",
@@ -200,7 +228,9 @@
    "jp": "誰かさんのおかげで、すっかり得意に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10614
   },
   {
    "id": "vm309_00077c",
@@ -211,7 +241,8 @@
    "jp": "なっちゃったよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm309_000748"
   },
   {
    "id": "vm309_00079c",
@@ -222,7 +253,9 @@
    "jp": "ま、喜んでくれてるならいいけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10615
   },
   {
    "id": "vm309_0007ce",
@@ -233,7 +266,9 @@
    "jp": "うん、すっごく嬉しいよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10616
   },
   {
    "id": "vm309_0007f0",
@@ -244,7 +279,8 @@
    "jp": "いつでも好きな時に、好きな人と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm309_0007ce"
   },
   {
    "id": "vm309_00081e",
@@ -255,7 +291,9 @@
    "jp": "こうやって膝の上で甘えられるんだもん♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10617
   },
   {
    "id": "vm309_000858",
@@ -266,7 +304,9 @@
    "jp": "薫華‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10618
   },
   {
    "id": "vm309_000868",
@@ -277,7 +317,9 @@
    "jp": "ねえねえ、レイン　髪の毛が乾いたらさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10619
   },
   {
    "id": "vm309_0008a0",
@@ -288,7 +330,8 @@
    "jp": "その‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm309_000868"
   },
   {
    "id": "vm309_0008b0",
@@ -299,7 +342,9 @@
    "jp": "‥‥‥もっと、甘えてもよい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10620
   },
   {
    "id": "vm309_0008dc",
@@ -310,7 +355,9 @@
    "jp": "ああ、いいよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10621
   }
  ]
 }

@@ -13,7 +13,9 @@
    "jp": "ギャアアアアアアァァァァァ‥‥‥ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 18363
   },
   {
    "id": "vm475_00131e",
@@ -24,7 +26,8 @@
    "jp": "やった‥‥‥魔①の「尖兵」を倒したぞ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm475_001358",
@@ -35,7 +38,8 @@
    "jp": "やった‥‥‥魔①の「尖兵」を倒した！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm475_001390",
@@ -46,7 +50,8 @@
    "jp": "うん、前に戦った時よりも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm475_0013b6",
@@ -57,7 +62,8 @@
    "jp": "手応えがあった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001390"
   },
   {
    "id": "vm475_0013d6",
@@ -68,7 +74,8 @@
    "jp": "勇者さま",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm475_0013e4",
@@ -79,7 +86,8 @@
    "jp": "ボクたち、強くなってますよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_0013d6"
   },
   {
    "id": "vm475_001410",
@@ -90,7 +98,9 @@
    "jp": "ホント‥‥‥ムカつくよねぇ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 18364
   },
   {
    "id": "vm475_00143c",
@@ -101,7 +111,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm475_001444",
@@ -112,7 +123,9 @@
    "jp": "ヒトが、せっかく仕込んどいたタネを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 18365
   },
   {
    "id": "vm475_001478",
@@ -123,7 +136,8 @@
    "jp": "カラスみたいに、ほじくり返してさぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001444"
   },
   {
    "id": "vm475_0014ac",
@@ -134,7 +148,9 @@
    "jp": "キミたち、それでも勇者さまご一行なワケ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 18366
   },
   {
    "id": "vm475_0014ea",
@@ -145,7 +161,8 @@
    "jp": "‥‥‥ぎゃはははははははっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_0014ac"
   },
   {
    "id": "vm475_001516",
@@ -156,7 +173,9 @@
    "jp": "魔①エクリプス‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17242
   },
   {
    "id": "vm475_00153c",
@@ -167,7 +186,9 @@
    "jp": "こいつが！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18368
   },
   {
    "id": "vm475_001550",
@@ -178,7 +199,9 @@
    "jp": "まあ、いいけどね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15100
   },
   {
    "id": "vm475_00156c",
@@ -189,7 +212,8 @@
    "jp": "もう一回‥‥‥蒔くだけだから♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001550"
   },
   {
    "id": "vm475_00159a",
@@ -200,7 +224,9 @@
    "jp": "まさか、また再生を！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15101
   },
   {
    "id": "vm475_0015bc",
@@ -211,7 +237,9 @@
    "jp": "せっかくだしぃ‥‥‥特別サービスぅ③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15102
   },
   {
    "id": "vm475_0015f4",
@@ -222,7 +250,9 @@
    "jp": "いらないってば、そんなサービス！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 15103
   },
   {
    "id": "vm475_001628",
@@ -233,7 +263,9 @@
    "jp": "マズイよ、勇者くん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 15104
   },
   {
    "id": "vm475_00164e",
@@ -244,7 +276,8 @@
    "jp": "このままじゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001628"
   },
   {
    "id": "vm475_00166a",
@@ -255,7 +288,9 @@
    "jp": "マズイよ、勇者ちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17243
   },
   {
    "id": "vm475_001692",
@@ -266,7 +301,8 @@
    "jp": "このままじゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_00166a"
   },
   {
    "id": "vm475_0016ae",
@@ -277,7 +313,9 @@
    "jp": "！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20232
   },
   {
    "id": "vm475_0016b2",
@@ -288,7 +326,9 @@
    "jp": "「虹の剣」から光が！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15106
   },
   {
    "id": "vm475_0016d4",
@@ -299,7 +339,9 @@
    "jp": "それだけではないぞよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15107
   },
   {
    "id": "vm475_0016fa",
@@ -310,7 +352,9 @@
    "jp": "みんな、魂をひとつに！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15108
   },
   {
    "id": "vm475_00171c",
@@ -321,7 +365,8 @@
    "jp": "俺に‥‥‥全てを預けてくれッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_0016fa"
   },
   {
    "id": "vm475_00174e",
@@ -332,7 +377,9 @@
    "jp": "みんな、魂をひとつに！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17244
   },
   {
    "id": "vm475_001770",
@@ -343,7 +390,8 @@
    "jp": "あたしに‥‥‥全てを預けてッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_00174e"
   },
   {
    "id": "vm475_0017a2",
@@ -354,7 +402,9 @@
    "jp": "はいっ、勇者さまっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "乙女たち",
+   "voice": 15951
   },
   {
    "id": "vm475_0017c2",
@@ -376,7 +426,9 @@
    "jp": "なんじゃこりゃアアアアァァ～ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15109
   },
   {
    "id": "vm475_001804",
@@ -387,7 +439,8 @@
    "jp": "闇の波動が‥‥‥消えおった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm475_001836",
@@ -398,7 +451,8 @@
    "jp": "魔①も消し飛んじゃってますわよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm475_00186a",
@@ -409,7 +463,9 @@
    "jp": "ブヒイイィィ～ッ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 19278
   },
   {
    "id": "vm475_001886",
@@ -420,7 +476,8 @@
    "jp": "いや‥‥‥あれは幻像に過ぎない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm475_0018b4",
@@ -431,7 +488,8 @@
    "jp": "ううん‥‥‥あれは幻像‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm475_0018e0",
@@ -442,7 +500,8 @@
    "jp": "ちょっと‥‥‥フラフラじゃありませんの！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm475_001920",
@@ -453,7 +512,8 @@
    "jp": "出し惜しみなしで、いっちゃいましたから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm475_00195a",
@@ -464,7 +524,8 @@
    "jp": "さ、さすがに‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001920"
   },
   {
    "id": "vm475_00197a",
@@ -475,7 +536,8 @@
    "jp": "お腹すいたぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm475_00199a",
@@ -486,7 +548,8 @@
    "jp": "疲れたあぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_00197a"
   },
   {
    "id": "vm475_0019b6",
@@ -497,7 +560,8 @@
    "jp": "‥‥‥きゅう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm475_0019d2",
@@ -508,7 +572,8 @@
    "jp": "ちょっと、みなさん！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm475_0019f4",
@@ -519,7 +584,8 @@
    "jp": "しっかりなさってぇ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_0019d2"
   },
   {
    "id": "vm475_001a1c",
@@ -530,7 +596,9 @@
    "jp": "ブヒイイィィ～ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 16909
   },
   {
    "id": "vm475_001a3c",
@@ -541,7 +609,8 @@
    "jp": "間違いありません、今の光は‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm475_001a6e",
@@ -552,7 +621,8 @@
    "jp": "最終決戦において、先代勇者が用いた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm475_001aa2",
@@ -563,7 +633,8 @@
    "jp": "あのエナジーに酷似しております",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001a6e"
   },
   {
    "id": "vm475_001ad0",
@@ -574,7 +645,8 @@
    "jp": "剣も継承も不完全な状態で、あんな芸当を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm475_001b0a",
@@ -585,7 +657,8 @@
    "jp": "してのけるとはのう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001ad0"
   },
   {
    "id": "vm475_001b30",
@@ -596,7 +669,8 @@
    "jp": "あやつらの成長は、わらわたちの予測を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm475_001b68",
@@ -607,7 +681,8 @@
    "jp": "はるかに越えておるのやもしれん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001b30"
   },
   {
    "id": "vm475_001b96",
@@ -618,7 +693,8 @@
    "jp": "ワシらの時といい、今の有り様といい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm475_001bca",
@@ -629,7 +705,8 @@
    "jp": "あの輝きには、闇を払う力があるのだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001b96"
   },
   {
    "id": "vm475_001c02",
@@ -640,7 +717,8 @@
    "jp": "もしかすると、宝珠とやらがここに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm475_001c34",
@@ -651,7 +729,8 @@
    "jp": "落ちてきたのは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001c02"
   },
   {
    "id": "vm475_001c54",
@@ -662,7 +741,8 @@
    "jp": "「闇の坩堝」の侵食を阻止するためで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm475_001c88",
@@ -673,7 +753,8 @@
    "jp": "　あったのかもしれぬのう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001c54"
   },
   {
    "id": "vm475_001cae",
@@ -684,7 +765,8 @@
    "jp": "ふむ‥‥‥あり得る話じゃな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm475_001cd6",
@@ -695,7 +777,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm475_001cea",
@@ -706,7 +789,8 @@
    "jp": "どうした、キュプラ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm475_001d06",
@@ -717,7 +801,8 @@
    "jp": "顔色が悪いぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001cea"
   },
   {
    "id": "vm475_001d1c",
@@ -728,7 +813,8 @@
    "jp": "うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm475_001d2c",
@@ -739,7 +825,8 @@
    "jp": "思い過ごしだと思うけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001d1c"
   },
   {
    "id": "vm475_001d58",
@@ -750,7 +837,8 @@
    "jp": "ううん、やっぱり錯覚かも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm475_001d7e",
@@ -761,7 +849,8 @@
    "jp": "おかしなこと言って、ごめんなさい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001d58"
   },
   {
    "id": "vm475_001db0",
@@ -772,7 +861,8 @@
    "jp": "そうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm475_001dc4",
@@ -783,7 +873,8 @@
    "jp": "まあ、また何か思い出したら言うてくれ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm475_001dfc",
@@ -794,7 +885,8 @@
    "jp": "いつでも、相談に乗ってやろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm475_001dc4"
   },
   {
    "id": "vm475_001e28",
@@ -805,7 +897,8 @@
    "jp": "うん、ありがとう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   }
  ]
 }

@@ -13,7 +13,9 @@
    "jp": "今日からここが、俺たち二人が暮らす",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10000
   },
   {
    "id": "vm302_000574",
@@ -24,7 +26,8 @@
    "jp": "新居になるんだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_000540"
   },
   {
    "id": "vm302_00058e",
@@ -35,7 +38,9 @@
    "jp": "クンクン‥‥‥木の匂いがするのだ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10549
   },
   {
    "id": "vm302_0005c2",
@@ -46,7 +51,9 @@
    "jp": "新しい家だからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10550
   },
   {
    "id": "vm302_0005dc",
@@ -57,7 +64,9 @@
    "jp": "そっかー、じゃあ薫華たちがこの家に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10551
   },
   {
    "id": "vm302_000610",
@@ -68,7 +77,8 @@
    "jp": "最初に住む人なんだね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_0005dc"
   },
   {
    "id": "vm302_000630",
@@ -79,7 +89,9 @@
    "jp": "俺達にとっての初めての新居で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10552
   },
   {
    "id": "vm302_00065c",
@@ -90,7 +102,8 @@
    "jp": "この家にとっても初めての住人だな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_000630"
   },
   {
    "id": "vm302_00068e",
@@ -101,7 +114,9 @@
    "jp": "あ！　せっかくだから、庭にバナナを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10553
   },
   {
    "id": "vm302_0006c2",
@@ -112,7 +127,8 @@
    "jp": "植えたりしたら、もっとイイかも！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_00068e"
   },
   {
    "id": "vm302_0006f6",
@@ -123,7 +139,9 @@
    "jp": "うーん、ここだと育たないと思うぜ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10554
   },
   {
    "id": "vm302_000728",
@@ -134,7 +152,8 @@
    "jp": "イーリス島みたいには暖かくないから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_0006f6"
   },
   {
    "id": "vm302_00075c",
@@ -145,7 +164,9 @@
    "jp": "そっか‥‥‥ちょっと残念",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10555
   },
   {
    "id": "vm302_000782",
@@ -156,7 +177,9 @@
    "jp": "島で暮らすってのも考えたんだけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10556
   },
   {
    "id": "vm302_0007b6",
@@ -167,7 +190,8 @@
    "jp": "なにかあった時、距離がありすぎるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_000782"
   },
   {
    "id": "vm302_0007ee",
@@ -178,7 +202,9 @@
    "jp": "「教会」や「旅団」の人たちに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10557
   },
   {
    "id": "vm302_00081a",
@@ -189,7 +215,8 @@
    "jp": "反対されちゃったんだよな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_0007ee"
   },
   {
    "id": "vm302_000840",
@@ -200,7 +227,9 @@
    "jp": "ごめんな、薫華",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10558
   },
   {
    "id": "vm302_000856",
@@ -211,7 +240,9 @@
    "jp": "んーん、気にしなくてよいよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10559
   },
   {
    "id": "vm302_00087e",
@@ -222,7 +253,8 @@
    "jp": "薫華は、レインと一緒だったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_000856"
   },
   {
    "id": "vm302_0008aa",
@@ -233,7 +265,9 @@
    "jp": "洞窟でも、木の下でも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10560
   },
   {
    "id": "vm302_0008ca",
@@ -244,7 +278,8 @@
    "jp": "へっちゃらへーきなのだっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_0008aa"
   },
   {
    "id": "vm302_0008f2",
@@ -255,7 +290,9 @@
    "jp": "いや、俺たちは平気でも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10561
   },
   {
    "id": "vm302_000914",
@@ -266,7 +303,8 @@
    "jp": "子供が生まれたら困るだろう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_0008f2"
   },
   {
    "id": "vm302_000940",
@@ -277,7 +315,9 @@
    "jp": "あ、そっか‥‥‥にゃはははっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10562
   },
   {
    "id": "vm302_00096e",
@@ -288,7 +328,9 @@
    "jp": "ともかく、薫華はここが気に入ったよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10563
   },
   {
    "id": "vm302_0009a2",
@@ -299,7 +341,8 @@
    "jp": "これからよろしくね、レイン？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_00096e"
   },
   {
    "id": "vm302_0009ce",
@@ -310,7 +353,9 @@
    "jp": "ああ、よろしく",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10564
   },
   {
    "id": "vm302_0009e4",
@@ -321,7 +366,8 @@
    "jp": "ふたりで幸せな家庭を築こうな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm302_0009ce"
   },
   {
    "id": "vm302_000a12",
@@ -332,7 +378,9 @@
    "jp": "了解なのだっ③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10565
   }
  ]
 }

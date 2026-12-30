@@ -13,7 +13,9 @@
    "jp": "はーい、どうぞー？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8837
   },
   {
    "id": "vm224_00130a",
@@ -24,7 +26,9 @@
    "jp": "休んでるところ、ごめんなさいね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8838
   },
   {
    "id": "vm224_001338",
@@ -35,7 +39,8 @@
    "jp": "レインくん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_00130a"
   },
   {
    "id": "vm224_001348",
@@ -46,7 +51,9 @@
    "jp": "いや、たずねて来てくれるなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8839
   },
   {
    "id": "vm224_001376",
@@ -57,7 +64,8 @@
    "jp": "珍しいことだし、気にしなくていいよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001348"
   },
   {
    "id": "vm224_0013aa",
@@ -68,7 +76,9 @@
    "jp": "で、どうしたんだい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8840
   },
   {
    "id": "vm224_0013ca",
@@ -79,7 +89,9 @@
    "jp": "うーん、実はねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8841
   },
   {
    "id": "vm224_0013e4",
@@ -90,7 +102,8 @@
    "jp": "今作っている新しい服のことで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_0013ca"
   },
   {
    "id": "vm224_001410",
@@ -101,7 +114,9 @@
    "jp": "レインくんに、是非とも相談に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8842
   },
   {
    "id": "vm224_00143c",
@@ -112,7 +127,8 @@
    "jp": "乗って欲しいのよ～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001410"
   },
   {
    "id": "vm224_001458",
@@ -123,7 +139,9 @@
    "jp": "俺に？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8843
   },
   {
    "id": "vm224_001468",
@@ -134,7 +152,9 @@
    "jp": "そーなの　こればっかりは、乙女のみんなに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8844
   },
   {
    "id": "vm224_0014a6",
@@ -145,7 +165,8 @@
    "jp": "相談したところで、わからないから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001468"
   },
   {
    "id": "vm224_0014d8",
@@ -156,7 +177,9 @@
    "jp": "ぜひとも、レインくんの男の子としての",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8845
   },
   {
    "id": "vm224_001510",
@@ -167,7 +190,8 @@
    "jp": "目線と意見が必要なの～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_0014d8"
   },
   {
    "id": "vm224_001532",
@@ -178,7 +202,9 @@
    "jp": "ダメかしら～？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8846
   },
   {
    "id": "vm224_001548",
@@ -189,7 +215,9 @@
    "jp": "は、はあ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8847
   },
   {
    "id": "vm224_00155e",
@@ -200,7 +228,8 @@
    "jp": "お役にたてるなら、構いませんが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001548"
   },
   {
    "id": "vm224_00158c",
@@ -211,7 +240,9 @@
    "jp": "ありがとう、感謝するわ～♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8848
   },
   {
    "id": "vm224_0015b4",
@@ -222,7 +253,9 @@
    "jp": "それじゃあ、もう少ししたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8849
   },
   {
    "id": "vm224_0015dc",
@@ -233,7 +266,8 @@
    "jp": "私の部屋まで、来てちょうだいな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_0015b4"
   },
   {
    "id": "vm224_00160a",
@@ -244,7 +278,9 @@
    "jp": "用意して、待ってるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8850
   },
   {
    "id": "vm224_00162c",
@@ -255,7 +291,8 @@
    "jp": "うふふふふふっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_00160a"
   },
   {
    "id": "vm224_001646",
@@ -266,7 +303,8 @@
    "jp": "（そろそろ‥‥‥いいかな？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm224_001672",
@@ -277,7 +315,9 @@
    "jp": "は、はぁ～い！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8851
   },
   {
    "id": "vm224_001688",
@@ -288,7 +328,9 @@
    "jp": "準備、できました？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8852
   },
   {
    "id": "vm224_0016a4",
@@ -299,7 +341,9 @@
    "jp": "しょ、んしょ‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8853
   },
   {
    "id": "vm224_0016c6",
@@ -310,7 +354,8 @@
    "jp": "お、おっけー‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_0016a4"
   },
   {
    "id": "vm224_0016e2",
@@ -321,7 +366,9 @@
    "jp": "いいわよ～　じゃあ、目をつむって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8854
   },
   {
    "id": "vm224_001714",
@@ -332,7 +379,8 @@
    "jp": "入ってきて頂戴な～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_0016e2"
   },
   {
    "id": "vm224_001730",
@@ -343,7 +391,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm224_001744",
@@ -354,7 +403,9 @@
    "jp": "いち、にの、さん　で目を開けてね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8855
   },
   {
    "id": "vm224_001778",
@@ -365,7 +416,8 @@
    "jp": "それじゃあ‥‥‥いち、にの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001744"
   },
   {
    "id": "vm224_0017aa",
@@ -376,7 +428,9 @@
    "jp": "さぁんっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8856
   },
   {
    "id": "vm224_0017ba",
@@ -387,7 +441,9 @@
    "jp": "な‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8857
   },
   {
    "id": "vm224_0017d0",
@@ -398,7 +454,9 @@
    "jp": "うふふっ、どうかしら～？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8858
   },
   {
    "id": "vm224_0017f6",
@@ -409,7 +467,8 @@
    "jp": "モデルが私だから、恐縮だけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_0017d0"
   },
   {
    "id": "vm224_00182a",
@@ -420,7 +479,9 @@
    "jp": "乙女のみんなをイメージした",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8859
   },
   {
    "id": "vm224_001852",
@@ -431,7 +492,8 @@
    "jp": "パーティドレスなのよぉ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_00182a"
   },
   {
    "id": "vm224_001878",
@@ -442,7 +504,9 @@
    "jp": "ぱぱっ、パーティ‥‥‥ドレスって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8860
   },
   {
    "id": "vm224_0018b2",
@@ -453,7 +517,8 @@
    "jp": "（滅茶苦茶、露出度高いじゃないか！？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001878"
   },
   {
    "id": "vm224_0018ec",
@@ -464,7 +529,9 @@
    "jp": "んもぉ‥‥‥目を逸らしちゃあ、ダメよぉ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8861
   },
   {
    "id": "vm224_00192a",
@@ -475,7 +542,9 @@
    "jp": "じっくり見て、感想を聞かせてくれないと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8862
   },
   {
    "id": "vm224_001964",
@@ -486,7 +555,8 @@
    "jp": "困っちゃうでしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_00192a"
   },
   {
    "id": "vm224_001984",
@@ -497,7 +567,9 @@
    "jp": "だだだっ、だっ、だって‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8863
   },
   {
    "id": "vm224_0019b2",
@@ -508,7 +580,8 @@
    "jp": "（そんな角度で、のぞきこんできたら‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm224_0019f2",
@@ -519,7 +592,8 @@
    "jp": "　胸の‥‥‥谷間‥‥‥っ、うわわ‥‥‥っ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_0019b2"
   },
   {
    "id": "vm224_001a32",
@@ -530,7 +604,8 @@
    "jp": "（あ、圧倒的ボリュームぅ‥‥‥っ！？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm224_001a6c",
@@ -541,7 +616,9 @@
    "jp": "あらあら～？　レインくんってば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8864
   },
   {
    "id": "vm224_001a9a",
@@ -552,7 +629,8 @@
    "jp": "もしかして‥‥‥照れちゃってるのぉ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001a6c"
   },
   {
    "id": "vm224_001ad2",
@@ -563,7 +641,9 @@
    "jp": "ち、ちが‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8865
   },
   {
    "id": "vm224_001af2",
@@ -574,7 +654,9 @@
    "jp": "じゃあ、ちゃんと見て頂戴？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8866
   },
   {
    "id": "vm224_001b1a",
@@ -585,7 +667,8 @@
    "jp": "（う、うう‥‥‥っ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm224_001b3a",
@@ -596,7 +679,8 @@
    "jp": "（ただでさえ豊満な胸が、編み上げ紐で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm224_001b72",
@@ -607,7 +691,8 @@
    "jp": "　ぎゅうっと締めつけられて‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001b3a"
   },
   {
    "id": "vm224_001ba6",
@@ -618,7 +703,8 @@
    "jp": "（はち切れ‥‥‥‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm224_001bcc",
@@ -629,7 +715,8 @@
    "jp": "‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm224_001be0",
@@ -640,7 +727,9 @@
    "jp": "やあぁ～んっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8867
   },
   {
    "id": "vm224_001bfa",
@@ -651,7 +740,9 @@
    "jp": "あわわわっ！？　見てないっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8868
   },
   {
    "id": "vm224_001c28",
@@ -662,7 +753,8 @@
    "jp": "（ピ、ピンク‥‥‥っ、見えてないっ！？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001bfa"
   },
   {
    "id": "vm224_001c66",
@@ -673,7 +765,9 @@
    "jp": "あう‥‥‥やっぱり、無茶だったみたい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8869
   },
   {
    "id": "vm224_001c9e",
@@ -684,7 +778,8 @@
    "jp": "あははははは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001c66"
   },
   {
    "id": "vm224_001cba",
@@ -695,7 +790,9 @@
    "jp": "は？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8870
   },
   {
    "id": "vm224_001cc2",
@@ -706,7 +803,9 @@
    "jp": "実はね‥‥‥これ、最初っからサイズが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8871
   },
   {
    "id": "vm224_001cfa",
@@ -717,7 +816,8 @@
    "jp": "合ってなかったのよぉ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001cc2"
   },
   {
    "id": "vm224_001d22",
@@ -728,7 +828,9 @@
    "jp": "型紙作る時に、見栄を張っちゃって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8872
   },
   {
    "id": "vm224_001d5c",
@@ -739,7 +841,8 @@
    "jp": "なんとか入っちゃうよね～って‥‥‥ね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001d22"
   },
   {
    "id": "vm224_001d96",
@@ -750,7 +853,9 @@
    "jp": "あ、はははは‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8873
   },
   {
    "id": "vm224_001db6",
@@ -761,7 +866,9 @@
    "jp": "ううぅ、やっぱり私って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8874
   },
   {
    "id": "vm224_001de2",
@@ -772,7 +879,8 @@
    "jp": "ぽっちゃりさん、なのかしらぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001db6"
   },
   {
    "id": "vm224_001e16",
@@ -783,7 +891,9 @@
    "jp": "そんなことないって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8875
   },
   {
    "id": "vm224_001e36",
@@ -794,7 +904,8 @@
    "jp": "そりゃ、まあ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001e16"
   },
   {
    "id": "vm224_001e52",
@@ -805,7 +916,9 @@
    "jp": "その、部分は‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8876
   },
   {
    "id": "vm224_001e6e",
@@ -816,7 +929,8 @@
    "jp": "たゆんたゆんしてる、けど‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001e52"
   },
   {
    "id": "vm224_001ea0",
@@ -827,7 +941,9 @@
    "jp": "でもそれは、男からすると魅力っていうか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8877
   },
   {
    "id": "vm224_001eda",
@@ -838,7 +954,8 @@
    "jp": "ドキドキして見ちゃうというか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001ea0"
   },
   {
    "id": "vm224_001f0e",
@@ -849,7 +966,9 @@
    "jp": "え、えーっと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8878
   },
   {
    "id": "vm224_001f2a",
@@ -860,7 +979,9 @@
    "jp": "‥‥‥ありがと、レインくん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8880
   },
   {
    "id": "vm224_001f52",
@@ -871,7 +992,8 @@
    "jp": "サイズは合っていなかったけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001f2a"
   },
   {
    "id": "vm224_001f86",
@@ -882,7 +1004,9 @@
    "jp": "コンセプトがばっちりだったってのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8881
   },
   {
    "id": "vm224_001fba",
@@ -893,7 +1017,8 @@
    "jp": "今の反応で、よぉ～くわかっちゃった♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_001f86"
   },
   {
    "id": "vm224_001ff2",
@@ -904,7 +1029,9 @@
    "jp": "あ、あう‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8882
   },
   {
    "id": "vm224_00200c",
@@ -915,7 +1042,9 @@
    "jp": "今見たことは、ふたりだけの内緒にしてね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8883
   },
   {
    "id": "vm224_00204a",
@@ -926,7 +1055,9 @@
    "jp": "パニーニャあたりにバレたら、絶対に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8884
   },
   {
    "id": "vm224_00207e",
@@ -937,7 +1068,8 @@
    "jp": "笑われちゃうに決まってるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_00204a"
   },
   {
    "id": "vm224_0020aa",
@@ -948,7 +1080,9 @@
    "jp": "あ、うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8885
   },
   {
    "id": "vm224_0020c0",
@@ -959,7 +1093,9 @@
    "jp": "サイズが直ったら、また意見を聞かせてね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8886
   },
   {
    "id": "vm224_0020fa",
@@ -970,7 +1106,8 @@
    "jp": "あ、それとも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_0020c0"
   },
   {
    "id": "vm224_002116",
@@ -981,7 +1118,9 @@
    "jp": "リクエストがあるなら、好きな乙女の子用に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8887
   },
   {
    "id": "vm224_002154",
@@ -992,7 +1131,8 @@
    "jp": "リサイズしてあげてもいいわよ～？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_002116"
   },
   {
    "id": "vm224_002186",
@@ -1003,7 +1143,9 @@
    "jp": "け、結構ですうっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8888
   },
   {
    "id": "vm224_0021a6",
@@ -1014,7 +1156,9 @@
    "jp": "あららら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8889
   },
   {
    "id": "vm224_0021bc",
@@ -1025,7 +1169,9 @@
    "jp": "うふふっ、パニーニャの気持ち",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8890
   },
   {
    "id": "vm224_0021e8",
@@ -1036,7 +1182,8 @@
    "jp": "今、わかっちゃったかも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm224_0021bc"
   },
   {
    "id": "vm224_002214",
@@ -1047,7 +1194,9 @@
    "jp": "勇者さまったら‥‥‥可愛い♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8891
   }
  ]
 }

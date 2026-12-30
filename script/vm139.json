@@ -13,7 +13,9 @@
    "jp": "レインくん‥‥‥ああ、出てきてくれたのね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5342
   },
   {
    "id": "vm139_00055c",
@@ -24,7 +26,9 @@
    "jp": "みんな、ごめん‥‥‥俺が、あんな言葉に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5343
   },
   {
    "id": "vm139_000596",
@@ -35,7 +39,8 @@
    "jp": "惑わされたらいけないのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm139_00055c"
   },
   {
    "id": "vm139_0005c4",
@@ -46,7 +51,9 @@
    "jp": "でも、もう大丈夫だから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5344
   },
   {
    "id": "vm139_0005e6",
@@ -57,7 +64,8 @@
    "jp": "ちゃんと、立ち直ったから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm139_0005c4"
   },
   {
    "id": "vm139_00060c",
@@ -68,7 +76,9 @@
    "jp": "だから、これからの話をしよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5346
   },
   {
    "id": "vm139_000638",
@@ -79,7 +89,9 @@
    "jp": "は‥‥‥はいっ、勇者さまっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5347
   },
   {
    "id": "vm139_000664",
@@ -90,7 +102,9 @@
    "jp": "うんうん、バッチコイなのだっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5348
   },
   {
    "id": "vm139_000692",
@@ -101,7 +115,9 @@
    "jp": "そうこなくっちゃね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5349
   },
   {
    "id": "vm139_0006ae",
@@ -112,7 +128,9 @@
    "jp": "やれやれ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5350
   },
   {
    "id": "vm139_0006c4",
@@ -123,7 +141,8 @@
    "jp": "本当に世話の焼けることぞよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm139_0006ae"
   },
   {
    "id": "vm139_0006ec",
@@ -134,7 +153,9 @@
    "jp": "話は聞いたよ、ドーズ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5351
   },
   {
    "id": "vm139_00070c",
@@ -145,7 +166,9 @@
    "jp": "君が、魔①の干渉を断ち切って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5352
   },
   {
    "id": "vm139_000738",
@@ -156,7 +179,8 @@
    "jp": "俺たちを救ってくれたんだってな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm139_00070c"
   },
   {
    "id": "vm139_000766",
@@ -167,7 +191,9 @@
    "jp": "フン、おかげでまた、魔力エナジーを浪費",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5353
   },
   {
    "id": "vm139_0007a0",
@@ -178,7 +204,8 @@
    "jp": "してしまったではないか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm139_000766"
   },
   {
    "id": "vm139_0007c2",
@@ -189,7 +216,9 @@
    "jp": "Ａ－ＫＵＭＡの修復も大変だったのだぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5354
   },
   {
    "id": "vm139_0007fc",
@@ -200,7 +229,9 @@
    "jp": "うん、本当に感謝してるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5355
   },
   {
    "id": "vm139_000822",
@@ -211,7 +242,8 @@
    "jp": "ありがとう、ドーズ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm139_0007fc"
   },
   {
    "id": "vm139_00083e",
@@ -222,7 +254,9 @@
    "jp": "言葉だけでは誠意が足りぬわ、バカ者め",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5357
   },
   {
    "id": "vm139_000876",
@@ -233,7 +267,8 @@
    "jp": "借りはきちんと返すのが道理ぞよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm139_00083e"
   },
   {
    "id": "vm139_0008a8",
@@ -244,7 +279,9 @@
    "jp": "覚悟しやれや‥‥‥レイン？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5358
   },
   {
    "id": "vm139_0008d0",
@@ -255,7 +292,9 @@
    "jp": "それで、レインくん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5359
   },
   {
    "id": "vm139_0008ec",
@@ -266,7 +305,8 @@
    "jp": "ここから先はどうするの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm139_0008d0"
   },
   {
    "id": "vm139_000912",
@@ -277,7 +317,9 @@
    "jp": "このまま直接、魔①の本拠地",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5360
   },
   {
    "id": "vm139_00093a",
@@ -288,7 +330,8 @@
    "jp": "「堕ちたる聖域」へと向かうつもりだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm139_000912"
   },
   {
    "id": "vm139_00096e",
@@ -299,7 +342,9 @@
    "jp": "先手必勝、というわけか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5361
   },
   {
    "id": "vm139_000990",
@@ -310,7 +355,9 @@
    "jp": "好き放題にされてちゃ、たまらないしな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5362
   },
   {
    "id": "vm139_0009c8",
@@ -321,7 +368,8 @@
    "jp": "きっちりと思い知らせてやりたいんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm139_000990"
   },
   {
    "id": "vm139_0009fc",
@@ -332,7 +380,9 @@
    "jp": "俺たちの決意が、そう簡単に覆るもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5363
   },
   {
    "id": "vm139_000a30",
@@ -343,7 +393,8 @@
    "jp": "じゃないんだってことを！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm139_0009fc"
   }
  ]
 }

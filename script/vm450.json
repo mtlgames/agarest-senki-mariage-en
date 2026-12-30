@@ -13,7 +13,8 @@
    "jp": "なんなんだ‥‥‥ここは！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm450_000aa2",
@@ -24,7 +25,8 @@
    "jp": "なんなのよ‥‥‥ここは！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm450_000aca",
@@ -35,7 +37,8 @@
    "jp": "岩棚の奥に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm450_000ada",
@@ -46,7 +49,8 @@
    "jp": "こんな場所が隠れていただなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_000aca"
   },
   {
    "id": "vm450_000b08",
@@ -57,7 +61,8 @@
    "jp": "なんか場違いなトコに出ちゃった気がするよぉ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm450_000b48",
@@ -68,7 +73,8 @@
    "jp": "どことなく、頭よさげな空気感が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_000b08"
   },
   {
    "id": "vm450_000b80",
@@ -79,7 +85,8 @@
    "jp": "てことで、ピア　解説はお願いっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm450_000bb2",
@@ -90,7 +97,9 @@
    "jp": "ジオたん、無茶ぶりすぎ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17602
   },
   {
    "id": "vm450_000bde",
@@ -101,7 +110,8 @@
    "jp": "よって、ドー姐に丸投げ？　ぽーい！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm450_000c12",
@@ -112,7 +122,8 @@
    "jp": "言いたいことはわかるがな、これはわらわの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm450_000c50",
@@ -123,7 +134,8 @@
    "jp": "カテゴリに属するモノではないぞよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_000c12"
   },
   {
    "id": "vm450_000c84",
@@ -134,7 +146,8 @@
    "jp": "むしろ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm450_000c98",
@@ -145,7 +158,8 @@
    "jp": "うーん、そうねえ　私の分野かもしれないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm450_000cd6",
@@ -156,7 +170,8 @@
    "jp": "すぐに全部を読み取るのには複雑すぎるけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm450_000d14",
@@ -167,7 +182,8 @@
    "jp": "あちこちに配置されている紋章や記号‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_000cd6"
   },
   {
    "id": "vm450_000d52",
@@ -178,7 +194,8 @@
    "jp": "これは「魔器」や「①器」に関する古文書",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm450_000d8c",
@@ -189,7 +206,8 @@
    "jp": "とかでも、見かけたような気がするもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_000d52"
   },
   {
    "id": "vm450_000dc4",
@@ -200,7 +218,8 @@
    "jp": "てことは、つまり‥‥‥この施設は「神」と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm450_000e02",
@@ -211,7 +230,8 @@
    "jp": "なんらかの関わりがあるってことですね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_000dc4"
   },
   {
    "id": "vm450_000e3c",
@@ -222,7 +242,9 @@
    "jp": "おお、ティタちん‥‥‥意外に博識？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 18032
   },
   {
    "id": "vm450_000e70",
@@ -233,7 +255,9 @@
    "jp": "おほほほ、まあ、これくらいはねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18036
   },
   {
    "id": "vm450_000ea2",
@@ -244,7 +268,8 @@
    "jp": "悪の女王として当然の嗜みですわよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_000e70"
   },
   {
    "id": "vm450_000ed4",
@@ -255,7 +280,8 @@
    "jp": "なんかヤだなぁ、その嗜み‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm450_000f02",
@@ -266,7 +292,8 @@
    "jp": "お黙りなさい　そのおかげで私も解読に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm450_000f3a",
@@ -277,7 +304,8 @@
    "jp": "参加してあげられるのですからね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_000f02"
   },
   {
    "id": "vm450_000f68",
@@ -288,7 +316,8 @@
    "jp": "さあ、ちゃっちゃと調べましょう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm450_000f9a",
@@ -299,7 +328,9 @@
    "jp": "ええ、ピアちゃんも手伝って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 16846
   },
   {
    "id": "vm450_000fcc",
@@ -310,7 +341,9 @@
    "jp": "それ以上は‥‥‥ならぬぞ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 18182
   },
   {
    "id": "vm450_000ffa",
@@ -321,7 +354,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm450_001002",
@@ -332,7 +366,8 @@
    "jp": "キュプラ、ティタニア、下がるんだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm450_001036",
@@ -343,7 +378,8 @@
    "jp": "キュプラ、ティタニア、下がって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm450_001068",
@@ -354,7 +390,8 @@
    "jp": "魔物？　にしては、敵意が‥‥‥薄い？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm450_0010a0",
@@ -365,7 +402,9 @@
    "jp": "魔物ではない‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者",
+   "voice": 18183
   },
   {
    "id": "vm450_0010bc",
@@ -376,7 +415,8 @@
    "jp": "我は‥‥‥「管理者」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_0010a0"
   },
   {
    "id": "vm450_0010e4",
@@ -398,7 +438,9 @@
    "jp": "「世界の記憶」の「管理者」なり‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者",
+   "voice": 18184
   },
   {
    "id": "vm450_001126",
@@ -420,7 +462,9 @@
    "jp": "なんですってぇ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 15175
   },
   {
    "id": "vm450_001152",
@@ -431,7 +475,8 @@
    "jp": "なにか知ってるの、ティタニア？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm450_001180",
@@ -442,7 +487,8 @@
    "jp": "シリアムの伝承のひとつにありますのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm450_0011b8",
@@ -453,7 +499,8 @@
    "jp": "過去に起こった、ありとあらゆる出来事は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_001180"
   },
   {
    "id": "vm450_0011f2",
@@ -464,7 +511,8 @@
    "jp": "神々のみが、それを閲覧することができる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm450_00122c",
@@ -475,7 +523,8 @@
    "jp": "そういう場所がある、って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm450_00125a",
@@ -486,7 +535,9 @@
    "jp": "なんと！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15628
   },
   {
    "id": "vm450_00126a",
@@ -497,7 +548,8 @@
    "jp": "じゃあ、ここが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm450_00128a",
@@ -508,7 +560,9 @@
    "jp": "そのとおりだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者",
+   "voice": 18185
   },
   {
    "id": "vm450_0012a6",
@@ -519,7 +573,8 @@
    "jp": "ここは「閲覧所」のひとつ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_00128a"
   },
   {
    "id": "vm450_0012d4",
@@ -541,7 +596,8 @@
    "jp": "本来ならば、けして汝らが立ち入れる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者"
   },
   {
    "id": "vm450_001312",
@@ -552,7 +608,8 @@
    "jp": "領域ではない‥‥‥だが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_0012de"
   },
   {
    "id": "vm450_00133e",
@@ -574,7 +631,8 @@
    "jp": "あ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm450_001352",
@@ -585,7 +643,8 @@
    "jp": "その「剣」‥‥‥そして、娘たちの「羽衣」も",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者"
   },
   {
    "id": "vm450_001392",
@@ -596,7 +655,8 @@
    "jp": "なにがしかの「①器」のようだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_001352"
   },
   {
    "id": "vm450_0013c0",
@@ -618,7 +678,8 @@
    "jp": "それらに秘められし「輝①」の力が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者"
   },
   {
    "id": "vm450_0013fc",
@@ -629,7 +690,8 @@
    "jp": "標となって、そなたらを導いたようだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_0013ca"
   },
   {
    "id": "vm450_001430",
@@ -651,7 +713,8 @@
    "jp": "イーリスさまの‥‥‥お導き‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm450_00146c",
@@ -662,7 +725,8 @@
    "jp": "（そうか　この場所に来てから、ずっと感じて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm450_0014ac",
@@ -673,7 +737,8 @@
    "jp": "　いた違和感の正体は、これだったんだ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_00146c"
   },
   {
    "id": "vm450_0014e6",
@@ -684,7 +749,8 @@
    "jp": "でも、いったい、なんのために？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm450_001514",
@@ -695,7 +761,8 @@
    "jp": "「視せる」ためであろうな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者"
   },
   {
    "id": "vm450_00153a",
@@ -717,7 +784,8 @@
    "jp": "「みせる」？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm450_00155e",
@@ -728,7 +796,8 @@
    "jp": "汝らが、いまだ知りえていない何かを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者"
   },
   {
    "id": "vm450_001592",
@@ -739,7 +808,8 @@
    "jp": "「世界の記憶」を「視せる」ことによって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_00155e"
   },
   {
    "id": "vm450_0015cc",
@@ -761,7 +831,8 @@
    "jp": "直接、伝えようとしておるのであろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者"
   },
   {
    "id": "vm450_00160a",
@@ -772,7 +843,8 @@
    "jp": "ここは、そのための場所なのだからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_0015d6"
   },
   {
    "id": "vm450_00163e",
@@ -794,7 +866,8 @@
    "jp": "なら、ちゃっちゃとお見せなさいな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm450_00167c",
@@ -805,7 +878,8 @@
    "jp": "それが「管理者」のお仕事でしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_001648"
   },
   {
    "id": "vm450_0016b0",
@@ -816,7 +890,9 @@
    "jp": "その前に‥‥‥試させてもらおう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者",
+   "voice": 18186
   },
   {
    "id": "vm450_0016de",
@@ -838,7 +914,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm450_0016f0",
@@ -849,7 +926,9 @@
    "jp": "汝らの魂が「記憶」を受け止められるだけの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者",
+   "voice": 18187
   },
   {
    "id": "vm450_00172e",
@@ -860,7 +939,8 @@
    "jp": "段階にまで達しているのかどうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm450_0016f0"
   },
   {
    "id": "vm450_001766",
@@ -882,7 +962,9 @@
    "jp": "我が「番人」を退けて「証明」せよ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "管理者",
+   "voice": 18188
   },
   {
    "id": "vm450_0017a8",

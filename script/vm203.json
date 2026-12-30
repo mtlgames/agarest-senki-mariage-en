@@ -90,7 +90,8 @@
    "jp": "パニーニャってさ、「乙女」に選ばれる前から",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm203_0006ce",
@@ -101,7 +102,8 @@
    "jp": "もう魔物たちと戦っていたんだよな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_00068e"
   },
   {
    "id": "vm203_000700",
@@ -112,7 +114,8 @@
    "jp": "戦い方とか魔法とか、どこで習ったんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm203_00073a",
@@ -123,7 +126,8 @@
    "jp": "ファルシアは教会で修行してたけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm203_00076c",
@@ -134,7 +138,8 @@
    "jp": "もしかして、君もそうなのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_00073a"
   },
   {
    "id": "vm203_000798",
@@ -145,7 +150,9 @@
    "jp": "まっさかぁ　規則でがんじがらめの教会",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8456
   },
   {
    "id": "vm203_0007d0",
@@ -156,7 +163,8 @@
    "jp": "なんかに、私がいられるはずないってば♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_000798"
   },
   {
    "id": "vm203_00080a",
@@ -167,7 +175,8 @@
    "jp": "ああ、それはそうだよな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm203_00082c",
@@ -178,7 +187,8 @@
    "jp": "あ、なんかムカつく",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000848",
@@ -189,7 +199,8 @@
    "jp": "かわいくない‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_00082c"
   },
   {
    "id": "vm203_000864",
@@ -200,7 +211,8 @@
    "jp": "いやいやいや、そんなつもりじゃないって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm203_00089e",
@@ -211,7 +223,8 @@
    "jp": "まあ、事実だからいいですケド‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_0008d2",
@@ -222,7 +235,8 @@
    "jp": "戦い方はね、踊りの芸から工夫したのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_00090a",
@@ -233,7 +247,8 @@
    "jp": "剣舞とか、道具を使うものだってあるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_0008d2"
   },
   {
    "id": "vm203_000944",
@@ -244,7 +259,8 @@
    "jp": "我流ってことか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm203_000960",
@@ -255,7 +271,8 @@
    "jp": "うーん、そうなるのかしら？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000988",
@@ -266,7 +283,8 @@
    "jp": "武器の扱い方とか、わからないことは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_0009bc",
@@ -277,7 +295,8 @@
    "jp": "さすがに「旅団」の仲間に教わったけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_000988"
   },
   {
    "id": "vm203_0009f6",
@@ -288,7 +307,8 @@
    "jp": "いや、むしろ、そのほうがすごいって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm203_000a2a",
@@ -299,7 +319,8 @@
    "jp": "俺も修行してきたから、よくわかるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_0009f6"
   },
   {
    "id": "vm203_000a5e",
@@ -310,7 +331,9 @@
    "jp": "ふふっ、ありがと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8457
   },
   {
    "id": "vm203_000a78",
@@ -321,7 +344,8 @@
    "jp": "「魔法」のほうはねぇ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000aa0",
@@ -332,7 +356,8 @@
    "jp": "さすがに、独学とはいかなかったなぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_000a78"
   },
   {
    "id": "vm203_000ad4",
@@ -343,7 +368,8 @@
    "jp": "やっぱり、「旅団」の誰かに教わったのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm203_000b12",
@@ -354,7 +380,8 @@
    "jp": "ううん、違うわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000b28",
@@ -365,7 +392,8 @@
    "jp": "私に「魔法」を教えてくれたのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_000b12"
   },
   {
    "id": "vm203_000b56",
@@ -376,7 +404,8 @@
    "jp": "「精霊」たちよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000b6c",
@@ -387,7 +416,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm203_000b74",
@@ -398,7 +428,8 @@
    "jp": "信じられないかもしれないけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000ba2",
@@ -409,7 +440,8 @@
    "jp": "私、ちっちゃな頃から",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_000b74"
   },
   {
    "id": "vm203_000bc2",
@@ -420,7 +452,8 @@
    "jp": "目に見えないモノたちを見たり、その声を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000bfc",
@@ -431,7 +464,8 @@
    "jp": "聞くことができたりしちゃったのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_000bc2"
   },
   {
    "id": "vm203_000c2e",
@@ -442,7 +476,8 @@
    "jp": "話しても、誰も信じてくれなかったから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000c66",
@@ -453,7 +488,8 @@
    "jp": "ずーっと黙っていたんだけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_000c2e"
   },
   {
    "id": "vm203_000c92",
@@ -464,7 +500,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm203_000ca6",
@@ -475,7 +512,8 @@
    "jp": "気味が悪いとか、おかしな子って思われて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000ce0",
@@ -486,7 +524,8 @@
    "jp": "友達とかも作れなくってさぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_000ca6"
   },
   {
    "id": "vm203_000d08",
@@ -497,7 +536,8 @@
    "jp": "さみしくてね‥‥‥だから、余計に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000d3a",
@@ -508,7 +548,8 @@
    "jp": "そっち側の相手と仲良くなっていったの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_000d08"
   },
   {
    "id": "vm203_000d72",
@@ -519,7 +560,8 @@
    "jp": "「魔法」を覚えたのは、その結果よ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000da4",
@@ -530,7 +572,8 @@
    "jp": "「精霊」たちは、仲良くなった相手には",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm203_000ddc",
@@ -541,7 +584,8 @@
    "jp": "すごく誠実で、骨惜しみをしないから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm203_000da4"
   },
   {
    "id": "vm203_000e10",
@@ -552,7 +596,9 @@
    "jp": "こうやって、今も助けてもらってるってワケ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8458
   },
   {
    "id": "vm203_000e50",
@@ -563,7 +609,8 @@
    "jp": "なるほどなあ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

@@ -13,7 +13,9 @@
    "jp": "立ち入り禁止の「ベルデ岩洞」か",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17188
   },
   {
    "id": "vm427_0004a2",
@@ -24,7 +26,8 @@
    "jp": "雪に埋もれた「槍氷連峰」か",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_000474"
   },
   {
    "id": "vm427_0004ca",
@@ -35,7 +38,8 @@
    "jp": "でも、どっちかを選ばなくちゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm427_0004f6",
@@ -46,7 +50,8 @@
    "jp": "ここから先には進めそうにない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_0004ca"
   },
   {
    "id": "vm427_000522",
@@ -57,7 +62,8 @@
    "jp": "みんなの意見を聞かせてくれ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm427_00054a",
@@ -68,7 +74,8 @@
    "jp": "でも、どっちかを選ばなくちゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm427_000576",
@@ -79,7 +86,8 @@
    "jp": "ここから先には進めないんだよね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_00054a"
   },
   {
    "id": "vm427_0005a4",
@@ -90,7 +98,8 @@
    "jp": "みんなは、どっちがいいと思う？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm427_0005d2",
@@ -101,7 +110,9 @@
    "jp": "絶望的な二択‥‥‥「ベルデ岩洞」？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17995
   },
   {
    "id": "vm427_000606",
@@ -112,7 +123,8 @@
    "jp": "そもそも「槍氷連峰」には近づけないし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_0005d2"
   },
   {
    "id": "vm427_00063e",
@@ -123,7 +135,9 @@
    "jp": "私も同意です　あれでは、山越えの前に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19527
   },
   {
    "id": "vm427_000676",
@@ -134,7 +148,8 @@
    "jp": "力尽きてしまいかねません",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_00063e"
   },
   {
    "id": "vm427_00069c",
@@ -145,7 +160,9 @@
    "jp": "でも、洞窟だって危険は同じだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19486
   },
   {
    "id": "vm427_0006ce",
@@ -156,7 +173,8 @@
    "jp": "激戦の跡地だっていうのなら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_00069c"
   },
   {
    "id": "vm427_0006f6",
@@ -167,7 +185,8 @@
    "jp": "構造だって変わってるかもだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm427_000722",
@@ -178,7 +197,8 @@
    "jp": "迷ったら、一巻の終わりだもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_0006f6"
   },
   {
    "id": "vm427_00074e",
@@ -189,7 +209,8 @@
    "jp": "魔物の残党もうろついているそうだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm427_000782",
@@ -200,7 +221,8 @@
    "jp": "なにより、地盤が脆くなっていて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_00074e"
   },
   {
    "id": "vm427_0007b0",
@@ -211,7 +233,8 @@
    "jp": "落盤とかも起きているそうよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm427_0007d8",
@@ -222,7 +245,8 @@
    "jp": "だから、封鎖してあるんですって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_0007b0"
   },
   {
    "id": "vm427_000806",
@@ -233,7 +257,8 @@
    "jp": "難問じゃな‥‥‥どうする、ラルクよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm427_00083e",
@@ -244,7 +269,8 @@
    "jp": "難問じゃな‥‥‥どうする、シエラよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm427_000876",
@@ -255,7 +281,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm427_00088a",
@@ -266,7 +293,9 @@
    "jp": "「ベルデ岩洞」を突破しよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17189
   },
   {
    "id": "vm427_0008b2",
@@ -277,7 +306,8 @@
    "jp": "　危険は同じだとしても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_00088a"
   },
   {
    "id": "vm427_0008d4",
@@ -288,7 +318,8 @@
    "jp": "道なき道を進むより、まだそのほうが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm427_000908",
@@ -299,7 +330,8 @@
    "jp": "可能性は高いって、俺は思うから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_0008d4"
   },
   {
    "id": "vm427_000936",
@@ -310,7 +342,8 @@
    "jp": "道なき道を進むより、まだそのほうが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm427_00096a",
@@ -321,7 +354,8 @@
    "jp": "可能性は高いって、あたしは思うから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm427_000936"
   },
   {
    "id": "vm427_00099e",
@@ -332,7 +366,9 @@
    "jp": "うむ、決まりじゃな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15980
   }
  ]
 }

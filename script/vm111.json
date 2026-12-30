@@ -13,7 +13,9 @@
    "jp": "「雨祈の雫」を探してみよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7331
   },
   {
    "id": "vm111_00031a",
@@ -24,7 +26,8 @@
    "jp": "あの炎がずっと消えないままだったら、",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm111_000352",
@@ -35,7 +38,8 @@
    "jp": "間違いなく、この街にも危機が及ぶはずだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm111_00031a"
   },
   {
    "id": "vm111_00038c",
@@ -46,7 +50,8 @@
    "jp": "今は猛暑でぐったりしてる程度だろうけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm111_0003c6",
@@ -57,7 +62,8 @@
    "jp": "そのうち干ばつよりも、ひどいことになる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm111_00038c"
   },
   {
    "id": "vm111_000400",
@@ -68,7 +74,9 @@
    "jp": "そうですね　あんな高温の場所がいきなり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7332
   },
   {
    "id": "vm111_00043a",
@@ -79,7 +87,8 @@
    "jp": "できたら、子供やお年寄りは弱ってしまいます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm111_000400"
   },
   {
    "id": "vm111_00047a",
@@ -90,7 +99,9 @@
    "jp": "でも、その「雨祈の雫」って、今も確実に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7333
   },
   {
    "id": "vm111_0004b4",
@@ -101,7 +112,8 @@
    "jp": "存在しているものなの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm111_00047a"
   },
   {
    "id": "vm111_0004d6",
@@ -112,7 +124,8 @@
    "jp": "安置されていたことは、間違いないそうだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm111_000510",
@@ -123,7 +136,9 @@
    "jp": "行くだけ行ってみようよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7334
   },
   {
    "id": "vm111_000536",
@@ -134,7 +149,8 @@
    "jp": "黙って待ってても何ともなんないよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm111_000510"
   },
   {
    "id": "vm111_000568",
@@ -145,7 +161,8 @@
    "jp": "まあ、何もしないまま待ってるだけじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm111_0005a0",
@@ -156,7 +173,8 @@
    "jp": "もどかしくて仕方がないか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm111_000568"
   },
   {
    "id": "vm111_0005ce",
@@ -167,7 +185,8 @@
    "jp": "「雨祈の雫」を見つけて、一刻も早く",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm111_000602",
@@ -178,7 +197,8 @@
    "jp": "　あの炎を消してしまいましょう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm111_0005ce"
   }
  ]
 }

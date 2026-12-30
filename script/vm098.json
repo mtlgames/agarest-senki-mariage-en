@@ -13,7 +13,8 @@
    "jp": "ここが洞窟の最深部なのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm098_000638",
@@ -24,7 +25,8 @@
    "jp": "みたいですね　行き止まりだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm098_000664",
@@ -35,7 +37,8 @@
    "jp": "だだっ広いわりには、別段変わった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm098_000696",
@@ -46,7 +49,8 @@
    "jp": "トコもないわねぇ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm098_000664"
   },
   {
    "id": "vm098_0006b8",
@@ -57,7 +61,8 @@
    "jp": "‥‥‥みんな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm098_0006d4",
@@ -68,7 +73,9 @@
    "jp": "後ろに跳んでッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7099
   },
   {
    "id": "vm098_0006f0",
@@ -79,7 +86,8 @@
    "jp": "な！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm098_0006fa",
@@ -90,7 +98,9 @@
    "jp": "ギシャアアァ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 7100
   },
   {
    "id": "vm098_00071a",
@@ -101,7 +111,9 @@
    "jp": "きゃああぁ～っ！　な、なにっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7101
   },
   {
    "id": "vm098_00074c",
@@ -112,7 +124,8 @@
    "jp": "なんなんですかぁ～っ！？！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm098_00071a"
   },
   {
    "id": "vm098_000778",
@@ -123,7 +136,8 @@
    "jp": "巨大蜘蛛‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm098_00078e",
@@ -134,7 +148,8 @@
    "jp": "まさか、地面に巣穴を作ってたとはね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm098_000778"
   },
   {
    "id": "vm098_0007c2",
@@ -145,7 +160,8 @@
    "jp": "いや、この洞窟自体がこいつの巣穴って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm098_0007fa",
@@ -156,7 +172,8 @@
    "jp": "ことだったのかもな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm098_0007c2"
   },
   {
    "id": "vm098_000820",
@@ -167,7 +184,9 @@
    "jp": "‥‥‥来るよッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7102
   }
  ]
 }

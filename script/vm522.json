@@ -13,7 +13,9 @@
    "jp": "父さん、母さん‥‥‥終わったよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16078
   },
   {
    "id": "vm522_000b2c",
@@ -24,7 +26,9 @@
    "jp": "パパ、ママ‥‥‥終わったよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17660
   },
   {
    "id": "vm522_000b5e",
@@ -35,7 +39,8 @@
    "jp": "（もっと別のやり方も",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm522_000b7e",
@@ -46,7 +51,8 @@
    "jp": "　あったのかも知れないけど）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm522_000b5e"
   },
   {
    "id": "vm522_000baa",
@@ -57,7 +63,8 @@
    "jp": "（これが今の俺の、精一杯だから‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm522_000be4",
@@ -68,7 +75,8 @@
    "jp": "（これが今のあたしの、精一杯だから‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm522_000c24",
@@ -79,7 +87,8 @@
    "jp": "（‥‥‥誇っても、いいよね？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm522_000c52",
@@ -90,7 +99,9 @@
    "jp": "ああアあぁッ！！　そ、そんなァ‥‥‥！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 16056
   },
   {
    "id": "vm522_000c90",
@@ -101,7 +112,8 @@
    "jp": "ボクが、また‥‥‥ぐぎィ‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm522_000c52"
   },
   {
    "id": "vm522_000cc8",
@@ -112,7 +124,9 @@
    "jp": "いギゃアあアあアあアぁァぁ‥‥‥ッ！！！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 16057
   },
   {
    "id": "vm522_000d08",
@@ -123,7 +137,9 @@
    "jp": "やった‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16058
   },
   {
    "id": "vm522_000d1e",
@@ -134,7 +150,9 @@
    "jp": "魔①を‥‥‥倒したんだ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16060
   },
   {
    "id": "vm522_000d46",
@@ -145,7 +163,9 @@
    "jp": "やった‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17653
   },
   {
    "id": "vm522_000d5c",
@@ -156,7 +176,9 @@
    "jp": "魔①を‥‥‥倒したんだ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17654
   },
   {
    "id": "vm522_000d84",
@@ -167,7 +189,9 @@
    "jp": "やったぁーっ！　ばんざぁーいっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 16061
   },
   {
    "id": "vm522_000db8",
@@ -178,7 +202,9 @@
    "jp": "あははっ、すごい！　すごいよ、ラルク！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 16062
   },
   {
    "id": "vm522_000df6",
@@ -189,7 +215,9 @@
    "jp": "あははっ、すごい！　すごいよ、シエラ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 17655
   },
   {
    "id": "vm522_000e34",
@@ -200,7 +228,9 @@
    "jp": "姉さま‥‥‥見ていてくれた？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 16063
   },
   {
    "id": "vm522_000e60",
@@ -211,7 +241,9 @@
    "jp": "まだじゃ！　気を抜くでない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 16064
   },
   {
    "id": "vm522_000e8c",
@@ -222,7 +254,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17656
   },
   {
    "id": "vm522_000e94",
@@ -233,7 +267,9 @@
    "jp": "魔①は「継承」によって、何度だって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 16066
   },
   {
    "id": "vm522_000ec8",
@@ -244,7 +280,8 @@
    "jp": "甦ってきてしまうの！　そうなる前に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm522_000e94"
   },
   {
    "id": "vm522_000efc",
@@ -255,7 +292,9 @@
    "jp": "今ここで、確実に倒しきりなさい！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 16067
   },
   {
    "id": "vm522_000f30",
@@ -266,7 +305,9 @@
    "jp": "そなたの父と母のような悲劇を、もう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 16068
   },
   {
    "id": "vm522_000f64",
@@ -277,7 +318,8 @@
    "jp": "二度と繰り返させぬためにもッ！！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm522_000f30"
   },
   {
    "id": "vm522_000f98",
@@ -288,7 +330,8 @@
    "jp": "‥‥‥ッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm522_000fa8",
@@ -299,7 +342,9 @@
    "jp": "‥‥‥あそこですわっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 16069
   },
   {
    "id": "vm522_000fce",
@@ -310,7 +355,9 @@
    "jp": "おおおおぉぉオオオオォォォ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 16071
   },
   {
    "id": "vm522_001002",
@@ -321,7 +368,8 @@
    "jp": "はやクぅ‥‥‥ッ、う、「器」ァぁ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm522_000fce"
   },
   {
    "id": "vm522_001040",
@@ -332,7 +380,9 @@
    "jp": "うつッ‥‥‥わの‥‥‥もと‥‥‥エェ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 16072
   },
   {
    "id": "vm522_001080",
@@ -343,7 +393,9 @@
    "jp": "‥‥‥ひイぃぃッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 16073
   },
   {
    "id": "vm522_0010a0",
@@ -354,7 +406,9 @@
    "jp": "言っただろう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16074
   },
   {
    "id": "vm522_0010b6",
@@ -365,7 +419,8 @@
    "jp": "「終わらせる」って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm522_0010a0"
   },
   {
    "id": "vm522_0010dc",
@@ -376,7 +431,9 @@
    "jp": "言ったでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17657
   },
   {
    "id": "vm522_0010f2",
@@ -387,7 +444,8 @@
    "jp": "「終わらせる」って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm522_0010dc"
   },
   {
    "id": "vm522_001118",
@@ -398,7 +456,9 @@
    "jp": "や、やめろォっ！？　待って‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 16075
   },
   {
    "id": "vm522_001152",
@@ -409,7 +469,8 @@
    "jp": "ままっ、まってエえぇェ～ッ！？！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm522_001118"
   },
   {
    "id": "vm522_001186",
@@ -420,7 +481,9 @@
    "jp": "さよなら‥‥‥エクリプス‥‥‥！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16076
   },
   {
    "id": "vm522_0011ba",
@@ -431,7 +494,9 @@
    "jp": "さよなら‥‥‥エクリプス‥‥‥！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17659
   },
   {
    "id": "vm522_0011ee",
@@ -442,7 +507,9 @@
    "jp": "ギャアアアァァ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 16077
   }
  ]
 }

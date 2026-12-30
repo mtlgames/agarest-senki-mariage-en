@@ -13,7 +13,9 @@
    "jp": "ここが‥‥‥「怨望の玉座」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6522
   },
   {
    "id": "vm177_000462",
@@ -24,7 +26,9 @@
    "jp": "でっかい塔なのだぁ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 6523
   },
   {
    "id": "vm177_000484",
@@ -35,7 +39,9 @@
    "jp": "でモ、天井が抜けちゃってるヨ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6525
   },
   {
    "id": "vm177_0004b2",
@@ -46,7 +52,8 @@
    "jp": "雨が降ったラ、大変だと思うけド‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm177_000484"
   },
   {
    "id": "vm177_0004ea",
@@ -57,7 +64,9 @@
    "jp": "抜けてるのではなく、まだ未完成なのじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 6526
   },
   {
    "id": "vm177_000524",
@@ -68,7 +77,8 @@
    "jp": "もっとも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm177_0004ea"
   },
   {
    "id": "vm177_00053a",
@@ -79,7 +89,9 @@
    "jp": "途中で放棄されて、あちこち",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 6527
   },
   {
    "id": "vm177_000562",
@@ -90,7 +102,8 @@
    "jp": "傷みはじめておるようじゃがな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm177_00053a"
   },
   {
    "id": "vm177_00058e",
@@ -101,7 +114,9 @@
    "jp": "寂しいところですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6528
   },
   {
    "id": "vm177_0005aa",
@@ -112,7 +127,9 @@
    "jp": "今まで、荒涼とした砂漠も、人の住めない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6529
   },
   {
    "id": "vm177_0005e4",
@@ -123,7 +140,8 @@
    "jp": "火山も見てきたのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm177_0005aa"
   },
   {
    "id": "vm177_00060a",
@@ -134,7 +152,9 @@
    "jp": "ここが、一番寂しく感じます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6530
   },
   {
    "id": "vm177_000632",
@@ -145,7 +165,9 @@
    "jp": "そうね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 6531
   },
   {
    "id": "vm177_000646",
@@ -156,7 +178,8 @@
    "jp": "がらんとしていて、空っぽで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm177_000632"
   },
   {
    "id": "vm177_000678",
@@ -167,7 +190,9 @@
    "jp": "なんだか、もの悲しくなってくるわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 6532
   },
   {
    "id": "vm177_0006aa",
@@ -178,7 +203,9 @@
    "jp": "私としては、感傷的な意味じゃなくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6533
   },
   {
    "id": "vm177_0006de",
@@ -189,7 +216,8 @@
    "jp": "現実的な意味で、悲しくなるわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm177_0006aa"
   },
   {
    "id": "vm177_00070a",
@@ -200,7 +228,9 @@
    "jp": "このてっぺんまで‥‥‥登るんだもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6534
   },
   {
    "id": "vm177_00073e",
@@ -211,7 +241,9 @@
    "jp": "んもぅ、パニーニャさんってば‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6536
   },
   {
    "id": "vm177_000772",
@@ -222,7 +254,9 @@
    "jp": "たしかに、ひたってる場合じゃないな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6537
   },
   {
    "id": "vm177_0007a6",
@@ -233,7 +267,8 @@
    "jp": "ここからが、むしろ本番なんだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm177_000772"
   },
   {
    "id": "vm177_0007d8",
@@ -244,7 +279,9 @@
    "jp": "そーゆーことっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6538
   }
  ]
 }

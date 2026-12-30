@@ -13,7 +13,9 @@
    "jp": "どうだッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17256
   },
   {
    "id": "vm487_001fb4",
@@ -24,7 +26,9 @@
    "jp": "ぐ‥‥‥っ、ぬぬぅ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15123
   },
   {
    "id": "vm487_001fdc",
@@ -35,7 +39,9 @@
    "jp": "エクリプス　キミは人と人との結びつきを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 15124
   },
   {
    "id": "vm487_002016",
@@ -46,7 +52,8 @@
    "jp": "バカにしてたみたいだけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_001fdc"
   },
   {
    "id": "vm487_002044",
@@ -57,7 +64,9 @@
    "jp": "ボクたちの絆は、キミの地獄とやらでも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 15125
   },
   {
    "id": "vm487_00207c",
@@ -68,7 +77,8 @@
    "jp": "へし折れたりしなかったぞ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002044"
   },
   {
    "id": "vm487_0020a8",
@@ -79,7 +89,9 @@
    "jp": "素朴な疑問‥‥‥どうして、そこまでムキに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 15126
   },
   {
    "id": "vm487_0020e6",
@@ -90,7 +102,8 @@
    "jp": "なって全否定？　もしかして‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0020a8"
   },
   {
    "id": "vm487_002118",
@@ -101,7 +114,9 @@
    "jp": "‥‥‥ぼっち、だから？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 15127
   },
   {
    "id": "vm487_00213a",
@@ -112,7 +127,9 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15128
   },
   {
    "id": "vm487_002142",
@@ -123,7 +140,9 @@
    "jp": "図星？　なら‥‥‥カッコ悪すぎ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 15129
   },
   {
    "id": "vm487_002170",
@@ -134,7 +153,9 @@
    "jp": "黙れエェ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15130
   },
   {
    "id": "vm487_00218a",
@@ -145,7 +166,9 @@
    "jp": "うわあぁぁぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナたち",
+   "voice": 15132
   },
   {
    "id": "vm487_0021aa",
@@ -167,7 +190,9 @@
    "jp": "よせ！？　もうこれ以上",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15135
   },
   {
    "id": "vm487_0021e2",
@@ -178,7 +203,8 @@
    "jp": "魔①を刺激するでない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0021c0"
   },
   {
    "id": "vm487_002204",
@@ -189,7 +215,9 @@
    "jp": "ドーズ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15136
   },
   {
    "id": "vm487_002212",
@@ -200,7 +228,9 @@
    "jp": "思い出さぬか、キュプラよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15137
   },
   {
    "id": "vm487_002238",
@@ -211,7 +241,8 @@
    "jp": "これとよく似た光景を、かつて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002212"
   },
   {
    "id": "vm487_002264",
@@ -222,7 +253,9 @@
    "jp": "我らは、目の前で見ておろうが！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15138
   },
   {
    "id": "vm487_002296",
@@ -233,7 +266,9 @@
    "jp": "あ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15139
   },
   {
    "id": "vm487_0022a0",
@@ -244,7 +279,9 @@
    "jp": "絆だァ？　仲間だァ？　友達だァ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15140
   },
   {
    "id": "vm487_0022d2",
@@ -255,7 +292,8 @@
    "jp": "ふん‥‥‥ほざいてくれるものよなあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0022a0"
   },
   {
    "id": "vm487_002306",
@@ -266,7 +304,9 @@
    "jp": "イーリスの「操り人形」ごときがッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15141
   },
   {
    "id": "vm487_00233e",
@@ -277,7 +317,9 @@
    "jp": "な‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17257
   },
   {
    "id": "vm487_002354",
@@ -288,7 +330,9 @@
    "jp": "なぁんだ、教えてもらってないの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15143
   },
   {
    "id": "vm487_002386",
@@ -299,7 +343,8 @@
    "jp": "まあ、それも無理ないね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002354"
   },
   {
    "id": "vm487_0023b2",
@@ -310,7 +355,9 @@
    "jp": "キミたちを従順な「歯車」として扱うには",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15145
   },
   {
    "id": "vm487_0023ec",
@@ -321,7 +368,8 @@
    "jp": "そのほうが都合がいいに決まってるもん♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0023b2"
   },
   {
    "id": "vm487_002426",
@@ -332,7 +380,9 @@
    "jp": "耳を貸すでない、ラルクよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15146
   },
   {
    "id": "vm487_002452",
@@ -343,7 +393,9 @@
    "jp": "耳を貸すでない、シエラよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 17258
   },
   {
    "id": "vm487_00247e",
@@ -354,7 +406,9 @@
    "jp": "ラルクちゃんっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15147
   },
   {
    "id": "vm487_00249a",
@@ -365,7 +419,9 @@
    "jp": "シエラちゃんっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 17259
   },
   {
    "id": "vm487_0024b6",
@@ -376,7 +432,9 @@
    "jp": "邪魔するでないわッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15148
   },
   {
    "id": "vm487_0024d8",
@@ -387,7 +445,9 @@
    "jp": "きゃあああああ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズたち",
+   "voice": 15150
   },
   {
    "id": "vm487_0024fa",
@@ -409,7 +469,9 @@
    "jp": "ドーズっ！？　キュプラぁっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17260
   },
   {
    "id": "vm487_002538",
@@ -420,7 +482,9 @@
    "jp": "戦闘員のみなさんっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 15153
   },
   {
    "id": "vm487_002558",
@@ -431,7 +495,9 @@
    "jp": "ブヒイィ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 15154
   },
   {
    "id": "vm487_002572",
@@ -442,7 +508,9 @@
    "jp": "おふたりは、私たちが守りますっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 15155
   },
   {
    "id": "vm487_0025a4",
@@ -453,7 +521,8 @@
    "jp": "ですから「勇者」よ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002572"
   },
   {
    "id": "vm487_0025ca",
@@ -464,7 +533,9 @@
    "jp": "貴方は、目の前の敵に集中なさい！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 15157
   },
   {
    "id": "vm487_0025fc",
@@ -475,7 +546,9 @@
    "jp": "ティタニアの言うとおりです、ラルク！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15158
   },
   {
    "id": "vm487_002634",
@@ -486,7 +559,8 @@
    "jp": "貴方は「勇者」なんでしょう！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0025fc"
   },
   {
    "id": "vm487_002662",
@@ -497,7 +571,9 @@
    "jp": "ティタニアの言うとおりです、シエラ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 17261
   },
   {
    "id": "vm487_00269a",
@@ -508,7 +584,8 @@
    "jp": "貴方は「勇者」なんでしょう！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002662"
   },
   {
    "id": "vm487_0026c8",
@@ -519,7 +596,9 @@
    "jp": "ティタニア‥‥‥彩華‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17262
   },
   {
    "id": "vm487_0026f0",
@@ -530,7 +609,9 @@
    "jp": "ふははははははははははは‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15160
   },
   {
    "id": "vm487_002722",
@@ -541,7 +622,9 @@
    "jp": "それがどうしたッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15161
   },
   {
    "id": "vm487_002742",
@@ -552,7 +635,9 @@
    "jp": "「勇者」や「乙女」などと小綺麗な言葉で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15162
   },
   {
    "id": "vm487_00277c",
@@ -563,7 +648,8 @@
    "jp": "いくら飾り立てられようとも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002742"
   },
   {
    "id": "vm487_0027a4",
@@ -574,7 +660,9 @@
    "jp": "貴様たちは「歯車」なのだ！「魔①」",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15163
   },
   {
    "id": "vm487_0027d8",
@@ -585,7 +673,8 @@
    "jp": "打倒を「使命」として刷り込まれた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0027a4"
   },
   {
    "id": "vm487_00280a",
@@ -596,7 +685,9 @@
    "jp": "イーリスの作り出した「永久機関」の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15164
   },
   {
    "id": "vm487_00283e",
@@ -607,7 +698,8 @@
    "jp": "「部品」でしかないのだぞ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_00280a"
   },
   {
    "id": "vm487_00286a",
@@ -618,7 +710,9 @@
    "jp": "「部品」だって‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15165
   },
   {
    "id": "vm487_00288c",
@@ -629,7 +723,9 @@
    "jp": "「部品」ですって‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17263
   },
   {
    "id": "vm487_0028b2",
@@ -640,7 +736,9 @@
    "jp": "くくくくっ、そうとも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15166
   },
   {
    "id": "vm487_0028da",
@@ -651,7 +749,8 @@
    "jp": "いくらでも替えの効く「部品」だよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0028b2"
   },
   {
    "id": "vm487_00290c",
@@ -662,7 +761,9 @@
    "jp": "何度失敗しようと、壊れたところで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15168
   },
   {
    "id": "vm487_00293e",
@@ -673,7 +774,8 @@
    "jp": "痛くもかゆくもない「消耗品」さァ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_00290c"
   },
   {
    "id": "vm487_002972",
@@ -684,7 +786,9 @@
    "jp": "ぐ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17265
   },
   {
    "id": "vm487_002980",
@@ -695,7 +799,9 @@
    "jp": "ダメなのよ‥‥‥っ、これ以上っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15170
   },
   {
    "id": "vm487_0029ae",
@@ -706,7 +812,8 @@
    "jp": "魔①の好きにさせちゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002980"
   },
   {
    "id": "vm487_0029d6",
@@ -717,7 +824,9 @@
    "jp": "どういうことですの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 15171
   },
   {
    "id": "vm487_0029f6",
@@ -728,7 +837,9 @@
    "jp": "魔①は、ラルクの精神を呪詛によって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15172
   },
   {
    "id": "vm487_002a2a",
@@ -739,7 +850,8 @@
    "jp": "破壊しようとしておるのじゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0029f6"
   },
   {
    "id": "vm487_002a5c",
@@ -750,7 +862,9 @@
    "jp": "魔①は、シエラの精神を呪詛によって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 17266
   },
   {
    "id": "vm487_002a90",
@@ -761,7 +875,8 @@
    "jp": "破壊しようとしておるのじゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002a5c"
   },
   {
    "id": "vm487_002ac2",
@@ -772,7 +887,9 @@
    "jp": "あやつの父親‥‥‥レインが、かつて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15173
   },
   {
    "id": "vm487_002af6",
@@ -783,7 +900,8 @@
    "jp": "そうなりかけてしまったように‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002ac2"
   },
   {
    "id": "vm487_002b2a",
@@ -794,7 +912,9 @@
    "jp": "「勇者」たる存在意義を、木っ端微塵に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15174
   },
   {
    "id": "vm487_002b62",
@@ -805,7 +925,8 @@
    "jp": "破壊しつくすつもりなのじゃ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002b2a"
   },
   {
    "id": "vm487_002b90",
@@ -816,7 +937,9 @@
    "jp": "なんですって！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 15175
   },
   {
    "id": "vm487_002baa",
@@ -827,7 +950,9 @@
    "jp": "私情を捨ててみれば、わかるであろう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15176
   },
   {
    "id": "vm487_002be2",
@@ -838,7 +963,9 @@
    "jp": "「勇者」と「乙女」の境遇が、明らかに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15177
   },
   {
    "id": "vm487_002c1a",
@@ -849,7 +976,8 @@
    "jp": "　不遇であるということになァ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002be2"
   },
   {
    "id": "vm487_002c46",
@@ -860,7 +988,9 @@
    "jp": "‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17268
   },
   {
    "id": "vm487_002c54",
@@ -871,7 +1001,9 @@
    "jp": "生命を削って必死に戦っても、勝利する",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15180
   },
   {
    "id": "vm487_002c8c",
@@ -882,7 +1014,8 @@
    "jp": "ことができなければ、次の世代‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002c54"
   },
   {
    "id": "vm487_002cc0",
@@ -893,7 +1026,9 @@
    "jp": "我が子へと、その責務を丸投げしてゆく",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15181
   },
   {
    "id": "vm487_002cf8",
@@ -904,7 +1039,8 @@
    "jp": "「使命」という甘い綺麗事で包んで、ね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002cc0"
   },
   {
    "id": "vm487_002d30",
@@ -915,7 +1051,9 @@
    "jp": "まあ、それも仕方あるまい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15182
   },
   {
    "id": "vm487_002d5e",
@@ -926,7 +1064,8 @@
    "jp": "なにせ、生命が続かないのだからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002d30"
   },
   {
    "id": "vm487_002d90",
@@ -937,7 +1076,9 @@
    "jp": "しかし、残された子が不幸なのは事実",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15183
   },
   {
    "id": "vm487_002dc4",
@@ -948,7 +1089,9 @@
    "jp": "父母に甘えることすら許されず、ひたすら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15184
   },
   {
    "id": "vm487_002dfe",
@@ -959,7 +1102,8 @@
    "jp": "「使命」に向かって邁進して生きてゆく",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002dc4"
   },
   {
    "id": "vm487_002e36",
@@ -970,7 +1114,9 @@
    "jp": "キミは、そんな自分の人生に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15185
   },
   {
    "id": "vm487_002e5e",
@@ -981,7 +1127,8 @@
    "jp": "本当に満足しているのかい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002e36"
   },
   {
    "id": "vm487_002e86",
@@ -992,7 +1139,9 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17268
   },
   {
    "id": "vm487_002e9a",
@@ -1003,7 +1152,9 @@
    "jp": "輪をかけて哀れなのは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15187
   },
   {
    "id": "vm487_002ec2",
@@ -1014,7 +1165,8 @@
    "jp": "「乙女」と呼ばれる、そこの娘たちよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002e9a"
   },
   {
    "id": "vm487_002ef6",
@@ -1025,7 +1177,9 @@
    "jp": "‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 15188
   },
   {
    "id": "vm487_002f0a",
@@ -1036,7 +1190,9 @@
    "jp": "お前たちは気づいているのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15190
   },
   {
    "id": "vm487_002f36",
@@ -1047,7 +1203,9 @@
    "jp": "自分が「勇者」の血統を残すための",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15191
   },
   {
    "id": "vm487_002f68",
@@ -1058,7 +1216,8 @@
    "jp": "「受け皿」候補でしかないことを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002f36"
   },
   {
    "id": "vm487_002f96",
@@ -1069,7 +1228,9 @@
    "jp": "う‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 15192
   },
   {
    "id": "vm487_002fa6",
@@ -1080,7 +1241,9 @@
    "jp": "より強くて、より優れた、今度こそ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15193
   },
   {
    "id": "vm487_002fd8",
@@ -1091,7 +1254,8 @@
    "jp": "我を倒せるだけの「勇者」を‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_002fa6"
   },
   {
    "id": "vm487_00300a",
@@ -1102,7 +1266,9 @@
    "jp": "そんな「交配実験」の素材に選ばれただけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15194
   },
   {
    "id": "vm487_003044",
@@ -1113,7 +1279,8 @@
    "jp": "に過ぎぬのに、喜々として奉仕を続ける",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_00300a"
   },
   {
    "id": "vm487_00307c",
@@ -1124,7 +1291,9 @@
    "jp": "哀れなイーリスの「家畜」よ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15195
   },
   {
    "id": "vm487_0030ae",
@@ -1135,7 +1304,9 @@
    "jp": "だ、だまれえぇ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15196
   },
   {
    "id": "vm487_0030d0",
@@ -1146,7 +1317,9 @@
    "jp": "‥‥‥うくぅッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15197
   },
   {
    "id": "vm487_0030ec",
@@ -1157,7 +1330,9 @@
    "jp": "彩華ちゃん！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15198
   },
   {
    "id": "vm487_003102",
@@ -1168,7 +1343,9 @@
    "jp": "そんな‥‥‥っ、そんなの‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15199
   },
   {
    "id": "vm487_003134",
@@ -1179,7 +1356,8 @@
    "jp": "そんなんじゃ、ない‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003102"
   },
   {
    "id": "vm487_00315c",
@@ -1190,7 +1368,9 @@
    "jp": "わたしっ、私はぁ‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15201
   },
   {
    "id": "vm487_003188",
@@ -1201,7 +1381,9 @@
    "jp": "もう、嘆くことはない‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15202
   },
   {
    "id": "vm487_0031b0",
@@ -1212,7 +1394,8 @@
    "jp": "今ここで、終わらせてしまおう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003188"
   },
   {
    "id": "vm487_0031e4",
@@ -1223,7 +1406,9 @@
    "jp": "「勇者」も「乙女」も、我と同じ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15203
   },
   {
    "id": "vm487_003212",
@@ -1234,7 +1419,8 @@
    "jp": "　イーリスが産み出した犠牲者だもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0031e4"
   },
   {
    "id": "vm487_003246",
@@ -1245,7 +1431,9 @@
    "jp": "生まれてこなければさ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15204
   },
   {
    "id": "vm487_00326e",
@@ -1256,7 +1444,8 @@
    "jp": "よかったんだよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003246"
   },
   {
    "id": "vm487_00328e",
@@ -1267,7 +1456,9 @@
    "jp": "‥‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17269
   },
   {
    "id": "vm487_0032a4",
@@ -1278,7 +1469,9 @@
    "jp": "さあ、逝くがよい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15206
   },
   {
    "id": "vm487_0032c6",
@@ -1289,7 +1482,9 @@
    "jp": "それだけは、違う！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17270
   },
   {
    "id": "vm487_0032e6",
@@ -1300,7 +1495,9 @@
    "jp": "ば、バカな‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15208
   },
   {
    "id": "vm487_003308",
@@ -1311,7 +1508,9 @@
    "jp": "間違ってるよ、エクリプス",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15209
   },
   {
    "id": "vm487_00332e",
@@ -1322,7 +1521,9 @@
    "jp": "生まれてこなければよかった、なんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15210
   },
   {
    "id": "vm487_003362",
@@ -1333,7 +1534,8 @@
    "jp": "それだけは、絶対に間違っている",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_00332e"
   },
   {
    "id": "vm487_003390",
@@ -1344,7 +1546,9 @@
    "jp": "それが間違いだってことだけは、俺は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15212
   },
   {
    "id": "vm487_0033c4",
@@ -1355,7 +1559,8 @@
    "jp": "自信をもって言い切れる！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003390"
   },
   {
    "id": "vm487_0033ec",
@@ -1366,7 +1571,9 @@
    "jp": "間違ってるよ、エクリプス",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17271
   },
   {
    "id": "vm487_003412",
@@ -1377,7 +1584,9 @@
    "jp": "生まれてこなければよかった、なんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17272
   },
   {
    "id": "vm487_003446",
@@ -1388,7 +1597,8 @@
    "jp": "それだけは、絶対に間違っている",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003412"
   },
   {
    "id": "vm487_003474",
@@ -1399,7 +1609,9 @@
    "jp": "それが間違いだってことだけは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17273
   },
   {
    "id": "vm487_0034a0",
@@ -1410,7 +1622,8 @@
    "jp": "あたし、自信をもって言い切れる！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003474"
   },
   {
    "id": "vm487_0034d4",
@@ -1421,7 +1634,9 @@
    "jp": "ヌおおオオぉぉぉ‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15213
   },
   {
    "id": "vm487_003500",
@@ -1432,7 +1647,9 @@
    "jp": "お前の言うことは、ある意味では事実さ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15214
   },
   {
    "id": "vm487_003538",
@@ -1443,7 +1660,8 @@
    "jp": "それぐらい、俺にだってわかる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003500"
   },
   {
    "id": "vm487_003564",
@@ -1454,7 +1672,9 @@
    "jp": "でもな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15215
   },
   {
    "id": "vm487_003578",
@@ -1465,7 +1685,8 @@
    "jp": "「事実」と「真実」は違う！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003564"
   },
   {
    "id": "vm487_0035a4",
@@ -1476,7 +1697,9 @@
    "jp": "結果だけが全てなんじゃない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15216
   },
   {
    "id": "vm487_0035cc",
@@ -1487,7 +1710,8 @@
    "jp": "それがどれだけ、残酷であったとしても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0035a4"
   },
   {
    "id": "vm487_003604",
@@ -1498,7 +1722,9 @@
    "jp": "その過程の中で積み重ねられてきた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15217
   },
   {
    "id": "vm487_003636",
@@ -1509,7 +1735,8 @@
    "jp": "幾多の「想い」は、無価値じゃない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003604"
   },
   {
    "id": "vm487_00366a",
@@ -1520,7 +1747,9 @@
    "jp": "俺は、それを垣間見ることができた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15218
   },
   {
    "id": "vm487_00369c",
@@ -1531,7 +1760,8 @@
    "jp": "父さんと、母さんのおかげで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_00366a"
   },
   {
    "id": "vm487_0036ce",
@@ -1542,7 +1772,9 @@
    "jp": "だから、わかる！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15219
   },
   {
    "id": "vm487_0036e8",
@@ -1553,7 +1785,9 @@
    "jp": "お前の言葉は、ねじれた願望でしかない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15220
   },
   {
    "id": "vm487_003722",
@@ -1564,7 +1798,8 @@
    "jp": "ただ、自分を正当化するための‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0036e8"
   },
   {
    "id": "vm487_003756",
@@ -1575,7 +1810,9 @@
    "jp": "自己弁護だ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15221
   },
   {
    "id": "vm487_00376c",
@@ -1586,7 +1823,9 @@
    "jp": "貴方の言うことは、ある意味本当かもね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17274
   },
   {
    "id": "vm487_0037a4",
@@ -1597,7 +1836,8 @@
    "jp": "それぐらいは、あたしにだってわかるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_00376c"
   },
   {
    "id": "vm487_0037dc",
@@ -1608,7 +1848,9 @@
    "jp": "でもね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17276
   },
   {
    "id": "vm487_0037f0",
@@ -1619,7 +1861,8 @@
    "jp": "「事実」と「真実」は違うの！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0037dc"
   },
   {
    "id": "vm487_00381e",
@@ -1630,7 +1873,9 @@
    "jp": "結果だけが全てなんじゃない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17277
   },
   {
    "id": "vm487_003846",
@@ -1641,7 +1886,8 @@
    "jp": "それがどれだけ、残酷であったとしても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_00381e"
   },
   {
    "id": "vm487_00387e",
@@ -1652,7 +1898,9 @@
    "jp": "その過程の中で積み重ねられてきた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17278
   },
   {
    "id": "vm487_0038b0",
@@ -1663,7 +1911,8 @@
    "jp": "幾多の「想い」は、無価値じゃない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_00387e"
   },
   {
    "id": "vm487_0038e4",
@@ -1674,7 +1923,9 @@
    "jp": "あたしは、それを垣間見ることができた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17279
   },
   {
    "id": "vm487_00391c",
@@ -1685,7 +1936,8 @@
    "jp": "パパや、ママのおかげで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0038e4"
   },
   {
    "id": "vm487_003948",
@@ -1696,7 +1948,9 @@
    "jp": "だから、わかるの！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17280
   },
   {
    "id": "vm487_003964",
@@ -1707,7 +1961,9 @@
    "jp": "お前の言葉は、ねじれた願望でしかない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17281
   },
   {
    "id": "vm487_00399e",
@@ -1718,7 +1974,8 @@
    "jp": "ただ、自分を正当化するための‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003964"
   },
   {
    "id": "vm487_0039d2",
@@ -1729,7 +1986,9 @@
    "jp": "自己弁護よ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17282
   },
   {
    "id": "vm487_0039e8",
@@ -1740,7 +1999,9 @@
    "jp": "ヌううううっ、ぐっ、アアアアぁぁぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 15223
   },
   {
    "id": "vm487_003a26",
@@ -1751,7 +2012,8 @@
    "jp": "うがあああぁぁァァ～～っ！？！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_0039e8"
   },
   {
    "id": "vm487_003a58",
@@ -1762,7 +2024,9 @@
    "jp": "たすけて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 15224
   },
   {
    "id": "vm487_003a6e",
@@ -1773,7 +2037,8 @@
    "jp": "（え？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm487_003a7c",
@@ -1784,7 +2049,9 @@
    "jp": "たすけてあげて‥‥‥このこを‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 15225
   },
   {
    "id": "vm487_003ab0",
@@ -1795,7 +2062,8 @@
    "jp": "つれてって‥‥‥あげて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003a7c"
   },
   {
    "id": "vm487_003adc",
@@ -1806,7 +2074,9 @@
    "jp": "おかあさんの‥‥‥ところへ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 15226
   },
   {
    "id": "vm487_003b10",
@@ -1817,7 +2087,8 @@
    "jp": "はぁ、はぁ、はぁ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm487_003b36",
@@ -1828,7 +2099,9 @@
    "jp": "よくぞ‥‥‥よくやったぞ、ラルクっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15227
   },
   {
    "id": "vm487_003b6e",
@@ -1839,7 +2112,8 @@
    "jp": "よくぞ‥‥‥よくやったぞ、シエラっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm487_003ba6",
@@ -1850,7 +2124,9 @@
    "jp": "ドーズ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16937
   },
   {
    "id": "vm487_003bba",
@@ -1861,7 +2137,8 @@
    "jp": "おぬしは、自力で打ち克ったのじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm487_003bec",
@@ -1872,7 +2149,8 @@
    "jp": "そなたの父が、悩み苦しむことになった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm487_003c24",
@@ -1883,7 +2161,8 @@
    "jp": "魔①の呪詛に‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003bec"
   },
   {
    "id": "vm487_003c44",
@@ -1894,7 +2173,8 @@
    "jp": "ううん、俺だけの力じゃないさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm487_003c70",
@@ -1905,7 +2185,8 @@
    "jp": "ううん、あたしだけの力じゃないよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm487_003ca2",
@@ -1916,7 +2197,8 @@
    "jp": "父さんと母さんが、この時のために",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm487_003cd4",
@@ -1927,7 +2209,8 @@
    "jp": "遺してくれていた「思い出」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003ca2"
   },
   {
    "id": "vm487_003d06",
@@ -1938,7 +2221,8 @@
    "jp": "パパとママが、この時のために",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm487_003d32",
@@ -1949,7 +2233,8 @@
    "jp": "遺してくれていた「思い出」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003d06"
   },
   {
    "id": "vm487_003d64",
@@ -1960,7 +2245,9 @@
    "jp": "それに、育ててくれたドーズやキュプラ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17576
   },
   {
    "id": "vm487_003d9c",
@@ -1971,7 +2258,8 @@
    "jp": "乙女のみんなや、ティタニアたち",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003d64"
   },
   {
    "id": "vm487_003dca",
@@ -1982,7 +2270,8 @@
    "jp": "たくさんの人たちがくれた「想い」が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm487_003dfe",
@@ -1993,7 +2282,8 @@
    "jp": "俺のこと、守ってくれたんだって思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003dca"
   },
   {
    "id": "vm487_003e32",
@@ -2004,7 +2294,8 @@
    "jp": "たくさんの人たちがくれた「想い」が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm487_003e66",
@@ -2015,7 +2306,8 @@
    "jp": "あたしを、守ってくれたんだって思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003e32"
   },
   {
    "id": "vm487_003e9a",
@@ -2026,7 +2318,9 @@
    "jp": "そうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15228
   },
   {
    "id": "vm487_003eae",
@@ -2037,7 +2331,8 @@
    "jp": "うむ、そうかもしれぬな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003e9a"
   },
   {
    "id": "vm487_003ed0",
@@ -2048,7 +2343,8 @@
    "jp": "みんなは？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm487_003ee0",
@@ -2059,7 +2355,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm487_003ef4",
@@ -2070,7 +2367,8 @@
    "jp": "とりあえず、ここから出ましょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm487_003f22",
@@ -2081,7 +2379,8 @@
    "jp": "この先どうするにしろ、どうなるにしろ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm487_003f5a",
@@ -2092,7 +2391,8 @@
    "jp": "今はそれが最優先だと思いますわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm487_003f22"
   },
   {
    "id": "vm487_003f88",
@@ -2103,7 +2403,8 @@
    "jp": "ああ、そうだな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm487_003fa8",
@@ -2114,7 +2415,8 @@
    "jp": "うん、そうだね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   }
  ]
 }

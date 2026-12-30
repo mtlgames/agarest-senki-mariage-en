@@ -13,7 +13,9 @@
    "jp": "これは‥‥‥！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17143
   },
   {
    "id": "vm387_000cf2",
@@ -24,7 +26,9 @@
    "jp": "間違いないわ、ここが私の言っていた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 16855
   },
   {
    "id": "vm387_000d26",
@@ -35,7 +39,8 @@
    "jp": "「イーリスの機織り場」だわ～♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_000cf2"
   },
   {
    "id": "vm387_000d54",
@@ -46,7 +51,8 @@
    "jp": "花壇と水路で飾られた、機織り場",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm387_000d82",
@@ -57,7 +63,8 @@
    "jp": "ここだけ‥‥‥なんか別世界？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_000d54"
   },
   {
    "id": "vm387_000dae",
@@ -68,7 +75,8 @@
    "jp": "いわゆる聖域なのでしょうね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm387_000dd6",
@@ -79,7 +87,8 @@
    "jp": "水も澄んでいて、花も枯れていない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_000dae"
   },
   {
    "id": "vm387_000e08",
@@ -90,7 +99,8 @@
    "jp": "うん‥‥‥すっごく綺麗だぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm387_000e3a",
@@ -101,7 +111,8 @@
    "jp": "見とれるのもいいが、肝心の儀式とやらを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm387_000e74",
@@ -112,7 +123,8 @@
    "jp": "済ませるのが先決であろう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_000e3a"
   },
   {
    "id": "vm387_000e9c",
@@ -123,7 +135,9 @@
    "jp": "ええ、ちょっとだけ待っていて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15978
   },
   {
    "id": "vm387_000ec8",
@@ -134,7 +148,8 @@
    "jp": "儀式の準備、済ませちゃうから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_000e9c"
   },
   {
    "id": "vm387_000ef4",
@@ -145,7 +160,8 @@
    "jp": "この機織り機に、触れていればいいの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm387_000f2c",
@@ -156,7 +172,8 @@
    "jp": "ええ、そしたら目を瞑って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm387_000f52",
@@ -167,7 +184,8 @@
    "jp": "心を澄ませてちょうだい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_000f2c"
   },
   {
    "id": "vm387_000f74",
@@ -178,7 +196,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナたち"
   },
   {
    "id": "vm387_000f88",
@@ -200,7 +219,9 @@
    "jp": "我は願う‥‥‥新たなる乙女たちへと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 16856
   },
   {
    "id": "vm387_000fdc",
@@ -211,7 +232,8 @@
    "jp": "新たなる魂の絆‥‥‥織り為すことを‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_000f9e"
   },
   {
    "id": "vm387_00101a",
@@ -222,7 +244,9 @@
    "jp": "紡ぎ手はここにあり！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 16857
   },
   {
    "id": "vm387_00103a",
@@ -233,7 +257,8 @@
    "jp": "羽衣がほどけて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm387_00105a",
@@ -244,7 +269,8 @@
    "jp": "光の糸に‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_00103a"
   },
   {
    "id": "vm387_001070",
@@ -255,7 +281,8 @@
    "jp": "つーか、みんなハダ‥‥‥わぷっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm387_0010a4",
@@ -266,7 +293,8 @@
    "jp": "デリカシー的によろしくないと判断し",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm387_0010d8",
@@ -277,7 +305,8 @@
    "jp": "目隠しさせていただきました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_0010a4"
   },
   {
    "id": "vm387_001100",
@@ -288,7 +317,8 @@
    "jp": "うむ、目の毒じゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm387_00111a",
@@ -299,7 +329,9 @@
    "jp": "ふご、ふごごぉ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19171
   },
   {
    "id": "vm387_00113c",
@@ -310,7 +342,8 @@
    "jp": "それをキュプラが、編みあげて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm387_001170",
@@ -321,7 +354,8 @@
    "jp": "きれい‥‥‥虹が溢れてるみたい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_00113c"
   },
   {
    "id": "vm387_0011a8",
@@ -332,7 +366,9 @@
    "jp": "すごいよ、キュプラ！　あっという間に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 16858
   },
   {
    "id": "vm387_0011e0",
@@ -343,7 +379,8 @@
    "jp": "ボクたちの「羽衣」を織り直すなんて！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_0011a8"
   },
   {
    "id": "vm387_001218",
@@ -354,7 +391,8 @@
    "jp": "匠の技‥‥‥劇的‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm387_00123a",
@@ -365,7 +403,8 @@
    "jp": "全部、イーリスさまのお力添えよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm387_001268",
@@ -376,7 +415,8 @@
    "jp": "私はただ、それに従っただけだもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_00123a"
   },
   {
    "id": "vm387_00129a",
@@ -387,7 +427,8 @@
    "jp": "いいえ、キュプラ殿の修練の賜物ですよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm387_0012d2",
@@ -398,7 +439,8 @@
    "jp": "さすがは、先代勇者のお仲間です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_00129a"
   },
   {
    "id": "vm387_001300",
@@ -409,7 +451,8 @@
    "jp": "やだわぁ、照れちゃうわぁ～③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm387_00132c",
@@ -420,7 +463,8 @@
    "jp": "‥‥‥で、どうじゃ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm387_00134c",
@@ -431,7 +475,8 @@
    "jp": "新生となった「羽衣」の具合は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_00132c"
   },
   {
    "id": "vm387_001378",
@@ -442,7 +487,9 @@
    "jp": "ん‥‥‥イイ感じ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 16859
   },
   {
    "id": "vm387_001394",
@@ -453,7 +500,8 @@
    "jp": "前よりずっと、身体にフィットして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm387_0013c6",
@@ -464,7 +512,8 @@
    "jp": "しっくりきてるってカンジです！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_001394"
   },
   {
    "id": "vm387_0013f4",
@@ -475,7 +524,8 @@
    "jp": "これならば、強敵と渡り合っても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm387_001422",
@@ -486,7 +536,8 @@
    "jp": "遅れをとることはないでしょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_0013f4"
   },
   {
    "id": "vm387_00144e",
@@ -497,7 +548,9 @@
    "jp": "うむ、色々と調べた甲斐があったな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15980
   },
   {
    "id": "vm387_001480",
@@ -508,7 +561,8 @@
    "jp": "キュプラよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_00144e"
   },
   {
    "id": "vm387_001490",
@@ -519,7 +573,8 @@
    "jp": "ええ、そうね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm387_0014a4",
@@ -530,7 +585,8 @@
    "jp": "ところで‥‥‥今の一部始終は、その",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm387_0014d8",
@@ -541,7 +597,8 @@
    "jp": "彼に見られたり‥‥‥しては‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_0014a4"
   },
   {
    "id": "vm387_00150a",
@@ -552,7 +609,8 @@
    "jp": "心配無用じゃ‥‥‥ほれ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm387_001530",
@@ -563,7 +621,9 @@
    "jp": "ふご、ぬごぉ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16083
   },
   {
    "id": "vm387_001550",
@@ -574,7 +634,9 @@
    "jp": "あははっ、クマさんの目隠しだ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 16860
   },
   {
    "id": "vm387_00157e",
@@ -585,7 +647,8 @@
    "jp": "ほっとしました‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm387_00159e",
@@ -596,7 +659,8 @@
    "jp": "ピア的には‥‥‥残念かも？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm387_0015c6",
@@ -607,7 +671,9 @@
    "jp": "ふんぬぐぐぐぬぉ～～っ！？！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19171
   },
   {
    "id": "vm387_0015f4",
@@ -618,7 +684,8 @@
    "jp": "いいな、いいな‥‥‥みんなだけカッコよく",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm387_001632",
@@ -629,7 +696,8 @@
    "jp": "変身しちゃったりとかしてさぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm387_0015f4"
   },
   {
    "id": "vm387_001666",
@@ -640,7 +708,8 @@
    "jp": "あたしも、パーッと強くなりたいっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm387_00169a",
@@ -651,7 +720,8 @@
    "jp": "ま、せっせと宝珠を集めることじゃな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm387_0016ce",
@@ -662,7 +732,8 @@
    "jp": "う～っ、つまんなぁ～い！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   }
  ]
 }

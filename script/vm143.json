@@ -13,7 +13,9 @@
    "jp": "ここが‥‥‥ラウエア山か",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5422
   },
   {
    "id": "vm143_00043e",
@@ -24,7 +26,9 @@
    "jp": "おーっ、見晴らしがいい山だなぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5423
   },
   {
    "id": "vm143_00046c",
@@ -35,7 +39,8 @@
    "jp": "岩ばっかで、見事になんにもないけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm143_0004a4",
@@ -46,7 +51,8 @@
    "jp": "まさに、荒涼惨憺たる有り様よのう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm143_0004d6",
@@ -57,7 +63,8 @@
    "jp": "うむ‥‥‥実に素晴らしい！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm143_0004a4"
   },
   {
    "id": "vm143_0004fe",
@@ -68,7 +75,8 @@
    "jp": "ほ‥‥‥褒めちゃうんだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm143_00052a",
@@ -79,7 +87,8 @@
    "jp": "破壊兵器としては正しい感覚でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm143_000564",
@@ -90,7 +99,8 @@
    "jp": "ははは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm143_000578",
@@ -101,7 +111,8 @@
    "jp": "火山の爆発の影響なんですって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm143_0005a4",
@@ -112,7 +123,8 @@
    "jp": "最近こそ、大きなものはないけれど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm143_000578"
   },
   {
    "id": "vm143_0005d6",
@@ -123,7 +135,8 @@
    "jp": "今でも小規模な噴火や、地震なんかは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm143_00060a",
@@ -134,7 +147,8 @@
    "jp": "しょっちゅう起こっているらしいわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm143_0005d6"
   },
   {
    "id": "vm143_00063c",
@@ -145,7 +159,9 @@
    "jp": "ば‥‥‥バクハツするのかっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5425
   },
   {
    "id": "vm143_00066a",
@@ -156,7 +172,8 @@
    "jp": "うろたえるでないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm143_000686",
@@ -167,7 +184,8 @@
    "jp": "今のところ、そうした予兆は感じられん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm143_00066a"
   },
   {
    "id": "vm143_0006be",
@@ -178,7 +196,9 @@
    "jp": "‥‥‥残念ながら、のう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5426
   },
   {
    "id": "vm143_0006e0",
@@ -189,7 +209,8 @@
    "jp": "コラっ、ため息つくなっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm143_000708",
@@ -200,7 +221,8 @@
    "jp": "やれやれ‥‥‥ともかく、先に進もうか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

@@ -13,7 +13,9 @@
    "jp": "‥‥‥里帰り？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11181
   },
   {
    "id": "vm365_00030c",
@@ -24,7 +26,8 @@
    "jp": "ああ、お腹の子のことを考えると、どうかな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm365_00034a",
@@ -35,7 +38,8 @@
    "jp": "とも思いはしたんだけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm365_00030c"
   },
   {
    "id": "vm365_000376",
@@ -46,7 +50,8 @@
    "jp": "安定してきたこの機会を逃すと、逆に難しく",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm365_0003b4",
@@ -57,7 +62,8 @@
    "jp": "なるかもしれないな‥‥‥って思ってさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm365_000376"
   },
   {
    "id": "vm365_0003ec",
@@ -68,7 +74,8 @@
    "jp": "どう思う？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm365_0003fc",
@@ -79,7 +86,8 @@
    "jp": "うん、いいかも！　「旅団」のみんなにも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm365_000436",
@@ -90,7 +98,8 @@
    "jp": "一度、ちゃんと顔見せしておきたかったし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm365_0003fc"
   },
   {
    "id": "vm365_000470",
@@ -101,7 +110,8 @@
    "jp": "身体のほうなら、だいじょうぶよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm365_00049e",
@@ -112,7 +122,8 @@
    "jp": "「旅団」の女は、みんなタフなんだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm365_000470"
   },
   {
    "id": "vm365_0004d6",
@@ -123,7 +134,8 @@
    "jp": "おっきなお腹で炊事洗濯、産まれる時まで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm365_000510",
@@ -134,7 +146,8 @@
    "jp": "しっかりと働くんですからね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm365_0004d6"
   },
   {
    "id": "vm365_000538",
@@ -145,7 +158,8 @@
    "jp": "たいしたもんだな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm365_00055a",
@@ -156,7 +170,8 @@
    "jp": "けど、無茶はするなよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm365_00057c",
@@ -167,7 +182,8 @@
    "jp": "ええ、二人の大事な赤ちゃんですもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm365_0005b0",
@@ -178,7 +194,8 @@
    "jp": "ちゃんと心得ていますとも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm365_00057c"
   },
   {
    "id": "vm365_0005d6",
@@ -189,7 +206,8 @@
    "jp": "うふふっ、楽しみだわぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm365_0005f8",
@@ -200,7 +218,8 @@
    "jp": "（すごく喜んでくれてる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm365_00061a",
@@ -211,7 +230,8 @@
    "jp": "　うん、誘ってみてよかったな）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm365_0005f8"
   }
  ]
 }

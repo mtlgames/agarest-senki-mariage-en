@@ -90,7 +90,8 @@
    "jp": "‥‥‥‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm579_000d18",
@@ -101,7 +102,8 @@
    "jp": "（ん‥‥‥もしかして、またピアか？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm579_000d50",
@@ -112,7 +114,8 @@
    "jp": "（あ‥‥‥もしかして、またピア？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm579_000d84",
@@ -123,7 +126,9 @@
    "jp": "こら、ピア‥‥‥また勝手に入ってきて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20645
   },
   {
    "id": "vm579_000dbc",
@@ -134,7 +139,8 @@
    "jp": "眠れないなら、ちゃんと声をかけ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_000d84"
   },
   {
    "id": "vm579_000df4",
@@ -145,7 +151,9 @@
    "jp": "こ～ら、ピア？　また勝手に入ってきて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20231
   },
   {
    "id": "vm579_000e2c",
@@ -156,7 +164,8 @@
    "jp": "眠れないなら、ちゃんと声をかけ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_000df4"
   },
   {
    "id": "vm579_000e64",
@@ -167,7 +176,9 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20232
   },
   {
    "id": "vm579_000e6c",
@@ -178,7 +189,9 @@
    "jp": "う‥‥‥っく‥‥‥ひっく‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20647
   },
   {
    "id": "vm579_000e9e",
@@ -189,7 +202,9 @@
    "jp": "ピア‥‥‥お前、泣いて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20648
   },
   {
    "id": "vm579_000eca",
@@ -200,7 +215,9 @@
    "jp": "ピア‥‥‥泣いてるの‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20233
   },
   {
    "id": "vm579_000ef6",
@@ -211,7 +228,9 @@
    "jp": "ごめん‥‥‥ゴメンねぇ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20649
   },
   {
    "id": "vm579_000f24",
@@ -222,7 +241,8 @@
    "jp": "勇者くぅん‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_000ef6"
   },
   {
    "id": "vm579_000f40",
@@ -233,7 +253,9 @@
    "jp": "ごめん‥‥‥ゴメンねぇ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20234
   },
   {
    "id": "vm579_000f6e",
@@ -244,7 +266,8 @@
    "jp": "勇者ちゃん‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_000f40"
   },
   {
    "id": "vm579_000f8a",
@@ -255,7 +278,9 @@
    "jp": "約束やぶっちゃって‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20650
   },
   {
    "id": "vm579_000fb2",
@@ -266,7 +291,8 @@
    "jp": "でもっ、でもぉ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_000f8a"
   },
   {
    "id": "vm579_000fd4",
@@ -277,7 +303,9 @@
    "jp": "怒ってないから、心配すんなよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20651
   },
   {
    "id": "vm579_001000",
@@ -288,7 +316,8 @@
    "jp": "とにかく、落ち着け‥‥‥な？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_000fd4"
   },
   {
    "id": "vm579_00102c",
@@ -299,7 +328,9 @@
    "jp": "怒ってないから、心配しないで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20235
   },
   {
    "id": "vm579_001058",
@@ -310,7 +341,8 @@
    "jp": "とにかく、落ち着いて‥‥‥ね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_00102c"
   },
   {
    "id": "vm579_001086",
@@ -321,7 +353,9 @@
    "jp": "う‥‥‥っ、うわああぁぁ～んっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20652
   },
   {
    "id": "vm579_0010ba",
@@ -332,7 +366,9 @@
    "jp": "そっか‥‥‥パニーニャさんの夢",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20653
   },
   {
    "id": "vm579_0010e8",
@@ -343,7 +379,8 @@
    "jp": "見ちまったのか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_0010ba"
   },
   {
    "id": "vm579_001108",
@@ -354,7 +391,9 @@
    "jp": "そっか‥‥‥パニーニャさんの夢",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20236
   },
   {
    "id": "vm579_001136",
@@ -365,7 +404,8 @@
    "jp": "見ちゃったんだね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001108"
   },
   {
    "id": "vm579_001158",
@@ -376,7 +416,9 @@
    "jp": "俺の母さん‥‥‥ピアのお姉さまの夢",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20654
   },
   {
    "id": "vm579_00118c",
@@ -387,7 +429,8 @@
    "jp": "見ちまったのか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001158"
   },
   {
    "id": "vm579_0011ac",
@@ -398,7 +441,9 @@
    "jp": "ママの‥‥‥ピアのお姉さまの夢",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20237
   },
   {
    "id": "vm579_0011da",
@@ -409,7 +454,8 @@
    "jp": "見ちゃったんだね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_0011ac"
   },
   {
    "id": "vm579_0011fc",
@@ -420,7 +466,9 @@
    "jp": "‥‥‥‥‥‥（こくん）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20655
   },
   {
    "id": "vm579_00121e",
@@ -431,7 +479,9 @@
    "jp": "さみしくて、我慢できなくなって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20656
   },
   {
    "id": "vm579_00124c",
@@ -442,7 +492,8 @@
    "jp": "俺のとこへ‥‥‥来たんだな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_00121e"
   },
   {
    "id": "vm579_001278",
@@ -453,7 +504,9 @@
    "jp": "さみしくて、我慢できなくなって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20238
   },
   {
    "id": "vm579_0012a6",
@@ -464,7 +517,8 @@
    "jp": "あたしのところにきたのね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001278"
   },
   {
    "id": "vm579_0012ce",
@@ -475,7 +529,9 @@
    "jp": "ん‥‥‥ごめんな、さい‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20657
   },
   {
    "id": "vm579_0012fc",
@@ -486,7 +542,9 @@
    "jp": "甘えだ、って‥‥‥わかってるんだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20658
   },
   {
    "id": "vm579_001334",
@@ -497,7 +555,8 @@
    "jp": "姉さまは、もう亡くなってて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_0012fc"
   },
   {
    "id": "vm579_001366",
@@ -508,7 +567,9 @@
    "jp": "二度と会えないって、わかってるのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20659
   },
   {
    "id": "vm579_00139a",
@@ -519,7 +580,8 @@
    "jp": "なのに‥‥‥っ、目がさめてすぐに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001366"
   },
   {
    "id": "vm579_0013cc",
@@ -530,7 +592,9 @@
    "jp": "飛びだして、探しに行こうとしてたの！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20660
   },
   {
    "id": "vm579_001406",
@@ -541,7 +605,8 @@
    "jp": "そんな自分が‥‥‥こわくなって‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_0013cc"
   },
   {
    "id": "vm579_001440",
@@ -552,7 +617,9 @@
    "jp": "ピア‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20239
   },
   {
    "id": "vm579_001450",
@@ -563,7 +630,9 @@
    "jp": "誰かに、止めてほしくって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20662
   },
   {
    "id": "vm579_00147e",
@@ -574,7 +643,8 @@
    "jp": "勇者くんのとこ、やって来たら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001450"
   },
   {
    "id": "vm579_0014b2",
@@ -585,7 +655,9 @@
    "jp": "誰かに、止めてほしくって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20241
   },
   {
    "id": "vm579_0014e0",
@@ -596,7 +668,8 @@
    "jp": "勇者ちゃんのとこ、来たの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_0014b2"
   },
   {
    "id": "vm579_00150e",
@@ -607,7 +680,9 @@
    "jp": "鍵‥‥‥開いてた‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20663
   },
   {
    "id": "vm579_001534",
@@ -618,7 +693,9 @@
    "jp": "そりゃ、開けておいたからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20664
   },
   {
    "id": "vm579_00155c",
@@ -629,7 +706,9 @@
    "jp": "前みたいに、ピアがやってきた時に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20665
   },
   {
    "id": "vm579_00158e",
@@ -640,7 +719,8 @@
    "jp": "おかしなことしなくても、入れるようにさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_00155c"
   },
   {
    "id": "vm579_0015c8",
@@ -651,7 +731,9 @@
    "jp": "大正解ってわけだ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20666
   },
   {
    "id": "vm579_0015e4",
@@ -662,7 +744,9 @@
    "jp": "そっか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20242
   },
   {
    "id": "vm579_0015f8",
@@ -673,7 +757,9 @@
    "jp": "勇者くん‥‥‥ありがとう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20667
   },
   {
    "id": "vm579_001626",
@@ -684,7 +770,9 @@
    "jp": "勇者ちゃん‥‥‥ありがとう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20243
   },
   {
    "id": "vm579_001658",
@@ -695,7 +783,9 @@
    "jp": "おかげで、ピア‥‥‥思いとどまれた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20668
   },
   {
    "id": "vm579_00168c",
@@ -706,7 +796,9 @@
    "jp": "いいさ、これぐらいは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20669
   },
   {
    "id": "vm579_0016ac",
@@ -717,7 +809,9 @@
    "jp": "いいよ、これぐらいは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20244
   },
   {
    "id": "vm579_0016cc",
@@ -728,7 +822,8 @@
    "jp": "（ピアにとって、パニーニャさんは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm579_0016fe",
@@ -739,7 +834,8 @@
    "jp": "　とても大きい存在なんだな‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_0016cc"
   },
   {
    "id": "vm579_001732",
@@ -750,7 +846,8 @@
    "jp": "（ピアは、パニーニャさんのこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm579_001760",
@@ -761,7 +858,8 @@
    "jp": "　ホントに大好きだったんだね）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001732"
   },
   {
    "id": "vm579_00178e",
@@ -772,7 +870,8 @@
    "jp": "（俺の母さんって、ピアにとっては",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm579_0017c0",
@@ -783,7 +882,8 @@
    "jp": "　ほんとに大きい存在だったんだな）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_00178e"
   },
   {
    "id": "vm579_0017f4",
@@ -794,7 +894,8 @@
    "jp": "（ピアも、あたしのママのことが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm579_001822",
@@ -805,7 +906,8 @@
    "jp": "　ホントに大好きだったんだね）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_0017f4"
   },
   {
    "id": "vm579_001850",
@@ -816,7 +918,8 @@
    "jp": "（こんなに震えて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm579_001872",
@@ -827,7 +930,8 @@
    "jp": "　とても、放っておけない‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001850"
   },
   {
    "id": "vm579_0018a4",
@@ -838,7 +942,9 @@
    "jp": "‥‥‥ほら、寒いだろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20670
   },
   {
    "id": "vm579_0018c6",
@@ -849,7 +955,8 @@
    "jp": "ベッドの中に入っていいぜ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_0018a4"
   },
   {
    "id": "vm579_0018ec",
@@ -860,7 +967,8 @@
    "jp": "（気持ち‥‥‥わかるよ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm579_00191a",
@@ -871,7 +979,9 @@
    "jp": "‥‥‥ほら、おいで？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20245
   },
   {
    "id": "vm579_00193a",
@@ -882,7 +992,8 @@
    "jp": "今夜だけは、抱っこして寝てあげる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_00191a"
   },
   {
    "id": "vm579_00196c",
@@ -893,7 +1004,9 @@
    "jp": "でも‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20671
   },
   {
    "id": "vm579_001980",
@@ -904,7 +1017,9 @@
    "jp": "今夜だけは、特別だ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20672
   },
   {
    "id": "vm579_00199c",
@@ -915,7 +1030,8 @@
    "jp": "朝まで、一緒にいてやるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001980"
   },
   {
    "id": "vm579_0019c4",
@@ -926,7 +1042,9 @@
    "jp": "そのかわり、他のみんなには",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20673
   },
   {
    "id": "vm579_0019ec",
@@ -937,7 +1055,8 @@
    "jp": "ぜ～ったいに、内緒だぞっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_0019c4"
   },
   {
    "id": "vm579_001a14",
@@ -948,7 +1067,9 @@
    "jp": "あたしじゃ、お姉さまの代わりには",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20246
   },
   {
    "id": "vm579_001a46",
@@ -959,7 +1080,8 @@
    "jp": "なれないのはわかってるけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001a14"
   },
   {
    "id": "vm579_001a72",
@@ -970,7 +1092,9 @@
    "jp": "隙間をうめるくらいはできると思うし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20247
   },
   {
    "id": "vm579_001aa6",
@@ -981,7 +1105,8 @@
    "jp": "‥‥‥ダメかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001a72"
   },
   {
    "id": "vm579_001ac0",
@@ -992,7 +1117,9 @@
    "jp": "ん‥‥‥ふたりだけの、ナイショ‥‥‥ね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20674
   },
   {
    "id": "vm579_001afe",
@@ -1003,7 +1130,9 @@
    "jp": "ん‥‥‥ぐすっ、うれしい‥‥‥っ、よ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20248
   },
   {
    "id": "vm579_001b36",
@@ -1014,7 +1143,9 @@
    "jp": "あったかいよ‥‥‥さみしくない‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20675
   },
   {
    "id": "vm579_001b6e",
@@ -1025,7 +1156,8 @@
    "jp": "ありがと‥‥‥ラルク‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001b36"
   },
   {
    "id": "vm579_001b96",
@@ -1036,7 +1168,9 @@
    "jp": "あったかいよ‥‥‥さみしくない‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20249
   },
   {
    "id": "vm579_001bce",
@@ -1047,7 +1181,8 @@
    "jp": "ありがと‥‥‥シエラ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001b96"
   },
   {
    "id": "vm579_001bf6",
@@ -1058,7 +1193,9 @@
    "jp": "ん‥‥‥あったかいよ‥‥‥ラルク‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20676
   },
   {
    "id": "vm579_001c30",
@@ -1069,7 +1206,8 @@
    "jp": "お姉さまと‥‥‥おんなじだよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001bf6"
   },
   {
    "id": "vm579_001c64",
@@ -1080,7 +1218,9 @@
    "jp": "ん‥‥‥あったかいよ‥‥‥シエラ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20250
   },
   {
    "id": "vm579_001c9e",
@@ -1091,7 +1231,8 @@
    "jp": "お姉さまと‥‥‥おんなじだよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm579_001c64"
   }
  ]
 }

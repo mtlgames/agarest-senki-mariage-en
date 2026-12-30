@@ -90,7 +90,8 @@
    "jp": "‥‥‥すぅ‥‥‥すぅ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm577_000af2",
@@ -101,7 +102,8 @@
    "jp": "‥‥‥すぅ‥‥‥すぅ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm577_000b1a",
@@ -112,7 +114,8 @@
    "jp": "（‥‥‥ん？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm577_000b30",
@@ -123,7 +126,9 @@
    "jp": "わわわっ！？　ピアっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20612
   },
   {
    "id": "vm577_000b52",
@@ -134,7 +139,8 @@
    "jp": "なんで、俺のベッドにいるんだよ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_000b30"
   },
   {
    "id": "vm577_000b8c",
@@ -145,7 +151,8 @@
    "jp": "（しかも‥‥‥は、はいていない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm577_000bba",
@@ -156,7 +163,8 @@
    "jp": "　どころか、すっぽんぽ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_000b8c"
   },
   {
    "id": "vm577_000be8",
@@ -167,7 +175,9 @@
    "jp": "え、ピア‥‥‥いつの間にっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20205
   },
   {
    "id": "vm577_000c16",
@@ -178,7 +188,8 @@
    "jp": "（ていうか、なんで何も着てないの～！？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm577_000c54",
@@ -189,7 +200,9 @@
    "jp": "ん‥‥‥勇者くん‥‥‥おはよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20613
   },
   {
    "id": "vm577_000c82",
@@ -200,7 +213,9 @@
    "jp": "ん‥‥‥勇者ちゃん‥‥‥おはよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20206
   },
   {
    "id": "vm577_000cb4",
@@ -211,7 +226,9 @@
    "jp": "おはようじゃないって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20614
   },
   {
    "id": "vm577_000cd6",
@@ -222,7 +239,8 @@
    "jp": "今は、まだ夜だし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_000cb4"
   },
   {
    "id": "vm577_000cf8",
@@ -233,7 +251,9 @@
    "jp": "ていうか、なんでここにいるんだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20615
   },
   {
    "id": "vm577_000d2c",
@@ -244,7 +264,8 @@
    "jp": "鍵はかけておいて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_000cf8"
   },
   {
    "id": "vm577_000d4e",
@@ -255,7 +276,9 @@
    "jp": "おはようじゃないってば！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20208
   },
   {
    "id": "vm577_000d74",
@@ -266,7 +289,8 @@
    "jp": "今は、まだ夜だし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_000d4e"
   },
   {
    "id": "vm577_000d96",
@@ -277,7 +301,9 @@
    "jp": "ていうか、なんでここにいるのよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20209
   },
   {
    "id": "vm577_000dc8",
@@ -288,7 +314,8 @@
    "jp": "鍵はかけておいて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_000d96"
   },
   {
    "id": "vm577_000dea",
@@ -299,7 +326,9 @@
    "jp": "ヘアピンあれば‥‥‥勝つる？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20616
   },
   {
    "id": "vm577_000e16",
@@ -310,7 +339,9 @@
    "jp": "そういう「芸」は自慢したらダメっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20617
   },
   {
    "id": "vm577_000e4a",
@@ -321,7 +352,9 @@
    "jp": "そういう「芸」は自慢しちゃダメっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20210
   },
   {
    "id": "vm577_000e7e",
@@ -332,7 +365,9 @@
    "jp": "便利なのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20618
   },
   {
    "id": "vm577_000e98",
@@ -343,7 +378,9 @@
    "jp": "まったく、これじゃ完全に不法侵入だぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20619
   },
   {
    "id": "vm577_000ed2",
@@ -354,7 +391,9 @@
    "jp": "もうっ、これじゃ完全に不法侵入だよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20211
   },
   {
    "id": "vm577_000f0a",
@@ -365,7 +404,9 @@
    "jp": "夜這い‥‥‥って、いったほうが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20620
   },
   {
    "id": "vm577_000f38",
@@ -376,7 +417,8 @@
    "jp": "ロマンティック‥‥‥増し増し？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_000f0a"
   },
   {
    "id": "vm577_000f66",
@@ -387,7 +429,9 @@
    "jp": "ロマン増量しても、ダメなものはダメっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20212
   },
   {
    "id": "vm577_000fa0",
@@ -398,7 +442,9 @@
    "jp": "ロマンキャンセル‥‥‥ひどい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20622
   },
   {
    "id": "vm577_000fd4",
@@ -409,7 +455,9 @@
    "jp": "とにかく、自分の部屋に戻るんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20623
   },
   {
    "id": "vm577_001002",
@@ -420,7 +468,9 @@
    "jp": "とにかく、自分の部屋に戻りなさい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20213
   },
   {
    "id": "vm577_001034",
@@ -431,7 +481,9 @@
    "jp": "どうしても‥‥‥ダメ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20624
   },
   {
    "id": "vm577_001056",
@@ -442,7 +494,9 @@
    "jp": "う‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20214
   },
   {
    "id": "vm577_001066",
@@ -453,7 +507,9 @@
    "jp": "ピア、ずっと‥‥‥お姉さまに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20626
   },
   {
    "id": "vm577_001092",
@@ -464,7 +520,8 @@
    "jp": "抱っこされて、寝てたから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_001066"
   },
   {
    "id": "vm577_0010c0",
@@ -475,7 +532,9 @@
    "jp": "思い出すと‥‥‥人肌恋しくて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20627
   },
   {
    "id": "vm577_0010f4",
@@ -486,7 +545,9 @@
    "jp": "わかるけど‥‥‥一応、俺は男なんだしさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20628
   },
   {
    "id": "vm577_00112e",
@@ -497,7 +558,8 @@
    "jp": "そういうのは、やっぱダメなんだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_0010f4"
   },
   {
    "id": "vm577_001160",
@@ -508,7 +570,9 @@
    "jp": "ごめん‥‥‥本当に‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20629
   },
   {
    "id": "vm577_001186",
@@ -519,7 +583,9 @@
    "jp": "勇者くん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20630
   },
   {
    "id": "vm577_00119c",
@@ -530,7 +596,9 @@
    "jp": "とにかく、まずは服を着てくれ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20631
   },
   {
    "id": "vm577_0011c8",
@@ -541,7 +609,8 @@
    "jp": "部屋まで送っていくから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_00119c"
   },
   {
    "id": "vm577_0011ea",
@@ -552,7 +621,9 @@
    "jp": "‥‥‥ん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20632
   },
   {
    "id": "vm577_001200",
@@ -563,7 +634,9 @@
    "jp": "そしたらさ、眠るまでの間",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20633
   },
   {
    "id": "vm577_001226",
@@ -574,7 +647,8 @@
    "jp": "手だけは、つないでてやるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_001200"
   },
   {
    "id": "vm577_00124e",
@@ -585,7 +659,9 @@
    "jp": "‥‥‥いいの！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20634
   },
   {
    "id": "vm577_001268",
@@ -596,7 +672,9 @@
    "jp": "それぐらいなら、な",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20635
   },
   {
    "id": "vm577_001284",
@@ -607,7 +685,9 @@
    "jp": "ありがと‥‥‥勇者くん、優しい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20636
   },
   {
    "id": "vm577_0012bc",
@@ -618,7 +698,9 @@
    "jp": "さみしくなっちゃったんだね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20215
   },
   {
    "id": "vm577_0012e8",
@@ -629,7 +711,8 @@
    "jp": "なら、しょうがない‥‥‥か",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_0012bc"
   },
   {
    "id": "vm577_001310",
@@ -640,7 +723,9 @@
    "jp": "いいよ、一緒に寝てあげる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20216
   },
   {
    "id": "vm577_001336",
@@ -651,7 +736,9 @@
    "jp": "わ～い♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20217
   },
   {
    "id": "vm577_001344",
@@ -662,7 +749,9 @@
    "jp": "あ、でも服はちゃんと着てよね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20219
   },
   {
    "id": "vm577_001372",
@@ -673,7 +762,9 @@
    "jp": "え？　裸同士でくっついて寝るのが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20220
   },
   {
    "id": "vm577_0013a4",
@@ -684,7 +775,8 @@
    "jp": "当たり前の習慣だったのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_001372"
   },
   {
    "id": "vm577_0013d2",
@@ -695,7 +787,9 @@
    "jp": "服を着なさい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20221
   },
   {
    "id": "vm577_0013e6",
@@ -706,7 +800,8 @@
    "jp": "イヤなら、帰りなさい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_0013d2"
   },
   {
    "id": "vm577_001406",
@@ -717,7 +812,9 @@
    "jp": "妥協‥‥‥やむなし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20222
   },
   {
    "id": "vm577_00142c",
@@ -728,7 +825,9 @@
    "jp": "ピアだって女の子だもんね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20223
   },
   {
    "id": "vm577_001452",
@@ -739,7 +838,8 @@
    "jp": "さみしい時だってあるだろうし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_00142c"
   },
   {
    "id": "vm577_00147e",
@@ -750,7 +850,9 @@
    "jp": "でも、そういう時はちゃんと言ってね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20224
   },
   {
    "id": "vm577_0014b6",
@@ -761,7 +863,8 @@
    "jp": "拒んだりとか、しないから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm577_00147e"
   },
   {
    "id": "vm577_0014e4",
@@ -772,7 +875,9 @@
    "jp": "ん‥‥‥ありがと、勇者ちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20225
   }
  ]
 }

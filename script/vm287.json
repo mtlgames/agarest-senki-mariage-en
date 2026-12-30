@@ -13,7 +13,9 @@
    "jp": "‥‥‥ファルシア～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 10259
   },
   {
    "id": "vm287_001558",
@@ -24,7 +26,9 @@
    "jp": "‥‥‥アリエッタ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10260
   },
   {
    "id": "vm287_001574",
@@ -35,7 +39,8 @@
    "jp": "わぁ、久しぶりっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001558"
   },
   {
    "id": "vm287_001590",
@@ -46,7 +51,8 @@
    "jp": "彼女が？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_00159e",
@@ -57,7 +63,8 @@
    "jp": "うん、そうだよ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm287_0015b8",
@@ -68,7 +75,8 @@
    "jp": "私の親友のアリエッタ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_00159e"
   },
   {
    "id": "vm287_0015d8",
@@ -79,7 +87,8 @@
    "jp": "尼僧になる修行をしていた時に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm287_001604",
@@ -90,7 +99,8 @@
    "jp": "ずっと、色々と助けてくれたの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0015d8"
   },
   {
    "id": "vm287_001630",
@@ -101,7 +111,8 @@
    "jp": "行っておいでよ？　久しぶりだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_001662",
@@ -112,7 +123,8 @@
    "jp": "積もる話もたくさんあるだろうし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001630"
   },
   {
    "id": "vm287_001690",
@@ -123,7 +135,8 @@
    "jp": "俺は中で、シスターたちとお茶を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_0016be",
@@ -134,7 +147,8 @@
    "jp": "いただいてるからさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001690"
   },
   {
    "id": "vm287_0016da",
@@ -145,7 +159,8 @@
    "jp": "うん、ありがとう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm287_0016f4",
@@ -156,7 +171,8 @@
    "jp": "レインにも、あとで紹介するからね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0016da"
   },
   {
    "id": "vm287_001726",
@@ -167,7 +183,8 @@
    "jp": "ああ、慌てなくていいから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_00174c",
@@ -178,7 +195,8 @@
    "jp": "ゆっくりしておいで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001726"
   },
   {
    "id": "vm287_001768",
@@ -189,7 +207,9 @@
    "jp": "いってきます！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10261
   },
   {
    "id": "vm287_00177e",
@@ -200,7 +220,9 @@
    "jp": "じゃあ、改めまして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10262
   },
   {
    "id": "vm287_00179a",
@@ -211,7 +233,8 @@
    "jp": "彼がレイン‥‥‥私の旦那さまだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_00177e"
   },
   {
    "id": "vm287_0017cc",
@@ -222,7 +245,9 @@
    "jp": "レインです　うちのファルシアが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10263
   },
   {
    "id": "vm287_0017fa",
@@ -233,7 +258,8 @@
    "jp": "随分とお世話になったようで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0017cc"
   },
   {
    "id": "vm287_001822",
@@ -244,7 +270,9 @@
    "jp": "いえいえ、こちらこそ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10264
   },
   {
    "id": "vm287_001842",
@@ -255,7 +283,8 @@
    "jp": "彼女にはお世話されてばかりで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001822"
   },
   {
    "id": "vm287_00186e",
@@ -277,7 +306,9 @@
    "jp": "アリエッタと申します",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10265
   },
   {
    "id": "vm287_00189e",
@@ -288,7 +319,8 @@
    "jp": "今のところは、ここのシスターです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_00187e"
   },
   {
    "id": "vm287_0018d0",
@@ -310,7 +342,8 @@
    "jp": "今のところ？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_0018fa",
@@ -321,7 +354,8 @@
    "jp": "彼女、実家の牧場を継ぐために",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm287_001926",
@@ -332,7 +366,8 @@
    "jp": "もうすぐ、ここを発つんだって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0018fa"
   },
   {
    "id": "vm287_001952",
@@ -343,7 +378,8 @@
    "jp": "そうだったのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_001968",
@@ -354,7 +390,8 @@
    "jp": "はい、もうファルシアとは会えないかなって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_0019a6",
@@ -365,7 +402,8 @@
    "jp": "あきらめかけてたところに、報せがきて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001968"
   },
   {
    "id": "vm287_0019de",
@@ -387,7 +425,8 @@
    "jp": "本当にうれしかったんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_001a14",
@@ -398,7 +437,8 @@
    "jp": "だから、ついはしゃいでしまって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0019ee"
   },
   {
    "id": "vm287_001a42",
@@ -420,7 +460,8 @@
    "jp": "ごめんなさいね、奥さまのこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_001a7e",
@@ -431,7 +472,8 @@
    "jp": "いきなり横からさらっていってしまって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001a52"
   },
   {
    "id": "vm287_001ab6",
@@ -453,7 +495,8 @@
    "jp": "いやいや、気にしないで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_001ae8",
@@ -464,7 +507,8 @@
    "jp": "君のことは、妻から色々と聞いてたし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001ac6"
   },
   {
    "id": "vm287_001b1c",
@@ -475,7 +519,9 @@
    "jp": "ど‥‥‥どんなことですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10266
   },
   {
    "id": "vm287_001b44",
@@ -497,7 +543,8 @@
    "jp": "えーっと‥‥‥楽しく、仲よく‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_001b88",
@@ -508,7 +555,8 @@
    "jp": "それなりに無茶していたとか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001b54"
   },
   {
    "id": "vm287_001bba",
@@ -519,7 +567,8 @@
    "jp": "ふぁ～るぅしぃあ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_001be0",
@@ -541,7 +590,9 @@
    "jp": "わわっ、私‥‥‥なにか飲み物もらって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10267
   },
   {
    "id": "vm287_001c28",
@@ -552,7 +603,8 @@
    "jp": "きますからぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001bf0"
   },
   {
    "id": "vm287_001c48",
@@ -563,7 +615,9 @@
    "jp": "まったく‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10268
   },
   {
    "id": "vm287_001c5e",
@@ -574,7 +628,8 @@
    "jp": "猫っかぶりだけは相変わらずね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001c48"
   },
   {
    "id": "vm287_001c8a",
@@ -596,7 +651,8 @@
    "jp": "あ‥‥‥やっぱり、そうなのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_001cc6",
@@ -607,7 +663,8 @@
    "jp": "あ、はい　えーっと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_001cec",
@@ -618,7 +675,8 @@
    "jp": "勇者さまとお呼びしたほうが？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001cc6"
   },
   {
    "id": "vm287_001d18",
@@ -640,7 +698,8 @@
    "jp": "いいよ、レインで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_001d42",
@@ -651,7 +710,8 @@
    "jp": "じゃあ、レインさま",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_001d5e",
@@ -662,7 +722,8 @@
    "jp": "当人がいないことを幸いとして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001d42"
   },
   {
    "id": "vm287_001d8a",
@@ -684,7 +745,8 @@
    "jp": "ファルシアについての話で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_001dc0",
@@ -695,7 +757,8 @@
    "jp": "盛り上がっちゃいましょうか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001d9a"
   },
   {
    "id": "vm287_001dec",
@@ -717,7 +780,8 @@
    "jp": "ほう‥‥‥いいね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_001e16",
@@ -750,7 +814,9 @@
    "jp": "あの子と私の出会いって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10269
   },
   {
    "id": "vm287_001e86",
@@ -761,7 +827,8 @@
    "jp": "布団部屋の中だったんですよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001e5a"
   },
   {
    "id": "vm287_001eb2",
@@ -783,7 +850,8 @@
    "jp": "え！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_001ecc",
@@ -794,7 +862,8 @@
    "jp": "「教会」で暮らしていても、年頃の娘同士",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_001f06",
@@ -805,7 +874,8 @@
    "jp": "序列とか、色々とあるものなんですよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001ecc"
   },
   {
    "id": "vm287_001f3a",
@@ -827,7 +897,8 @@
    "jp": "今はこんなですけど、私、鈍くさくって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_001f82",
@@ -838,7 +909,8 @@
    "jp": "いつも先輩方に叱られてばかりでして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_001f4a"
   },
   {
    "id": "vm287_001fb6",
@@ -860,7 +932,8 @@
    "jp": "つらくて泣きたい時は、こっそりと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002000",
@@ -882,7 +955,8 @@
    "jp": "ああ、なるほどな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_00202a",
@@ -893,7 +967,8 @@
    "jp": "で、ある日、いつものように駆け込んだら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002064",
@@ -904,7 +979,8 @@
    "jp": "なんと先客がいまして‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_00202a"
   },
   {
    "id": "vm287_00208c",
@@ -926,7 +1002,8 @@
    "jp": "それが、ファルシアだったのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_0020c8",
@@ -937,7 +1014,8 @@
    "jp": "なんか、意外だな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_00209c"
   },
   {
    "id": "vm287_0020ea",
@@ -948,7 +1026,8 @@
    "jp": "あいつは、理不尽なことには絶対に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_00211c",
@@ -959,7 +1038,8 @@
    "jp": "意志を曲げない、頑固者なのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0020ea"
   },
   {
    "id": "vm287_002148",
@@ -970,7 +1050,8 @@
    "jp": "ええ、私もそう思ってました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002170",
@@ -981,7 +1062,8 @@
    "jp": "だから、びっくりしたんですけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002148"
   },
   {
    "id": "vm287_00219e",
@@ -1003,7 +1085,8 @@
    "jp": "泣いてる内容が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_0021ce",
@@ -1014,7 +1097,8 @@
    "jp": "ちょっと、私とは違ったんですよねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0021ae"
   },
   {
    "id": "vm287_002202",
@@ -1036,7 +1120,8 @@
    "jp": "と、いうと？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_002226",
@@ -1047,7 +1132,9 @@
    "jp": "『レイン‥‥‥さびしいよぉ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10270
   },
   {
    "id": "vm287_00225a",
@@ -1058,7 +1145,8 @@
    "jp": "　会いたいよぉ、レイーン‥‥‥っ』",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002226"
   },
   {
    "id": "vm287_00228e",
@@ -1080,7 +1168,8 @@
    "jp": "なっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_0022ac",
@@ -1091,7 +1180,8 @@
    "jp": "イーリスさまに誓って、ホントの話ですよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_0022ea",
@@ -1113,7 +1203,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_00230e",
@@ -1124,7 +1215,8 @@
    "jp": "あんまりつらそうだったから、声をかけて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002348",
@@ -1135,7 +1227,8 @@
    "jp": "それから、二人で一緒にいることが増えて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_00230e"
   },
   {
    "id": "vm287_002382",
@@ -1157,7 +1250,8 @@
    "jp": "今に至るというわけです、はい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_0023be",
@@ -1179,7 +1273,8 @@
    "jp": "そうだったのか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_0023ee",
@@ -1190,7 +1285,8 @@
    "jp": "ですから、私、レインさまに会えて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002420",
@@ -1201,7 +1297,8 @@
    "jp": "貴方の隣にいるあの子のことを見て",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0023ee"
   },
   {
    "id": "vm287_002452",
@@ -1223,7 +1320,8 @@
    "jp": "本当に‥‥‥安心したんですよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_00248e",
@@ -1245,7 +1343,8 @@
    "jp": "アリエッタさん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_0024be",
@@ -1256,7 +1355,8 @@
    "jp": "お節介かも知れませんけれど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_0024e6",
@@ -1267,7 +1367,8 @@
    "jp": "あの子、強がりなだけで脆いんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0024be"
   },
   {
    "id": "vm287_002518",
@@ -1289,7 +1390,9 @@
    "jp": "だから、大事にしてあげてください",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10271
   },
   {
    "id": "vm287_00255a",
@@ -1300,7 +1403,8 @@
    "jp": "最後の瞬間まで、ずっと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002528"
   },
   {
    "id": "vm287_002586",
@@ -1322,7 +1426,9 @@
    "jp": "どうか、よろしくお願いします！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10272
   },
   {
    "id": "vm287_0025c4",
@@ -1344,7 +1450,8 @@
    "jp": "ああ、わかってるつもりだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_0025fc",
@@ -1355,7 +1462,8 @@
    "jp": "ありがとう、アリエッタさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0025d4"
   },
   {
    "id": "vm287_002624",
@@ -1366,7 +1474,8 @@
    "jp": "レインさま‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_00263e",
@@ -1377,7 +1486,8 @@
    "jp": "いえ、今だけはあえて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002624"
   },
   {
    "id": "vm287_002666",
@@ -1399,7 +1509,9 @@
    "jp": "勇者さま、魔①討伐の旅の中で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10273
   },
   {
    "id": "vm287_0026a2",
@@ -1410,7 +1522,8 @@
    "jp": "あの子は‥‥‥どうでしたか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002676"
   },
   {
    "id": "vm287_0026ce",
@@ -1432,7 +1545,8 @@
    "jp": "立派に「乙女」の役目を果たしてました？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002718",
@@ -1443,7 +1557,8 @@
    "jp": "泣いちゃったりとか、してませんでした？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0026de"
   },
   {
    "id": "vm287_002752",
@@ -1465,7 +1580,8 @@
    "jp": "ううん、そんなことはなかったよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_002790",
@@ -1476,7 +1592,8 @@
    "jp": "ファルシアは立派に務めを果たしてくれた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_0027ca",
@@ -1487,7 +1604,8 @@
    "jp": "いつも、俺たちみんなの真ん中にいて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002790"
   },
   {
    "id": "vm287_0027fe",
@@ -1498,7 +1616,8 @@
    "jp": "勇気づけたり、時に叱ってくれたりして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_002836",
@@ -1509,7 +1628,8 @@
    "jp": "前へ進む元気を与え続けてくれてたんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0027fe"
   },
   {
    "id": "vm287_00286e",
@@ -1520,7 +1640,8 @@
    "jp": "‥‥‥本人に言うと、照れて怒るけどね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_0028a8",
@@ -1531,7 +1652,9 @@
    "jp": "あはははっ！　そっかぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10274
   },
   {
    "id": "vm287_0028d4",
@@ -1553,7 +1676,8 @@
    "jp": "うん、ちょっと安心しました‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002916",
@@ -1575,7 +1699,8 @@
    "jp": "もしかして君は、ファルシアが「乙女」に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_002960",
@@ -1586,7 +1711,8 @@
    "jp": "なったこと‥‥‥心配してくれてたのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002926"
   },
   {
    "id": "vm287_00299a",
@@ -1597,7 +1723,8 @@
    "jp": "はい‥‥‥というか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_0029c0",
@@ -1608,7 +1735,8 @@
    "jp": "むしろ、勇者さまに嫉妬していました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_00299a"
   },
   {
    "id": "vm287_0029f4",
@@ -1630,7 +1758,8 @@
    "jp": "え！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_002a0e",
@@ -1641,7 +1770,8 @@
    "jp": "気にしないでくださいな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002a30",
@@ -1652,7 +1782,8 @@
    "jp": "私が、寂しかっただけなんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002a0e"
   },
   {
    "id": "vm287_002a5c",
@@ -1674,7 +1805,8 @@
    "jp": "「乙女」に選ばれるのって、名誉だけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002aa4",
@@ -1685,7 +1817,8 @@
    "jp": "とてつもない重荷でもあるから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002a6c"
   },
   {
    "id": "vm287_002ad8",
@@ -1707,7 +1840,8 @@
    "jp": "大事な親友が選ばれた時、私ちょっぴり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002b20",
@@ -1718,7 +1852,8 @@
    "jp": "イーリスさまさえ、恨みましたもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002ae8"
   },
   {
    "id": "vm287_002b52",
@@ -1740,7 +1875,8 @@
    "jp": "ははは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_002b76",
@@ -1751,7 +1887,8 @@
    "jp": "でも、ファルシアがそうなることを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002ba8",
@@ -1762,7 +1899,8 @@
    "jp": "望んでいたのは知ってましたから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002b76"
   },
   {
    "id": "vm287_002bd6",
@@ -1784,7 +1922,8 @@
    "jp": "私、祝福してあげることしかできなくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002c1e",
@@ -1795,7 +1934,8 @@
    "jp": "いかないで、とは言えなくって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002be6"
   },
   {
    "id": "vm287_002c52",
@@ -1817,7 +1957,8 @@
    "jp": "アリエッタさん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_002c82",
@@ -1828,7 +1969,8 @@
    "jp": "改めて、お礼を言わせてください",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002cb0",
@@ -1839,7 +1981,8 @@
    "jp": "勇者さま‥‥‥いいえ、レインさま",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002c82"
   },
   {
    "id": "vm287_002ce2",
@@ -1861,7 +2004,8 @@
    "jp": "ファルシアのこと、守ってくださって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002d26",
@@ -1872,7 +2016,8 @@
    "jp": "本当にありがとうございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002cf2"
   },
   {
    "id": "vm287_002d4e",
@@ -1894,7 +2039,8 @@
    "jp": "そして、これからも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_002d84",
@@ -1905,7 +2051,8 @@
    "jp": "大事にしてあげてください",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002d5e"
   },
   {
    "id": "vm287_002daa",
@@ -1927,7 +2074,9 @@
    "jp": "どうか、よろしくお願いします！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10275
   },
   {
    "id": "vm287_002de8",
@@ -1949,7 +2098,8 @@
    "jp": "ああ、わかってるつもりだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_002e20",
@@ -1960,7 +2110,8 @@
    "jp": "ありがとう、アリエッタさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002df8"
   },
   {
    "id": "vm287_002e48",
@@ -1971,7 +2122,9 @@
    "jp": "おまちどうさまー‥‥‥って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10276
   },
   {
    "id": "vm287_002e70",
@@ -1982,7 +2135,9 @@
    "jp": "むむ‥‥‥二人とも　私がいない間に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10277
   },
   {
    "id": "vm287_002ea4",
@@ -1993,7 +2148,8 @@
    "jp": "なんだか、急に仲良くなってない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002e70"
   },
   {
    "id": "vm287_002ed6",
@@ -2004,7 +2160,9 @@
    "jp": "そりゃあもう　ファルシアの恥ずかしい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10278
   },
   {
    "id": "vm287_002f0e",
@@ -2015,7 +2173,8 @@
    "jp": "秘密で、盛り上がっちゃってましたもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002ed6"
   },
   {
    "id": "vm287_002f46",
@@ -2037,7 +2196,8 @@
    "jp": "ちょっ、アリエッタ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm287_002f78",
@@ -2048,7 +2208,8 @@
    "jp": "いっ、いったいナニを話したのよぉ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002f56"
   },
   {
    "id": "vm287_002fb0",
@@ -2059,7 +2220,9 @@
    "jp": "ファルシアは可愛いなあって話だよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10279
   },
   {
    "id": "vm287_002fe2",
@@ -2070,7 +2233,8 @@
    "jp": "ね、アリエッタさん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_002fb0"
   },
   {
    "id": "vm287_003002",
@@ -2081,7 +2245,8 @@
    "jp": "ええ、勇者さまの仰るとおりですとも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_003036",
@@ -2103,7 +2268,8 @@
    "jp": "もぉーっ、二人して、ひどいよぉ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm287_00307a",
@@ -2114,7 +2280,8 @@
    "jp": "あはははははっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_003094",
@@ -2125,7 +2292,8 @@
    "jp": "ふふふ‥‥‥でも、本当に安心したよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_0030c8",
@@ -2136,7 +2304,8 @@
    "jp": "ファルシアが、幸せそうで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_003094"
   },
   {
    "id": "vm287_0030ee",
@@ -2158,7 +2327,8 @@
    "jp": "あやかって、私もせいぜい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_003124",
@@ -2169,7 +2339,8 @@
    "jp": "幸せにならなくっちゃね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0030fe"
   },
   {
    "id": "vm287_00314a",
@@ -2191,7 +2362,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_003162",
@@ -2202,7 +2374,8 @@
    "jp": "牧場を継ぐのは、彼女の旦那さまなのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm287_00319a",
@@ -2213,7 +2386,8 @@
    "jp": "つまり、結婚するっていうこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_003162"
   },
   {
    "id": "vm287_0031c6",
@@ -2224,7 +2398,8 @@
    "jp": "あ‥‥‥それは、おめでとうございます！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm287_003200",
@@ -2235,7 +2410,8 @@
    "jp": "ありがとうございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_003220",
@@ -2257,7 +2433,8 @@
    "jp": "本当は式にも出たかったんだけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm287_003268",
@@ -2268,7 +2445,8 @@
    "jp": "ううん、いいの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_00327e",
@@ -2279,7 +2457,8 @@
    "jp": "こうして、また会えたんだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_003268"
   },
   {
    "id": "vm287_0032a6",
@@ -2301,7 +2480,8 @@
    "jp": "貴方は、お腹の中の赤ちゃんと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ"
   },
   {
    "id": "vm287_0032e2",
@@ -2312,7 +2492,8 @@
    "jp": "旦那さまのことだけ、考えてなさいな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm287_0032b6"
   },
   {
    "id": "vm287_003316",
@@ -2334,7 +2515,9 @@
    "jp": "‥‥‥元気でね、ファルシア",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "アリエッタ",
+   "voice": 10280
   },
   {
    "id": "vm287_00334e",
@@ -2356,7 +2539,9 @@
    "jp": "うん‥‥‥アリエッタもね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10281
   }
  ]
 }

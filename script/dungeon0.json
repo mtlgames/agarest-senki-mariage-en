@@ -31,7 +31,9 @@
    "jp": "指定番号の会話はありません",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "lines": 1
   },
   {
    "id": "dungeon0_002e1c",
@@ -42,7 +44,8 @@
    "jp": "ただでさえ古くなってた吊り橋が",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "dungeon0_002e4a",
@@ -53,7 +56,8 @@
    "jp": "魔物にやられて落ちたのね‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_002e1c"
   },
   {
    "id": "dungeon0_002e78",
@@ -64,7 +68,9 @@
    "jp": "戻ろうか‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "lines": 1
   },
   {
    "id": "dungeon0_002e8e",
@@ -75,7 +81,9 @@
    "jp": "砂漠が燃えてるのだぁ～っ！？",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "lines": 1
   },
   {
    "id": "dungeon0_002eb9",
@@ -86,7 +94,8 @@
    "jp": "これは、普通の手段じゃ",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "dungeon0_002edb",
@@ -97,7 +106,8 @@
    "jp": "何ともできそうにないな‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_002eb9"
   },
   {
    "id": "dungeon0_002f06",
@@ -108,7 +118,8 @@
    "jp": "こんなにひどい砂嵐じゃあ、とても前に",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "dungeon0_002f3d",
@@ -119,7 +130,8 @@
    "jp": "進めませんよぉ‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_002f06"
   },
   {
    "id": "dungeon0_002f5c",
@@ -130,7 +142,8 @@
    "jp": "無理に危険の中に飛びこむことはない",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "dungeon0_002f90",
@@ -141,7 +154,8 @@
    "jp": "迂回して、別の道から進もう",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_002f5c"
   },
   {
    "id": "dungeon0_002fb8",
@@ -152,7 +166,9 @@
    "jp": "溶岩溜まりね‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "lines": 1
   },
   {
    "id": "dungeon0_002fd4",
@@ -163,7 +179,9 @@
    "jp": "仕方がない、別の道を探してみよう",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "lines": 1
   },
   {
    "id": "dungeon0_003005",
@@ -174,7 +192,8 @@
    "jp": "「封印」となっている「結界」をなんとか",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "dungeon0_00303f",
@@ -185,7 +204,8 @@
    "jp": "しなくちゃ、この先には進めないわ",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003005"
   },
   {
    "id": "dungeon0_003070",
@@ -196,7 +216,8 @@
    "jp": "手順を踏んでかけられた「封印」なら",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "dungeon0_0030a4",
@@ -207,7 +228,8 @@
    "jp": "解除するための方法もきっとあるはずだ",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003070"
   },
   {
    "id": "dungeon0_0030db",
@@ -218,7 +240,9 @@
    "jp": "それを探そう",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "lines": 1
   },
   {
    "id": "dungeon0_0030ee",
@@ -243,7 +267,9 @@
    "jp": "気づき、認めあって、確かめなさい",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "？？？",
+   "lines": 1
   },
   {
    "id": "dungeon0_003129",
@@ -254,7 +280,8 @@
    "jp": "それを見いだした時、我らは君たちを",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "？？？"
   },
   {
    "id": "dungeon0_00315d",
@@ -265,7 +292,8 @@
    "jp": "決戦の地へと誘おう‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003129"
   },
   {
    "id": "dungeon0_003182",
@@ -277,7 +305,8 @@
    "jp": "ここは通行止めじゃ！",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "？？？"
   },
   {
    "id": "dungeon0_0031a1",
@@ -289,7 +318,8 @@
    "jp": "さあ、ひき返せ！",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003182"
   },
   {
    "id": "dungeon0_0031ba",
@@ -301,7 +331,8 @@
    "jp": "（釈然とはしないけど、下手にもめるのは",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "dungeon0_0031f4",
@@ -313,7 +344,8 @@
    "jp": "　なんだかよくない気がする‥‥‥）",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0031ba"
   },
   {
    "id": "dungeon0_003228",
@@ -325,7 +357,8 @@
    "jp": "「崩落の危険あり、通行を固く禁じる」",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "dungeon0_00325f",
@@ -337,7 +370,8 @@
    "jp": "　か‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003228"
   },
   {
    "id": "dungeon0_00326f",
@@ -348,7 +382,9 @@
    "jp": "危険だからって、封鎖されてるんだろう",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon0_0032a6",
@@ -360,7 +396,8 @@
    "jp": "うん‥‥‥他の道を探そう",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "lines": 1
   },
   {
    "id": "dungeon0_0032cb",
@@ -371,7 +408,9 @@
    "jp": "危険だからって、封鎖されてるのかも",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon0_0032ff",
@@ -397,7 +436,8 @@
    "jp": "ここから先は、とても通れんぞ！",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "おじさん"
   },
   {
    "id": "dungeon0_00333a",
@@ -409,7 +449,8 @@
    "jp": "ひどい雪で、すっぽり埋まっちまったんだ",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_00330c"
   },
   {
    "id": "dungeon0_003374",
@@ -421,7 +462,9 @@
    "jp": "悪いことは言わん、戻ったほうがいい",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "おじさん",
+   "lines": 1
   },
   {
    "id": "dungeon0_0033a8",
@@ -432,7 +475,9 @@
    "jp": "‥‥‥仕方ない　戻るか",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon0_0033ca",
@@ -443,7 +488,8 @@
    "jp": "それじゃあ仕方ないよね",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "dungeon0_0033ec",
@@ -454,7 +500,8 @@
    "jp": "いったん、戻ろう‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0033ca"
   },
   {
    "id": "dungeon0_00340e",
@@ -465,7 +512,9 @@
    "jp": "まだ、先に進んでも仕方がない‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon0_003442",
@@ -477,7 +526,9 @@
    "jp": "残りの宝珠を見つけなくちゃ‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon0_003473",
@@ -488,7 +539,9 @@
    "jp": "まだ、先に進んでも仕方がないよね‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon0_0034ad",
@@ -499,7 +552,8 @@
    "jp": "封印を解く「蜃気楼の鏡」は",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "dungeon0_0034d5",
@@ -510,7 +564,8 @@
    "jp": "フェクダの領主さまが持ってるわ",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0034ad"
   },
   {
    "id": "dungeon0_003503",
@@ -521,7 +576,9 @@
    "jp": "頼めば貸してもらえるはずよ",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "lines": 1
   },
   {
    "id": "dungeon0_00352b",
@@ -533,7 +590,9 @@
    "jp": "心残りがないように‥‥‥か",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon0_003553",
@@ -544,7 +603,9 @@
    "jp": "そうだな‥‥‥うん、少し立ち止まって",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon0_00358a",
@@ -556,7 +617,8 @@
    "jp": "考えてみよう",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "lines": 1
   },
   {
    "id": "dungeon0_00359d",
@@ -567,7 +629,9 @@
    "jp": "そうだよね‥‥‥うん、少し立ち止まって",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon0_0035d7",
@@ -601,7 +665,8 @@
    "jp": "塔の内部にうずまく思念が、勇者たちの",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "簡易会話キャラ"
   },
   {
    "id": "dungeon0_00360e",
@@ -635,7 +700,8 @@
    "jp": "精神へと語りかけてくる‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0035d7"
   },
   {
    "id": "dungeon0_003639",
@@ -715,7 +781,8 @@
    "jp": "『また、イーリスさまが",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_00366b",
@@ -726,7 +793,8 @@
    "jp": "　こっそりとお出かけになられた』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003649"
   },
   {
    "id": "dungeon0_00369c",
@@ -737,7 +805,8 @@
    "jp": "『危険です、と何度言っても、ちっとも",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_0036d3",
@@ -748,7 +817,8 @@
    "jp": "　お改めになってくださらない』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_00369c"
   },
   {
    "id": "dungeon0_003701",
@@ -759,7 +829,8 @@
    "jp": "『まあ、島のネコたちと遊んでいるだけなら",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_00373e",
@@ -770,7 +841,8 @@
    "jp": "　目をつむってあげたいのですが‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003701"
   },
   {
    "id": "dungeon0_003778",
@@ -781,7 +853,8 @@
    "jp": "『何か起こってしまう前に、アルマナ様に",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_0037b2",
@@ -792,7 +865,8 @@
    "jp": "　叱っていただくべきかもしれません』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003778"
   },
   {
    "id": "dungeon0_0037e9",
@@ -803,7 +877,9 @@
    "jp": "『パンを焦がした日",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録",
+   "lines": 1
   },
   {
    "id": "dungeon0_003805",
@@ -815,7 +891,8 @@
    "jp": "　「番人」ネプリナが記す』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "lines": 1
   },
   {
    "id": "dungeon0_00382d",
@@ -862,7 +939,9 @@
    "jp": "『夢をみました‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念",
+   "lines": 1
   },
   {
    "id": "dungeon0_003865",
@@ -873,7 +952,8 @@
    "jp": "『真っ赤な炎が、私を不意に包み込んで",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_00389c",
@@ -884,7 +964,8 @@
    "jp": "　そのまま、さらっていってしまう夢』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003865"
   },
   {
    "id": "dungeon0_0038d3",
@@ -895,7 +976,8 @@
    "jp": "『びっくりして目を醒ましても、なかなか",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_00390d",
@@ -906,7 +988,8 @@
    "jp": "　動悸が鳴り止まなくて‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0038d3"
   },
   {
    "id": "dungeon0_00393b",
@@ -917,7 +1000,8 @@
    "jp": "『でも、イヤなワケじゃなくて‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_00396f",
@@ -928,7 +1012,8 @@
    "jp": "　なんだか、もやもやとして‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_00393b"
   },
   {
    "id": "dungeon0_0039a3",
@@ -939,7 +1024,8 @@
    "jp": "『だから、散歩に出てみたんです",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_0039d1",
@@ -950,7 +1036,8 @@
    "jp": "　ネプリナの目を盗んで、こっそりと』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0039a3"
   },
   {
    "id": "dungeon0_003a08",
@@ -961,7 +1048,9 @@
    "jp": "『‥‥‥‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念",
+   "lines": 1
   },
   {
    "id": "dungeon0_003a21",
@@ -972,7 +1061,8 @@
    "jp": "『言いつけ‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_003a3a",
@@ -983,7 +1073,8 @@
    "jp": "　破るんじゃなかった‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003a21"
   },
   {
    "id": "dungeon0_003a65",
@@ -994,7 +1085,9 @@
    "jp": "『恐れていた事態が起きてしまった‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録",
+   "lines": 1
   },
   {
    "id": "dungeon0_003aa2",
@@ -1005,7 +1098,8 @@
    "jp": "『厳罰覚悟で、アルマナさまに",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_003acd",
@@ -1016,7 +1110,8 @@
    "jp": "　ご報告をしたところ‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003aa2"
   },
   {
    "id": "dungeon0_003af8",
@@ -1027,7 +1122,8 @@
    "jp": "『信じられないお言葉をのたまわった",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_003b2c",
@@ -1038,7 +1134,8 @@
    "jp": "　とても、ここには記したくない』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003af8"
   },
   {
    "id": "dungeon0_003b5d",
@@ -1049,7 +1146,8 @@
    "jp": "『はあ‥‥‥バレなきゃいいって‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_003b94",
@@ -1060,7 +1158,8 @@
    "jp": "　そりゃそうですが‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003b5d"
   },
   {
    "id": "dungeon0_003bbc",
@@ -1071,7 +1170,8 @@
    "jp": "『なんだかんだいって、あの御方は",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_003bed",
@@ -1082,7 +1182,8 @@
    "jp": "　イーリスさまが可愛くて仕方ないんだ』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003bbc"
   },
   {
    "id": "dungeon0_003c27",
@@ -1093,7 +1194,9 @@
    "jp": "『まあ‥‥‥私もなんですけど‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録",
+   "lines": 1
   },
   {
    "id": "dungeon0_003c5e",
@@ -1104,7 +1207,9 @@
    "jp": "『頭痛が痛い日／「番人」ネプリナが記す』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録",
+   "lines": 1
   },
   {
    "id": "dungeon0_003c9b",
@@ -1115,7 +1220,8 @@
    "jp": "『あの人のことなんて、大っ嫌い！",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_003ccc",
@@ -1126,7 +1232,8 @@
    "jp": "　どうして、言うことを聞かないの！？』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003c9b"
   },
   {
    "id": "dungeon0_003d06",
@@ -1137,7 +1244,9 @@
    "jp": "『こんなにも心配しているのに‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念",
+   "lines": 1
   },
   {
    "id": "dungeon0_003d3d",
@@ -1148,7 +1257,8 @@
    "jp": "『力もない、定命の者なのに‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_003d6e",
@@ -1159,7 +1269,8 @@
    "jp": "　他の誰かのために命を賭けて‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003d3d"
   },
   {
    "id": "dungeon0_003da5",
@@ -1170,7 +1281,9 @@
    "jp": "『まっすぐで‥‥‥ワガママで‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念",
+   "lines": 1
   },
   {
    "id": "dungeon0_003ddc",
@@ -1181,7 +1294,8 @@
    "jp": "『うん‥‥‥そうだよね‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_003e07",
@@ -1192,7 +1306,8 @@
    "jp": "　ここから出られない、私は‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003ddc"
   },
   {
    "id": "dungeon0_003e3b",
@@ -1203,7 +1318,8 @@
    "jp": "『せめて、あの人の力になりたい",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_003e69",
@@ -1214,7 +1330,8 @@
    "jp": "　あの人に「力」を授けてあげたい』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003e3b"
   },
   {
    "id": "dungeon0_003e9d",
@@ -1225,7 +1342,8 @@
    "jp": "『どんな苦難も切り開いていける",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_003ecb",
@@ -1236,7 +1354,8 @@
    "jp": "　そんな強い「力」を‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003e9d"
   },
   {
    "id": "dungeon0_003ef6",
@@ -1247,7 +1366,8 @@
    "jp": "『あの人と過ごす時間が、幸せすぎて",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_003f2a",
@@ -1258,7 +1378,8 @@
    "jp": "　なんだか、とてもこわい‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003ef6"
   },
   {
    "id": "dungeon0_003f5b",
@@ -1269,7 +1390,8 @@
    "jp": "『なにもかも忘れて、全てを委ねて",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_003f8c",
@@ -1280,7 +1402,8 @@
    "jp": "　しまいたくなる、そんな自分が』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003f5b"
   },
   {
    "id": "dungeon0_003fbd",
@@ -1291,7 +1414,8 @@
    "jp": "『ああ、アルマナさま‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_003fe5",
@@ -1302,7 +1426,8 @@
    "jp": "　こんな私を、強くお叱りください』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_003fbd"
   },
   {
    "id": "dungeon0_004019",
@@ -1313,7 +1438,8 @@
    "jp": "『それとも‥‥‥この甘くて苦い痛みこそが",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_004056",
@@ -1324,7 +1450,8 @@
    "jp": "　貴方のお与えになった罰なのでしょうか？』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004019"
   },
   {
    "id": "dungeon0_004096",
@@ -1335,7 +1462,8 @@
    "jp": "『覚悟していたとはいえ、その日が",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_0040c7",
@@ -1346,7 +1474,8 @@
    "jp": "　やってきてしまった‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004096"
   },
   {
    "id": "dungeon0_0040f2",
@@ -1357,7 +1486,9 @@
    "jp": "『けれど私は、もう反対などしない』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録",
+   "lines": 1
   },
   {
    "id": "dungeon0_004126",
@@ -1368,7 +1499,8 @@
    "jp": "『それだけの覚悟で、あの方は",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004151",
@@ -1379,7 +1511,8 @@
    "jp": "　私に全てを話してくれたのだから』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004126"
   },
   {
    "id": "dungeon0_004185",
@@ -1390,7 +1523,8 @@
    "jp": "『御座所たる、この「虹の尖塔」を",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_0041b6",
@@ -1401,7 +1535,8 @@
    "jp": "　番人として守り続けることだ』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004185"
   },
   {
    "id": "dungeon0_0041e4",
@@ -1412,7 +1547,8 @@
    "jp": "『少しでも長く、あの方が幸せな時間の中に",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004221",
@@ -1423,7 +1559,8 @@
    "jp": "　いられるように‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0041e4"
   },
   {
    "id": "dungeon0_004246",
@@ -1434,7 +1571,8 @@
    "jp": "『イーリスさま‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004265",
@@ -1445,7 +1583,8 @@
    "jp": "　どうか、どうか‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004246"
   },
   {
    "id": "dungeon0_00428a",
@@ -1456,7 +1595,9 @@
    "jp": "『朝まで泣いた日",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録",
+   "lines": 1
   },
   {
    "id": "dungeon0_0042a3",
@@ -1467,7 +1608,8 @@
    "jp": "『「９代目」‥‥‥「鉄拳の勇者」",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_0042d4",
@@ -1478,7 +1620,8 @@
    "jp": "　トドメの一撃に繰り出す以外は』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0042a3"
   },
   {
    "id": "dungeon0_004305",
@@ -1489,7 +1632,8 @@
    "jp": "『なぜか「虹の剣」を使わない変わり者",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_00433c",
@@ -1500,7 +1644,8 @@
    "jp": "　なのに強いから、文句がつけられない』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004305"
   },
   {
    "id": "dungeon0_004376",
@@ -1520,7 +1665,9 @@
    "jp": "『「番人」ネプリナが記す』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録",
+   "lines": 1
   },
   {
    "id": "dungeon0_00439e",
@@ -1531,7 +1678,8 @@
    "jp": "『使い手に応じて「①器」はふさわしき",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_0043d5",
@@ -1542,7 +1690,8 @@
    "jp": "　形をとると、話には聞いていたが‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_00439e"
   },
   {
    "id": "dungeon0_004412",
@@ -1553,7 +1702,8 @@
    "jp": "『「１１代目」‥‥‥「双剣の勇者」の",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004449",
@@ -1564,7 +1714,8 @@
    "jp": "　二刀流は、見事としかいえなかった』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004412"
   },
   {
    "id": "dungeon0_004480",
@@ -1575,7 +1726,8 @@
    "jp": "『ヤマトで育てられたからこその",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_0044ae",
@@ -1586,7 +1738,8 @@
    "jp": "　異風の才能なのであろうか』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004480"
   },
   {
    "id": "dungeon0_0044d9",
@@ -1597,7 +1750,8 @@
    "jp": "『「６４代目」の勇者は変わり者",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004507",
@@ -1608,7 +1762,8 @@
    "jp": "　戦うことより、造ることに執心で』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0044d9"
   },
   {
    "id": "dungeon0_00453b",
@@ -1619,7 +1774,8 @@
    "jp": "『旅の先々でイーリスさまのほこらを",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_00456f",
@@ -1630,7 +1786,8 @@
    "jp": "　丁寧に修繕していってくれた』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_00453b"
   },
   {
    "id": "dungeon0_00459d",
@@ -1641,7 +1798,9 @@
    "jp": "『その匠の技に感謝‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録",
+   "lines": 1
   },
   {
    "id": "dungeon0_0045c5",
@@ -1652,7 +1811,8 @@
    "jp": "『「羽衣」は力の解放と共に段階的に消失する",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004605",
@@ -1663,7 +1823,8 @@
    "jp": "　はずなのだが、「８１代目」にいた乙女は』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0045c5"
   },
   {
    "id": "dungeon0_004645",
@@ -1674,7 +1835,8 @@
    "jp": "『なぜか、まとめて脱げた変わり者だった",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_00467f",
@@ -1685,7 +1847,8 @@
    "jp": "　代わりに、パワーもケタ外れだったけれど』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004645"
   },
   {
    "id": "dungeon0_0046bf",
@@ -1696,7 +1859,8 @@
    "jp": "『年下の勇者が、目の遣り場に困っているフリ",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_0046ff",
@@ -1707,7 +1871,8 @@
    "jp": "　をしてたのが、今でも印象的である‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0046bf"
   },
   {
    "id": "dungeon0_00473f",
@@ -1718,7 +1883,8 @@
    "jp": "『「２６代目」の「炎の勇者」は強かった",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004779",
@@ -1729,7 +1895,8 @@
    "jp": "　けれど、同じくらいにやかましかった』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_00473f"
   },
   {
    "id": "dungeon0_0047b3",
@@ -1740,7 +1907,8 @@
    "jp": "『気合い充分とはいえ、あれでは暑苦しくて",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_0047f0",
@@ -1751,7 +1919,8 @@
    "jp": "　乙女たちも辟易してるのでは、と思ったが』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0047b3"
   },
   {
    "id": "dungeon0_004830",
@@ -1762,7 +1931,8 @@
    "jp": "『慣れたもので、涼しげな顔でつき従っていた",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004870",
@@ -1773,7 +1943,8 @@
    "jp": "　あの境地には、自分はきっと至れない‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004830"
   },
   {
    "id": "dungeon0_0048b0",
@@ -1784,7 +1955,8 @@
    "jp": "『「５７代目」は「迷子の勇者」",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_0048de",
@@ -1795,7 +1967,8 @@
    "jp": "　乙女たちがそう呼ぶのだから仕方ない』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0048b0"
   },
   {
    "id": "dungeon0_004918",
@@ -1806,7 +1979,8 @@
    "jp": "『ふらっと急にいなくなって、心配ばかり",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004952",
@@ -1817,7 +1991,8 @@
    "jp": "　かけるのだそうだ』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004918"
   },
   {
    "id": "dungeon0_004971",
@@ -1828,7 +2003,8 @@
    "jp": "『が、大事な場面には絶対に間に合うという",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_0049ae",
@@ -1839,7 +2015,8 @@
    "jp": "　ある意味ですごい特技をもっているとか』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004971"
   },
   {
    "id": "dungeon0_0049eb",
@@ -1850,7 +2027,9 @@
    "jp": "『‥‥‥ワザとじゃないだろうな？』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録",
+   "lines": 1
   },
   {
    "id": "dungeon0_004a1f",
@@ -1861,7 +2040,8 @@
    "jp": "『「４２代目」‥‥‥「黄昏の勇者」",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004a53",
@@ -1872,7 +2052,8 @@
    "jp": "　無口で、勇者らしからぬ存在感の薄さ』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004a1f"
   },
   {
    "id": "dungeon0_004a8d",
@@ -1883,7 +2064,8 @@
    "jp": "『だが音も立てず、背後から敵を仕留める様は",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004acd",
@@ -1894,7 +2076,8 @@
    "jp": "　見ているだけでも、ぞっとする迫力だった』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004a8d"
   },
   {
    "id": "dungeon0_004b0d",
@@ -1905,7 +2088,8 @@
    "jp": "『母親にあたる乙女が、ヤマトのクノイチ",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004b47",
@@ -1916,7 +2100,8 @@
    "jp": "　だったらしい‥‥‥納得だ』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004b0d"
   },
   {
    "id": "dungeon0_004b72",
@@ -1927,7 +2112,8 @@
    "jp": "『「７３代目」にいた乙女は、おそらく歴代",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004baf",
@@ -1938,7 +2124,8 @@
    "jp": "　最強の食いしんぼうといえるであろう』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004b72"
   },
   {
    "id": "dungeon0_004be9",
@@ -1949,7 +2136,8 @@
    "jp": "『行動食と称して、ひっきりなしに口元を",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004c23",
@@ -1960,7 +2148,8 @@
    "jp": "　もぐもぐさせていた』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004be9"
   },
   {
    "id": "dungeon0_004c45",
@@ -1971,7 +2160,8 @@
    "jp": "『ちっこい身体で大斧を振り回す、その身体は",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004c85",
@@ -1982,7 +2172,8 @@
    "jp": "　きっと、ソーセージでできていた気がする』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004c45"
   },
   {
    "id": "dungeon0_004cc5",
@@ -1993,7 +2184,8 @@
    "jp": "『「仮面の勇者」なんて実在しまいと思って",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004d02",
@@ -2004,7 +2196,8 @@
    "jp": "　いたけれど、それは甘い認識だった』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004cc5"
   },
   {
    "id": "dungeon0_004d39",
@@ -2015,7 +2208,8 @@
    "jp": "『「６９代目」がそうだった",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004d61",
@@ -2026,7 +2220,8 @@
    "jp": "　深い理由があるのかと思っていたら",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004d39"
   },
   {
    "id": "dungeon0_004d95",
@@ -2037,7 +2232,8 @@
    "jp": "『そうでもなかったから、真相を知った時は",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004dd2",
@@ -2048,7 +2244,8 @@
    "jp": "　ひどく脱力した覚えがある‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004d95"
   },
   {
    "id": "dungeon0_004e06",
@@ -2059,7 +2256,8 @@
    "jp": "『「２２代目」‥‥‥「連星の勇者」‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_004e43",
@@ -2070,7 +2268,8 @@
    "jp": "　初めての、双子の「勇者」たち‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004e06"
   },
   {
    "id": "dungeon0_004e7d",
@@ -2081,7 +2280,8 @@
    "jp": "『勝ち気で涙もろい姉と、人見知りだけれど",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_004eba",
@@ -2092,7 +2292,8 @@
    "jp": "　強くて正しい心をもっていた弟‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004e7d"
   },
   {
    "id": "dungeon0_004ef4",
@@ -2103,7 +2304,8 @@
    "jp": "『それぞれの子供たちは、世代を越えて",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_004f2b",
@@ -2114,7 +2316,8 @@
    "jp": "　また新たな「勇者」と「乙女」となって』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004ef4"
   },
   {
    "id": "dungeon0_004f68",
@@ -2125,7 +2328,8 @@
    "jp": "『より強く、まぶしく‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_004f90",
@@ -2136,7 +2340,8 @@
    "jp": "　輝いてくれました‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004f68"
   },
   {
    "id": "dungeon0_004fb8",
@@ -2147,7 +2352,8 @@
    "jp": "『数多くの勇者と乙女たちを見ていると",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_004fef",
@@ -2158,7 +2364,8 @@
    "jp": "　おかしな法則に気づくことがある』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_004fb8"
   },
   {
    "id": "dungeon0_005023",
@@ -2169,7 +2376,8 @@
    "jp": "『そのひとつ‥‥‥反抗的な態度をみせる",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録"
   },
   {
    "id": "dungeon0_00505d",
@@ -2180,7 +2388,8 @@
    "jp": "　乙女ほど、勇者と結ばれるケースが多い』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005023"
   },
   {
    "id": "dungeon0_00509a",
@@ -2191,7 +2400,9 @@
    "jp": "『なぜだろう？　ひどく理解に苦しむ』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の記録",
+   "lines": 1
   },
   {
    "id": "dungeon0_0050d1",
@@ -2202,7 +2413,8 @@
    "jp": "『「１９代目」‥‥‥「落日の勇者」‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_00510e",
@@ -2213,7 +2425,8 @@
    "jp": "　病の身でありながら、それを隠し続けて』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0050d1"
   },
   {
    "id": "dungeon0_00514b",
@@ -2224,7 +2437,8 @@
    "jp": "『旅の半ばで死した貴方は、けれども",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_00517f",
@@ -2235,7 +2449,8 @@
    "jp": "　行く先々で、傷ついた人々を癒し続けた』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_00514b"
   },
   {
    "id": "dungeon0_0051bc",
@@ -2246,7 +2461,8 @@
    "jp": "『魔①と相まみえることはなくても",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念"
   },
   {
    "id": "dungeon0_0051ed",
@@ -2257,7 +2473,8 @@
    "jp": "　貴方もまた、まぎれもない「勇者」でした』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0051bc"
   },
   {
    "id": "dungeon0_00522d",
@@ -2268,7 +2485,9 @@
    "jp": "『ありがとう‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "イーリスの思念",
+   "lines": 1
   },
   {
    "id": "dungeon0_00524c",
@@ -2307,7 +2526,8 @@
    "jp": "『忌々しき、あの「蜃気楼の鏡」の出所は",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_005296",
@@ -2318,7 +2538,8 @@
    "jp": "　ここであったか！！！』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_00525c"
   },
   {
    "id": "dungeon0_0052bb",
@@ -2329,7 +2550,8 @@
    "jp": "『返す返すも、気づくのが遅れたのが",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_0052ef",
@@ -2340,7 +2562,8 @@
    "jp": "　悔やまれる‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0052bb"
   },
   {
    "id": "dungeon0_00530e",
@@ -2351,7 +2574,8 @@
    "jp": "『だが、これで終わりだ！",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_005333",
@@ -2362,7 +2586,8 @@
    "jp": "　この地は、我が怨念によって覆いつくす！』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_00530e"
   },
   {
    "id": "dungeon0_005373",
@@ -2373,7 +2598,8 @@
    "jp": "『もはや、何者も見ることさえできまい",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_0053aa",
@@ -2384,7 +2610,8 @@
    "jp": "　再び、イーリスの加護が甦らぬかぎりは』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005373"
   },
   {
    "id": "dungeon0_0053e7",
@@ -2395,7 +2622,9 @@
    "jp": "『そう‥‥‥永遠にな‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念",
+   "lines": 1
   },
   {
    "id": "dungeon0_005412",
@@ -2406,7 +2635,8 @@
    "jp": "『「７代目」‥‥‥「暁の勇者」か‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_00544c",
@@ -2417,7 +2647,8 @@
    "jp": "　おぼえてるぜェ、しっかりとなァ』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005412"
   },
   {
    "id": "dungeon0_005480",
@@ -2428,7 +2659,8 @@
    "jp": "『こしゃくな光で、この俺の最初の「器」を",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_0054bd",
@@ -2439,7 +2671,8 @@
    "jp": "　焼きつくしやがったからなァッ！！』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005480"
   },
   {
    "id": "dungeon0_0054f4",
@@ -2450,7 +2683,8 @@
    "jp": "『ま、いい勉強になったさ‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_005522",
@@ -2461,7 +2695,8 @@
    "jp": "　おかげで俺も、用意周到になったんだよ』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0054f4"
   },
   {
    "id": "dungeon0_00555f",
@@ -2472,7 +2707,8 @@
    "jp": "『もう二度と不覚はとらねぇよ",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_00558a",
@@ -2483,7 +2719,8 @@
    "jp": "　イヒヒヒヒヒヒヒ‥‥‥ッ』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_00555f"
   },
   {
    "id": "dungeon0_0055b5",
@@ -2494,7 +2731,8 @@
    "jp": "『「３１代目」‥‥‥こいつは、カスだよ",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_0055ef",
@@ -2505,7 +2743,8 @@
    "jp": "　最後の最後で、豹変したもんね』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0055b5"
   },
   {
    "id": "dungeon0_005620",
@@ -2516,7 +2755,8 @@
    "jp": "『我が身可愛さに、乙女を楯にするとは",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_005657",
@@ -2527,7 +2767,8 @@
    "jp": "　「勇者」が聞いて呆れるよねえ‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005620"
   },
   {
    "id": "dungeon0_005691",
@@ -2538,7 +2779,8 @@
    "jp": "『他の連中は気づいてなかったみたいだけど",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_0056ce",
@@ -2549,7 +2791,8 @@
    "jp": "　魔①たるボクの目はごまかせないよ？』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005691"
   },
   {
    "id": "dungeon0_005708",
@@ -2560,7 +2803,8 @@
    "jp": "『夢で毎晩、罵ってあげたら、ひいひい泣いて",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_005748",
@@ -2571,7 +2815,8 @@
    "jp": "　みっともないったらありゃしなかったっけ』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005708"
   },
   {
    "id": "dungeon0_005788",
@@ -2582,7 +2827,9 @@
    "jp": "『あっははははははは♪』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念",
+   "lines": 1
   },
   {
    "id": "dungeon0_0057ad",
@@ -2613,7 +2860,8 @@
    "jp": "『ふざけるな！　ふざけるな！！",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の思念"
   },
   {
    "id": "dungeon0_0057eb",
@@ -2624,7 +2872,8 @@
    "jp": "　ふざけるなああぁぁぁぁ～ッ！！！』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0057bd"
   },
   {
    "id": "dungeon0_005822",
@@ -2635,7 +2884,8 @@
    "jp": "『許せない！　絶対に許せない！！",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の思念"
   },
   {
    "id": "dungeon0_005853",
@@ -2646,7 +2896,8 @@
    "jp": "　いくら正しくったって、許せない！！！』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005822"
   },
   {
    "id": "dungeon0_005890",
@@ -2657,7 +2908,8 @@
    "jp": "『ならばどうして、貴方がたは地上に",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の思念"
   },
   {
    "id": "dungeon0_0058c4",
@@ -2668,7 +2920,8 @@
    "jp": "　あの方たちを遣わしたんだ！？！？』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005890"
   },
   {
    "id": "dungeon0_0058fb",
@@ -2679,7 +2932,9 @@
    "jp": "『あっははは‥‥‥ははははは‥‥‥っ』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の思念",
+   "lines": 1
   },
   {
    "id": "dungeon0_005935",
@@ -2690,7 +2945,8 @@
    "jp": "『それでも‥‥‥私だけは‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の思念"
   },
   {
    "id": "dungeon0_005963",
@@ -2701,7 +2957,8 @@
    "jp": "　あの人の味方‥‥‥ずっと‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005935"
   },
   {
    "id": "dungeon0_005997",
@@ -2712,7 +2969,8 @@
    "jp": "『こうるさいハネムシが、ようやく",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_0059c8",
@@ -2723,7 +2981,8 @@
    "jp": "　静かになった‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005997"
   },
   {
    "id": "dungeon0_0059ea",
@@ -2734,7 +2993,8 @@
    "jp": "『我を前に、情愛を説くなどとは笑止千万！",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念"
   },
   {
    "id": "dungeon0_005a27",
@@ -2745,7 +3005,8 @@
    "jp": "　欠片も残さず、消し去ってやろう！！』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_0059ea"
   },
   {
    "id": "dungeon0_005a61",
@@ -2756,7 +3017,9 @@
    "jp": "『ギャッハハハハハハハハハ‥‥‥！！！』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念",
+   "lines": 1
   },
   {
    "id": "dungeon0_005a9e",
@@ -2767,7 +3030,9 @@
    "jp": "『テメーじゃさ‥‥‥意味ねーんだよ‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①の思念",
+   "lines": 1
   },
   {
    "id": "dungeon0_005ade",
@@ -2778,7 +3043,8 @@
    "jp": "『もう‥‥‥疲れました‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の思念"
   },
   {
    "id": "dungeon0_005b09",
@@ -2789,7 +3055,8 @@
    "jp": "　ごめんなさい‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005ade"
   },
   {
    "id": "dungeon0_005b2b",
@@ -2800,7 +3067,8 @@
    "jp": "『守りきれない‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の思念"
   },
   {
    "id": "dungeon0_005b4a",
@@ -2811,7 +3079,8 @@
    "jp": "　待ってて‥‥‥あげられない‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005b2b"
   },
   {
    "id": "dungeon0_005b81",
@@ -2822,7 +3091,8 @@
    "jp": "『魔①‥‥‥なんて仕打ち‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の思念"
   },
   {
    "id": "dungeon0_005baf",
@@ -2833,7 +3103,8 @@
    "jp": "　あんまりすぎる‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005b81"
   },
   {
    "id": "dungeon0_005bd4",
@@ -2844,7 +3115,8 @@
    "jp": "『誰でもいい‥‥‥助けて‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の思念"
   },
   {
    "id": "dungeon0_005c02",
@@ -2855,7 +3127,8 @@
    "jp": "　神々は‥‥‥アテにならない‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005bd4"
   },
   {
    "id": "dungeon0_005c39",
@@ -2866,7 +3139,8 @@
    "jp": "『だから、誰か‥‥‥",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "番人の思念"
   },
   {
    "id": "dungeon0_005c58",
@@ -2877,7 +3151,8 @@
    "jp": "　助けて‥‥‥助けてあげて‥‥‥』",
    "en": "",
    "box": "dungeon0_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon0_005c39"
   }
  ]
 }

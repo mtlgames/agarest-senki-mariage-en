@@ -13,7 +13,9 @@
    "jp": "‥‥‥みんな、気をつけろ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7018
   },
   {
    "id": "vm087_0003b0",
@@ -24,7 +26,9 @@
    "jp": "ギィヒヒヒヒ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 7019
   },
   {
    "id": "vm087_0003d0",
@@ -35,7 +39,8 @@
    "jp": "どうやらこの魔物が、さっきの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm087_0003fc",
@@ -46,7 +51,8 @@
    "jp": "森のヌシを倒したヤツみたいね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm087_0003d0"
   },
   {
    "id": "vm087_000428",
@@ -57,7 +63,8 @@
    "jp": "静かに暮らしてた動物たちをいじめる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm087_00045c",
@@ -68,7 +75,8 @@
    "jp": "なんて、絶対に許せないのだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm087_000428"
   },
   {
    "id": "vm087_000488",
@@ -79,7 +87,8 @@
    "jp": "勇者さま、ご指示を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm087_0004a4",
@@ -90,7 +99,8 @@
    "jp": "こいつを倒して、森の平和を取り戻す",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm087_0004d8",
@@ -101,7 +111,8 @@
    "jp": "村の人たちが安心できるように",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm087_0004a4"
   },
   {
    "id": "vm087_000504",
@@ -112,7 +123,8 @@
    "jp": "そして‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm087_000518",
@@ -123,7 +135,8 @@
    "jp": "この森を必死に守ろうとして戦った主の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm087_000550",
@@ -134,7 +147,8 @@
    "jp": "無念を晴らす‥‥‥ですよね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm087_000518"
   },
   {
    "id": "vm087_00057c",
@@ -145,7 +159,9 @@
    "jp": "ああ、せめてもの手向けだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7020
   },
   {
    "id": "vm087_0005a2",
@@ -156,7 +172,8 @@
    "jp": "みんな、行くぞっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm087_00057c"
   },
   {
    "id": "vm087_0005c2",
@@ -167,7 +184,9 @@
    "jp": "はいっ、勇者さま！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "乙女たち",
+   "voice": 7024
   },
   {
    "id": "vm087_0005de",

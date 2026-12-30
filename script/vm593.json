@@ -90,7 +90,9 @@
    "jp": "ねえ、勇者さま",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19518
   },
   {
    "id": "vm593_001016",
@@ -101,7 +103,8 @@
    "jp": "お買い物につきあってくれません？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_001000"
   },
   {
    "id": "vm593_001048",
@@ -112,7 +115,8 @@
    "jp": "いいけど、何を買いに行くんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_001076",
@@ -123,7 +127,9 @@
    "jp": "えっへへ～♪　ボク、今日は食事当番でして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19519
   },
   {
    "id": "vm593_0010b4",
@@ -134,7 +140,8 @@
    "jp": "おいしいシチューを作るための材料です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_001076"
   },
   {
    "id": "vm593_0010ec",
@@ -145,7 +152,8 @@
    "jp": "おっ、いいね！　ジオレットのシチューは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_001126",
@@ -156,7 +164,8 @@
    "jp": "めちゃくちゃおいしいからなあ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_0010ec"
   },
   {
    "id": "vm593_00115a",
@@ -167,7 +176,8 @@
    "jp": "うん、今日の夕飯が楽しみだ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_001186",
@@ -178,7 +188,8 @@
    "jp": "じゃあ、ご期待に応えて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm593_0011a8",
@@ -189,7 +200,8 @@
    "jp": "とびっきりのを作りますねっ③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_001186"
   },
   {
    "id": "vm593_0011d4",
@@ -200,7 +212,9 @@
    "jp": "え～っと、これとこれとこれ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19520
   },
   {
    "id": "vm593_001206",
@@ -211,7 +225,8 @@
    "jp": "すみませ～ん、こっちもお願いしま～す！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_0011d4"
   },
   {
    "id": "vm593_001240",
@@ -222,7 +237,8 @@
    "jp": "か‥‥‥買い過ぎじゃないのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_00126e",
@@ -233,7 +249,8 @@
    "jp": "ていうか、俺もう、これ以上は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_00129a",
@@ -244,7 +261,8 @@
    "jp": "さすがに持ちきれないぞ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_00126e"
   },
   {
    "id": "vm593_0012c2",
@@ -255,7 +273,9 @@
    "jp": "ふむ‥‥‥じゃあ、このニンジンと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19521
   },
   {
    "id": "vm593_0012f4",
@@ -266,7 +286,8 @@
    "jp": "アスパラガスは、ここに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_0012c2"
   },
   {
    "id": "vm593_001320",
@@ -277,7 +298,8 @@
    "jp": "（む、胸の谷間に‥‥‥だとォ！？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_001354",
@@ -288,7 +310,9 @@
    "jp": "ん‥‥‥セロリもいけちゃうかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19522
   },
   {
    "id": "vm593_001386",
@@ -299,7 +323,8 @@
    "jp": "よいしょ、よいしょ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_001354"
   },
   {
    "id": "vm593_0013ae",
@@ -310,7 +335,8 @@
    "jp": "ななっ、なんちゅうトコに‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_0013e0",
@@ -321,7 +347,8 @@
    "jp": "あ、ちゃんとよく洗って使いますから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm593_001414",
@@ -332,7 +359,8 @@
    "jp": "心配しなくっていいですよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_0013e0"
   },
   {
    "id": "vm593_00143c",
@@ -343,7 +371,8 @@
    "jp": "いや、その‥‥‥落っこちないのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_001470",
@@ -354,7 +383,9 @@
    "jp": "なんとかなるもんですよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19523
   },
   {
    "id": "vm593_001496",
@@ -365,7 +396,8 @@
    "jp": "雨の日に、傘を差したこともありますし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_001470"
   },
   {
    "id": "vm593_0014ce",
@@ -376,7 +408,8 @@
    "jp": "（すげぇ‥‥‥圧迫力、マジすげぇ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_00150c",
@@ -387,7 +420,8 @@
    "jp": "ん、ジオたんのシチュー‥‥‥美味③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm593_001540",
@@ -398,7 +432,8 @@
    "jp": "煮込みと味の加減が絶妙ですものね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm593_001572",
@@ -409,7 +444,8 @@
    "jp": "これだけは、真似できません",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_001540"
   },
   {
    "id": "vm593_00159a",
@@ -420,7 +456,8 @@
    "jp": "ミルクの風味がたまらないわ～③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm593_0015c8",
@@ -431,7 +468,9 @@
    "jp": "えへへっ♪　いっぱいあるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19524
   },
   {
    "id": "vm593_0015f4",
@@ -442,7 +481,8 @@
    "jp": "どんどん、おかわりしてよねっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_0015c8"
   },
   {
    "id": "vm593_001622",
@@ -453,7 +493,8 @@
    "jp": "って‥‥‥勇者さま？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm593_001642",
@@ -464,7 +505,8 @@
    "jp": "食べないんですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_001622"
   },
   {
    "id": "vm593_00165e",
@@ -475,7 +517,8 @@
    "jp": "いや、食べるよっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_00167e",
@@ -486,7 +529,8 @@
    "jp": "そりゃもう、どんどん食べるさ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_00165e"
   },
   {
    "id": "vm593_0016ac",
@@ -497,7 +541,8 @@
    "jp": "（食べる、けど‥‥‥ううぅ‥‥‥っ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_0016e4",
@@ -508,7 +553,8 @@
    "jp": "（ニンジンとか、セロリ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm593_001710",
@@ -519,7 +565,8 @@
    "jp": "　なんか、直視できない‥‥‥っ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm593_0016e4"
   }
  ]
 }

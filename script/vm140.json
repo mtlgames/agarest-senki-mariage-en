@@ -13,7 +13,9 @@
    "jp": "見えてきたぞ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5432
   },
   {
    "id": "vm140_000652",
@@ -24,7 +26,8 @@
    "jp": "あれが「堕ちたる聖域」だ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm140_00063c"
   },
   {
    "id": "vm140_000678",
@@ -35,7 +38,8 @@
    "jp": "かつて、イーリスさまを祀っていた大聖堂",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm140_0006b2",
@@ -46,7 +50,8 @@
    "jp": "今は‥‥‥魔①の本拠地‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm140_000678"
   },
   {
    "id": "vm140_0006de",
@@ -57,7 +62,8 @@
    "jp": "見た目からして、剣呑だわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm140_000706",
@@ -68,7 +74,8 @@
    "jp": "こりゃ、気合いを入れないと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm140_0006de"
   },
   {
    "id": "vm140_00072e",
@@ -79,7 +86,9 @@
    "jp": "にゃははっ、薫華が一番乗りぃ～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5433
   },
   {
    "id": "vm140_000762",
@@ -90,7 +99,8 @@
    "jp": "あ、おいっ！？　薫華っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm140_00078a",
@@ -101,7 +111,9 @@
    "jp": "みぎゃっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5434
   },
   {
    "id": "vm140_00079e",
@@ -112,7 +124,9 @@
    "jp": "な！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5436
   },
   {
    "id": "vm140_0007a8",
@@ -123,7 +137,9 @@
    "jp": "だ、だいじょうぶ？　薫華ちゃん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5437
   },
   {
    "id": "vm140_0007da",
@@ -134,7 +150,8 @@
    "jp": "うにゃ‥‥‥なんか‥‥‥ぶつかったぁ？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm140_00081a",
@@ -145,7 +162,8 @@
    "jp": "ぶつかった‥‥‥って、別にぶつかるような",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm140_000858",
@@ -156,7 +174,8 @@
    "jp": "ものは見当たりませんけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm140_00081a"
   },
   {
    "id": "vm140_000886",
@@ -167,7 +186,9 @@
    "jp": "そうか‥‥‥「結界」だわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5438
   },
   {
    "id": "vm140_0008ac",
@@ -178,7 +199,8 @@
    "jp": "みんなも、それぞれ教わってるでしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm140_0008e6",
@@ -189,7 +211,8 @@
    "jp": "魔①を閉じ込めておくために‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm140_0008ac"
   },
   {
    "id": "vm140_000918",
@@ -200,7 +223,8 @@
    "jp": "歴代の勇者のひとりが、乙女たちと共に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm140_000950",
@@ -211,7 +235,8 @@
    "jp": "「封印」をかけたっていう話",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm140_000918"
   },
   {
    "id": "vm140_000978",
@@ -222,7 +247,9 @@
    "jp": "ああ、そういえば！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5439
   },
   {
    "id": "vm140_000998",
@@ -233,7 +260,8 @@
    "jp": "つまり、今もそれが有効になってるのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm140_0009d0",
@@ -244,7 +272,8 @@
    "jp": "そういうことね　でなきゃ、魔①はもっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm140_000a0a",
@@ -255,7 +284,8 @@
    "jp": "好き放題に暴れ回ってるはずだもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm140_0009d0"
   },
   {
    "id": "vm140_000a3c",
@@ -266,7 +296,8 @@
    "jp": "「封印」となっている「結界」をなんとか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm140_000a76",
@@ -277,7 +308,8 @@
    "jp": "しなくちゃ、この先には進めないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm140_000a3c"
   },
   {
    "id": "vm140_000aa8",
@@ -288,7 +320,9 @@
    "jp": "ふむ、ならばＡ－ＫＵＭＡに命じて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5440
   },
   {
    "id": "vm140_000ae2",
@@ -299,7 +333,9 @@
    "jp": "いや、破壊してしまうのはダメだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5441
   },
   {
    "id": "vm140_000b10",
@@ -310,7 +346,8 @@
    "jp": "確実に、俺たちが魔①を仕留められるの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm140_000b48",
@@ -321,7 +358,8 @@
    "jp": "ならばともかく、失敗してしまったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm140_000b10"
   },
   {
    "id": "vm140_000b7c",
@@ -332,7 +370,8 @@
    "jp": "先代の配慮を無駄にしてしまいかねない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm140_000bb4",
@@ -343,7 +382,8 @@
    "jp": "あまりにリスクが大きすぎる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm140_000b7c"
   },
   {
    "id": "vm140_000bdc",
@@ -354,7 +394,8 @@
    "jp": "じゃあ、どうするのだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm140_000bfe",
@@ -365,7 +406,8 @@
    "jp": "手順を踏んでかけられた「封印」なら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm140_000c32",
@@ -376,7 +418,8 @@
    "jp": "解除するための方法もきっとあるはずだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm140_000bfe"
   },
   {
    "id": "vm140_000c6a",
@@ -387,7 +430,9 @@
    "jp": "それを探そう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5442
   }
  ]
 }

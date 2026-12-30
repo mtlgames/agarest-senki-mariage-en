@@ -90,7 +90,8 @@
    "jp": "（ファルシアの「ダイエット大作戦」も",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm216_0011f8",
@@ -101,7 +102,8 @@
    "jp": "　始まってから、それなりに経つけど）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_0011c0"
   },
   {
    "id": "vm216_001230",
@@ -112,7 +114,8 @@
    "jp": "（頃合いからして、そろそろ限界だな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm216_001264",
@@ -123,7 +126,8 @@
    "jp": "　ていうか‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_001230"
   },
   {
    "id": "vm216_001280",
@@ -134,7 +138,8 @@
    "jp": "（何もないところで転んだりとか、明らかに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm216_0012be",
@@ -145,7 +150,8 @@
    "jp": "　旅に支障も出始めてるからなあ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_001280"
   },
   {
    "id": "vm216_0012f0",
@@ -156,7 +162,8 @@
    "jp": "（差し入れでもして、やめるように説得",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm216_001328",
@@ -167,7 +174,8 @@
    "jp": "　しなくちゃな‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_0012f0"
   },
   {
    "id": "vm216_00134a",
@@ -178,7 +186,9 @@
    "jp": "おーい、ファルシア　市場でいいのを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7997
   },
   {
    "id": "vm216_00137e",
@@ -189,7 +199,8 @@
    "jp": "見かけたからさ、桃を買ってきたぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_00134a"
   },
   {
    "id": "vm216_0013b0",
@@ -200,7 +211,9 @@
    "jp": "好物だったろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7998
   },
   {
    "id": "vm216_0013c6",
@@ -211,7 +224,9 @@
    "jp": "ふぁ‥‥‥も、もも‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7999
   },
   {
    "id": "vm216_0013f4",
@@ -222,7 +237,9 @@
    "jp": "（ぶんぶんぶんぶんっ！）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8000
   },
   {
    "id": "vm216_00141a",
@@ -233,7 +250,9 @@
    "jp": "い、今ダイエット中だから‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8001
   },
   {
    "id": "vm216_00144c",
@@ -244,7 +263,8 @@
    "jp": "い、いら、いりません‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_00141a"
   },
   {
    "id": "vm216_001478",
@@ -255,7 +275,9 @@
    "jp": "そんなこと言わないでさ、食べようよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8002
   },
   {
    "id": "vm216_0014ac",
@@ -266,7 +288,9 @@
    "jp": "ふたりで食べるつもりで、たくさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8003
   },
   {
    "id": "vm216_0014de",
@@ -277,7 +301,8 @@
    "jp": "買ってきちゃったし、それに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_0014ac"
   },
   {
    "id": "vm216_001510",
@@ -288,7 +313,9 @@
    "jp": "最近、あんまり食べてないだろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8004
   },
   {
    "id": "vm216_00153e",
@@ -299,7 +326,8 @@
    "jp": "それじゃあ、旅の途中でバテちまうぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_001510"
   },
   {
    "id": "vm216_001572",
@@ -310,7 +338,9 @@
    "jp": "う、ううぅ‥‥‥でもぉ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8005
   },
   {
    "id": "vm216_00159e",
@@ -321,7 +351,9 @@
    "jp": "ほれ、剥いてやるから？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8006
   },
   {
    "id": "vm216_0015c0",
@@ -332,7 +364,8 @@
    "jp": "‥‥‥おおっ、すごい果汁たっぷりだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_00159e"
   },
   {
    "id": "vm216_0015f4",
@@ -343,7 +376,9 @@
    "jp": "ふわあぁ‥‥‥甘そうでぇ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8017
   },
   {
    "id": "vm216_001622",
@@ -354,7 +389,8 @@
    "jp": "すっごく、いい匂いだよぉ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_0015f4"
   },
   {
    "id": "vm216_001654",
@@ -365,7 +401,9 @@
    "jp": "じゅるって、果汁が‥‥‥じゅるるる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8028
   },
   {
    "id": "vm216_001688",
@@ -376,7 +414,9 @@
    "jp": "熟れてて美味しそうなヤツを選び抜いて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8038
   },
   {
    "id": "vm216_0016c0",
@@ -387,7 +427,8 @@
    "jp": "きたからな‥‥‥ほら、食べようぜ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_001688"
   },
   {
    "id": "vm216_0016f4",
@@ -398,7 +439,9 @@
    "jp": "うう‥‥‥っ、ひっく、うううう‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8039
   },
   {
    "id": "vm216_00172e",
@@ -409,7 +452,9 @@
    "jp": "おい、ファルシア！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8040
   },
   {
    "id": "vm216_00174e",
@@ -420,7 +465,9 @@
    "jp": "ひっく、レインの意地悪ぅ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8041
   },
   {
    "id": "vm216_001780",
@@ -431,7 +478,8 @@
    "jp": "私がダイエットしてるって、知っててぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_00174e"
   },
   {
    "id": "vm216_0017b8",
@@ -442,7 +490,9 @@
    "jp": "私の大好物の桃で誘惑するなんて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8042
   },
   {
    "id": "vm216_0017f0",
@@ -453,7 +503,8 @@
    "jp": "ひどい‥‥‥ひどいよぉ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_0017b8"
   },
   {
    "id": "vm216_00181c",
@@ -464,7 +515,9 @@
    "jp": "悪かったよ‥‥‥ゴメン",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8043
   },
   {
    "id": "vm216_00183e",
@@ -475,7 +528,8 @@
    "jp": "ちょっと、無神経すぎたかもしれない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_00181c"
   },
   {
    "id": "vm216_001872",
@@ -486,7 +540,9 @@
    "jp": "無理押しはやめるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8044
   },
   {
    "id": "vm216_00188e",
@@ -497,7 +553,8 @@
    "jp": "でも、せっかくだからさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_001872"
   },
   {
    "id": "vm216_0018b0",
@@ -508,7 +565,9 @@
    "jp": "剥いたこいつを、ひと口だけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8045
   },
   {
    "id": "vm216_0018d8",
@@ -519,7 +578,8 @@
    "jp": "それだったら、いいだろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_0018b0"
   },
   {
    "id": "vm216_0018fe",
@@ -530,7 +590,9 @@
    "jp": "う、うん‥‥‥気持ちは嬉しいから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8046
   },
   {
    "id": "vm216_001930",
@@ -541,7 +603,8 @@
    "jp": "じゃあ、ひと口だけ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_0018fe"
   },
   {
    "id": "vm216_001956",
@@ -552,7 +615,9 @@
    "jp": "ん‥‥‥かぷ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8047
   },
   {
    "id": "vm216_001976",
@@ -563,7 +628,9 @@
    "jp": "うんっ‥‥‥はむはむ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8048
   },
   {
    "id": "vm216_001996",
@@ -574,7 +641,9 @@
    "jp": "んう‥‥‥おいひ‥‥‥んんっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8049
   },
   {
    "id": "vm216_0019c4",
@@ -585,7 +654,9 @@
    "jp": "うーん、おいしひよぉ‥‥‥っ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8050
   },
   {
    "id": "vm216_0019f2",
@@ -596,7 +667,9 @@
    "jp": "ほらほら、汁が垂れてるぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8051
   },
   {
    "id": "vm216_001a1a",
@@ -607,7 +680,9 @@
    "jp": "だってぇ‥‥‥唇を当てただけで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8052
   },
   {
    "id": "vm216_001a48",
@@ -618,7 +693,8 @@
    "jp": "こぼれてくるんだもぉん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_001a1a"
   },
   {
    "id": "vm216_001a6a",
@@ -629,7 +705,9 @@
    "jp": "‥‥‥もう一個、いくか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8053
   },
   {
    "id": "vm216_001a90",
@@ -640,7 +718,9 @@
    "jp": "うん、ちょうだい♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8054
   },
   {
    "id": "vm216_001aac",
@@ -651,7 +731,8 @@
    "jp": "‥‥‥もっと‥‥‥♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_001a90"
   },
   {
    "id": "vm216_001acc",
@@ -662,7 +743,9 @@
    "jp": "うわああぁ～んっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8055
   },
   {
    "id": "vm216_001aec",
@@ -673,7 +756,8 @@
    "jp": "誘惑に負けて、５個も食べちゃったぁ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_001acc"
   },
   {
    "id": "vm216_001b26",
@@ -684,7 +768,9 @@
    "jp": "こんなに食べたら　横幅５倍だよぉ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8056
   },
   {
    "id": "vm216_001b60",
@@ -695,7 +781,9 @@
    "jp": "いや、それはないって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8057
   },
   {
    "id": "vm216_001b88",
@@ -706,7 +794,9 @@
    "jp": "そもそも、身体が栄養を欲しがってるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8058
   },
   {
    "id": "vm216_001bc2",
@@ -717,7 +807,8 @@
    "jp": "夢中になって食べちゃったんだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_001b88"
   },
   {
    "id": "vm216_001bf0",
@@ -728,7 +819,9 @@
    "jp": "だから、ダイエットはもうやめようぜ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8059
   },
   {
    "id": "vm216_001c28",
@@ -739,7 +832,9 @@
    "jp": "イヤったら、イヤですぅっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8060
   },
   {
    "id": "vm216_001c54",
@@ -750,7 +845,8 @@
    "jp": "もう、レインのバカぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_001c28"
   },
   {
    "id": "vm216_001c80",
@@ -761,7 +857,9 @@
    "jp": "うわああああああぁぁぁ～んっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8061
   },
   {
    "id": "vm216_001cb2",
@@ -772,7 +870,9 @@
    "jp": "ダメだったか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8062
   },
   {
    "id": "vm216_001cce",
@@ -783,7 +883,8 @@
    "jp": "（でもまあ、差し入れのぶんは食べて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm216_001d02",
@@ -794,7 +895,8 @@
    "jp": "　くれただけでも、よしとしなくちゃな）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm216_001cce"
   },
   {
    "id": "vm216_001d3c",
@@ -805,7 +907,8 @@
    "jp": "（時間をかけて‥‥‥根比べだ！）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

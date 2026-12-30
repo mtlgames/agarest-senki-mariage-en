@@ -13,7 +13,8 @@
    "jp": "な、なにごとっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm312_001250",
@@ -24,7 +25,8 @@
    "jp": "薪小屋の壁に‥‥‥大穴が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm312_00127e",
@@ -35,7 +37,9 @@
    "jp": "あ、レイン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10622
   },
   {
    "id": "vm312_001298",
@@ -46,7 +50,8 @@
    "jp": "何をやらかしたのか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm312_0012be",
@@ -57,7 +62,8 @@
    "jp": "説明してください、薫華さん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm312_001298"
   },
   {
    "id": "vm312_0012ea",
@@ -68,7 +74,8 @@
    "jp": "えと‥‥‥薪を割ってて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm312_001316",
@@ -79,7 +86,8 @@
    "jp": "積んでから運ぶのが、面倒だったので",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm312_0012ea"
   },
   {
    "id": "vm312_00134a",
@@ -90,7 +98,8 @@
    "jp": "ぽいぽいってしてたら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm312_001372",
@@ -101,7 +110,8 @@
    "jp": "勢いあまって‥‥‥にゃはははっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm312_00134a"
   },
   {
    "id": "vm312_0013a4",
@@ -112,7 +122,8 @@
    "jp": "コラあぁ～っ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm312_0013be",
@@ -123,7 +134,9 @@
    "jp": "ふにゃ‥‥‥こ、これは‥‥‥そう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10623
   },
   {
    "id": "vm312_0013f2",
@@ -134,7 +147,8 @@
    "jp": "不幸な事故というヤツなのだっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm312_0013be"
   },
   {
    "id": "vm312_001420",
@@ -145,7 +159,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm312_001434",
@@ -156,7 +171,8 @@
    "jp": "薪を投げる、薫華のコントロールが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm312_001466",
@@ -167,7 +183,8 @@
    "jp": "あまりに、神業過ぎたせいで～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm312_001434"
   },
   {
    "id": "vm312_001492",
@@ -178,7 +195,8 @@
    "jp": "壁の一点に衝撃が‥‥‥って、レイン？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm312_0014ca",
@@ -189,7 +207,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm312_0014de",
@@ -200,7 +219,9 @@
    "jp": "レイン？　ねぇ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10624
   },
   {
    "id": "vm312_0014f8",
@@ -211,7 +232,8 @@
    "jp": "レインってばぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm312_0014de"
   },
   {
    "id": "vm312_001518",
@@ -222,7 +244,8 @@
    "jp": "‥‥‥‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm312_001534",
@@ -233,7 +256,9 @@
    "jp": "こっち向いてよ！？　ねえってば！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10625
   },
   {
    "id": "vm312_001568",
@@ -244,7 +269,8 @@
    "jp": "‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm312_001596",
@@ -255,7 +281,8 @@
    "jp": "にゃうううう‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm312_0015b6",
@@ -266,7 +293,8 @@
    "jp": "ご、ごめんなさいなのだぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm312_001596"
   },
   {
    "id": "vm312_0015e8",
@@ -277,7 +305,8 @@
    "jp": "ズルをした薫華が悪かったのだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm312_001616",
@@ -288,7 +317,9 @@
    "jp": "だからぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10626
   },
   {
    "id": "vm312_001630",
@@ -299,7 +330,8 @@
    "jp": "キライにならないでぇ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm312_001616"
   },
   {
    "id": "vm312_00165c",
@@ -310,7 +342,8 @@
    "jp": "ふぅ‥‥‥わかってくれればいいんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm312_001690",
@@ -321,7 +354,9 @@
    "jp": "うえぇ～ん！　ゴメンなさぁ～い！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10627
   },
   {
    "id": "vm312_0016c4",
@@ -332,7 +367,8 @@
    "jp": "こんなこと、もうさせないでくれよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm312_0016f8",
@@ -343,7 +379,8 @@
    "jp": "俺だって、薫華を泣かせたくないんだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm312_0016c4"
   },
   {
    "id": "vm312_001732",
@@ -354,7 +391,8 @@
    "jp": "壁はあとで直しておくから、心配するな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm312_00176a",
@@ -365,7 +403,8 @@
    "jp": "うん‥‥‥もう、あんなことしないのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm312_0017a2",
@@ -376,7 +415,9 @@
    "jp": "レイン‥‥‥大好き‥‥‥③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10628
   },
   {
    "id": "vm312_0017ca",
@@ -387,7 +428,8 @@
    "jp": "うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

@@ -90,7 +90,9 @@
    "jp": "しかし、まさかって思ったよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7906
   },
   {
    "id": "vm199_00071e",
@@ -101,7 +103,9 @@
    "jp": "なにがですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7907
   },
   {
    "id": "vm199_000734",
@@ -112,7 +116,8 @@
    "jp": "いや、ファルシアが「乙女」として",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm199_000766",
@@ -123,7 +128,8 @@
    "jp": "俺の前にやってきた時のことさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_000734"
   },
   {
    "id": "vm199_000792",
@@ -134,7 +140,8 @@
    "jp": "見違えてて、最初は別人じゃないかって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm199_0007ca",
@@ -145,7 +152,8 @@
    "jp": "本気で疑ったんだからさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_000792"
   },
   {
    "id": "vm199_0007ec",
@@ -156,7 +164,9 @@
    "jp": "むぅ‥‥‥それって、どういう意味ですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7908
   },
   {
    "id": "vm199_00082a",
@@ -167,7 +177,8 @@
    "jp": "怒るなって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm199_00083e",
@@ -178,7 +189,8 @@
    "jp": "だって、しょうがないじゃないか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_00082a"
   },
   {
    "id": "vm199_000876",
@@ -189,7 +201,8 @@
    "jp": "ちっちゃい頃は、俺を家来どころか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm199_0008a8",
@@ -200,7 +213,8 @@
    "jp": "お馬さん扱いにしていたお転婆娘が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_000876"
   },
   {
    "id": "vm199_0008da",
@@ -211,7 +225,8 @@
    "jp": "見た目清楚可憐で、敬語で話しかけてくる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm199_000914",
@@ -222,7 +237,8 @@
    "jp": "立派な尼僧になってるなんて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_0008da"
   },
   {
    "id": "vm199_000946",
@@ -233,7 +249,8 @@
    "jp": "想定の範囲外だよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm199_000968",
@@ -244,7 +261,8 @@
    "jp": "なんか、引っかかりますけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm199_00099a",
@@ -255,7 +273,8 @@
    "jp": "まあ、それなりに努力もしてきましたから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_000968"
   },
   {
    "id": "vm199_0009d4",
@@ -266,7 +285,8 @@
    "jp": "びっくりするほどの成長に驚いたって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm199_000a08",
@@ -277,7 +297,8 @@
    "jp": "ことで、納得してあげます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_0009d4"
   },
   {
    "id": "vm199_000a2e",
@@ -288,7 +309,8 @@
    "jp": "うん、ホントに見違えた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm199_000a5a",
@@ -299,7 +321,8 @@
    "jp": "すごく女の子っぽくなってたもんな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_000a2e"
   },
   {
    "id": "vm199_000a8c",
@@ -310,7 +333,9 @@
    "jp": "レイン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7909
   },
   {
    "id": "vm199_000aa0",
@@ -321,7 +346,8 @@
    "jp": "とても一緒にお風呂に入ってた相手とは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm199_000ad8",
@@ -332,7 +358,8 @@
    "jp": "思えないよ‥‥‥うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_000aa0"
   },
   {
    "id": "vm199_000b00",
@@ -343,7 +370,9 @@
    "jp": "そ‥‥‥そういう思い出は、思い出さなくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7910
   },
   {
    "id": "vm199_000b3e",
@@ -354,7 +383,8 @@
    "jp": "いいんですっ！　バカぁ～っ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_000b00"
   },
   {
    "id": "vm199_000b6c",
@@ -365,7 +395,8 @@
    "jp": "ぐェっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm199_000b7c",
@@ -376,7 +407,8 @@
    "jp": "やだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm199_000b8c",
@@ -387,7 +419,8 @@
    "jp": "つい、足が出ちゃった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_000b7c"
   },
   {
    "id": "vm199_000bb4",
@@ -398,7 +431,8 @@
    "jp": "ファルシアキック‥‥‥昔とおんなじ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm199_000bf2",
@@ -409,7 +443,8 @@
    "jp": "いや、破壊力が増して‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_000bb4"
   },
   {
    "id": "vm199_000c1e",
@@ -420,7 +455,8 @@
    "jp": "きゅう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm199_000c32",
@@ -431,7 +467,9 @@
    "jp": "わーっ、ごめんなさい、レインっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7911
   },
   {
    "id": "vm199_000c66",
@@ -442,7 +480,8 @@
    "jp": "しっかりしてえぇ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm199_000c32"
   }
  ]
 }

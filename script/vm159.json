@@ -13,7 +13,9 @@
    "jp": "にゃんと！？　砂嵐が消えてるのだ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5869
   },
   {
    "id": "vm159_00198a",
@@ -24,7 +26,8 @@
    "jp": "妙だって思ってはいたけど、やっぱり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm159_0019be",
@@ -35,7 +38,8 @@
    "jp": "自然現象じゃなかったのね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_00198a"
   },
   {
    "id": "vm159_0019e4",
@@ -46,7 +50,8 @@
    "jp": "ああ、魔①がここで襲撃してきた時も",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm159_001a18",
@@ -57,7 +62,8 @@
    "jp": "そうだったもんな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_0019e4"
   },
   {
    "id": "vm159_001a3a",
@@ -68,7 +74,8 @@
    "jp": "ううん、それとはちょっとだけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm159_001a66",
@@ -79,7 +86,8 @@
    "jp": "違うかもしれないわ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001a3a"
   },
   {
    "id": "vm159_001a8c",
@@ -90,7 +98,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5870
   },
   {
    "id": "vm159_001a94",
@@ -101,7 +111,8 @@
    "jp": "おかしな精霊力を感じるヨ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm159_001abc",
@@ -112,7 +123,8 @@
    "jp": "そのせいで、精霊たちも弱ってる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001a94"
   },
   {
    "id": "vm159_001aea",
@@ -123,7 +135,8 @@
    "jp": "まるで元気を吸いとられてるみたいニ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm159_001b22",
@@ -134,7 +147,8 @@
    "jp": "私が作ったのと同等か、それ以上の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm159_001b54",
@@ -145,7 +159,8 @@
    "jp": "魔法の品が働いてた、その反動だと思うわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001b22"
   },
   {
    "id": "vm159_001b8e",
@@ -156,7 +171,9 @@
    "jp": "Ａ－ＫＵＭＡよ、周囲を偵察してまいれ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5871
   },
   {
    "id": "vm159_001bc8",
@@ -167,7 +184,9 @@
    "jp": "了解でございます‥‥‥とウッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 5872
   },
   {
    "id": "vm159_001bfa",
@@ -178,7 +197,8 @@
    "jp": "キュプラさんの推測が正しいとしたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm159_001c2e",
@@ -189,7 +209,8 @@
    "jp": "いったい、なんのためでしょうか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001bfa"
   },
   {
    "id": "vm159_001c60",
@@ -200,7 +221,8 @@
    "jp": "答えを出すのは、アクマが戻ってからだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm159_001c98",
@@ -211,7 +233,8 @@
    "jp": "けど、気になってることはある",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001c60"
   },
   {
    "id": "vm159_001cc4",
@@ -222,7 +245,8 @@
    "jp": "「怪盗シャッフル」の事件の時に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm159_001cf2",
@@ -233,7 +257,8 @@
    "jp": "「BUTCHER」の連中が言ってたよな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001cc4"
   },
   {
    "id": "vm159_001d22",
@@ -244,7 +269,8 @@
    "jp": "魔力を帯びた品を利用して、大作戦を計画",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm159_001d5c",
@@ -255,7 +281,8 @@
    "jp": "しているって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001d22"
   },
   {
    "id": "vm159_001d78",
@@ -266,7 +293,9 @@
    "jp": "あ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5873
   },
   {
    "id": "vm159_001d82",
@@ -277,7 +306,8 @@
    "jp": "連中の狙いは、自分たち以外の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm159_001dae",
@@ -288,7 +318,8 @@
    "jp": "全種族の抹殺‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001d82"
   },
   {
    "id": "vm159_001dca",
@@ -299,7 +330,9 @@
    "jp": "ろくでもない予感がするわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5874
   },
   {
    "id": "vm159_001df2",
@@ -310,7 +343,8 @@
    "jp": "ぬ‥‥‥戻ってきたようじゃぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm159_001e20",
@@ -321,7 +355,9 @@
    "jp": "報告いたします　前方に、奇怪な形状の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 5875
   },
   {
    "id": "vm159_001e58",
@@ -332,7 +368,8 @@
    "jp": "建造物を発見いたしました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001e20"
   },
   {
    "id": "vm159_001e7e",
@@ -343,7 +380,8 @@
    "jp": "さらに、その周囲には無数の敵影も",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm159_001eb0",
@@ -354,7 +392,8 @@
    "jp": "蓄積データと照合いたしました結果",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001e7e"
   },
   {
    "id": "vm159_001ee2",
@@ -365,7 +404,8 @@
    "jp": "「BUTCHER」と呼ばれる組織の戦闘員に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm159_001f14",
@@ -376,7 +416,8 @@
    "jp": "　間違いないと思われます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001ee2"
   },
   {
    "id": "vm159_001f3a",
@@ -387,7 +428,9 @@
    "jp": "くそっ、大当たりだったか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5877
   },
   {
    "id": "vm159_001f68",
@@ -398,7 +441,8 @@
    "jp": "とにかく行ってみるのだっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm159_001f94",
@@ -409,7 +453,9 @@
    "jp": "ブヒイイィィ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 5878
   },
   {
    "id": "vm159_001fb4",
@@ -420,7 +466,9 @@
    "jp": "えぇ～いっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5879
   },
   {
    "id": "vm159_001fc8",
@@ -431,7 +479,9 @@
    "jp": "プギャアァァ～ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 5880
   },
   {
    "id": "vm159_001fe8",
@@ -442,7 +492,9 @@
    "jp": "倒しても、倒しても、ブタさんの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5881
   },
   {
    "id": "vm159_002016",
@@ -453,7 +505,8 @@
    "jp": "おかわりがマシマシなのだぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_001fe8"
   },
   {
    "id": "vm159_00204a",
@@ -464,7 +517,9 @@
    "jp": "ここって、こいつらの本拠地かも！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5882
   },
   {
    "id": "vm159_00207e",
@@ -475,7 +530,9 @@
    "jp": "なら、なおのこと見過ごせないな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5883
   },
   {
    "id": "vm159_0020ac",
@@ -486,7 +543,8 @@
    "jp": "ここで決着をつけるぞ、みんな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_00207e"
   },
   {
    "id": "vm159_0020da",
@@ -497,7 +555,9 @@
    "jp": "はい、勇者さまっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "乙女たち",
+   "voice": 5887
   },
   {
    "id": "vm159_0020f6",
@@ -519,7 +579,9 @@
    "jp": "ここが‥‥‥最深部‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5888
   },
   {
    "id": "vm159_00212a",
@@ -530,7 +592,9 @@
    "jp": "よくぞ、ここまで来たな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5889
   },
   {
    "id": "vm159_002156",
@@ -541,7 +605,8 @@
    "jp": "忌々しき「虹の剣」の勇者よ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_00212a"
   },
   {
    "id": "vm159_002188",
@@ -552,7 +617,9 @@
    "jp": "ポオオォォークッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5891
   },
   {
    "id": "vm159_0021a8",
@@ -563,7 +630,9 @@
    "jp": "く‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5892
   },
   {
    "id": "vm159_0021be",
@@ -574,7 +643,9 @@
    "jp": "そう何度も同じ手はくらわないぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5893
   },
   {
    "id": "vm159_0021ec",
@@ -585,7 +656,8 @@
    "jp": "出てこい、首領・リベロスっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_0021be"
   },
   {
    "id": "vm159_00221a",
@@ -596,7 +668,9 @@
    "jp": "ブハハハハハハハハハハハハッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5894
   },
   {
    "id": "vm159_00224c",
@@ -607,7 +681,8 @@
    "jp": "よかろう‥‥‥姿を見せてくれるわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_00221a"
   },
   {
    "id": "vm159_00227e",
@@ -618,7 +693,9 @@
    "jp": "作戦を急ぐあまり、嵐の防壁に用いていた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5895
   },
   {
    "id": "vm159_0022b8",
@@ -629,7 +706,8 @@
    "jp": "魔力を惜しんだのが、裏目となったか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_00227e"
   },
   {
    "id": "vm159_0022ec",
@@ -640,7 +718,9 @@
    "jp": "いずれにしろ、褒めてやるぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5896
   },
   {
    "id": "vm159_002318",
@@ -651,7 +731,8 @@
    "jp": "よくぞ、嗅ぎつけたものだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_0022ec"
   },
   {
    "id": "vm159_00233e",
@@ -662,7 +743,9 @@
    "jp": "ここへ来るまでの道すがら、戦ってきた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5897
   },
   {
    "id": "vm159_002376",
@@ -673,7 +756,8 @@
    "jp": "戦闘員たちは、みな、揃いも揃って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_00233e"
   },
   {
    "id": "vm159_0023a8",
@@ -684,7 +768,9 @@
    "jp": "ナイフやフォークじゃなく、スコップや",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5898
   },
   {
    "id": "vm159_0023e0",
@@ -695,7 +781,8 @@
    "jp": "ツルハシで武装していた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_0023a8"
   },
   {
    "id": "vm159_00240c",
@@ -706,7 +793,9 @@
    "jp": "以前に森で出くわした時と、同じように！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5899
   },
   {
    "id": "vm159_002446",
@@ -717,7 +806,9 @@
    "jp": "ブフフフフフフ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5900
   },
   {
    "id": "vm159_002468",
@@ -728,7 +819,9 @@
    "jp": "答えろ、リベロス！？　こんな地下深くに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5902
   },
   {
    "id": "vm159_0024a2",
@@ -739,7 +832,8 @@
    "jp": "穴を広げて、何をしようとしている！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_002468"
   },
   {
    "id": "vm159_0024da",
@@ -750,7 +844,9 @@
    "jp": "首領に代わって、俺が答えてやるブヒっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5903
   },
   {
    "id": "vm159_002514",
@@ -761,7 +857,9 @@
    "jp": "行動隊長・パストラム！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5904
   },
   {
    "id": "vm159_00253a",
@@ -772,7 +870,9 @@
    "jp": "砂の嵐に隠されたこのアジトで、我らは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5905
   },
   {
    "id": "vm159_002572",
@@ -783,7 +883,8 @@
    "jp": "ずっと掘り続けていたのよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_00253a"
   },
   {
    "id": "vm159_0025a0",
@@ -794,7 +895,9 @@
    "jp": "フェクダの街の地下に広がる大空洞をな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5906
   },
   {
    "id": "vm159_0025da",
@@ -805,7 +908,9 @@
    "jp": "なん‥‥‥じゃと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5907
   },
   {
    "id": "vm159_0025fc",
@@ -816,7 +921,9 @@
    "jp": "それっテ、どういうことなノ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5908
   },
   {
    "id": "vm159_002628",
@@ -827,7 +934,9 @@
    "jp": "フェクダの街の真下に、巨大な落とし穴を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5909
   },
   {
    "id": "vm159_002662",
@@ -838,7 +947,8 @@
    "jp": "作っちゃったのよ　それも、地面の中から",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_002628"
   },
   {
    "id": "vm159_00269c",
@@ -849,7 +959,9 @@
    "jp": "もし、その天井が抜けちゃったら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5910
   },
   {
    "id": "vm159_0026d4",
@@ -860,7 +972,9 @@
    "jp": "そのとおりッ！　フェクダの街は陥没し、",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5911
   },
   {
    "id": "vm159_00270e",
@@ -871,7 +985,8 @@
    "jp": "住民共はまとめて、ぺちゃんこだッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_0026d4"
   },
   {
    "id": "vm159_002746",
@@ -882,7 +997,9 @@
    "jp": "ブヒハハハハハハハハハッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5913
   },
   {
    "id": "vm159_002772",
@@ -893,7 +1010,8 @@
    "jp": "あとは、この私自らが、魔法を用いて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_002746"
   },
   {
    "id": "vm159_0027a6",
@@ -904,7 +1022,9 @@
    "jp": "最後の仕上げをしてやるだけよッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5914
   },
   {
    "id": "vm159_0027da",
@@ -915,7 +1035,9 @@
    "jp": "地震騒ぎの原因は‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5915
   },
   {
    "id": "vm159_0027fc",
@@ -926,7 +1048,8 @@
    "jp": "これだったんですね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_0027da"
   },
   {
    "id": "vm159_002822",
@@ -937,7 +1060,9 @@
    "jp": "火山騒ぎのどさくさに紛れて、そんな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5916
   },
   {
    "id": "vm159_002856",
@@ -948,7 +1073,8 @@
    "jp": "恐ろしいことをしてたなんて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_002822"
   },
   {
    "id": "vm159_002888",
@@ -959,7 +1085,9 @@
    "jp": "ブタさんたち、許すまじなのだッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5917
   },
   {
    "id": "vm159_0028bc",
@@ -970,7 +1098,9 @@
    "jp": "ああ、絶対に止めてみせる！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5918
   },
   {
    "id": "vm159_0028e4",
@@ -981,7 +1111,9 @@
    "jp": "来るか「勇者」よ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5919
   },
   {
    "id": "vm159_002900",
@@ -992,7 +1124,8 @@
    "jp": "勝てる道理もなかろうに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_0028e4"
   },
   {
    "id": "vm159_002922",
@@ -1003,7 +1136,9 @@
    "jp": "我が魔力は、お前をたやすく殺すことも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5920
   },
   {
    "id": "vm159_00295a",
@@ -1014,7 +1149,8 @@
    "jp": "できるほどに‥‥‥強大ぞ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_002922"
   },
   {
    "id": "vm159_002986",
@@ -1025,7 +1161,9 @@
    "jp": "勝てるかどうかじゃない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5921
   },
   {
    "id": "vm159_0029ac",
@@ -1036,7 +1174,8 @@
    "jp": "勝ってみせるんだ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_002986"
   },
   {
    "id": "vm159_0029cc",
@@ -1047,7 +1186,9 @@
    "jp": "悪の秘密結社「BUTCHER」",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5922
   },
   {
    "id": "vm159_0029ec",
@@ -1058,7 +1199,8 @@
    "jp": "今日が、お前たちの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_0029cc"
   },
   {
    "id": "vm159_002a12",
@@ -1069,7 +1211,9 @@
    "jp": "「最期の日」だ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5924
   },
   {
    "id": "vm159_002a2e",
@@ -1080,7 +1224,9 @@
    "jp": "よかろう‥‥‥フェクダ壊滅の前祝いだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5925
   },
   {
    "id": "vm159_002a66",
@@ -1091,7 +1237,9 @@
    "jp": "行動隊長パストラムよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "首領・リベロス",
+   "voice": 5926
   },
   {
    "id": "vm159_002a8e",
@@ -1102,7 +1250,8 @@
    "jp": "勇者と乙女たちを、血祭りにあげよ！!",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm159_002a66"
   },
   {
    "id": "vm159_002ac4",
@@ -1113,7 +1262,9 @@
    "jp": "戦闘員の野郎共ッ、気合いだァ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5927
   },
   {
    "id": "vm159_002afc",
@@ -1124,7 +1275,9 @@
    "jp": "ブヒイイィィ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 5928
   }
  ]
 }

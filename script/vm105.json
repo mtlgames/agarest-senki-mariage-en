@@ -13,7 +13,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm105_000328",
@@ -24,7 +25,9 @@
    "jp": "レインも、なにか感じてるの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7184
   },
   {
    "id": "vm105_000354",
@@ -35,7 +38,8 @@
    "jp": "薫華はさっきから、何だか尻尾が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm105_000382",
@@ -46,7 +50,8 @@
    "jp": "ヒクヒクしっぱなしなのだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm105_000354"
   },
   {
    "id": "vm105_0003b0",
@@ -57,7 +62,8 @@
    "jp": "ははっ　俺に、尻尾はないけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm105_0003de",
@@ -68,7 +74,8 @@
    "jp": "何となく、イヤな予感は感じてるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm105_000410",
@@ -79,7 +86,8 @@
    "jp": "今まで出くわしてきた魔物なんかよりも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm105_0003de"
   },
   {
    "id": "vm105_000448",
@@ -90,7 +98,8 @@
    "jp": "ずっと凶悪で、不吉な感じだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm105_00047a",
@@ -101,7 +110,9 @@
    "jp": "きゃあ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7185
   },
   {
    "id": "vm105_00048a",
@@ -112,7 +123,8 @@
    "jp": "なんだか、向かってくる風の勢いが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm105_0004bc",
@@ -123,7 +135,8 @@
    "jp": "ひどくなってきてるわねぇ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm105_00048a"
   },
   {
    "id": "vm105_0004ea",
@@ -134,7 +147,9 @@
    "jp": "嫌な風ね、本当に‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7186
   },
   {
    "id": "vm105_00050c",
@@ -145,7 +160,8 @@
    "jp": "気をつけていこう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

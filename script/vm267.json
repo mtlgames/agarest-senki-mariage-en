@@ -13,7 +13,9 @@
    "jp": "じゃ、出かけてくるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10031
   },
   {
    "id": "vm267_000a1c",
@@ -24,7 +26,8 @@
    "jp": "夕方には戻るからさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm267_0009fc"
   },
   {
    "id": "vm267_000a38",
@@ -35,7 +38,9 @@
    "jp": "あ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10032
   },
   {
    "id": "vm267_000a46",
@@ -46,7 +51,8 @@
    "jp": "ん、どうした？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm267_000a5c",
@@ -57,7 +63,8 @@
    "jp": "あ、あのね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm267_000a70",
@@ -68,7 +75,8 @@
    "jp": "その、えぇっと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm267_000a5c"
   },
   {
    "id": "vm267_000a90",
@@ -79,7 +87,8 @@
    "jp": "？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm267_000a9a",
@@ -90,7 +99,8 @@
    "jp": "忘れ物っていうか、その‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm267_000ac6",
@@ -101,7 +111,8 @@
    "jp": "お弁当ならカバンにつめたし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm267_000aee",
@@ -112,7 +123,8 @@
    "jp": "ハンカチもちゃんと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm267_000ac6"
   },
   {
    "id": "vm267_000b14",
@@ -123,7 +135,8 @@
    "jp": "そういうことじゃなくって！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm267_000b40",
@@ -134,7 +147,8 @@
    "jp": "んもぉ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm267_000b14"
   },
   {
    "id": "vm267_000b56",
@@ -145,7 +159,9 @@
    "jp": "目つぶって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10033
   },
   {
    "id": "vm267_000b6a",
@@ -156,7 +172,8 @@
    "jp": "は？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm267_000b72",
@@ -167,7 +184,8 @@
    "jp": "いいからっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm267_000b86",
@@ -178,7 +196,8 @@
    "jp": "う、うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm267_000b9c",
@@ -189,7 +208,8 @@
    "jp": "あ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm267_000baa",
@@ -200,7 +220,9 @@
    "jp": "い、いってらっしゃいのキスだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10034
   },
   {
    "id": "vm267_000bd8",
@@ -211,7 +233,8 @@
    "jp": "えへ、えへへへ‥‥‥③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm267_000baa"
   },
   {
    "id": "vm267_000bfa",
@@ -222,7 +245,8 @@
    "jp": "そっか‥‥‥うん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm267_000c14",
@@ -233,7 +257,8 @@
    "jp": "たしかに、忘れ物だったよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm267_000bfa"
   },
   {
    "id": "vm267_000c3a",
@@ -244,7 +269,8 @@
    "jp": "次からは、ちゃんと催促するから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm267_000c68",
@@ -255,7 +281,8 @@
    "jp": "そのつもりでいてくれよな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm267_000c3a"
   },
   {
    "id": "vm267_000c90",
@@ -266,7 +293,8 @@
    "jp": "え～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm267_000ca0",
@@ -277,7 +305,8 @@
    "jp": "ダメか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm267_000cae",
@@ -288,7 +317,8 @@
    "jp": "えと‥‥‥ダメじゃ、ないけど‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm267_000ce6",
@@ -299,7 +329,8 @@
    "jp": "うううううぅぅぅ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm267_000cae"
   },
   {
    "id": "vm267_000d0c",
@@ -310,7 +341,8 @@
    "jp": "はははっ、とりあえず",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm267_000d2c",
@@ -321,7 +353,8 @@
    "jp": "「おかえり」のほうにも期待しとくよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm267_000d0c"
   },
   {
    "id": "vm267_000d60",
@@ -332,7 +365,9 @@
    "jp": "レインってば‥‥‥んもぉ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10035
   }
  ]
 }

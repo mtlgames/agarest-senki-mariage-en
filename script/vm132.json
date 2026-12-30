@@ -13,7 +13,9 @@
    "jp": "はぁっ、はっ、はぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7627
   },
   {
    "id": "vm132_000eae",
@@ -24,7 +26,9 @@
    "jp": "うにゃあぁぁ‥‥‥ねえ、キュプラぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7628
   },
   {
    "id": "vm132_000ee2",
@@ -35,7 +39,8 @@
    "jp": "お水あったら、わけてぇ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_000eae"
   },
   {
    "id": "vm132_000f08",
@@ -46,7 +51,8 @@
    "jp": "ごめんなさ～い　私の水筒もとっくに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm132_000f3c",
@@ -57,7 +63,8 @@
    "jp": "空っぽになっちゃってて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_000f08"
   },
   {
    "id": "vm132_000f68",
@@ -68,7 +75,9 @@
    "jp": "覚悟のうえではあったけど、これは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7629
   },
   {
    "id": "vm132_000f9a",
@@ -79,7 +88,8 @@
    "jp": "本当にきっつい行軍になったわねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_000f68"
   },
   {
    "id": "vm132_000fcc",
@@ -90,7 +100,8 @@
    "jp": "みんな、もう少しだ　地図によれば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm132_000ffe",
@@ -101,7 +112,8 @@
    "jp": "そろそろ砂漠を抜けられるはずだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_000fcc"
   },
   {
    "id": "vm132_001032",
@@ -112,7 +124,9 @@
    "jp": "すまないが、もう少しだけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7630
   },
   {
    "id": "vm132_001058",
@@ -123,7 +137,8 @@
    "jp": "がんばってくれ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_001032"
   },
   {
    "id": "vm132_001072",
@@ -134,7 +149,8 @@
    "jp": "ＺＺＺＺＺＺ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm132_00108e",
@@ -145,7 +161,8 @@
    "jp": "う～っ、こういう時だけはドーズちゃんの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm132_0010c8",
@@ -156,7 +173,8 @@
    "jp": "身体構造が、心底うらやましいわぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_00108e"
   },
   {
    "id": "vm132_0010fa",
@@ -167,7 +185,8 @@
    "jp": "汗ひとつかかないし、寝たままで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm132_001128",
@@ -178,7 +197,8 @@
    "jp": "移動できちゃうし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_0010fa"
   },
   {
    "id": "vm132_00114a",
@@ -189,7 +209,8 @@
    "jp": "魔力充填のためのスリープモードにつき",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm132_001182",
@@ -200,7 +221,8 @@
    "jp": "ご容赦くださいませ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_00114a"
   },
   {
    "id": "vm132_00119e",
@@ -211,7 +233,8 @@
    "jp": "歩行動作は、私めが管理しておりますゆえ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm132_0011d8",
@@ -222,7 +245,8 @@
    "jp": "うーっ、ズルイのだぁ～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm132_001200",
@@ -233,7 +257,9 @@
    "jp": "‥‥‥‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 7631
   },
   {
    "id": "vm132_00121c",
@@ -244,7 +270,9 @@
    "jp": "ど、どうしたんですかっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7632
   },
   {
    "id": "vm132_001244",
@@ -255,7 +283,9 @@
    "jp": "前方に気圧の急激な変動を感知したぞよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 7633
   },
   {
    "id": "vm132_00127c",
@@ -266,7 +296,8 @@
    "jp": "これは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_001244"
   },
   {
    "id": "vm132_001290",
@@ -277,7 +308,9 @@
    "jp": "砂嵐だ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7634
   },
   {
    "id": "vm132_0012a0",
@@ -288,7 +321,8 @@
    "jp": "こっちに向かってくるぞ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_001290"
   },
   {
    "id": "vm132_0012c8",
@@ -299,7 +333,9 @@
    "jp": "そんな、どうしていきなりっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7635
   },
   {
    "id": "vm132_0012f6",
@@ -310,7 +346,8 @@
    "jp": "理不尽すぎでしょうに！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_0012c8"
   },
   {
    "id": "vm132_00131c",
@@ -321,7 +358,9 @@
    "jp": "ぼやいてる暇があったら、少しでも身を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7636
   },
   {
    "id": "vm132_001354",
@@ -332,7 +371,8 @@
    "jp": "低くして、掴まる岩とかを探すんだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_00131c"
   },
   {
    "id": "vm132_001388",
@@ -343,7 +383,9 @@
    "jp": "吹き飛ばされるぞッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7637
   },
   {
    "id": "vm132_0013a8",
@@ -354,7 +396,9 @@
    "jp": "あわわわわわわっ！？！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7638
   },
   {
    "id": "vm132_0013ce",
@@ -365,7 +409,9 @@
    "jp": "‥‥‥っぷはぁ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7639
   },
   {
    "id": "vm132_0013e8",
@@ -376,7 +422,8 @@
    "jp": "ぺっ‥‥‥ぺっ、ぺっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_0013ce"
   },
   {
    "id": "vm132_00140a",
@@ -387,7 +434,9 @@
    "jp": "口の中、じゃりじゃりぃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7640
   },
   {
    "id": "vm132_001436",
@@ -398,7 +447,9 @@
    "jp": "みんな、無事か？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7641
   },
   {
    "id": "vm132_001450",
@@ -409,7 +460,9 @@
    "jp": "な、なんとかぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7642
   },
   {
    "id": "vm132_001470",
@@ -420,7 +473,9 @@
    "jp": "衣の中まで、すっかり砂まみれだけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7643
   },
   {
    "id": "vm132_0014a8",
@@ -431,7 +486,9 @@
    "jp": "う～っ、シャワーが恋しいわぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7644
   },
   {
    "id": "vm132_0014dc",
@@ -442,7 +499,9 @@
    "jp": "よかった　誰も吹き飛ばされてなくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7645
   },
   {
    "id": "vm132_001510",
@@ -453,7 +512,8 @@
    "jp": "これも、ドーズの警告のおか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_0014dc"
   },
   {
    "id": "vm132_001542",
@@ -464,7 +524,9 @@
    "jp": "‥‥‥ドーズ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7646
   },
   {
    "id": "vm132_001558",
@@ -475,7 +537,9 @@
    "jp": "おい、勇者とやら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 7647
   },
   {
    "id": "vm132_001572",
@@ -486,7 +550,8 @@
    "jp": "ひとつ、たずねたいが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_001558"
   },
   {
    "id": "vm132_001592",
@@ -497,7 +562,9 @@
    "jp": "おぬしらが打倒を目的としている",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 7648
   },
   {
    "id": "vm132_0015c0",
@@ -508,7 +575,8 @@
    "jp": "魔①とやらは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_001592"
   },
   {
    "id": "vm132_0015dc",
@@ -519,7 +587,9 @@
    "jp": "そこの、禍々しいエナジーの塊のことかえ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 7649
   },
   {
    "id": "vm132_00161a",
@@ -530,7 +600,9 @@
    "jp": "な‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7650
   },
   {
    "id": "vm132_001630",
@@ -541,7 +613,9 @@
    "jp": "ふははははははっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7651
   },
   {
    "id": "vm132_001650",
@@ -552,7 +626,9 @@
    "jp": "気分はいかがかね？　勇者たちよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7652
   },
   {
    "id": "vm132_00167e",
@@ -563,7 +639,9 @@
    "jp": "汗にまみれ疲れた君たちをねぎらおうと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7653
   },
   {
    "id": "vm132_0016b6",
@@ -574,7 +652,8 @@
    "jp": "我が贈った、心づくしの涼風の具合は？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_00167e"
   },
   {
    "id": "vm132_0016ee",
@@ -585,7 +664,9 @@
    "jp": "‥‥‥ぐはははははっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7654
   },
   {
    "id": "vm132_001714",
@@ -596,7 +677,9 @@
    "jp": "余計なことすんにゃぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7655
   },
   {
    "id": "vm132_001740",
@@ -607,7 +690,8 @@
    "jp": "魔①のバカバカぁ～っ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_001714"
   },
   {
    "id": "vm132_001766",
@@ -618,7 +702,9 @@
    "jp": "ほんっとに、ムっカつくわねぇ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7656
   },
   {
    "id": "vm132_001798",
@@ -629,7 +715,9 @@
    "jp": "薫華さんも、パニーニャさんも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7657
   },
   {
    "id": "vm132_0017c4",
@@ -640,7 +728,8 @@
    "jp": "熱くなったら、相手の思うつぼですよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_001798"
   },
   {
    "id": "vm132_0017fe",
@@ -651,7 +740,9 @@
    "jp": "わざわざ、イヤがらせのためだけに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7658
   },
   {
    "id": "vm132_001830",
@@ -662,7 +753,8 @@
    "jp": "姿を見せにきたのか、魔①よ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_0017fe"
   },
   {
    "id": "vm132_00185c",
@@ -673,7 +765,9 @@
    "jp": "それほど暇ではないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7659
   },
   {
    "id": "vm132_00187c",
@@ -684,7 +778,8 @@
    "jp": "無論、目的は貴様らの抹殺よ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_00185c"
   },
   {
    "id": "vm132_0018a4",
@@ -695,7 +790,9 @@
    "jp": "大地より出でよ、我が「尖兵」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7660
   },
   {
    "id": "vm132_0018d8",
@@ -706,7 +803,8 @@
    "jp": "怒りの巨人「ノーヴァ」よ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm132_0018a4"
   },
   {
    "id": "vm132_001906",
@@ -717,7 +815,9 @@
    "jp": "勇者どもを粉砕せよッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7661
   }
  ]
 }

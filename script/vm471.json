@@ -13,7 +13,9 @@
    "jp": "あれ‥‥‥看板が立ってるぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18040
   },
   {
    "id": "vm471_000856",
@@ -24,7 +26,9 @@
    "jp": "あれ‥‥‥看板が立ってる？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17157
   },
   {
    "id": "vm471_00087e",
@@ -35,7 +39,8 @@
    "jp": "‥‥‥ここより先「ゲルシア樹海」",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm471_0008b0",
@@ -46,7 +51,8 @@
    "jp": "遭難したくなければ、ただちに帰ること",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_00087e"
   },
   {
    "id": "vm471_0008e8",
@@ -57,7 +63,8 @@
    "jp": "こっちにも、いっぱいあるよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm471_000914",
@@ -68,7 +75,8 @@
    "jp": "えーっと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_0008e8"
   },
   {
    "id": "vm471_00092a",
@@ -79,7 +87,8 @@
    "jp": "「私は、宝探しで人生を棒に振りました」",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm471_000964",
@@ -90,7 +99,8 @@
    "jp": "「早まるな、死んだらお金は使えない」",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_00092a"
   },
   {
    "id": "vm471_00099c",
@@ -101,7 +111,8 @@
    "jp": "うわ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm471_0009ac",
@@ -112,7 +123,8 @@
    "jp": "なんていうか、入りづらい場所だな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm471_0009de",
@@ -123,7 +135,8 @@
    "jp": "なんていうか、入りづらい場所だね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm471_000a10",
@@ -134,7 +147,8 @@
    "jp": "噂で聞いたことがあるわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm471_000a32",
@@ -145,7 +159,8 @@
    "jp": "この森には、魔物たちの宝物があって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000a10"
   },
   {
    "id": "vm471_000a66",
@@ -156,7 +171,8 @@
    "jp": "それを狙って、一攫千金を夢見た人たちが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm471_000aa0",
@@ -167,7 +183,8 @@
    "jp": "次々と行方不明になっているって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000a66"
   },
   {
    "id": "vm471_000ace",
@@ -178,7 +195,8 @@
    "jp": "成る程‥‥‥それで、ご覧の有り様？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm471_000b02",
@@ -189,7 +207,8 @@
    "jp": "宝なんて、そう簡単に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm471_000b22",
@@ -200,7 +219,8 @@
    "jp": "見つかるわけないのにな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000b02"
   },
   {
    "id": "vm471_000b44",
@@ -211,7 +231,8 @@
    "jp": "お宝なんて、そう簡単に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm471_000b66",
@@ -222,7 +243,8 @@
    "jp": "見つかるわけないのになあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000b44"
   },
   {
    "id": "vm471_000b8c",
@@ -233,7 +255,8 @@
    "jp": "そもそも、魔物がいるとわかっていて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm471_000bc0",
@@ -244,7 +267,8 @@
    "jp": "のこのこ入っていく神経がわかりません",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000b8c"
   },
   {
    "id": "vm471_000bf8",
@@ -255,7 +279,8 @@
    "jp": "でも、宝物があるんでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm471_000c20",
@@ -266,7 +291,8 @@
    "jp": "だったら、それも仕方がないような",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000bf8"
   },
   {
    "id": "vm471_000c52",
@@ -277,7 +303,8 @@
    "jp": "そんなものはないぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm471_000c6e",
@@ -288,7 +315,9 @@
    "jp": "え～っ！？　ウソっぱちなのぉ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18891
   },
   {
    "id": "vm471_000ca0",
@@ -299,7 +328,8 @@
    "jp": "その噂とやらは、おそらくエサとなる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm471_000cd4",
@@ -310,7 +340,8 @@
    "jp": "人間を誘い出すための罠じゃろうて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000ca0"
   },
   {
    "id": "vm471_000d06",
@@ -321,7 +352,8 @@
    "jp": "ここは魔物の巣窟であり、魔①が現れる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm471_000d3e",
@@ -332,7 +364,8 @@
    "jp": "こともある、危険な場所なのだからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000d06"
   },
   {
    "id": "vm471_000d72",
@@ -343,7 +376,8 @@
    "jp": "魔①が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm471_000d86",
@@ -354,7 +388,8 @@
    "jp": "ハムのおじさん、自信満々だけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm471_000db4",
@@ -365,7 +400,8 @@
    "jp": "その根拠は？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000d86"
   },
   {
    "id": "vm471_000dc8",
@@ -376,7 +412,9 @@
    "jp": "故郷じゃからな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18344
   },
   {
    "id": "vm471_000de8",
@@ -387,7 +425,9 @@
    "jp": "え！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18076
   },
   {
    "id": "vm471_000df2",
@@ -398,7 +438,8 @@
    "jp": "それじゃあ、パストラムが、ティタニアの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm471_000e2c",
@@ -409,7 +450,8 @@
    "jp": "父さんと出会ったのは、ここなのか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000df2"
   },
   {
    "id": "vm471_000e64",
@@ -420,7 +462,8 @@
    "jp": "じゃあ、パストラムさんが、ティタニアの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm471_000e9e",
@@ -431,7 +474,8 @@
    "jp": "パパと出会ったのは、ここなの！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000e64"
   },
   {
    "id": "vm471_000ed0",
@@ -442,7 +486,9 @@
    "jp": "そのとおり‥‥‥この森の奥深くには",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18255
   },
   {
    "id": "vm471_000f04",
@@ -453,7 +499,8 @@
    "jp": "今もワシらの集落があるのだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000ed0"
   },
   {
    "id": "vm471_000f30",
@@ -464,7 +511,8 @@
    "jp": "女や子供といった、戦うことの不得手な者",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm471_000f6a",
@@ -475,7 +523,8 @@
    "jp": "たちが、ひっそりと暮らしておる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000f30"
   },
   {
    "id": "vm471_000f98",
@@ -486,7 +535,8 @@
    "jp": "なるほどのう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm471_000fb4",
@@ -497,7 +547,8 @@
    "jp": "たしかに、この樹海には貴重な薬草が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm471_000fe8",
@@ -508,7 +559,8 @@
    "jp": "繁殖していると聞いたことがあります",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_000fb4"
   },
   {
    "id": "vm471_00101c",
@@ -519,7 +571,8 @@
    "jp": "でもまさか、父がこんな危険な場所まで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm471_001054",
@@ -530,7 +583,8 @@
    "jp": "単独で踏み入っていたなんて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_00101c"
   },
   {
    "id": "vm471_001086",
@@ -541,7 +595,8 @@
    "jp": "無謀‥‥‥というよりも、それだけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm471_0010b8",
@@ -552,7 +607,8 @@
    "jp": "熱心なお医者さまだったんでしょうね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_001086"
   },
   {
    "id": "vm471_0010ec",
@@ -563,7 +619,8 @@
    "jp": "同じ技術職として、気持ちはわかるし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm471_001120",
@@ -574,7 +631,8 @@
    "jp": "むしろ、尊敬もするわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_0010ec"
   },
   {
    "id": "vm471_001140",
@@ -585,7 +643,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm471_001154",
@@ -596,7 +655,8 @@
    "jp": "私たちも同じですね　「宝珠」を探すため",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm471_00118e",
@@ -607,7 +667,8 @@
    "jp": "あえて踏み込まねばならないのですし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_001154"
   },
   {
    "id": "vm471_0011c2",
@@ -618,7 +679,8 @@
    "jp": "心配は無用だ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm471_0011d6",
@@ -629,7 +691,8 @@
    "jp": "ワシらが水先案内人になってやろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm471_0011c2"
   },
   {
    "id": "vm471_001208",
@@ -640,7 +703,8 @@
    "jp": "ああ、よろしく頼む",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm471_001224",
@@ -651,7 +715,8 @@
    "jp": "うん、よろしくね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   }
  ]
 }

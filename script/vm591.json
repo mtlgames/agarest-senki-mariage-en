@@ -90,7 +90,9 @@
    "jp": "露天風呂だって？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19217
   },
   {
    "id": "vm591_0018c0",
@@ -101,7 +103,9 @@
    "jp": "露天風呂？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20413
   },
   {
    "id": "vm591_0018d0",
@@ -112,7 +116,9 @@
    "jp": "そうなのよ～　街の人から聞いちゃったの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19218
   },
   {
    "id": "vm591_00190a",
@@ -123,7 +129,9 @@
    "jp": "ラウエア山の火山活動が鎮まってきた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19219
   },
   {
    "id": "vm591_00193e",
@@ -134,7 +142,8 @@
    "jp": "影響らしいんだけれどもね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_00190a"
   },
   {
    "id": "vm591_001964",
@@ -145,7 +154,9 @@
    "jp": "なんだか、近隣に幾つも温泉が湧き出して",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19220
   },
   {
    "id": "vm591_00199e",
@@ -156,7 +167,8 @@
    "jp": "ちょっとした秘湯ブームなんですって♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001964"
   },
   {
    "id": "vm591_0019d6",
@@ -167,7 +179,9 @@
    "jp": "うわーっ、いいなぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19221
   },
   {
    "id": "vm591_0019f2",
@@ -178,7 +192,9 @@
    "jp": "ふむ‥‥‥もしかすると、それは以前に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 19222
   },
   {
    "id": "vm591_001a2a",
@@ -189,7 +205,8 @@
    "jp": "噴火を止めるために、火口に投げこんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_0019f2"
   },
   {
    "id": "vm591_001a62",
@@ -200,7 +217,9 @@
    "jp": "「氷結の祈石」の作用かもしれぬな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 19223
   },
   {
    "id": "vm591_001a94",
@@ -211,7 +230,9 @@
    "jp": "ああ、父さんたちが火竜を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19224
   },
   {
    "id": "vm591_001aba",
@@ -222,7 +243,8 @@
    "jp": "退治したっていう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001a94"
   },
   {
    "id": "vm591_001adc",
@@ -233,7 +255,9 @@
    "jp": "ああ、パパたちが火竜を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20414
   },
   {
    "id": "vm591_001afe",
@@ -244,7 +268,8 @@
    "jp": "退治したっていう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001adc"
   },
   {
    "id": "vm591_001b20",
@@ -255,7 +280,9 @@
    "jp": "左様　じゃが、陰の功労者はキュプラじゃぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 19225
   },
   {
    "id": "vm591_001b5e",
@@ -266,7 +293,9 @@
    "jp": "こやつが「①器」を強化できたからこそ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 19226
   },
   {
    "id": "vm591_001b96",
@@ -277,7 +306,8 @@
    "jp": "フェクダは壊滅せずに済んだのじゃからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001b5e"
   },
   {
    "id": "vm591_001bd0",
@@ -288,7 +318,9 @@
    "jp": "のほほんとしてても、先代勇者の仲間",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19228
   },
   {
    "id": "vm591_001c04",
@@ -299,7 +331,8 @@
    "jp": "だっただけのコトはありますわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001bd0"
   },
   {
    "id": "vm591_001c32",
@@ -310,7 +343,9 @@
    "jp": "プラ姐‥‥‥流石‥‥‥ぐっじょぶ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 19229
   },
   {
    "id": "vm591_001c66",
@@ -321,7 +356,9 @@
    "jp": "やだもぉ～、くすぐったいわぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19230
   },
   {
    "id": "vm591_001c92",
@@ -332,7 +369,9 @@
    "jp": "ねえねえ、勇者さまっ　ここはひとつ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19231
   },
   {
    "id": "vm591_001cc6",
@@ -343,7 +382,8 @@
    "jp": "先代さまたちの足跡を辿りがてら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001c92"
   },
   {
    "id": "vm591_001cf4",
@@ -354,7 +394,9 @@
    "jp": "温泉、行ってみましょうよっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19232
   },
   {
    "id": "vm591_001d20",
@@ -365,7 +407,9 @@
    "jp": "不謹慎‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19233
   },
   {
    "id": "vm591_001d34",
@@ -376,7 +420,9 @@
    "jp": "むーっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19234
   },
   {
    "id": "vm591_001d42",
@@ -387,7 +433,9 @@
    "jp": "‥‥‥と、言いたいところですが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19235
   },
   {
    "id": "vm591_001d70",
@@ -398,7 +446,8 @@
    "jp": "今回ばかりは、私も賛成します",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001d42"
   },
   {
    "id": "vm591_001d9c",
@@ -409,7 +458,9 @@
    "jp": "へ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19236
   },
   {
    "id": "vm591_001da4",
@@ -420,7 +471,9 @@
    "jp": "温泉は疲労回復にもよいものです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19237
   },
   {
    "id": "vm591_001dd2",
@@ -431,7 +484,8 @@
    "jp": "この先の激戦に備えるという意味でも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001da4"
   },
   {
    "id": "vm591_001e06",
@@ -442,7 +496,9 @@
    "jp": "英気を養っておくのはどうでしょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19239
   },
   {
    "id": "vm591_001e38",
@@ -453,7 +509,8 @@
    "jp": "ね、ラルク？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001e06"
   },
   {
    "id": "vm591_001e4c",
@@ -464,7 +521,9 @@
    "jp": "英気を養っておくのはどうでしょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 20415
   },
   {
    "id": "vm591_001e7e",
@@ -475,7 +534,8 @@
    "jp": "ね、シエラ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001e4c"
   },
   {
    "id": "vm591_001e92",
@@ -486,7 +546,9 @@
    "jp": "あ、うん‥‥‥いいと思うぞっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19240
   },
   {
    "id": "vm591_001ec0",
@@ -497,7 +559,8 @@
    "jp": "ふっ、うふふふ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001e92"
   },
   {
    "id": "vm591_001ee2",
@@ -508,7 +571,9 @@
    "jp": "言っておきますけど、覗きは切腹ですから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19241
   },
   {
    "id": "vm591_001f1c",
@@ -519,7 +584,8 @@
    "jp": "介錯のほうは、私が手ずから行いますので",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001ee2"
   },
   {
    "id": "vm591_001f56",
@@ -530,7 +596,9 @@
    "jp": "は、はひっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19242
   },
   {
    "id": "vm591_001f6c",
@@ -541,7 +609,9 @@
    "jp": "そうだよね　温泉、楽しそうっ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20416
   },
   {
    "id": "vm591_001f98",
@@ -552,7 +622,9 @@
    "jp": "疲労回復のためのものであって、",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 20418
   },
   {
    "id": "vm591_001fc6",
@@ -563,7 +635,8 @@
    "jp": "楽しみのためではありませんよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001f98"
   },
   {
    "id": "vm591_001ff4",
@@ -574,7 +647,9 @@
    "jp": "まかり間違ってもお湯の中ではしゃいで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 20419
   },
   {
    "id": "vm591_00202c",
@@ -585,7 +660,8 @@
    "jp": "泳いだりしないでくださいね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_001ff4"
   },
   {
    "id": "vm591_002054",
@@ -596,7 +672,9 @@
    "jp": "うっ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20420
   },
   {
    "id": "vm591_00205c",
@@ -607,7 +685,9 @@
    "jp": "はふぅ～ん♪　生き返るわぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19243
   },
   {
    "id": "vm591_002090",
@@ -618,7 +698,9 @@
    "jp": "あったか～い‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20421
   },
   {
    "id": "vm591_0020ac",
@@ -629,7 +711,9 @@
    "jp": "おっきな湯船だから、手足が伸ばせて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19244
   },
   {
    "id": "vm591_0020e0",
@@ -640,7 +724,8 @@
    "jp": "ほんっとに気持ちイイなぁ‥‥‥♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_0020ac"
   },
   {
    "id": "vm591_002112",
@@ -651,7 +736,9 @@
    "jp": "お湯もですけど、この景色がいいですわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19245
   },
   {
    "id": "vm591_00214c",
@@ -662,7 +749,8 @@
    "jp": "真っ赤な葉っぱが、はらはら舞って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_002112"
   },
   {
    "id": "vm591_002186",
@@ -673,7 +761,9 @@
    "jp": "うむ、眼福眼福",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 19246
   },
   {
    "id": "vm591_00219c",
@@ -684,7 +774,9 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19247
   },
   {
    "id": "vm591_0021b0",
@@ -695,7 +787,9 @@
    "jp": "ん？　サイにゃん、どしたの？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 19248
   },
   {
    "id": "vm591_0021e2",
@@ -706,7 +800,9 @@
    "jp": "い、いえ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19250
   },
   {
    "id": "vm591_0021f8",
@@ -717,7 +813,8 @@
    "jp": "万が一とは思うのですが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_0021e2"
   },
   {
    "id": "vm591_002224",
@@ -728,7 +825,9 @@
    "jp": "変態勇者めが覗いているのでは、と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19251
   },
   {
    "id": "vm591_002256",
@@ -739,7 +838,8 @@
    "jp": "気になってしまって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_002224"
   },
   {
    "id": "vm591_00227c",
@@ -750,7 +850,9 @@
    "jp": "誰かが覗いているのでは、と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 20422
   },
   {
    "id": "vm591_0022a4",
@@ -761,7 +863,8 @@
    "jp": "気になってしまって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_00227c"
   },
   {
    "id": "vm591_0022ca",
@@ -772,7 +875,9 @@
    "jp": "あははっ、彩華ってば気にしすぎだよぉ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19252
   },
   {
    "id": "vm591_002302",
@@ -783,7 +888,9 @@
    "jp": "ジオレットは無頓着すぎなんですっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19253
   },
   {
    "id": "vm591_00233a",
@@ -794,7 +901,8 @@
    "jp": "なんですかっ、前も隠さずに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_002302"
   },
   {
    "id": "vm591_00236c",
@@ -805,7 +913,9 @@
    "jp": "別にいいでしょ、女の子だけなんだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19254
   },
   {
    "id": "vm591_0023a0",
@@ -816,7 +926,9 @@
    "jp": "そ、そうかもしれませんが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19255
   },
   {
    "id": "vm591_0023ce",
@@ -827,7 +939,9 @@
    "jp": "自意識過剰すぎじゃありませんこと？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19256
   },
   {
    "id": "vm591_002402",
@@ -838,7 +952,8 @@
    "jp": "それに、意識しすぎるということは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_0023ce"
   },
   {
    "id": "vm591_002434",
@@ -849,7 +964,9 @@
    "jp": "潜在的に「見て欲しい」って願望の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 19257
   },
   {
    "id": "vm591_002466",
@@ -860,7 +977,8 @@
    "jp": "あらわれだ、という説もありますのよ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_002434"
   },
   {
    "id": "vm591_00249e",
@@ -871,7 +989,9 @@
    "jp": "な‥‥‥っ、ティタニアっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19258
   },
   {
    "id": "vm591_0024ca",
@@ -882,7 +1002,9 @@
    "jp": "へー、彩華ってばぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19259
   },
   {
    "id": "vm591_0024f0",
@@ -893,7 +1015,8 @@
    "jp": "お堅く見えて、意外にそうなんだぁ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_0024ca"
   },
   {
    "id": "vm591_002524",
@@ -904,7 +1027,9 @@
    "jp": "んもぉーっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19261
   },
   {
    "id": "vm591_00253a",
@@ -915,7 +1040,9 @@
    "jp": "わぷっ！？　あっはははははっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19262
   },
   {
    "id": "vm591_002568",
@@ -926,7 +1053,9 @@
    "jp": "やれやれ‥‥‥かしましいのう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 19263
   },
   {
    "id": "vm591_002594",
@@ -937,7 +1066,9 @@
    "jp": "いいじゃない　今日ぐらいは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19264
   },
   {
    "id": "vm591_0025bc",
@@ -948,7 +1079,8 @@
    "jp": "ハメを外したって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_002594"
   },
   {
    "id": "vm591_0025d6",
@@ -959,7 +1091,9 @@
    "jp": "みんな、年頃の女の子らしい顔して",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19265
   },
   {
    "id": "vm591_002608",
@@ -970,7 +1104,8 @@
    "jp": "とっても微笑ましいわぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_0025d6"
   },
   {
    "id": "vm591_00262a",
@@ -981,7 +1116,9 @@
    "jp": "うむ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 19266
   },
   {
    "id": "vm591_00263a",
@@ -992,7 +1129,8 @@
    "jp": "それは、言えるかもしれんな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_00262a"
   },
   {
    "id": "vm591_002662",
@@ -1003,7 +1141,9 @@
    "jp": "‥‥‥ひゃんっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19267
   },
   {
    "id": "vm591_00267e",
@@ -1014,7 +1154,9 @@
    "jp": "あ‥‥‥バレた‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 19268
   },
   {
    "id": "vm591_0026a0",
@@ -1025,7 +1167,9 @@
    "jp": "ピ、ピアちゃん？　私の胸を鷲掴みにして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19269
   },
   {
    "id": "vm591_0026da",
@@ -1036,7 +1180,8 @@
    "jp": "なっ‥‥‥なんの、つもりかしら～？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_0026a0"
   },
   {
    "id": "vm591_00270e",
@@ -1047,7 +1192,9 @@
    "jp": "パニーニャお姉さまが言ってた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 19270
   },
   {
    "id": "vm591_002742",
@@ -1058,7 +1205,8 @@
    "jp": "おっぱい、大きくしたいなら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_00270e"
   },
   {
    "id": "vm591_002774",
@@ -1069,7 +1217,9 @@
    "jp": "ちゅーちゅー吸いとって‥‥‥奪え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 19272
   },
   {
    "id": "vm591_0027a8",
@@ -1080,7 +1230,9 @@
    "jp": "え～っ、それで胸おっきくなるのっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20423
   },
   {
    "id": "vm591_0027dc",
@@ -1091,7 +1243,8 @@
    "jp": "あたしもやる～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_0027a8"
   },
   {
    "id": "vm591_0027f8",
@@ -1102,7 +1255,9 @@
    "jp": "ちょっ、きゃああぁぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19273
   },
   {
    "id": "vm591_002824",
@@ -1113,7 +1268,9 @@
    "jp": "おう、さすがに姉から薫陶を賜った妹分",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 19274
   },
   {
    "id": "vm591_00285c",
@@ -1124,7 +1281,8 @@
    "jp": "だけのことはあるな‥‥‥はっはっは♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_002824"
   },
   {
    "id": "vm591_002894",
@@ -1135,7 +1293,9 @@
    "jp": "パニーニャめぇ‥‥‥どれだけデマばっかり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 19275
   },
   {
    "id": "vm591_0028d2",
@@ -1146,7 +1306,8 @@
    "jp": "広めてるのよ～！？　おバカぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_002894"
   },
   {
    "id": "vm591_00290a",
@@ -1157,7 +1318,9 @@
    "jp": "はぁ‥‥‥向こうは、盛りあがってるなぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19276
   },
   {
    "id": "vm591_002944",
@@ -1168,7 +1331,8 @@
    "jp": "黄色い声だけで、悩ましい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_00290a"
   },
   {
    "id": "vm591_002972",
@@ -1179,7 +1343,9 @@
    "jp": "ブハハっ、勇者よ　我らがいるではないか！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19277
   },
   {
    "id": "vm591_0029b0",
@@ -1190,7 +1356,9 @@
    "jp": "ブヒイィ～ッ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 19278
   },
   {
    "id": "vm591_0029c6",
@@ -1201,7 +1369,9 @@
    "jp": "男同士、裸のつきあいだ　腹を割って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 19279
   },
   {
    "id": "vm591_0029fa",
@@ -1212,7 +1382,8 @@
    "jp": "語り合おうではないか！　ブハハハハッ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_0029c6"
   },
   {
    "id": "vm591_002a34",
@@ -1223,7 +1394,9 @@
    "jp": "いや、いいです‥‥‥マジで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19280
   },
   {
    "id": "vm591_002a66",
@@ -1234,7 +1407,8 @@
    "jp": "（豚骨スープになりそうだし‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_002a34"
   },
   {
    "id": "vm591_002a9a",
@@ -1245,7 +1419,9 @@
    "jp": "ラルクおぼっちゃま、それでは私めが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 19281
   },
   {
    "id": "vm591_002ace",
@@ -1256,7 +1432,8 @@
    "jp": "お背中を流してさしあげましょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm591_002a9a"
   },
   {
    "id": "vm591_002afc",
@@ -1267,7 +1444,9 @@
    "jp": "ご幼少の頃のように‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 19283
   },
   {
    "id": "vm591_002b22",
@@ -1278,7 +1457,9 @@
    "jp": "あ、うん‥‥‥頼むよ、アクマさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19284
   },
   {
    "id": "vm591_002b54",
@@ -1289,7 +1470,9 @@
    "jp": "かしこまりました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 19285
   },
   {
    "id": "vm591_002b6e",
@@ -1300,7 +1483,8 @@
    "jp": "（ふぅ‥‥‥空が‥‥‥高いなぁ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   }
  ]
 }

@@ -160,6 +160,52 @@ def document(block, table, lang="en"):
     return doc
 
 
+def add_pages(doc, block, names):
+    """Dialogue context for translators: the first line of a box gets speaker (and voice id), the rest its id."""
+    rows = {p: e for e in doc["entries"] for p in e["ptr"]}
+    for lines, speaker, voice, shares in mt.vm_pages(block.data):
+        first = rows[lines[0]]
+        if shares:
+            first["lines"] = 1  # room for one line: the script adds another to the same box
+        if isinstance(speaker, tuple):
+            speaker = rows[speaker[1]]["jp"] if speaker[0] == "ptr" else f"var{speaker[1]:x}"
+        else:
+            speaker = names.get(speaker, "")
+        first["speaker"] = speaker
+        if voice:
+            first["voice"] = voice
+        for p in lines[1:]:
+            rows[p]["page"] = first["id"]
+
+
+def add_talk(doc, block, names):
+    """The same context for the town and dungeon talk tables: a 28-byte record holds a speaker index (70: the name
+    at +4) and two line pointers. A line shared by unlike records stands alone, with room for one line."""
+    rows = {p: e for e in doc["entries"] for p in e["ptr"]}
+    for e in doc["entries"]:
+        if not e["box"].endswith("_line") or e.get("page"):
+            continue
+        p = e["ptr"][0]
+        if (p - 4) % 28 == 12:
+            who = rows.get(p - 8)
+            e["speaker"] = who["jp"] if who else names.get(mt.u32(block.data, p - 12), "")
+            second = rows.get(p + 4)
+            if second and second["ptr"] == [q + 4 for q in e["ptr"]]:
+                second["page"] = e["id"]
+                continue
+        e["lines"] = 1
+
+
+def speaker_names(doc):
+    """Speakers table index -> name. Alternate costumes have no name of their own."""
+    given = {(p - 4) // 40: e["jp"] for e in doc["entries"] for p in e["ptr"]}
+    names, last = {}, ""
+    for i in range(max(given) + 1):
+        last = names[i] = given.get(i, last)
+    names[200] = "ラルク/シエラ"  # the second-generation lead: the player's pick
+    return names
+
+
 def dump(out, lang):
     if not lang.isalpha() or lang in {"id", "jp", "offset", "ptr", "box", "status"}:
         raise ValueError("invalid language field")
@@ -168,6 +214,12 @@ def dump(out, lang):
     sources = blocks()
     table = codec(sources)
     docs = {b.name: document(b, table, lang) for b in sources}
+    names = speaker_names(docs["speakers"])
+    for b in sources:
+        if b.name.startswith("vm"):
+            add_pages(docs[b.name], b, names)
+        elif b.name in ("town", "dungeon0", "dungeon1"):
+            add_talk(docs[b.name], b, names)
     out.mkdir(parents=True, exist_ok=True)
     for name, doc in docs.items():
         with (out / f"{name}.json").open("x", encoding="utf-8", newline="\n") as dest:

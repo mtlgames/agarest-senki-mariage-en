@@ -13,7 +13,9 @@
    "jp": "ん‥‥‥どうしたの、レイン？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10170
   },
   {
    "id": "vm283_000d12",
@@ -24,7 +26,9 @@
    "jp": "ん‥‥‥どしたの、レイン？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10746
   },
   {
    "id": "vm283_000d3a",
@@ -35,7 +39,9 @@
    "jp": "ん‥‥‥どうしたの、あなた？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11136
   },
   {
    "id": "vm283_000d66",
@@ -46,7 +52,9 @@
    "jp": "起こしちゃったか‥‥‥ごめんよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10171
   },
   {
    "id": "vm283_000d94",
@@ -57,7 +65,9 @@
    "jp": "眠れないの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10172
   },
   {
    "id": "vm283_000da8",
@@ -68,7 +78,9 @@
    "jp": "眠れないの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10747
   },
   {
    "id": "vm283_000dbc",
@@ -79,7 +91,9 @@
    "jp": "眠れないの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11137
   },
   {
    "id": "vm283_000dd0",
@@ -90,7 +104,9 @@
    "jp": "いや、ちょっとね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10173
   },
   {
    "id": "vm283_000dea",
@@ -101,7 +117,8 @@
    "jp": "色んなこと、考え過ぎちゃってさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_000dd0"
   },
   {
    "id": "vm283_000e18",
@@ -112,7 +129,9 @@
    "jp": "‥‥‥魔①のこと？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "var3c",
+   "voice": 11138
   },
   {
    "id": "vm283_000e34",
@@ -123,7 +142,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm283_000e48",
@@ -134,7 +154,9 @@
    "jp": "レインは、すごくがんばったじゃない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10175
   },
   {
    "id": "vm283_000e80",
@@ -145,7 +167,8 @@
    "jp": "できること全部、やりきったじゃない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_000e48"
   },
   {
    "id": "vm283_000eb8",
@@ -156,7 +179,9 @@
    "jp": "気にしちゃダメだよ！　だって、レインは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10749
   },
   {
    "id": "vm283_000ef2",
@@ -167,7 +192,8 @@
    "jp": "あんなにも必死で戦ってたじゃないか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_000eb8"
   },
   {
    "id": "vm283_000f26",
@@ -178,7 +204,9 @@
    "jp": "気持ちはわかるけど、でも、あなたはもう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11139
   },
   {
    "id": "vm283_000f60",
@@ -189,7 +217,8 @@
    "jp": "やれることの全てをやったじゃない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_000f26"
   },
   {
    "id": "vm283_000f94",
@@ -200,7 +229,9 @@
    "jp": "でも‥‥‥果たせなかった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10176
   },
   {
    "id": "vm283_000fc2",
@@ -211,7 +242,9 @@
    "jp": "俺はたしかに、あいつの暴虐を止めたよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10177
   },
   {
    "id": "vm283_000ffa",
@@ -222,7 +255,8 @@
    "jp": "だけど、それだけしかできなかったんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_000fc2"
   },
   {
    "id": "vm283_001032",
@@ -233,7 +267,9 @@
    "jp": "もっと俺に力があれば、そうすれば‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10178
   },
   {
    "id": "vm283_00106c",
@@ -244,7 +280,9 @@
    "jp": "レイン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "var3c",
+   "voice": 11140
   },
   {
    "id": "vm283_001080",
@@ -255,7 +293,9 @@
    "jp": "お願いだから、そんなに背負いこまないで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10180
   },
   {
    "id": "vm283_0010ba",
@@ -266,7 +306,8 @@
    "jp": "力が足りなかったっていうのなら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001080"
   },
   {
    "id": "vm283_0010f2",
@@ -277,7 +318,9 @@
    "jp": "それは私たち「乙女」にも言えること",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10181
   },
   {
    "id": "vm283_001126",
@@ -288,7 +331,8 @@
    "jp": "レインだけのせいじゃないんだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_0010f2"
   },
   {
    "id": "vm283_001158",
@@ -299,7 +343,9 @@
    "jp": "だったら、それは薫華たちも同じだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10751
   },
   {
    "id": "vm283_00118c",
@@ -310,7 +356,8 @@
    "jp": "「乙女」の支えが、足りなかったから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001158"
   },
   {
    "id": "vm283_0011c0",
@@ -321,7 +368,9 @@
    "jp": "「勇者」のレインを助けられなかった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10752
   },
   {
    "id": "vm283_0011f4",
@@ -332,7 +381,8 @@
    "jp": "ホントに‥‥‥ゴメン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_0011c0"
   },
   {
    "id": "vm283_00121c",
@@ -343,7 +393,9 @@
    "jp": "何もかも、自分だけで背負いこまないで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11141
   },
   {
    "id": "vm283_001254",
@@ -354,7 +406,8 @@
    "jp": "力が足りなかったっていうのなら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_00121c"
   },
   {
    "id": "vm283_00128c",
@@ -365,7 +418,9 @@
    "jp": "それは私たち「乙女」にも言えること",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11142
   },
   {
    "id": "vm283_0012c0",
@@ -376,7 +431,8 @@
    "jp": "貴方だけのせいじゃないんだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_00128c"
   },
   {
    "id": "vm283_0012ee",
@@ -387,7 +443,9 @@
    "jp": "でも‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10182
   },
   {
    "id": "vm283_001302",
@@ -398,7 +456,9 @@
    "jp": "薫華‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10753
   },
   {
    "id": "vm283_001312",
@@ -409,7 +469,9 @@
    "jp": "それに‥‥‥気づいてるんでしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10183
   },
   {
    "id": "vm283_001346",
@@ -420,7 +482,9 @@
    "jp": "あの最後の戦いで、私たちは限界を超えて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10184
   },
   {
    "id": "vm283_001380",
@@ -431,7 +495,8 @@
    "jp": "ありったけの「魂」の力をふりしぼった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001346"
   },
   {
    "id": "vm283_0013b8",
@@ -442,7 +507,9 @@
    "jp": "多分もう‥‥‥今の私たちには、あの時と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10185
   },
   {
    "id": "vm283_0013f2",
@@ -453,7 +520,8 @@
    "jp": "同じような戦い方は‥‥‥できないって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_0013b8"
   },
   {
    "id": "vm283_00142a",
@@ -464,7 +532,9 @@
    "jp": "でもね‥‥‥くよくよしても仕方ないって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10754
   },
   {
    "id": "vm283_001464",
@@ -475,7 +545,8 @@
    "jp": "レインも、ホントはわかってるよね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_00142a"
   },
   {
    "id": "vm283_001498",
@@ -486,7 +557,9 @@
    "jp": "あの最後の戦いで、みんなは限界を超えて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10755
   },
   {
    "id": "vm283_0014d2",
@@ -497,7 +570,8 @@
    "jp": "ありったけの「魂」の力を使っちゃった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001498"
   },
   {
    "id": "vm283_00150a",
@@ -508,7 +582,9 @@
    "jp": "もう‥‥‥今の薫華たちには、あの時と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10756
   },
   {
    "id": "vm283_001542",
@@ -519,7 +595,8 @@
    "jp": "同じような戦い方は‥‥‥できないって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_00150a"
   },
   {
    "id": "vm283_00157a",
@@ -530,7 +607,9 @@
    "jp": "過ぎたことを悔いたって、仕方がないの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11143
   },
   {
    "id": "vm283_0015b2",
@@ -541,7 +620,9 @@
    "jp": "あの最後の戦いで、私たちは限界を超えて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11144
   },
   {
    "id": "vm283_0015ec",
@@ -552,7 +633,8 @@
    "jp": "ありったけの「魂」の力をふりしぼったわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_0015b2"
   },
   {
    "id": "vm283_001626",
@@ -563,7 +645,9 @@
    "jp": "多分もう‥‥‥今の私たちには、あの時と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11145
   },
   {
    "id": "vm283_001660",
@@ -574,7 +658,8 @@
    "jp": "同じような戦い方は‥‥‥できないのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001626"
   },
   {
    "id": "vm283_001698",
@@ -585,7 +670,9 @@
    "jp": "‥‥‥‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10186
   },
   {
    "id": "vm283_0016ae",
@@ -596,7 +683,9 @@
    "jp": "先代の「勇者」さまたちだって、きっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10187
   },
   {
    "id": "vm283_0016e6",
@@ -607,7 +696,8 @@
    "jp": "今のレインと、同じ気持ちだったと思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_0016ae"
   },
   {
    "id": "vm283_00171e",
@@ -618,7 +708,9 @@
    "jp": "やりきれない気持ちに、必死に耐えて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10188
   },
   {
    "id": "vm283_001752",
@@ -629,7 +721,8 @@
    "jp": "その「想い」を‥‥‥次代へと託したの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_00171e"
   },
   {
    "id": "vm283_00178a",
@@ -640,7 +733,9 @@
    "jp": "先代の「勇者」や「乙女」の人たちも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10757
   },
   {
    "id": "vm283_0017be",
@@ -651,7 +746,8 @@
    "jp": "きっと、みんな同じだったと思うよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_00178a"
   },
   {
    "id": "vm283_0017f0",
@@ -662,7 +758,9 @@
    "jp": "悔しくって、情けなくて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10758
   },
   {
    "id": "vm283_00181c",
@@ -673,7 +771,8 @@
    "jp": "でも、へこたれちゃったりはしないで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_0017f0"
   },
   {
    "id": "vm283_001850",
@@ -684,7 +783,9 @@
    "jp": "できることをがんばって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10759
   },
   {
    "id": "vm283_00187c",
@@ -695,7 +796,8 @@
    "jp": "未来に「想い」を託したんだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001850"
   },
   {
    "id": "vm283_0018ae",
@@ -706,7 +808,9 @@
    "jp": "先代の「勇者」さまたちだって、きっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11146
   },
   {
    "id": "vm283_0018e6",
@@ -717,7 +821,8 @@
    "jp": "今のあなたと、同じ気持ちだったはずよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_0018ae"
   },
   {
    "id": "vm283_00191e",
@@ -728,7 +833,9 @@
    "jp": "悔しくって、情けなくて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11147
   },
   {
    "id": "vm283_00194a",
@@ -739,7 +846,8 @@
    "jp": "そんな「想い」を‥‥‥次代へと託したの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_00191e"
   },
   {
    "id": "vm283_001984",
@@ -750,7 +858,9 @@
    "jp": "「想い」を‥‥‥託す‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10189
   },
   {
    "id": "vm283_0019ac",
@@ -761,7 +871,9 @@
    "jp": "そうだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10190
   },
   {
    "id": "vm283_0019ba",
@@ -772,7 +884,9 @@
    "jp": "今の私たちにできること‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10191
   },
   {
    "id": "vm283_0019e6",
@@ -783,7 +897,8 @@
    "jp": "それはきっと「想い」をつなぐこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_0019ba"
   },
   {
    "id": "vm283_001a18",
@@ -794,7 +909,9 @@
    "jp": "最後にもらえた、この穏やかな時の中で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10192
   },
   {
    "id": "vm283_001a50",
@@ -805,7 +922,8 @@
    "jp": "次代の「勇者」を、二人で育んでいくの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001a18"
   },
   {
    "id": "vm283_001a88",
@@ -816,7 +934,9 @@
    "jp": "貴方のお父さんとお母さんが、そうやって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10193
   },
   {
    "id": "vm283_001ac2",
@@ -827,7 +947,8 @@
    "jp": "貴方のことを育てたように‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001a88"
   },
   {
    "id": "vm283_001af0",
@@ -838,7 +959,9 @@
    "jp": "私も、一緒に‥‥‥がんばるから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10194
   },
   {
    "id": "vm283_001b22",
@@ -849,7 +972,9 @@
    "jp": "そうだよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10760
   },
   {
    "id": "vm283_001b32",
@@ -860,7 +985,9 @@
    "jp": "今の薫華たちにできることって、きっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10761
   },
   {
    "id": "vm283_001b6a",
@@ -871,7 +998,8 @@
    "jp": "「想い」をつないでいくことだと思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001b32"
   },
   {
    "id": "vm283_001b9e",
@@ -882,7 +1010,9 @@
    "jp": "レインのお父さんと、お母さんが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10762
   },
   {
    "id": "vm283_001bcc",
@@ -893,7 +1023,8 @@
    "jp": "そうしたみたいに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001b9e"
   },
   {
    "id": "vm283_001bee",
@@ -904,7 +1035,9 @@
    "jp": "魔①を倒せる、次の「勇者」を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10763
   },
   {
    "id": "vm283_001c1a",
@@ -915,7 +1048,8 @@
    "jp": "育てて、送り出してあげなくちゃ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001bee"
   },
   {
    "id": "vm283_001c4c",
@@ -926,7 +1060,9 @@
    "jp": "薫華は信じてるよ？　ふたりの子供なら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10764
   },
   {
    "id": "vm283_001c84",
@@ -937,7 +1073,8 @@
    "jp": "きっと、それを果たしてくれるって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001c4c"
   },
   {
    "id": "vm283_001cb6",
@@ -948,7 +1085,9 @@
    "jp": "そうよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11148
   },
   {
    "id": "vm283_001cc0",
@@ -959,7 +1098,9 @@
    "jp": "今の私たちにできること‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11149
   },
   {
    "id": "vm283_001cec",
@@ -970,7 +1111,8 @@
    "jp": "それはきっと「想い」をつなぐこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001cc0"
   },
   {
    "id": "vm283_001d1e",
@@ -981,7 +1123,9 @@
    "jp": "最後にもらえた、この穏やかな時の中で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11150
   },
   {
    "id": "vm283_001d56",
@@ -992,7 +1136,8 @@
    "jp": "次代の「勇者」を、二人で育んでいくの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001d1e"
   },
   {
    "id": "vm283_001d8e",
@@ -1003,7 +1148,9 @@
    "jp": "貴方のお父さまとお母さまが、立派に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11151
   },
   {
    "id": "vm283_001dc2",
@@ -1014,7 +1161,8 @@
    "jp": "それをやり遂げたように‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm283_001d8e"
   },
   {
    "id": "vm283_001dee",
@@ -1025,7 +1173,9 @@
    "jp": "ファルシア‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10195
   },
   {
    "id": "vm283_001e08",
@@ -1036,7 +1186,9 @@
    "jp": "薫華‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10765
   },
   {
    "id": "vm283_001e18",
@@ -1047,7 +1199,9 @@
    "jp": "パニーニャ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11152
   },
   {
    "id": "vm283_001e32",
@@ -1058,7 +1212,9 @@
    "jp": "レイン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "var3c",
+   "voice": 11153
   }
  ]
 }

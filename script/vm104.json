@@ -13,7 +13,9 @@
    "jp": "何だか‥‥‥独特の景色ですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7182
   },
   {
    "id": "vm104_0002b2",
@@ -24,7 +26,8 @@
    "jp": "クンクンクン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm104_0002ce",
@@ -35,7 +38,8 @@
    "jp": "どうした、薫華？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm104_0002e8",
@@ -46,7 +50,9 @@
    "jp": "なんだろ‥‥‥見通しが悪いからかな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7183
   },
   {
    "id": "vm104_00031c",
@@ -57,7 +63,8 @@
    "jp": "ムズムズするっていうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm104_0002e8"
   },
   {
    "id": "vm104_000348",
@@ -68,7 +75,8 @@
    "jp": "いやーなカンジが、メキメキしてるのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm104_000380",
@@ -79,7 +87,8 @@
    "jp": "岩が崩れた跡もあるみたいだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm104_0003ac",
@@ -90,7 +99,8 @@
    "jp": "気をつけて進みましょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm104_000380"
   },
   {
    "id": "vm104_0003ce",
@@ -101,7 +111,8 @@
    "jp": "そうだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

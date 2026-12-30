@@ -13,7 +13,9 @@
    "jp": "ここが、魔①の居場所‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17631
   },
   {
    "id": "vm517_00127a",
@@ -24,7 +26,8 @@
    "jp": "「嘆きのゆりかご」‥‥‥私たちが調べた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm517_0012b4",
@@ -35,7 +38,8 @@
    "jp": "　文献には、そう記されていたわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_00127a"
   },
   {
    "id": "vm517_0012e2",
@@ -46,7 +50,8 @@
    "jp": "ゆりかご、って‥‥‥ただ、深くて暗い",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm517_00131a",
@@ -57,7 +62,8 @@
    "jp": "洞窟にしか見えないんですけど？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_0012e2"
   },
   {
    "id": "vm517_001348",
@@ -68,7 +74,8 @@
    "jp": "ううん、それだけじゃないよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm517_001370",
@@ -79,7 +86,8 @@
    "jp": "うまく口では言えないけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001348"
   },
   {
    "id": "vm517_001396",
@@ -90,7 +98,8 @@
    "jp": "ヤなカンジの空気が、ひしひしと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm517_0013c4",
@@ -101,7 +110,8 @@
    "jp": "伝わってきてる　まるで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001396"
   },
   {
    "id": "vm517_0013f0",
@@ -112,7 +122,8 @@
    "jp": "入ってきたら、絶対に許さないって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm517_001422",
@@ -123,7 +134,8 @@
    "jp": "威嚇してきているみたいで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_0013f0"
   },
   {
    "id": "vm517_001448",
@@ -134,7 +146,8 @@
    "jp": "それでも、進むしかないでしょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm517_001476",
@@ -145,7 +158,8 @@
    "jp": "踏み込まねば、決着はつけられません",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm517_0014aa",
@@ -156,7 +170,9 @@
    "jp": "ん‥‥‥サイにゃんの言うとおり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20526
   },
   {
    "id": "vm517_0014d8",
@@ -167,7 +183,8 @@
    "jp": "どんな悪意の結界が張られていようと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm517_00150c",
@@ -178,7 +195,8 @@
    "jp": "おびただしい障害が待っていようと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_0014d8"
   },
   {
    "id": "vm517_00153e",
@@ -189,7 +207,8 @@
    "jp": "それでも‥‥‥いくしかない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm517_00156a",
@@ -200,7 +219,8 @@
    "jp": "うん、それはわかってるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm517_001590",
@@ -211,7 +231,8 @@
    "jp": "今さら、逃げるつもりはないもん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_00156a"
   },
   {
    "id": "vm517_0015be",
@@ -222,7 +243,8 @@
    "jp": "魔①をガツンとやっつけて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm517_0015e4",
@@ -233,7 +255,8 @@
    "jp": "世界に平和を取りもどすんだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_0015be"
   },
   {
    "id": "vm517_001610",
@@ -244,7 +267,9 @@
    "jp": "ああ、そのために、俺たちは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16864
   },
   {
    "id": "vm517_001638",
@@ -255,7 +280,8 @@
    "jp": "ここまで来たんだもんな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001610"
   },
   {
    "id": "vm517_00165e",
@@ -266,7 +292,9 @@
    "jp": "うん、そのために、あたしたち",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17204
   },
   {
    "id": "vm517_00168a",
@@ -277,7 +305,8 @@
    "jp": "ここまで来たんだもんね！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_00165e"
   },
   {
    "id": "vm517_0016b0",
@@ -288,7 +317,8 @@
    "jp": "皆、くれぐれも気をつけよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm517_0016d6",
@@ -299,7 +329,8 @@
    "jp": "これが、最後の戦いじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_0016b0"
   },
   {
    "id": "vm517_0016f8",
@@ -310,7 +341,9 @@
    "jp": "いくぞ、みんな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15965
   },
   {
    "id": "vm517_001712",
@@ -321,7 +354,9 @@
    "jp": "いくよ、みんな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17632
   },
   {
    "id": "vm517_00172c",
@@ -332,7 +367,9 @@
    "jp": "はいっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "乙女たち",
+   "voice": 16868
   },
   {
    "id": "vm517_00173a",
@@ -354,7 +391,8 @@
    "jp": "ああ、そうともそれに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_001770",
@@ -365,7 +403,8 @@
    "jp": "俺たちは、リフルさんと約束したんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_0017a4",
@@ -376,7 +415,8 @@
    "jp": "うん、それに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_0017c0",
@@ -387,7 +427,8 @@
    "jp": "あたしたち、リフルさんと約束したんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_0017f8",
@@ -398,7 +439,8 @@
    "jp": "ペルチェさんを‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm517_001818",
@@ -409,7 +451,8 @@
    "jp": "魔①から救い出す‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_0017f8"
   },
   {
    "id": "vm517_00183a",
@@ -420,7 +463,8 @@
    "jp": "正直なとこ‥‥‥難問‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm517_001866",
@@ -431,7 +475,8 @@
    "jp": "方法不明、だけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_00183a"
   },
   {
    "id": "vm517_001888",
@@ -442,7 +487,8 @@
    "jp": "託された「想い」を無駄にすることだけは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm517_0018c2",
@@ -453,7 +499,8 @@
    "jp": "絶対にできません　絶対に‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001888"
   },
   {
    "id": "vm517_0018f0",
@@ -464,7 +511,9 @@
    "jp": "みんナ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 15966
   },
   {
    "id": "vm517_001904",
@@ -475,7 +524,8 @@
    "jp": "だいじょうぶ、この子たちなら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm517_001930",
@@ -486,7 +536,8 @@
    "jp": "きっと、やってくれるわ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001904"
   },
   {
    "id": "vm517_001956",
@@ -497,7 +548,9 @@
    "jp": "うむ‥‥‥「虹を架ける者」の名は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15980
   },
   {
    "id": "vm517_001988",
@@ -508,7 +561,8 @@
    "jp": "飾りではないじゃろうて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001956"
   },
   {
    "id": "vm517_0019aa",
@@ -519,7 +573,8 @@
    "jp": "「虹を架ける者」？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_0019cc",
@@ -530,7 +585,8 @@
    "jp": "そうか‥‥‥そなたにはまだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm517_0019f4",
@@ -541,7 +597,8 @@
    "jp": "直接には、伝えておらなんだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_0019cc"
   },
   {
    "id": "vm517_001a20",
@@ -552,7 +609,8 @@
    "jp": "貴方のお父さんがね、夢で見たという",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm517_001a54",
@@ -563,7 +621,8 @@
    "jp": "イーリスさまのお告げのことよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001a20"
   },
   {
    "id": "vm517_001a80",
@@ -574,7 +633,8 @@
    "jp": "手紙に書いて、私たちのところへ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm517_001aae",
@@ -585,7 +645,8 @@
    "jp": "報せてくれたのよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001a80"
   },
   {
    "id": "vm517_001aca",
@@ -596,7 +657,8 @@
    "jp": "重荷になるやもしれぬと思うて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm517_001af6",
@@ -607,7 +669,8 @@
    "jp": "あえて、黙っておったのじゃが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001aca"
   },
   {
    "id": "vm517_001b22",
@@ -618,7 +681,8 @@
    "jp": "今のそなたになら、受け止められよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm517_001b56",
@@ -629,7 +693,9 @@
    "jp": "その者‥‥‥暗き「絶望」の只中から",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス",
+   "voice": 10334
   },
   {
    "id": "vm517_001b8a",
@@ -640,7 +706,8 @@
    "jp": "己が「魂」の輝きを標に、立ちあがる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001b56"
   },
   {
    "id": "vm517_001bbe",
@@ -662,7 +729,9 @@
    "jp": "指し示す、まばゆき、その「光」は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス",
+   "voice": 10335
   },
   {
    "id": "vm517_001c04",
@@ -673,7 +742,8 @@
    "jp": "数多の「想い」を束ね、紡ぎ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001bd2"
   },
   {
    "id": "vm517_001c36",
@@ -695,7 +765,9 @@
    "jp": "「希望」に至る「道」を彩なす‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス",
+   "voice": 10336
   },
   {
    "id": "vm517_001c7e",
@@ -706,7 +778,8 @@
    "jp": "その者‥‥‥「虹を架ける者」なり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001c4a"
   },
   {
    "id": "vm517_001cb0",
@@ -728,7 +801,9 @@
    "jp": "「希望」の「虹」を‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15967
   },
   {
    "id": "vm517_001cea",
@@ -739,7 +814,8 @@
    "jp": "「架ける」者‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001cc4"
   },
   {
    "id": "vm517_001d06",
@@ -750,7 +826,9 @@
    "jp": "すごいです！　やっぱり、勇者さまは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 15968
   },
   {
    "id": "vm517_001d3a",
@@ -761,7 +839,8 @@
    "jp": "ホントにすごい「勇者」さまだったんだ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001d06"
   },
   {
    "id": "vm517_001d78",
@@ -772,7 +851,8 @@
    "jp": "だから、そういうことを言うと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm517_001da4",
@@ -783,7 +863,8 @@
    "jp": "ラルクに余計な負担が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001d78"
   },
   {
    "id": "vm517_001dcc",
@@ -794,7 +875,8 @@
    "jp": "だから、そういうことを言うと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm517_001df8",
@@ -805,7 +887,8 @@
    "jp": "シエラに余計な負担が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001dcc"
   },
   {
    "id": "vm517_001e20",
@@ -816,7 +899,8 @@
    "jp": "だいじょうぶだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_001e3a",
@@ -827,7 +911,8 @@
    "jp": "俺はもう、そんなことじゃ潰れないから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001e20"
   },
   {
    "id": "vm517_001e72",
@@ -838,7 +923,8 @@
    "jp": "だいじょうぶだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_001e8c",
@@ -849,7 +935,8 @@
    "jp": "あたしはもう、そんなんじゃ潰れないから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001e72"
   },
   {
    "id": "vm517_001ec6",
@@ -860,7 +947,9 @@
    "jp": "勇者くん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20642
   },
   {
    "id": "vm517_001edc",
@@ -871,7 +960,9 @@
    "jp": "勇者ちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20227
   },
   {
    "id": "vm517_001ef6",
@@ -882,7 +973,8 @@
    "jp": "イーリスさまも、言っていただろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_001f28",
@@ -893,7 +985,8 @@
    "jp": "あなたたちに、全てを委ねる‥‥‥って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001ef6"
   },
   {
    "id": "vm517_001f60",
@@ -904,7 +997,8 @@
    "jp": "なら、あとはできることを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_001f86",
@@ -915,7 +1009,8 @@
    "jp": "やるしかないって思うんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001f60"
   },
   {
    "id": "vm517_001fac",
@@ -926,7 +1021,8 @@
    "jp": "そのための力も、願いも、受けとったんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_001fe6",
@@ -937,7 +1033,8 @@
    "jp": "逃げ出したりなんか、できるもんか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_001fac"
   },
   {
    "id": "vm517_002018",
@@ -948,7 +1045,8 @@
    "jp": "期待に応えられるかどうかは、不安だけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_002052",
@@ -959,7 +1057,8 @@
    "jp": "やれるところまで、やってみせるさ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_002018"
   },
   {
    "id": "vm517_002086",
@@ -970,7 +1069,8 @@
    "jp": "イーリスさまも、言っていたでしょ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_0020b8",
@@ -981,7 +1081,8 @@
    "jp": "あなたたちに、全てを委ねる‥‥‥って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_002086"
   },
   {
    "id": "vm517_0020f0",
@@ -992,7 +1093,8 @@
    "jp": "なら、あとはできることを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_002116",
@@ -1003,7 +1105,8 @@
    "jp": "やるしかないって思うんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_0020f0"
   },
   {
    "id": "vm517_00213c",
@@ -1014,7 +1117,8 @@
    "jp": "そのための力も、願いも、受けとったんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_002176",
@@ -1025,7 +1129,8 @@
    "jp": "逃げ出したりなんか、できないよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_00213c"
   },
   {
    "id": "vm517_0021a4",
@@ -1036,7 +1141,8 @@
    "jp": "期待に応えられるかどうかは、不安だけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm517_0021de",
@@ -1047,7 +1153,8 @@
    "jp": "やれるところまで、やってみせるから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_0021a4"
   },
   {
    "id": "vm517_002216",
@@ -1058,7 +1165,8 @@
    "jp": "ラルク‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm517_00222a",
@@ -1069,7 +1177,8 @@
    "jp": "シエラ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm517_00223e",
@@ -1080,7 +1189,9 @@
    "jp": "だから、もう少しだけ、みんなの力を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15969
   },
   {
    "id": "vm517_002272",
@@ -1091,7 +1202,8 @@
    "jp": "貸してくれ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_00223e"
   },
   {
    "id": "vm517_00228c",
@@ -1102,7 +1214,9 @@
    "jp": "だから、もう少しだけ、みんなの力を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17633
   },
   {
    "id": "vm517_0022c0",
@@ -1113,7 +1227,8 @@
    "jp": "貸してね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm517_00228c"
   },
   {
    "id": "vm517_0022d6",
@@ -1124,7 +1239,9 @@
    "jp": "ジオレット？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17634
   },
   {
    "id": "vm517_0022ea",
@@ -1135,7 +1252,9 @@
    "jp": "おっけーっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 15972
   },
   {
    "id": "vm517_0022fe",
@@ -1146,7 +1265,9 @@
    "jp": "彩華？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17635
   },
   {
    "id": "vm517_002308",
@@ -1157,7 +1278,9 @@
    "jp": "承知！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15974
   },
   {
    "id": "vm517_002312",
@@ -1168,7 +1291,9 @@
    "jp": "ピア？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17637
   },
   {
    "id": "vm517_00231c",
@@ -1179,7 +1304,9 @@
    "jp": "‥‥‥合点",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 15976
   },
   {
    "id": "vm517_00232c",
@@ -1190,7 +1317,9 @@
    "jp": "キュプラ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17638
   },
   {
    "id": "vm517_00233c",
@@ -1201,7 +1330,9 @@
    "jp": "ええ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15978
   },
   {
    "id": "vm517_002346",
@@ -1212,7 +1343,9 @@
    "jp": "ドーズ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17639
   },
   {
    "id": "vm517_002354",
@@ -1223,7 +1356,9 @@
    "jp": "うむ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 15980
   },
   {
    "id": "vm517_00235c",
@@ -1234,7 +1369,9 @@
    "jp": "ティタニア？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17640
   },
   {
    "id": "vm517_002370",
@@ -1245,7 +1382,9 @@
    "jp": "仕方ありませんわね！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 15983
   },
   {
    "id": "vm517_002390",
@@ -1256,7 +1395,9 @@
    "jp": "よし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15984
   },
   {
    "id": "vm517_0023a0",
@@ -1267,7 +1408,9 @@
    "jp": "いくぞ、みんな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15985
   },
   {
    "id": "vm517_0023ba",
@@ -1278,7 +1421,9 @@
    "jp": "よし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17641
   },
   {
    "id": "vm517_0023ca",
@@ -1289,7 +1434,9 @@
    "jp": "いこう、みんな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17642
   },
   {
    "id": "vm517_0023e4",
@@ -1300,7 +1447,9 @@
    "jp": "はいっ、勇者さま！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "みんな",
+   "voice": 15994
   },
   {
    "id": "vm517_002400",

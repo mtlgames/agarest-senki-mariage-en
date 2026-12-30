@@ -13,7 +13,8 @@
    "jp": "‥‥‥！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm085_00037e",
@@ -24,7 +25,9 @@
    "jp": "前に来た時より、魔物の気配が薄れている",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7012
   },
   {
    "id": "vm085_0003b8",
@@ -35,7 +38,8 @@
    "jp": "みたいです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm085_00037e"
   },
   {
    "id": "vm085_0003c8",
@@ -46,7 +50,8 @@
    "jp": "ほんとだね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm085_0003d8",
@@ -57,7 +62,8 @@
    "jp": "前には花や果物の匂いを嗅ぎ取るのも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm085_00040c",
@@ -68,7 +74,8 @@
    "jp": "大変だったのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm085_0003d8"
   },
   {
    "id": "vm085_000422",
@@ -79,7 +86,8 @@
    "jp": "でも魔物が完全にいなくなった訳でもない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm085_00045c",
@@ -90,7 +98,8 @@
    "jp": "みたいだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm085_000422"
   },
   {
    "id": "vm085_00046a",
@@ -101,7 +110,8 @@
    "jp": "まあ、すぐにはいなくなったりしないわよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm085_0004a4",
@@ -112,7 +122,8 @@
    "jp": "一度魔物が入り込んでしまうと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm085_0004d0",
@@ -123,7 +134,8 @@
    "jp": "どうしても仕方ないしね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm085_0004a4"
   },
   {
    "id": "vm085_0004f2",
@@ -134,7 +146,8 @@
    "jp": "子供たちが気軽に遊びにこられるくらい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm085_00052a",
@@ -145,7 +158,8 @@
    "jp": "安全になれば、いいんだけどな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm085_0004f2"
   },
   {
    "id": "vm085_000556",
@@ -156,7 +170,8 @@
    "jp": "そうですね‥‥‥こんな森があるのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm085_00058a",
@@ -167,7 +182,8 @@
    "jp": "遊びにこられないのはかわいそうです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm085_000556"
   },
   {
    "id": "vm085_0005be",
@@ -178,7 +194,8 @@
    "jp": "うんうんっ、せっかくのフルーツも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm085_0005f0",
@@ -189,7 +206,8 @@
    "jp": "食べられなきゃ、もったいないのだっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm085_0005be"
   },
   {
    "id": "vm085_000628",
@@ -200,7 +218,8 @@
    "jp": "ニオイに釣られてやってきた子供たちが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm085_000660",
@@ -211,7 +230,8 @@
    "jp": "安心して、つまみ食いできるようにね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm085_000628"
   },
   {
    "id": "vm085_000694",
@@ -222,7 +242,8 @@
    "jp": "だよな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

@@ -13,7 +13,10 @@
    "jp": "残るパーツは‥‥‥あと２個でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "lines": 1,
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7459
   },
   {
    "id": "vm120_000546",
@@ -24,7 +27,10 @@
    "jp": "残るパーツは‥‥‥あと１個でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "lines": 1,
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7459
   },
   {
    "id": "vm120_000580",
@@ -35,7 +41,9 @@
    "jp": "お手間をおかけしますが、探索の続行",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7460
   },
   {
    "id": "vm120_0005b4",
@@ -46,7 +54,8 @@
    "jp": "どうぞ、よろしくお願いいたします",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm120_000580"
   },
   {
    "id": "vm120_0005e6",
@@ -57,7 +66,8 @@
    "jp": "これは‥‥‥何だろう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm120_000608",
@@ -68,7 +78,8 @@
    "jp": "何だか、よくわからない形だけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm120_0005e6"
   },
   {
    "id": "vm120_000640",
@@ -79,7 +90,8 @@
    "jp": "Ｃパーツ‥‥‥通称”コアブロック”",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm120_000674",
@@ -90,7 +102,8 @@
    "jp": "機体の動力中枢部でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm120_000640"
   },
   {
    "id": "vm120_0006a0",
@@ -101,7 +114,8 @@
    "jp": "つんつん♪　‥‥‥なんか、生温かいのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm120_0006da",
@@ -112,7 +126,8 @@
    "jp": "お気をつけくださいませ、お嬢様がた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm120_00070e",
@@ -123,7 +138,8 @@
    "jp": "うかつに触ると‥‥‥大爆発いたします",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm120_0006da"
   },
   {
    "id": "vm120_000746",
@@ -134,7 +150,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシアたち"
   },
   {
    "id": "vm120_00075a",
@@ -156,7 +173,9 @@
    "jp": "えええぇぇ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシアたち",
+   "voice": 7478
   },
   {
    "id": "vm120_00078c",
@@ -178,7 +197,8 @@
    "jp": "あんたのご主人って、とんでもない部品で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm120_0007dc",
@@ -189,7 +209,8 @@
    "jp": "できてるのね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm120_0007a2"
   },
   {
    "id": "vm120_0007f8",
@@ -200,7 +221,9 @@
    "jp": "そんな大仰にお褒めいただいてしまっては",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7479
   },
   {
    "id": "vm120_000832",
@@ -211,7 +234,8 @@
    "jp": "御主人様もさぞ、面映ゆく感じることかと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm120_0007f8"
   },
   {
    "id": "vm120_00086c",
@@ -222,7 +246,8 @@
    "jp": "いや‥‥‥全然、褒めてないし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm120_0008a0",
@@ -233,7 +258,8 @@
    "jp": "でも、どーして爆発なんかするのだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm120_0008d4",
@@ -244,7 +270,8 @@
    "jp": "まさか、爆弾じゃあるまいし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm120_0008a0"
   },
   {
    "id": "vm120_000906",
@@ -255,7 +282,9 @@
    "jp": "いえ、まさにそのための‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7480
   },
   {
    "id": "vm120_000932",
@@ -266,7 +295,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm120_00093a",
@@ -277,7 +307,9 @@
    "jp": "失言でございました‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7481
   },
   {
    "id": "vm120_000960",
@@ -288,7 +320,8 @@
    "jp": "しばらく、お口にチャックでございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm120_00093a"
   },
   {
    "id": "vm120_000998",
@@ -299,7 +332,8 @@
    "jp": "‥‥‥‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   }
  ]
 }

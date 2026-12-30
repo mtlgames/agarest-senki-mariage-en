@@ -13,7 +13,9 @@
    "jp": "ここが「虹の尖塔」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17121
   },
   {
    "id": "vm549_0006c4",
@@ -24,7 +26,8 @@
    "jp": "姫①と最初の勇者が出会った場所",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_00069e"
   },
   {
    "id": "vm549_0006f2",
@@ -35,7 +38,9 @@
    "jp": "ロマンチックだなぁ‥‥‥って、ホントは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19486
   },
   {
    "id": "vm549_00072c",
@@ -46,7 +51,8 @@
    "jp": "喜びたいところなんですけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_0006f2"
   },
   {
    "id": "vm549_00075e",
@@ -57,7 +63,8 @@
    "jp": "魔物たちの気に充ち満ちていますね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm549_000790",
@@ -68,7 +75,8 @@
    "jp": "不愉快な‥‥‥！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_00075e"
   },
   {
    "id": "vm549_0007aa",
@@ -79,7 +87,8 @@
    "jp": "多分‥‥‥魔①の仕業？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm549_0007cc",
@@ -90,7 +99,9 @@
    "jp": "うむ、そのようじゃな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 17239
   },
   {
    "id": "vm549_0007ec",
@@ -101,7 +112,8 @@
    "jp": "ろくでもないエナジーがぷんぷん匂うぞよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_0007cc"
   },
   {
    "id": "vm549_000826",
@@ -112,7 +124,8 @@
    "jp": "まるで何かにフタをしようとでもするかの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm549_000860",
@@ -123,7 +136,8 @@
    "jp": "ようにな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000826"
   },
   {
    "id": "vm549_000876",
@@ -134,7 +148,8 @@
    "jp": "先代の勇者と乙女たちも、この地を訪れて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm549_0008b0",
@@ -145,7 +160,8 @@
    "jp": "塔に巣食う魔物たちを殲滅しようとしたわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000876"
   },
   {
    "id": "vm549_0008ea",
@@ -156,7 +172,9 @@
    "jp": "でも、最上階までは到達できなかった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 18236
   },
   {
    "id": "vm549_00091e",
@@ -167,7 +185,8 @@
    "jp": "なら、俺たちがやってやろうぜ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm549_00094c",
@@ -178,7 +197,8 @@
    "jp": "なら、あたしたちでやっちゃおっか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm549_000980",
@@ -189,7 +209,9 @@
    "jp": "阿呆ですか、貴方は！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 16177
   },
   {
    "id": "vm549_0009a2",
@@ -200,7 +222,8 @@
    "jp": "先代たちでも無理だったというのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000980"
   },
   {
    "id": "vm549_0009d4",
@@ -211,7 +234,8 @@
    "jp": "それより未熟な私たちが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm549_000a00",
@@ -222,7 +246,8 @@
    "jp": "でも、だからって放っておけないよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm549_000a34",
@@ -233,7 +258,8 @@
    "jp": "彩華だって、ホントは感じてるでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000a00"
   },
   {
    "id": "vm549_000a6c",
@@ -244,7 +270,8 @@
    "jp": "このままじゃいけないって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm549_000a9a",
@@ -255,7 +282,9 @@
    "jp": "そ、それは‥‥‥そうだけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 18914
   },
   {
    "id": "vm549_000acc",
@@ -266,7 +295,9 @@
    "jp": "ピアたちの最終目的は、魔①の完全打倒",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17995
   },
   {
    "id": "vm549_000b04",
@@ -277,7 +308,8 @@
    "jp": "ここで、つまずいてたら‥‥‥多分、無理",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000acc"
   },
   {
    "id": "vm549_000b3e",
@@ -288,7 +320,8 @@
    "jp": "だから‥‥‥あえて！　せっかくだから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm549_000b78",
@@ -299,7 +332,8 @@
    "jp": "挑戦するべきと、ピアは思う？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000b3e"
   },
   {
    "id": "vm549_000ba4",
@@ -310,7 +344,8 @@
    "jp": "むむむ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm549_000bb8",
@@ -321,7 +356,8 @@
    "jp": "心配するなって、彩華",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm549_000bd8",
@@ -332,7 +368,8 @@
    "jp": "無謀な突撃なんてこと、もうしないよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000bb8"
   },
   {
    "id": "vm549_000c0c",
@@ -343,7 +380,8 @@
    "jp": "じっくり腰をすえて、立ち向かっていこう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm549_000c46",
@@ -354,7 +392,8 @@
    "jp": "俺たちの力試しもかねて‥‥‥な？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000c0c"
   },
   {
    "id": "vm549_000c78",
@@ -365,7 +404,8 @@
    "jp": "心配しなくてもいいよ、彩華",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm549_000ca0",
@@ -376,7 +416,8 @@
    "jp": "無謀な突撃なんてこと、もうしないもん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000c78"
   },
   {
    "id": "vm549_000cd8",
@@ -387,7 +428,8 @@
    "jp": "じっくり腰をすえて、立ち向かってこうよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm549_000d12",
@@ -398,7 +440,8 @@
    "jp": "あたしたちの力試しもかねて‥‥‥ね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000cd8"
   },
   {
    "id": "vm549_000d4a",
@@ -409,7 +452,8 @@
    "jp": "そ、そういうことなら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm549_000d72",
@@ -420,7 +464,8 @@
    "jp": "まあ、納得してあげます‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000d4a"
   },
   {
    "id": "vm549_000d9e",
@@ -431,7 +476,8 @@
    "jp": "そ、それと！　別に貴方のことを心配した",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm549_000dd8",
@@ -442,7 +488,8 @@
    "jp": "とか、そんなんじゃないですからっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000d9e"
   },
   {
    "id": "vm549_000e10",
@@ -453,7 +500,9 @@
    "jp": "ははははっ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16681
   },
   {
    "id": "vm549_000e20",
@@ -464,7 +513,8 @@
    "jp": "よーし、そんじゃ行こうぜ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000e10"
   },
   {
    "id": "vm549_000e48",
@@ -475,7 +525,9 @@
    "jp": "あははははっ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17041
   },
   {
    "id": "vm549_000e5c",
@@ -486,7 +538,8 @@
    "jp": "よーし、そんじゃ行くよーっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm549_000e48"
   },
   {
    "id": "vm549_000e88",
@@ -497,7 +550,9 @@
    "jp": "はい、勇者さま！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "乙女たち",
+   "voice": 16868
   },
   {
    "id": "vm549_000ea2",

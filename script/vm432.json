@@ -13,7 +13,8 @@
    "jp": "勝負あったな、ティタニア",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0031de",
@@ -24,7 +25,8 @@
    "jp": "勝負ありだね、ティタニア",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003204",
@@ -35,7 +37,9 @@
    "jp": "くうぅ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18063
   },
   {
    "id": "vm432_00321a",
@@ -46,7 +50,8 @@
    "jp": "ティタニアさまには、指一本",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_003242",
@@ -57,7 +62,8 @@
    "jp": "手出しはさせんぞッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00321a"
   },
   {
    "id": "vm432_003264",
@@ -68,7 +74,8 @@
    "jp": "始末するなら、ワシたちからやれいッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_00329c",
@@ -79,7 +86,9 @@
    "jp": "ブヒイイィィ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 16909
   },
   {
    "id": "vm432_0032bc",
@@ -90,7 +99,8 @@
    "jp": "パストラムさん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_0032dc",
@@ -101,7 +111,8 @@
    "jp": "戦闘員の、みなさん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0032bc"
   },
   {
    "id": "vm432_003302",
@@ -112,7 +123,8 @@
    "jp": "落ち着けよ、パストラム",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003324",
@@ -123,7 +135,8 @@
    "jp": "お前の気持ちなら、わかってる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003302"
   },
   {
    "id": "vm432_003350",
@@ -134,7 +147,8 @@
    "jp": "落ち着いて、パストラムさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003378",
@@ -145,7 +159,8 @@
    "jp": "貴方の気持ちなら、わかってるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003350"
   },
   {
    "id": "vm432_0033aa",
@@ -156,7 +171,8 @@
    "jp": "恩人の娘が傷ついたり、誰かを直接",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0033dc",
@@ -167,7 +183,8 @@
    "jp": "傷つけるようなことをさせたくなくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0033aa"
   },
   {
    "id": "vm432_003410",
@@ -178,7 +195,8 @@
    "jp": "身体を張って、守りたかったんだろう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003448",
@@ -189,7 +207,8 @@
    "jp": "身体を張って、守りたかったんでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003480",
@@ -200,7 +219,9 @@
    "jp": "ぐヌ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18064
   },
   {
    "id": "vm432_003494",
@@ -211,7 +232,8 @@
    "jp": "ティタニアを倒しても、お前を倒しても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0034cc",
@@ -222,7 +244,8 @@
    "jp": "どちらかの恨みを買うことになっちまう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003494"
   },
   {
    "id": "vm432_003504",
@@ -233,7 +256,8 @@
    "jp": "遺恨のない決着を望んだ俺が、自分で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003538",
@@ -244,7 +268,8 @@
    "jp": "それを台無しにしちゃ、意味ないだろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003504"
   },
   {
    "id": "vm432_003570",
@@ -255,7 +280,8 @@
    "jp": "ティタニアを倒しても、貴方を倒しても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0035a8",
@@ -266,7 +292,8 @@
    "jp": "どちらかの恨みを買うことになるもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003570"
   },
   {
    "id": "vm432_0035dc",
@@ -277,7 +304,8 @@
    "jp": "遺恨のない決着を望んだあたしが、自分で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003616",
@@ -288,7 +316,8 @@
    "jp": "それを台無しにしちゃ、ダメじゃない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0035dc"
   },
   {
    "id": "vm432_00364e",
@@ -299,7 +328,8 @@
    "jp": "まさか、貴様‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_00366a",
@@ -310,7 +340,8 @@
    "jp": "ああ、そうさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00367e",
@@ -321,7 +352,8 @@
    "jp": "俺が、この戦いを受けて立ったのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0036b0",
@@ -332,7 +364,8 @@
    "jp": "お前たちを滅ぼすためじゃない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00367e"
   },
   {
    "id": "vm432_0036dc",
@@ -343,7 +376,8 @@
    "jp": "うん、そうだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0036f2",
@@ -354,7 +388,8 @@
    "jp": "あたしが、この戦いを受けて立ったのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00372a",
@@ -365,7 +400,8 @@
    "jp": "貴方たちを滅ぼすためじゃない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0036f2"
   },
   {
    "id": "vm432_003756",
@@ -376,7 +412,8 @@
    "jp": "もう一度だけ、考え直してもらうため",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00378a",
@@ -387,7 +424,8 @@
    "jp": "そのきっかけを作りたかったからなんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003756"
   },
   {
    "id": "vm432_0037c2",
@@ -398,7 +436,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_0037ca",
@@ -409,7 +448,8 @@
    "jp": "お前たちの抱える事情を、俺は知らない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003802",
@@ -420,7 +460,8 @@
    "jp": "だから、偉そうに口を挟んだりできない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0037ca"
   },
   {
    "id": "vm432_00383a",
@@ -431,7 +472,8 @@
    "jp": "ただ‥‥‥「勇者」だった俺の父さんが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003872",
@@ -442,7 +484,8 @@
    "jp": "「BUTCHER」と戦った、その結果によって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00383a"
   },
   {
    "id": "vm432_0038a8",
@@ -453,7 +496,8 @@
    "jp": "貴方たちの抱える事情を、あたしは知らない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0038e6",
@@ -464,7 +508,8 @@
    "jp": "だから、偉そうに口を挟んだりできない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0038a8"
   },
   {
    "id": "vm432_00391e",
@@ -475,7 +520,8 @@
    "jp": "ただ‥‥‥「勇者」だったあたしのパパが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003958",
@@ -486,7 +532,8 @@
    "jp": "「BUTCHER」と戦った、その結果によって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00391e"
   },
   {
    "id": "vm432_00398e",
@@ -497,7 +544,8 @@
    "jp": "ティタニアの心を傷つけてしまった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0039c0",
@@ -508,7 +556,8 @@
    "jp": "それだけは、わかるから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00398e"
   },
   {
    "id": "vm432_0039ec",
@@ -519,7 +568,9 @@
    "jp": "ちょっと、ラルク！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15812
   },
   {
    "id": "vm432_003a0c",
@@ -530,7 +581,9 @@
    "jp": "ちょっと、シエラ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 16998
   },
   {
    "id": "vm432_003a2c",
@@ -541,7 +594,8 @@
    "jp": "まさかの‥‥‥謝罪‥‥‥！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm432_003a58",
@@ -552,7 +606,9 @@
    "jp": "勇者さま‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 17971
   },
   {
    "id": "vm432_003a6e",
@@ -563,7 +619,8 @@
    "jp": "本当にすまなかった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003a94",
@@ -574,7 +631,8 @@
    "jp": "亡き父に代わって、謝らせてくれ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003a6e"
   },
   {
    "id": "vm432_003ac2",
@@ -585,7 +643,8 @@
    "jp": "本当にごめんなさい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003ae8",
@@ -596,7 +655,8 @@
    "jp": "亡き父に代わって、謝らせて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003ac2"
   },
   {
    "id": "vm432_003b10",
@@ -607,7 +667,9 @@
    "jp": "な‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18065
   },
   {
    "id": "vm432_003b26",
@@ -618,7 +680,8 @@
    "jp": "そん‥‥‥な‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003b10"
   },
   {
    "id": "vm432_003b4c",
@@ -629,7 +692,8 @@
    "jp": "これが‥‥‥俺なりのケジメだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003b78",
@@ -640,7 +704,8 @@
    "jp": "納得できなくても、認めてほしい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003b4c"
   },
   {
    "id": "vm432_003ba6",
@@ -651,7 +716,8 @@
    "jp": "そのうえで、お前たちに頼みたい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003bd4",
@@ -662,7 +728,8 @@
    "jp": "できれば、もう「世界征服」なんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003c06",
@@ -673,7 +740,8 @@
    "jp": "バカな真似はやめてくれ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003bd4"
   },
   {
    "id": "vm432_003c28",
@@ -684,7 +752,8 @@
    "jp": "これが‥‥‥あたしなりのケジメよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003c5a",
@@ -695,7 +764,8 @@
    "jp": "納得できなくても、認めてほしいな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003c28"
   },
   {
    "id": "vm432_003c8c",
@@ -706,7 +776,8 @@
    "jp": "そのうえで、貴方たちにお願いがあるの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003cc4",
@@ -717,7 +788,8 @@
    "jp": "できれば、もう「世界征服」なんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003cf6",
@@ -728,7 +800,8 @@
    "jp": "バカな真似はやめてちょうだい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003cc4"
   },
   {
    "id": "vm432_003d22",
@@ -739,7 +812,8 @@
    "jp": "な、なにをバカな‥‥‥！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_003d4a",
@@ -750,7 +824,8 @@
    "jp": "私は、お父さまの遺志を‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003d22"
   },
   {
    "id": "vm432_003d76",
@@ -761,7 +836,8 @@
    "jp": "それが本当に、亡くなった人の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003da2",
@@ -772,7 +848,8 @@
    "jp": "願いだと、君は思っているのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003d76"
   },
   {
    "id": "vm432_003dd0",
@@ -783,7 +860,8 @@
    "jp": "それが本当に、亡くなった人の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003dfc",
@@ -794,7 +872,8 @@
    "jp": "願いだと、貴方は思っているの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003dd0"
   },
   {
    "id": "vm432_003e2a",
@@ -805,7 +884,8 @@
    "jp": "‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_003e38",
@@ -816,7 +896,8 @@
    "jp": "あえて何も知らせず、距離まで置いて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003e6c",
@@ -827,7 +908,8 @@
    "jp": "君を無関係のままでいさせようとした",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003e38"
   },
   {
    "id": "vm432_003ea0",
@@ -838,7 +920,8 @@
    "jp": "そんな人が、娘である君に、自分の野望を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003eda",
@@ -849,7 +932,8 @@
    "jp": "継いでもらおうなんて、思うはずがない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003ea0"
   },
   {
    "id": "vm432_003f14",
@@ -860,7 +944,8 @@
    "jp": "むしろ、逆だったんじゃないのか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003f48",
@@ -871,7 +956,8 @@
    "jp": "あえて何も知らせず、距離まで置いて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003f7c",
@@ -882,7 +968,8 @@
    "jp": "娘を無関係のままでいさせようとした",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003f48"
   },
   {
    "id": "vm432_003fb0",
@@ -893,7 +980,8 @@
    "jp": "そんな人が、娘である貴方に、自分の野望を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_003fee",
@@ -904,7 +992,8 @@
    "jp": "継いでもらおうなんて、思うはずないよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_003fb0"
   },
   {
    "id": "vm432_004028",
@@ -915,7 +1004,8 @@
    "jp": "むしろ、逆だったんじゃないの！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00405a",
@@ -926,7 +1016,8 @@
    "jp": "お、お黙りなさいッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_00407c",
@@ -937,7 +1028,8 @@
    "jp": "世迷い言を‥‥‥そんなはずが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00405a"
   },
   {
    "id": "vm432_0040b0",
@@ -948,7 +1040,9 @@
    "jp": "そやつの言うとおりです、お嬢‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18354
   },
   {
    "id": "vm432_0040e4",
@@ -959,7 +1053,9 @@
    "jp": "パストラムさんっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18066
   },
   {
    "id": "vm432_004104",
@@ -970,7 +1066,8 @@
    "jp": "お父上が‥‥‥リベロスが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_00412a",
@@ -981,7 +1078,8 @@
    "jp": "オレへと託した、本当の願いは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004104"
   },
   {
    "id": "vm432_004156",
@@ -992,7 +1090,8 @@
    "jp": "全てを話したうえで、自分の過ちを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_004188",
@@ -1003,7 +1102,8 @@
    "jp": "娘に詫びてほしい、そして‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004156"
   },
   {
    "id": "vm432_0041b6",
@@ -1014,7 +1114,8 @@
    "jp": "できるならば、自分のことは忘れて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_0041e8",
@@ -1025,7 +1126,8 @@
    "jp": "幸せになってほしい、と‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0041b6"
   },
   {
    "id": "vm432_004214",
@@ -1036,7 +1138,8 @@
    "jp": "な‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_004222",
@@ -1047,7 +1150,8 @@
    "jp": "勇者を討ち、仇をとろうとしたのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_004254",
@@ -1058,7 +1162,8 @@
    "jp": "あくまで、我ら一族の意地なのです！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004222"
   },
   {
    "id": "vm432_004288",
@@ -1069,7 +1174,8 @@
    "jp": "ティタニアさまが、こだわる必要など",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_0042bc",
@@ -1080,7 +1186,8 @@
    "jp": "ないのです！？　ですから‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004288"
   },
   {
    "id": "vm432_0042ee",
@@ -1091,7 +1198,9 @@
    "jp": "お黙りなさいッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18067
   },
   {
    "id": "vm432_00430a",
@@ -1102,7 +1211,9 @@
    "jp": "ブハァ‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18068
   },
   {
    "id": "vm432_004326",
@@ -1113,7 +1224,8 @@
    "jp": "そんなの‥‥‥っ、そんなのっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_004354",
@@ -1124,7 +1236,8 @@
    "jp": "納得できるものですかぁっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004326"
   },
   {
    "id": "vm432_004380",
@@ -1135,7 +1248,8 @@
    "jp": "仇を討つことも許されないなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_0043ae",
@@ -1146,7 +1260,8 @@
    "jp": "それじゃあ、本当に私には‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004380"
   },
   {
    "id": "vm432_0043dc",
@@ -1157,7 +1272,8 @@
    "jp": "お父さまにしてあげられること、なにも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_004414",
@@ -1168,7 +1284,8 @@
    "jp": "なくなってしまうじゃないっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0043dc"
   },
   {
    "id": "vm432_004442",
@@ -1179,7 +1296,9 @@
    "jp": "ブグ‥‥‥ッ、ヌウゥぅ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18069
   },
   {
    "id": "vm432_004470",
@@ -1190,7 +1309,8 @@
    "jp": "ティタニア、もういい！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004492",
@@ -1201,7 +1321,8 @@
    "jp": "やめるんだっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004470"
   },
   {
    "id": "vm432_0044ac",
@@ -1212,7 +1333,8 @@
    "jp": "ティタニア、もういいから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0044d4",
@@ -1223,7 +1345,8 @@
    "jp": "やめてっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0044ac"
   },
   {
    "id": "vm432_0044e8",
@@ -1234,7 +1357,8 @@
    "jp": "うるさいっ！　うるさいっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_004514",
@@ -1245,7 +1369,8 @@
    "jp": "イヤっ、イヤああああぁぁ～っ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0044e8"
   },
   {
    "id": "vm432_004546",
@@ -1256,7 +1381,9 @@
    "jp": "緊急警告！　緊急警告！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 18044
   },
   {
    "id": "vm432_004568",
@@ -1267,7 +1394,8 @@
    "jp": "衝撃による岩盤崩落を感知！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004546"
   },
   {
    "id": "vm432_004594",
@@ -1278,7 +1406,8 @@
    "jp": "離脱を‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm432_0045a8",
@@ -1289,7 +1418,9 @@
    "jp": "きゃああああぁぁっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 18070
   },
   {
    "id": "vm432_0045ca",
@@ -1300,7 +1431,9 @@
    "jp": "ラルクぅーッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 18071
   },
   {
    "id": "vm432_0045e4",
@@ -1311,7 +1444,9 @@
    "jp": "シエラぁーッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 17199
   },
   {
    "id": "vm432_0045fe",
@@ -1322,7 +1457,8 @@
    "jp": "‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm432_004608",
@@ -1333,7 +1469,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm432_00461c",
@@ -1344,7 +1481,8 @@
    "jp": "‥‥‥‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm432_004638",
@@ -1355,7 +1493,9 @@
    "jp": "ん‥‥‥ううぅ‥‥‥ん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18072
   },
   {
    "id": "vm432_00465a",
@@ -1366,7 +1506,9 @@
    "jp": "よう‥‥‥やっと、目をさましたな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18073
   },
   {
    "id": "vm432_00468e",
@@ -1377,7 +1519,9 @@
    "jp": "あはは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17200
   },
   {
    "id": "vm432_0046a2",
@@ -1388,7 +1532,8 @@
    "jp": "やっと、目をさましてくれたね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00468e"
   },
   {
    "id": "vm432_0046ce",
@@ -1399,7 +1544,8 @@
    "jp": "‥‥‥！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_0046de",
@@ -1410,7 +1556,8 @@
    "jp": "あんま‥‥‥暴れるなよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004704",
@@ -1421,7 +1568,8 @@
    "jp": "そしたら、今度こそ、ぺちゃんこだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0046de"
   },
   {
    "id": "vm432_004736",
@@ -1432,7 +1580,8 @@
    "jp": "せっかく、うまいこと隙間に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00475e",
@@ -1443,7 +1592,8 @@
    "jp": "はまって助かったんだからな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004736"
   },
   {
    "id": "vm432_00478a",
@@ -1454,7 +1604,8 @@
    "jp": "あんまり‥‥‥暴れないでね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0047b6",
@@ -1465,7 +1616,8 @@
    "jp": "そしたら、今度こそ、ぺちゃんこだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00478a"
   },
   {
    "id": "vm432_0047ea",
@@ -1476,7 +1628,8 @@
    "jp": "せっかく、うまく隙間に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00480c",
@@ -1487,7 +1640,8 @@
    "jp": "はまって助かったんだからさ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0047ea"
   },
   {
    "id": "vm432_004838",
@@ -1498,7 +1652,8 @@
    "jp": "（そうでした‥‥‥落盤で‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_00486a",
@@ -1509,7 +1664,8 @@
    "jp": "どこにいるのですか、勇者！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_004896",
@@ -1520,7 +1676,8 @@
    "jp": "どうせ、私が慌てふためくのを見ながら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00486a"
   },
   {
    "id": "vm432_0048ce",
@@ -1531,7 +1688,8 @@
    "jp": "ニヤニヤ笑っているのでしょう！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_004900",
@@ -1542,7 +1700,8 @@
    "jp": "そんな余裕がありゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004926",
@@ -1553,7 +1712,8 @@
    "jp": "こんな無様な格好、してねーって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004900"
   },
   {
    "id": "vm432_004954",
@@ -1564,7 +1724,8 @@
    "jp": "そんな余裕ないってば‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00497c",
@@ -1575,7 +1736,8 @@
    "jp": "こんな無様な格好なんだもん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004954"
   },
   {
    "id": "vm432_0049ae",
@@ -1586,7 +1748,9 @@
    "jp": "ひ‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18074
   },
   {
    "id": "vm432_0049c4",
@@ -1597,7 +1761,8 @@
    "jp": "カッコよく、お前をかばったまではいいけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004a02",
@@ -1608,7 +1773,8 @@
    "jp": "かわしきれなくてさ‥‥‥このザマだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0049c4"
   },
   {
    "id": "vm432_004a3a",
@@ -1619,7 +1785,8 @@
    "jp": "足を挟まれちまって、動けねぇ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004a6e",
@@ -1630,7 +1797,8 @@
    "jp": "カッコよく、貴方をかばったまではいいけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004aac",
@@ -1641,7 +1809,8 @@
    "jp": "ドジっちゃってさ‥‥‥あははは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004a6e"
   },
   {
    "id": "vm432_004ae4",
@@ -1652,7 +1821,8 @@
    "jp": "足を挟まれちゃって、動けないの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004b1c",
@@ -1663,7 +1833,8 @@
    "jp": "わたくしを‥‥‥かばって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_004b4a",
@@ -1674,7 +1845,8 @@
    "jp": "気にすんなって？　俺が勝手にしたことさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004b84",
@@ -1685,7 +1857,8 @@
    "jp": "だから、悪の女首領が、憎き勇者の前で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004bbc",
@@ -1696,7 +1869,8 @@
    "jp": "めそめそ泣いたりすんなよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004b84"
   },
   {
    "id": "vm432_004bea",
@@ -1707,7 +1881,8 @@
    "jp": "気にしないで？　あたしが勝手にしたんだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004c28",
@@ -1718,7 +1893,8 @@
    "jp": "だから、悪の女首領が、憎き勇者の前で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004c60",
@@ -1729,7 +1905,8 @@
    "jp": "めそめそ泣いたりしちゃ、ダメよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004c28"
   },
   {
    "id": "vm432_004c98",
@@ -1740,7 +1917,8 @@
    "jp": "だって‥‥‥だって‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_004cc6",
@@ -1751,7 +1929,8 @@
    "jp": "どうしよう‥‥‥わたくし‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_004cf8",
@@ -1762,7 +1941,8 @@
    "jp": "どうしたら‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004cc6"
   },
   {
    "id": "vm432_004d14",
@@ -1773,7 +1953,8 @@
    "jp": "なら、まず落ち着いてくれ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004d3a",
@@ -1784,7 +1965,8 @@
    "jp": "けして慌てずに、じっと待つんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004d14"
   },
   {
    "id": "vm432_004d68",
@@ -1795,7 +1977,8 @@
    "jp": "なら、まず落ち着いて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004d88",
@@ -1806,7 +1989,8 @@
    "jp": "けして慌てずに、じっと待つの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004d68"
   },
   {
    "id": "vm432_004db4",
@@ -1817,7 +2001,8 @@
    "jp": "そしたら、きっと助けがきてくれるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004dec",
@@ -1828,7 +2013,9 @@
    "jp": "でも‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18075
   },
   {
    "id": "vm432_004e00",
@@ -1839,7 +2026,8 @@
    "jp": "‥‥‥じゃあさ、話を聞かせてくれよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004e34",
@@ -1850,7 +2038,8 @@
    "jp": "‥‥‥じゃあさ、話を聞かせてくれない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004e6e",
@@ -1861,7 +2050,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18076
   },
   {
    "id": "vm432_004e76",
@@ -1872,7 +2063,8 @@
    "jp": "お前が大好きだったお父さんのこととか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004eae",
@@ -1883,7 +2075,8 @@
    "jp": "ちょっとだけでも、聞かせてくれよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004e76"
   },
   {
    "id": "vm432_004ee0",
@@ -1894,7 +2087,8 @@
    "jp": "俺‥‥‥親とのそういう思い出‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004f14",
@@ -1905,7 +2099,8 @@
    "jp": "ほとんど、おぼえてなくてさ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004ee0"
   },
   {
    "id": "vm432_004f46",
@@ -1916,7 +2111,8 @@
    "jp": "貴方が大好きだったお父さんのこととか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004f7e",
@@ -1927,7 +2123,8 @@
    "jp": "ちょっとだけでも、聞かせてほしいな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004f46"
   },
   {
    "id": "vm432_004fb2",
@@ -1938,7 +2135,8 @@
    "jp": "あたし‥‥‥親とのそういう思い出‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_004fec",
@@ -1949,7 +2147,8 @@
    "jp": "ほとんど、おぼえてなくてさ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_004fb2"
   },
   {
    "id": "vm432_00501e",
@@ -1960,7 +2159,8 @@
    "jp": "あ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_00502c",
@@ -1971,7 +2171,8 @@
    "jp": "だから、知りたいんだ　普通の親子って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005064",
@@ -1982,7 +2183,8 @@
    "jp": "どんなカンジなのかなあ、って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00502c"
   },
   {
    "id": "vm432_005098",
@@ -1993,7 +2195,8 @@
    "jp": "‥‥‥頼むよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0050ae",
@@ -2004,7 +2207,8 @@
    "jp": "だから、知りたいの　普通の親子って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0050e2",
@@ -2015,7 +2219,8 @@
    "jp": "どんなカンジなのかなあ、って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0050ae"
   },
   {
    "id": "vm432_005116",
@@ -2026,7 +2231,8 @@
    "jp": "‥‥‥おねがい、ね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005136",
@@ -2037,7 +2243,9 @@
    "jp": "勇者さまっ！？　返事をしてよっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18077
   },
   {
    "id": "vm432_00516a",
@@ -2048,7 +2256,8 @@
    "jp": "勇者さまあぁ～っ！！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005136"
   },
   {
    "id": "vm432_00518c",
@@ -2059,7 +2268,9 @@
    "jp": "ジオたん、落ち着いて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17264
   },
   {
    "id": "vm432_0051b4",
@@ -2070,7 +2281,8 @@
    "jp": "お願いだから‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00518c"
   },
   {
    "id": "vm432_0051d4",
@@ -2081,7 +2293,8 @@
    "jp": "内部透視の結果はまだか、Ａ－ＫＵＭＡ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm432_005212",
@@ -2092,7 +2305,8 @@
    "jp": "今しばし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm432_005228",
@@ -2103,7 +2317,8 @@
    "jp": "貴様らのせいで‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm432_00524e",
@@ -2114,7 +2329,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_005262",
@@ -2125,7 +2341,8 @@
    "jp": "彩華ちゃん、やめて！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm432_005282",
@@ -2136,7 +2353,8 @@
    "jp": "今は争ってる場合じゃないでしょ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005262"
   },
   {
    "id": "vm432_0052b6",
@@ -2147,7 +2365,9 @@
    "jp": "そっか‥‥‥困ってる人たちのところを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15323
   },
   {
    "id": "vm432_0052ee",
@@ -2158,7 +2378,8 @@
    "jp": "回って、治療をしていたのか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0052b6"
   },
   {
    "id": "vm432_005320",
@@ -2169,7 +2390,9 @@
    "jp": "そっか‥‥‥困ってる人たちのところを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20242
   },
   {
    "id": "vm432_005358",
@@ -2180,7 +2403,8 @@
    "jp": "回って、治療をしていたんだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005320"
   },
   {
    "id": "vm432_00538a",
@@ -2191,7 +2415,8 @@
    "jp": "はい‥‥‥シリアムの仲間たちからは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_0053be",
@@ -2202,7 +2427,8 @@
    "jp": "変わり者と呼ばれていましたけれど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00538a"
   },
   {
    "id": "vm432_0053f0",
@@ -2213,7 +2439,8 @@
    "jp": "そんな父を、私は誇りに思っていましたわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_00542a",
@@ -2224,7 +2451,8 @@
    "jp": "お留守番の寂しさだって、ガマンできた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0053f0"
   },
   {
    "id": "vm432_005462",
@@ -2235,7 +2463,8 @@
    "jp": "薬の材料を取りに密林に出かけて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_00549a",
@@ -2246,7 +2475,8 @@
    "jp": "帰ってこなくなるまでは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005462"
   },
   {
    "id": "vm432_0054c6",
@@ -2257,7 +2487,8 @@
    "jp": "（キュプラたちの話じゃ、リベロスって人は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005504",
@@ -2268,7 +2499,8 @@
    "jp": "　闇エルフだったそうだけど‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0054c6"
   },
   {
    "id": "vm432_005538",
@@ -2279,7 +2511,8 @@
    "jp": "（きっとその森で、何かがあったんだ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005578",
@@ -2290,7 +2523,9 @@
    "jp": "リベロスはな‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18078
   },
   {
    "id": "vm432_005598",
@@ -2301,7 +2536,8 @@
    "jp": "自らの意志で、死を選んだのだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005578"
   },
   {
    "id": "vm432_0055cc",
@@ -2312,7 +2548,8 @@
    "jp": "あの時、手を差し伸べてくれた「乙女」の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_005606",
@@ -2323,7 +2560,8 @@
    "jp": "まばゆい羽衣の輝きで、正気を取り戻した時",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0055cc"
   },
   {
    "id": "vm432_005644",
@@ -2334,7 +2572,8 @@
    "jp": "重ねた罪の重さを知り、その責任の全てを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_00567e",
@@ -2345,7 +2584,8 @@
    "jp": "自分ひとりでとるために、な",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005644"
   },
   {
    "id": "vm432_0056a6",
@@ -2356,7 +2596,9 @@
    "jp": "ワシには、止めることも‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18079
   },
   {
    "id": "vm432_0056d4",
@@ -2367,7 +2609,8 @@
    "jp": "共に逝くことも、できなかった‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0056a6"
   },
   {
    "id": "vm432_00570c",
@@ -2378,7 +2621,8 @@
    "jp": "ティタニアちゃんに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm432_005732",
@@ -2389,7 +2633,8 @@
    "jp": "お父さまの遺言を届けるため、ですね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00570c"
   },
   {
    "id": "vm432_00576a",
@@ -2400,7 +2645,9 @@
    "jp": "なぜ、本当のことを伝えなかったのです！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15354
   },
   {
    "id": "vm432_0057a8",
@@ -2411,7 +2658,8 @@
    "jp": "父親が自殺したなどと、実の娘に向かって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_0057e2",
@@ -2422,7 +2670,8 @@
    "jp": "伝えることなどできるかッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0057a8"
   },
   {
    "id": "vm432_00580e",
@@ -2433,7 +2682,8 @@
    "jp": "‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm432_00581c",
@@ -2444,7 +2694,9 @@
    "jp": "すまぬ‥‥‥今のは、そのままワシの弱さだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18304
   },
   {
    "id": "vm432_00585a",
@@ -2455,7 +2707,8 @@
    "jp": "真実を語りきれず、ごまかそうとしたのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00581c"
   },
   {
    "id": "vm432_005894",
@@ -2466,7 +2719,8 @@
    "jp": "死にゆく者たちの胸の内にしまっておけば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_0058ce",
@@ -2477,7 +2731,8 @@
    "jp": "それで事足りる‥‥‥そう思ったのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005894"
   },
   {
    "id": "vm432_005902",
@@ -2488,7 +2743,8 @@
    "jp": "死にゆく、って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm432_005922",
@@ -2499,7 +2755,8 @@
    "jp": "親友の娘に、その最期を伝えたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_005950",
@@ -2510,7 +2767,8 @@
    "jp": "我らはそのまま、その足で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005922"
   },
   {
    "id": "vm432_005976",
@@ -2521,7 +2779,8 @@
    "jp": "先代の「勇者」たちに、弔い合戦を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_0059a8",
@@ -2532,7 +2791,8 @@
    "jp": "仕掛けるつもりだったのだからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005976"
   },
   {
    "id": "vm432_0059d6",
@@ -2543,7 +2803,9 @@
    "jp": "な‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 15139
   },
   {
    "id": "vm432_0059e4",
@@ -2554,7 +2816,8 @@
    "jp": "バカなヤツらよ‥‥‥生き延びたとはいえ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm432_005a1e",
@@ -2565,7 +2828,8 @@
    "jp": "お前たちも深手を負っていたであろうに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0059e4"
   },
   {
    "id": "vm432_005a56",
@@ -2576,7 +2840,9 @@
    "jp": "ブフフ‥‥‥ッ　ティタニアさまにも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18080
   },
   {
    "id": "vm432_005a8a",
@@ -2587,7 +2853,8 @@
    "jp": "同じことを言われたわ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005a56"
   },
   {
    "id": "vm432_005ab2",
@@ -2598,7 +2865,8 @@
    "jp": "彼女が？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm432_005ac0",
@@ -2609,7 +2877,8 @@
    "jp": "生命に替えても、仇は必ずとってくる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_005af4",
@@ -2620,7 +2889,8 @@
    "jp": "そう口上を述べた、このオレに向かって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005ac0"
   },
   {
    "id": "vm432_005b2c",
@@ -2631,7 +2901,8 @@
    "jp": "あの優しい娘は、きっぱりと言ったのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_005b64",
@@ -2642,7 +2913,8 @@
    "jp": "放っておけなかったんです‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_005b92",
@@ -2653,7 +2925,8 @@
    "jp": "傷だらけのまま、死ににいこうとしている",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005b64"
   },
   {
    "id": "vm432_005bcc",
@@ -2664,7 +2937,8 @@
    "jp": "彼らのことを見過ごしにはできなかった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_005c04",
@@ -2675,7 +2949,8 @@
    "jp": "引き止めたくって、だから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005bcc"
   },
   {
    "id": "vm432_005c32",
@@ -2686,7 +2961,8 @@
    "jp": "自分から「二代目」になるって宣言したのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005c70",
@@ -2697,7 +2973,8 @@
    "jp": "自分から「二代目」になるって宣言したのね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005cae",
@@ -2708,7 +2985,8 @@
    "jp": "そうすれば‥‥‥私は、彼らに命令ができる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_005cec",
@@ -2719,7 +2997,8 @@
    "jp": "それしか、思いつかなくて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005cae"
   },
   {
    "id": "vm432_005d1a",
@@ -2730,7 +3009,8 @@
    "jp": "そっか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005d2e",
@@ -2741,7 +3021,8 @@
    "jp": "バカだ、って‥‥‥呆れたでしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_005d62",
@@ -2752,7 +3033,8 @@
    "jp": "いや、感心したよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005d7c",
@@ -2763,7 +3045,8 @@
    "jp": "安心も‥‥‥かな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005d62"
   },
   {
    "id": "vm432_005d96",
@@ -2774,7 +3057,8 @@
    "jp": "ううん、感心したよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005db2",
@@ -2785,7 +3069,8 @@
    "jp": "安心も‥‥‥かな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005d96"
   },
   {
    "id": "vm432_005dcc",
@@ -2796,7 +3081,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18076
   },
   {
    "id": "vm432_005dd4",
@@ -2807,7 +3094,8 @@
    "jp": "最初に出会った時から、感じていたんだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005e0e",
@@ -2818,7 +3106,8 @@
    "jp": "君は無理に、悪人になろうとしてるって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005dd4"
   },
   {
    "id": "vm432_005e46",
@@ -2829,7 +3118,8 @@
    "jp": "最初に出会った時から、感じていたんだよね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005e84",
@@ -2840,7 +3130,8 @@
    "jp": "貴方は無理に、悪人になろうとしてるって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005e46"
   },
   {
    "id": "vm432_005ebe",
@@ -2851,7 +3142,8 @@
    "jp": "そのとおりだったからさ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_005eea",
@@ -2862,7 +3154,8 @@
    "jp": "ちょっと、ホッとした‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005ebe"
   },
   {
    "id": "vm432_005f12",
@@ -2873,7 +3166,8 @@
    "jp": "な、なにを仰ってるんですのっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_005f44",
@@ -2884,7 +3178,8 @@
    "jp": "まったく、失礼な‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_005f12"
   },
   {
    "id": "vm432_005f66",
@@ -2895,7 +3190,9 @@
    "jp": "ははははっ、ゴメン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19121
   },
   {
    "id": "vm432_005f8c",
@@ -2906,7 +3203,9 @@
    "jp": "あはははっ、ゴメン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19779
   },
   {
    "id": "vm432_005fb2",
@@ -2917,7 +3216,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_005fc6",
@@ -2928,7 +3228,8 @@
    "jp": "‥‥‥ラルク？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_005fdc",
@@ -2939,7 +3240,8 @@
    "jp": "‥‥‥シエラ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_005ff2",
@@ -2950,7 +3252,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006006",
@@ -2961,7 +3264,9 @@
    "jp": "しっかりなさい！？　目を開けて！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18081
   },
   {
    "id": "vm432_00603a",
@@ -2972,7 +3277,8 @@
    "jp": "ラルクっ、ラルクっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006006"
   },
   {
    "id": "vm432_00605c",
@@ -2983,7 +3289,9 @@
    "jp": "しっかりなさい！？　目を開けて！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 17201
   },
   {
    "id": "vm432_006090",
@@ -2994,7 +3302,8 @@
    "jp": "シエラっ、シエラっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00605c"
   },
   {
    "id": "vm432_0060b2",
@@ -3005,7 +3314,9 @@
    "jp": "あ、わりぃ‥‥‥ちょっと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15347
   },
   {
    "id": "vm432_0060e0",
@@ -3016,7 +3327,8 @@
    "jp": "意識が、遠くなってた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0060b2"
   },
   {
    "id": "vm432_006108",
@@ -3027,7 +3339,9 @@
    "jp": "あ、ゴメン‥‥‥ちょっと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17213
   },
   {
    "id": "vm432_006136",
@@ -3038,7 +3352,8 @@
    "jp": "意識が、遠くなってた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006108"
   },
   {
    "id": "vm432_00615e",
@@ -3049,7 +3364,8 @@
    "jp": "血‥‥‥貴方、こんな状態で‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_006190",
@@ -3060,7 +3376,9 @@
    "jp": "バカバカバカぁっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18082
   },
   {
    "id": "vm432_0061b0",
@@ -3071,7 +3389,8 @@
    "jp": "私のことなんかほっといて、休んで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_0061e2",
@@ -3082,7 +3401,8 @@
    "jp": "いなくちゃダメだったのに！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0061b0"
   },
   {
    "id": "vm432_00620e",
@@ -3093,7 +3413,8 @@
    "jp": "できないよ、そんなことは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00623c",
@@ -3104,7 +3425,8 @@
    "jp": "こんなんでも、俺は「勇者」だからさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00620e"
   },
   {
    "id": "vm432_006270",
@@ -3115,7 +3437,8 @@
    "jp": "できないよ、そんなことは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00629e",
@@ -3126,7 +3449,8 @@
    "jp": "こんなんでも、あたし「勇者」だもん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006270"
   },
   {
    "id": "vm432_0062d2",
@@ -3137,7 +3461,8 @@
    "jp": "目の前で不安がっている女の子のこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006306",
@@ -3148,7 +3473,8 @@
    "jp": "放ってなんか‥‥‥おけないよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0062d2"
   },
   {
    "id": "vm432_00633a",
@@ -3159,7 +3485,9 @@
    "jp": "ラルク‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18083
   },
   {
    "id": "vm432_006350",
@@ -3170,7 +3498,9 @@
    "jp": "シエラ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 17202
   },
   {
    "id": "vm432_006366",
@@ -3181,7 +3511,8 @@
    "jp": "誰か！　誰か、早くここから出して！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_00639e",
@@ -3192,7 +3523,8 @@
    "jp": "ラルクのこと‥‥‥助けてあげて！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006366"
   },
   {
    "id": "vm432_0063d2",
@@ -3203,7 +3535,8 @@
    "jp": "誰か！　誰か、早くここから出して！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_00640a",
@@ -3214,7 +3547,8 @@
    "jp": "シエラのこと‥‥‥助けてあげて！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0063d2"
   },
   {
    "id": "vm432_00643e",
@@ -3225,7 +3559,8 @@
    "jp": "ティタニア‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00645a",
@@ -3236,7 +3571,8 @@
    "jp": "死んだりなんかしたら、絶対に承知",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_00648c",
@@ -3247,7 +3583,8 @@
    "jp": "してあげませんからっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00645a"
   },
   {
    "id": "vm432_0064b2",
@@ -3258,7 +3595,8 @@
    "jp": "貴方をやっつけるのは、私なのですよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_0064ec",
@@ -3269,7 +3607,8 @@
    "jp": "それ以外、絶対に認めませんからっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0064b2"
   },
   {
    "id": "vm432_006524",
@@ -3280,7 +3619,8 @@
    "jp": "だから、だから‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_006546",
@@ -3291,7 +3631,9 @@
    "jp": "死なないで‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18084
   },
   {
    "id": "vm432_006566",
@@ -3302,7 +3644,8 @@
    "jp": "ん‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006576",
@@ -3313,7 +3656,9 @@
    "jp": "よかったぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18085
   },
   {
    "id": "vm432_006590",
@@ -3324,7 +3669,8 @@
    "jp": "目、さましてくれたぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006576"
   },
   {
    "id": "vm432_0065b8",
@@ -3335,7 +3681,9 @@
    "jp": "ほら、サイにゃん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20680
   },
   {
    "id": "vm432_0065d4",
@@ -3346,7 +3694,8 @@
    "jp": "涙を拭いて‥‥‥こっちおいで？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0065b8"
   },
   {
    "id": "vm432_006602",
@@ -3357,7 +3706,9 @@
    "jp": "ななっ、泣いてなんかいませんっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15811
   },
   {
    "id": "vm432_006636",
@@ -3368,7 +3719,8 @@
    "jp": "やれやれ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm432_00664c",
@@ -3379,7 +3731,8 @@
    "jp": "俺‥‥‥助かったのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00666e",
@@ -3390,7 +3743,8 @@
    "jp": "あたし‥‥‥助かったの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006694",
@@ -3401,7 +3755,8 @@
    "jp": "ジオレットちゃんが、がんばって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm432_0066c2",
@@ -3412,7 +3767,8 @@
    "jp": "治癒の魔法をかけ続けてくれたおかげよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006694"
   },
   {
    "id": "vm432_0066fa",
@@ -3423,7 +3779,9 @@
    "jp": "そっか‥‥‥ありがとな、ジオレット",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15780
   },
   {
    "id": "vm432_00672e",
@@ -3434,7 +3792,9 @@
    "jp": "そっか‥‥‥ありがとね、ジオレット",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17519
   },
   {
    "id": "vm432_006762",
@@ -3445,7 +3805,8 @@
    "jp": "ううん‥‥‥ボクの魔法だけじゃないよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm432_00679a",
@@ -3456,7 +3817,8 @@
    "jp": "あの子が、しっかり手当てしてくれたから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006762"
   },
   {
    "id": "vm432_0067d4",
@@ -3467,7 +3829,8 @@
    "jp": "勇者さまは、目を覚ましてくれたんだもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm432_00680e",
@@ -3478,7 +3841,9 @@
    "jp": "え‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17548
   },
   {
    "id": "vm432_00681e",
@@ -3489,7 +3854,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_006832",
@@ -3500,7 +3866,8 @@
    "jp": "ティタニア‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00684c",
@@ -3511,7 +3878,8 @@
    "jp": "君が、俺の手当てを‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006832"
   },
   {
    "id": "vm432_006874",
@@ -3522,7 +3890,8 @@
    "jp": "ティタニア‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_00688e",
@@ -3533,7 +3902,8 @@
    "jp": "貴方、あたしの手当てを‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006874"
   },
   {
    "id": "vm432_0068bc",
@@ -3544,7 +3914,9 @@
    "jp": "か、勘違いしないでくださいね！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18086
   },
   {
    "id": "vm432_0068ea",
@@ -3555,7 +3927,8 @@
    "jp": "私が、たまたま父に憧れて、魔法医の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_00691e",
@@ -3566,7 +3939,8 @@
    "jp": "勉強をしていたということと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0068ea"
   },
   {
    "id": "vm432_006946",
@@ -3577,7 +3951,8 @@
    "jp": "偶然にも手持ちに使える薬があったこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_00697e",
@@ -3588,7 +3963,8 @@
    "jp": "そ、それと‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006946"
   },
   {
    "id": "vm432_00699a",
@@ -3599,7 +3975,8 @@
    "jp": "倒す前に勝手に自滅されたら、困るから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_0069d2",
@@ -3610,7 +3987,8 @@
    "jp": "助けただけなんですからねっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00699a"
   },
   {
    "id": "vm432_006a00",
@@ -3621,7 +3999,8 @@
    "jp": "なんですか、その言いぐさは！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm432_006a2e",
@@ -3632,7 +4011,8 @@
    "jp": "もとはといえば、貴女が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006a00"
   },
   {
    "id": "vm432_006a5a",
@@ -3643,7 +4023,8 @@
    "jp": "よせよ、彩華",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006a6e",
@@ -3654,7 +4035,8 @@
    "jp": "あれは、俺が勝手にやったことさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006a5a"
   },
   {
    "id": "vm432_006a9c",
@@ -3665,7 +4047,8 @@
    "jp": "いいんだよ、彩華",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006ab6",
@@ -3676,7 +4059,8 @@
    "jp": "あれは、あたしが勝手にやったことだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006a9c"
   },
   {
    "id": "vm432_006aee",
@@ -3687,7 +4071,8 @@
    "jp": "それにもう、貸したぶんは充分に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006b1c",
@@ -3698,7 +4083,8 @@
    "jp": "返してもらってるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006aee"
   },
   {
    "id": "vm432_006b38",
@@ -3709,7 +4095,8 @@
    "jp": "むぅ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm432_006b4c",
@@ -3720,7 +4107,9 @@
    "jp": "‥‥‥フンっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 18087
   },
   {
    "id": "vm432_006b62",
@@ -3731,7 +4120,8 @@
    "jp": "礼を言うなら、あやつらにも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm432_006b8a",
@@ -3742,7 +4132,8 @@
    "jp": "ちゃんと言っておくことだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006b62"
   },
   {
    "id": "vm432_006bb2",
@@ -3753,7 +4144,8 @@
    "jp": "落石の大半をどかした力仕事は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm432_006bde",
@@ -3764,7 +4156,8 @@
    "jp": "人海戦術の賜物じゃて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006bb2"
   },
   {
    "id": "vm432_006bfe",
@@ -3775,7 +4168,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_006c12",
@@ -3786,7 +4180,8 @@
    "jp": "ありがとう、パストラム",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006c34",
@@ -3797,7 +4192,8 @@
    "jp": "戦闘員の人たちも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006c12"
   },
   {
    "id": "vm432_006c4e",
@@ -3808,7 +4204,8 @@
    "jp": "ありがとう、パストラムさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006c76",
@@ -3819,7 +4216,8 @@
    "jp": "戦闘員の人たちも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006c4e"
   },
   {
    "id": "vm432_006c90",
@@ -3830,7 +4228,9 @@
    "jp": "ブ、ブヒイイィ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 18088
   },
   {
    "id": "vm432_006cb2",
@@ -3841,7 +4241,8 @@
    "jp": "‥‥‥さあ、お嬢？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_006cce",
@@ -3852,7 +4253,8 @@
    "jp": "そ、そうですわねっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm432_006cee",
@@ -3863,7 +4265,8 @@
    "jp": "皆さん、今日のところは引き上げますわよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006cce"
   },
   {
    "id": "vm432_006d2c",
@@ -3874,7 +4277,9 @@
    "jp": "ブヒイイィィ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 16895
   },
   {
    "id": "vm432_006d4c",
@@ -3885,7 +4290,8 @@
    "jp": "色々と‥‥‥世話をかけたな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_006d74",
@@ -3896,7 +4302,8 @@
    "jp": "いいさ、お互いさまだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006d94",
@@ -3907,7 +4314,8 @@
    "jp": "それよりも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006d74"
   },
   {
    "id": "vm432_006dae",
@@ -3918,7 +4326,8 @@
    "jp": "いいよ、お互いさまだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006dd0",
@@ -3929,7 +4338,8 @@
    "jp": "それよりも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006dae"
   },
   {
    "id": "vm432_006dea",
@@ -3940,7 +4350,8 @@
    "jp": "遺恨は残さぬ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm432_006dfe",
@@ -3951,7 +4362,8 @@
    "jp": "受けた恩も、胸に染みた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006dea"
   },
   {
    "id": "vm432_006e20",
@@ -3962,7 +4374,9 @@
    "jp": "‥‥‥さらばだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18089
   },
   {
    "id": "vm432_006e3a",
@@ -3973,7 +4387,8 @@
    "jp": "行っちゃった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm432_006e56",
@@ -3984,7 +4399,8 @@
    "jp": "本当に見逃してしまってよかったの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm432_006e8a",
@@ -3995,7 +4411,8 @@
    "jp": "遺恨はともかく、あの連中が世界征服の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm432_006ec2",
@@ -4006,7 +4423,8 @@
    "jp": "野望を諦めなかったら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006e8a"
   },
   {
    "id": "vm432_006eea",
@@ -4017,7 +4435,8 @@
    "jp": "無いよ、それは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006f00",
@@ -4028,7 +4447,8 @@
    "jp": "彼女は、そういう子じゃないから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006eea"
   },
   {
    "id": "vm432_006f2e",
@@ -4039,7 +4459,8 @@
    "jp": "また出会ったとしても、その時はきっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_006f66",
@@ -4050,7 +4471,8 @@
    "jp": "今までとは違ったものになるって思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006f2e"
   },
   {
    "id": "vm432_006f9a",
@@ -4061,7 +4483,9 @@
    "jp": "むむむむ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 16546
   },
   {
    "id": "vm432_006fb4",
@@ -4072,7 +4496,9 @@
    "jp": "勇者くん‥‥‥ふたりっきりの暗闇で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 18057
   },
   {
    "id": "vm432_006fe8",
@@ -4083,7 +4509,8 @@
    "jp": "ナニか‥‥‥してきた？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_006fb4"
   },
   {
    "id": "vm432_007010",
@@ -4094,7 +4521,9 @@
    "jp": "な‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18090
   },
   {
    "id": "vm432_007026",
@@ -4105,7 +4534,8 @@
    "jp": "なななっ、ナニかって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm432_00704e",
@@ -4116,7 +4546,8 @@
    "jp": "もしかして、ちゅ、チューとか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_007026"
   },
   {
    "id": "vm432_007082",
@@ -4127,7 +4558,8 @@
    "jp": "すごいレベルの‥‥‥親密度を感じる？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm432_0070ba",
@@ -4138,7 +4570,8 @@
    "jp": "その程度じゃない、濃い親密度を‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_007082"
   },
   {
    "id": "vm432_0070f2",
@@ -4149,7 +4582,9 @@
    "jp": "この‥‥‥っ、変態勇者ぁ～っ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19558
   },
   {
    "id": "vm432_007124",
@@ -4160,7 +4595,8 @@
    "jp": "し、死にかけてたのに、そんなワケ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_007156",
@@ -4171,7 +4607,8 @@
    "jp": "ないだろうがぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_007124"
   },
   {
    "id": "vm432_007178",
@@ -4182,7 +4619,8 @@
    "jp": "それは無いんじゃないかなあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_0071a0",
@@ -4193,7 +4631,8 @@
    "jp": "彼女は、そういう子じゃないから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_007178"
   },
   {
    "id": "vm432_0071ce",
@@ -4204,7 +4643,8 @@
    "jp": "また出会ったとしても、その時はきっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm432_007206",
@@ -4215,7 +4655,8 @@
    "jp": "今までとは違ったものになるって思うな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0071ce"
   },
   {
    "id": "vm432_00723e",
@@ -4226,7 +4667,8 @@
    "jp": "うん、ボクもそう思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm432_00725e",
@@ -4237,7 +4679,8 @@
    "jp": "あの子、根っからの悪人ってワケじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm432_007292",
@@ -4248,7 +4691,8 @@
    "jp": "ないみたいだったし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_00725e"
   },
   {
    "id": "vm432_0072ae",
@@ -4259,7 +4703,9 @@
    "jp": "ん‥‥‥素直じゃないとことか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20749
   },
   {
    "id": "vm432_0072da",
@@ -4270,7 +4716,8 @@
    "jp": "サイにゃん、そっくり？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm432_0072ae"
   },
   {
    "id": "vm432_0072fc",
@@ -4281,7 +4728,9 @@
    "jp": "ななっ、なんで私が、あんなのとっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 16177
   },
   {
    "id": "vm432_007334",
@@ -4292,7 +4741,9 @@
    "jp": "あはははっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17203
   }
  ]
 }

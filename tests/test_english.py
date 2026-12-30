@@ -1,0 +1,70 @@
+"""English fitting: packed dialogue lines, squeezed labels, the second line of a one-string box."""
+import struct
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.append(str(Path(__file__).resolve().parents[1] / "tools"))
+import cells
+import insert
+import mariage_lz as lz
+import mariage_text as mt
+
+
+@pytest.fixture
+def font():
+    """Glyph 0.. of page 4 (symbols) and 0x4e (kanji); every letter is a 5 px bar with 1 px either side."""
+    elf = bytearray(0xc0 + 0x192850)
+    for high, page, glyphs in ((4, 0x100, range(1, 200)), (0x4e, 0x400, range(200, 400))):
+        struct.pack_into("<I", elf, 0xc0 + 0x192350 + 4 * high, page)
+        for i, g in enumerate(glyphs):
+            struct.pack_into("<H", elf, 0xc0 + page + 2 * i, g)
+    elf[0xc0 + 0x192750:0xc0 + 0x1927b0] = bytes(range(1, 97))
+    row = bytes((0xf0, 0xff, 0xff, 0x00))
+    return cells.Font(bytes(elf), bytes(cells.HEAD + 400 * cells.FULL), bytes(cells.HEAD) + row * 16 * 96)
+
+
+def test_pack_keeps_columns_and_character_limit(font):
+    line = "The quick brown fox jumps over the lazy dog"[:cells.WIDE]
+    packed = font.pack(line, cells.common_pairs([line], 99))
+    assert len(packed) == cells.CHARS
+    assert sum(1 if ord(c) < 128 else 2 for c in packed) == len(line)
+    back = {chr(cp): two for two, cp in font.pairs.items()}
+    assert "".join(back.get(c, c) for c in packed) == line
+    assert font.pack("Short", {}) == "Short"
+
+
+def test_squeeze_width_and_reuse(font):
+    text = "Healing Drop"
+    assert font.width(text) == 11 * 6 + cells.SPACE - 1
+    out = font.squeeze(text)
+    assert len(out) == -(-font.width(text) // 16)
+    assert font.squeeze(text) == out and len(font.cells) == len(out)
+
+
+def test_wrap_keeps_forced_breaks():
+    assert cells.wrap("one two[n]three", 5) == ["one", "two", "three"]
+    assert cells.wrap("a" * 42 + " b") == ["a" * 42, "b"]
+
+
+def test_second_line_reads_back_and_neighbours_stay_single():
+    data = bytearray(mt.VM_MAGIC + bytes(8) + struct.pack("<I", 14))
+    data.extend(struct.pack("<4H", 0x172, 1, 0x172, 2))
+    data.extend(b"\0\0A\0B\0")
+    data.extend(bytes(-len(data) % 4))
+    struct.pack_into("<II", data, 8, len(data), lz.checksum(data[20:]))
+    doc = {"pool": 28, "entries": [
+        {"id": "a", "offset": 30, "ptr": [20], "jp": "A", "box": "dialogue"},
+        {"id": "b", "offset": 32, "ptr": [24], "jp": "B", "box": "dialogue"}]}
+    for first in ("Even", "Odd"):
+        texts = {"a": first + insert.SPLIT + "second", "b": "alone"}
+        new = bytes(insert.pool(memoryview(data), doc, texts, True))
+        _, refs = mt.vm_refs(new)
+        assert [mt.vm_lines(new, s) for s in sorted(refs)] == [[first.encode(), b"second"], [b"alone"]]
+
+
+def test_handler_patch_keeps_every_relocated_jump():
+    for address in (0x84a0, 0x84ac, 0x84b8):
+        assert insert.TWO_LINES[address][1] >> 26 in (2, 3)
+    assert not {0x8478, 0x847c, 0x8490} & insert.TWO_LINES.keys()

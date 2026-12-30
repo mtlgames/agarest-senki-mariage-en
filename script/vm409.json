@@ -13,7 +13,9 @@
    "jp": "さて、次はどこに向かうべきかな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17158
   },
   {
    "id": "vm409_0005da",
@@ -24,7 +26,8 @@
    "jp": "街でいえば、一番近いのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm409_000600",
@@ -35,7 +38,8 @@
    "jp": "ミザールでございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_0005da"
   },
   {
    "id": "vm409_000620",
@@ -46,7 +50,8 @@
    "jp": "本来の予定では、ミザールから海路で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm409_000654",
@@ -57,7 +62,8 @@
    "jp": "ベルトナーシェ、フェクダを経由して",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_000620"
   },
   {
    "id": "vm409_000688",
@@ -68,7 +74,8 @@
    "jp": "魔①の根城たる「堕ちたる聖域」へ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm409_0006ba",
@@ -79,7 +86,8 @@
    "jp": "向かう目算でございましたが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_000688"
   },
   {
    "id": "vm409_0006ec",
@@ -90,7 +98,8 @@
    "jp": "魔物たちのせいで、定期船も止まって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm409_000720",
@@ -101,7 +110,8 @@
    "jp": "しまっているのよねぇ～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_0006ec"
   },
   {
    "id": "vm409_000742",
@@ -112,7 +122,9 @@
    "jp": "うーん‥‥‥ボートなら、漕ぐけど？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18109
   },
   {
    "id": "vm409_000776",
@@ -123,7 +135,9 @@
    "jp": "ジオたん‥‥‥色々と、無茶すぎ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17602
   },
   {
    "id": "vm409_0007ae",
@@ -134,7 +148,8 @@
    "jp": "いいさ、陸路で行こう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm409_0007ce",
@@ -145,7 +160,8 @@
    "jp": "「宝珠」探しもしなきゃいけないし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_0007ae"
   },
   {
    "id": "vm409_000800",
@@ -156,7 +172,8 @@
    "jp": "それにまだ、今の俺たちの実力じゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm409_000832",
@@ -167,7 +184,8 @@
    "jp": "魔①と戦うのは、早いって思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_000800"
   },
   {
    "id": "vm409_00085e",
@@ -178,7 +196,8 @@
    "jp": "実戦で、修練を積まなくちゃな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm409_00088a",
@@ -189,7 +208,8 @@
    "jp": "いいよ、陸路で行こう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm409_0008aa",
@@ -200,7 +220,8 @@
    "jp": "「宝珠」探しもしなきゃいけないし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_00088a"
   },
   {
    "id": "vm409_0008dc",
@@ -211,7 +232,8 @@
    "jp": "それにまだ、今のあたしたちの実力じゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm409_000914",
@@ -222,7 +244,8 @@
    "jp": "魔①と戦うのは、早いって思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_0008dc"
   },
   {
    "id": "vm409_000940",
@@ -233,7 +256,8 @@
    "jp": "実戦で、修練を積まなくっちゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm409_00096c",
@@ -244,7 +268,9 @@
    "jp": "ラルクに賛成です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19527
   },
   {
    "id": "vm409_000986",
@@ -255,7 +281,8 @@
    "jp": "このあたりにも魔物は多いようですし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_00096c"
   },
   {
    "id": "vm409_0009ba",
@@ -266,7 +293,8 @@
    "jp": "シエラに賛成です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm409_0009d4",
@@ -277,7 +305,8 @@
    "jp": "このあたりにも魔物は多いようですし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_0009ba"
   },
   {
    "id": "vm409_000a08",
@@ -288,7 +317,8 @@
    "jp": "始末していくのも大事な務めでしょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm409_000a3c",
@@ -299,7 +329,9 @@
    "jp": "ふむ、とすると‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 16972
   },
   {
    "id": "vm409_000a5c",
@@ -310,7 +342,8 @@
    "jp": "Ａ－ＫＵＭＡよ、道程は？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_000a3c"
   },
   {
    "id": "vm409_000a82",
@@ -321,7 +354,9 @@
    "jp": "承知しました‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 17614
   },
   {
    "id": "vm409_000a9e",
@@ -332,7 +367,8 @@
    "jp": "２パターンございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm409_000abe",
@@ -343,7 +379,8 @@
    "jp": "最短は「ベルデ岩洞」経由",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_000a9e"
   },
   {
    "id": "vm409_000ae4",
@@ -354,7 +391,8 @@
    "jp": "もう一方は「槍氷連峰」を越えます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm409_000b16",
@@ -365,7 +403,8 @@
    "jp": "雪中行軍が予想されますな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_000ae4"
   },
   {
    "id": "vm409_000b3c",
@@ -376,7 +415,8 @@
    "jp": "うう‥‥‥寒いのは苦手なんだけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm409_000b76",
@@ -387,7 +427,8 @@
    "jp": "とりあえず、近い方から当たってみて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm409_000baa",
@@ -398,7 +439,8 @@
    "jp": "最終的なルートを決めることにしようか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_000b76"
   },
   {
    "id": "vm409_000be2",
@@ -409,7 +451,8 @@
    "jp": "とりあえず、近い方から当たってみて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm409_000c16",
@@ -420,7 +463,8 @@
    "jp": "最終的なルートを決めることにしよっか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm409_000be2"
   }
  ]
 }

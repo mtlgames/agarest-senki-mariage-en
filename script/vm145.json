@@ -13,7 +13,9 @@
    "jp": "「怪盗シャッフル」か",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5364
   },
   {
    "id": "vm145_001c36",
@@ -24,7 +26,8 @@
    "jp": "いったい、どんなヤツなんだろう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_001c16"
   },
   {
    "id": "vm145_001c68",
@@ -35,7 +38,8 @@
    "jp": "出没し始めたのは、ごく最近らしいですよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm145_001ca2",
@@ -46,7 +50,8 @@
    "jp": "ただ、悪さがあまりにひどいらしくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_001c68"
   },
   {
    "id": "vm145_001cd6",
@@ -57,7 +62,8 @@
    "jp": "ふた月あまりで、被害にあった人たちは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm145_001d0e",
@@ -68,7 +74,8 @@
    "jp": "もう数十人にも及んでいるとか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_001cd6"
   },
   {
    "id": "vm145_001d3a",
@@ -79,7 +86,9 @@
    "jp": "なんとも豪快というか、大胆不敵よのう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5365
   },
   {
    "id": "vm145_001d72",
@@ -90,7 +99,9 @@
    "jp": "しっかし、わざわざ予告状なんてものを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5366
   },
   {
    "id": "vm145_001daa",
@@ -101,7 +112,8 @@
    "jp": "送りつけてから、盗みに入るなんてさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_001d72"
   },
   {
    "id": "vm145_001dde",
@@ -112,7 +124,8 @@
    "jp": "ハードルを自分で上げてるようなもんじゃない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm145_001e1e",
@@ -123,7 +136,8 @@
    "jp": "私なら、黙って失敬していくのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_001dde"
   },
   {
    "id": "vm145_001e56",
@@ -134,7 +148,8 @@
    "jp": "こらこら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm145_001e64",
@@ -145,7 +160,8 @@
    "jp": "目立ちたがりの愉快犯なんじゃないの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm145_001e9c",
@@ -156,7 +172,8 @@
    "jp": "そのあたりは、私にはなんとも言えませんけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm145_001edc",
@@ -167,7 +184,8 @@
    "jp": "目立ちたがりっていうのは違うかなあ、って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_001e9c"
   },
   {
    "id": "vm145_001f1a",
@@ -178,7 +196,8 @@
    "jp": "なぜだい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm145_001f2a",
@@ -189,7 +208,8 @@
    "jp": "「怪盗シャッフル」は、未だかつて、誰にも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm145_001f68",
@@ -200,7 +220,8 @@
    "jp": "その姿を目撃されてはいないんですよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_001f2a"
   },
   {
    "id": "vm145_001f9c",
@@ -211,7 +232,9 @@
    "jp": "えっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5368
   },
   {
    "id": "vm145_001faa",
@@ -222,7 +245,9 @@
    "jp": "おおーっ、なんだかスゴイぞっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5369
   },
   {
    "id": "vm145_001fd8",
@@ -233,7 +258,8 @@
    "jp": "目撃されてないって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm145_001ffe",
@@ -244,7 +270,8 @@
    "jp": "じゃあ、どうやって獲物を盗ってるのよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_001fd8"
   },
   {
    "id": "vm145_002038",
@@ -255,7 +282,8 @@
    "jp": "いつの間にやら、って場合が大半らしいです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm145_002076",
@@ -266,7 +294,8 @@
    "jp": "仮に、それらしき気配に気づいたとしても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002038"
   },
   {
    "id": "vm145_0020b0",
@@ -277,7 +306,8 @@
    "jp": "次の瞬間に、目の前が真っ暗になったり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm145_0020e8",
@@ -288,7 +318,8 @@
    "jp": "気を失ったりしちゃうそうで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_0020b0"
   },
   {
    "id": "vm145_00211a",
@@ -299,7 +330,9 @@
    "jp": "ねえ、パニーニャ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5370
   },
   {
    "id": "vm145_002134",
@@ -310,7 +343,8 @@
    "jp": "それって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_00211a"
   },
   {
    "id": "vm145_00214a",
@@ -321,7 +355,9 @@
    "jp": "ええ、間違いなく「魔法」が関わってるわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5371
   },
   {
    "id": "vm145_002188",
@@ -332,7 +368,8 @@
    "jp": "普通の泥棒にできる芸当じゃないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_00214a"
   },
   {
    "id": "vm145_0021ba",
@@ -343,7 +380,8 @@
    "jp": "ひょっとしたら、魔物のしわざかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm145_0021ec",
@@ -354,7 +392,8 @@
    "jp": "街の人たちもそれを疑っていて、だから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm145_002224",
@@ -365,7 +404,8 @@
    "jp": "誰もが神経質になっているんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_0021ec"
   },
   {
    "id": "vm145_002252",
@@ -376,7 +416,9 @@
    "jp": "そっかぁ　だから、薫華たち以外に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5372
   },
   {
    "id": "vm145_002284",
@@ -387,7 +429,8 @@
    "jp": "こんなにも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002252"
   },
   {
    "id": "vm145_00229e",
@@ -398,7 +441,8 @@
    "jp": "いっぱい警備の人たちが来てるんだね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm145_0022d2",
@@ -409,7 +453,8 @@
    "jp": "なっとく、納得♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_00229e"
   },
   {
    "id": "vm145_0022ec",
@@ -420,7 +465,8 @@
    "jp": "だからって、いささか度が過ぎてるとは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm145_002324",
@@ -431,7 +477,8 @@
    "jp": "思うけどね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_0022ec"
   },
   {
    "id": "vm145_00233e",
@@ -442,7 +489,8 @@
    "jp": "いくらなんでも、これじゃ「怪盗」が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm145_002372",
@@ -453,7 +501,8 @@
    "jp": "のこのこ出て来れる状況じゃないわよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_00233e"
   },
   {
    "id": "vm145_0023a6",
@@ -464,7 +513,9 @@
    "jp": "あははは、ですよねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5373
   },
   {
    "id": "vm145_0023c6",
@@ -475,7 +526,8 @@
    "jp": "現れないなら、それに越したことはないよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm145_002400",
@@ -486,7 +538,8 @@
    "jp": "見張りの数がそのまま抑止力になるのなら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm145_00243a",
@@ -497,7 +550,8 @@
    "jp": "それでいいじゃないか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002400"
   },
   {
    "id": "vm145_00245a",
@@ -508,7 +562,8 @@
    "jp": "まぁ、それはそーなんだけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm145_002486",
@@ -519,7 +574,9 @@
    "jp": "‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5374
   },
   {
    "id": "vm145_00249a",
@@ -530,7 +587,9 @@
    "jp": "フフフフフフフ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "怪盗シャッフル",
+   "voice": 5375
   },
   {
    "id": "vm145_0024bc",
@@ -552,7 +611,9 @@
    "jp": "アーッハッハッハッハ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "怪盗シャッフル",
+   "voice": 5376
   },
   {
    "id": "vm145_0024f8",
@@ -574,7 +635,9 @@
    "jp": "か、怪盗だぁーっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 5377
   },
   {
    "id": "vm145_00252e",
@@ -585,7 +648,8 @@
    "jp": "シャッフルが出たぞぉーっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_00250e"
   },
   {
    "id": "vm145_00255a",
@@ -596,7 +660,9 @@
    "jp": "屋根伝いに逃げてゆくぞ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 5379
   },
   {
    "id": "vm145_002582",
@@ -607,7 +673,8 @@
    "jp": "絶対に逃がすなぁーっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_00255a"
   },
   {
    "id": "vm145_0025a8",
@@ -618,7 +685,9 @@
    "jp": "なんの躊躇もなく、颯爽と登場して",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5382
   },
   {
    "id": "vm145_0025da",
@@ -629,7 +698,8 @@
    "jp": "去っていっちゃったわねぇ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_0025a8"
   },
   {
    "id": "vm145_002608",
@@ -640,7 +710,9 @@
    "jp": "ぼーっとしてないで、私たちも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5383
   },
   {
    "id": "vm145_002634",
@@ -651,7 +723,8 @@
    "jp": "追っかけるわよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002608"
   },
   {
    "id": "vm145_002650",
@@ -662,7 +735,9 @@
    "jp": "ダメっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5384
   },
   {
    "id": "vm145_002660",
@@ -673,7 +748,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5385
   },
   {
    "id": "vm145_002668",
@@ -684,7 +761,9 @@
    "jp": "‥‥‥うん、間違いない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5386
   },
   {
    "id": "vm145_00268a",
@@ -695,7 +774,9 @@
    "jp": "アイツはカッコだけのハリボテだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5388
   },
   {
    "id": "vm145_0026bc",
@@ -706,7 +787,8 @@
    "jp": "気配も、ニオイも感じないもん！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_00268a"
   },
   {
    "id": "vm145_0026ea",
@@ -717,7 +799,9 @@
    "jp": "そうか！　あれが「魔法」の目眩まし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5389
   },
   {
    "id": "vm145_00271e",
@@ -728,7 +812,8 @@
    "jp": "だっていうことか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_0026ea"
   },
   {
    "id": "vm145_00273e",
@@ -739,7 +824,9 @@
    "jp": "知ってても、引っかかりかけたなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5390
   },
   {
    "id": "vm145_002772",
@@ -750,7 +837,8 @@
    "jp": "なんて見事な手際の「幻術」‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_00273e"
   },
   {
    "id": "vm145_0027a4",
@@ -761,7 +849,9 @@
    "jp": "こりゃ、薫華にはしばらく頭が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5392
   },
   {
    "id": "vm145_0027d0",
@@ -772,7 +862,8 @@
    "jp": "あがらないわねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_0027a4"
   },
   {
    "id": "vm145_0027ea",
@@ -783,7 +874,9 @@
    "jp": "だとしたら、本物の「怪盗」は？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5393
   },
   {
    "id": "vm145_002818",
@@ -794,7 +887,9 @@
    "jp": "‥‥‥そこだぁ～ッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5394
   },
   {
    "id": "vm145_002838",
@@ -805,7 +900,9 @@
    "jp": "！？！？！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5395
   },
   {
    "id": "vm145_00284c",
@@ -816,7 +913,9 @@
    "jp": "宝石が‥‥‥浮いてる‥‥‥？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5396
   },
   {
    "id": "vm145_00287e",
@@ -827,7 +926,9 @@
    "jp": "違う！　見えない何かがそこにおるのじゃ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5397
   },
   {
    "id": "vm145_0028bc",
@@ -838,7 +939,8 @@
    "jp": "熱反応が、そう示しておるぞよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_00287e"
   },
   {
    "id": "vm145_0028ee",
@@ -849,7 +951,9 @@
    "jp": "逃がさないぞ、怪盗シャッフル！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5398
   },
   {
    "id": "vm145_00291c",
@@ -860,7 +964,9 @@
    "jp": "ひゃわあぁぁぁぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5399
   },
   {
    "id": "vm145_002942",
@@ -871,7 +977,9 @@
    "jp": "（今の声‥‥‥正体は子供なのか！？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5400
   },
   {
    "id": "vm145_00297a",
@@ -882,7 +990,9 @@
    "jp": "まっ、マイム・タイム・ライム‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5401
   },
   {
    "id": "vm145_0029b4",
@@ -893,7 +1003,8 @@
    "jp": "ワンっ、ツーっ、スリィーっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_00297a"
   },
   {
    "id": "vm145_0029e2",
@@ -904,7 +1015,9 @@
    "jp": "きゃああぁっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5403
   },
   {
    "id": "vm145_0029fc",
@@ -915,7 +1028,9 @@
    "jp": "目眩まし‥‥‥いや、それだけじゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5404
   },
   {
    "id": "vm145_002a36",
@@ -926,7 +1041,8 @@
    "jp": "これって、眠りの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_0029fc"
   },
   {
    "id": "vm145_002a58",
@@ -937,7 +1053,9 @@
    "jp": "ダメ‥‥‥意識が‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5405
   },
   {
    "id": "vm145_002a7e",
@@ -948,7 +1066,9 @@
    "jp": "く、そぉ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5406
   },
   {
    "id": "vm145_002a98",
@@ -959,7 +1079,9 @@
    "jp": "ええいお前たち、しっかりするぞよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5407
   },
   {
    "id": "vm145_002ad0",
@@ -970,7 +1092,9 @@
    "jp": "フンニャアアアーッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5408
   },
   {
    "id": "vm145_002af0",
@@ -981,7 +1105,9 @@
    "jp": "しまっタ！？　お宝ガ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5409
   },
   {
    "id": "vm145_002b1c",
@@ -992,7 +1118,9 @@
    "jp": "でかしたぞよ、薫華っ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5410
   },
   {
    "id": "vm145_002b3e",
@@ -1003,7 +1131,9 @@
    "jp": "逃がさないぞ、このドロボーめっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5411
   },
   {
    "id": "vm145_002b70",
@@ -1014,7 +1144,9 @@
    "jp": "くゥ‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5412
   },
   {
    "id": "vm145_002b86",
@@ -1025,7 +1157,9 @@
    "jp": "うにゃあぁぁ～っ！？！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5414
   },
   {
    "id": "vm145_002bac",
@@ -1036,7 +1170,8 @@
    "jp": "目っ、めがっ、ピカチカぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002b86"
   },
   {
    "id": "vm145_002bde",
@@ -1047,7 +1182,9 @@
    "jp": "ぐぬぬ、メインカメラが‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5415
   },
   {
    "id": "vm145_002c12",
@@ -1058,7 +1195,8 @@
    "jp": "Ａ－ＫＵＭＡよ、追尾‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002bde"
   },
   {
    "id": "vm145_002c3e",
@@ -1069,7 +1207,9 @@
    "jp": "誠に申し訳ございません",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 5416
   },
   {
    "id": "vm145_002c60",
@@ -1080,7 +1220,8 @@
    "jp": "対象、すでに消失でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002c3e"
   },
   {
    "id": "vm145_002c8c",
@@ -1091,7 +1232,9 @@
    "jp": "お、おのれぇ‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5417
   },
   {
    "id": "vm145_002cae",
@@ -1102,7 +1245,8 @@
    "jp": "とりあえず、依頼どおりに宝石を守る",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm145_002ce2",
@@ -1113,7 +1257,8 @@
    "jp": "ことはできましたけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002cae"
   },
   {
    "id": "vm145_002d0a",
@@ -1124,7 +1269,8 @@
    "jp": "怪盗シャッフルは、結局捕まえることが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm145_002d42",
@@ -1135,7 +1281,8 @@
    "jp": "できなかった　いや、むしろ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002d0a"
   },
   {
    "id": "vm145_002d74",
@@ -1146,7 +1293,8 @@
    "jp": "薫華の大活躍がなかったら、完全に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm145_002da6",
@@ -1157,7 +1305,8 @@
    "jp": "こっちの完敗だったろうな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002d74"
   },
   {
    "id": "vm145_002dcc",
@@ -1168,7 +1317,8 @@
    "jp": "本当にそうね　ありがとう、薫華",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm145_002dfa",
@@ -1179,7 +1329,8 @@
    "jp": "見直しちゃったわよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002dcc"
   },
   {
    "id": "vm145_002e1a",
@@ -1190,7 +1341,9 @@
    "jp": "にゃはっ　褒められると、なんか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5418
   },
   {
    "id": "vm145_002e48",
@@ -1201,7 +1354,8 @@
    "jp": "くすぐったいでござるよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002e1a"
   },
   {
    "id": "vm145_002e6e",
@@ -1212,7 +1366,9 @@
    "jp": "おのれ、怪盗シャッフル‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5419
   },
   {
    "id": "vm145_002e9a",
@@ -1223,7 +1379,8 @@
    "jp": "まんまと出し抜いてくれおって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002e6e"
   },
   {
    "id": "vm145_002ec8",
@@ -1234,7 +1391,9 @@
    "jp": "まあまあ、ドーズちゃん　落ち着いて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5420
   },
   {
    "id": "vm145_002efc",
@@ -1245,7 +1404,8 @@
    "jp": "気がかりではあるけど、任務の報告を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm145_002f30",
@@ -1256,7 +1416,8 @@
    "jp": "すませたら、この件は終わりにしよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002efc"
   },
   {
    "id": "vm145_002f64",
@@ -1267,7 +1428,8 @@
    "jp": "俺たちには、他にもまだやるべきことが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm145_002f9c",
@@ -1278,7 +1440,8 @@
    "jp": "たくさんあるんだし、な",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm145_002f64"
   },
   {
    "id": "vm145_002fbe",
@@ -1289,7 +1452,9 @@
    "jp": "むむむ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5421
   }
  ]
 }

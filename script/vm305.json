@@ -13,7 +13,9 @@
    "jp": "レイン、夕食できたぞ～っ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10566
   },
   {
    "id": "vm305_0009e4",
@@ -24,7 +26,8 @@
    "jp": "レインが食べてみたいって言ってた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm305_000a16",
@@ -35,7 +38,8 @@
    "jp": "お刺身、がんばって作ってみたのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_0009e4"
   },
   {
    "id": "vm305_000a48",
@@ -46,7 +50,8 @@
    "jp": "おお、うまそうだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm305_000a64",
@@ -57,7 +62,8 @@
    "jp": "これって、たしかヤマト伝来の料理で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm305_000a98",
@@ -68,7 +74,8 @@
    "jp": "新鮮な魚じゃないとダメなんだよな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000a64"
   },
   {
    "id": "vm305_000acc",
@@ -79,7 +86,8 @@
    "jp": "うん、島だったら釣ってくるんだけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm305_000b00",
@@ -90,7 +98,8 @@
    "jp": "ここじゃ無理だったから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000acc"
   },
   {
    "id": "vm305_000b22",
@@ -101,7 +110,9 @@
    "jp": "チョー奮発して、一番新鮮なお魚を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10567
   },
   {
    "id": "vm305_000b54",
@@ -112,7 +123,8 @@
    "jp": "買ってきたのだ　えっへん♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000b22"
   },
   {
    "id": "vm305_000b7c",
@@ -123,7 +135,8 @@
    "jp": "ありがとう、感謝して食べるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm305_000ba8",
@@ -134,7 +147,8 @@
    "jp": "（もぐもぐ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm305_000bc4",
@@ -145,7 +159,8 @@
    "jp": "うん、もっと生臭いかと思ったけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm305_000bf6",
@@ -156,7 +171,8 @@
    "jp": "さっぱりしてて、すごく美味しい！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000bc4"
   },
   {
    "id": "vm305_000c28",
@@ -167,7 +183,8 @@
    "jp": "おしょーゆとワサビのおかげなのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm305_000c5a",
@@ -178,7 +195,8 @@
    "jp": "ワサビは殺菌もしてくれるのだぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000c28"
   },
   {
    "id": "vm305_000c8c",
@@ -189,7 +207,8 @@
    "jp": "好きなだけ食べていいからね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm305_000cb4",
@@ -200,7 +219,8 @@
    "jp": "しかし、薫華って意外と料理上手だよな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm305_000cec",
@@ -211,7 +231,8 @@
    "jp": "旅の時でも、ささっと作ってたし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000cb4"
   },
   {
    "id": "vm305_000d1a",
@@ -222,7 +243,9 @@
    "jp": "切ったり焼いたりだけの簡単な料理は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10568
   },
   {
    "id": "vm305_000d4e",
@@ -233,7 +256,8 @@
    "jp": "チョー得意なのだよ　えっへん！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000d1a"
   },
   {
    "id": "vm305_000d7c",
@@ -244,7 +268,8 @@
    "jp": "火加減とかは、ニオイでわかるしね～♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm305_000db4",
@@ -255,7 +280,8 @@
    "jp": "料理の勘‥‥‥むしろ、野性の勘か",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm305_000de6",
@@ -266,7 +292,8 @@
    "jp": "たいしたもんだな、本当に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000db4"
   },
   {
    "id": "vm305_000e0c",
@@ -277,7 +304,8 @@
    "jp": "で、せっかくのお刺身なのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm305_000e34",
@@ -288,7 +316,8 @@
    "jp": "薫華はやっぱり、バナナなのな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000e0c"
   },
   {
    "id": "vm305_000e60",
@@ -299,7 +328,9 @@
    "jp": "にゃははは♪　バナナがあれば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 10569
   },
   {
    "id": "vm305_000e8c",
@@ -310,7 +341,8 @@
    "jp": "薫華は大満足だからねえ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000e60"
   },
   {
    "id": "vm305_000eae",
@@ -321,7 +353,8 @@
    "jp": "なんか、悪いな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm305_000ec4",
@@ -332,7 +365,8 @@
    "jp": "食べられないものを作らせてさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000eae"
   },
   {
    "id": "vm305_000ef0",
@@ -343,7 +377,8 @@
    "jp": "いいんだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm305_000f00",
@@ -354,7 +389,8 @@
    "jp": "レインが美味しそうに食べてる顔を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm305_000f32",
@@ -365,7 +401,8 @@
    "jp": "見るのが、薫華は好きなのだから③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000f00"
   },
   {
    "id": "vm305_000f64",
@@ -376,7 +413,8 @@
    "jp": "だから、食べたいものがあったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm305_000f92",
@@ -387,7 +425,8 @@
    "jp": "遠慮せず、どさどさ言いつけてね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000f64"
   },
   {
    "id": "vm305_000fc4",
@@ -398,7 +437,8 @@
    "jp": "あんまり難しいのだと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm305_000fe4",
@@ -409,7 +449,8 @@
    "jp": "困るけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm305_000fc4"
   },
   {
    "id": "vm305_000ffa",
@@ -420,7 +461,8 @@
    "jp": "うん、ありがとう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

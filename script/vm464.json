@@ -13,7 +13,8 @@
    "jp": "お父さまは‥‥‥この砂の海の中に眠っている",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm464_0003b6",
@@ -24,7 +25,8 @@
    "jp": "のだと、パストラムさんから聞いております",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm464_000376"
   },
   {
    "id": "vm464_0003f4",
@@ -35,7 +37,9 @@
    "jp": "キュプラたちから、俺も聞いているよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16684
   },
   {
    "id": "vm464_000428",
@@ -46,7 +50,8 @@
    "jp": "この場所が「BUTCHER」の本拠地であり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm464_0003f4"
   },
   {
    "id": "vm464_00045a",
@@ -57,7 +62,9 @@
    "jp": "あたしも、キュプラたちから聞いているよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17474
   },
   {
    "id": "vm464_000494",
@@ -68,7 +75,8 @@
    "jp": "この場所が「BUTCHER」の本拠地であり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm464_00045a"
   },
   {
    "id": "vm464_0004c6",
@@ -79,7 +87,8 @@
    "jp": "最終決戦の地だった、って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm464_0004f4",
@@ -90,7 +99,8 @@
    "jp": "街ひとつを丸ごと、地の底に沈めてしまう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm464_00052e",
@@ -101,7 +111,8 @@
    "jp": "とても恐ろしい作戦‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm464_0004f4"
   },
   {
    "id": "vm464_000554",
@@ -112,7 +123,8 @@
    "jp": "もし完遂していたら‥‥‥私は、父のことを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm464_000592",
@@ -123,7 +135,8 @@
    "jp": "憎んでしまっていたかもしれません",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm464_000554"
   },
   {
    "id": "vm464_0005c4",
@@ -134,7 +147,8 @@
    "jp": "ティタニア‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm464_0005de",
@@ -145,7 +159,8 @@
    "jp": "情けないですわよね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm464_0005fe",
@@ -156,7 +171,8 @@
    "jp": "悪の首領の二代目を襲名しておきながら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm464_0005de"
   },
   {
    "id": "vm464_000636",
@@ -167,7 +183,8 @@
    "jp": "私は‥‥‥中途半端なのです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm464_00065e",
@@ -178,7 +195,8 @@
    "jp": "非道に振る舞えないと判っているのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm464_000636"
   },
   {
    "id": "vm464_000692",
@@ -189,7 +207,8 @@
    "jp": "悪事そのものをやめる決断もつけられない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm464_0006cc",
@@ -200,7 +219,8 @@
    "jp": "全ての事情が明白となった今でも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm464_000692"
   },
   {
    "id": "vm464_000704",
@@ -211,7 +231,8 @@
    "jp": "きっと、こわいんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm464_000724",
@@ -222,7 +243,8 @@
    "jp": "間違いを認めることが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm464_000704"
   },
   {
    "id": "vm464_000744",
@@ -233,7 +255,8 @@
    "jp": "罪の意識に押し潰されてしまいそうで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm464_000778",
@@ -244,7 +267,8 @@
    "jp": "こわいんです‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm464_000744"
   },
   {
    "id": "vm464_000794",
@@ -255,7 +279,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm464_0007a8",
@@ -266,7 +291,8 @@
    "jp": "いけませんわね、この場所は‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm464_0007da",
@@ -277,7 +303,8 @@
    "jp": "感傷的すぎて、弱くなってしまう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm464_0007a8"
   },
   {
    "id": "vm464_000812",
@@ -288,7 +315,8 @@
    "jp": "さあ、戻りますわよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm464_000832",
@@ -299,7 +327,8 @@
    "jp": "ああ、わかった！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm464_00084c",
@@ -310,7 +339,8 @@
    "jp": "うん、わかった！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   }
  ]
 }

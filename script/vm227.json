@@ -90,7 +90,8 @@
    "jp": "（ファルシアのやつ‥‥‥遊びにいったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_000fcc",
@@ -101,7 +102,8 @@
    "jp": "　部屋に戻って待ってろ、って言っといて）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_000f92"
   },
   {
    "id": "vm227_00100a",
@@ -112,7 +114,8 @@
    "jp": "（ずいぶんと時間が経つけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_00103c",
@@ -123,7 +126,8 @@
    "jp": "　まさか、忘れちゃいないだろうな？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_00100a"
   },
   {
    "id": "vm227_001074",
@@ -134,7 +138,9 @@
    "jp": "レイン、ドア開けてくれる？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8126
   },
   {
    "id": "vm227_00109c",
@@ -145,7 +151,8 @@
    "jp": "ちょっと両手が塞がってて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_001074"
   },
   {
    "id": "vm227_0010ca",
@@ -156,7 +163,8 @@
    "jp": "ああ、ちょっと待って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_0010ea",
@@ -167,7 +175,8 @@
    "jp": "ごめんね、手間取っちゃって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm227_001112",
@@ -178,7 +187,8 @@
    "jp": "仕上げをするから、少しだけ外に出てて？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_0010ea"
   },
   {
    "id": "vm227_00114c",
@@ -189,7 +199,8 @@
    "jp": "おいおい、今度は追い出されるのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_001180",
@@ -200,7 +211,8 @@
    "jp": "もう少しだから、ね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm227_0011a0",
@@ -211,7 +223,8 @@
    "jp": "はいはい、わかったよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_0011c0",
@@ -222,7 +235,8 @@
    "jp": "（甘い匂いがしたから、お菓子とか作って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_0011fa",
@@ -233,7 +247,8 @@
    "jp": "　きたことぐらいは、わかるけどさ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_0011c0"
   },
   {
    "id": "vm227_001238",
@@ -244,7 +259,8 @@
    "jp": "（でも‥‥‥急に、どうしたんだろう？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_001272",
@@ -255,7 +271,9 @@
    "jp": "お待たせ！　入ってもいいよー？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8127
   },
   {
    "id": "vm227_0012a0",
@@ -266,7 +284,8 @@
    "jp": "それじゃ、入るぞ‥‥‥って！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_0012ce",
@@ -277,7 +296,9 @@
    "jp": "お誕生日おめでとう、レインっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8128
   },
   {
    "id": "vm227_0012fc",
@@ -288,7 +309,8 @@
    "jp": "あ‥‥‥そっか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_00131c",
@@ -299,7 +321,8 @@
    "jp": "今日は、俺の誕生日‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_0012fc"
   },
   {
    "id": "vm227_001342",
@@ -310,7 +333,8 @@
    "jp": "旅してると、日付の感覚とか曖昧に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm227_001374",
@@ -321,7 +345,8 @@
    "jp": "なっちゃうからね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_001342"
   },
   {
    "id": "vm227_00138e",
@@ -332,7 +357,8 @@
    "jp": "絶対、忘れてると思って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm227_0013ba",
@@ -343,7 +369,8 @@
    "jp": "こっそりお祝いの準備をしてたの♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_00138e"
   },
   {
    "id": "vm227_0013ec",
@@ -354,7 +381,8 @@
    "jp": "そうだったのか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_00140c",
@@ -365,7 +393,8 @@
    "jp": "ありがとう、ファルシア",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_00142e",
@@ -376,7 +405,8 @@
    "jp": "うれしいよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_00140c"
   },
   {
    "id": "vm227_001448",
@@ -387,7 +417,9 @@
    "jp": "お手製ケーキで恥ずかしいけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8129
   },
   {
    "id": "vm227_001474",
@@ -398,7 +430,8 @@
    "jp": "ふたりっきりだから、いいよね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_001448"
   },
   {
    "id": "vm227_0014a2",
@@ -409,7 +442,8 @@
    "jp": "てことは、他のみんなには‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_0014d0",
@@ -420,7 +454,9 @@
    "jp": "な・い・し・ょ③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8130
   },
   {
    "id": "vm227_0014ea",
@@ -431,7 +467,8 @@
    "jp": "幼馴染みだから知ってることだもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm227_00151c",
@@ -442,7 +479,8 @@
    "jp": "わいわいパーティもいいけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_0014ea"
   },
   {
    "id": "vm227_00154e",
@@ -453,7 +491,8 @@
    "jp": "今だけは、レインのこと独り占めさせて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm227_001586",
@@ -464,7 +503,8 @@
    "jp": "昔みたいに‥‥‥ね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_00154e"
   },
   {
    "id": "vm227_0015a6",
@@ -475,7 +515,8 @@
    "jp": "うん、わかった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_0015c6",
@@ -486,7 +527,8 @@
    "jp": "えへへ♪　それじゃ、お茶を淹れるね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm227_0015fa",
@@ -497,7 +539,8 @@
    "jp": "なあ、ファルシア‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_00161c",
@@ -508,7 +551,8 @@
    "jp": "なぁに？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm227_00162a",
@@ -519,7 +563,8 @@
    "jp": "今日のお礼にさ、ファルシアの誕生日にも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_001664",
@@ -530,7 +575,8 @@
    "jp": "お祝いのお返しをしたいんだけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_00162a"
   },
   {
    "id": "vm227_001692",
@@ -541,7 +587,8 @@
    "jp": "何か欲しいものとか‥‥‥あるか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_0016c4",
@@ -552,7 +599,8 @@
    "jp": "がんばって、用意するからさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_001692"
   },
   {
    "id": "vm227_0016ec",
@@ -563,7 +611,9 @@
    "jp": "うーん‥‥‥それじゃあ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8131
   },
   {
    "id": "vm227_001718",
@@ -574,7 +624,8 @@
    "jp": "誕生日には、子供の頃に約束したもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm227_00174c",
@@ -585,7 +636,8 @@
    "jp": "くれるとうれしいなあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_001718"
   },
   {
    "id": "vm227_00176c",
@@ -596,7 +648,8 @@
    "jp": "子供の頃の約束？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_001786",
@@ -607,7 +660,8 @@
    "jp": "ごめん‥‥‥覚えてない‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_0017b2",
@@ -618,7 +672,8 @@
    "jp": "じゃあ、思い出してほしいな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm227_0017de",
@@ -629,7 +684,8 @@
    "jp": "次の誕生日までに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_0017b2"
   },
   {
    "id": "vm227_001800",
@@ -640,7 +696,8 @@
    "jp": "私‥‥‥待ってるから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm227_001828",
@@ -651,7 +708,8 @@
    "jp": "わかった‥‥‥努力してみるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm227_001854",
@@ -662,7 +720,8 @@
    "jp": "がっかりさせないよう、なんとかする",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm227_001828"
   },
   {
    "id": "vm227_001888",
@@ -673,7 +732,9 @@
    "jp": "うん、楽しみにしてるね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8132
   }
  ]
 }

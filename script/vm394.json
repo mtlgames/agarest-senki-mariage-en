@@ -13,7 +13,8 @@
    "jp": "（今のは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm394_000946",
@@ -24,7 +25,8 @@
    "jp": "　父さんと、母さんの記憶なのか？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_000930"
   },
   {
    "id": "vm394_00097a",
@@ -35,7 +37,8 @@
    "jp": "（今のは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm394_000990",
@@ -46,7 +49,8 @@
    "jp": "　パパと、ママの記憶？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_00097a"
   },
   {
    "id": "vm394_0009b6",
@@ -57,7 +61,8 @@
    "jp": "‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm394_0009ca",
@@ -68,7 +73,8 @@
    "jp": "（伝わってくるよ‥‥‥勇者たちのソウル",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm394_000a04",
@@ -79,7 +85,8 @@
    "jp": "　そして、父さんたちの強い想いが‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_0009ca"
   },
   {
    "id": "vm394_000a42",
@@ -90,7 +97,8 @@
    "jp": "（俺の中で溶けて‥‥‥力になっていく！）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm394_000a80",
@@ -101,7 +109,8 @@
    "jp": "（伝わってくるよ‥‥‥勇者たちのソウル",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm394_000aba",
@@ -112,7 +121,8 @@
    "jp": "　そして、パパたちの強い想いが‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_000a80"
   },
   {
    "id": "vm394_000af4",
@@ -123,7 +133,8 @@
    "jp": "（あたしの中で溶けて‥‥‥力になってく！）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm394_000b34",
@@ -134,7 +145,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm394_000b48",
@@ -145,7 +157,9 @@
    "jp": "ちょっと！　しっかりしなさい、ラルク！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 16871
   },
   {
    "id": "vm394_000b86",
@@ -156,7 +170,9 @@
    "jp": "ちょっと！　しっかりしなさい、シエラ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 17126
   },
   {
    "id": "vm394_000bc4",
@@ -167,7 +183,9 @@
    "jp": "だいじょうぶだよ、彩華",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16872
   },
   {
    "id": "vm394_000be6",
@@ -178,7 +196,9 @@
    "jp": "宝珠に込められていたソウルは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16873
   },
   {
    "id": "vm394_000c12",
@@ -189,7 +209,8 @@
    "jp": "俺の中に、ちゃんと継承された",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_000be6"
   },
   {
    "id": "vm394_000c3e",
@@ -200,7 +221,9 @@
    "jp": "こめられた想いと共に、ね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16874
   },
   {
    "id": "vm394_000c6c",
@@ -211,7 +234,9 @@
    "jp": "だいじょうぶだよ、彩華",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17127
   },
   {
    "id": "vm394_000c8e",
@@ -222,7 +247,9 @@
    "jp": "宝珠に込められていたソウルは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17128
   },
   {
    "id": "vm394_000cba",
@@ -233,7 +260,8 @@
    "jp": "あたしの中に、ちゃんと継承された",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_000c8e"
   },
   {
    "id": "vm394_000cec",
@@ -244,7 +272,9 @@
    "jp": "こめられた想いと共に、ね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17131
   },
   {
    "id": "vm394_000d1a",
@@ -255,7 +285,9 @@
    "jp": "そ、そう‥‥‥なら、よいですけどっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 16875
   },
   {
    "id": "vm394_000d52",
@@ -266,7 +298,9 @@
    "jp": "「虹の剣」も‥‥‥部分復活‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 16876
   },
   {
    "id": "vm394_000d84",
@@ -277,7 +311,8 @@
    "jp": "ほら、見て‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_000d52"
   },
   {
    "id": "vm394_000da0",
@@ -288,7 +323,9 @@
    "jp": "ホントだ、宝珠に輝きが戻ってるよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 16877
   },
   {
    "id": "vm394_000dd4",
@@ -299,7 +336,8 @@
    "jp": "キレイだなぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_000da0"
   },
   {
    "id": "vm394_000df0",
@@ -310,7 +348,9 @@
    "jp": "残る宝珠の数は、あと５個‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16878
   },
   {
    "id": "vm394_000e1e",
@@ -321,7 +361,8 @@
    "jp": "必ず、ばっちり揃えてみせるからな！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_000df0"
   },
   {
    "id": "vm394_000e52",
@@ -332,7 +373,9 @@
    "jp": "残る宝珠の数は、あと５個‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17132
   },
   {
    "id": "vm394_000e80",
@@ -343,7 +386,8 @@
    "jp": "必ず、ばっちり揃えてみせるんだから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_000e52"
   },
   {
    "id": "vm394_000eb8",
@@ -354,7 +398,9 @@
    "jp": "おーっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナたち",
+   "voice": 16881
   },
   {
    "id": "vm394_000ec6",
@@ -376,7 +422,9 @@
    "jp": "‥‥‥フンっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 16882
   },
   {
    "id": "vm394_000ef2",
@@ -387,7 +435,8 @@
    "jp": "（父さん、母さん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm394_000f14",
@@ -398,7 +447,8 @@
    "jp": "　俺、約束するからね‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_000ef2"
   },
   {
    "id": "vm394_000f40",
@@ -409,7 +459,8 @@
    "jp": "（パパ、ママ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm394_000f5c",
@@ -420,7 +471,8 @@
    "jp": "　あたし、がんばるからね‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm394_000f40"
   }
  ]
 }

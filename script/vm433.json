@@ -13,7 +13,9 @@
    "jp": "ここがミザールか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17121
   },
   {
    "id": "vm433_000854",
@@ -24,7 +26,8 @@
    "jp": "新築の多かったアリオトと比べると",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000832"
   },
   {
    "id": "vm433_000886",
@@ -35,7 +38,8 @@
    "jp": "古い家が多くて、ちょっとくすんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm433_0008b8",
@@ -46,7 +50,8 @@
    "jp": "印象に感じるな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000886"
   },
   {
    "id": "vm433_0008ce",
@@ -57,7 +62,8 @@
    "jp": "古い家が多くて、ちょっとくすんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm433_000900",
@@ -68,7 +74,8 @@
    "jp": "印象に感じるね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_0008ce"
   },
   {
    "id": "vm433_000916",
@@ -79,7 +86,8 @@
    "jp": "風情があって、いいじゃないですか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm433_000948",
@@ -90,7 +98,8 @@
    "jp": "私はこちらのほうが好みです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000916"
   },
   {
    "id": "vm433_000970",
@@ -101,7 +110,8 @@
    "jp": "歴史の重み、というヤツじゃな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm433_00099c",
@@ -112,7 +122,8 @@
    "jp": "古いだけあって、文化的にも成熟？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm433_0009ce",
@@ -123,7 +134,8 @@
    "jp": "大図書館とか、劇場とか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_00099c"
   },
   {
    "id": "vm433_0009fa",
@@ -134,7 +146,9 @@
    "jp": "ピア的には、色々と‥‥‥捗るかも♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17999
   },
   {
    "id": "vm433_000a2e",
@@ -145,7 +159,9 @@
    "jp": "えーっ、本なんて読んだりしたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 19350
   },
   {
    "id": "vm433_000a5c",
@@ -156,7 +172,8 @@
    "jp": "あっという間に、ぐーすかぴーだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000a2e"
   },
   {
    "id": "vm433_000a8e",
@@ -167,7 +184,8 @@
    "jp": "ジオレットちゃん、それはさすがに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm433_000ac0",
@@ -178,7 +196,8 @@
    "jp": "マズイと思うわよ～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000a8e"
   },
   {
    "id": "vm433_000adc",
@@ -189,7 +208,8 @@
    "jp": "にしても、例の異常寒波の件",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm433_000b04",
@@ -200,7 +220,8 @@
    "jp": "こっちでも困っていたとはな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000adc"
   },
   {
    "id": "vm433_000b2c",
@@ -211,7 +232,8 @@
    "jp": "にしても、例の異常寒波の件",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm433_000b54",
@@ -222,7 +244,8 @@
    "jp": "こっちでも困っていたんだね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000b2c"
   },
   {
    "id": "vm433_000b7c",
@@ -233,7 +256,8 @@
    "jp": "街の人たち、ぼやいてましたよね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm433_000baa",
@@ -244,7 +268,8 @@
    "jp": "山頂からの吹き下ろしがひどすぎて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000b7c"
   },
   {
    "id": "vm433_000bdc",
@@ -255,7 +280,8 @@
    "jp": "峠を越える道のあたりで、引き返す",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm433_000c0e",
@@ -266,7 +292,8 @@
    "jp": "ハメになっちゃった‥‥‥って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000bdc"
   },
   {
    "id": "vm433_000c3a",
@@ -277,7 +304,8 @@
    "jp": "登れるだけマシです　向こう側からじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm433_000c72",
@@ -288,7 +316,8 @@
    "jp": "麓に近づくことさえできなかったもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000c3a"
   },
   {
    "id": "vm433_000ca6",
@@ -299,7 +328,9 @@
    "jp": "それなんだけどね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 18091
   },
   {
    "id": "vm433_000cc8",
@@ -310,7 +341,8 @@
    "jp": "ちょっと、思い出したことがあるのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000ca6"
   },
   {
    "id": "vm433_000cfc",
@@ -321,7 +353,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm433_000d04",
@@ -332,7 +365,8 @@
    "jp": "先代のみんなと旅をした時、砂漠を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm433_000d36",
@@ -343,7 +377,8 @@
    "jp": "越えようとしたんだけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000d04"
   },
   {
    "id": "vm433_000d5c",
@@ -354,7 +389,8 @@
    "jp": "炎を噴きあげるくらいに熱くなってて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm433_000d90",
@@ -365,7 +401,8 @@
    "jp": "困ったことがあったのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000d5c"
   },
   {
    "id": "vm433_000db2",
@@ -376,7 +413,8 @@
    "jp": "おお、ズーラ砂漠の時じゃな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm433_000dda",
@@ -387,7 +425,8 @@
    "jp": "あれを渡るための品を求めて、そなたらは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm433_000e14",
@@ -398,7 +437,8 @@
    "jp": "わらわを目覚めさせたのであったなあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000dda"
   },
   {
    "id": "vm433_000e48",
@@ -409,7 +449,8 @@
    "jp": "ええ、懐かしいわ～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm433_000e64",
@@ -420,7 +461,8 @@
    "jp": "思い出したのって、そのこと？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm433_000e90",
@@ -431,7 +473,8 @@
    "jp": "ああっ、ごめんなさいっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm433_000eb6",
@@ -442,7 +485,8 @@
    "jp": "え～っと、結局その原因だったのはね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000e90"
   },
   {
    "id": "vm433_000eea",
@@ -453,7 +497,8 @@
    "jp": "魔①の「尖兵」と呼ばれていた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm433_000f16",
@@ -464,7 +509,8 @@
    "jp": "特別な魔物の仕業だったのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000eea"
   },
   {
    "id": "vm433_000f3e",
@@ -475,7 +521,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm433_000f46",
@@ -486,7 +533,8 @@
    "jp": "もしかして‥‥‥今回の件も？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm433_000f72",
@@ -497,7 +545,8 @@
    "jp": "そこまではわからないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm433_000f94",
@@ -508,7 +557,8 @@
    "jp": "でも、可能性はあると思うし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000f72"
   },
   {
    "id": "vm433_000fbc",
@@ -519,7 +569,8 @@
    "jp": "なんらかの原因で、精霊力の均衡が崩れて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm433_000ff6",
@@ -530,7 +581,8 @@
    "jp": "しまった結果なのは、間違いないと思うの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_000fbc"
   },
   {
    "id": "vm433_001030",
@@ -541,7 +593,9 @@
    "jp": "じゃあ、それを戻してあげなくちゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 17094
   },
   {
    "id": "vm433_001062",
@@ -552,7 +606,8 @@
    "jp": "ず～っとこのままってことなの！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_001030"
   },
   {
    "id": "vm433_001094",
@@ -563,7 +618,8 @@
    "jp": "多分‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm433_0010a4",
@@ -574,7 +630,8 @@
    "jp": "魔①の仕業であろうと、なかろうと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm433_0010d6",
@@ -585,7 +642,8 @@
    "jp": "放っておくわけにはいかないな、それは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_0010a4"
   },
   {
    "id": "vm433_00110e",
@@ -596,7 +654,8 @@
    "jp": "せめて、原因だけでもつきとめないと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm433_001142",
@@ -607,7 +666,8 @@
    "jp": "街同士の交流が途絶えちまう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_00110e"
   },
   {
    "id": "vm433_00116a",
@@ -618,7 +678,8 @@
    "jp": "魔①の仕業であろうと、なかろうと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm433_00119c",
@@ -629,7 +690,8 @@
    "jp": "放っておくわけにはいかないね、それは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_00116a"
   },
   {
    "id": "vm433_0011d4",
@@ -640,7 +702,8 @@
    "jp": "せめて、原因だけでもつきとめないと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm433_001208",
@@ -651,7 +714,8 @@
    "jp": "街同士の交流が途絶えちゃうよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_0011d4"
   },
   {
    "id": "vm433_001234",
@@ -662,7 +726,8 @@
    "jp": "無理を承知で、あの岩洞を通ったりしたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm433_00126e",
@@ -673,7 +738,8 @@
    "jp": "大惨事にだってなりかねませんし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_001234"
   },
   {
    "id": "vm433_0012a6",
@@ -684,7 +750,9 @@
    "jp": "宝珠の探索の必要も‥‥‥ある？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20632
   },
   {
    "id": "vm433_0012d4",
@@ -695,7 +763,9 @@
    "jp": "ああ、回り道になるかもしれないけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16864
   },
   {
    "id": "vm433_001308",
@@ -706,7 +776,8 @@
    "jp": "とりあえず、向かってみよう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_0012d4"
   },
   {
    "id": "vm433_001334",
@@ -717,7 +788,9 @@
    "jp": "うん、回り道になるかもしれないけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17204
   },
   {
    "id": "vm433_001368",
@@ -728,7 +801,8 @@
    "jp": "とりあえず、向かってみよう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm433_001334"
   }
  ]
 }

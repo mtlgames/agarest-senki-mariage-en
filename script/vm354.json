@@ -13,7 +13,9 @@
    "jp": "ただいまーっ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11048
   },
   {
    "id": "vm354_001122",
@@ -24,7 +26,8 @@
    "jp": "あれ？　なんか、いい匂い‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm354_001150",
@@ -35,7 +38,9 @@
    "jp": "疲れてるでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11049
   },
   {
    "id": "vm354_00116a",
@@ -46,7 +51,8 @@
    "jp": "お風呂、先に入ってちょうだい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm354_001150"
   },
   {
    "id": "vm354_001196",
@@ -57,7 +63,8 @@
    "jp": "じゃあ、そうさせてもらうよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm354_0011be",
@@ -68,7 +75,8 @@
    "jp": "（薬草風呂‥‥‥匂いの正体はこれかぁ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm354_0011f8",
@@ -79,7 +87,8 @@
    "jp": "（すごくあったまるし、気持ちいいなぁ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm354_001232",
@@ -90,7 +99,9 @@
    "jp": "ふぅ、いいお湯だったよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11050
   },
   {
    "id": "vm354_001254",
@@ -101,7 +112,8 @@
    "jp": "なんか、疲れも溶けちゃったみたいだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm354_001232"
   },
   {
    "id": "vm354_001288",
@@ -112,7 +124,8 @@
    "jp": "最近、お疲れ気味かなって思って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm354_0012b6",
@@ -123,7 +136,8 @@
    "jp": "ハーブのお風呂を用意してみたの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm354_001288"
   },
   {
    "id": "vm354_0012e4",
@@ -134,7 +148,8 @@
    "jp": "それと、これ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm354_001300",
@@ -145,7 +160,8 @@
    "jp": "リラックスできるお茶をどうぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm354_0012e4"
   },
   {
    "id": "vm354_00132c",
@@ -156,7 +172,8 @@
    "jp": "うん‥‥‥これも、いい匂いだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm354_001358",
@@ -167,7 +184,8 @@
    "jp": "ふわあぁぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm354_00132c"
   },
   {
    "id": "vm354_001374",
@@ -178,7 +196,8 @@
    "jp": "眠気がきちゃったのね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm354_001394",
@@ -189,7 +208,8 @@
    "jp": "なら、ゆっくり休むといいわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm354_001374"
   },
   {
    "id": "vm354_0013bc",
@@ -200,7 +220,8 @@
    "jp": "ご飯は用意しておくから、気にしないで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm354_0013f4",
@@ -211,7 +232,8 @@
    "jp": "うん‥‥‥そうさせてもらうよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm354_001420",
@@ -222,7 +244,9 @@
    "jp": "おやすみなさい‥‥‥あなた③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11051
   }
  ]
 }

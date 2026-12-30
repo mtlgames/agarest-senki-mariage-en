@@ -13,7 +13,9 @@
    "jp": "これで全部‥‥‥だよな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7482
   },
   {
    "id": "vm121_00027e",
@@ -24,7 +26,9 @@
    "jp": "Ａパーツ、Ｂパーツ、コアブロック‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7483
   },
   {
    "id": "vm121_0002b8",
@@ -35,7 +39,8 @@
    "jp": "これで全部でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm121_00027e"
   },
   {
    "id": "vm121_0002da",
@@ -46,7 +51,9 @@
    "jp": "おめでとうございます、お坊ちゃま、お嬢様",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7484
   },
   {
    "id": "vm121_000318",
@@ -57,7 +64,8 @@
    "jp": "めでたいかどうかはともかくとして、",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm121_00034c",
@@ -68,7 +76,8 @@
    "jp": "とにかく戻ろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm121_000318"
   },
   {
    "id": "vm121_000362",
@@ -79,7 +88,8 @@
    "jp": "（‥‥‥これでお坊ちゃまなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm121_000390",
@@ -90,7 +100,8 @@
    "jp": "　呼ばれずに済むな）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm121_000362"
   },
   {
    "id": "vm121_0003b0",
@@ -101,7 +112,8 @@
    "jp": "何かおっしゃいましたか、お坊ちゃま？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm121_0003e8",
@@ -112,7 +124,8 @@
    "jp": "いや、何も‥‥‥行こうか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

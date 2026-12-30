@@ -13,7 +13,8 @@
    "jp": "（許されるなら、すこしでも長く‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm362_0012bc",
@@ -24,7 +25,8 @@
    "jp": "（この幸せな日々が、続きますように）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm362_0012f4",
@@ -35,7 +37,9 @@
    "jp": "雨、全然止まないわね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11109
   },
   {
    "id": "vm362_00131c",
@@ -46,7 +50,9 @@
    "jp": "そうだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11110
   },
   {
    "id": "vm362_00132a",
@@ -57,7 +63,9 @@
    "jp": "もう、つまんなーい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11111
   },
   {
    "id": "vm362_001346",
@@ -68,7 +76,8 @@
    "jp": "せっかくのデートだったのに～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm362_00132a"
   },
   {
    "id": "vm362_001372",
@@ -79,7 +88,9 @@
    "jp": "毎日一緒にいても、物足りないのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11112
   },
   {
    "id": "vm362_0013a6",
@@ -90,7 +101,9 @@
    "jp": "それとこれとは別なのっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11113
   },
   {
    "id": "vm362_0013cc",
@@ -101,7 +114,8 @@
    "jp": "デートはデートで、別腹なんだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm362_0013a6"
   },
   {
    "id": "vm362_0013fe",
@@ -112,7 +126,9 @@
    "jp": "やれやれ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11114
   },
   {
    "id": "vm362_001414",
@@ -123,7 +139,9 @@
    "jp": "じゃあ気晴らしに、部屋で遊ぼうか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11115
   },
   {
    "id": "vm362_001448",
@@ -134,7 +152,9 @@
    "jp": "んじゃ、久しぶりにカードで勝負！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11116
   },
   {
    "id": "vm362_00147a",
@@ -145,7 +165,8 @@
    "jp": "よく遊んだでしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm362_001448"
   },
   {
    "id": "vm362_00149a",
@@ -156,7 +177,9 @@
    "jp": "そういえば、そうだっけか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11117
   },
   {
    "id": "vm362_0014c0",
@@ -167,7 +190,9 @@
    "jp": "（何度もひどい目にあったよな‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11118
   },
   {
    "id": "vm362_0014f8",
@@ -178,7 +203,9 @@
    "jp": "何を賭けよっか？　うふふっ、楽しみ～♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11119
   },
   {
    "id": "vm362_001532",
@@ -189,7 +216,9 @@
    "jp": "無茶ぶりはカンベンしてくれよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11120
   },
   {
    "id": "vm362_001560",
@@ -200,7 +229,9 @@
    "jp": "じゃあ‥‥‥晩ご飯に、レインの好きな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11121
   },
   {
    "id": "vm362_001598",
@@ -211,7 +242,8 @@
    "jp": "ハンバーグを作るかどうかってことで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm362_001560"
   },
   {
    "id": "vm362_0015cc",
@@ -222,7 +254,9 @@
    "jp": "パニーニャが勝った時は？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11122
   },
   {
    "id": "vm362_0015f2",
@@ -233,7 +267,9 @@
    "jp": "レインがね、私にずっとお酌してくれるの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11123
   },
   {
    "id": "vm362_00162c",
@@ -244,7 +280,9 @@
    "jp": "はいはい、どっちにしても飲むんだろ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11124
   },
   {
    "id": "vm362_001660",
@@ -255,7 +293,9 @@
    "jp": "そういうことは言いっこなし！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11125
   },
   {
    "id": "vm362_00168c",
@@ -266,7 +306,8 @@
    "jp": "それじゃ、始めましょうか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm362_001660"
   },
   {
    "id": "vm362_0016b2",
@@ -277,7 +318,9 @@
    "jp": "ここまでは五分か‥‥‥腕をあげたわねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11126
   },
   {
    "id": "vm362_0016ec",
@@ -288,7 +331,9 @@
    "jp": "さんざん鍛えられたからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11127
   },
   {
    "id": "vm362_001712",
@@ -299,7 +344,8 @@
    "jp": "さ、決着を‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm362_0016ec"
   },
   {
    "id": "vm362_00172c",
@@ -310,7 +356,9 @@
    "jp": "あ‥‥‥ちょっと待った！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11128
   },
   {
    "id": "vm362_001752",
@@ -321,7 +369,9 @@
    "jp": "どうした？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11129
   },
   {
    "id": "vm362_001762",
@@ -332,7 +382,9 @@
    "jp": "雨、あがったみたい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11130
   },
   {
    "id": "vm362_00177e",
@@ -343,7 +395,9 @@
    "jp": "あ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11131
   },
   {
    "id": "vm362_001788",
@@ -354,7 +408,9 @@
    "jp": "虹だわ‥‥‥すごくおっきい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11132
   },
   {
    "id": "vm362_0017ba",
@@ -365,7 +421,9 @@
    "jp": "ああ、すごいな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11133
   },
   {
    "id": "vm362_0017da",
@@ -376,7 +434,9 @@
    "jp": "願いごとしましょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11134
   },
   {
    "id": "vm362_0017f6",
@@ -387,7 +447,8 @@
    "jp": "ほら、レインも！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm362_0017da"
   },
   {
    "id": "vm362_001810",
@@ -398,7 +459,9 @@
    "jp": "あ、ああ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11135
   }
  ]
 }

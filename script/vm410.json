@@ -13,7 +13,9 @@
    "jp": "ここを抜けるとミザールの街まで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17159
   },
   {
    "id": "vm410_000354",
@@ -24,7 +26,8 @@
    "jp": "いけるはずなんだけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm410_000326"
   },
   {
    "id": "vm410_00037c",
@@ -35,7 +38,8 @@
    "jp": "崩落の危険あり、通行を固く禁じる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm410_0003ae",
@@ -46,7 +50,8 @@
    "jp": "魔物注意‥‥‥看板だらけ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm410_0003d6",
@@ -57,7 +62,8 @@
    "jp": "それどころか、鉄の鎖とか鍵とかで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm410_000408",
@@ -68,7 +74,8 @@
    "jp": "入り口が塞がれちゃってますよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm410_0003d6"
   },
   {
    "id": "vm410_00043a",
@@ -79,7 +86,8 @@
    "jp": "避難する人たちが、追いかけてくる魔物と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm410_000474",
@@ -90,7 +98,8 @@
    "jp": "必死に戦った場所だったって話だもんな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm410_00043a"
   },
   {
    "id": "vm410_0004ac",
@@ -101,7 +110,8 @@
    "jp": "危険だからって、封鎖されてるんだろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm410_0004e4",
@@ -112,7 +122,8 @@
    "jp": "うん‥‥‥他の道を探そう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm410_0004ac"
   },
   {
    "id": "vm410_00050a",
@@ -123,7 +134,8 @@
    "jp": "避難する人たちが、追いかけてくる魔物と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm410_000544",
@@ -134,7 +146,8 @@
    "jp": "必死に戦った場所だったって話だものね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm410_00050a"
   },
   {
    "id": "vm410_00057c",
@@ -145,7 +158,8 @@
    "jp": "危険だからって、封鎖されてるのかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm410_0005b0",
@@ -156,7 +170,8 @@
    "jp": "うん‥‥‥他の道を探そう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm410_00057c"
   }
  ]
 }

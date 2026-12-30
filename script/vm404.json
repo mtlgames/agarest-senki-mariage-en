@@ -13,7 +13,9 @@
    "jp": "（俺が、この子のためにできること‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18460
   },
   {
    "id": "vm404_000620",
@@ -24,7 +26,9 @@
    "jp": "（いずれ必ずやってくる、別れの時までに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18461
   },
   {
    "id": "vm404_00065a",
@@ -35,7 +39,8 @@
    "jp": "　なにか、ひとつだけでいい‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_000620"
   },
   {
    "id": "vm404_00068e",
@@ -46,7 +51,9 @@
    "jp": "（俺は‥‥‥この子のためになるものを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18462
   },
   {
    "id": "vm404_0006c6",
@@ -57,7 +64,8 @@
    "jp": "　与えてやることができるんだろうか？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_00068e"
   },
   {
    "id": "vm404_000700",
@@ -68,7 +76,9 @@
    "jp": "うわわわわわっ！？　どうしよう！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18438
   },
   {
    "id": "vm404_000734",
@@ -79,7 +89,8 @@
    "jp": "どうしたらいいんだよ、ファルシアっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_000700"
   },
   {
    "id": "vm404_00076e",
@@ -90,7 +101,9 @@
    "jp": "ミルクも飲ませて、おむつも替えたのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18439
   },
   {
    "id": "vm404_0007a6",
@@ -101,7 +114,8 @@
    "jp": "泣きやんでくれないなんて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_00076e"
   },
   {
    "id": "vm404_0007d4",
@@ -112,7 +126,9 @@
    "jp": "もしかして、俺‥‥‥知らないうちに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18440
   },
   {
    "id": "vm404_000808",
@@ -123,7 +139,8 @@
    "jp": "なにか、しでかしちゃったのか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_0007d4"
   },
   {
    "id": "vm404_00083a",
@@ -134,7 +151,9 @@
    "jp": "もう‥‥‥貴方が泣きそうじゃないの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18441
   },
   {
    "id": "vm404_00086e",
@@ -145,7 +164,9 @@
    "jp": "心配しなくたって、だいじょうぶだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18442
   },
   {
    "id": "vm404_0008a6",
@@ -156,7 +177,8 @@
    "jp": "今はただ、お腹がいっぱいになったから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_00086e"
   },
   {
    "id": "vm404_0008de",
@@ -167,7 +189,9 @@
    "jp": "眠たくって‥‥‥ぐずっちゃってるだけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18443
   },
   {
    "id": "vm404_000916",
@@ -178,7 +202,8 @@
    "jp": "ただ、それだけだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_0008de"
   },
   {
    "id": "vm404_000932",
@@ -189,7 +214,9 @@
    "jp": "そう‥‥‥なのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18444
   },
   {
    "id": "vm404_00094e",
@@ -200,7 +227,9 @@
    "jp": "まだ小さいから　自分が眠いってことも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18445
   },
   {
    "id": "vm404_000986",
@@ -211,7 +240,8 @@
    "jp": "どう表現したらいいのかわからないの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_00094e"
   },
   {
    "id": "vm404_0009ba",
@@ -222,7 +252,9 @@
    "jp": "ほら‥‥‥ね～むれ～、ね～むれ～♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18446
   },
   {
    "id": "vm404_0009ee",
@@ -233,7 +265,8 @@
    "jp": "キラキラ‥‥‥おほしさま‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_0009ba"
   },
   {
    "id": "vm404_000a1c",
@@ -244,7 +277,9 @@
    "jp": "よい子のまぶたに‥‥‥キスをする‥‥‥♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18447
   },
   {
    "id": "vm404_000a5a",
@@ -255,7 +290,9 @@
    "jp": "（あ、寝た‥‥‥あっという間に‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18448
   },
   {
    "id": "vm404_000a94",
@@ -266,7 +303,9 @@
    "jp": "俺だって、この子の親なのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18449
   },
   {
    "id": "vm404_000ac6",
@@ -277,7 +316,8 @@
    "jp": "なんか、さみしい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_000a94"
   },
   {
    "id": "vm404_000ae8",
@@ -288,7 +328,9 @@
    "jp": "ふふっ　だって、お腹にいる時からの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18450
   },
   {
    "id": "vm404_000b1c",
@@ -299,7 +341,8 @@
    "jp": "長いつきあいなんだもの‥‥‥ね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_000ae8"
   },
   {
    "id": "vm404_000b4e",
@@ -310,7 +353,9 @@
    "jp": "そりゃあ、わかるけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18451
   },
   {
    "id": "vm404_000b76",
@@ -321,7 +366,8 @@
    "jp": "なんか、仲間はずれな気分だ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_000b4e"
   },
   {
    "id": "vm404_000ba8",
@@ -332,7 +378,9 @@
    "jp": "もう、レインったら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18452
   },
   {
    "id": "vm404_000bce",
@@ -343,7 +391,8 @@
    "jp": "すねちゃって、カワイイ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_000ba8"
   },
   {
    "id": "vm404_000bf4",
@@ -354,7 +403,9 @@
    "jp": "むぅ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18453
   },
   {
    "id": "vm404_000c04",
@@ -365,7 +416,9 @@
    "jp": "お母さんには、お母さんの役目があって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18454
   },
   {
    "id": "vm404_000c3c",
@@ -376,7 +429,8 @@
    "jp": "お父さんには、お父さんの役目があるの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_000c04"
   },
   {
    "id": "vm404_000c74",
@@ -387,7 +441,9 @@
    "jp": "この子は私の腕で、安心して眠ってるけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18455
   },
   {
    "id": "vm404_000cae",
@@ -398,7 +454,8 @@
    "jp": "私が、安心してこの子を抱いていられるのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_000c74"
   },
   {
    "id": "vm404_000cec",
@@ -409,7 +466,9 @@
    "jp": "レインが‥‥‥守ってくれてるからだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18456
   },
   {
    "id": "vm404_000d26",
@@ -420,7 +479,9 @@
    "jp": "なんか、ごまかされてる気が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18457
   },
   {
    "id": "vm404_000d4e",
@@ -431,7 +492,8 @@
    "jp": "しないでもないけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_000d26"
   },
   {
    "id": "vm404_000d74",
@@ -442,7 +504,9 @@
    "jp": "そういうことなら、俺はふたりを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 18458
   },
   {
    "id": "vm404_000da2",
@@ -453,7 +517,8 @@
    "jp": "大事に大事に守っていくよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_000d74"
   },
   {
    "id": "vm404_000dc8",
@@ -464,7 +529,9 @@
    "jp": "うん、頼りにしてるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 18459
   },
   {
    "id": "vm404_000de8",
@@ -475,7 +542,8 @@
    "jp": "‥‥‥お父さん♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm404_000dc8"
   }
  ]
 }

@@ -90,7 +90,9 @@
    "jp": "ファルシア、ちょっといいか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8120
   },
   {
    "id": "vm226_0006e8",
@@ -101,7 +103,8 @@
    "jp": "頼みたいことがあるんだけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm226_0006bc"
   },
   {
    "id": "vm226_000710",
@@ -112,7 +115,9 @@
    "jp": "どうしたの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8121
   },
   {
    "id": "vm226_000724",
@@ -123,7 +128,8 @@
    "jp": "何だか林のあたりを歩いた後　耳の中が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_00075c",
@@ -134,7 +140,8 @@
    "jp": "気持ち悪いんだよな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm226_000724"
   },
   {
    "id": "vm226_000778",
@@ -145,7 +152,8 @@
    "jp": "何か入ってるかも知れないから　ちょっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_0007b2",
@@ -156,7 +164,8 @@
    "jp": "見てくれないか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm226_000778"
   },
   {
    "id": "vm226_0007cc",
@@ -167,7 +176,8 @@
    "jp": "うん、いいよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm226_0007e0",
@@ -178,7 +188,9 @@
    "jp": "ん‥‥‥この位置だとよく見えないね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8122
   },
   {
    "id": "vm226_000814",
@@ -189,7 +201,8 @@
    "jp": "ちょっと、膝に頭載せてくれる？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm226_0007e0"
   },
   {
    "id": "vm226_000842",
@@ -200,7 +213,8 @@
    "jp": "あ、うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_000858",
@@ -211,7 +225,8 @@
    "jp": "あ‥‥‥綿毛が耳に入ってたみたいね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm226_00088c",
@@ -222,7 +237,8 @@
    "jp": "そうなんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_00089c",
@@ -233,7 +249,8 @@
    "jp": "せっかくだし、耳掃除してあげるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm226_0008ce",
@@ -244,7 +261,8 @@
    "jp": "いや、そこまでは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_0008f0",
@@ -255,7 +273,9 @@
    "jp": "遠慮しなくたっていいよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8123
   },
   {
    "id": "vm226_000912",
@@ -266,7 +286,8 @@
    "jp": "ほら、動かないでね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm226_0008f0"
   },
   {
    "id": "vm226_000932",
@@ -277,7 +298,8 @@
    "jp": "‥‥‥うん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_000942",
@@ -288,7 +310,8 @@
    "jp": "（ん、気持ちいいな‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_00096a",
@@ -299,7 +322,8 @@
    "jp": "ファルシアって、耳掃除うまいんだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_00099e",
@@ -310,7 +334,8 @@
    "jp": "うん‥‥‥「教会」の奉仕活動で小さな子や",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm226_0009dc",
@@ -321,7 +346,8 @@
    "jp": "お年寄りにもしてあげてたからかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm226_00099e"
   },
   {
    "id": "vm226_000a0e",
@@ -332,7 +358,8 @@
    "jp": "痛くないって思うけど‥‥‥どうかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm226_000a46",
@@ -343,7 +370,8 @@
    "jp": "うん‥‥‥気持ちいい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_000a6e",
@@ -354,7 +382,8 @@
    "jp": "（ファルシアの膝があったかくて　何だか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_000aa8",
@@ -365,7 +394,8 @@
    "jp": "　眠たくなってきたな）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm226_000a6e"
   },
   {
    "id": "vm226_000aca",
@@ -376,7 +406,8 @@
    "jp": "（‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_000ada",
@@ -387,7 +418,8 @@
    "jp": "（‥‥‥‥‥‥‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_000afc",
@@ -398,7 +430,9 @@
    "jp": "ほら、終わったよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8124
   },
   {
    "id": "vm226_000b18",
@@ -409,7 +443,8 @@
    "jp": "レインったら‥‥‥起きて？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm226_000afc"
   },
   {
    "id": "vm226_000b40",
@@ -420,7 +455,8 @@
    "jp": "んぁ‥‥‥ご、ゴメン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm226_000b68",
@@ -431,7 +467,8 @@
    "jp": "つい、うとうとしちまった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm226_000b40"
   },
   {
    "id": "vm226_000b96",
@@ -442,7 +479,9 @@
    "jp": "うん、気持ちよさそうに寝てたね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8125
   },
   {
    "id": "vm226_000bc4",
@@ -453,7 +492,8 @@
    "jp": "見てて、飽きなかったよ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm226_000b96"
   },
   {
    "id": "vm226_000bea",
@@ -464,7 +504,8 @@
    "jp": "あ‥‥‥う‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

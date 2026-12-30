@@ -13,7 +13,8 @@
    "jp": "ここが、最後のほこら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm498_0012f4",
@@ -24,7 +25,8 @@
    "jp": "こんなところに、隠れていたなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_0012cc"
   },
   {
    "id": "vm498_001326",
@@ -35,7 +37,8 @@
    "jp": "虹の色数‥‥‥なるほど、納得？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm498_001354",
@@ -46,7 +49,8 @@
    "jp": "うん、それに今までのものよりも大きい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm498_00138c",
@@ -57,7 +61,8 @@
    "jp": "ちょっとした祭壇みたいになってる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001354"
   },
   {
    "id": "vm498_0013be",
@@ -68,7 +73,8 @@
    "jp": "‥‥‥で、来たはよいですが、どうすれば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm498_0013f8",
@@ -79,7 +85,8 @@
    "jp": "イーリスさまとやらに会えるんですの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_0013be"
   },
   {
    "id": "vm498_001430",
@@ -90,7 +97,8 @@
    "jp": "自信は無いけど、多分‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_001458",
@@ -101,7 +109,8 @@
    "jp": "イーリスよ！　当代の「勇者」ラルク",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_00148c",
@@ -112,7 +121,8 @@
    "jp": "「虹の剣」を携え、今ここに参りました！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001458"
   },
   {
    "id": "vm498_0014c6",
@@ -123,7 +133,8 @@
    "jp": "イーリスよ！　当代の「勇者」シエラ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_0014fa",
@@ -134,7 +145,8 @@
    "jp": "「虹の剣」を携え、今ここに参りました！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_0014c6"
   },
   {
    "id": "vm498_001534",
@@ -145,7 +157,8 @@
    "jp": "ななっ、なんじゃ、このエナジー量は！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm498_00156e",
@@ -156,7 +169,8 @@
    "jp": "まぶしくて‥‥‥あったかい光‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm498_0015a2",
@@ -167,7 +181,9 @@
    "jp": "よくぞ‥‥‥よくぞ、来てくれましたね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス",
+   "voice": 15476
   },
   {
    "id": "vm498_0015da",
@@ -178,7 +194,8 @@
    "jp": "当代の「勇者」と「乙女」たちよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_0015a2"
   },
   {
    "id": "vm498_001612",
@@ -200,7 +217,8 @@
    "jp": "イーリスさまっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm498_001640",
@@ -211,7 +229,8 @@
    "jp": "‥‥‥ご無沙汰？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm498_00165a",
@@ -222,7 +241,8 @@
    "jp": "おかげさまで、なんとか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm498_00167c",
@@ -233,7 +253,8 @@
    "jp": "（そういえば、みんなは「乙女」に選ばれた時",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_0016bc",
@@ -244,7 +265,8 @@
    "jp": "　イーリスさまと対話してるんだっけ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_00167c"
   },
   {
    "id": "vm498_0016fc",
@@ -255,7 +277,8 @@
    "jp": "（初対面は俺だけか‥‥‥なんか、緊張する）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_00173c",
@@ -266,7 +289,8 @@
    "jp": "（そういえば、みんなは「乙女」に選ばれた時",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_00177c",
@@ -277,7 +301,8 @@
    "jp": "　イーリスさまと対話してるんだっけ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_00173c"
   },
   {
    "id": "vm498_0017bc",
@@ -288,7 +313,8 @@
    "jp": "（初対面はあたしだけか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_0017e8",
@@ -299,7 +325,8 @@
    "jp": "　ううっ‥‥‥なんか、緊張するかも）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_0017bc"
   },
   {
    "id": "vm498_001820",
@@ -310,7 +337,9 @@
    "jp": "「勇者」ラルクよ、貴方とは初めてでしたね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス",
+   "voice": 15478
   },
   {
    "id": "vm498_00185e",
@@ -332,7 +361,9 @@
    "jp": "「勇者」シエラよ、貴方とは初めてでしたね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス",
+   "voice": 17388
   },
   {
    "id": "vm498_0018b0",
@@ -354,7 +385,8 @@
    "jp": "は、はいっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_0018d8",
@@ -365,7 +397,8 @@
    "jp": "どうか、そんなに緊張しないでください",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス"
   },
   {
    "id": "vm498_001910",
@@ -376,7 +409,8 @@
    "jp": "私は、貴方に詫びねばならないのだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_0018d8"
   },
   {
    "id": "vm498_001948",
@@ -398,7 +432,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_001964",
@@ -409,7 +444,8 @@
    "jp": "予期せぬ事態とはいえ、魔①の急襲から",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス"
   },
   {
    "id": "vm498_00199c",
@@ -420,7 +456,8 @@
    "jp": "貴方たち親子を守ってあげられなかったこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001964"
   },
   {
    "id": "vm498_0019da",
@@ -442,7 +479,8 @@
    "jp": "そのせいで、貴方に他の「勇者」たちよりも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス"
   },
   {
    "id": "vm498_001a2c",
@@ -453,7 +491,8 @@
    "jp": "過酷な使命を背負わせてしまったこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_0019ee"
   },
   {
    "id": "vm498_001a60",
@@ -475,7 +514,8 @@
    "jp": "本当に、もうしわけなく思っています‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス"
   },
   {
    "id": "vm498_001ab2",
@@ -497,7 +537,8 @@
    "jp": "そんな！？　そんなの、イーリスさまの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_001afe",
@@ -508,7 +549,8 @@
    "jp": "せいなんかじゃありませんよっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001ac6"
   },
   {
    "id": "vm498_001b30",
@@ -519,7 +561,8 @@
    "jp": "ありがとう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス"
   },
   {
    "id": "vm498_001b4a",
@@ -530,7 +573,8 @@
    "jp": "ですが、やはり全ての始まりは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001b30"
   },
   {
    "id": "vm498_001b7e",
@@ -552,7 +596,8 @@
    "jp": "この私の‥‥‥愚かな「過ち」なのです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス"
   },
   {
    "id": "vm498_001bca",
@@ -563,7 +608,8 @@
    "jp": "それを伝えたくて、私は貴方たちを呼んだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001b92"
   },
   {
    "id": "vm498_001c04",
@@ -585,7 +631,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm498_001c20",
@@ -596,7 +643,9 @@
    "jp": "「星の岩棚」へ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス",
+   "voice": 15480
   },
   {
    "id": "vm498_001c40",
@@ -607,7 +656,8 @@
    "jp": "　全ての始まり、消されてしまった真実を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001c20"
   },
   {
    "id": "vm498_001c7a",
@@ -629,7 +679,9 @@
    "jp": "見届けてください‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス",
+   "voice": 15481
   },
   {
    "id": "vm498_001cb0",
@@ -640,7 +692,8 @@
    "jp": "そのうえで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001c8e"
   },
   {
    "id": "vm498_001cca",
@@ -662,7 +715,9 @@
    "jp": "決断してください‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "姫①イーリス",
+   "voice": 15482
   },
   {
    "id": "vm498_001d00",
@@ -673,7 +728,8 @@
    "jp": "貴方たちに、全てを‥‥‥委ねます‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001cde"
   },
   {
    "id": "vm498_001d3a",
@@ -695,7 +751,8 @@
    "jp": "「過ち」って‥‥‥なんなんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_001d7c",
@@ -706,7 +763,8 @@
    "jp": "「決断」って‥‥‥全てを委ねるって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_001db0",
@@ -717,7 +775,8 @@
    "jp": "いったい、どういうことだよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001d7c"
   },
   {
    "id": "vm498_001dde",
@@ -728,7 +787,8 @@
    "jp": "「過ち」って‥‥‥なんなの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_001e0a",
@@ -739,7 +799,8 @@
    "jp": "「決断」って‥‥‥全てを委ねるって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_001e3e",
@@ -750,7 +811,8 @@
    "jp": "いったい、どういうことなの！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001e0a"
   },
   {
    "id": "vm498_001e6c",
@@ -761,7 +823,8 @@
    "jp": "わかんないですよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm498_001e8c",
@@ -772,7 +835,8 @@
    "jp": "でも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001e6c"
   },
   {
    "id": "vm498_001e9c",
@@ -783,7 +847,8 @@
    "jp": "イーリスさまの声、すごく、つらそうだった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm498_001eda",
@@ -794,7 +859,8 @@
    "jp": "ええ‥‥‥以前、お目にかかった時とは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm498_001f12",
@@ -805,7 +871,8 @@
    "jp": "まるで印象が違っていた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001eda"
   },
   {
    "id": "vm498_001f3e",
@@ -816,7 +883,8 @@
    "jp": "（いったい、なにが‥‥‥？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm498_001f6a",
@@ -827,7 +895,8 @@
    "jp": "下手な考え‥‥‥休むに似たり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm498_001f96",
@@ -838,7 +907,8 @@
    "jp": "とにかく、行ってみよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm498_001f6a"
   },
   {
    "id": "vm498_001fb8",
@@ -849,7 +919,8 @@
    "jp": "「星の岩棚」へ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   }
  ]
 }

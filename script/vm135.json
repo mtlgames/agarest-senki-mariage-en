@@ -13,7 +13,9 @@
    "jp": "ファルシア、もう起きてきても平気なの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7746
   },
   {
    "id": "vm135_0011b0",
@@ -24,7 +26,9 @@
    "jp": "無茶したらダメだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7747
   },
   {
    "id": "vm135_0011d0",
@@ -35,7 +39,9 @@
    "jp": "ありがとう、二人とも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7748
   },
   {
    "id": "vm135_0011f0",
@@ -46,7 +52,8 @@
    "jp": "少しは、楽になりましたから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_0011d0"
   },
   {
    "id": "vm135_001218",
@@ -57,7 +64,8 @@
    "jp": "本当によかったわぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm135_00123e",
@@ -68,7 +76,8 @@
    "jp": "これも、ドーズちゃんのおかげね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001218"
   },
   {
    "id": "vm135_00126c",
@@ -79,7 +88,8 @@
    "jp": "今でも信じられないわね　ドーズが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm135_00129e",
@@ -90,7 +100,8 @@
    "jp": "私たちのことを守ってくれたなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_00126c"
   },
   {
    "id": "vm135_0012d0",
@@ -101,7 +112,8 @@
    "jp": "びかびかびぃーっ、ってカンジで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm135_0012fe",
@@ -112,7 +124,8 @@
    "jp": "すごかったんだよーっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_0012d0"
   },
   {
    "id": "vm135_001320",
@@ -123,7 +136,8 @@
    "jp": "でもなんか、えなじー？　を使いすぎて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm135_001358",
@@ -134,7 +148,8 @@
    "jp": "今は、こんなんなってますけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001320"
   },
   {
    "id": "vm135_00138c",
@@ -145,7 +160,8 @@
    "jp": "ＺＺＺＺＺＺＺＺ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm135_0013ae",
@@ -156,7 +172,9 @@
    "jp": "まるっきり反応ないトコみると、これは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5103
   },
   {
    "id": "vm135_0013e6",
@@ -167,7 +185,8 @@
    "jp": "しばらくは起きてきそうにないわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_0013ae"
   },
   {
    "id": "vm135_001418",
@@ -178,7 +197,8 @@
    "jp": "色々と確認したいことも、あったんだけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm135_001452",
@@ -189,7 +209,8 @@
    "jp": "クマさんも、煙を噴いて‥‥‥、",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm135_001480",
@@ -200,7 +221,8 @@
    "jp": "返事しなくなっちゃったのだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001452"
   },
   {
    "id": "vm135_0014b2",
@@ -211,7 +233,8 @@
    "jp": "だいじょうぶよ、薫華ちゃん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm135_0014da",
@@ -222,7 +245,8 @@
    "jp": "ドーズちゃん、前に言っていたもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_0014b2"
   },
   {
    "id": "vm135_00150c",
@@ -233,7 +257,8 @@
    "jp": "ドーズちゃんとアクマさん、どちらかが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm135_001544",
@@ -244,7 +269,8 @@
    "jp": "無事なら、お互いに修理ができるって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_00150c"
   },
   {
    "id": "vm135_001578",
@@ -255,7 +281,8 @@
    "jp": "目が醒めたら、きっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm135_001598",
@@ -266,7 +293,8 @@
    "jp": "なんとかしてくれるわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001578"
   },
   {
    "id": "vm135_0015b8",
@@ -277,7 +305,9 @@
    "jp": "うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5104
   },
   {
    "id": "vm135_0015c8",
@@ -288,7 +318,8 @@
    "jp": "でも今は、そっとしておいてあげましょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm135_001602",
@@ -299,7 +330,8 @@
    "jp": "ものすごく、がんばってくれたんだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_0015c8"
   },
   {
    "id": "vm135_001636",
@@ -310,7 +342,9 @@
    "jp": "それに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5105
   },
   {
    "id": "vm135_00164a",
@@ -321,7 +355,9 @@
    "jp": "勇者さまは‥‥‥まだ、起きてはきて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5106
   },
   {
    "id": "vm135_00167e",
@@ -332,7 +368,8 @@
    "jp": "いないんですね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_00164a"
   },
   {
    "id": "vm135_001698",
@@ -343,7 +380,8 @@
    "jp": "無理もないと思うわ　だって、レインくんは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm135_0016d6",
@@ -354,7 +392,8 @@
    "jp": "勇者であることを、いつも誇りに思っていて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001698"
   },
   {
    "id": "vm135_001714",
@@ -365,7 +404,8 @@
    "jp": "ここまでずっと、使命を果たすことだけを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm135_00174e",
@@ -376,7 +416,8 @@
    "jp": "真剣に考えて、走り続けてきたんですもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001714"
   },
   {
    "id": "vm135_001788",
@@ -387,7 +428,9 @@
    "jp": "私たちよりも、ずっとショックが大きい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5107
   },
   {
    "id": "vm135_0017c0",
@@ -398,7 +441,8 @@
    "jp": "それはわかってるけど、でも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001788"
   },
   {
    "id": "vm135_0017f2",
@@ -409,7 +453,9 @@
    "jp": "心配だなぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5108
   },
   {
    "id": "vm135_00180c",
@@ -420,7 +466,9 @@
    "jp": "レイン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5109
   },
   {
    "id": "vm135_001820",
@@ -431,7 +479,9 @@
    "jp": "だがな、勇者よ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 5110
   },
   {
    "id": "vm135_001840",
@@ -442,7 +492,8 @@
    "jp": "お前たちは「歯車」に過ぎぬ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001820"
   },
   {
    "id": "vm135_00186e",
@@ -453,7 +504,9 @@
    "jp": "魔①たる我に、対抗するためだけに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7734
   },
   {
    "id": "vm135_0018a0",
@@ -464,7 +517,8 @@
    "jp": "イーリスが作りあげた「永久機関」",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_00186e"
   },
   {
    "id": "vm135_0018d2",
@@ -475,7 +529,9 @@
    "jp": "哀れな「歯車」なのだ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7736
   },
   {
    "id": "vm135_0018f8",
@@ -486,7 +542,9 @@
    "jp": "あーっはっはっはっは！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7738
   },
   {
    "id": "vm135_00191e",
@@ -497,7 +555,8 @@
    "jp": "（ダメだ‥‥‥っ　いくら忘れようとしても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_00195c",
@@ -508,7 +567,8 @@
    "jp": "　どうしても、思いだしてしまう‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_00191e"
   },
   {
    "id": "vm135_001996",
@@ -519,7 +579,8 @@
    "jp": "（魔①の言葉になんか、耳を貸す必要",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_0019ca",
@@ -530,7 +591,8 @@
    "jp": "　なんてないのに！？　けど‥‥‥っ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001996"
   },
   {
    "id": "vm135_001a02",
@@ -541,7 +603,8 @@
    "jp": "（俺は、今まで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001a22",
@@ -552,7 +615,8 @@
    "jp": "　まるで考えようともしなかった‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001a02"
   },
   {
    "id": "vm135_001a5c",
@@ -563,7 +627,8 @@
    "jp": "（魔①を倒すのが勇者の使命と聞かされて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001a96",
@@ -574,7 +639,8 @@
    "jp": "　それが当たり前なんだと思いこんで‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001a5c"
   },
   {
    "id": "vm135_001ad6",
@@ -585,7 +651,8 @@
    "jp": "（疑うこともなく、信じてきた）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001b04",
@@ -596,7 +663,8 @@
    "jp": "（俺にソウルを継承して、亡くなった父さんや",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001b44",
@@ -607,7 +675,8 @@
    "jp": "　母さんも、そう願っていたと信じて‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001b04"
   },
   {
    "id": "vm135_001b84",
@@ -618,7 +687,9 @@
    "jp": "でも‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5111
   },
   {
    "id": "vm135_001b98",
@@ -629,7 +700,8 @@
    "jp": "それすらも、思いこみでないって保証は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001bd0",
@@ -640,7 +712,8 @@
    "jp": "いったい、どこにあるんだよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001b98"
   },
   {
    "id": "vm135_001bfe",
@@ -651,7 +724,8 @@
    "jp": "父さんも、母さんも‥‥‥いや、勇者の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001c36",
@@ -662,7 +736,8 @@
    "jp": "使命を受け継いできた、全ての人たちが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001bfe"
   },
   {
    "id": "vm135_001c6e",
@@ -673,7 +748,8 @@
    "jp": "騙されていなかったってことを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001c9a",
@@ -684,7 +760,8 @@
    "jp": "誰が証明できるんだよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001c6e"
   },
   {
    "id": "vm135_001cc0",
@@ -695,7 +772,8 @@
    "jp": "はっ、ははははは‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001ce6",
@@ -706,7 +784,9 @@
    "jp": "おかしいとは、思ってたんだよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5112
   },
   {
    "id": "vm135_001d1a",
@@ -717,7 +797,8 @@
    "jp": "後継者にソウルを託した勇者と乙女は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001d4e",
@@ -728,7 +809,8 @@
    "jp": "力尽きて、その場で息絶えてしまう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001d1a"
   },
   {
    "id": "vm135_001d80",
@@ -739,7 +821,8 @@
    "jp": "まるで、使い捨ての部品みたいに！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001db4",
@@ -750,7 +833,8 @@
    "jp": "きっと‥‥‥それが、全てにおいて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001de6",
@@ -761,7 +845,8 @@
    "jp": "都合がいいからなんだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001db4"
   },
   {
    "id": "vm135_001e0e",
@@ -772,7 +857,8 @@
    "jp": "余計なことを、親から吹き込まれる前に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001e46",
@@ -783,7 +869,8 @@
    "jp": "その口を塞いでしまえば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001e0e"
   },
   {
    "id": "vm135_001e68",
@@ -794,7 +881,8 @@
    "jp": "使命に忠実な「歯車」だけを手に入れる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001ea0",
@@ -805,7 +893,8 @@
    "jp": "ことができるもんなぁ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001e68"
   },
   {
    "id": "vm135_001ec6",
@@ -816,7 +905,8 @@
    "jp": "ははっ、あはははっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001ee6",
@@ -827,7 +917,8 @@
    "jp": "あーっはっはっはっは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001ec6"
   },
   {
    "id": "vm135_001f0e",
@@ -838,7 +929,9 @@
    "jp": "‥‥‥ふざけんなよ、ちくしょお‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5114
   },
   {
    "id": "vm135_001f48",
@@ -849,7 +942,9 @@
    "jp": "わかんなくなっちゃったじゃないか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5115
   },
   {
    "id": "vm135_001f7c",
@@ -860,7 +955,8 @@
    "jp": "「勇者」ってなんなんだよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_001fa8",
@@ -871,7 +967,8 @@
    "jp": "どれほどのもんだって言うんだよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001f7c"
   },
   {
    "id": "vm135_001fdc",
@@ -882,7 +979,8 @@
    "jp": "父さんや、母さんとの思い出ひとつさえ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_002014",
@@ -893,7 +991,8 @@
    "jp": "作れずじまいで、引き離されて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_001fdc"
   },
   {
    "id": "vm135_002048",
@@ -904,7 +1003,8 @@
    "jp": "勇者という名の「歯車」に徹しろなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_002080",
@@ -915,7 +1015,8 @@
    "jp": "そんなのって、残酷すぎじゃないか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_002048"
   },
   {
    "id": "vm135_0020b8",
@@ -926,7 +1027,8 @@
    "jp": "俺は‥‥‥「部品」として産まれたのかよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_0020f6",
@@ -937,7 +1039,8 @@
    "jp": "使い捨ての‥‥‥それだけの‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_0020b8"
   },
   {
    "id": "vm135_00212a",
@@ -948,7 +1051,9 @@
    "jp": "父さん、母さん‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5116
   },
   {
    "id": "vm135_00214c",
@@ -959,7 +1064,8 @@
    "jp": "ちゃんとした言葉で、言ってくれよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_00212a"
   },
   {
    "id": "vm135_002180",
@@ -970,7 +1076,9 @@
    "jp": "そんなことはないって、今すぐ俺にそう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5117
   },
   {
    "id": "vm135_0021b8",
@@ -981,7 +1089,8 @@
    "jp": "言ってくれよ‥‥‥頼むから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm135_002180"
   },
   {
    "id": "vm135_0021ea",
@@ -992,7 +1101,8 @@
    "jp": "（‥‥‥ん？　誰だ？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm135_00220c",

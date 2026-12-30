@@ -13,7 +13,9 @@
    "jp": "ここが、ドーズの眠っていた場所なのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16853
   },
   {
    "id": "vm456_0009e4",
@@ -24,7 +26,9 @@
    "jp": "ここが、ドーズの眠っていた場所なのね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17121
   },
   {
    "id": "vm456_000a1c",
@@ -35,7 +39,9 @@
    "jp": "正確には、事故で身体が分解した結果",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 17239
   },
   {
    "id": "vm456_000a50",
@@ -46,7 +52,8 @@
    "jp": "やむなく半停止しておったのじゃがな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000a1c"
   },
   {
    "id": "vm456_000a84",
@@ -57,7 +64,8 @@
    "jp": "水辺独特のニオイ‥‥‥ピア的には",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm456_000ab6",
@@ -68,7 +76,8 @@
    "jp": "あんまり‥‥‥苦手かも？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000a84"
   },
   {
    "id": "vm456_000adc",
@@ -79,7 +88,8 @@
    "jp": "そうかな？　ボクは結構、好きだけどな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm456_000b14",
@@ -90,7 +100,8 @@
    "jp": "これでも、昔と比べたらずいぶんと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm456_000b46",
@@ -101,7 +112,8 @@
    "jp": "水とかも綺麗になっているのよ～？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000b14"
   },
   {
    "id": "vm456_000b78",
@@ -112,7 +124,8 @@
    "jp": "最初に来た時は、それはもう悪臭で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm456_000baa",
@@ -123,7 +136,8 @@
    "jp": "お鼻が曲がりそうだったんだから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000b78"
   },
   {
    "id": "vm456_000bdc",
@@ -134,7 +148,9 @@
    "jp": "植物を見れば、それはわかります",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19527
   },
   {
    "id": "vm456_000c0a",
@@ -145,7 +161,8 @@
    "jp": "この場所に、自浄作用が働いているのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000bdc"
   },
   {
    "id": "vm456_000c42",
@@ -156,7 +173,8 @@
    "jp": "時間はかかるでしょうけど、きっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm456_000c74",
@@ -167,7 +185,8 @@
    "jp": "美しい本来の姿を取り戻すでしょうね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000c42"
   },
   {
    "id": "vm456_000ca8",
@@ -178,7 +197,8 @@
    "jp": "それはともかく、こんな僻地に来たのには",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm456_000ce2",
@@ -189,7 +209,8 @@
    "jp": "何か理由があるのでしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000ca8"
   },
   {
    "id": "vm456_000d0a",
@@ -200,7 +221,9 @@
    "jp": "うむ‥‥‥先代の「勇者」との旅では",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 17149
   },
   {
    "id": "vm456_000d3e",
@@ -211,7 +234,8 @@
    "jp": "あえて必要とはせなんだがな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000d0a"
   },
   {
    "id": "vm456_000d70",
@@ -222,7 +246,8 @@
    "jp": "実はこの先に、より奥地へと続く道が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm456_000da4",
@@ -233,7 +258,8 @@
    "jp": "広がっておるのじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000d70"
   },
   {
    "id": "vm456_000dc0",
@@ -244,7 +270,9 @@
    "jp": "え！？　そんなの初耳よ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 18312
   },
   {
    "id": "vm456_000de8",
@@ -255,7 +283,8 @@
    "jp": "当然じゃ　古来よりずっと、偽装した",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm456_000e1c",
@@ -266,7 +295,8 @@
    "jp": "ままになっておったのじゃからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000de8"
   },
   {
    "id": "vm456_000e4a",
@@ -277,7 +307,8 @@
    "jp": "「槍氷連峰」で出くわしたアレと同様",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm456_000e7e",
@@ -288,7 +319,8 @@
    "jp": "　無闇に人を近づけさせぬように、な",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000e4a"
   },
   {
    "id": "vm456_000eb2",
@@ -299,7 +331,8 @@
    "jp": "じゃが‥‥‥もはや、その必要もなかろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm456_000eec",
@@ -310,7 +343,8 @@
    "jp": "‥‥‥Ａ－ＫＵＭＡよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000eb2"
   },
   {
    "id": "vm456_000f0e",
@@ -321,7 +355,9 @@
    "jp": "はい、御主人様",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 18313
   },
   {
    "id": "vm456_000f24",
@@ -332,7 +368,9 @@
    "jp": "時空摩擦低減外装へ接続、偽装処理を解除",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 18314
   },
   {
    "id": "vm456_000f5e",
@@ -343,7 +381,8 @@
    "jp": "余剰エナジーは極力回収し‥‥‥廃棄せよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000f24"
   },
   {
    "id": "vm456_000f9c",
@@ -354,7 +393,9 @@
    "jp": "承りました‥‥‥廃棄作業を開始します！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 18315
   },
   {
    "id": "vm456_000fd6",
@@ -365,7 +406,8 @@
    "jp": "行き止まりだったはずの先に‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm456_001008",
@@ -376,7 +418,8 @@
    "jp": "新しい道が開けた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_000fd6"
   },
   {
    "id": "vm456_00102a",
@@ -387,7 +430,8 @@
    "jp": "「ゲルシア樹海」と、その先にある",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm456_00105c",
@@ -398,7 +442,8 @@
    "jp": "「ベルトナーシェ」へと続く道じゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_00102a"
   },
   {
    "id": "vm456_00108e",
@@ -409,7 +454,8 @@
    "jp": "それって、もともとボクたちが海路で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm456_0010c2",
@@ -420,7 +466,8 @@
    "jp": "向かうはずだった街だ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_00108e"
   },
   {
    "id": "vm456_0010e4",
@@ -431,7 +478,8 @@
    "jp": "「宝珠」が未だ揃わぬ以上、可能性のある",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm456_00111e",
@@ -442,7 +490,8 @@
    "jp": "　場所は、全て回ったほうがよかろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_0010e4"
   },
   {
    "id": "vm456_001152",
@@ -453,7 +502,9 @@
    "jp": "さあ、我に感謝して進むがよいぞよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 18316
   },
   {
    "id": "vm456_001186",
@@ -464,7 +515,8 @@
    "jp": "あーっはっはっは♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_001152"
   },
   {
    "id": "vm456_0011a2",
@@ -475,7 +527,9 @@
    "jp": "ですね‥‥‥せっかくのご厚意です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 18039
   },
   {
    "id": "vm456_0011d4",
@@ -486,7 +540,8 @@
    "jp": "なんとしても「宝珠」を見つけましょう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_0011a2"
   },
   {
    "id": "vm456_00120e",
@@ -497,7 +552,9 @@
    "jp": "ん‥‥‥いざ、未開の地へ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17995
   },
   {
    "id": "vm456_00123c",
@@ -508,7 +565,8 @@
    "jp": "さらばじゃ‥‥‥我が揺りかごよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm456_001274",
@@ -519,7 +577,8 @@
    "jp": "久遠の彼方で、また会おうぞ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm456_00123c"
   },
   {
    "id": "vm456_0012a6",
@@ -530,7 +589,8 @@
    "jp": "最終段階‥‥‥自壊装置、起動‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   }
  ]
 }

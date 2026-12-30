@@ -13,7 +13,9 @@
    "jp": "これは‥‥‥小屋、ですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 18340
   },
   {
    "id": "vm467_0014c0",
@@ -24,7 +26,8 @@
    "jp": "また随分と年代物ですわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm467_0014e6",
@@ -35,7 +38,8 @@
    "jp": "人の出入りもなさそうですし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_0014c0"
   },
   {
    "id": "vm467_00150e",
@@ -46,7 +50,8 @@
    "jp": "けど、そのわりには汚れていないよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm467_001542",
@@ -57,7 +62,8 @@
    "jp": "廃屋なら、あっという間に傷むもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00150e"
   },
   {
    "id": "vm467_001574",
@@ -68,7 +74,8 @@
    "jp": "まあ、な‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_00158a",
@@ -79,7 +86,8 @@
    "jp": "最低限の掃除や補修は、今までずっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_0015be",
@@ -90,7 +98,8 @@
    "jp": "続けてきたものね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00158a"
   },
   {
    "id": "vm467_0015e0",
@@ -101,7 +110,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17365
   },
   {
    "id": "vm467_0015e8",
@@ -112,7 +123,8 @@
    "jp": "プラ姐、ドー姐、ここは‥‥‥一体？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm467_00161c",
@@ -123,7 +135,8 @@
    "jp": "私たちのね、大切なお友達のお家よ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_00164e",
@@ -134,7 +147,8 @@
    "jp": "行方知れずとなって、久しいがな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_00167c",
@@ -145,7 +159,8 @@
    "jp": "！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm467_001680",
@@ -156,7 +171,8 @@
    "jp": "ここは「妖精の隠れ家」と呼ばれておった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_0016ba",
@@ -167,7 +183,8 @@
    "jp": "そしてその名のとおり、ひとりの有翅妖精が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_0016f8",
@@ -178,7 +195,8 @@
    "jp": "人間の少女と暮らしておったのじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_0016ba"
   },
   {
    "id": "vm467_00172a",
@@ -189,7 +207,8 @@
    "jp": "妖精の名はリフル",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_001744",
@@ -200,7 +219,8 @@
    "jp": "少女の名はペルチェといった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00172a"
   },
   {
    "id": "vm467_00176c",
@@ -211,7 +231,8 @@
    "jp": "聞いたことあるよ、その名前‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm467_00179e",
@@ -222,7 +243,8 @@
    "jp": "たしか、先代の「勇者」たちの仲間には",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00176c"
   },
   {
    "id": "vm467_0017d6",
@@ -233,7 +255,8 @@
    "jp": "不思議な幻術を使う、ちっちゃな妖精が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm467_00180e",
@@ -244,7 +267,8 @@
    "jp": "いたはず‥‥‥そうでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_0017d6"
   },
   {
    "id": "vm467_001836",
@@ -255,7 +279,8 @@
    "jp": "ええ、それがリフルちゃん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_00185c",
@@ -266,7 +291,8 @@
    "jp": "私たちと一緒に戦ってくれた仲間",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001836"
   },
   {
    "id": "vm467_00188a",
@@ -277,7 +303,8 @@
    "jp": "そんな方が、行方知れずだなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm467_0018b8",
@@ -288,7 +315,8 @@
    "jp": "どういうことですの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00188a"
   },
   {
    "id": "vm467_0018d8",
@@ -299,7 +327,8 @@
    "jp": "うん‥‥‥不幸な事故があって、ね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_00190a",
@@ -310,7 +339,8 @@
    "jp": "昔、ミザールの街はずれに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_001930",
@@ -321,7 +351,8 @@
    "jp": "慈神アルマナの治療院があったこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00190a"
   },
   {
    "id": "vm467_001962",
@@ -332,7 +363,8 @@
    "jp": "みんなは知っているかしら？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_00198a",
@@ -343,7 +375,8 @@
    "jp": "知ってます！　だって、あそこは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm467_0019b8",
@@ -354,7 +387,8 @@
    "jp": "正体不明の魔物に襲われちゃって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00198a"
   },
   {
    "id": "vm467_0019e6",
@@ -365,7 +399,8 @@
    "jp": "粉々に吹き飛んじゃったから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm467_001a18",
@@ -376,7 +411,9 @@
    "jp": "まさか、その方たちも！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 16777
   },
   {
    "id": "vm467_001a3e",
@@ -387,7 +424,8 @@
    "jp": "ええ‥‥‥そこに、いたの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_001a6c",
@@ -398,7 +436,8 @@
    "jp": "ペルチェという少女は、得体の知れぬ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_001aa0",
@@ -409,7 +448,8 @@
    "jp": "「呪い」に苦しめられておってな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001a6c"
   },
   {
    "id": "vm467_001ace",
@@ -420,7 +460,8 @@
    "jp": "「乙女」のひとり、ファルシアの勧めで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_001b06",
@@ -431,7 +472,8 @@
    "jp": "そこで治療を受けておったのじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001ace"
   },
   {
    "id": "vm467_001b34",
@@ -442,7 +484,8 @@
    "jp": "付き添っていたリフル共々、襲撃以来",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_001b68",
@@ -453,7 +496,8 @@
    "jp": "まったく行方が知れぬ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001b34"
   },
   {
    "id": "vm467_001b90",
@@ -464,7 +508,8 @@
    "jp": "そのこと、父さんや母さんは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm467_001bb8",
@@ -475,7 +520,8 @@
    "jp": "知っていたのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001b90"
   },
   {
    "id": "vm467_001bd2",
@@ -486,7 +532,8 @@
    "jp": "そのこと、パパやママは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm467_001bf4",
@@ -497,7 +544,8 @@
    "jp": "知っていたの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001bd2"
   },
   {
    "id": "vm467_001c0a",
@@ -508,7 +556,8 @@
    "jp": "知らせなかったわ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_001c2c",
@@ -519,7 +568,8 @@
    "jp": "だって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001c0a"
   },
   {
    "id": "vm467_001c40",
@@ -530,7 +580,8 @@
    "jp": "ようやく結ばれて、残り少ない時間を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_001c74",
@@ -541,7 +592,8 @@
    "jp": "大事に過ごしていた、あの子たちには",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001c40"
   },
   {
    "id": "vm467_001ca8",
@@ -552,7 +604,9 @@
    "jp": "とても‥‥‥伝えられなかった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 18341
   },
   {
    "id": "vm467_001cdc",
@@ -563,7 +617,8 @@
    "jp": "あ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm467_001cea",
@@ -574,7 +629,8 @@
    "jp": "他の「乙女」らと共に、探し続けたが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_001d1e",
@@ -585,7 +641,8 @@
    "jp": "手がかりひとつなく、今に至っておる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001cea"
   },
   {
    "id": "vm467_001d52",
@@ -596,7 +653,8 @@
    "jp": "それでも、どうしても諦められなくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_001d86",
@@ -607,7 +665,8 @@
    "jp": "この小屋だけは、維持してきたのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001d52"
   },
   {
    "id": "vm467_001db8",
@@ -618,7 +677,8 @@
    "jp": "あの子たちが、帰ってくるための",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_001de6",
@@ -629,7 +689,8 @@
    "jp": "「お家」が、なくならないように",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001db8"
   },
   {
    "id": "vm467_001e14",
@@ -640,7 +701,8 @@
    "jp": "（そうだったのか‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm467_001e3a",
@@ -651,7 +713,8 @@
    "jp": "（そうだったんだ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm467_001e60",
@@ -662,7 +725,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm467_001e74",
@@ -673,7 +737,8 @@
    "jp": "パストラムさん、戦闘員の皆さん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm467_001ea2",
@@ -684,7 +749,8 @@
    "jp": "大工道具は、持参していますね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001e74"
   },
   {
    "id": "vm467_001ed0",
@@ -695,7 +761,8 @@
    "jp": "へい、お嬢！　抜かりはありません！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm467_001f04",
@@ -706,7 +773,8 @@
    "jp": "なんじゃ？　何をするつもりじゃ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_001f36",
@@ -717,7 +785,8 @@
    "jp": "綺麗にされてはいても年月には勝てません",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm467_001f70",
@@ -728,7 +797,8 @@
    "jp": "快適に住むには、問題ありありですわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001f36"
   },
   {
    "id": "vm467_001fa4",
@@ -739,7 +809,8 @@
    "jp": "だから、補修してさしあげます！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm467_001fd2",
@@ -750,7 +821,8 @@
    "jp": "大切な「お家」‥‥‥ですものね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_001fa4"
   },
   {
    "id": "vm467_002000",
@@ -761,7 +833,9 @@
    "jp": "野郎ども、まずは資材の伐採じゃ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18062
   },
   {
    "id": "vm467_002032",
@@ -772,7 +846,8 @@
    "jp": "ボクたちも、手伝おうよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm467_002058",
@@ -783,7 +858,8 @@
    "jp": "そうね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm467_00206c",
@@ -794,7 +870,8 @@
    "jp": "私たちに、今をつないでくれた方に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm467_00209e",
@@ -805,7 +882,8 @@
    "jp": "せめてもの敬意を払いましょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00206c"
   },
   {
    "id": "vm467_0020ca",
@@ -816,7 +894,9 @@
    "jp": "ん‥‥‥補修箇所を調べるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 20749
   },
   {
    "id": "vm467_0020f2",
@@ -827,7 +907,8 @@
    "jp": "クマの人、手伝って？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_0020ca"
   },
   {
    "id": "vm467_002112",
@@ -838,7 +919,9 @@
    "jp": "クマの手ながら、お貸しいたします",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 19285
   },
   {
    "id": "vm467_002144",
@@ -849,7 +932,9 @@
    "jp": "まったく、こやつらは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 18342
   },
   {
    "id": "vm467_00216c",
@@ -860,7 +945,8 @@
    "jp": "そこまでせずとも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_002144"
   },
   {
    "id": "vm467_00218e",
@@ -871,7 +957,8 @@
    "jp": "みんな、感謝をしてるんだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm467_0021b6",
@@ -882,7 +969,8 @@
    "jp": "魔①と戦ってくれた先達たちに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00218e"
   },
   {
    "id": "vm467_0021e2",
@@ -893,7 +981,8 @@
    "jp": "自分自身が、その役になったからこそ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm467_002216",
@@ -904,7 +993,8 @@
    "jp": "どれほど大変なことだったのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_0021e2"
   },
   {
    "id": "vm467_002242",
@@ -915,7 +1005,8 @@
    "jp": "肌で感じられるようになったんだと思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm467_00227a",
@@ -926,7 +1017,9 @@
    "jp": "ふむ‥‥‥ラルクよ、そなたもかえ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 16972
   },
   {
    "id": "vm467_0022ae",
@@ -937,7 +1030,8 @@
    "jp": "ふむ‥‥‥シエラよ、そなたもかえ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_0022e2",
@@ -948,7 +1042,8 @@
    "jp": "自分じゃ、そのつもりだけどさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm467_00230e",
@@ -959,7 +1054,8 @@
    "jp": "足りてないな、とも思ってるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_0022e2"
   },
   {
    "id": "vm467_00233a",
@@ -970,7 +1066,8 @@
    "jp": "自分じゃ、そのつもりだけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm467_002366",
@@ -981,7 +1078,8 @@
    "jp": "足りてないな、とも思ってるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00233a"
   },
   {
    "id": "vm467_002392",
@@ -992,7 +1090,8 @@
    "jp": "ほう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm467_0023a2",
@@ -1003,7 +1102,9 @@
    "jp": "俺も、手伝ってくるよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18343
   },
   {
    "id": "vm467_0023c4",
@@ -1014,7 +1115,9 @@
    "jp": "あたしも、手伝ってくるよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17240
   },
   {
    "id": "vm467_0023ec",
@@ -1025,7 +1128,8 @@
    "jp": "みんな、頼もしくなっていくわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_00241a",
@@ -1036,7 +1140,8 @@
    "jp": "あの頃の、レインくんたちも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_0023ec"
   },
   {
    "id": "vm467_00244c",
@@ -1047,7 +1152,8 @@
    "jp": "こんな風に、気負うことなく",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_002474",
@@ -1058,7 +1164,8 @@
    "jp": "正しいと思うことをしていたっけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00244c"
   },
   {
    "id": "vm467_0024a2",
@@ -1069,7 +1176,9 @@
    "jp": "うむ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 17239
   },
   {
    "id": "vm467_0024b2",
@@ -1080,7 +1189,8 @@
    "jp": "リフルちゃん、ペルチェちゃん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_0024de",
@@ -1091,7 +1201,8 @@
    "jp": "もしも、無事でいてくれるのなら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_0024b2"
   },
   {
    "id": "vm467_00250c",
@@ -1102,7 +1213,8 @@
    "jp": "帰ってきて、この子たちのこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm467_002538",
@@ -1113,7 +1225,8 @@
    "jp": "褒めてあげて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm467_00250c"
   },
   {
    "id": "vm467_002554",
@@ -1124,7 +1237,8 @@
    "jp": "（みんな‥‥‥揃ってるうちに‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   }
  ]
 }

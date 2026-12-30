@@ -90,7 +90,8 @@
    "jp": "（うーん、早起きはやっぱり気分がいいな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm209_000e96",
@@ -101,7 +102,8 @@
    "jp": "　静かな空気が心地いい‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_000e5c"
   },
   {
    "id": "vm209_000ec4",
@@ -112,7 +114,8 @@
    "jp": "（って、あれ？　薫華の部屋のドア‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm209_000efe",
@@ -123,7 +126,8 @@
    "jp": "　開けっ放しになってるぞ？？？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_000ec4"
   },
   {
    "id": "vm209_000f30",
@@ -134,7 +138,8 @@
    "jp": "‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm209_000f3a",
@@ -145,7 +150,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm209_000f4e",
@@ -156,7 +162,9 @@
    "jp": "‥‥‥せりゃああああぁァッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 8211
   },
   {
    "id": "vm209_000f7c",
@@ -167,7 +175,8 @@
    "jp": "せいッ！　りゃっ！　はッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm209_000fa4",
@@ -178,7 +187,8 @@
    "jp": "‥‥‥とりゃあアァァーーッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_000f7c"
   },
   {
    "id": "vm209_000fd2",
@@ -189,7 +199,8 @@
    "jp": "（すごい‥‥‥普段の薫華とは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm209_000ffe",
@@ -200,7 +211,8 @@
    "jp": "　まるで別人じゃないか‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_000fd2"
   },
   {
    "id": "vm209_00102c",
@@ -211,7 +223,8 @@
    "jp": "ふぅ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm209_00103c",
@@ -222,7 +235,9 @@
    "jp": "うにゃ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 8212
   },
   {
    "id": "vm209_00104c",
@@ -233,7 +248,8 @@
    "jp": "すごいな、薫華",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm209_001062",
@@ -244,7 +260,8 @@
    "jp": "つい見とれちまったよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_00104c"
   },
   {
    "id": "vm209_001082",
@@ -255,7 +272,8 @@
    "jp": "いつもこんな風に、しっかり朝稽古を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm209_0010b6",
@@ -266,7 +284,8 @@
    "jp": "していたんだなあ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_001082"
   },
   {
    "id": "vm209_0010d8",
@@ -277,7 +296,9 @@
    "jp": "にゃ、にゃははは‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 8213
   },
   {
    "id": "vm209_0010fe",
@@ -288,7 +309,8 @@
    "jp": "なんか、恥ずかしいでござるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_0010d8"
   },
   {
    "id": "vm209_00112a",
@@ -299,7 +321,8 @@
    "jp": "稽古だけはちゃんとしないと、必要な時に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm209_001164",
@@ -310,7 +333,8 @@
    "jp": "身体が動いてくれなくなっちゃうから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_00112a"
   },
   {
    "id": "vm209_001198",
@@ -321,7 +345,8 @@
    "jp": "怠けたらあっという間に錆びついちゃうし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm209_0011d2",
@@ -332,7 +357,8 @@
    "jp": "最低限のことはしなくちゃなのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_001198"
   },
   {
    "id": "vm209_001200",
@@ -343,7 +369,8 @@
    "jp": "それもお師匠さまの教えかい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm209_00122c",
@@ -354,7 +381,8 @@
    "jp": "うん‥‥‥でも、やかましかったのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm209_001260",
@@ -365,7 +393,8 @@
    "jp": "妹弟子のほうかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_00122c"
   },
   {
    "id": "vm209_00127c",
@@ -376,7 +405,8 @@
    "jp": "妹弟子って‥‥‥姉弟子のほうが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm209_0012aa",
@@ -387,7 +417,8 @@
    "jp": "怒られてたってことなのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_00127c"
   },
   {
    "id": "vm209_0012d2",
@@ -398,7 +429,9 @@
    "jp": "にゃはははははは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 8214
   },
   {
    "id": "vm209_0012f4",
@@ -409,7 +442,8 @@
    "jp": "お腹が鳴ったから‥‥‥今日はオシマイ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm209_00132e",
@@ -420,7 +454,8 @@
    "jp": "運動すると、美味しく食べられるのだ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_0012f4"
   },
   {
    "id": "vm209_001366",
@@ -431,7 +466,8 @@
    "jp": "もう、市も開いてる頃だしな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm209_00138e",
@@ -442,7 +478,8 @@
    "jp": "よし、今日は俺がおごってやるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm209_001366"
   },
   {
    "id": "vm209_0013bc",
@@ -453,7 +490,9 @@
    "jp": "やった～～～～～～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 8215
   }
  ]
 }

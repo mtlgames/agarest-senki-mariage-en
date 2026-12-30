@@ -13,7 +13,9 @@
    "jp": "わぁ、綺麗な服がいっぱいだよ～！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10147
   },
   {
    "id": "vm281_001262",
@@ -24,7 +26,8 @@
    "jp": "ねえ、何軒か見て回りたいから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_00128e",
@@ -35,7 +38,8 @@
    "jp": "どこかで暇をつぶしててくれるかな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_001262"
   },
   {
    "id": "vm281_0012c0",
@@ -46,7 +50,8 @@
    "jp": "待ってるだけじゃ退屈でしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_0012ec",
@@ -57,7 +62,8 @@
    "jp": "じゃあ、そうさせてもらうよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_001314",
@@ -68,7 +74,8 @@
    "jp": "レインが惚れ直しちゃうくらいに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_001342",
@@ -79,7 +86,8 @@
    "jp": "素敵な服を選んでくるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_001314"
   },
   {
    "id": "vm281_001368",
@@ -90,7 +98,8 @@
    "jp": "楽しみに待っててね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_001388",
@@ -101,7 +110,8 @@
    "jp": "ああ、期待してるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_0013a4",
@@ -112,7 +122,8 @@
    "jp": "にしても、遅いな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_0013c6",
@@ -123,7 +134,8 @@
    "jp": "日が傾きかけてきてるぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_0013a4"
   },
   {
    "id": "vm281_0013e8",
@@ -134,7 +146,8 @@
    "jp": "ちょっと、様子を見に行った",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_001410",
@@ -145,7 +158,8 @@
    "jp": "ほうがよさそうかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_0013e8"
   },
   {
    "id": "vm281_001430",
@@ -156,7 +170,9 @@
    "jp": "レイン～～～～～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10148
   },
   {
    "id": "vm281_001450",
@@ -167,7 +183,8 @@
    "jp": "ど、どうしたんだ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_001470",
@@ -178,7 +195,8 @@
    "jp": "なにか、あったのか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_001450"
   },
   {
    "id": "vm281_001492",
@@ -189,7 +207,8 @@
    "jp": "ううう‥‥‥っ、よかったぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_0014c4",
@@ -200,7 +219,8 @@
    "jp": "もう会えないかと、思っちゃったよぉ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_001492"
   },
   {
    "id": "vm281_0014f8",
@@ -211,7 +231,8 @@
    "jp": "そういや、どこで待ち合わせるか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_001526",
@@ -222,7 +243,8 @@
    "jp": "決めてなかったっけ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_0014f8"
   },
   {
    "id": "vm281_00154c",
@@ -233,7 +255,8 @@
    "jp": "うん、私もうっかりしてて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_001572",
@@ -244,7 +267,8 @@
    "jp": "途中で気づいて、戻ったんだけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_00154c"
   },
   {
    "id": "vm281_0015a0",
@@ -255,7 +279,8 @@
    "jp": "レイン、どこにもいなくって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_0015c8",
@@ -266,7 +291,8 @@
    "jp": "ずっと探してたら、不安になっちゃって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_0015a0"
   },
   {
    "id": "vm281_001600",
@@ -277,7 +303,8 @@
    "jp": "それで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_001614",
@@ -288,7 +315,8 @@
    "jp": "小さな子じゃないんだから、そんなに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_001648",
@@ -299,7 +327,8 @@
    "jp": "心配しなくたっていいのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_001614"
   },
   {
    "id": "vm281_001676",
@@ -310,7 +339,9 @@
    "jp": "だってぇ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10149
   },
   {
    "id": "vm281_00168c",
@@ -321,7 +352,8 @@
    "jp": "わかった、わかった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_0016a8",
@@ -332,7 +364,8 @@
    "jp": "心細い思いさせて、ゴメンな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_00168c"
   },
   {
    "id": "vm281_0016d4",
@@ -343,7 +376,8 @@
    "jp": "うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_0016e4",
@@ -354,7 +388,8 @@
    "jp": "で、服は選べたのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_001704",
@@ -365,7 +400,8 @@
    "jp": "ごめん‥‥‥まだなの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_00172c",
@@ -376,7 +412,8 @@
    "jp": "じゃあ、俺の好みも聞いてくれるか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_001760",
@@ -387,7 +424,8 @@
    "jp": "そしたら、一緒に選べるし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_00172c"
   },
   {
    "id": "vm281_001786",
@@ -398,7 +436,8 @@
    "jp": "歩き回ってくたくただろうから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_0017b2",
@@ -409,7 +448,8 @@
    "jp": "そのまま、ゴハンも食べて帰ろうぜ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_001786"
   },
   {
    "id": "vm281_0017e4",
@@ -420,7 +460,8 @@
    "jp": "いいの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_0017f2",
@@ -431,7 +472,8 @@
    "jp": "ああ、任せとけって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_00180e",
@@ -442,7 +484,8 @@
    "jp": "ほら、行くぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm281_0017f2"
   },
   {
    "id": "vm281_001824",
@@ -453,7 +496,8 @@
    "jp": "待って‥‥‥手、つないでもいい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm281_001856",
@@ -464,7 +508,8 @@
    "jp": "ん‥‥‥ほら、離すなよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm281_00187c",
@@ -475,7 +520,9 @@
    "jp": "うんっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10150
   }
  ]
 }

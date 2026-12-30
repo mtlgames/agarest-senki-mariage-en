@@ -13,7 +13,8 @@
    "jp": "‥‥‥！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm388_00045e",
@@ -24,7 +25,8 @@
    "jp": "どうした、ラルク？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm388_00047a",
@@ -35,7 +37,8 @@
    "jp": "どうした、シエラ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm388_000496",
@@ -46,7 +49,8 @@
    "jp": "気のせいかもしれないけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm388_0004c4",
@@ -57,7 +61,8 @@
    "jp": "「宝珠」の気配を感じる‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm388_000496"
   },
   {
    "id": "vm388_0004f0",
@@ -68,7 +73,9 @@
    "jp": "え－っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18891
   },
   {
    "id": "vm388_000500",
@@ -79,7 +86,9 @@
    "jp": "いきなりの‥‥‥大当たり？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 16861
   },
   {
    "id": "vm388_000528",
@@ -90,7 +99,8 @@
    "jp": "ああ、でも‥‥‥可能性はあるかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm388_00055a",
@@ -101,7 +111,8 @@
    "jp": "ここはイーリスさまの神殿なんだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm388_000528"
   },
   {
    "id": "vm388_00058c",
@@ -112,7 +123,8 @@
    "jp": "「宝珠」が引き寄せられてきた可能性は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm388_0005c4",
@@ -123,7 +135,8 @@
    "jp": "否定できないわ～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm388_00058c"
   },
   {
    "id": "vm388_0005de",
@@ -134,7 +147,8 @@
    "jp": "ぬか喜びでなければ、よいのですけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm388_000612",
@@ -145,7 +159,9 @@
    "jp": "う‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20214
   },
   {
    "id": "vm388_000622",
@@ -156,7 +172,8 @@
    "jp": "もぉ、彩華ったら！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm388_000642",
@@ -167,7 +184,8 @@
    "jp": "まあまあ‥‥‥もともと、ダメもと？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm388_000676",
@@ -178,7 +196,8 @@
    "jp": "疑ってかかれば、キリもあるまい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm388_0006a4",
@@ -189,7 +208,8 @@
    "jp": "どのみち、先には進むのじゃしな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm388_000676"
   },
   {
    "id": "vm388_0006d2",
@@ -200,7 +220,8 @@
    "jp": "ええ、注意していきましょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   }
  ]
 }

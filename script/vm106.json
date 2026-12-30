@@ -13,7 +13,9 @@
    "jp": "（ほう？　貴様らがそうなのか‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7187
   },
   {
    "id": "vm106_000f44",
@@ -24,7 +26,9 @@
    "jp": "‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7188
   },
   {
    "id": "vm106_000f58",
@@ -35,7 +39,9 @@
    "jp": "な、なんなのだっ　今の声！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7189
   },
   {
    "id": "vm106_000f84",
@@ -46,7 +52,9 @@
    "jp": "気をつけてください　今までの魔物とは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7190
   },
   {
    "id": "vm106_000fbc",
@@ -57,7 +65,8 @@
    "jp": "比べものにならない邪悪な気配が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_000f84"
   },
   {
    "id": "vm106_000ff4",
@@ -68,7 +77,9 @@
    "jp": "近づいてきます！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7191
   },
   {
    "id": "vm106_00100e",
@@ -79,7 +90,9 @@
    "jp": "お初にお目にかかる　当代の「勇者」よ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7192
   },
   {
    "id": "vm106_001046",
@@ -90,7 +103,8 @@
    "jp": "そして、「乙女」たちよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_00100e"
   },
   {
    "id": "vm106_001072",
@@ -101,7 +115,9 @@
    "jp": "この威圧感‥‥‥まさか‥‥‥！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7193
   },
   {
    "id": "vm106_0010a4",
@@ -112,7 +128,9 @@
    "jp": "クフフフ、そうとも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7194
   },
   {
    "id": "vm106_0010ca",
@@ -123,7 +141,9 @@
    "jp": "我こそが「魔①エクリプス」",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7195
   },
   {
    "id": "vm106_0010f2",
@@ -134,7 +154,8 @@
    "jp": "貴様らにとっての‥‥‥怨敵よ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_0010ca"
   },
   {
    "id": "vm106_001120",
@@ -145,7 +166,9 @@
    "jp": "（こいつが、魔①‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7196
   },
   {
    "id": "vm106_001142",
@@ -156,7 +179,8 @@
    "jp": "　エクリプス‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_001120"
   },
   {
    "id": "vm106_001162",
@@ -167,7 +191,9 @@
    "jp": "な、なんなのだっ、いきなり出てきて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7197
   },
   {
    "id": "vm106_001196",
@@ -178,7 +204,8 @@
    "jp": "エラそーにっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_001162"
   },
   {
    "id": "vm106_0011b0",
@@ -189,7 +216,9 @@
    "jp": "お前なんか‥‥‥こうだぁーっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7198
   },
   {
    "id": "vm106_0011e2",
@@ -200,7 +229,9 @@
    "jp": "うにゃああぁっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7199
   },
   {
    "id": "vm106_0011fe",
@@ -211,7 +242,9 @@
    "jp": "く、薫華さんっ　だいじょうぶですか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7200
   },
   {
    "id": "vm106_001238",
@@ -222,7 +255,9 @@
    "jp": "うーん、て‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7201
   },
   {
    "id": "vm106_001254",
@@ -233,7 +268,8 @@
    "jp": "手応えがにゃい？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_001238"
   },
   {
    "id": "vm106_001274",
@@ -244,7 +280,9 @@
    "jp": "バカめが　虚像と実体の区別もつかぬか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7202
   },
   {
    "id": "vm106_0012ac",
@@ -255,7 +293,9 @@
    "jp": "その程度では、我がじかに手をくださずとも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7203
   },
   {
    "id": "vm106_0012ea",
@@ -266,7 +306,9 @@
    "jp": "‥‥‥こやつで充分よッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7204
   },
   {
    "id": "vm106_001312",
@@ -277,7 +319,9 @@
    "jp": "キャおオおオおオぉォぉォ‥‥‥ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 7205
   },
   {
    "id": "vm106_00134a",
@@ -288,7 +332,9 @@
    "jp": "なんなのよ、コイツ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7206
   },
   {
    "id": "vm106_001370",
@@ -299,7 +345,8 @@
    "jp": "今までの魔物たちとは、明らかに違う‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_00134a"
   },
   {
    "id": "vm106_0013ae",
@@ -310,7 +357,9 @@
    "jp": "悪意の波動が‥‥‥すごすぎる‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7207
   },
   {
    "id": "vm106_0013e6",
@@ -321,7 +370,8 @@
    "jp": "ううう‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_0013ae"
   },
   {
    "id": "vm106_0013fc",
@@ -332,7 +382,9 @@
    "jp": "しっかりして、パニーニャ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7208
   },
   {
    "id": "vm106_001428",
@@ -343,7 +395,9 @@
    "jp": "あの魔物は、それ自体が怨念の塊です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7209
   },
   {
    "id": "vm106_00145c",
@@ -354,7 +408,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7210
   },
   {
    "id": "vm106_001464",
@@ -365,7 +421,9 @@
    "jp": "私にはわかるの‥‥‥わかってしまったの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7211
   },
   {
    "id": "vm106_00149e",
@@ -376,7 +434,9 @@
    "jp": "魔①やその手先たちによって殺された",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7212
   },
   {
    "id": "vm106_0014d2",
@@ -387,7 +447,8 @@
    "jp": "人々の無念や、怒り、恨み‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_00149e"
   },
   {
    "id": "vm106_001500",
@@ -398,7 +459,9 @@
    "jp": "あれは、そういったものを寄せ集めて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7213
   },
   {
    "id": "vm106_001534",
@@ -409,7 +472,8 @@
    "jp": "産み出された、邪悪で哀しい存在なんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_001500"
   },
   {
    "id": "vm106_00156e",
@@ -420,7 +484,9 @@
    "jp": "なんだって！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7214
   },
   {
    "id": "vm106_001584",
@@ -431,7 +497,9 @@
    "jp": "クククッ、そのとおりよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7215
   },
   {
    "id": "vm106_0015a6",
@@ -442,7 +510,8 @@
    "jp": "こやつは、並の魔物ではないぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_001584"
   },
   {
    "id": "vm106_0015d2",
@@ -453,7 +522,9 @@
    "jp": "身の程知らずにも、我に楯突いた者共の",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7216
   },
   {
    "id": "vm106_00160a",
@@ -464,7 +535,8 @@
    "jp": "魂から、我が創りあげた「尖兵」よ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_0015d2"
   },
   {
    "id": "vm106_00163e",
@@ -475,7 +547,9 @@
    "jp": "ふははははっ！　死してなお、こうして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7217
   },
   {
    "id": "vm106_001676",
@@ -486,7 +560,8 @@
    "jp": "我が下僕として働き続けているのさァ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_00163e"
   },
   {
    "id": "vm106_0016b0",
@@ -497,7 +572,9 @@
    "jp": "なんて、ひどいことを‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7218
   },
   {
    "id": "vm106_0016dc",
@@ -508,7 +585,9 @@
    "jp": "なるほどね‥‥‥道理で精神的に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7219
   },
   {
    "id": "vm106_00170a",
@@ -519,7 +598,8 @@
    "jp": "きっついワケだわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_0016dc"
   },
   {
    "id": "vm106_001724",
@@ -530,7 +610,9 @@
    "jp": "だいじょうぶなのか、パニーニャ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7220
   },
   {
    "id": "vm106_001756",
@@ -541,7 +623,9 @@
    "jp": "ちょっと毒気に当てられただけよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7221
   },
   {
    "id": "vm106_001784",
@@ -552,7 +636,8 @@
    "jp": "わかっていれば、対抗はできるわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_001756"
   },
   {
    "id": "vm106_0017b2",
@@ -563,7 +648,9 @@
    "jp": "それに、こんなヤツを前にして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7222
   },
   {
    "id": "vm106_0017de",
@@ -574,7 +661,8 @@
    "jp": "黙って寝てるなんて、生理的に無理！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_0017b2"
   },
   {
    "id": "vm106_001812",
@@ -585,7 +673,9 @@
    "jp": "そうなのだ！　薫華たちがなんとか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7223
   },
   {
    "id": "vm106_001844",
@@ -596,7 +686,8 @@
    "jp": "してあげなかったら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_001812"
   },
   {
    "id": "vm106_00186a",
@@ -607,7 +698,9 @@
    "jp": "うおオおオぉんっ！　オぉオぉオ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 7224
   },
   {
    "id": "vm106_0018a4",
@@ -618,7 +711,8 @@
    "jp": "ギャオオオぉぉぅオォォォ‥‥‥っ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_00186a"
   },
   {
    "id": "vm106_0018dc",
@@ -629,7 +723,9 @@
    "jp": "魔物にされちゃったあの人たちは、ずっと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7225
   },
   {
    "id": "vm106_001916",
@@ -640,7 +736,8 @@
    "jp": "泣き続けてなくちゃならないのだっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_0018dc"
   },
   {
    "id": "vm106_00194a",
@@ -651,7 +748,9 @@
    "jp": "そうだな　うん、薫華の言うとおりだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7226
   },
   {
    "id": "vm106_00197e",
@@ -662,7 +761,9 @@
    "jp": "あいつを倒そう！　倒して‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7227
   },
   {
    "id": "vm106_0019ac",
@@ -673,7 +774,8 @@
    "jp": "せめて、魂だけでも解放してやるんだ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_00197e"
   },
   {
    "id": "vm106_0019e6",
@@ -684,7 +786,9 @@
    "jp": "はいっ、勇者さま！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "乙女たち",
+   "voice": 7231
   },
   {
    "id": "vm106_001a02",
@@ -706,7 +810,9 @@
    "jp": "見せてみろ？　貴様らが真に、我の脅威と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7232
   },
   {
    "id": "vm106_001a4a",
@@ -717,7 +823,8 @@
    "jp": "なり得るだけの存在なのかを‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_001a10"
   },
   {
    "id": "vm106_001a7c",
@@ -728,7 +835,9 @@
    "jp": "我が創りし「尖兵」が一柱",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7233
   },
   {
    "id": "vm106_001aa2",
@@ -739,7 +848,8 @@
    "jp": "「恨みのルグレ」を相手どり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm106_001a7c"
   },
   {
    "id": "vm106_001aca",
@@ -750,7 +860,9 @@
    "jp": "証明してみせよッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "魔①エクリプス",
+   "voice": 7234
   }
  ]
 }

@@ -13,7 +13,9 @@
    "jp": "あたっ！　なんなんだ、こりゃ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17636
   },
   {
    "id": "vm412_000386",
@@ -24,7 +26,8 @@
    "jp": "吹雪の中に、固いのが混ざってる！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm412_000354"
   },
   {
    "id": "vm412_0003ba",
@@ -35,7 +38,9 @@
    "jp": "あうっ！　もうっ、なんなのよぉ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17160
   },
   {
    "id": "vm412_0003ee",
@@ -46,7 +51,8 @@
    "jp": "オデコに、なんかぶつかってきたぁ～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm412_0003ba"
   },
   {
    "id": "vm412_000428",
@@ -57,7 +63,8 @@
    "jp": "雹というヤツじゃな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm412_00044e",
@@ -68,7 +75,8 @@
    "jp": "デカイのに当たると、洒落にならんぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm412_000428"
   },
   {
    "id": "vm412_000482",
@@ -79,7 +87,8 @@
    "jp": "おーい、こんなところで何をしてるんだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "おじさん"
   },
   {
    "id": "vm412_0004bc",
@@ -101,7 +110,8 @@
    "jp": "あ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm412_0004d8",
@@ -112,7 +122,8 @@
    "jp": "ここから先は、とても通れんぞ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "おじさん"
   },
   {
    "id": "vm412_000506",
@@ -123,7 +134,8 @@
    "jp": "ひどい雪で、すっぽり埋まっちまったんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm412_0004d8"
   },
   {
    "id": "vm412_000540",
@@ -145,7 +157,8 @@
    "jp": "ええ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm412_000562",
@@ -156,7 +169,8 @@
    "jp": "槍氷連峰から異常な寒波がきてるせいさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "おじさん"
   },
   {
    "id": "vm412_00059a",
@@ -167,7 +181,8 @@
    "jp": "こんなことは、今までなかったんだが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm412_000562"
   },
   {
    "id": "vm412_0005ce",
@@ -189,7 +204,8 @@
    "jp": "悪いことは言わん、戻ったほうがいい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "おじさん"
   },
   {
    "id": "vm412_000610",
@@ -211,7 +227,8 @@
    "jp": "‥‥‥仕方ない　戻るか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm412_000640",
@@ -222,7 +239,8 @@
    "jp": "それじゃあ仕方ないよね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm412_000662",
@@ -233,7 +251,8 @@
    "jp": "いったん、戻ろう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm412_000640"
   }
  ]
 }

@@ -13,7 +13,9 @@
    "jp": "ん‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 10988
   },
   {
    "id": "vm345_0009aa",
@@ -24,7 +26,9 @@
    "jp": "パニーニャ、おはよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10989
   },
   {
    "id": "vm345_0009ca",
@@ -35,7 +39,8 @@
    "jp": "もう起きたのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_0009aa"
   },
   {
    "id": "vm345_0009e4",
@@ -46,7 +51,8 @@
    "jp": "ふわああぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm345_000a00",
@@ -57,7 +63,8 @@
    "jp": "おはよぉ‥‥‥レイン",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_0009e4"
   },
   {
    "id": "vm345_000a20",
@@ -68,7 +75,8 @@
    "jp": "今日は、家の用事をまとめて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm345_000a48",
@@ -79,7 +87,8 @@
    "jp": "すますって言ってたよな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000a20"
   },
   {
    "id": "vm345_000a6e",
@@ -90,7 +99,8 @@
    "jp": "んぁ、そうだった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm345_000a90",
@@ -101,7 +111,8 @@
    "jp": "洗濯物もたまってるから　まとめて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm345_000ac2",
@@ -112,7 +123,8 @@
    "jp": "洗っちゃいたいと思ってたしぃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000a90"
   },
   {
    "id": "vm345_000aee",
@@ -123,7 +135,8 @@
    "jp": "お掃除もしたいし、保存食なんかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm345_000b20",
@@ -134,7 +147,8 @@
    "jp": "そろそろ作っておかなきゃって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000aee"
   },
   {
    "id": "vm345_000b4c",
@@ -145,7 +159,8 @@
    "jp": "思ってた‥‥‥んだけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm345_000b78",
@@ -156,7 +171,8 @@
    "jp": "‥‥‥あれ？　何だか、いい匂い？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000b4c"
   },
   {
    "id": "vm345_000baa",
@@ -167,7 +183,8 @@
    "jp": "朝ゴハン、今できたとこだからさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm345_000bd8",
@@ -178,7 +195,8 @@
    "jp": "一緒に食べようぜ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000baa"
   },
   {
    "id": "vm345_000bf2",
@@ -189,7 +207,9 @@
    "jp": "あ～～～っ！　ごめんねっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 10990
   },
   {
    "id": "vm345_000c1e",
@@ -200,7 +220,8 @@
    "jp": "私が寝坊しちゃったから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000bf2"
   },
   {
    "id": "vm345_000c4a",
@@ -211,7 +232,8 @@
    "jp": "気にしなくていいって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm345_000c6a",
@@ -222,7 +244,8 @@
    "jp": "今日は忙しそうだし、しっかり食べて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm345_000c9e",
@@ -233,7 +256,8 @@
    "jp": "がんばってもらいたくてさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000c6a"
   },
   {
    "id": "vm345_000cc4",
@@ -244,7 +268,8 @@
    "jp": "それに‥‥‥夕べも、その‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm345_000cf2",
@@ -255,7 +280,8 @@
    "jp": "結構、がんばらせちゃったし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000cc4"
   },
   {
    "id": "vm345_000d24",
@@ -266,7 +292,9 @@
    "jp": "もぉ‥‥‥バカ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 10991
   },
   {
    "id": "vm345_000d46",
@@ -277,7 +305,8 @@
    "jp": "で、でもっ、なーんにもしなくても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm345_000d78",
@@ -288,7 +317,8 @@
    "jp": "朝ごはんができてるって幸せかもっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000d46"
   },
   {
    "id": "vm345_000dac",
@@ -299,7 +329,8 @@
    "jp": "わあ、すごくおいしそう♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm345_000dd2",
@@ -310,7 +341,8 @@
    "jp": "男の料理だから、見た目があんまり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm345_000e04",
@@ -321,7 +353,8 @@
    "jp": "なのは、かんべんしてくれよな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000dd2"
   },
   {
    "id": "vm345_000e30",
@@ -332,7 +365,8 @@
    "jp": "んーん、とってもうれしい③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm345_000e58",
@@ -343,7 +377,8 @@
    "jp": "ありがとう、レイン",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000e30"
   },
   {
    "id": "vm345_000e74",
@@ -354,7 +389,8 @@
    "jp": "これなら、ちょくちょく寝坊したほうが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm345_000eac",
@@ -365,7 +401,8 @@
    "jp": "お得かしら？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm345_000e74"
   },
   {
    "id": "vm345_000ec0",
@@ -376,7 +413,8 @@
    "jp": "こらこら‥‥‥さ、食べようぜ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm345_000eee",
@@ -387,7 +425,9 @@
    "jp": "いっただきまぁーす♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 10992
   }
  ]
 }

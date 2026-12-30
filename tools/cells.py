@@ -1,0 +1,136 @@
+"""Fit English into the game's fixed cells by redrawing full-width glyphs no English string uses.
+
+The engine draws ASCII in 8 px cells and everything else in 16 px cells, and stores 32 characters per dialogue line.
+- pack(): two letters per full-width cell, so a line shows WIDE columns with at most 32 characters.
+- squeeze(): the string drawn with the font's own letters at their ink width, cut into 16 px cells, for names and
+  labels wider than their box.
+Codepoints: letter pairs take symbols, squeezed strings take kanji. Both keep the UTF-8 decoder and tables unchanged.
+"""
+import struct
+
+FULL, HALF = 128, 64  # bytes per 16x16 and 8x16 4bpp glyph
+HEAD = 0x18
+CHARS = 32  # decoded characters per dialogue line
+WIDE = 42  # columns per dialogue line: x74..410, left of the page arrow
+KEEP = set("①②③④♪♡♥☆★°×→←↑↓‥…　")  # symbols the English text may use as themselves
+SPACE = 4  # px, squeezed
+
+
+def charmap(elf, ph0=0xc0):
+    """codepoint -> 0-based glyph in the full-width font, from the table at 0x192350."""
+    found = {}
+    for high in range(256):
+        page, = struct.unpack_from("<I", elf, ph0 + 0x192350 + 4 * high)
+        if page:
+            for low, glyph in enumerate(struct.unpack_from("<256H", elf, ph0 + page)):
+                if glyph:
+                    found[high << 8 | low] = glyph - 1
+    return found
+
+
+def unpack(raw):
+    return [n for b in raw for n in (b & 15, b >> 4)]
+
+
+class Font:
+    def __init__(self, elf, full, half):
+        self.full = bytearray(full)
+        glyphs = charmap(elf)
+        once = {}
+        for cp, g in glyphs.items():
+            once.setdefault(g, []).append(cp)
+        spare = [cp for cp, g in sorted(glyphs.items()) if len(once[g]) == 1 and chr(cp) not in KEEP]
+        self.glyphs = glyphs
+        kana = lambda cp: 0x3040 <= cp <= 0x30ff
+        self.symbols = [cp for cp in spare if cp < 0x3400 and not kana(cp) or cp > 0xff00]
+        self.kanji = [cp for cp in spare if 0x3400 <= cp <= 0x9fff]
+        self.letters = {}
+        for code in range(33, 127):
+            table = elf[0xc0 + 0x192750 + code - 32] - 1
+            raw = unpack(half[HEAD + HALF * table:HEAD + HALF * (table + 1)])
+            self.letters[chr(code)] = [raw[8 * y:8 * y + 8] for y in range(16)]
+        self.letters[" "] = [[0] * 8] * 16
+        self.ink = {}
+        for c, rows in self.letters.items():
+            used = [x for x in range(8) if any(row[x] > 3 for row in rows)]
+            self.ink[c] = (used[0], used[-1] + 1) if used else (0, SPACE - 1)
+        self.pairs, self.cells = {}, {}
+
+    def draw(self, cp, rows):
+        at = HEAD + FULL * self.glyphs[cp]
+        flat = [n for row in rows for n in row]
+        self.full[at:at + FULL] = bytes(a | b << 4 for a, b in zip(flat[::2], flat[1::2]))
+
+    def pair(self, two):
+        if two not in self.pairs:
+            if len(self.pairs) == len(self.symbols):
+                raise ValueError("out of glyphs for letter pairs")
+            cp = self.pairs[two] = self.symbols[len(self.pairs)]
+            self.draw(cp, [a + b for a, b in zip(*(self.letters[c] for c in two))])
+        return chr(self.pairs[two])
+
+    def pack(self, line, common):
+        """A line over CHARS characters: replace as few letter pairs as needed, common ones first."""
+        spare = len(line) - CHARS
+        if spare <= 0:
+            return line
+        spots = sorted((common[line[i:i + 2]], i) for i in range(len(line) - 1) if line[i:i + 2] in common)
+        taken = set()
+        for _, i in spots:
+            if len(taken) == spare:
+                break
+            if not {i - 1, i, i + 1} & taken:
+                taken.add(i)
+        if len(taken) < spare:
+            raise ValueError(f"no letter pairs left for {line!r}")
+        out, i = "", 0
+        while i < len(line):
+            out += self.pair(line[i:i + 2]) if i in taken else line[i]
+            i += 2 if i in taken else 1
+        return out
+
+    def width(self, text):
+        """Pixels of the squeezed string."""
+        return sum(b - a + 1 for a, b in (self.ink[c] for c in text)) - 1
+
+    def squeeze(self, text):
+        rows = [[] for _ in range(16)]
+        for c in text:
+            a, b = self.ink[c]
+            for y in range(16):
+                rows[y] += self.letters[c][y][a:b] + [0]
+        out = ""
+        for x in range(0, len(rows[0]) - 1, 16):
+            cell = tuple(tuple((row[x:x + 16] + [0] * 16)[:16]) for row in rows)
+            if cell not in self.cells:
+                if len(self.cells) == len(self.kanji):
+                    raise ValueError("out of glyphs for squeezed text")
+                self.cells[cell] = self.kanji[len(self.cells)]
+                self.draw(self.cells[cell], cell)
+            out += chr(self.cells[cell])
+        return out
+
+
+def common_pairs(lines, limit):
+    """Letter pair -> rank, over the lines that need packing."""
+    count = {}
+    for line in lines:
+        if len(line) > CHARS:
+            for i in range(len(line) - 1):
+                count[line[i:i + 2]] = count.get(line[i:i + 2], 0) + 1
+    return {p: n for n, p in enumerate(sorted(count, key=lambda p: (-count[p], p))[:limit])}
+
+
+def wrap(text, columns=WIDE):
+    """Greedy word wrap; the writer's own breaks ([n]) stay."""
+    lines = []
+    for part in text.split("[n]"):
+        line = ""
+        for word in part.split(" "):
+            if line and len(line) + 1 + len(word) > columns:
+                lines.append(line)
+                line = word
+            else:
+                line = f"{line} {word}" if line else word
+        lines.append(line)
+    return lines

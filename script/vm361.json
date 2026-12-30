@@ -13,7 +13,9 @@
    "jp": "ただいまー",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11104
   },
   {
    "id": "vm361_000930",
@@ -24,7 +26,9 @@
    "jp": "おかえりなさい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11105
   },
   {
    "id": "vm361_000946",
@@ -35,7 +39,8 @@
    "jp": "夕食、できてるわよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm361_000930"
   },
   {
    "id": "vm361_000962",
@@ -46,7 +51,8 @@
    "jp": "うん、お腹ぺこぺこ‥‥‥ん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm361_00098e",
@@ -57,7 +63,8 @@
    "jp": "このテーブルクロス、新しいのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm361_0009c0",
@@ -68,7 +75,8 @@
    "jp": "うん、作ってみたの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm361_0009dc",
@@ -79,7 +87,8 @@
    "jp": "刺繍とか、ものすごく手が込んでるけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm361_000a14",
@@ -90,7 +99,8 @@
    "jp": "‥‥‥これも？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm361_0009dc"
   },
   {
    "id": "vm361_000a2a",
@@ -101,7 +111,8 @@
    "jp": "そこを他の人に頼んだら、作ったことに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm361_000a62",
@@ -112,7 +123,8 @@
    "jp": "ならないでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm361_000a2a"
   },
   {
    "id": "vm361_000a7c",
@@ -123,7 +135,9 @@
    "jp": "すごいな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11106
   },
   {
    "id": "vm361_000a92",
@@ -134,7 +148,8 @@
    "jp": "これを自分で作ったってことは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm361_000abe",
@@ -145,7 +160,8 @@
    "jp": "もしかして‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm361_000a92"
   },
   {
    "id": "vm361_000ad8",
@@ -156,7 +172,8 @@
    "jp": "うちにあるクッションも　カーテンも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm361_000b0c",
@@ -167,7 +184,8 @@
    "jp": "みんな、パニーニャの手作りか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm361_000ad8"
   },
   {
    "id": "vm361_000b3e",
@@ -178,7 +196,9 @@
    "jp": "当たり前でしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11107
   },
   {
    "id": "vm361_000b58",
@@ -189,7 +209,8 @@
    "jp": "買ってきたものだとばっかり思ってたよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm361_000b90",
@@ -200,7 +221,8 @@
    "jp": "本当に‥‥‥たいしたもんだなあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm361_000b58"
   },
   {
    "id": "vm361_000bbe",
@@ -211,7 +233,8 @@
    "jp": "「旅団」の女だったら、これくらいは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm361_000bf2",
@@ -222,7 +245,8 @@
    "jp": "できて当然のことだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm361_000bbe"
   },
   {
    "id": "vm361_000c14",
@@ -233,7 +257,8 @@
    "jp": "こういう物を作って売るのだって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm361_000c42",
@@ -244,7 +269,8 @@
    "jp": "立派な「芸」のひとつってことね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm361_000c14"
   },
   {
    "id": "vm361_000c70",
@@ -255,7 +281,8 @@
    "jp": "なるほどなあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm361_000c84",
@@ -266,7 +293,8 @@
    "jp": "私、刺繍はわりと得意なの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm361_000caa",
@@ -277,7 +305,8 @@
    "jp": "ご希望なら、あなたのパンツにも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm361_000cd8",
@@ -288,7 +317,8 @@
    "jp": "可愛い刺繍とかしてあげるわよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm361_000caa"
   },
   {
    "id": "vm361_000d06",
@@ -299,7 +329,9 @@
    "jp": "いや、それはいいです‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11108
   }
  ]
 }

@@ -13,7 +13,8 @@
    "jp": "禁を犯し、この塔へと足を踏み入れし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm550_00054c",
@@ -24,7 +25,8 @@
    "jp": "愚かなる者たちよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm550_000518"
   },
   {
    "id": "vm550_00056e",
@@ -35,7 +37,8 @@
    "jp": "だが、今は汝らを勇者に連なる者と信じ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm550_0005a6",
@@ -46,7 +49,8 @@
    "jp": "我が最後の願いを託す‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm550_00056e"
   },
   {
    "id": "vm550_0005ce",
@@ -57,7 +61,8 @@
    "jp": "この塔にもたらされし災いを、どうか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm550_000602",
@@ -68,7 +73,8 @@
    "jp": "吹き払ってほしい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm550_0005ce"
   },
   {
    "id": "vm550_000624",
@@ -79,7 +85,8 @@
    "jp": "卑劣なる魔①によって、放たれた魔物",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm550_000658",
@@ -90,7 +97,8 @@
    "jp": "たちを殲滅し、この御座所を救ってほしい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm550_000624"
   },
   {
    "id": "vm550_000692",
@@ -101,7 +109,8 @@
    "jp": "いつかこの地にお戻りになるであろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm550_0006c6",
@@ -112,7 +121,8 @@
    "jp": "イーリスさまのために‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm550_000692"
   },
   {
    "id": "vm550_0006ee",
@@ -123,7 +133,8 @@
    "jp": "力及ばず、ここに倒れた不甲斐なき番人を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm550_000728",
@@ -134,7 +145,8 @@
    "jp": "哀れと思うてくれるのであれば‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm550_0006ee"
   },
   {
    "id": "vm550_00075c",
@@ -145,7 +157,8 @@
    "jp": "どうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": ""
   },
   {
    "id": "vm550_000770",
@@ -156,7 +169,8 @@
    "jp": "なんだ！？　虹の剣が光って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm550_0007a2",
@@ -167,7 +181,9 @@
    "jp": "なになに！？　虹の剣が光って‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20646
   },
   {
    "id": "vm550_0007d6",
@@ -178,7 +194,9 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16978
   },
   {
    "id": "vm550_0007de",
@@ -189,7 +207,8 @@
    "jp": "今のは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm550_0007f2",
@@ -200,7 +219,9 @@
    "jp": "番人‥‥‥多分、あのネプリナさんという",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18917
   },
   {
    "id": "vm550_00082c",
@@ -211,7 +232,8 @@
    "jp": "方の思念だと思います",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm550_0007f2"
   },
   {
    "id": "vm550_00084c",
@@ -222,7 +244,8 @@
    "jp": "これは、遺言‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm550_00086c",
@@ -233,7 +256,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm550_000880",
@@ -244,7 +268,9 @@
    "jp": "先に進もう‥‥‥俺たちは、託されたんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18058
   },
   {
    "id": "vm550_0008ba",
@@ -255,7 +281,8 @@
    "jp": "やってやるさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm550_0008ce",
@@ -266,7 +293,8 @@
    "jp": "父さんたちのやり残した分まで！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm550_0008ba"
   },
   {
    "id": "vm550_0008fc",
@@ -277,7 +305,9 @@
    "jp": "先に進もう‥‥‥あたしたちは、託されたんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17196
   },
   {
    "id": "vm550_00093c",
@@ -288,7 +318,8 @@
    "jp": "やり遂げてみせる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm550_000956",
@@ -299,7 +330,8 @@
    "jp": "パパたちのやり残した分まで！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm550_00093c"
   }
  ]
 }

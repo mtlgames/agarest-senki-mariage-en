@@ -31,7 +31,9 @@
    "jp": "指定番号の会話はありません",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "lines": 1
   },
   {
    "id": "dungeon1_000e64",
@@ -57,7 +59,8 @@
    "jp": "のわああぁぁぁ！！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "冒険者"
   },
   {
    "id": "dungeon1_000e8a",
@@ -68,7 +71,8 @@
    "jp": "たぁ～すけてくれぇ～っ！！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_000e6e"
   },
   {
    "id": "dungeon1_000eb2",
@@ -79,7 +83,8 @@
    "jp": "人が魔物に襲われてる！？　もしかして",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "dungeon1_000ee9",
@@ -90,7 +95,8 @@
    "jp": "あの人が依頼にあった「冒険者」じゃない？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_000eb2"
   },
   {
    "id": "dungeon1_000f26",
@@ -101,7 +107,9 @@
    "jp": "とにかく、助けよう！！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "lines": 1
   },
   {
    "id": "dungeon1_000f48",
@@ -112,7 +120,8 @@
    "jp": "いやぁ～助かったぜ！　レンズ苔を探して",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "冒険者"
   },
   {
    "id": "dungeon1_000f82",
@@ -123,7 +132,8 @@
    "jp": "いたら、急に魔物に襲われてなぁ",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_000f48"
   },
   {
    "id": "dungeon1_000fb0",
@@ -134,7 +144,8 @@
    "jp": "それにしても、あんたたち！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "冒険者"
   },
   {
    "id": "dungeon1_000fd8",
@@ -145,7 +156,8 @@
    "jp": "なかなかのモンだったぜぇ！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_000fb0"
   },
   {
    "id": "dungeon1_001000",
@@ -156,7 +168,8 @@
    "jp": "未来の勇者たるこの俺でもヤバかった魔物を",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "冒険者"
   },
   {
    "id": "dungeon1_00103d",
@@ -167,7 +180,8 @@
    "jp": "倒しちまうなんてな！コリャ自慢していいぜ！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001000"
   },
   {
    "id": "dungeon1_00107d",
@@ -178,7 +192,8 @@
    "jp": "はっはっは！じゃ、縁があったらまた会おう！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "冒険者"
   },
   {
    "id": "dungeon1_0010bd",
@@ -189,7 +204,8 @@
    "jp": "さらばだ！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_00107d"
   },
   {
    "id": "dungeon1_0010cd",
@@ -200,7 +216,8 @@
    "jp": "‥‥‥ははは",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "dungeon1_0010e0",
@@ -211,7 +228,8 @@
    "jp": "とにかく、無事に助けられてよかった",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_0010cd"
   },
   {
    "id": "dungeon1_001114",
@@ -264,7 +282,8 @@
    "jp": "ひえぇぇ～！！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_00113a",
@@ -275,7 +294,8 @@
    "jp": "さむいっ！さむくて死ぬぜぇ～！！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001124"
   },
   {
    "id": "dungeon1_00116b",
@@ -286,7 +306,9 @@
    "jp": "やっぱり、にせ勇者のひとだったのだ",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "lines": 1
   },
   {
    "id": "dungeon1_00119f",
@@ -297,7 +319,9 @@
    "jp": "こりない人ね‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "lines": 1
   },
   {
    "id": "dungeon1_0011bb",
@@ -308,7 +332,9 @@
    "jp": "あきれてないで助けましょう！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "lines": 1
   },
   {
    "id": "dungeon1_0011e6",
@@ -319,7 +345,9 @@
    "jp": "いよぉ、兄弟！　また助けられちまったな！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者",
+   "lines": 1
   },
   {
    "id": "dungeon1_001223",
@@ -330,7 +358,8 @@
    "jp": "ここは危険でいっぱいです",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "dungeon1_001248",
@@ -341,7 +370,8 @@
    "jp": "街に戻ったほうがいいですよ",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001223"
   },
   {
    "id": "dungeon1_001270",
@@ -352,7 +382,8 @@
    "jp": "おいおい、バカ言っちゃいけないぜ！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_0012a4",
@@ -363,7 +394,8 @@
    "jp": "勇者が危険から逃げてどうするんだ！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001270"
   },
   {
    "id": "dungeon1_0012d8",
@@ -374,7 +406,8 @@
    "jp": "すべての人々が平和に暮らせるようになるまで",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_001318",
@@ -385,7 +418,8 @@
    "jp": "おれの冒険は続く！　では、さらばだ！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_0012d8"
   },
   {
    "id": "dungeon1_00134f",
@@ -396,7 +430,8 @@
    "jp": "私たちもあの人を見習って",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "dungeon1_001374",
@@ -407,7 +442,8 @@
    "jp": "頑張らなくちゃいけませんね",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_00134f"
   },
   {
    "id": "dungeon1_00139c",
@@ -418,7 +454,9 @@
    "jp": "あの人が無事でいられるうちに‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "lines": 1
   },
   {
    "id": "dungeon1_0013d0",
@@ -429,7 +467,8 @@
    "jp": "ファルシア‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "dungeon1_0013e9",
@@ -440,7 +479,8 @@
    "jp": "さらっとひどいこと言うわね‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_0013d0"
   },
   {
    "id": "dungeon1_00141a",
@@ -452,7 +492,8 @@
    "jp": "あららら？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "dungeon1_00142a",
@@ -464,7 +505,8 @@
    "jp": "もしかして、あの人‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_00141a"
   },
   {
    "id": "dungeon1_00144f",
@@ -476,7 +518,9 @@
    "jp": "のわぁぁぁぁ！！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者",
+   "lines": 1
   },
   {
    "id": "dungeon1_001468",
@@ -488,7 +532,8 @@
    "jp": "レイン君たちと張り合ってた",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "dungeon1_001490",
@@ -500,7 +545,8 @@
    "jp": "「自称・勇者」さんじゃないかしら～？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001468"
   },
   {
    "id": "dungeon1_0014c7",
@@ -512,7 +558,9 @@
    "jp": "なん‥‥‥じゃと！？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "lines": 1
   },
   {
    "id": "dungeon1_0014e6",
@@ -523,7 +571,9 @@
    "jp": "もしかして、すごい人なのかっ？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon1_001514",
@@ -535,7 +585,9 @@
    "jp": "見ればわかるであろう‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "lines": 1
   },
   {
    "id": "dungeon1_00153c",
@@ -547,7 +599,8 @@
    "jp": "うわああぁぁ！！　わしが今ここで倒れたら",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_001579",
@@ -559,7 +612,8 @@
    "jp": "誰が世界を救うんじゃああああぁ！？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_00153c"
   },
   {
    "id": "dungeon1_0015ad",
@@ -571,7 +625,9 @@
    "jp": "見てないで助けないと！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon1_0015cf",
@@ -583,7 +639,9 @@
    "jp": "大丈夫ですか？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "lines": 1
   },
   {
    "id": "dungeon1_0015e5",
@@ -595,7 +653,8 @@
    "jp": "ふぅ、ひどい目にあった‥‥‥苦節２０年",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_00161f",
@@ -607,7 +666,8 @@
    "jp": "わしの冒険もここまでかと思ったぞ",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_0015e5"
   },
   {
    "id": "dungeon1_001650",
@@ -619,7 +679,8 @@
    "jp": "ん？　お嬢ちゃんたちの恰好、どこかで見た",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_00168d",
@@ -631,7 +692,8 @@
    "jp": "ような気がするな‥‥‥？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001650"
   },
   {
    "id": "dungeon1_0016b2",
@@ -643,7 +705,8 @@
    "jp": "それどころか見覚えのある顔もおるような",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_0016ec",
@@ -655,7 +718,8 @@
    "jp": "‥‥‥う～む、気のせいか！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_0016b2"
   },
   {
    "id": "dungeon1_001714",
@@ -667,7 +731,9 @@
    "jp": "いやぁ、しかしお前たちなかなかやるのう！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者",
+   "lines": 1
   },
   {
    "id": "dungeon1_001751",
@@ -679,7 +745,8 @@
    "jp": "あやつと競い合った‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_001776",
@@ -691,7 +758,8 @@
    "jp": "「青春の日々」を思い出さずにはおれんわい！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001751"
   },
   {
    "id": "dungeon1_0017b6",
@@ -703,7 +771,8 @@
    "jp": "はっはっは！　では、さらばじゃ！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_0017e7",
@@ -715,7 +784,8 @@
    "jp": "縁があったらまた会おう！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_0017b6"
   },
   {
    "id": "dungeon1_00180c",
@@ -727,7 +797,9 @@
    "jp": "あはは‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon1_00181f",
@@ -739,7 +811,9 @@
    "jp": "恐ろしく自己中心的な人でしたね‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "lines": 1
   },
   {
    "id": "dungeon1_001856",
@@ -751,7 +825,9 @@
    "jp": "ある意味‥‥‥大物？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "lines": 1
   },
   {
    "id": "dungeon1_001875",
@@ -762,7 +838,9 @@
    "jp": "もしかして、すごい人なのっ？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon1_0018a0",
@@ -774,7 +852,8 @@
    "jp": "のわあああぁぁ！！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_0018bc",
@@ -786,7 +865,8 @@
    "jp": "わしの冒険もここまでか～っ！？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_0018a0"
   },
   {
    "id": "dungeon1_0018ea",
@@ -798,7 +878,9 @@
    "jp": "ま　た　お　ま　え　か　！　？",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "lines": 1
   },
   {
    "id": "dungeon1_001918",
@@ -810,7 +892,8 @@
    "jp": "しかし、娘の誕生日プレゼントの花だけは",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_001952",
@@ -822,7 +905,8 @@
    "jp": "絶対持って帰らねば～っ！！！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001918"
   },
   {
    "id": "dungeon1_00197d",
@@ -834,7 +918,9 @@
    "jp": "‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon1_001987",
@@ -845,7 +931,9 @@
    "jp": "助太刀するぜ、勇者のおじさん！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon1_0019b5",
@@ -857,7 +945,8 @@
    "jp": "よくやった！　わしとお前、二人の勇者が",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_0019ef",
@@ -869,7 +958,8 @@
    "jp": "力を合わせれば無敵だなっ！！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_0019b5"
   },
   {
    "id": "dungeon1_001a1a",
@@ -881,7 +971,9 @@
    "jp": "おじさん、何もしてないじゃん‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "lines": 1
   },
   {
    "id": "dungeon1_001a4e",
@@ -893,7 +985,8 @@
    "jp": "お前たちのような若き力が育っているのなら",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_001a8b",
@@ -905,7 +998,8 @@
    "jp": "わしも安心して引退できるわい‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001a4e"
   },
   {
    "id": "dungeon1_001abc",
@@ -917,7 +1011,8 @@
    "jp": "後は任せたぞ、次代の勇者よ！！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者"
   },
   {
    "id": "dungeon1_001aea",
@@ -929,7 +1024,8 @@
    "jp": "では、さらばじゃ！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001abc"
   },
   {
    "id": "dungeon1_001b06",
@@ -941,7 +1037,9 @@
    "jp": "わーっはっはっはっは！！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "自称・勇者",
+   "lines": 1
   },
   {
    "id": "dungeon1_001b2b",
@@ -953,7 +1051,8 @@
    "jp": "最初から最後まで、クライマックスな男で",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "dungeon1_001b65",
@@ -965,7 +1064,8 @@
    "jp": "あったのう‥‥‥",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001b2b"
   },
   {
    "id": "dungeon1_001b7e",
@@ -976,7 +1076,8 @@
    "jp": "いいんじゃないかな　これで、娘さんも",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "dungeon1_001bb5",
@@ -987,7 +1088,8 @@
    "jp": "心配しなくてすむと思うしさ",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001b7e"
   },
   {
    "id": "dungeon1_001bdd",
@@ -998,7 +1100,9 @@
    "jp": "助太刀するよ、勇者のおじさん！",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "lines": 1
   },
   {
    "id": "dungeon1_001c0b",
@@ -1009,7 +1113,8 @@
    "jp": "うん　でもこれからは",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "dungeon1_001c2a",
@@ -1020,7 +1125,8 @@
    "jp": "娘さんも心配しなくてすむよね",
    "en": "",
    "box": "dungeon1_line",
-   "status": "todo"
+   "status": "todo",
+   "page": "dungeon1_001c0b"
   }
  ]
 }

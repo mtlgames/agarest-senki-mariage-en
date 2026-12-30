@@ -13,7 +13,9 @@
    "jp": "先生！　先生、リフルだヨっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5583
   },
   {
    "id": "vm148_000a72",
@@ -24,7 +26,9 @@
    "jp": "おやおや‥‥‥しくじった品は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5584
   },
   {
    "id": "vm148_000a9e",
@@ -35,7 +39,8 @@
    "jp": "もう取り返せたのですかね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_000a72"
   },
   {
    "id": "vm148_000ac6",
@@ -46,7 +51,8 @@
    "jp": "‥‥‥んん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm148_000ada",
@@ -57,7 +63,8 @@
    "jp": "あんたが、この子に盗みをさせた張本人か？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm148_000b18",
@@ -68,7 +75,9 @@
    "jp": "おやおや、困りますねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5585
   },
   {
    "id": "vm148_000b3a",
@@ -79,7 +88,8 @@
    "jp": "関係のない人を連れてくるなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_000b18"
   },
   {
    "id": "vm148_000b68",
@@ -90,7 +100,9 @@
    "jp": "こんなことをしたら、どうなるか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5586
   },
   {
    "id": "vm148_000b96",
@@ -101,7 +113,8 @@
    "jp": "くどく言い含めておいたというのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_000b68"
   },
   {
    "id": "vm148_000bc8",
@@ -112,7 +125,8 @@
    "jp": "これでは‥‥‥あの子の治療はできませんよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm148_000c08",
@@ -123,7 +137,9 @@
    "jp": "そ、それハ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5588
   },
   {
    "id": "vm148_000c24",
@@ -134,7 +150,8 @@
    "jp": "そうやって、この子をおどかして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm148_000c52",
@@ -145,7 +162,8 @@
    "jp": "口止めさせていたのね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_000c24"
   },
   {
    "id": "vm148_000c7a",
@@ -156,7 +174,8 @@
    "jp": "ひどいヤツなのだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm148_000c96",
@@ -167,7 +186,9 @@
    "jp": "ぶはははっ、なんという言いがかりを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5590
   },
   {
    "id": "vm148_000cca",
@@ -178,7 +199,8 @@
    "jp": "非合法とはいえ、私は医者なのですよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_000c96"
   },
   {
    "id": "vm148_000cfe",
@@ -189,7 +211,8 @@
    "jp": "治療に対しての正当な報酬を求めて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm148_000d30",
@@ -200,7 +223,8 @@
    "jp": "なにがいけないと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_000cfe"
   },
   {
    "id": "vm148_000d52",
@@ -211,7 +235,8 @@
    "jp": "‥‥‥なら、どうして放置してるんです？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm148_000d8c",
@@ -222,7 +247,9 @@
    "jp": "は？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5591
   },
   {
    "id": "vm148_000d94",
@@ -233,7 +260,8 @@
    "jp": "あの子にかけられた呪いは、日に日に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm148_000dc8",
@@ -244,7 +272,8 @@
    "jp": "侵蝕をしていく、そういう類のものです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_000d94"
   },
   {
    "id": "vm148_000e00",
@@ -255,7 +284,8 @@
    "jp": "本気で治そうと思うのなら、対抗処置を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm148_000e38",
@@ -266,7 +296,8 @@
    "jp": "とって、悪化を防ぐのが筋でしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_000e00"
   },
   {
    "id": "vm148_000e6c",
@@ -277,7 +308,9 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5592
   },
   {
    "id": "vm148_000e74",
@@ -288,7 +321,9 @@
    "jp": "し、素人が‥‥‥知った口を‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5593
   },
   {
    "id": "vm148_000ea6",
@@ -299,7 +334,8 @@
    "jp": "素人じゃないから、わかるんです！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm148_000ed8",
@@ -310,7 +346,8 @@
    "jp": "ファルシアは、慈神アルマナさまの教会で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm148_000f12",
@@ -321,7 +358,8 @@
    "jp": "修行した、れっきとした尼僧だよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_000ed8"
   },
   {
    "id": "vm148_000f40",
@@ -332,7 +370,8 @@
    "jp": "生半可な言い逃れは通じない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm148_000f68",
@@ -343,7 +382,8 @@
    "jp": "そういうことだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_000f40"
   },
   {
    "id": "vm148_000f7e",
@@ -354,7 +394,9 @@
    "jp": "先生‥‥‥それじゃア、やっぱリ‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5594
   },
   {
    "id": "vm148_000fb8",
@@ -365,7 +407,9 @@
    "jp": "くふ‥‥‥っ、ぐふふふふ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5595
   },
   {
    "id": "vm148_000fea",
@@ -376,7 +420,8 @@
    "jp": "ぶひっ、ぶひひひひひひひひ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_000fb8"
   },
   {
    "id": "vm148_00101e",
@@ -387,7 +432,9 @@
    "jp": "この笑い方‥‥‥まさか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5596
   },
   {
    "id": "vm148_001046",
@@ -398,7 +445,9 @@
    "jp": "ブハハハハハハッ！　よくぞ見破ったな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5597
   },
   {
    "id": "vm148_00107e",
@@ -409,7 +458,8 @@
    "jp": "虹の剣の「勇者」と、その仲間たちよ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_001046"
   },
   {
    "id": "vm148_0010b8",
@@ -420,7 +470,9 @@
    "jp": "出たなーっ、「BUTCHER」ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5598
   },
   {
    "id": "vm148_0010e2",
@@ -431,7 +483,9 @@
    "jp": "ぶっちゃー、とな？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5599
   },
   {
    "id": "vm148_001104",
@@ -442,7 +496,8 @@
    "jp": "魔①とは別口で、世界征服を企む",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm148_001132",
@@ -453,7 +508,8 @@
    "jp": "悪の秘密結社よ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_001104"
   },
   {
    "id": "vm148_001152",
@@ -464,7 +520,8 @@
    "jp": "ナリはあんなだけど、本気で人類抹殺を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm148_00118a",
@@ -475,7 +532,8 @@
    "jp": "企むような連中なの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_001152"
   },
   {
    "id": "vm148_0011a6",
@@ -486,7 +544,9 @@
    "jp": "ほう‥‥‥この世界の、我が同類か",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 5601
   },
   {
    "id": "vm148_0011d8",
@@ -497,7 +557,8 @@
    "jp": "ちょ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm148_0011e6",
@@ -508,7 +569,8 @@
    "jp": "目くじらをたてるでない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm148_001208",
@@ -519,7 +581,8 @@
    "jp": "ただ、事実を述べただけじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_0011e6"
   },
   {
    "id": "vm148_001230",
@@ -530,7 +593,8 @@
    "jp": "あのような輩と手を組むのは、わらわの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm148_001268",
@@ -541,7 +605,8 @@
    "jp": "美的感覚からして、お断りしますじゃ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_001230"
   },
   {
    "id": "vm148_0012a0",
@@ -552,7 +617,9 @@
    "jp": "行動隊長パストラム‥‥‥だったな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5602
   },
   {
    "id": "vm148_0012d4",
@@ -563,7 +630,8 @@
    "jp": "世界征服を企むお前たちが、どうして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm148_001308",
@@ -574,7 +642,8 @@
    "jp": "こんな詐欺まがいのことをする！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_0012d4"
   },
   {
    "id": "vm148_00133a",
@@ -585,7 +654,9 @@
    "jp": "ぶははははっ！　そのための資金稼ぎよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5603
   },
   {
    "id": "vm148_001372",
@@ -596,7 +667,8 @@
    "jp": "しかも、そやつに命じて、盗んでこさせた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm148_0013ac",
@@ -607,7 +679,8 @@
    "jp": "品々は、ただ高級品なだけではないぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_001372"
   },
   {
    "id": "vm148_0013e4",
@@ -618,7 +691,8 @@
    "jp": "いずれもみな、なんらかの魔力を帯びた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm148_00141c",
@@ -629,7 +703,8 @@
    "jp": "可能性のあった品々ばかり‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_0013e4"
   },
   {
    "id": "vm148_00144a",
@@ -640,7 +715,9 @@
    "jp": "なんですって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5604
   },
   {
    "id": "vm148_001466",
@@ -651,7 +728,8 @@
    "jp": "調べてみたが、中には我らの大作戦に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm148_00149a",
@@ -662,7 +740,8 @@
    "jp": "役立ちそうなものもあったわい！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_001466"
   },
   {
    "id": "vm148_0014c8",
@@ -673,7 +752,9 @@
    "jp": "ぶひぃーっはっはっは！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5605
   },
   {
    "id": "vm148_0014ee",
@@ -684,7 +765,9 @@
    "jp": "そんナ！？　リフルが盗んだ品物ガ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5606
   },
   {
    "id": "vm148_001520",
@@ -695,7 +778,8 @@
    "jp": "もっと、悪いことのためニ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_0014ee"
   },
   {
    "id": "vm148_00154e",
@@ -706,7 +790,9 @@
    "jp": "許さないぞ「BUTCHER」！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5607
   },
   {
    "id": "vm148_00156e",
@@ -717,7 +803,8 @@
    "jp": "そんなことは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm148_00154e"
   },
   {
    "id": "vm148_00158a",
@@ -728,7 +815,9 @@
    "jp": "俺たちがさせない！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5608
   },
   {
    "id": "vm148_0015a6",
@@ -739,7 +828,9 @@
    "jp": "戦闘員の野郎共ッ、出てこいやぁッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 5609
   },
   {
    "id": "vm148_0015de",
@@ -750,7 +841,9 @@
    "jp": "ブヒイイィィ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 7078
   }
  ]
 }

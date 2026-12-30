@@ -13,7 +13,9 @@
    "jp": "よし、なんとか間に合った！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5814
   },
   {
    "id": "vm156_0007b6",
@@ -24,7 +26,8 @@
    "jp": "さすが、噴火寸前の火口ですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm156_0007e2",
@@ -35,7 +38,8 @@
    "jp": "この距離でも、ものすごい熱さです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm156_0007b6"
   },
   {
    "id": "vm156_000814",
@@ -46,7 +50,9 @@
    "jp": "うわワ、ぐつぐつ泡だってル‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5815
   },
   {
    "id": "vm156_000846",
@@ -57,7 +63,8 @@
    "jp": "今にも爆発しそうだよォ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm156_000814"
   },
   {
    "id": "vm156_000872",
@@ -68,7 +75,9 @@
    "jp": "どう、キュプラ？　いけそう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 5816
   },
   {
    "id": "vm156_00089e",
@@ -79,7 +88,9 @@
    "jp": "えぇと‥‥‥念を押されると、なんだか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5817
   },
   {
    "id": "vm156_0008d6",
@@ -90,7 +101,8 @@
    "jp": "自信なくなってきちゃうけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm156_00089e"
   },
   {
    "id": "vm156_000908",
@@ -101,7 +113,9 @@
    "jp": "だいじょうぶなのだ！　キュプラの細工の腕は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5818
   },
   {
    "id": "vm156_000948",
@@ -112,7 +126,8 @@
    "jp": "世界で一番すっごいんだから♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm156_000908"
   },
   {
    "id": "vm156_000974",
@@ -123,7 +138,8 @@
    "jp": "さらに、みんなで力を合わせたんだもんね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm156_0009ae",
@@ -134,7 +150,8 @@
    "jp": "きっと上手くいくって、薫華は思うぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm156_000974"
   },
   {
    "id": "vm156_0009e2",
@@ -145,7 +162,9 @@
    "jp": "薫華ちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5819
   },
   {
    "id": "vm156_0009fc",
@@ -156,7 +175,8 @@
    "jp": "俺たちは、今やれることをやるしかないんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm156_000a3a",
@@ -167,7 +187,8 @@
    "jp": "うまくいかなかったとしても、その時は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm156_0009fc"
   },
   {
    "id": "vm156_000a72",
@@ -178,7 +199,8 @@
    "jp": "次にできることをやればいいだけさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm156_000aa4",
@@ -189,7 +211,8 @@
    "jp": "だからキュプラ、一人で背負い込むなよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm156_000a72"
   },
   {
    "id": "vm156_000ade",
@@ -200,7 +223,9 @@
    "jp": "‥‥‥わかったわ　私、がんばるっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 5820
   },
   {
    "id": "vm156_000b12",
@@ -211,7 +236,9 @@
    "jp": "センサーに反応あり！　上空より、急降下接近",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 5822
   },
   {
    "id": "vm156_000b52",
@@ -222,7 +249,8 @@
    "jp": "してくる巨大な生命反応を確認‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm156_000b12"
   },
   {
    "id": "vm156_000b86",
@@ -233,7 +261,8 @@
    "jp": "やはり、ちょっかいをかけてきよったか！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm156_000bc0",
@@ -244,7 +273,9 @@
    "jp": "ギシャアアァ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 5823
   },
   {
    "id": "vm156_000be0",
@@ -255,7 +286,8 @@
    "jp": "そりゃまあ、邪魔しにでてくるわよね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm156_000c14",
@@ -266,7 +298,9 @@
    "jp": "もウっ、いやがらせもほどほどにしといテ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 5824
   },
   {
    "id": "vm156_000c4e",
@@ -277,7 +311,8 @@
    "jp": "欲しいのニぃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm156_000c14"
   },
   {
    "id": "vm156_000c6a",
@@ -288,7 +323,8 @@
    "jp": "倒すしか、なさそうですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm156_000c90",
@@ -299,7 +335,9 @@
    "jp": "ああ、迷ってる時間も惜しい！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5825
   },
   {
    "id": "vm156_000cbc",
@@ -310,7 +348,9 @@
    "jp": "超とっきゅーで、やっつけるのだぁ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5826
   }
  ]
 }

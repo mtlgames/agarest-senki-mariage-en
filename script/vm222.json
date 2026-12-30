@@ -90,7 +90,9 @@
    "jp": "パニーニャ、ちょっと聞いていいかな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8575
   },
   {
    "id": "vm222_0007ec",
@@ -101,7 +103,9 @@
    "jp": "なぁに、真面目な顔して？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8576
   },
   {
    "id": "vm222_000812",
@@ -112,7 +116,8 @@
    "jp": "パニーニャが、羽衣の乙女になったきっかけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm222_000850",
@@ -123,7 +128,8 @@
    "jp": "聞かせてほしいんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000812"
   },
   {
    "id": "vm222_00086c",
@@ -134,7 +140,9 @@
    "jp": "むぅ‥‥‥ついに、その話題に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8577
   },
   {
    "id": "vm222_000898",
@@ -145,7 +153,8 @@
    "jp": "触れられちゃったかぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_00086c"
   },
   {
    "id": "vm222_0008c0",
@@ -156,7 +165,8 @@
    "jp": "興味本位で聞いただけだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm222_0008e8",
@@ -167,7 +177,8 @@
    "jp": "無理に話さなくたっていいんだぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_0008c0"
   },
   {
    "id": "vm222_000916",
@@ -178,7 +189,8 @@
    "jp": "別にそこまでデリケートな話じゃないわよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000950",
@@ -189,7 +201,8 @@
    "jp": "ただ、今になって思い返すとね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000916"
   },
   {
    "id": "vm222_00097c",
@@ -200,7 +213,8 @@
    "jp": "若さゆえのアレとかで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_00099c",
@@ -211,7 +225,8 @@
    "jp": "ちょっぴり恥ずかしいってだけよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_00097c"
   },
   {
    "id": "vm222_0009ca",
@@ -222,7 +237,8 @@
    "jp": "そ、そうなのか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm222_0009ea",
@@ -233,7 +249,8 @@
    "jp": "まあ、レインにはいつか話しておこうと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000a22",
@@ -244,7 +261,8 @@
    "jp": "思ってたから、いい機会かもね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_0009ea"
   },
   {
    "id": "vm222_000a4e",
@@ -255,7 +273,8 @@
    "jp": "私はね‥‥‥自分が「乙女」になるって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000a86",
@@ -266,7 +285,8 @@
    "jp": "あらかじめ、知っていた変わり種なの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000a4e"
   },
   {
    "id": "vm222_000aba",
@@ -277,7 +297,8 @@
    "jp": "そうなのか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm222_000ad0",
@@ -288,7 +309,8 @@
    "jp": "うん、精霊たちが予知して",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000af6",
@@ -299,7 +321,8 @@
    "jp": "「報せて」くれたのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000ad0"
   },
   {
    "id": "vm222_000b16",
@@ -310,7 +333,8 @@
    "jp": "びっくりもしたけど、昔の私って、妙に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000b4e",
@@ -321,7 +345,8 @@
    "jp": "生真面目な性格だったから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000b16"
   },
   {
    "id": "vm222_000b7c",
@@ -332,7 +357,8 @@
    "jp": "え！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm222_000b86",
@@ -343,7 +369,9 @@
    "jp": "‥‥‥話、やめちゃうわよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8578
   },
   {
    "id": "vm222_000bae",
@@ -354,7 +382,8 @@
    "jp": "いや、ゴメン‥‥‥続けてくれ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm222_000bda",
@@ -365,7 +394,9 @@
    "jp": "コホン！　とにかく、昔の私はそれを深刻に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8579
   },
   {
    "id": "vm222_000c18",
@@ -376,7 +407,8 @@
    "jp": "受け止めて、密かに鍛錬を始めたのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000bda"
   },
   {
    "id": "vm222_000c4c",
@@ -387,7 +419,8 @@
    "jp": "戦い方とか魔術とか、生きていくための知恵や",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000c8c",
@@ -398,7 +431,8 @@
    "jp": "世界の色々な知識を学んだりとか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000c4c"
   },
   {
    "id": "vm222_000cc4",
@@ -409,7 +443,8 @@
    "jp": "「旅団」はうってつけの場所だったわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000cf8",
@@ -420,7 +455,8 @@
    "jp": "本当にたくさんのことを学べたもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000cc4"
   },
   {
    "id": "vm222_000d2a",
@@ -431,7 +467,8 @@
    "jp": "でもって‥‥‥自信をつけた私は、実戦で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000d64",
@@ -442,7 +479,8 @@
    "jp": "それを試すために、魔物退治の旅に出たのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000d2a"
   },
   {
    "id": "vm222_000da2",
@@ -453,7 +491,8 @@
    "jp": "それが前に言ってた、ひとりで魔物と戦う旅",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm222_000de0",
@@ -464,7 +503,8 @@
    "jp": "をしてたってヤツか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000da2"
   },
   {
    "id": "vm222_000e06",
@@ -475,7 +515,8 @@
    "jp": "いやあ、思い返すと恥ずかしいよねぇ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000e3e",
@@ -486,7 +527,8 @@
    "jp": "おかしな使命感に燃えちゃってさぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000e06"
   },
   {
    "id": "vm222_000e70",
@@ -497,7 +539,9 @@
    "jp": "でもね、そのおかげで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8580
   },
   {
    "id": "vm222_000e98",
@@ -508,7 +552,8 @@
    "jp": "「旅団」が魔物に襲われた時、私は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000eca",
@@ -519,7 +564,8 @@
    "jp": "みんなを守ることができたの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000e98"
   },
   {
    "id": "vm222_000ef2",
@@ -530,7 +576,8 @@
    "jp": "その時、イーリスさまのお告げを受けて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000f2a",
@@ -541,7 +588,8 @@
    "jp": "「羽衣」を初めてまとうことになった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000ef2"
   },
   {
    "id": "vm222_000f5e",
@@ -552,7 +600,8 @@
    "jp": "これが、私が「乙女」になるまでのお話よ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_000f98",
@@ -563,7 +612,8 @@
    "jp": "なんていうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm222_000fb4",
@@ -574,7 +624,8 @@
    "jp": "やっぱ、パニーニャはすごいな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000f98"
   },
   {
    "id": "vm222_000fe0",
@@ -585,7 +636,8 @@
    "jp": "いつかそうなるってわかっていても、努力を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm222_00101e",
@@ -596,7 +648,8 @@
    "jp": "続けるなんて、なかなかできないことだぜ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_000fe0"
   },
   {
    "id": "vm222_001058",
@@ -607,7 +660,8 @@
    "jp": "なに言ってるのやら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_00107e",
@@ -618,7 +672,8 @@
    "jp": "「勇者」さまだって、同じでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_001058"
   },
   {
    "id": "vm222_0010b0",
@@ -629,7 +684,8 @@
    "jp": "お父さまたちの遺志を継いで、今日まで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_0010e8",
@@ -640,7 +696,8 @@
    "jp": "ひたすら修行を積んできたんじゃない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_0010b0"
   },
   {
    "id": "vm222_00111c",
@@ -651,7 +708,8 @@
    "jp": "あ、そうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm222_001136",
@@ -662,7 +720,8 @@
    "jp": "当たり前すぎて、忘れてた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_00111c"
   },
   {
    "id": "vm222_001164",
@@ -673,7 +732,8 @@
    "jp": "まったく‥‥‥まあ、私の場合も同じよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_00119c",
@@ -684,7 +744,8 @@
    "jp": "当たり前のことを、当たり前にしてただけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_001164"
   },
   {
    "id": "vm222_0011d6",
@@ -695,7 +756,8 @@
    "jp": "だから「乙女」になるってことに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_001204",
@@ -706,7 +768,8 @@
    "jp": "特別な気概とかはなかったワケ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_0011d6"
   },
   {
    "id": "vm222_001230",
@@ -717,7 +780,8 @@
    "jp": "つまんなくて、ごめんなさいね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_00125c",
@@ -728,7 +792,8 @@
    "jp": "いや、聞かせてもらってよかったよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm222_00128e",
@@ -739,7 +804,8 @@
    "jp": "まあ、首尾よく魔①を倒したらさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm222_0012bc",
@@ -750,7 +816,8 @@
    "jp": "今まで、はりきりすぎちゃってたぶんだけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_00128e"
   },
   {
    "id": "vm222_0012f6",
@@ -761,7 +828,9 @@
    "jp": "のんびりダラダラ過ごしたいなぁ‥‥‥って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8581
   },
   {
    "id": "vm222_001334",
@@ -772,7 +841,8 @@
    "jp": "今のところは、それが今後の野望ね♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm222_0012f6"
   },
   {
    "id": "vm222_001368",
@@ -783,7 +853,8 @@
    "jp": "ははっ、パニーニャらしいな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

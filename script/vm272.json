@@ -13,7 +13,9 @@
    "jp": "きゃあああああああっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10083
   },
   {
    "id": "vm272_0009e6",
@@ -24,7 +26,8 @@
    "jp": "ファルシア、どうした！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm272_000a0c",
@@ -35,7 +38,8 @@
    "jp": "あ‥‥‥あ‥‥‥壺の蓋に‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm272_000a3a",
@@ -46,7 +50,8 @@
    "jp": "すごく、おっきなクモがいるの！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm272_000a68",
@@ -57,7 +62,8 @@
    "jp": "こわくて、お砂糖が取れないよぉ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm272_000a3a"
   },
   {
    "id": "vm272_000a9c",
@@ -68,7 +74,8 @@
    "jp": "お、ホントだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm272_000ab8",
@@ -79,7 +86,8 @@
    "jp": "結構、でっかいなあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm272_000a9c"
   },
   {
    "id": "vm272_000ad4",
@@ -90,7 +98,8 @@
    "jp": "か、感心してないで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm272_000afa",
@@ -101,7 +110,8 @@
    "jp": "早く、どっかにやってぇ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm272_000ad4"
   },
   {
    "id": "vm272_000b22",
@@ -112,7 +122,8 @@
    "jp": "はいはい、わかったから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm272_000b44",
@@ -123,7 +134,8 @@
    "jp": "落ち着けって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm272_000b22"
   },
   {
    "id": "vm272_000b60",
@@ -134,7 +146,9 @@
    "jp": "はぁ‥‥‥一時はどうなることかと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10084
   },
   {
    "id": "vm272_000b92",
@@ -145,7 +159,8 @@
    "jp": "思っちゃった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm272_000b60"
   },
   {
    "id": "vm272_000bae",
@@ -156,7 +171,8 @@
    "jp": "でもさ、あれよりもっとでっかい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm272_000bdc",
@@ -167,7 +183,8 @@
    "jp": "クモの魔物とかとも戦ってきたのに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm272_000bae"
   },
   {
    "id": "vm272_000c0e",
@@ -178,7 +195,8 @@
    "jp": "なんでこわいんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm272_000c2a",
@@ -189,7 +207,8 @@
    "jp": "魔物は魔物だもんっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm272_000c4a",
@@ -200,7 +219,8 @@
    "jp": "本物のクモとは違うもんっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm272_000c2a"
   },
   {
    "id": "vm272_000c76",
@@ -211,7 +231,8 @@
    "jp": "いや、その区別はおかしいだろ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm272_000ca2",
@@ -222,7 +243,9 @@
    "jp": "レインの意地悪‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 10085
   },
   {
    "id": "vm272_000cc2",
@@ -233,7 +256,8 @@
    "jp": "そういうこと言うんだったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm272_000ca2"
   },
   {
    "id": "vm272_000cea",
@@ -244,7 +268,8 @@
    "jp": "今から砂糖漬けにする予定の杏は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm272_000d18",
@@ -255,7 +280,8 @@
    "jp": "ひと口だって、わけてあげないから！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm272_000cea"
   },
   {
    "id": "vm272_000d4c",
@@ -266,7 +292,8 @@
    "jp": "えぇーっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm272_000d60",
@@ -277,7 +304,8 @@
    "jp": "その仕返しはひどすぎだろ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm272_000d4c"
   },
   {
    "id": "vm272_000d8c",
@@ -288,7 +316,8 @@
    "jp": "ふーんだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm272_000d9c",
@@ -299,7 +328,8 @@
    "jp": "（ちょっと、からかいすぎたか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm272_000dc8",
@@ -310,7 +340,8 @@
    "jp": "　あとで、お怒りを解かないとな）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm272_000d9c"
   }
  ]
 }

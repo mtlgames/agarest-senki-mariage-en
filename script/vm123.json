@@ -13,7 +13,9 @@
    "jp": "ここを通るがよい　最短距離じゃぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 7569
   },
   {
    "id": "vm123_000642",
@@ -24,7 +26,8 @@
    "jp": "でも、こんなに茨がはびこってたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm123_000674",
@@ -35,7 +38,8 @@
    "jp": "通れないよ‥‥‥他から迂回していこう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm123_000642"
   },
   {
    "id": "vm123_0006ac",
@@ -46,7 +50,8 @@
    "jp": "この程度の雑草がはびこるだけで通れぬ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm123_0006e4",
@@ -57,7 +62,8 @@
    "jp": "とは‥‥‥人間とは何と脆弱なことじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm123_0006ac"
   },
   {
    "id": "vm123_00071c",
@@ -68,7 +74,8 @@
    "jp": "はぁっ‥‥‥仕方がない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm123_00073e",
@@ -79,7 +86,8 @@
    "jp": "Ａ－ＫＵＭＡ、行くがよいぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm123_00071c"
   },
   {
    "id": "vm123_000766",
@@ -90,7 +98,9 @@
    "jp": "承りました、御主人様",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7570
   },
   {
    "id": "vm123_000786",
@@ -101,7 +111,8 @@
    "jp": "Ａ－ＫＵＭＡの首尾をご覧くださいませ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm123_000766"
   },
   {
    "id": "vm123_0007be",
@@ -112,7 +123,9 @@
    "jp": "わぁっ！？　飛んだぞっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7571
   },
   {
    "id": "vm123_0007e4",
@@ -123,7 +136,8 @@
    "jp": "私、爆風のせいで全然見えませんでした",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm123_00081c",
@@ -134,7 +148,8 @@
    "jp": "‥‥‥あー、見たくない見たくない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm123_00084e",
@@ -145,7 +160,8 @@
    "jp": "人間ども、わらわの善意に感謝するがよい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm123_000888",
@@ -156,7 +172,8 @@
    "jp": "ほどなく道は通れようほどに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm123_00084e"
   },
   {
    "id": "vm123_0008b0",
@@ -167,7 +184,8 @@
    "jp": "感謝すべきだとわかってるけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm123_0008e4",
@@ -178,7 +196,8 @@
    "jp": "何故だ、何故こんな理不尽な気分が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm123_0008b0"
   },
   {
    "id": "vm123_00091e",
@@ -189,7 +208,9 @@
    "jp": "皆様、開通でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7572
   },
   {
    "id": "vm123_000940",
@@ -200,7 +221,8 @@
    "jp": "何をやってきたんだ～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm123_000966",
@@ -211,7 +233,8 @@
    "jp": "それは、皆様の心の中にのみ残っていれば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm123_0009a0",
@@ -222,7 +245,8 @@
    "jp": "よいことです‥‥‥参りましょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm123_000966"
   },
   {
    "id": "vm123_0009ce",
@@ -233,7 +257,8 @@
    "jp": "ああ、これでお洋服を茨で引っかけずに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm123_000a06",
@@ -244,7 +269,8 @@
    "jp": "済むわ♪　本当によかった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm123_0009ce"
   },
   {
    "id": "vm123_000a34",
@@ -255,7 +281,8 @@
    "jp": "みんな、残ってる茨に羽衣を引っかけない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm123_000a6e",
@@ -266,7 +293,8 @@
    "jp": "ように気をつけてね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm123_000a34"
   },
   {
    "id": "vm123_000a8a",
@@ -277,7 +305,8 @@
    "jp": "キュプラ‥‥‥あんたも大概よね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   }
  ]
 }

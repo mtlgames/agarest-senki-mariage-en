@@ -13,7 +13,9 @@
    "jp": "うおっ！？　あ、危な‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18037
   },
   {
    "id": "vm429_000706",
@@ -24,7 +26,9 @@
    "jp": "きゃっ！？　あ、危な‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17191
   },
   {
    "id": "vm429_000734",
@@ -35,7 +39,8 @@
    "jp": "また落石‥‥‥これは、想像以上に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm429_000766",
@@ -46,7 +51,8 @@
    "jp": "地盤が脆くなっているようですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000734"
   },
   {
    "id": "vm429_000794",
@@ -57,7 +63,8 @@
    "jp": "でも、元々は坑道だったんでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm429_0007c6",
@@ -68,7 +75,9 @@
    "jp": "こんなに不安定な場所で、今まで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18109
   },
   {
    "id": "vm429_0007f4",
@@ -79,7 +88,8 @@
    "jp": "採掘してたなんて、理解できないよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_0007c6"
   },
   {
    "id": "vm429_000826",
@@ -90,7 +100,8 @@
    "jp": "原因は、多分‥‥‥魔物のせい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm429_000854",
@@ -101,7 +112,8 @@
    "jp": "正確には、アリオトから逃げる人々と",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm429_000888",
@@ -112,7 +124,8 @@
    "jp": "それを追いかけてきた魔物たちとの間で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000854"
   },
   {
    "id": "vm429_0008c0",
@@ -123,7 +136,8 @@
    "jp": "激しい追撃戦が繰り広げられたから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm429_0008f2",
@@ -134,7 +148,8 @@
    "jp": "記録では、そう伝わっているわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_0008c0"
   },
   {
    "id": "vm429_00091e",
@@ -145,7 +160,8 @@
    "jp": "私たちのような「①器」も持たず",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm429_00094c",
@@ -156,7 +172,8 @@
    "jp": "よく立ち向かえたものですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_00091e"
   },
   {
    "id": "vm429_000974",
@@ -167,7 +184,8 @@
    "jp": "そうね‥‥‥だから、しんがりを守った",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm429_0009ac",
@@ -178,7 +196,8 @@
    "jp": "勇敢な戦士たちは、代わりに命を賭けた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000974"
   },
   {
    "id": "vm429_0009e4",
@@ -189,7 +208,8 @@
    "jp": "戦う術をもたぬ人々を外まで逃がした後",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm429_000a1c",
@@ -200,7 +220,8 @@
    "jp": "彼らは、落石によって出口を塞ぐことで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_0009e4"
   },
   {
    "id": "vm429_000a54",
@@ -211,7 +232,8 @@
    "jp": "魔物の追撃を完全に断ったのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm429_000a80",
@@ -222,7 +244,9 @@
    "jp": "な！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17257
   },
   {
    "id": "vm429_000a8a",
@@ -233,7 +257,9 @@
    "jp": "それじゃあ、その人たちは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 17153
   },
   {
    "id": "vm429_000ab8",
@@ -244,7 +270,8 @@
    "jp": "時を経て、魔①の脅威が沈静化し",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm429_000ae6",
@@ -255,7 +282,8 @@
    "jp": "崩落した岩盤が取り去られた時には",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000ab8"
   },
   {
    "id": "vm429_000b18",
@@ -266,7 +294,8 @@
    "jp": "みな、出口を背に守るようにして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm429_000b46",
@@ -277,7 +306,8 @@
    "jp": "息絶えていたそうよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000b18"
   },
   {
    "id": "vm429_000b6c",
@@ -288,7 +318,8 @@
    "jp": "多くの魔物たちの死骸と共に、ね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm429_000b9a",
@@ -299,7 +330,8 @@
    "jp": "凄まじくて‥‥‥痛ましい話‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm429_000bcc",
@@ -310,7 +342,8 @@
    "jp": "本当の「勇者」だったんだろうな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm429_000bfa",
@@ -321,7 +354,8 @@
    "jp": "きっと、その人たちは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000bcc"
   },
   {
    "id": "vm429_000c22",
@@ -332,7 +366,8 @@
    "jp": "本当の「勇者」だったんだろうね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm429_000c50",
@@ -343,7 +378,8 @@
    "jp": "きっと、その人たちは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000c22"
   },
   {
    "id": "vm429_000c78",
@@ -354,7 +390,8 @@
    "jp": "選ばれたからとか、特別な力があるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm429_000cb0",
@@ -365,7 +402,8 @@
    "jp": "とか、そういうことじゃなくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000c78"
   },
   {
    "id": "vm429_000cdc",
@@ -376,7 +414,8 @@
    "jp": "目の前の人々を守るために、自分たちで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm429_000d14",
@@ -387,7 +426,8 @@
    "jp": "できることの全てをやり尽くしたんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000cdc"
   },
   {
    "id": "vm429_000d48",
@@ -398,7 +438,9 @@
    "jp": "俺は‥‥‥尊敬するよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18038
   },
   {
    "id": "vm429_000d70",
@@ -409,7 +451,9 @@
    "jp": "あたし‥‥‥尊敬するよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17192
   },
   {
    "id": "vm429_000d9c",
@@ -420,7 +464,9 @@
    "jp": "ですね‥‥‥その心根、見習わねば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 18039
   },
   {
    "id": "vm429_000dce",
@@ -431,7 +477,8 @@
    "jp": "だからといって、命の賭け時を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm429_000dfa",
@@ -442,7 +489,8 @@
    "jp": "見誤るではないぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000dce"
   },
   {
    "id": "vm429_000e16",
@@ -453,7 +501,8 @@
    "jp": "魔①打倒の道半ばで倒れては",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm429_000e3e",
@@ -464,7 +513,8 @@
    "jp": "それこそ本末転倒じゃからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000e16"
   },
   {
    "id": "vm429_000e66",
@@ -475,7 +525,8 @@
    "jp": "うん、わかってますって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm429_000e8c",
@@ -486,7 +537,8 @@
    "jp": "落石でぺちゃんことか、段差につまずいて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm429_000ec6",
@@ -497,7 +549,8 @@
    "jp": "転倒死とかは‥‥‥笑えない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000e8c"
   },
   {
    "id": "vm429_000ef2",
@@ -508,7 +561,8 @@
    "jp": "そういうことじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm429_000f0c",
@@ -519,7 +573,8 @@
    "jp": "Ａ－ＫＵＭＡよ、索敵は入念に頼むぞよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm429_000ef2"
   },
   {
    "id": "vm429_000f44",
@@ -530,7 +585,9 @@
    "jp": "了解しました、御主人様",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 18313
   }
  ]
 }

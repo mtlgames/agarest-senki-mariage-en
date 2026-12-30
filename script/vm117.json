@@ -13,7 +13,9 @@
    "jp": "お帰りなさいませ、お坊ちゃま、お嬢様",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7455
   },
   {
    "id": "vm117_00021a",
@@ -24,7 +26,8 @@
    "jp": "ずっとお待ちいたしておりました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm117_0001e2"
   },
   {
    "id": "vm117_000248",
@@ -35,7 +38,9 @@
    "jp": "では、御主人様のパーツを探すために",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7456
   },
   {
    "id": "vm117_00027c",
@@ -46,7 +51,8 @@
    "jp": "共に参りましょうか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm117_000248"
   }
  ]
 }

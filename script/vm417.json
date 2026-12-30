@@ -13,7 +13,9 @@
    "jp": "‥‥‥「宝珠」の気配だ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17039
   },
   {
    "id": "vm417_000482",
@@ -24,7 +26,9 @@
    "jp": "‥‥‥「宝珠」の気配‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17143
   },
   {
    "id": "vm417_0004aa",
@@ -35,7 +39,8 @@
    "jp": "よかった‥‥‥遠出した甲斐がありましたね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm417_0004e8",
@@ -46,7 +51,8 @@
    "jp": "でも‥‥‥今までより、ずっと気配が弱い",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm417_000522",
@@ -57,7 +63,8 @@
    "jp": "でも‥‥‥今までより、ずっと気配が弱い",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm417_00055c",
@@ -68,7 +75,8 @@
    "jp": "例によって、すぐ近くに魔物がいて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm417_00058e",
@@ -79,7 +87,8 @@
    "jp": "邪魔しているせいではないのですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm417_00055c"
   },
   {
    "id": "vm417_0005c2",
@@ -90,7 +99,8 @@
    "jp": "違和感とか、そういうレベルじゃないんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm417_0005fc",
@@ -101,7 +111,8 @@
    "jp": "「宝珠」そのものを呑みこむような‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm417_0005c2"
   },
   {
    "id": "vm417_000636",
@@ -112,7 +123,8 @@
    "jp": "違和感とか、そういうレベルじゃないの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm417_00066e",
@@ -123,7 +135,8 @@
    "jp": "「宝珠」そのものを呑みこむような‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm417_000636"
   },
   {
    "id": "vm417_0006a8",
@@ -134,7 +147,8 @@
    "jp": "だったら、呑みこまれちゃう前に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm417_0006d6",
@@ -145,7 +159,8 @@
    "jp": "急いで取りにいかなくっちゃ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm417_0006a8"
   },
   {
    "id": "vm417_000704",
@@ -156,7 +171,8 @@
    "jp": "急ぐが‥‥‥勝ち、かも？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm417_00072a",
@@ -167,7 +183,8 @@
    "jp": "ああ、そうしよう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm417_000746",
@@ -178,7 +195,8 @@
    "jp": "うん、そうしよう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm417_000762",
@@ -189,7 +207,9 @@
    "jp": "ドーズちゃん、もしかしたら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 17724
   },
   {
    "id": "vm417_000794",
@@ -200,7 +220,9 @@
    "jp": "ああ、わらわも同じことを考えておった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 17741
   },
   {
    "id": "vm417_0007cc",
@@ -211,7 +233,8 @@
    "jp": "あの時と‥‥‥よう似ておる‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm417_000794"
   },
   {
    "id": "vm417_0007fe",
@@ -222,7 +245,8 @@
    "jp": "胸騒ぎが‥‥‥止まらない‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm417_00082c",
@@ -233,7 +257,8 @@
    "jp": "Ａ－ＫＵＭＡよ、いざという時はまた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm417_000860",
@@ -244,7 +269,8 @@
    "jp": "おぬしに身体を張ってもらうぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm417_00082c"
   },
   {
    "id": "vm417_00088e",
@@ -255,7 +281,9 @@
    "jp": "承知いたしました、御主人様",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 18313
   }
  ]
 }

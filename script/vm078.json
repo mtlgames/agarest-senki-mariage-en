@@ -13,7 +13,9 @@
    "jp": "とりあえずは‥‥‥片づいた、か",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5020
   },
   {
    "id": "vm078_0008dc",
@@ -24,7 +26,9 @@
    "jp": "お疲れさまです、勇者さま",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5021
   },
   {
    "id": "vm078_000902",
@@ -35,7 +39,9 @@
    "jp": "ファルシアのほうこそ、ケガはないか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5022
   },
   {
    "id": "vm078_00093a",
@@ -46,7 +52,9 @@
    "jp": "へっちゃらです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5023
   },
   {
    "id": "vm078_000950",
@@ -57,7 +65,8 @@
    "jp": "だって、勇者さまが守ってくれたから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_00093a"
   },
   {
    "id": "vm078_000984",
@@ -68,7 +77,9 @@
    "jp": "その「勇者さま」って呼び方だけど、できたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5024
   },
   {
    "id": "vm078_0009c4",
@@ -79,7 +90,8 @@
    "jp": "ひかえてくれないかな？　なんていうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000984"
   },
   {
    "id": "vm078_000a04",
@@ -90,7 +102,9 @@
    "jp": "まだ、名前負けしてる気がしてるんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5025
   },
   {
    "id": "vm078_000a38",
@@ -101,7 +115,8 @@
    "jp": "らしいこと、まだひとつもできちゃいないし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000a04"
   },
   {
    "id": "vm078_000a76",
@@ -112,7 +127,9 @@
    "jp": "そんなことはないです！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5026
   },
   {
    "id": "vm078_000a98",
@@ -123,7 +140,8 @@
    "jp": "レインは、立派な勇者さまですよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000a76"
   },
   {
    "id": "vm078_000aca",
@@ -134,7 +152,9 @@
    "jp": "「姫①の羽衣」を纏う「乙女」の一人である",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5027
   },
   {
    "id": "vm078_000b08",
@@ -145,7 +165,8 @@
    "jp": "私にはわかります　貴方は、間違いなく勇者",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000aca"
   },
   {
    "id": "vm078_000b46",
@@ -156,7 +177,9 @@
    "jp": "その「虹の剣」で、この世界に平穏をもたらす",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5028
   },
   {
    "id": "vm078_000b86",
@@ -167,7 +190,8 @@
    "jp": "それを助けるのが私たち「乙女」なんですから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000b46"
   },
   {
    "id": "vm078_000bc6",
@@ -178,7 +202,9 @@
    "jp": "ファルシア‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5029
   },
   {
    "id": "vm078_000be0",
@@ -189,7 +215,9 @@
    "jp": "他のお二人だってきっと同じように思ってます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5030
   },
   {
    "id": "vm078_000c20",
@@ -200,7 +228,8 @@
    "jp": "だから、胸を張っていてください‥‥‥ね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000be0"
   },
   {
    "id": "vm078_000c5e",
@@ -211,7 +240,9 @@
    "jp": "そうだな‥‥‥。",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5031
   },
   {
    "id": "vm078_000c78",
@@ -222,7 +253,8 @@
    "jp": "わかったよ、ファルシア。ありがとう。",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000c5e"
   },
   {
    "id": "vm078_000cb0",
@@ -233,7 +265,9 @@
    "jp": "そんな、お礼なんて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5032
   },
   {
    "id": "vm078_000cd6",
@@ -244,7 +278,9 @@
    "jp": "それはそれとして、だ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5033
   },
   {
    "id": "vm078_000cf6",
@@ -255,7 +291,9 @@
    "jp": "薫華は、いったいどこを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5034
   },
   {
    "id": "vm078_000d18",
@@ -266,7 +304,8 @@
    "jp": "ほっつき歩いてるんだ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000cf6"
   },
   {
    "id": "vm078_000d3e",
@@ -277,7 +316,9 @@
    "jp": "あいつがいきなり飛び出していったりするから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5035
   },
   {
    "id": "vm078_000d7e",
@@ -288,7 +329,8 @@
    "jp": "こんな騒動になっているのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000d3e"
   },
   {
    "id": "vm078_000db0",
@@ -299,7 +341,9 @@
    "jp": "なにやら「気になるニオイがする」って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5036
   },
   {
    "id": "vm078_000de8",
@@ -310,7 +354,8 @@
    "jp": "鼻をひくつかせていたみたいですけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000db0"
   },
   {
    "id": "vm078_000e1c",
@@ -321,7 +366,9 @@
    "jp": "まったく‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5037
   },
   {
    "id": "vm078_000e32",
@@ -332,7 +379,9 @@
    "jp": "‥‥‥ッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5038
   },
   {
    "id": "vm078_000e46",
@@ -343,7 +392,9 @@
    "jp": "にゃっははははーっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5039
   },
   {
    "id": "vm078_000e66",
@@ -354,7 +405,9 @@
    "jp": "大漁、大漁っと♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5040
   },
   {
    "id": "vm078_000e80",
@@ -365,7 +418,8 @@
    "jp": "‥‥‥おりょ？　どしたの？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000e66"
   },
   {
    "id": "vm078_000eae",
@@ -376,7 +430,9 @@
    "jp": "く、薫華さんっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5041
   },
   {
    "id": "vm078_000eca",
@@ -387,7 +443,9 @@
    "jp": "おどかすんじゃない！　まったく‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5042
   },
   {
    "id": "vm078_000f02",
@@ -398,7 +456,8 @@
    "jp": "いったい、どこへ行ってたんだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000eca"
   },
   {
    "id": "vm078_000f34",
@@ -409,7 +468,9 @@
    "jp": "んー、フルーツとりにいってただけだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5043
   },
   {
    "id": "vm078_000f6c",
@@ -420,7 +481,8 @@
    "jp": "いいニオイがぷんぷんしてたから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_000f34"
   },
   {
    "id": "vm078_000f9a",
@@ -431,7 +493,9 @@
    "jp": "ほい、これはおみやげね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5044
   },
   {
    "id": "vm078_000fbc",
@@ -442,7 +506,9 @@
    "jp": "あ、あはははは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5045
   },
   {
    "id": "vm078_000fdc",
@@ -453,7 +519,8 @@
    "jp": "（呆れたもんだ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm078_000ffe",
@@ -464,7 +531,9 @@
    "jp": "グギャアアァァッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 5046
   },
   {
    "id": "vm078_00101e",
@@ -475,7 +544,9 @@
    "jp": "ちっ、しつこい連中だ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5047
   },
   {
    "id": "vm078_00103e",
@@ -486,7 +557,9 @@
    "jp": "レイン、ここは薫華にお任せなのだっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5048
   },
   {
    "id": "vm078_001076",
@@ -497,7 +570,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5049
   },
   {
    "id": "vm078_00107e",
@@ -508,7 +583,9 @@
    "jp": "薫華のせいで、みんなに迷惑かけちゃった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5050
   },
   {
    "id": "vm078_0010b8",
@@ -519,7 +596,8 @@
    "jp": "みたいだし‥‥‥そのぶん、がんばるよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_00107e"
   },
   {
    "id": "vm078_0010f2",
@@ -530,7 +608,9 @@
    "jp": "おめーばんばんじー！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5051
   },
   {
    "id": "vm078_001112",
@@ -541,7 +621,8 @@
    "jp": "そーゆーことなのだっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm078_0010f2"
   },
   {
    "id": "vm078_001134",
@@ -552,7 +633,9 @@
    "jp": "なんか、色々と間違ってますけどーっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 5052
   },
   {
    "id": "vm078_00116e",
@@ -563,7 +646,9 @@
    "jp": "無茶だけはするなよ、薫華！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 5053
   },
   {
    "id": "vm078_001196",
@@ -574,7 +659,9 @@
    "jp": "御意ッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 5054
   }
  ]
 }

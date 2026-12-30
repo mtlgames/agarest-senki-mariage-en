@@ -90,7 +90,8 @@
    "jp": "（うーん、ちょっと喉が渇いて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_00193a",
@@ -101,7 +102,8 @@
    "jp": "　きちゃったかな‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_00190e"
   },
   {
    "id": "vm238_001960",
@@ -112,7 +114,8 @@
    "jp": "（何か、飲み物をとってこよう）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_00198e",
@@ -123,7 +126,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_001996",
@@ -134,7 +138,9 @@
    "jp": "んしょっ、よいしょ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8892
   },
   {
    "id": "vm238_0019be",
@@ -145,7 +151,8 @@
    "jp": "いちにっ、さんし‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001996"
   },
   {
    "id": "vm238_0019e4",
@@ -156,7 +163,8 @@
    "jp": "なにしてるんだ、ファルシア？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_001a16",
@@ -167,7 +175,9 @@
    "jp": "へ‥‥‥って、わわわっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8893
   },
   {
    "id": "vm238_001a3e",
@@ -178,7 +188,8 @@
    "jp": "ゆ、勇者さまぁっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001a16"
   },
   {
    "id": "vm238_001a5e",
@@ -189,7 +200,8 @@
    "jp": "アヒルの子供みたいに、なんだか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_001a8c",
@@ -200,7 +212,8 @@
    "jp": "おかしな歩き方をしていたけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001a5e"
   },
   {
    "id": "vm238_001ab8",
@@ -211,7 +224,8 @@
    "jp": "もしかして、ケガとかしたのか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_001aea",
@@ -222,7 +236,8 @@
    "jp": "ちちっ、違いますよぉ！　あはははっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_001b22",
@@ -233,7 +248,8 @@
    "jp": "それにケガなら、ちゃんと自分の魔法で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_001b5a",
@@ -244,7 +260,8 @@
    "jp": "治せますってば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001b22"
   },
   {
    "id": "vm238_001b70",
@@ -255,7 +272,8 @@
    "jp": "それもそうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_001b8c",
@@ -266,7 +284,8 @@
    "jp": "じゃあ、いったいどうして？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001b70"
   },
   {
    "id": "vm238_001bba",
@@ -277,7 +296,8 @@
    "jp": "細かいことはお気になさらないで！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_001bec",
@@ -288,7 +308,8 @@
    "jp": "そ、そう‥‥‥鍛錬ですから♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001bba"
   },
   {
    "id": "vm238_001c18",
@@ -299,7 +320,8 @@
    "jp": "鍛錬‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_001c28",
@@ -310,7 +332,8 @@
    "jp": "パニーニャさんから、教わったんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_001c5c",
@@ -321,7 +344,8 @@
    "jp": "で、試してみようかなあ‥‥‥って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001c28"
   },
   {
    "id": "vm238_001c8e",
@@ -332,7 +356,8 @@
    "jp": "ふーん、感心だな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_001ca8",
@@ -343,7 +368,8 @@
    "jp": "でも、あんまり根をつめすぎるなよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001c8e"
   },
   {
    "id": "vm238_001cda",
@@ -354,7 +380,8 @@
    "jp": "ファルシアは、昔から",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_001cfa",
@@ -365,7 +392,8 @@
    "jp": "そういうトコあったから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001cda"
   },
   {
    "id": "vm238_001d1c",
@@ -376,7 +404,8 @@
    "jp": "昔と違って、私はもう子供じゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_001d48",
@@ -387,7 +416,8 @@
    "jp": "ありませんよーだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001d1c"
   },
   {
    "id": "vm238_001d62",
@@ -398,7 +428,8 @@
    "jp": "だから、ほっといてください",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_001d8a",
@@ -409,7 +440,8 @@
    "jp": "はいはい、わかったよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_001daa",
@@ -420,7 +452,9 @@
    "jp": "ふぅ‥‥‥バレなくてよかったぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8894
   },
   {
    "id": "vm238_001dd8",
@@ -431,7 +465,8 @@
    "jp": "でも、コレって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001daa"
   },
   {
    "id": "vm238_001df8",
@@ -442,7 +477,8 @@
    "jp": "け、結構キツイかも‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_001e20",
@@ -453,7 +489,8 @@
    "jp": "運動的にも、し、締めつけ的にも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001df8"
   },
   {
    "id": "vm238_001e58",
@@ -464,7 +501,8 @@
    "jp": "（ん？　なんか、炊事場のあたりが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_001e8a",
@@ -475,7 +513,8 @@
    "jp": "　騒がしいような‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001e58"
   },
   {
    "id": "vm238_001eb0",
@@ -486,7 +525,9 @@
    "jp": "うーっ、ケチケチしないで、薫華にも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 8895
   },
   {
    "id": "vm238_001ee4",
@@ -497,7 +538,8 @@
    "jp": "わけて欲しいのだぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001eb0"
   },
   {
    "id": "vm238_001f0c",
@@ -508,7 +550,8 @@
    "jp": "そんなにたくさんあるんだから、ひと口",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm238_001f44",
@@ -519,7 +562,8 @@
    "jp": "ぐらい、いいじゃないかぁ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001f0c"
   },
   {
    "id": "vm238_001f70",
@@ -530,7 +574,9 @@
    "jp": "わけてあげたいのは山々だけど、物理的に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8896
   },
   {
    "id": "vm238_001faa",
@@ -541,7 +587,8 @@
    "jp": "それは無理なんですってばぁ～！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001f70"
   },
   {
    "id": "vm238_001fdc",
@@ -552,7 +599,8 @@
    "jp": "こらこら、食べ物のことでケンカだなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_002016",
@@ -563,7 +611,8 @@
    "jp": "みっともないことは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_001fdc"
   },
   {
    "id": "vm238_00203c",
@@ -574,7 +623,8 @@
    "jp": "‥‥‥って、え！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_002058",
@@ -585,7 +635,9 @@
    "jp": "ああんっ、薫華ちゃん‥‥‥だからぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 8897
   },
   {
    "id": "vm238_00208c",
@@ -596,7 +648,8 @@
    "jp": "それは‥‥‥無理なのよぉっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002058"
   },
   {
    "id": "vm238_0020ba",
@@ -607,7 +660,8 @@
    "jp": "私の胸を吸ったって、薫華ちゃんのが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm238_0020ee",
@@ -618,7 +672,8 @@
    "jp": "大きくなったりはしないのよぉ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_0020ba"
   },
   {
    "id": "vm238_002120",
@@ -629,7 +684,8 @@
    "jp": "でもでもっ、パニーニャは言ってたもん！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm238_00215a",
@@ -640,7 +696,8 @@
    "jp": "あまったおっぱいは、ちゅーちゅーすれば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm238_002194",
@@ -651,7 +708,8 @@
    "jp": "他人からわけてもらうことができるって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_00215a"
   },
   {
    "id": "vm238_0021ce",
@@ -662,7 +720,8 @@
    "jp": "（な、なんというデタラメを‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_002202",
@@ -673,7 +732,8 @@
    "jp": "レ、レインくん‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm238_002228",
@@ -684,7 +744,8 @@
    "jp": "見てないでぇ、助けてえぇ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002202"
   },
   {
    "id": "vm238_00225a",
@@ -695,7 +756,8 @@
    "jp": "あ、ああ！　こら、薫華っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_002280",
@@ -706,7 +768,8 @@
    "jp": "キュプラから離れろってば！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_00225a"
   },
   {
    "id": "vm238_0022ac",
@@ -717,7 +780,9 @@
    "jp": "うにゃあああぁぁぁっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 8898
   },
   {
    "id": "vm238_0022ce",
@@ -728,7 +793,8 @@
    "jp": "ひっ、引っ張っちゃダメえぇ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm238_0022fc",
@@ -739,7 +805,8 @@
    "jp": "つまり‥‥‥諸悪の根源は、また",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_00232a",
@@ -750,7 +817,8 @@
    "jp": "パニーニャのイタズラってことか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_0022fc"
   },
   {
    "id": "vm238_002358",
@@ -761,7 +829,8 @@
    "jp": "ゴメンね、薫華ちゃん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm238_002378",
@@ -772,7 +841,8 @@
    "jp": "本当にそんなことはできないの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002358"
   },
   {
    "id": "vm238_0023a4",
@@ -783,7 +853,8 @@
    "jp": "うにゃうぅ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm238_0023be",
@@ -794,7 +865,9 @@
    "jp": "で、デタラメ‥‥‥ですって‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8899
   },
   {
    "id": "vm238_0023f2",
@@ -805,7 +878,8 @@
    "jp": "ちょっと、ファルシアちゃん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm238_00241a",
@@ -816,7 +890,8 @@
    "jp": "顔色が真っ青よ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_0023f2"
   },
   {
    "id": "vm238_002436",
@@ -827,7 +902,8 @@
    "jp": "いったい、どんなデマを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_002458",
@@ -838,7 +914,8 @@
    "jp": "パニーニャに吹き込まれたんだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002436"
   },
   {
    "id": "vm238_00248a",
@@ -849,7 +926,9 @@
    "jp": "い、言えない‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 8900
   },
   {
    "id": "vm238_0024aa",
@@ -860,7 +939,8 @@
    "jp": "レインには、絶対、言えない‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_00248a"
   },
   {
    "id": "vm238_0024de",
@@ -871,7 +951,8 @@
    "jp": "じゃあ、私にだけ話してちょうだい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm238_002510",
@@ -882,7 +963,8 @@
    "jp": "レインくんは、廊下に出ていて！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_0024de"
   },
   {
    "id": "vm238_00253e",
@@ -893,7 +975,8 @@
    "jp": "あ、ああ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_002554",
@@ -904,7 +987,8 @@
    "jp": "（とはいえ、やっぱり気になるし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_00258c",
@@ -915,7 +999,8 @@
    "jp": "　せめて、聞き耳だけでも‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002554"
   },
   {
    "id": "vm238_0025be",
@@ -926,7 +1011,8 @@
    "jp": "‥‥‥だけど‥‥‥からって、おしりを‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm238_0025fe",
@@ -937,7 +1023,8 @@
    "jp": "うたい‥‥‥ぐるぐる‥‥‥しめつけ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_0025be"
   },
   {
    "id": "vm238_00263c",
@@ -948,7 +1035,8 @@
    "jp": "だいたい‥‥‥ぱんつ‥‥‥いてなかったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm238_00267a",
@@ -959,7 +1047,8 @@
    "jp": "おなか‥‥‥えちゃうでしょ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_00263c"
   },
   {
    "id": "vm238_0026a8",
@@ -970,7 +1059,8 @@
    "jp": "クスン‥‥‥はいぃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_0026ce",
@@ -981,7 +1071,8 @@
    "jp": "これは、キツイお仕置きが必要ですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm238_002702",
@@ -992,7 +1083,8 @@
    "jp": "あの性悪娘さんには‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_0026ce"
   },
   {
    "id": "vm238_002728",
@@ -1003,7 +1095,8 @@
    "jp": "（きゅ、キュプラの笑顔が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_002756",
@@ -1014,7 +1107,8 @@
    "jp": "　未だかつてないほどに、こわい！？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002728"
   },
   {
    "id": "vm238_00278e",
@@ -1025,7 +1119,9 @@
    "jp": "さぁて‥‥‥そろそろ、ネタばらしに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8901
   },
   {
    "id": "vm238_0027c2",
@@ -1036,7 +1132,8 @@
    "jp": "いってあげないとかわいそうかなぁ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_00278e"
   },
   {
    "id": "vm238_0027f6",
@@ -1047,7 +1144,8 @@
    "jp": "ふたりとも素直だから、ついつい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm238_002824",
@@ -1058,7 +1156,8 @@
    "jp": "からかいたくなっちゃうのよねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_0027f6"
   },
   {
    "id": "vm238_002852",
@@ -1069,7 +1168,8 @@
    "jp": "どんな展開になってるかしら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm238_002884",
@@ -1080,7 +1180,8 @@
    "jp": "むふふふふ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002852"
   },
   {
    "id": "vm238_00289e",
@@ -1091,7 +1192,9 @@
    "jp": "あ、あれ？　どうしたのふたりとも？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8902
   },
   {
    "id": "vm238_0028d2",
@@ -1102,7 +1205,8 @@
    "jp": "ノックもしないで‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_00289e"
   },
   {
    "id": "vm238_0028f4",
@@ -1113,7 +1217,8 @@
    "jp": "あっ、ごめんなさい　パニーニャさんに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_00292c",
@@ -1124,7 +1229,8 @@
    "jp": "どうしても、急ぎの用件がありまして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_0028f4"
   },
   {
    "id": "vm238_002960",
@@ -1135,7 +1241,8 @@
    "jp": "ふたりで、こうしてお願いにきたのだ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm238_002998",
@@ -1146,7 +1253,8 @@
    "jp": "な、なにかしら？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm238_0029b8",
@@ -1157,7 +1265,8 @@
    "jp": "教わっていたことを実戦していたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_0029ea",
@@ -1168,7 +1277,8 @@
    "jp": "キュプラさんが教えてくれたんですよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_0029b8"
   },
   {
    "id": "vm238_002a1e",
@@ -1179,7 +1289,8 @@
    "jp": "それよりも、もっと効果的な方法があるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_002a5c",
@@ -1190,7 +1301,8 @@
    "jp": "パニーニャさんにも教えてあげてね、って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002a1e"
   },
   {
    "id": "vm238_002a96",
@@ -1201,7 +1313,9 @@
    "jp": "え？　え？？？　ええっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8903
   },
   {
    "id": "vm238_002abe",
@@ -1212,7 +1326,8 @@
    "jp": "覚悟するにゃーっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm238_002ada",
@@ -1223,7 +1338,9 @@
    "jp": "きゃはははっ！？　あはっ、あはははっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8904
   },
   {
    "id": "vm238_002b14",
@@ -1234,7 +1351,8 @@
    "jp": "ちょ‥‥‥く、くすぐらないでぇ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002ada"
   },
   {
    "id": "vm238_002b4e",
@@ -1245,7 +1363,8 @@
    "jp": "こーやって、脇腹とかをこちょこちょして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_002b88",
@@ -1256,7 +1375,8 @@
    "jp": "お腹の筋肉を震わせたほうが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002b4e"
   },
   {
    "id": "vm238_002bba",
@@ -1267,7 +1387,8 @@
    "jp": "うふふ、ヒップアップにはいいんですって♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm238_002bf8",
@@ -1278,7 +1399,8 @@
    "jp": "ひゃはっは！？　わひゃっ、ひゃはははっ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm238_002c32",
@@ -1289,7 +1411,8 @@
    "jp": "うひゃひゃひゃひゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002bf8"
   },
   {
    "id": "vm238_002c58",
@@ -1300,7 +1423,8 @@
    "jp": "ひゃあんっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm238_002c6e",
@@ -1311,7 +1435,8 @@
    "jp": "ちゅーちゅーするんなら、キュプラよりも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm238_002ca8",
@@ -1322,7 +1447,8 @@
    "jp": "形のいいパニーニャのほうがいいらしいぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002c6e"
   },
   {
    "id": "vm238_002ce6",
@@ -1333,7 +1459,8 @@
    "jp": "というワケなので‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm238_002d08",
@@ -1344,7 +1471,8 @@
    "jp": "いっただっきまぁーすっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002ce6"
   },
   {
    "id": "vm238_002d2e",
@@ -1355,7 +1483,9 @@
    "jp": "や、やめひゃえぇ！？　うひゃはははっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8905
   },
   {
    "id": "vm238_002d68",
@@ -1366,7 +1496,8 @@
    "jp": "ゆっ、ゆるひれええぇぇ～っ！？！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002d2e"
   },
   {
    "id": "vm238_002d9c",
@@ -1377,7 +1508,8 @@
    "jp": "ま、これで少しは懲りるかしら？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm238_002dca",
@@ -1388,7 +1520,8 @@
    "jp": "（部屋の内部‥‥‥見たいような‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm238_002e02",
@@ -1399,7 +1532,8 @@
    "jp": "　見たくないような‥‥‥は、はははっ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002dca"
   },
   {
    "id": "vm238_002e3c",
@@ -1410,7 +1544,8 @@
    "jp": "あ、レイン君は戻っていいわよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm238_002e68",
@@ -1421,7 +1556,8 @@
    "jp": "後始末は、私がしておきますから♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm238_002e3c"
   },
   {
    "id": "vm238_002e9a",
@@ -1432,7 +1568,8 @@
    "jp": "は、はい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

@@ -90,7 +90,9 @@
    "jp": "パニーニャ、いるか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8495
   },
   {
    "id": "vm211_000fd2",
@@ -101,7 +103,8 @@
    "jp": "（留守か‥‥‥ん？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm211_000ff2",
@@ -112,7 +115,8 @@
    "jp": "（鈴の音‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm211_001008",
@@ -123,7 +127,8 @@
    "jp": "　向こうのほうから聞こえてくる？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_000ff2"
   },
   {
    "id": "vm211_00103c",
@@ -134,7 +139,9 @@
    "jp": "ハッ！　‥‥‥‥せいやッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8496
   },
   {
    "id": "vm211_001064",
@@ -145,7 +152,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm211_00106c",
@@ -156,7 +164,8 @@
    "jp": "（舞の練習‥‥‥いや、戦いの訓練か？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm211_0010a4",
@@ -167,7 +176,8 @@
    "jp": "　ぱっと見た感じ、区別つかないけど）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_00106c"
   },
   {
    "id": "vm211_0010dc",
@@ -178,7 +188,8 @@
    "jp": "（ものすごく、集中してるのがわかる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm211_001110",
@@ -189,7 +200,8 @@
    "jp": "　とても声なんて、かけられない）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_0010dc"
   },
   {
    "id": "vm211_001142",
@@ -200,7 +212,8 @@
    "jp": "（邪魔をしたら悪いし‥‥‥帰ろうか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm211_00117a",
@@ -211,7 +224,8 @@
    "jp": "　けど‥‥なんか目が、離せない‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_001142"
   },
   {
    "id": "vm211_0011b4",
@@ -222,7 +236,8 @@
    "jp": "（俺‥‥‥魅了されちまってる‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm211_0011e8",
@@ -233,7 +248,8 @@
    "jp": "　パニーニャに‥‥‥完全に‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_0011b4"
   },
   {
    "id": "vm211_00121c",
@@ -244,7 +260,9 @@
    "jp": "‥‥‥きゃっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8497
   },
   {
    "id": "vm211_001236",
@@ -255,7 +273,9 @@
    "jp": "あ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8498
   },
   {
    "id": "vm211_001244",
@@ -266,7 +286,9 @@
    "jp": "レイン‥‥‥やだ、見てたの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8499
   },
   {
    "id": "vm211_001270",
@@ -277,7 +299,9 @@
    "jp": "ごめん　邪魔しないように帰ろうかと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8500
   },
   {
    "id": "vm211_0012a4",
@@ -288,7 +312,8 @@
    "jp": "思ってたんだけど、つい見とれて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_001270"
   },
   {
    "id": "vm211_0012dc",
@@ -299,7 +324,9 @@
    "jp": "んもぉ‥‥‥視線を感じるって思ったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8501
   },
   {
    "id": "vm211_001314",
@@ -310,7 +337,8 @@
    "jp": "勇者さまがノゾキだなんて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_0012dc"
   },
   {
    "id": "vm211_001342",
@@ -321,7 +349,9 @@
    "jp": "いや、そんなつもりじゃなくて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8502
   },
   {
    "id": "vm211_001376",
@@ -332,7 +362,9 @@
    "jp": "本当はこんな失敗したところなんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8503
   },
   {
    "id": "vm211_0013a8",
@@ -343,7 +375,8 @@
    "jp": "見せたくなかったのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_001376"
   },
   {
    "id": "vm211_0013d0",
@@ -354,7 +387,9 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8504
   },
   {
    "id": "vm211_0013d8",
@@ -365,7 +400,9 @@
    "jp": "だって、恥ずかしいじゃない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8505
   },
   {
    "id": "vm211_001400",
@@ -376,7 +413,9 @@
    "jp": "そうかな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8506
   },
   {
    "id": "vm211_001416",
@@ -387,7 +426,8 @@
    "jp": "練習なら、失敗するのは当然だし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_001400"
   },
   {
    "id": "vm211_001444",
@@ -398,7 +438,9 @@
    "jp": "だから、それを見られたくなかったの！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8507
   },
   {
    "id": "vm211_00147c",
@@ -409,7 +451,8 @@
    "jp": "お姉さんの面目、丸つぶれじゃない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_001444"
   },
   {
    "id": "vm211_0014ae",
@@ -420,7 +463,9 @@
    "jp": "そんなことはないって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8508
   },
   {
    "id": "vm211_0014d0",
@@ -431,7 +476,8 @@
    "jp": "むしろ、俺は感心したよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_0014ae"
   },
   {
    "id": "vm211_0014f2",
@@ -442,7 +488,9 @@
    "jp": "パニーニャには、不本意だったかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8509
   },
   {
    "id": "vm211_001524",
@@ -453,7 +501,8 @@
    "jp": "しれないけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_0014f2"
   },
   {
    "id": "vm211_001540",
@@ -464,7 +513,9 @@
    "jp": "こういう努力の積み重ねが、颯爽とした",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8510
   },
   {
    "id": "vm211_001578",
@@ -475,7 +526,8 @@
    "jp": "立ち回りを支えているんだなあって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_001540"
   },
   {
    "id": "vm211_0015aa",
@@ -486,7 +538,9 @@
    "jp": "むしろ、感心したよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8511
   },
   {
    "id": "vm211_0015c6",
@@ -497,7 +551,8 @@
    "jp": "見習わなくちゃって思ったくらいだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_0015aa"
   },
   {
    "id": "vm211_0015f8",
@@ -508,7 +563,9 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8512
   },
   {
    "id": "vm211_00160c",
@@ -519,7 +576,9 @@
    "jp": "パニーニャ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8513
   },
   {
    "id": "vm211_001620",
@@ -530,7 +589,9 @@
    "jp": "なんで、さらっと真顔で、恥ずかしいこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8514
   },
   {
    "id": "vm211_00165a",
@@ -541,7 +602,8 @@
    "jp": "言っちゃうかなあ‥‥‥もぉ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_001620"
   },
   {
    "id": "vm211_00168e",
@@ -552,7 +614,9 @@
    "jp": "？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8515
   },
   {
    "id": "vm211_001698",
@@ -563,7 +627,9 @@
    "jp": "いいからっ！　もう、今日はオシマイっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8516
   },
   {
    "id": "vm211_0016d2",
@@ -574,7 +640,8 @@
    "jp": "‥‥‥じゃあねっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm211_001698"
   },
   {
    "id": "vm211_0016ee",
@@ -585,7 +652,9 @@
    "jp": "あ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 8517
   },
   {
    "id": "vm211_0016fc",
@@ -596,7 +665,8 @@
    "jp": "（俺‥‥‥まずいこと、言ったのかなあ？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

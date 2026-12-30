@@ -13,7 +13,8 @@
    "jp": "（「虹の剣」よ‥‥‥お願いだ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm500_000476",
@@ -24,7 +25,8 @@
    "jp": "（リフルさんのところへ‥‥‥導いてくれ！）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm500_0004b6",
@@ -35,7 +37,8 @@
    "jp": "（お願い‥‥‥「虹の剣」よ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm500_0004ea",
@@ -46,7 +49,8 @@
    "jp": "（リフルさんのところへ‥‥‥導いて！）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm500_000524",
@@ -57,7 +61,9 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20232
   },
   {
    "id": "vm500_00052c",
@@ -68,7 +74,8 @@
    "jp": "岩が消えて‥‥‥道が‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm500_000554",
@@ -79,7 +86,8 @@
    "jp": "きっと、リフルさんはこの奥です！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm500_000586",
@@ -90,7 +98,9 @@
    "jp": "気をつけて、みんな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17995
   },
   {
    "id": "vm500_0005ac",
@@ -101,7 +111,8 @@
    "jp": "魔物の気配も、すごいから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm500_000586"
   },
   {
    "id": "vm500_0005da",
@@ -112,7 +123,8 @@
    "jp": "（無事でいてくれよ、リフルさん！）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm500_00060e",
@@ -123,7 +135,8 @@
    "jp": "（すぐに行くからね、リフルさん！）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   }
  ]
 }

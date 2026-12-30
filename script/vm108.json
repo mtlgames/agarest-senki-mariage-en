@@ -13,7 +13,9 @@
    "jp": "な‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7268
   },
   {
    "id": "vm108_000344",
@@ -24,7 +26,9 @@
    "jp": "おーっ、砂漠が燃えてるのだぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7269
   },
   {
    "id": "vm108_00037c",
@@ -35,7 +39,8 @@
    "jp": "さ、砂漠って火を噴くものなんですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm108_0003b4",
@@ -46,7 +51,8 @@
    "jp": "パニーニャさん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm108_00037c"
   },
   {
    "id": "vm108_0003d4",
@@ -57,7 +63,8 @@
    "jp": "いや、ないない！　絶対、ないからっ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm108_00040e",
@@ -68,7 +75,8 @@
    "jp": "あら～、これは‥‥‥よっぽど大量の水を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm108_000448",
@@ -79,7 +87,8 @@
    "jp": "かけないと、消えそうにもないわねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm108_00040e"
   },
   {
    "id": "vm108_00047c",
@@ -90,7 +99,8 @@
    "jp": "いや、無理だってば‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm108_0004a2",
@@ -101,7 +111,8 @@
    "jp": "これって多分、魔法が関係してるもの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm108_00047c"
   },
   {
    "id": "vm108_0004d6",
@@ -112,7 +123,9 @@
    "jp": "わかるのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7270
   },
   {
    "id": "vm108_0004ea",
@@ -123,7 +136,8 @@
    "jp": "精霊たちが騒いでるの　おかしな力のせいで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm108_000528",
@@ -134,7 +148,8 @@
    "jp": "仲間たちが変になっちゃってる、って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm108_0004ea"
   },
   {
    "id": "vm108_00055c",
@@ -145,7 +160,8 @@
    "jp": "‥‥‥だとしたら、これは普通の手段じゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm108_000596",
@@ -156,7 +172,8 @@
    "jp": "何ともできそうにないな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm108_00055c"
   },
   {
    "id": "vm108_0005b8",
@@ -167,7 +184,8 @@
    "jp": "一度戻って、いろいろ調べてみよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

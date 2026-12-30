@@ -13,7 +13,8 @@
    "jp": "‥‥‥すぅ‥‥‥すぅ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm352_000a06",
@@ -24,7 +25,9 @@
    "jp": "んーっ、いいお天気！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11036
   },
   {
    "id": "vm352_000a26",
@@ -35,7 +38,8 @@
    "jp": "これはもう、絶好の洗濯日和ね！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000a06"
   },
   {
    "id": "vm352_000a54",
@@ -46,7 +50,9 @@
    "jp": "よーし、やるぞーっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11037
   },
   {
    "id": "vm352_000a74",
@@ -57,7 +63,8 @@
    "jp": "（ん‥‥‥なんか‥‥‥パニーニャが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm352_000aa8",
@@ -68,7 +75,8 @@
    "jp": "　やってるみたいだけど‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000a74"
   },
   {
    "id": "vm352_000ad6",
@@ -79,7 +87,8 @@
    "jp": "（もう、ちょっとだけ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm352_000afe",
@@ -90,7 +99,8 @@
    "jp": "　むにゃむにゃむにゃ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000ad6"
   },
   {
    "id": "vm352_000b2a",
@@ -101,7 +111,9 @@
    "jp": "さらっと空気が乾いた、この感じ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11038
   },
   {
    "id": "vm352_000b58",
@@ -112,7 +124,8 @@
    "jp": "う～ん、うずうずしちゃうわねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000b2a"
   },
   {
    "id": "vm352_000b86",
@@ -123,7 +136,8 @@
    "jp": "布、布、布‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm352_000ba0",
@@ -134,7 +148,8 @@
    "jp": "今日は、徹底的に洗わなくっちゃね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000b86"
   },
   {
    "id": "vm352_000bd2",
@@ -145,7 +160,8 @@
    "jp": "これも、これも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm352_000bf2",
@@ -156,7 +172,8 @@
    "jp": "よし、カーテンも洗っちゃおう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000bd2"
   },
   {
    "id": "vm352_000c20",
@@ -167,7 +184,8 @@
    "jp": "ふむ、せっかくだから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm352_000c48",
@@ -178,7 +196,9 @@
    "jp": "うひゃあっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11039
   },
   {
    "id": "vm352_000c5e",
@@ -189,7 +209,9 @@
    "jp": "はいはい、レイン！　洗っちゃうから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11040
   },
   {
    "id": "vm352_000c92",
@@ -200,7 +222,8 @@
    "jp": "ちょっとそれも脱いでちょうだい！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000c5e"
   },
   {
    "id": "vm352_000cc4",
@@ -211,7 +234,8 @@
    "jp": "へ？　‥‥‥って、うわあぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm352_000cf8",
@@ -222,7 +246,8 @@
    "jp": "パジャマまで、剥ぐつもりかよっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000cc4"
   },
   {
    "id": "vm352_000d2c",
@@ -233,7 +258,8 @@
    "jp": "洗濯日和なんだもん、問答無用よ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm352_000d5e",
@@ -244,7 +270,8 @@
    "jp": "何だよ、それぇ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm352_000d7a",
@@ -255,7 +282,8 @@
    "jp": "だって「旅団」じゃ、こういう日には",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm352_000dae",
@@ -266,7 +294,8 @@
    "jp": "女たちは総出で、お洗濯するんだもん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000d7a"
   },
   {
    "id": "vm352_000de2",
@@ -277,7 +306,8 @@
    "jp": "旅暮らしには、お日さまって貴重だし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm352_000e16",
@@ -288,7 +318,8 @@
    "jp": "豊富な水場だって、そうそう無いから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000de2"
   },
   {
    "id": "vm352_000e4a",
@@ -299,7 +330,8 @@
    "jp": "そりゃ、わかるけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm352_000e70",
@@ -310,7 +342,8 @@
    "jp": "いいから、さっさと脱ぐ脱ぐ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm352_000e9c",
@@ -321,7 +354,8 @@
    "jp": "それとも‥‥‥ひん剥いて欲しい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000e70"
   },
   {
    "id": "vm352_000ece",
@@ -332,7 +366,8 @@
    "jp": "わかった、わかったからっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm352_000efa",
@@ -343,7 +378,8 @@
    "jp": "でも、せめてパンツだけは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm352_000ece"
   },
   {
    "id": "vm352_000f28",
@@ -354,7 +390,9 @@
    "jp": "んふふふ‥‥‥ダ～メ③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11041
   }
  ]
 }

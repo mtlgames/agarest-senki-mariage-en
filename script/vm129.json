@@ -13,7 +13,8 @@
    "jp": "こんなにひどい砂嵐じゃあ、とても前に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm129_000200",
@@ -24,7 +25,8 @@
    "jp": "進めませんよぉ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm129_0001c8"
   },
   {
    "id": "vm129_000220",
@@ -35,7 +37,8 @@
    "jp": "無理に危険の中に飛びこむことはない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm129_000254",
@@ -46,7 +49,8 @@
    "jp": "迂回して、別の道から先へと進もう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm129_000220"
   },
   {
    "id": "vm129_000286",
@@ -57,7 +61,8 @@
    "jp": "（気にはなるけど、今はどうしようもない）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

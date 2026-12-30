@@ -13,7 +13,9 @@
    "jp": "うわ‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17205
   },
   {
    "id": "vm436_0005ae",
@@ -24,7 +26,8 @@
    "jp": "なんか、どんどん風がひどくなってる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm436_0005e2",
@@ -35,7 +38,8 @@
    "jp": "勇者さま、足下とか気をつけてね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_0005ae"
   },
   {
    "id": "vm436_000614",
@@ -46,7 +50,8 @@
    "jp": "ああ、ありがとう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm436_00062e",
@@ -57,7 +62,8 @@
    "jp": "うん、ありがとう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm436_000648",
@@ -68,7 +74,8 @@
    "jp": "こんな吹雪の日には、山の頂に不思議な",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm436_000680",
@@ -79,7 +86,8 @@
    "jp": "光が灯るという伝説があるそうですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_000648"
   },
   {
    "id": "vm436_0006b4",
@@ -90,7 +98,8 @@
    "jp": "街の人たちの言っていた話ね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm436_0006dc",
@@ -101,7 +110,8 @@
    "jp": "ゆらめくその光は、死神の招きで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_0006b4"
   },
   {
    "id": "vm436_00070a",
@@ -112,7 +122,8 @@
    "jp": "近づく者は、みんな生命を落として",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm436_00073c",
@@ -123,7 +134,8 @@
    "jp": "しまうことになるって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_00070a"
   },
   {
    "id": "vm436_00075c",
@@ -134,7 +146,8 @@
    "jp": "それって迷信の類でしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm436_000784",
@@ -145,7 +158,8 @@
    "jp": "気にすることなんてありませんわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_00075c"
   },
   {
    "id": "vm436_0007b2",
@@ -156,7 +170,8 @@
    "jp": "そうでも‥‥‥ない？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm436_0007d2",
@@ -167,7 +182,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm436_0007da",
@@ -178,7 +194,8 @@
    "jp": "ティタちんみたく、笑い飛ばして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm436_000808",
@@ -189,7 +206,8 @@
    "jp": "確かめてやる‥‥‥って行った人は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_0007da"
   },
   {
    "id": "vm436_00083a",
@@ -200,7 +218,9 @@
    "jp": "みんな‥‥‥帰ってこなかった？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 18041
   },
   {
    "id": "vm436_000868",
@@ -211,7 +231,8 @@
    "jp": "お‥‥‥おどかさないでくれますっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm436_0008a0",
@@ -222,7 +243,8 @@
    "jp": "光のせいかどうかはともかく、雪山を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm436_0008d4",
@@ -233,7 +255,8 @@
    "jp": "舐めてかかるのは、絶対にダメだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_0008a0"
   },
   {
    "id": "vm436_000906",
@@ -244,7 +267,8 @@
    "jp": "滑って落っこちて、動けなくなったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm436_00093a",
@@ -255,7 +279,8 @@
    "jp": "それだけでオシマイなんだからね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_000906"
   },
   {
    "id": "vm436_00096c",
@@ -266,7 +291,8 @@
    "jp": "ええ、肝に銘じておきますわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm436_000994",
@@ -277,7 +303,8 @@
    "jp": "街の人が伝えたかったのは、ジオレットが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm436_0009ce",
@@ -288,7 +315,8 @@
    "jp": "言ったことなのかもしれませんね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_000994"
   },
   {
    "id": "vm436_0009fc",
@@ -299,7 +327,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm436_000a10",
@@ -310,7 +339,8 @@
    "jp": "どうした、ドーズ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm436_000a2c",
@@ -321,7 +351,8 @@
    "jp": "寒くて、どっか壊れたのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_000a10"
   },
   {
    "id": "vm436_000a54",
@@ -332,7 +363,8 @@
    "jp": "どうかした、ドーズ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm436_000a74",
@@ -343,7 +375,8 @@
    "jp": "寒くて、どっか壊れたとか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_000a54"
   },
   {
    "id": "vm436_000a9c",
@@ -354,7 +387,8 @@
    "jp": "阿呆！　たしかに、わらわは古いが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm436_000ace",
@@ -365,7 +399,8 @@
    "jp": "それほどヤワではないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_000a9c"
   },
   {
    "id": "vm436_000af0",
@@ -376,7 +411,8 @@
    "jp": "じゃあ、どうしたんだよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm436_000b16",
@@ -387,7 +423,8 @@
    "jp": "じゃあ、どうしたの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm436_000b36",
@@ -398,7 +435,8 @@
    "jp": "いや‥‥‥思い過ごしじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm436_000b5c",
@@ -409,7 +447,8 @@
    "jp": "気にするでないぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_000b36"
   },
   {
    "id": "vm436_000b76",
@@ -420,7 +459,8 @@
    "jp": "？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm436_000b80",
@@ -431,7 +471,8 @@
    "jp": "（そう、これはノイズじゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm436_000bae",
@@ -442,7 +483,8 @@
    "jp": "　風の影響‥‥‥それだけじゃ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm436_000b80"
   }
  ]
 }

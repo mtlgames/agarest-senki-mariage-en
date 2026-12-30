@@ -13,7 +13,9 @@
    "jp": "今日はここで野営しようか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7614
   },
   {
    "id": "vm131_00091e",
@@ -24,7 +26,9 @@
    "jp": "何だか‥‥‥すごく冷え込んできましたね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7615
   },
   {
    "id": "vm131_000958",
@@ -35,7 +39,8 @@
    "jp": "大丈夫なんでしょうか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_00091e"
   },
   {
    "id": "vm131_000978",
@@ -46,7 +51,9 @@
    "jp": "大丈夫じゃないわよ　一人で寝てると",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7616
   },
   {
    "id": "vm131_0009ac",
@@ -57,7 +64,8 @@
    "jp": "凍えてカチコチになっちゃうわよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_000978"
   },
   {
    "id": "vm131_0009de",
@@ -68,7 +76,9 @@
    "jp": "にゃんですとっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7617
   },
   {
    "id": "vm131_0009fa",
@@ -79,7 +89,8 @@
    "jp": "まあ、しっかり防寒に気をつけていれば",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm131_000a32",
@@ -90,7 +101,8 @@
    "jp": "よっぽど大丈夫だろうけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_0009fa"
   },
   {
    "id": "vm131_000a5a",
@@ -101,7 +113,8 @@
    "jp": "でも「旅団」では、こういう寒い時には",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm131_000a92",
@@ -112,7 +125,8 @@
    "jp": "人同士、くっついて暖を取っていたのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_000a5a"
   },
   {
    "id": "vm131_000aca",
@@ -123,7 +137,8 @@
    "jp": "うふふっ、ひよこが固まって寝てるみたいで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm131_000b08",
@@ -134,7 +149,8 @@
    "jp": "何だか、ちょっとカワイイですよね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_000aca"
   },
   {
    "id": "vm131_000b3a",
@@ -145,7 +161,8 @@
    "jp": "‥‥‥ってことで、私は薫華を抱っこして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm131_000b74",
@@ -156,7 +173,8 @@
    "jp": "寝ちゃおーっと♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_000b3a"
   },
   {
    "id": "vm131_000b8e",
@@ -167,7 +185,9 @@
    "jp": "うーん、もふもふぅ～♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7618
   },
   {
    "id": "vm131_000bb0",
@@ -178,7 +198,9 @@
    "jp": "うにゃあ‥‥‥っ、くすぐったくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7619
   },
   {
    "id": "vm131_000be2",
@@ -189,7 +211,8 @@
    "jp": "ぽにょぽにょ、ぬくぬくなのだぁ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_000bb0"
   },
   {
    "id": "vm131_000c14",
@@ -200,7 +223,8 @@
    "jp": "ちょ、ちょっと２人とも！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm131_000c3c",
@@ -211,7 +235,8 @@
    "jp": "くっつきすぎじゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_000c14"
   },
   {
    "id": "vm131_000c5e",
@@ -222,7 +247,8 @@
    "jp": "じゃあ、私はファルシアちゃんをぎゅーっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm131_000c9c",
@@ -233,7 +259,8 @@
    "jp": "きゅ、キュプラさんまでぇ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm131_000cca",
@@ -244,7 +271,8 @@
    "jp": "うーん、ホントにぬくぬくだわぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm131_000cf8",
@@ -255,7 +283,9 @@
    "jp": "あ、あう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7620
   },
   {
    "id": "vm131_000d0e",
@@ -266,7 +296,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm131_000d22",
@@ -277,7 +308,8 @@
    "jp": "レインは、ドーズと寝たらどう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm131_000d50",
@@ -288,7 +320,9 @@
    "jp": "え、いや‥‥‥俺は‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7621
   },
   {
    "id": "vm131_000d76",
@@ -299,7 +333,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm131_000d8a",
@@ -310,7 +345,9 @@
    "jp": "その、えっと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7622
   },
   {
    "id": "vm131_000da6",
@@ -321,7 +358,8 @@
    "jp": "言うまでもないが、わらわには",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm131_000dd2",
@@ -332,7 +370,8 @@
    "jp": "機体の温度を自己調節する機構がある",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_000da6"
   },
   {
    "id": "vm131_000e06",
@@ -343,7 +382,8 @@
    "jp": "なので、同衾のメリットは皆無じゃな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm131_000e3a",
@@ -354,7 +394,9 @@
    "jp": "で、ですよね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7623
   },
   {
    "id": "vm131_000e56",
@@ -365,7 +407,8 @@
    "jp": "じゃが、どうしても添い寝を希望するのなら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm131_000e94",
@@ -376,7 +419,8 @@
    "jp": "応じてやらぬこともないぞよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_000e56"
   },
   {
    "id": "vm131_000ec0",
@@ -387,7 +431,8 @@
    "jp": "人肌恋しいのなら、素直に言うがよい♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm131_000ef8",
@@ -398,7 +443,8 @@
    "jp": "いや、いいです　ひとりで寝られますから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm131_000f32",
@@ -409,7 +455,8 @@
    "jp": "（誰かに添い寝してほしかったってわけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm131_000f6a",
@@ -420,7 +467,8 @@
    "jp": "　じゃないけどさ、こういう時って‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_000f32"
   },
   {
    "id": "vm131_000fa8",
@@ -431,7 +479,8 @@
    "jp": "（男としての疎外感‥‥‥感じるよなあ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm131_000fe2",
@@ -442,7 +491,9 @@
    "jp": "‥‥‥ん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7624
   },
   {
    "id": "vm131_000ff2",
@@ -453,7 +504,9 @@
    "jp": "お坊ちゃま、もしよろしければですが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7625
   },
   {
    "id": "vm131_001026",
@@ -464,7 +517,8 @@
    "jp": "不肖、このＡ－ＫＵＭＡめが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm131_000ff2"
   },
   {
    "id": "vm131_001058",
@@ -475,7 +529,8 @@
    "jp": "一夜の伽を務めさせていただきますが、如何？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm131_001098",
@@ -486,7 +541,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm131_0010ac",
@@ -497,7 +553,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm131_0010c0",
@@ -508,7 +565,8 @@
    "jp": "遠慮しとく‥‥‥おやすみ、アクマさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm131_0010f8",
@@ -519,7 +577,9 @@
    "jp": "‥‥‥おやすみなさいませ、良い夢を‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7626
   }
  ]
 }

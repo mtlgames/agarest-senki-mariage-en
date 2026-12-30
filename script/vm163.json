@@ -13,7 +13,9 @@
    "jp": "ペルチェ～っ、お土産もってきたぞ～っ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 6009
   },
   {
    "id": "vm163_000bde",
@@ -24,7 +26,9 @@
    "jp": "わぁ、ホント！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6010
   },
   {
    "id": "vm163_000bf8",
@@ -35,7 +39,8 @@
    "jp": "薫華お姉ちゃん、ありがとう♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_000bde"
   },
   {
    "id": "vm163_000c24",
@@ -46,7 +51,8 @@
    "jp": "まさかとは思うが、薫華‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm163_000c50",
@@ -57,7 +63,8 @@
    "jp": "にゃはははっ、病気の人へのお見舞いと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm163_000c88",
@@ -68,7 +75,8 @@
    "jp": "いったら、当然のごとくバナナなのだっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_000c50"
   },
   {
    "id": "vm163_000cc2",
@@ -79,7 +87,8 @@
    "jp": "しかも「くるクル☆あいアイ」の限定",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm163_000cf6",
@@ -90,7 +99,8 @@
    "jp": "ゴールデンチョコバナナだぞっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_000cc2"
   },
   {
    "id": "vm163_000d24",
@@ -101,7 +111,9 @@
    "jp": "うわぁ‥‥‥キラキラしてて、綺麗‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6011
   },
   {
    "id": "vm163_000d5e",
@@ -112,7 +124,8 @@
    "jp": "（チョコの上に金色の砂糖菓子のトッピング",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm163_000d9c",
@@ -123,7 +136,8 @@
    "jp": "　見るからに、激甘スイーツだな‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_000d5e"
   },
   {
    "id": "vm163_000dd6",
@@ -134,7 +148,8 @@
    "jp": "いいのか、リフル？　ペルチェの健康的に？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm163_000e14",
@@ -145,7 +160,8 @@
    "jp": "んー、ホントはダメかもだけド‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm163_000e48",
@@ -156,7 +172,8 @@
    "jp": "リフルには、あんなお菓子は作れないし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_000e14"
   },
   {
    "id": "vm163_000e80",
@@ -167,7 +184,9 @@
    "jp": "特別に目をつむるヨ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6012
   },
   {
    "id": "vm163_000e9c",
@@ -178,7 +197,8 @@
    "jp": "ほら、ペルチェ　食べていいからネ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_000e80"
   },
   {
    "id": "vm163_000ece",
@@ -189,7 +209,8 @@
    "jp": "あーん、するのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm163_000ee8",
@@ -200,7 +221,8 @@
    "jp": "薫華が食べさせてあげるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_000ece"
   },
   {
    "id": "vm163_000f10",
@@ -211,7 +233,9 @@
    "jp": "あーん‥‥‥ぱくっ、もぐもぐ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6013
   },
   {
    "id": "vm163_000f48",
@@ -222,7 +246,8 @@
    "jp": "ど、どうなのだっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm163_000f64",
@@ -233,7 +258,9 @@
    "jp": "うんっ、とっても甘くて美味しいよっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6015
   },
   {
    "id": "vm163_000f9c",
@@ -244,7 +271,8 @@
    "jp": "よかったのだぁ‥‥‥んじゅるる‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm163_000fd6",
@@ -255,7 +283,8 @@
    "jp": "おいおい、薫華",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm163_000fec",
@@ -266,7 +295,8 @@
    "jp": "ヨダレが垂れてるぞ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_000fd6"
   },
   {
    "id": "vm163_00100c",
@@ -277,7 +307,9 @@
    "jp": "にゃっ、ち、違うのだっ！　薫華は別に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 6016
   },
   {
    "id": "vm163_001044",
@@ -288,7 +320,8 @@
    "jp": "ガマンとか、エンエンしてないからねっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_00100c"
   },
   {
    "id": "vm163_00107e",
@@ -299,7 +332,8 @@
    "jp": "（さては、自分の食べる分を我慢して",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm163_0010b2",
@@ -310,7 +344,8 @@
    "jp": "　持ってきたんだな）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_00107e"
   },
   {
    "id": "vm163_0010d2",
@@ -321,7 +356,8 @@
    "jp": "ほ、ほらっ？　ペルチェ、もうひと口",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm163_001106",
@@ -332,7 +368,8 @@
    "jp": "あーんってするのだっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_0010d2"
   },
   {
    "id": "vm163_001128",
@@ -343,7 +380,9 @@
    "jp": "ちょ～っと待ったぁ～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6017
   },
   {
    "id": "vm163_00114e",
@@ -354,7 +393,8 @@
    "jp": "順番的に、デザートは後でしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm163_00117c",
@@ -365,7 +405,8 @@
    "jp": "まずは、この私めが作った‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_00114e"
   },
   {
    "id": "vm163_0011aa",
@@ -376,7 +417,8 @@
    "jp": "熱々の特製シチューをご賞味あれ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm163_0011dc",
@@ -387,7 +429,9 @@
    "jp": "わぁ‥‥‥すっごくいいニオイだぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6018
   },
   {
    "id": "vm163_00120e",
@@ -398,7 +442,8 @@
    "jp": "ありがとう、パニーニャお姉ちゃん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_0011dc"
   },
   {
    "id": "vm163_001240",
@@ -409,7 +454,8 @@
    "jp": "みんなの分もあるけど、それは後で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm163_001272",
@@ -420,7 +466,8 @@
    "jp": "はい、熱いから　ふーふーして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm163_00129e",
@@ -431,7 +478,8 @@
    "jp": "食べさせてあげるわね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_001272"
   },
   {
    "id": "vm163_0012be",
@@ -442,7 +490,9 @@
    "jp": "ふーっ、ふーっ‥‥‥はい、あーん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6019
   },
   {
    "id": "vm163_0012f2",
@@ -453,7 +503,9 @@
    "jp": "あむっ‥‥‥んくっ、んん‥‥‥っ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6020
   },
   {
    "id": "vm163_001326",
@@ -464,7 +516,8 @@
    "jp": "温かくて、ミルクの味が優しくって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ"
   },
   {
    "id": "vm163_001358",
@@ -475,7 +528,8 @@
    "jp": "すごく美味しいよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_001326"
   },
   {
    "id": "vm163_00137a",
@@ -486,7 +540,8 @@
    "jp": "お気に召したなら、なによりだわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm163_0013a8",
@@ -497,7 +552,8 @@
    "jp": "ささ、もうひと口‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_00137a"
   },
   {
    "id": "vm163_0013ca",
@@ -508,7 +564,8 @@
    "jp": "シチューのお供に、焼きたての",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm163_0013f6",
@@ -519,7 +576,8 @@
    "jp": "パンはいかがですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_0013ca"
   },
   {
    "id": "vm163_001416",
@@ -530,7 +588,8 @@
    "jp": "ファルシアお姉ちゃんも？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ"
   },
   {
    "id": "vm163_00143c",
@@ -541,7 +600,9 @@
    "jp": "そうだよー？　はいっ、じゃーんっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6021
   },
   {
    "id": "vm163_001470",
@@ -552,7 +613,8 @@
    "jp": "あらあらまあ、これってアクマちゃんの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm163_0014a8",
@@ -563,7 +625,8 @@
    "jp": "顔の形をしたパンじゃない♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_001470"
   },
   {
    "id": "vm163_0014d0",
@@ -574,7 +637,9 @@
    "jp": "わぁ、可愛い‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6022
   },
   {
    "id": "vm163_0014ec",
@@ -585,7 +650,8 @@
    "jp": "型取りから粉の配合まで、全面的に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm163_00151e",
@@ -596,7 +662,8 @@
    "jp": "開発協力させていただきました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_0014ec"
   },
   {
    "id": "vm163_00154a",
@@ -607,7 +674,8 @@
    "jp": "ぬう　姿が見えぬと思っておったら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm163_00157c",
@@ -618,7 +686,8 @@
    "jp": "そういうことであったか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_00154a"
   },
   {
    "id": "vm163_0015a8",
@@ -629,7 +698,8 @@
    "jp": "でも、可愛すぎて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ"
   },
   {
    "id": "vm163_0015ca",
@@ -640,7 +710,8 @@
    "jp": "食べるの、ちょっとかわいそうかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_0015a8"
   },
   {
    "id": "vm163_0015fc",
@@ -651,7 +722,8 @@
    "jp": "じゃあ、私が千切って食べさせてあげる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm163_001634",
@@ -662,7 +734,8 @@
    "jp": "はい‥‥‥あーんして？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_0015fc"
   },
   {
    "id": "vm163_001656",
@@ -673,7 +746,9 @@
    "jp": "あーん‥‥‥はむっ、むぐむぐ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6023
   },
   {
    "id": "vm163_00168e",
@@ -684,7 +759,9 @@
    "jp": "ふわふわで美味しいっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6024
   },
   {
    "id": "vm163_0016b0",
@@ -695,7 +772,8 @@
    "jp": "きっとお姉ちゃんと、クマちゃんの優しさが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ"
   },
   {
    "id": "vm163_0016ee",
@@ -706,7 +784,8 @@
    "jp": "つまってるからだね‥‥‥ありがとう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_0016b0"
   },
   {
    "id": "vm163_001726",
@@ -717,7 +796,8 @@
    "jp": "お褒めいただき、感謝の極みでございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm163_001760",
@@ -728,7 +808,8 @@
    "jp": "うんうん♪　ほら、もうひと口‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm163_001794",
@@ -739,7 +820,8 @@
    "jp": "いやいや、次はシチューでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm163_0017c2",
@@ -750,7 +832,8 @@
    "jp": "バナナも食べるのだぁ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm163_0017e8",
@@ -761,7 +844,9 @@
    "jp": "どうしよう‥‥‥ごちそうばっかりで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6026
   },
   {
    "id": "vm163_00181c",
@@ -772,7 +857,8 @@
    "jp": "ペルチェ、困っちゃうよぉ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_0017e8"
   },
   {
    "id": "vm163_00184a",
@@ -783,7 +869,9 @@
    "jp": "やれやれ‥‥‥みんな、ペルチェに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6027
   },
   {
    "id": "vm163_00187c",
@@ -794,7 +882,8 @@
    "jp": "食べさせてやりたいばっかりだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_00184a"
   },
   {
    "id": "vm163_0018aa",
@@ -805,7 +894,9 @@
    "jp": "うふふっ、まるで小鳥に餌を運んでくる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 6028
   },
   {
    "id": "vm163_0018e2",
@@ -816,7 +907,8 @@
    "jp": "親鳥さんたちみたいねぇ～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_0018aa"
   },
   {
    "id": "vm163_001908",
@@ -827,7 +919,8 @@
    "jp": "‥‥‥うらやましいのか、レインよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm163_00193c",
@@ -838,7 +931,8 @@
    "jp": "べ、別にっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm163_001950",
@@ -849,7 +943,9 @@
    "jp": "でも、ペルチェ‥‥‥すごく嬉しそウ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6029
   },
   {
    "id": "vm163_001984",
@@ -860,7 +956,8 @@
    "jp": "やっぱり、人間には人間の作った",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm163_0019b2",
@@ -871,7 +968,8 @@
    "jp": "ゴハンが一番なのかナ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_001984"
   },
   {
    "id": "vm163_0019da",
@@ -882,7 +980,8 @@
    "jp": "リフルちゃん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm163_0019f6",
@@ -893,7 +992,9 @@
    "jp": "そんなことないさ、物珍しさとかはあっても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6030
   },
   {
    "id": "vm163_001a34",
@@ -904,7 +1005,8 @@
    "jp": "ずっと食べてきたものの味は、特別なんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_0019f6"
   },
   {
    "id": "vm163_001a6e",
@@ -915,7 +1017,8 @@
    "jp": "俺やファルシアなら、教会のシスターの作る",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm163_001aac",
@@ -926,7 +1029,8 @@
    "jp": "クッキーの味が、忘れられないようにね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_001a6e"
   },
   {
    "id": "vm163_001ae4",
@@ -937,7 +1041,9 @@
    "jp": "‥‥‥ほら？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6031
   },
   {
    "id": "vm163_001af8",
@@ -948,7 +1054,8 @@
    "jp": "リフルーっ、ペルチェがねっ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm163_001b20",
@@ -959,7 +1066,8 @@
    "jp": "いつもの飲み物を、作って欲しいって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm163_001af8"
   },
   {
    "id": "vm163_001b58",
@@ -970,7 +1078,8 @@
    "jp": "泉の水に、ハーブとレモンを入れたのかナ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm163_001b96",
@@ -981,7 +1090,8 @@
    "jp": "うむ、ハチミツも忘れないでね‥‥‥って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm163_001bd0",
@@ -992,7 +1102,9 @@
    "jp": "わかっタ、すぐに作って持っていくヨ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6032
   }
  ]
 }

@@ -13,7 +13,9 @@
    "jp": "‥‥‥おままごと？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6123
   },
   {
    "id": "vm168_001062",
@@ -24,7 +26,9 @@
    "jp": "うん、そうだよ　ペルチェ、勇者さまたちと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6124
   },
   {
    "id": "vm168_0010a0",
@@ -35,7 +39,8 @@
    "jp": "おままごとして、遊んでみたいの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001062"
   },
   {
    "id": "vm168_0010ce",
@@ -46,7 +51,8 @@
    "jp": "そういえバ、前から言ってたよネ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm168_0010fc",
@@ -57,7 +63,8 @@
    "jp": "リフルとふたりだけじャ、役がたりなくっテ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル"
   },
   {
    "id": "vm168_00113a",
@@ -68,7 +75,8 @@
    "jp": "さみしいなっテ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_0010fc"
   },
   {
    "id": "vm168_00115a",
@@ -79,7 +87,8 @@
    "jp": "まあ、それはそうよねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm168_00117c",
@@ -90,7 +99,9 @@
    "jp": "よし、それなら薫華はつきあうのだっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 6125
   },
   {
    "id": "vm168_0011b4",
@@ -101,7 +112,8 @@
    "jp": "おままごとかぁ　ちっちゃな時にレ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm168_0011ee",
@@ -112,7 +124,8 @@
    "jp": "じゃなくって、勇者さまとしてましたっけ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_0011b4"
   },
   {
    "id": "vm168_001228",
@@ -123,7 +136,8 @@
    "jp": "（なぜか、俺はお父さん役じゃなくって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm168_001260",
@@ -134,7 +148,8 @@
    "jp": "　子供役ばっかりだったんだけどな‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001228"
   },
   {
    "id": "vm168_00129e",
@@ -145,7 +160,8 @@
    "jp": "わらわは、パスさせて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm168_0012c6",
@@ -156,7 +172,9 @@
    "jp": "まあまあ、ドーズちゃん　経験だと思って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 6126
   },
   {
    "id": "vm168_001300",
@@ -167,7 +185,8 @@
    "jp": "ここはひとつ、つきあってちょうだいな～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_0012c6"
   },
   {
    "id": "vm168_00133a",
@@ -178,7 +197,8 @@
    "jp": "それじゃあ、役を決めるねっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ"
   },
   {
    "id": "vm168_001366",
@@ -189,7 +209,9 @@
    "jp": "ただいまー、今帰ったよー",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6128
   },
   {
    "id": "vm168_00138c",
@@ -200,7 +222,9 @@
    "jp": "おかえりなさい、あなた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6129
   },
   {
    "id": "vm168_0013ae",
@@ -211,7 +235,9 @@
    "jp": "ばうわう、ばうわう、なのだーっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 6130
   },
   {
    "id": "vm168_0013e0",
@@ -222,7 +248,9 @@
    "jp": "こらこら、ポチ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6131
   },
   {
    "id": "vm168_0013f6",
@@ -233,7 +261,8 @@
    "jp": "そんなにじゃれつくなって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_0013e0"
   },
   {
    "id": "vm168_00141c",
@@ -244,7 +273,9 @@
    "jp": "おやおや、おかえり～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 6132
   },
   {
    "id": "vm168_00143c",
@@ -255,7 +286,8 @@
    "jp": "ずいぶんと、早かったのう～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_00141c"
   },
   {
    "id": "vm168_001464",
@@ -266,7 +298,9 @@
    "jp": "キュプラばあさんや、メシはまだかいのう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 6133
   },
   {
    "id": "vm168_0014a2",
@@ -277,7 +311,8 @@
    "jp": "‥‥‥でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001464"
   },
   {
    "id": "vm168_0014be",
@@ -288,7 +323,9 @@
    "jp": "アクマおじいちゃん、ご飯はもうすぐですよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6134
   },
   {
    "id": "vm168_0014fc",
@@ -299,7 +336,9 @@
    "jp": "全自動調理機械、絶賛稼動中デスヨー",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 6135
   },
   {
    "id": "vm168_001530",
@@ -310,7 +349,8 @@
    "jp": "とんとんとん、ぐつぐつぐつ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_0014fc"
   },
   {
    "id": "vm168_001562",
@@ -321,7 +361,9 @@
    "jp": "今日はペルチェと僕の結婚記念日ですから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6136
   },
   {
    "id": "vm168_00159c",
@@ -332,7 +374,8 @@
    "jp": "がんばって、早く仕事を終わらせたんです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001562"
   },
   {
    "id": "vm168_0015d6",
@@ -343,7 +386,9 @@
    "jp": "はい、プレゼントだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6137
   },
   {
    "id": "vm168_0015f6",
@@ -354,7 +399,9 @@
    "jp": "わあ、うれしい♪　素敵な指輪‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6139
   },
   {
    "id": "vm168_00162a",
@@ -365,7 +412,9 @@
    "jp": "ありがとう、貴方",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6140
   },
   {
    "id": "vm168_001644",
@@ -376,7 +425,8 @@
    "jp": "愛しているわ‥‥‥チュッ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_00162a"
   },
   {
    "id": "vm168_00166c",
@@ -387,7 +437,9 @@
    "jp": "ちょ、ペルチェ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6141
   },
   {
    "id": "vm168_001688",
@@ -398,7 +450,9 @@
    "jp": "えへへへっ、ほっぺにだけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6142
   },
   {
    "id": "vm168_0016b0",
@@ -409,7 +463,8 @@
    "jp": "ホントにしちゃった‥‥‥♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001688"
   },
   {
    "id": "vm168_0016d8",
@@ -420,7 +475,9 @@
    "jp": "あ‥‥‥っ、貴方がたっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6143
   },
   {
    "id": "vm168_001700",
@@ -431,7 +488,8 @@
    "jp": "玄関口で何をなさっているのですか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_0016d8"
   },
   {
    "id": "vm168_001738",
@@ -442,7 +500,9 @@
    "jp": "え、隣の奥さま？　出番はまだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6144
   },
   {
    "id": "vm168_00176c",
@@ -453,7 +513,9 @@
    "jp": "おちおち出番なんか待ってられませんわ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6145
   },
   {
    "id": "vm168_0017a6",
@@ -464,7 +526,8 @@
    "jp": "ききっ、キスだなんて‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_00176c"
   },
   {
    "id": "vm168_0017d2",
@@ -475,7 +538,9 @@
    "jp": "落ち着けよ、ファルシア",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6146
   },
   {
    "id": "vm168_0017f4",
@@ -486,7 +551,8 @@
    "jp": "これくらい‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_0017d2"
   },
   {
    "id": "vm168_00180e",
@@ -497,7 +563,9 @@
    "jp": "これくらいィ～？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6147
   },
   {
    "id": "vm168_001828",
@@ -508,7 +576,9 @@
    "jp": "きゃいん、きゃいん　ファルシアの目",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 6148
   },
   {
    "id": "vm168_00185c",
@@ -519,7 +589,8 @@
    "jp": "ホントにこわいのだぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001828"
   },
   {
    "id": "vm168_001888",
@@ -530,7 +601,9 @@
    "jp": "ええ、隣の奥さまの言うとおりだわ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6150
   },
   {
    "id": "vm168_0018bc",
@@ -541,7 +614,9 @@
    "jp": "ちょっと、パニーニャちゃん！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 6151
   },
   {
    "id": "vm168_0018ea",
@@ -552,7 +627,8 @@
    "jp": "貴方も娘の役じゃあ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_0018bc"
   },
   {
    "id": "vm168_001910",
@@ -563,7 +639,9 @@
    "jp": "うっさいよ、ババア！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6152
   },
   {
    "id": "vm168_001930",
@@ -574,7 +652,9 @@
    "jp": "ババ‥‥‥っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 6153
   },
   {
    "id": "vm168_00194a",
@@ -585,7 +665,9 @@
    "jp": "こちとら思春期なのに、ラブラブ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6154
   },
   {
    "id": "vm168_001978",
@@ -596,7 +678,8 @@
    "jp": "イチャイチャしまくって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_00194a"
   },
   {
    "id": "vm168_0019a4",
@@ -607,7 +690,9 @@
    "jp": "そりゃあ、積み木だって崩れるし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6155
   },
   {
    "id": "vm168_0019d2",
@@ -618,7 +703,8 @@
    "jp": "反抗期バリバリにもなるってものよね！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_0019a4"
   },
   {
    "id": "vm168_001a0a",
@@ -629,7 +715,9 @@
    "jp": "おりゃあーっ♪　げしげしっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6156
   },
   {
    "id": "vm168_001a36",
@@ -640,7 +728,9 @@
    "jp": "いてててっ！？　父親を蹴るなぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6157
   },
   {
    "id": "vm168_001a70",
@@ -651,7 +741,9 @@
    "jp": "こうなったら暴露しちゃいますわよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 6158
   },
   {
    "id": "vm168_001aa4",
@@ -662,7 +754,8 @@
    "jp": "この人、実は私と昼下がりに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001a70"
   },
   {
    "id": "vm168_001ad6",
@@ -673,7 +766,9 @@
    "jp": "そっちも、変なねつ造するなぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6159
   },
   {
    "id": "vm168_001b0e",
@@ -684,7 +779,9 @@
    "jp": "ぴーぴーぴー、料理が焦ゲテマスヨ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 6161
   },
   {
    "id": "vm168_001b40",
@@ -695,7 +792,8 @@
    "jp": "ぴーぴーぴーぴーぴーぴーぴーぴー",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001b0e"
   },
   {
    "id": "vm168_001b72",
@@ -706,7 +804,9 @@
    "jp": "色々と炎上しまくりでございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 6162
   },
   {
    "id": "vm168_001ba0",
@@ -717,7 +817,9 @@
    "jp": "あわわ‥‥‥た、大変だわ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6163
   },
   {
    "id": "vm168_001bce",
@@ -728,7 +830,8 @@
    "jp": "そうだ、困った時にはこの笛を‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001ba0"
   },
   {
    "id": "vm168_001c02",
@@ -739,7 +842,9 @@
    "jp": "あーっはっはっハ！　正義の味方",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6164
   },
   {
    "id": "vm168_001c30",
@@ -750,7 +855,8 @@
    "jp": "「怪傑シャッフル」登場だゾっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001c02"
   },
   {
    "id": "vm168_001c5e",
@@ -761,7 +867,9 @@
    "jp": "へ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レインたち",
+   "voice": 6167
   },
   {
    "id": "vm168_001c68",
@@ -783,7 +891,9 @@
    "jp": "くらえッ、困った時の‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "リフル",
+   "voice": 6168
   },
   {
    "id": "vm168_001ca0",
@@ -794,7 +904,8 @@
    "jp": "「お悩み解決爆弾」だーッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001c78"
   },
   {
    "id": "vm168_001ccc",
@@ -805,7 +916,8 @@
    "jp": "ファルシアちゃん？　パニーニャ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm168_001cfe",
@@ -816,7 +928,8 @@
    "jp": "さあ、そこに正座なさい！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001ccc"
   },
   {
    "id": "vm168_001d24",
@@ -827,7 +940,9 @@
    "jp": "あはは‥‥‥やりすぎちゃった？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 6169
   },
   {
    "id": "vm168_001d52",
@@ -838,7 +953,8 @@
    "jp": "ついカッとなって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm168_001d74",
@@ -849,7 +965,8 @@
    "jp": "ううっ、申し訳ないです‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001d52"
   },
   {
    "id": "vm168_001da0",
@@ -860,7 +977,9 @@
    "jp": "ごめんな、ペルチェ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 6170
   },
   {
    "id": "vm168_001dbc",
@@ -871,7 +990,8 @@
    "jp": "なんか、おかしなことになって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001da0"
   },
   {
    "id": "vm168_001de8",
@@ -882,7 +1002,9 @@
    "jp": "ううん、すっごく楽しかった♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ",
+   "voice": 6171
   },
   {
    "id": "vm168_001e14",
@@ -893,7 +1015,8 @@
    "jp": "は？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm168_001e22",
@@ -904,7 +1027,8 @@
    "jp": "みんなと一緒にバタバタ騒ぐのって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ"
   },
   {
    "id": "vm168_001e54",
@@ -915,7 +1039,8 @@
    "jp": "とっても楽しいんだねえ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm168_001e22"
   },
   {
    "id": "vm168_001e76",
@@ -926,7 +1051,8 @@
    "jp": "今度はまた役を変えて、遊ぼうね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ペルチェ"
   },
   {
    "id": "vm168_001ea8",
@@ -937,7 +1063,8 @@
    "jp": "ペルチェって‥‥‥大物なのだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm168_001edc",
@@ -948,7 +1075,8 @@
    "jp": "はは、はははは‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

@@ -13,7 +13,10 @@
    "jp": "残るパーツは‥‥‥あと２個でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "lines": 1,
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7459
   },
   {
    "id": "vm119_0006f0",
@@ -24,7 +27,10 @@
    "jp": "残るパーツは‥‥‥あと１個でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "lines": 1,
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7459
   },
   {
    "id": "vm119_00072a",
@@ -35,7 +41,9 @@
    "jp": "お手間をおかけしますが、探索の続行",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7460
   },
   {
    "id": "vm119_00075e",
@@ -46,7 +54,8 @@
    "jp": "どうぞ、よろしくお願いいたします",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm119_00072a"
   },
   {
    "id": "vm119_000790",
@@ -57,7 +66,9 @@
    "jp": "えーっと‥‥‥これって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7461
   },
   {
    "id": "vm119_0007bc",
@@ -68,7 +79,9 @@
    "jp": "おお、Ｂパーツでございますね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7462
   },
   {
    "id": "vm119_0007e8",
@@ -79,7 +92,8 @@
    "jp": "Ｂパーツって‥‥‥脚‥‥‥下半身かっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm119_000826",
@@ -90,7 +104,8 @@
    "jp": "はい、それがお約束の呼び名でございます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm119_000860",
@@ -101,7 +116,8 @@
    "jp": "しかし‥‥‥無駄によくできてるな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm119_00089a",
@@ -112,7 +128,9 @@
    "jp": "‥‥‥勇者さま、眼がいやらしいです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7463
   },
   {
    "id": "vm119_0008ce",
@@ -123,7 +141,9 @@
    "jp": "な！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7464
   },
   {
    "id": "vm119_0008d8",
@@ -134,7 +154,8 @@
    "jp": "造り物とはいえ、女の子のそんなトコロを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm119_000912",
@@ -145,7 +166,8 @@
    "jp": "ジロジロと見ちゃうなんて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm119_0008d8"
   },
   {
    "id": "vm119_000940",
@@ -156,7 +178,9 @@
    "jp": "ふーん‥‥‥そういう趣味があったんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7465
   },
   {
    "id": "vm119_00097a",
@@ -167,7 +191,9 @@
    "jp": "ち、違うっ！？　俺は、ただ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7466
   },
   {
    "id": "vm119_0009ac",
@@ -178,7 +204,9 @@
    "jp": "（うずうずうず‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7467
   },
   {
    "id": "vm119_0009ce",
@@ -189,7 +217,9 @@
    "jp": "そ～れっ！　足の裏‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7468
   },
   {
    "id": "vm119_0009f4",
@@ -200,7 +230,8 @@
    "jp": "こちょこちょこちょこちょぉ‥‥‥っ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm119_0009ce"
   },
   {
    "id": "vm119_000a2c",
@@ -211,7 +242,9 @@
    "jp": "ああっ、なりません！？　今の状態で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 7469
   },
   {
    "id": "vm119_000a60",
@@ -222,7 +255,8 @@
    "jp": "そのようなことをしては‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm119_000a2c"
   },
   {
    "id": "vm119_000a8c",
@@ -233,7 +267,9 @@
    "jp": "ぶひゃははははっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 7470
   },
   {
    "id": "vm119_000aac",
@@ -244,7 +280,9 @@
    "jp": "やっ、やめえぃっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 7471
   },
   {
    "id": "vm119_000acc",
@@ -255,7 +293,8 @@
    "jp": "うひゃひゃっ、やめぬかあぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm119_000aac"
   },
   {
    "id": "vm119_000b00",
@@ -266,7 +305,8 @@
    "jp": "あ‥‥‥感覚はつながってるんだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm119_000b38",
@@ -277,7 +317,9 @@
    "jp": "あ、アクマを介して‥‥‥っ、動作確認して",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 7472
   },
   {
    "id": "vm119_000b76",
@@ -288,7 +330,8 @@
    "jp": "おるからじゃ‥‥‥っ、はぁはぁ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm119_000b38"
   },
   {
    "id": "vm119_000bb0",
@@ -299,7 +342,9 @@
    "jp": "これ以上、おかしなことをするでないぞっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 7473
   },
   {
    "id": "vm119_000bf0",
@@ -310,7 +355,8 @@
    "jp": "良かったですね、勇者さま",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm119_000c16",
@@ -321,7 +367,8 @@
    "jp": "思いとどまっておいて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm119_000bf0"
   },
   {
    "id": "vm119_000c3e",
@@ -332,7 +379,8 @@
    "jp": "だから‥‥‥違うんだってば！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

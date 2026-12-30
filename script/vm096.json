@@ -13,7 +13,9 @@
    "jp": "すごいな、ここは‥‥‥さすがに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7090
   },
   {
    "id": "vm096_0003a2",
@@ -24,7 +26,8 @@
    "jp": "奈落の顎って名前がつくだけはあるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm096_000374"
   },
   {
    "id": "vm096_0003d6",
@@ -35,7 +38,8 @@
    "jp": "本当に大きな獣の口の中にいるみたい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm096_00040a",
@@ -46,7 +50,8 @@
    "jp": "ここでは珍しい鉱物や植物がいっぱい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm096_00043e",
@@ -57,7 +62,8 @@
    "jp": "採れるのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm096_00040a"
   },
   {
    "id": "vm096_00044e",
@@ -68,7 +74,8 @@
    "jp": "ただ、こんな光も届かないような場所だから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm096_00048c",
@@ -79,7 +86,8 @@
    "jp": "‥‥‥今は魔物の巣窟なんだけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm096_00044e"
   },
   {
    "id": "vm096_0004be",
@@ -90,7 +98,8 @@
    "jp": "死角だらけでござるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm096_0004de",
@@ -101,7 +110,9 @@
    "jp": "キャアアアアアアッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7091
   },
   {
    "id": "vm096_0004fe",
@@ -112,7 +123,8 @@
    "jp": "うわっ‥‥‥こ、これは結構やばいな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm096_000532",
@@ -123,7 +135,8 @@
    "jp": "薫華もこんな場所で戦うのは初めてだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm096_00056a",
@@ -134,7 +147,8 @@
    "jp": "気をつけないと大変そうね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm096_000590",
@@ -145,7 +159,8 @@
    "jp": "勇者さまの采配が問われる機会かも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm096_0005c2",
@@ -156,7 +171,8 @@
    "jp": "知れないわよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm096_000590"
   },
   {
    "id": "vm096_0005d8",
@@ -167,7 +183,8 @@
    "jp": "そうだな‥‥‥俺も気をつけないと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

@@ -13,7 +13,9 @@
    "jp": "今日は、レインが荷物持ちをして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 10998
   },
   {
    "id": "vm347_0009b4",
@@ -24,7 +26,8 @@
    "jp": "くれるから、すごく助かるわぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm347_000986"
   },
   {
    "id": "vm347_0009e0",
@@ -35,7 +38,8 @@
    "jp": "うん、頼りにしちゃうからね♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm347_000a0c",
@@ -46,7 +50,9 @@
    "jp": "だからって、さすがに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 10999
   },
   {
    "id": "vm347_000a34",
@@ -57,7 +63,8 @@
    "jp": "欲張りすぎじゃあないのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm347_000a0c"
   },
   {
    "id": "vm347_000a5c",
@@ -68,7 +75,8 @@
    "jp": "荷物で‥‥‥前が見えない‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm347_000a8a",
@@ -79,7 +87,8 @@
    "jp": "ちゃんと先導してあげるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm347_000ab2",
@@ -90,7 +99,8 @@
    "jp": "心配しなくてもいいわよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm347_000a8a"
   },
   {
    "id": "vm347_000ad4",
@@ -101,7 +111,8 @@
    "jp": "いや、そういう意味じゃなくて‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm347_000b08",
@@ -112,7 +123,8 @@
    "jp": "あ！　ちょっと待っててね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm347_000b30",
@@ -123,7 +135,8 @@
    "jp": "（まだ、買うつもりなのか！？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm347_000b5e",
@@ -134,7 +147,8 @@
    "jp": "お待たせっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm347_000b72",
@@ -145,7 +159,9 @@
    "jp": "ほら、こっち向いて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11000
   },
   {
    "id": "vm347_000b8e",
@@ -156,7 +172,8 @@
    "jp": "あーんってして？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm347_000b72"
   },
   {
    "id": "vm347_000ba8",
@@ -167,7 +184,8 @@
    "jp": "あ‥‥‥アイスクリーム？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm347_000bce",
@@ -178,7 +196,8 @@
    "jp": "がんばってくれてる、ご褒美",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm347_000bf6",
@@ -189,7 +208,8 @@
    "jp": "ちょっとは元気が出たかしら？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm347_000bce"
   },
   {
    "id": "vm347_000c22",
@@ -200,7 +220,8 @@
    "jp": "うん、冷たくて甘い‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm347_000c48",
@@ -211,7 +232,8 @@
    "jp": "さあ、帰りましょっか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm347_000c68",
@@ -222,7 +244,8 @@
    "jp": "もうひとがんばり、お願いね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm347_000c48"
   },
   {
    "id": "vm347_000c94",
@@ -233,7 +256,8 @@
    "jp": "ああ、お安いご用だよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

@@ -13,7 +13,9 @@
    "jp": "うーん‥‥‥まだ橋は壊れたままですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7162
   },
   {
    "id": "vm103_000b32",
@@ -24,7 +26,8 @@
    "jp": "これじゃあ、メラクには行けないねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm103_000b66",
@@ -35,7 +38,8 @@
    "jp": "せめて手がかりのロープがあれば、強引に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm103_000ba0",
@@ -46,7 +50,8 @@
    "jp": "渡れなくもないんだろうけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm103_000b66"
   },
   {
    "id": "vm103_000bd2",
@@ -57,7 +62,9 @@
    "jp": "ほらほら、キュプラ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7163
   },
   {
    "id": "vm103_000bee",
@@ -68,7 +75,8 @@
    "jp": "早くも貴方の出番が来たわよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm103_000bd2"
   },
   {
    "id": "vm103_000c1a",
@@ -79,7 +87,9 @@
    "jp": "は？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7164
   },
   {
    "id": "vm103_000c22",
@@ -90,7 +100,8 @@
    "jp": "ねえ、みんな　ロープを持ってさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm103_000c50",
@@ -101,7 +112,8 @@
    "jp": "キュプラに向こう側まで飛んでもらえば？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm103_000c22"
   },
   {
    "id": "vm103_000c8a",
@@ -112,7 +124,9 @@
    "jp": "い‥‥‥っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7165
   },
   {
    "id": "vm103_000c9e",
@@ -123,7 +137,8 @@
    "jp": "あ、キュプラさんはハルピュイアだから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm103_000cd6",
@@ -134,7 +149,8 @@
    "jp": "空を飛べたんでしたっけ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm103_000c9e"
   },
   {
    "id": "vm103_000cfc",
@@ -145,7 +161,8 @@
    "jp": "すごいのだ、キュプラ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm103_000d1e",
@@ -156,7 +173,9 @@
    "jp": "あの、そのぉ‥‥‥え～っと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7166
   },
   {
    "id": "vm103_000d50",
@@ -167,7 +186,8 @@
    "jp": "向こうまでゆっくり飛んで、支柱に結んで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm103_000d8a",
@@ -178,7 +198,8 @@
    "jp": "くれるだけでいいんだが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm103_000d50"
   },
   {
    "id": "vm103_000db6",
@@ -189,7 +210,8 @@
    "jp": "なんとか頼めないか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm103_000dd6",
@@ -200,7 +222,9 @@
    "jp": "‥‥‥わ、わかりましたっ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7167
   },
   {
    "id": "vm103_000dfc",
@@ -211,7 +235,9 @@
    "jp": "がんばりますっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7168
   },
   {
    "id": "vm103_000e16",
@@ -222,7 +248,9 @@
    "jp": "キュプラさん、がんばって～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7169
   },
   {
    "id": "vm103_000e44",
@@ -233,7 +261,9 @@
    "jp": "は‥‥‥ひゃっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7170
   },
   {
    "id": "vm103_000e60",
@@ -244,7 +274,9 @@
    "jp": "わ～っ！　落っこちるのだぁ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7171
   },
   {
    "id": "vm103_000e8e",
@@ -255,7 +287,9 @@
    "jp": "ふんぬ‥‥‥っ、むむむむぅ～っ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7172
   },
   {
    "id": "vm103_000ec0",
@@ -266,7 +300,8 @@
    "jp": "あ、持ち直した‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm103_000ee0",
@@ -277,7 +312,8 @@
    "jp": "もしかして、私が変な時に声をかけちゃった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm103_000f1e",
@@ -288,7 +324,8 @@
    "jp": "せいでしょうか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm103_000ee0"
   },
   {
    "id": "vm103_000f3e",
@@ -299,7 +336,9 @@
    "jp": "うう‥‥‥はぁ‥‥‥あら？　あららっ？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7173
   },
   {
    "id": "vm103_000f7e",
@@ -310,7 +349,8 @@
    "jp": "違うわね　あれは、間違いなく‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm103_000fb2",
@@ -321,7 +361,8 @@
    "jp": "キュプラって‥‥‥飛ぶのが苦手？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm103_000fea",
@@ -332,7 +373,9 @@
    "jp": "ひゃわわわわぁ～～っ！？！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7174
   },
   {
    "id": "vm103_001016",
@@ -343,7 +386,9 @@
    "jp": "ふぅ‥‥‥はぁ‥‥‥っ　あ、あんまり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7175
   },
   {
    "id": "vm103_00104e",
@@ -354,7 +399,8 @@
    "jp": "ご期待に添えなくて、ごめんなさいねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm103_001016"
   },
   {
    "id": "vm103_001086",
@@ -365,7 +411,9 @@
    "jp": "だ、大丈夫ですか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7176
   },
   {
    "id": "vm103_0010a2",
@@ -376,7 +424,8 @@
    "jp": "大丈夫だけど‥‥‥怖かったわ～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm103_0010d0",
@@ -387,7 +436,8 @@
    "jp": "見てる俺たちも怖かったよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm103_0010f6",
@@ -398,7 +448,8 @@
    "jp": "ヒヤヒヤで、ドキがムネムネだったのだぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm103_001130",
@@ -409,7 +460,8 @@
    "jp": "ごめんなさいね～　私、胸が大きすぎて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm103_001168",
@@ -420,7 +472,8 @@
    "jp": "バランスを崩すから、うまく飛べないの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm103_001130"
   },
   {
    "id": "vm103_0011a0",
@@ -431,7 +484,9 @@
    "jp": "「ハルピュイア」なのに飛ぶのが下手なんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7177
   },
   {
    "id": "vm103_0011de",
@@ -442,7 +497,8 @@
    "jp": "　ああっ、本当に恥ずかしいわ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm103_0011a0"
   },
   {
    "id": "vm103_001212",
@@ -453,7 +509,8 @@
    "jp": "は、ははは‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm103_00122e",
@@ -464,7 +521,8 @@
    "jp": "顔が赤いわよぉ、レイン？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm103_001254",
@@ -475,7 +533,8 @@
    "jp": "あー、コホン！　苦手なのに無理して",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm103_001288",
@@ -486,7 +545,8 @@
    "jp": "飛んでくれて、本当にありがとう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm103_001254"
   },
   {
    "id": "vm103_0012b6",
@@ -497,7 +557,9 @@
    "jp": "お手柄ね、キュプラ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7178
   },
   {
    "id": "vm103_0012d6",
@@ -508,7 +570,8 @@
    "jp": "あらあら‥‥‥照れちゃいますよぉ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm103_001308",
@@ -519,7 +582,9 @@
    "jp": "ふーん、おっぱいって飛ぶのにジャマなのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7179
   },
   {
    "id": "vm103_001346",
@@ -530,7 +595,9 @@
    "jp": "やぁんっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7180
   },
   {
    "id": "vm103_00135a",
@@ -541,7 +608,8 @@
    "jp": "ちょっと、薫華さんっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm103_001380",
@@ -552,7 +620,8 @@
    "jp": "うむ、たしかに重たいのだ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm103_0013a8",
@@ -563,7 +632,9 @@
    "jp": "ううっ、重たいって言わないでぇ～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ",
+   "voice": 7181
   },
   {
    "id": "vm103_0013da",
@@ -574,7 +645,8 @@
    "jp": "と、とりあえず、ロープがゆるんで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm103_00140c",
@@ -585,7 +657,8 @@
    "jp": "しまわないうちに渡ろう！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm103_0013da"
   }
  ]
 }

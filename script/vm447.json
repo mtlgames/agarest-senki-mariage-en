@@ -13,7 +13,8 @@
    "jp": "この先に「星の岩棚」があるのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm447_0006b0",
@@ -24,7 +25,8 @@
    "jp": "この先に「星の岩棚」があるんだね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm447_0006e2",
@@ -35,7 +37,9 @@
    "jp": "これは確かに、知らなければ絶対に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 18340
   },
   {
    "id": "vm447_000714",
@@ -46,7 +50,8 @@
    "jp": "訪れようとは思わない道程ですね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_0006e2"
   },
   {
    "id": "vm447_000742",
@@ -57,7 +62,8 @@
    "jp": "獣道というよりも、道なき道を無理に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm447_000776",
@@ -68,7 +74,8 @@
    "jp": "踏破してきたようなものですし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000742"
   },
   {
    "id": "vm447_0007a2",
@@ -79,7 +86,8 @@
    "jp": "戦闘員の皆さんが、せっせと道を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm447_0007d0",
@@ -90,7 +98,8 @@
    "jp": "整えておいてくれたおかげね～",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_0007a2"
   },
   {
    "id": "vm447_0007fc",
@@ -101,7 +110,8 @@
    "jp": "深く‥‥‥感謝‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm447_00081c",
@@ -112,7 +122,9 @@
    "jp": "ブ、ブヒイイィ‥‥‥ッ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 18088
   },
   {
    "id": "vm447_00083e",
@@ -123,7 +135,8 @@
    "jp": "だけど、ティタニアのお父さんって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm447_000870",
@@ -134,7 +147,8 @@
    "jp": "よくこんなとこ、知ってたよねえ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_00083e"
   },
   {
    "id": "vm447_00089e",
@@ -145,7 +159,8 @@
    "jp": "父は魔法医であると同時に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm447_0008c4",
@@ -156,7 +171,8 @@
    "jp": "優れた薬師でもありましたから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_00089e"
   },
   {
    "id": "vm447_0008f0",
@@ -167,7 +183,8 @@
    "jp": "薬草を採りに深山へと分け入ることは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm447_000924",
@@ -178,7 +195,8 @@
    "jp": "しょっちゅうでしたもの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_0008f0"
   },
   {
    "id": "vm447_000950",
@@ -189,7 +207,9 @@
    "jp": "うむ‥‥‥そのおかげで、我が一族は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18178
   },
   {
    "id": "vm447_000984",
@@ -200,7 +220,8 @@
    "jp": "救われたのだからな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000950"
   },
   {
    "id": "vm447_0009aa",
@@ -211,7 +232,8 @@
    "jp": "どういうことなんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm447_0009ca",
@@ -222,7 +244,8 @@
    "jp": "どういうことなの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm447_0009e6",
@@ -233,7 +256,8 @@
    "jp": "疫病にやられてな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm447_000a08",
@@ -244,7 +268,8 @@
    "jp": "我らの里は、滅びかけたのだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_0009e6"
   },
   {
    "id": "vm447_000a34",
@@ -255,7 +280,8 @@
    "jp": "リベロスはそれを救ってくれた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm447_000a60",
@@ -266,7 +292,8 @@
    "jp": "異種族である、オレたちを恐れもせず",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000a34"
   },
   {
    "id": "vm447_000a94",
@@ -277,7 +304,8 @@
    "jp": "感染の危険も省みず、投薬を続けて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm447_000ac6",
@@ -288,7 +316,8 @@
    "jp": "我が一族を救ってくれたのだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000a94"
   },
   {
    "id": "vm447_000af2",
@@ -299,7 +328,8 @@
    "jp": "恩人って‥‥‥そういうことだったのね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm447_000b2a",
@@ -310,7 +340,8 @@
    "jp": "それがどうして、悪の秘密結社なんて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm447_000b5e",
@@ -321,7 +352,8 @@
    "jp": "おかしなものになっちゃったの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000b2a"
   },
   {
    "id": "vm447_000b8c",
@@ -332,7 +364,9 @@
    "jp": "わからぬ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 18179
   },
   {
    "id": "vm447_000ba2",
@@ -343,7 +377,8 @@
    "jp": "おぼえて、おらぬのだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000b8c"
   },
   {
    "id": "vm447_000bca",
@@ -354,7 +389,8 @@
    "jp": "何かが起こり、月エルフの親友は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm447_000bf8",
@@ -365,7 +401,8 @@
    "jp": "闇エルフへと変わり果て‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000bca"
   },
   {
    "id": "vm447_000c24",
@@ -376,7 +413,8 @@
    "jp": "我らもまた、その下で働くことを",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm447_000c52",
@@ -387,7 +425,8 @@
    "jp": "当然のように思ってしまっておった",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000c24"
   },
   {
    "id": "vm447_000c84",
@@ -398,7 +437,8 @@
    "jp": "地下アジトでの決戦で「羽衣」の光を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm447_000cb8",
@@ -409,7 +449,8 @@
    "jp": "浴びせられる、その時までな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000c84"
   },
   {
    "id": "vm447_000cea",
@@ -420,7 +461,8 @@
    "jp": "闇エルフは‥‥‥他のエルフが闇の力に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm447_000d22",
@@ -431,7 +473,8 @@
    "jp": "染められて、変わり果てた存在‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000cea"
   },
   {
    "id": "vm447_000d56",
@@ -442,7 +485,8 @@
    "jp": "ティタちんのパパも、月エルフから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm447_000d88",
@@ -453,7 +497,8 @@
    "jp": "変わってしまったんだね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000d56"
   },
   {
    "id": "vm447_000db4",
@@ -464,7 +509,8 @@
    "jp": "いったい、どうして‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm447_000dda",
@@ -475,7 +521,8 @@
    "jp": "‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm447_000de8",
@@ -486,7 +533,8 @@
    "jp": "過去に戻って確かめられぬ以上",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm447_000e14",
@@ -497,7 +545,8 @@
    "jp": "詮索をしたところで虚しいだけじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm447_000de8"
   },
   {
    "id": "vm447_000e46",
@@ -508,7 +557,8 @@
    "jp": "あまり、固執せぬほうがよい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm447_000e6e",
@@ -519,7 +569,8 @@
    "jp": "そう、ですわね‥‥‥うん、道理ですわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm447_000ea6",
@@ -530,7 +581,8 @@
    "jp": "今はまず、星の岩棚へ向かうことを考えよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm447_000ee4",
@@ -541,7 +593,8 @@
    "jp": "今はまず、星の岩棚を目指しましょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   }
  ]
 }

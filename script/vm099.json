@@ -13,7 +13,9 @@
    "jp": "うーっ、意外にすばしっこくて厄介だったのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7103
   },
   {
    "id": "vm099_00047a",
@@ -24,7 +26,8 @@
    "jp": "なりはでっかくても虫だからね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm099_0004a6",
@@ -35,7 +38,8 @@
    "jp": "当然ではあるんだけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm099_00047a"
   },
   {
    "id": "vm099_0004c6",
@@ -46,7 +50,8 @@
    "jp": "おかげで、すっかり汗だくだくよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm099_0004f4",
@@ -57,7 +62,8 @@
    "jp": "街に帰って、早くシャワー浴びたいわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm099_0004c6"
   },
   {
    "id": "vm099_000528",
@@ -68,7 +74,9 @@
    "jp": "勇者さま　キュプラさんの言っていた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7104
   },
   {
    "id": "vm099_00055c",
@@ -79,7 +87,8 @@
    "jp": "「煌めきの金糸」って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm099_000528"
   },
   {
    "id": "vm099_00057c",
@@ -90,7 +99,8 @@
    "jp": "これのことでしょうか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm099_00059e",
@@ -101,7 +111,8 @@
    "jp": "ああ、間違いないと思う",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm099_0005c0",
@@ -112,7 +123,8 @@
    "jp": "見ればすぐわかるって言っていたし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm099_00059e"
   },
   {
    "id": "vm099_0005f2",
@@ -123,7 +135,8 @@
    "jp": "この大蜘蛛の吐き出す糸だったんだな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm099_000626",
@@ -134,7 +147,9 @@
    "jp": "ピカピカでキレイなのだぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7105
   },
   {
    "id": "vm099_000654",
@@ -145,7 +160,9 @@
    "jp": "アレが吐きだした糸で服が作られてるって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7106
   },
   {
    "id": "vm099_00068e",
@@ -156,7 +173,8 @@
    "jp": "思うと、げんなりだけどねー",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm099_000654"
   },
   {
    "id": "vm099_0006b6",
@@ -167,7 +185,8 @@
    "jp": "そこは言いっこなしですよ、パニーニャさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm099_0006f4",
@@ -178,7 +197,9 @@
    "jp": "よし、採取してから地上へ戻ろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7107
   }
  ]
 }

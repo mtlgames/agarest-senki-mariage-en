@@ -13,7 +13,9 @@
    "jp": "わ！　辺り一面、紫色のキノコがぎっしり！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7060
   },
   {
    "id": "vm094_000b4c",
@@ -24,7 +26,9 @@
    "jp": "これだけあったら食べ放題だねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 7061
   },
   {
    "id": "vm094_000b7a",
@@ -35,7 +39,8 @@
    "jp": "じゅるり‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_000b4c"
   },
   {
    "id": "vm094_000b90",
@@ -46,7 +51,8 @@
    "jp": "お腹壊すどころか、死んじゃうわよ　確実に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm094_000bce",
@@ -57,7 +63,8 @@
    "jp": "そんなにも危険なキノコなのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm094_000bfc",
@@ -68,7 +75,9 @@
    "jp": "ソエルダケは猛毒よ　胞子そのものに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7062
   },
   {
    "id": "vm094_000c30",
@@ -79,7 +88,8 @@
    "jp": "毒素がたっぷりと含まれてるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_000bfc"
   },
   {
    "id": "vm094_000c5e",
@@ -90,7 +100,8 @@
    "jp": "多量に吸い込むと、肺が灼けただれて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm094_000c92",
@@ -101,7 +112,8 @@
    "jp": "息ができなくなって死んじゃうの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_000c5e"
   },
   {
    "id": "vm094_000cc0",
@@ -112,7 +124,8 @@
    "jp": "うぇ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm094_000cd4",
@@ -123,7 +136,8 @@
    "jp": "だいじょうぶよ　今はまだ傘が開いて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm094_000d08",
@@ -134,7 +148,8 @@
    "jp": "いないから　でも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_000cd4"
   },
   {
    "id": "vm094_000d2a",
@@ -145,7 +160,8 @@
    "jp": "本来は、こんなとこに群生するような",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm094_000d5e",
@@ -156,7 +172,8 @@
    "jp": "キノコじゃないんだけどな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_000d2a"
   },
   {
    "id": "vm094_000d8c",
@@ -167,7 +184,8 @@
    "jp": "どうであれ、そんな物騒なシロモノは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm094_000dc0",
@@ -178,7 +196,8 @@
    "jp": "放ってはおけないよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_000d8c"
   },
   {
    "id": "vm094_000ddc",
@@ -189,7 +208,8 @@
    "jp": "風向きに注意しながら、焼き払おう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm094_000e0e",
@@ -200,7 +220,8 @@
    "jp": "待ってください、勇者さま",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm094_000e34",
@@ -211,7 +232,8 @@
    "jp": "あそこ、ほら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm094_000e50",
@@ -222,7 +244,8 @@
    "jp": "キノコ地帯の真ん中に人が立ってます！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_000e34"
   },
   {
    "id": "vm094_000e88",
@@ -233,7 +256,8 @@
    "jp": "なんだって！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm094_000e9e",
@@ -244,7 +268,9 @@
    "jp": "ぶひひひひひ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 7063
   },
   {
    "id": "vm094_000eba",
@@ -255,7 +281,8 @@
    "jp": "ここは、ワシの畑ですぞい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_000e9e"
   },
   {
    "id": "vm094_000ee2",
@@ -266,7 +293,8 @@
    "jp": "部外者は、とっとと出ていってくだされ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm094_000f1a",
@@ -277,7 +305,8 @@
    "jp": "ぶひひひひひ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_000ee2"
   },
   {
    "id": "vm094_000f36",
@@ -288,7 +317,9 @@
    "jp": "そうはいかないわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7064
   },
   {
    "id": "vm094_000f50",
@@ -299,7 +330,8 @@
    "jp": "貴方、これがなんだかわかってるの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_000f36"
   },
   {
    "id": "vm094_000f84",
@@ -310,7 +342,8 @@
    "jp": "猛毒を撒き散らすキノコなのよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm094_000fb6",
@@ -321,7 +354,9 @@
    "jp": "ぶひひひひ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 7065
   },
   {
    "id": "vm094_000fd0",
@@ -332,7 +367,8 @@
    "jp": "全て承知のうえで、育ててると言ったら？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_000fb6"
   },
   {
    "id": "vm094_00100a",
@@ -343,7 +379,9 @@
    "jp": "な！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7066
   },
   {
    "id": "vm094_001014",
@@ -354,7 +392,9 @@
    "jp": "この畑のキノコたちはねぇ、加工されて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 7067
   },
   {
    "id": "vm094_00104c",
@@ -365,7 +405,8 @@
    "jp": "空飛ぶ爆弾へと変わるんですよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_001014"
   },
   {
    "id": "vm094_001080",
@@ -376,7 +417,9 @@
    "jp": "ふわふわと風に乗って、人間の街の上で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 7068
   },
   {
    "id": "vm094_0010b8",
@@ -387,7 +430,8 @@
    "jp": "ぱぁんと破裂し、毒を撒き散らす‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_001080"
   },
   {
    "id": "vm094_0010f0",
@@ -398,7 +442,9 @@
    "jp": "ぶひひひひひひひひっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 7069
   },
   {
    "id": "vm094_001112",
@@ -409,7 +455,8 @@
    "jp": "さぞや楽しい騒ぎになるでしょうなぁ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_0010f0"
   },
   {
    "id": "vm094_00114c",
@@ -420,7 +467,8 @@
    "jp": "楽しいって‥‥‥そんなこと、冗談でも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm094_001184",
@@ -431,7 +479,8 @@
    "jp": "口にしたらいけないことですよ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_00114c"
   },
   {
    "id": "vm094_0011b6",
@@ -442,7 +491,8 @@
    "jp": "違うよ、ファルシア",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm094_0011d2",
@@ -453,7 +503,8 @@
    "jp": "こいつ、本気で言ってるのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_0011b6"
   },
   {
    "id": "vm094_0011fa",
@@ -464,7 +515,8 @@
    "jp": "それに、このおぞましい気配‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm094_00122c",
@@ -475,7 +527,8 @@
    "jp": "どう考えても、人のものじゃないよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_0011fa"
   },
   {
    "id": "vm094_001260",
@@ -486,7 +539,9 @@
    "jp": "あんた、いったい何者なんだ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7070
   },
   {
    "id": "vm094_00128e",
@@ -497,7 +552,9 @@
    "jp": "ぶっひっひっひっひ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 7071
   },
   {
    "id": "vm094_0012b4",
@@ -508,7 +565,9 @@
    "jp": "我らは、悪の秘密結社「BUTCHER」！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 7072
   },
   {
    "id": "vm094_0012e4",
@@ -519,7 +578,8 @@
    "jp": "傲慢な人間どもを滅ぼし、この世界を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_0012b4"
   },
   {
    "id": "vm094_001318",
@@ -530,7 +590,8 @@
    "jp": "選ばれし民‥‥‥ハイオークによる覇権",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm094_001350",
@@ -541,7 +602,8 @@
    "jp": "によって、支配する地獄の軍団なのだ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_001318"
   },
   {
    "id": "vm094_001388",
@@ -552,7 +614,9 @@
    "jp": "ブヒハハハハハハッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 7073
   },
   {
    "id": "vm094_0013aa",
@@ -563,7 +627,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レインたち"
   },
   {
    "id": "vm094_0013be",
@@ -585,7 +650,8 @@
    "jp": "な、なんて恐ろしいことを‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm094_0013fc",
@@ -596,7 +662,8 @@
    "jp": "我らを狙う、ブタさんの影",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm094_001422",
@@ -607,7 +674,8 @@
    "jp": "侮りがたしなのだ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_0013fc"
   },
   {
    "id": "vm094_001444",
@@ -618,7 +686,9 @@
    "jp": "いや、あのさ　二人とも‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7074
   },
   {
    "id": "vm094_001470",
@@ -629,7 +699,8 @@
    "jp": "それ、もしかして本気で言ってる？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_001444"
   },
   {
    "id": "vm094_0014a2",
@@ -640,7 +711,9 @@
    "jp": "当たり前じゃないですか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7075
   },
   {
    "id": "vm094_0014ca",
@@ -651,7 +724,8 @@
    "jp": "相手は、世界征服なんかを企む",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm094_0014f6",
@@ -662,7 +736,8 @@
    "jp": "悪の軍団なんですよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_0014ca"
   },
   {
    "id": "vm094_001516",
@@ -673,7 +748,8 @@
    "jp": "いや、けどさ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm094_001532",
@@ -684,7 +760,9 @@
    "jp": "ううん、レイン　もしかしたら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 7076
   },
   {
    "id": "vm094_00155e",
@@ -695,7 +773,8 @@
    "jp": "私たちのほうが間違ってるのかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_001532"
   },
   {
    "id": "vm094_00158c",
@@ -706,7 +785,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm094_001594",
@@ -717,7 +797,8 @@
    "jp": "言ってることはおバカでも、毒キノコは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm094_0015cc",
@@ -728,7 +809,8 @@
    "jp": "こうして目の前にあるってこと！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_001594"
   },
   {
    "id": "vm094_0015fa",
@@ -739,7 +821,8 @@
    "jp": "あ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm094_001604",
@@ -750,7 +833,8 @@
    "jp": "すくなくとも、コイツらは本気で",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm094_001632",
@@ -761,7 +845,8 @@
    "jp": "人間を滅ぼすための活動をしている",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_001604"
   },
   {
    "id": "vm094_001664",
@@ -772,7 +857,8 @@
    "jp": "放っておくのは危険だわ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm094_00168a",
@@ -783,7 +869,8 @@
    "jp": "ブヒッ、我らに刃向かおうとは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム"
   },
   {
    "id": "vm094_0016be",
@@ -794,7 +881,8 @@
    "jp": "つくづく、おバカなヤツらめ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_00168a"
   },
   {
    "id": "vm094_0016f0",
@@ -805,7 +893,9 @@
    "jp": "戦闘員の野郎どもォ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 7077
   },
   {
    "id": "vm094_001710",
@@ -816,7 +906,9 @@
    "jp": "ブヒイイィィ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 7078
   },
   {
    "id": "vm094_001730",
@@ -827,7 +919,9 @@
    "jp": "ぶ、ブタさんが増えましたぁ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7079
   },
   {
    "id": "vm094_00175e",
@@ -838,7 +932,8 @@
    "jp": "（この動き‥‥‥確かに、よく訓練された",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm094_001798",
@@ -849,7 +944,8 @@
    "jp": "　兵隊のものとしか思えない‥‥‥！？）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm094_00175e"
   },
   {
    "id": "vm094_0017d2",
@@ -860,7 +956,9 @@
    "jp": "野郎ども、そいつらを始末してしまえ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "隊長・パストラム",
+   "voice": 7080
   },
   {
    "id": "vm094_00180a",
@@ -871,7 +969,9 @@
    "jp": "ブヒイイィィ～ッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ブッチャー戦闘員",
+   "voice": 7081
   }
  ]
 }

@@ -13,7 +13,8 @@
    "jp": "門が‥‥‥開く‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm515_000280",
@@ -24,7 +25,8 @@
    "jp": "魔①は、きっとあの先におる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm515_0002a8",
@@ -35,7 +37,8 @@
    "jp": "みな‥‥‥心せよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm515_000280"
   },
   {
    "id": "vm515_0002c4",
@@ -46,7 +49,9 @@
    "jp": "ああ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 16864
   },
   {
    "id": "vm515_0002ce",
@@ -57,7 +62,9 @@
    "jp": "うんっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17189
   }
  ]
 }

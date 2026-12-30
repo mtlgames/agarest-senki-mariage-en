@@ -90,7 +90,8 @@
    "jp": "おーい、薫華？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_000690",
@@ -101,7 +102,8 @@
    "jp": "今日、夕食を食べにこなかったけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_00067a"
   },
   {
    "id": "vm201_0006c2",
@@ -112,7 +114,8 @@
    "jp": "どっか調子でも悪いのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_0006e8",
@@ -123,7 +126,9 @@
    "jp": "んー？　ちゃんと今、食べてるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 8192
   },
   {
    "id": "vm201_000716",
@@ -134,7 +139,8 @@
    "jp": "チョコバナナが、今日のゴハンなのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_0006e8"
   },
   {
    "id": "vm201_00074a",
@@ -145,7 +151,8 @@
    "jp": "あのなあ‥‥‥おやつとご飯は分けろって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_000784",
@@ -156,7 +163,8 @@
    "jp": "キュプラに何度も怒られてただろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_00074a"
   },
   {
    "id": "vm201_0007b6",
@@ -167,7 +175,8 @@
    "jp": "あのなあ‥‥‥おやつとご飯は分けろって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_0007f0",
@@ -178,7 +187,8 @@
    "jp": "いつも言ってるだろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_0007b6"
   },
   {
    "id": "vm201_000810",
@@ -189,7 +199,8 @@
    "jp": "だって‥‥‥お魚、キライなのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm201_00083e",
@@ -200,7 +211,8 @@
    "jp": "（そういや、そうだった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_00086a",
@@ -211,7 +223,8 @@
    "jp": "　薫華は、大の魚ギライだったっけ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_00083e"
   },
   {
    "id": "vm201_00089e",
@@ -222,7 +235,8 @@
    "jp": "（見ため的に、理解に苦しむけど‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_0008d8",
@@ -233,7 +247,8 @@
    "jp": "なあ、なんで魚がキライなんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_000906",
@@ -244,7 +259,8 @@
    "jp": "生臭いとか、そういうのなのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_0008d8"
   },
   {
    "id": "vm201_000934",
@@ -255,7 +271,9 @@
    "jp": "違うのだ！　薫華が嫌ってるんじゃなくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 8193
   },
   {
    "id": "vm201_00096e",
@@ -266,7 +284,8 @@
    "jp": "お魚のヤツが、薫華を嫌ってるのだっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_000934"
   },
   {
    "id": "vm201_0009a6",
@@ -277,7 +296,8 @@
    "jp": "はぁ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_0009b0",
@@ -288,7 +308,8 @@
    "jp": "薫華だって、昔はお魚さんと仲良くしてたよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm201_0009ee",
@@ -299,7 +320,8 @@
    "jp": "パクパクモグモグ、大好きだったのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_0009b0"
   },
   {
    "id": "vm201_000a22",
@@ -310,7 +332,8 @@
    "jp": "なのに‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm201_000a36",
@@ -321,7 +344,8 @@
    "jp": "いきなり、あいつは薫華の喉元めがけて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm201_000a6e",
@@ -332,7 +356,8 @@
    "jp": "隠していた牙を突き立ててきたんだよ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_000a36"
   },
   {
    "id": "vm201_000aa8",
@@ -343,7 +368,8 @@
    "jp": "‥‥‥もしかして、骨が刺さったのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_000ae0",
@@ -354,7 +380,9 @@
    "jp": "そーなのだっ！　すっごく苦しくって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 8194
   },
   {
    "id": "vm201_000b14",
@@ -365,7 +393,8 @@
    "jp": "薫華は、ひっくり返ってしまったのだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_000ae0"
   },
   {
    "id": "vm201_000b48",
@@ -376,7 +405,8 @@
    "jp": "えんえん泣いて、お医者さまに笑われながら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm201_000b86",
@@ -387,7 +417,8 @@
    "jp": "お口の中をまさぐられた、あの屈辱‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_000b48"
   },
   {
    "id": "vm201_000bc0",
@@ -398,7 +429,8 @@
    "jp": "以来‥‥‥ヤツは薫華にとっての",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm201_000bee",
@@ -409,7 +441,8 @@
    "jp": "不倶戴天の敵になったのだ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_000bc0"
   },
   {
    "id": "vm201_000c1a",
@@ -420,7 +453,8 @@
    "jp": "ははは、なるほど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_000c3c",
@@ -431,7 +465,8 @@
    "jp": "でも、今日のフライは小骨もとってあって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_000c76",
@@ -442,7 +477,8 @@
    "jp": "すっごく美味し‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_000c3c"
   },
   {
    "id": "vm201_000c96",
@@ -453,7 +489,9 @@
    "jp": "ダレウマがよみがえるのだっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華",
+   "voice": 8195
   },
   {
    "id": "vm201_000cc2",
@@ -464,7 +502,8 @@
    "jp": "絶対、絶対、イヤなのだぁ～っ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_000c96"
   },
   {
    "id": "vm201_000cf4",
@@ -475,7 +514,8 @@
    "jp": "わかった、わかったから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_000d16",
@@ -486,7 +526,8 @@
    "jp": "落ち着けって‥‥‥な？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_000cf4"
   },
   {
    "id": "vm201_000d38",
@@ -497,7 +538,8 @@
    "jp": "フーッ、フウゥゥゥ‥‥‥ッ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "薫華"
   },
   {
    "id": "vm201_000d64",
@@ -508,7 +550,8 @@
    "jp": "（食わずギライなら直させようかとも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm201_000d98",
@@ -519,7 +562,8 @@
    "jp": "　思ったけど、こりゃダメっぽいな）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm201_000d64"
   }
  ]
 }

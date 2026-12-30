@@ -13,7 +13,9 @@
    "jp": "ここは通行止めじゃ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 16850
   },
   {
    "id": "vm384_000404",
@@ -24,7 +26,8 @@
    "jp": "さあ、ひき返せ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm384_0003e4"
   },
   {
    "id": "vm384_00041e",
@@ -35,7 +38,9 @@
    "jp": "え！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15063
   },
   {
    "id": "vm384_000428",
@@ -46,7 +51,9 @@
    "jp": "え～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 20322
   },
   {
    "id": "vm384_000438",
@@ -57,7 +64,8 @@
    "jp": "ちょっと待ってよ、おじさん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm384_000460",
@@ -68,7 +76,8 @@
    "jp": "この先にある森に行くには",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm384_000438"
   },
   {
    "id": "vm384_000486",
@@ -79,7 +88,8 @@
    "jp": "ここを通るしかないのに、どうして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm384_0004b8",
@@ -90,7 +100,8 @@
    "jp": "通っちゃダメなのさ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm384_000486"
   },
   {
    "id": "vm384_0004d8",
@@ -101,7 +112,9 @@
    "jp": "その森が立ち入り禁止なのじゃ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 16851
   },
   {
    "id": "vm384_000506",
@@ -112,7 +125,8 @@
    "jp": "ですが‥‥‥街の人たちは、別にそんな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm384_00053e",
@@ -123,7 +137,8 @@
    "jp": "ことを言ってはいなかったような‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm384_000506"
   },
   {
    "id": "vm384_000576",
@@ -134,7 +149,9 @@
    "jp": "やかましいわいっ！　四の五の抜かすなら",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "",
+   "voice": 18010
   },
   {
    "id": "vm384_0005b0",
@@ -145,7 +162,8 @@
    "jp": "ゲンコツを喰らわすぞッ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm384_000576"
   },
   {
    "id": "vm384_0005d8",
@@ -156,7 +174,9 @@
    "jp": "なんだとぉ～？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 16852
   },
   {
    "id": "vm384_0005ee",
@@ -167,7 +187,9 @@
    "jp": "ジオたん、手出しはダメ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17602
   },
   {
    "id": "vm384_00061a",
@@ -178,7 +200,8 @@
    "jp": "ここはいったん、引き下がるべき？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm384_0005ee"
   },
   {
    "id": "vm384_00064c",
@@ -189,7 +212,8 @@
    "jp": "ああ、そうしよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm384_000666",
@@ -200,7 +224,8 @@
    "jp": "うん、そうしよう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm384_000680",
@@ -211,7 +236,8 @@
    "jp": "（釈然とはしないけど、下手にもめるのは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm384_0006ba",
@@ -222,7 +248,8 @@
    "jp": "　なんだかよくない気がする‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm384_000680"
   }
  ]
 }

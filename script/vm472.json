@@ -13,7 +13,9 @@
    "jp": "アクマさん、なかなか戻ってこないね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18109
   },
   {
    "id": "vm472_000e86",
@@ -24,7 +26,8 @@
    "jp": "これだけ入り組んだ森です　偵察に時間が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm472_000ec0",
@@ -35,7 +38,8 @@
    "jp": "かかるのも仕方ないでしょう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_000e86"
   },
   {
    "id": "vm472_000ee8",
@@ -46,7 +50,9 @@
    "jp": "うむ、オークたちに土地勘はあれど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 17149
   },
   {
    "id": "vm472_000f1a",
@@ -57,7 +63,8 @@
    "jp": "宝珠はどこにあるやもしれんからな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_000ee8"
   },
   {
    "id": "vm472_000f4c",
@@ -68,7 +75,8 @@
    "jp": "こうして定期的に索敵を繰り返して",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_000f7e",
@@ -79,7 +87,8 @@
    "jp": "エナジー反応を探っていくしかあるまい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_000f4c"
   },
   {
    "id": "vm472_000fb6",
@@ -90,7 +99,8 @@
    "jp": "貴方の感覚のほうはどうなって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm472_000fe2",
@@ -101,7 +111,8 @@
    "jp": "いますの、ラルク？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_000fb6"
   },
   {
    "id": "vm472_000ffe",
@@ -112,7 +123,8 @@
    "jp": "貴方の感覚のほうはどうなって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm472_00102a",
@@ -123,7 +135,8 @@
    "jp": "いますの、シエラ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_000ffe"
   },
   {
    "id": "vm472_001046",
@@ -134,7 +147,8 @@
    "jp": "近くまでいけば、確実に見つけられるけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm472_001080",
@@ -145,7 +159,8 @@
    "jp": "こう範囲が広くちゃ、さすがに無理だよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001046"
   },
   {
    "id": "vm472_0010b8",
@@ -156,7 +171,8 @@
    "jp": "とはいえ‥‥‥待っているだけじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm472_0010ea",
@@ -167,7 +183,8 @@
    "jp": "さすがに、てもちブタさん？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_0010b8"
   },
   {
    "id": "vm472_001112",
@@ -178,7 +195,9 @@
    "jp": "ふむ、ならば退屈しのぎに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 16972
   },
   {
    "id": "vm472_001138",
@@ -189,7 +208,8 @@
    "jp": "わらわがとっておきの話をしてやろう",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001112"
   },
   {
    "id": "vm472_00116c",
@@ -200,7 +220,8 @@
    "jp": "この森にまつわる情報を仕入れた時に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_0011a0",
@@ -211,7 +232,8 @@
    "jp": "偶然、見つけてしまった‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_00116c"
   },
   {
    "id": "vm472_0011cc",
@@ -222,7 +244,8 @@
    "jp": "ちょっとした‥‥‥話をな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_0011fa",
@@ -233,7 +256,9 @@
    "jp": "とある昔、例によって宝を求めて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 18345
   },
   {
    "id": "vm472_001228",
@@ -244,7 +269,8 @@
    "jp": "この樹海に入った者がおったそうな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_0011fa"
   },
   {
    "id": "vm472_00125a",
@@ -255,7 +281,8 @@
    "jp": "慣れぬ森の中、あちこち探ってゆくうちに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_001294",
@@ -266,7 +293,8 @@
    "jp": "辺りはすっかり暗くなっていって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_00125a"
   },
   {
    "id": "vm472_0012c2",
@@ -277,7 +305,8 @@
    "jp": "手持ちの小さな灯火などでは、とうてい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_0012fa",
@@ -288,7 +317,8 @@
    "jp": "見透かせぬ闇が、ひたひたと迫ってくる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_0012c2"
   },
   {
    "id": "vm472_001332",
@@ -299,7 +329,8 @@
    "jp": "それでも、その者たちは歩み続けた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_00136c",
@@ -310,7 +341,8 @@
    "jp": "ゆ、勇敢な人たちですね‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm472_001398",
@@ -321,7 +353,8 @@
    "jp": "かかっ、感心します‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_00136c"
   },
   {
    "id": "vm472_0013be",
@@ -332,7 +365,8 @@
    "jp": "ご、ご立派ですわ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm472_0013e4",
@@ -343,7 +377,8 @@
    "jp": "やがて、歩き疲れてしまった一行は",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_001416",
@@ -354,7 +389,8 @@
    "jp": "たき火を起こして休息をとったのじゃが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_0013e4"
   },
   {
    "id": "vm472_00144e",
@@ -365,7 +401,8 @@
    "jp": "ある者は用を足しに、またある者は水を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_001486",
@@ -376,7 +413,8 @@
    "jp": "汲みに‥‥‥と、たき火を離れたきり",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_00144e"
   },
   {
    "id": "vm472_0014ba",
@@ -387,7 +425,8 @@
    "jp": "いっこうに‥‥‥戻ってはこない",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_0014e8",
@@ -398,7 +437,9 @@
    "jp": "‥‥‥！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 15699
   },
   {
    "id": "vm472_0014f8",
@@ -409,7 +450,8 @@
    "jp": "ひとりぼっちになってしまったリーダーは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_001532",
@@ -420,7 +462,8 @@
    "jp": "その時、ふと我に返ったのじゃ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_0014f8"
   },
   {
    "id": "vm472_001566",
@@ -431,7 +474,8 @@
    "jp": "そもそも、自分は‥‥‥たったひとりで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_00159e",
@@ -442,7 +486,8 @@
    "jp": "ここへ来たのではなかったろうか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001566"
   },
   {
    "id": "vm472_0015d0",
@@ -453,7 +498,8 @@
    "jp": "何日も何日も歩き続けて、道に迷って",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_001604",
@@ -464,7 +510,8 @@
    "jp": "倒れそうになった時、手を差し伸べられて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_0015d0"
   },
   {
    "id": "vm472_00163e",
@@ -475,7 +522,8 @@
    "jp": "安堵の気持ちが先にたつあまり、そのまま",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_001678",
@@ -486,7 +534,8 @@
    "jp": "一緒に歩いてきた彼らは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_00163e"
   },
   {
    "id": "vm472_0016a4",
@@ -497,7 +546,8 @@
    "jp": "いったい、誰だったのだろうか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_0016d2",
@@ -508,7 +558,8 @@
    "jp": "（ごくり‥‥‥っ）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm472_0016ee",
@@ -519,7 +570,8 @@
    "jp": "不安に襲われた彼の耳に、後ろの藪から",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_001726",
@@ -530,7 +582,8 @@
    "jp": "無機質な音が聞こえてくる‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_0016ee"
   },
   {
    "id": "vm472_001754",
@@ -541,7 +594,8 @@
    "jp": "しょりしょり、しょりしょり‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_001786",
@@ -552,7 +606,8 @@
    "jp": "まるで、重い刃物を研ぐような‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001754"
   },
   {
    "id": "vm472_0017ba",
@@ -563,7 +618,8 @@
    "jp": "囁き声も聞こえてくる‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_0017e2",
@@ -574,7 +630,8 @@
    "jp": "ゴチソウジャ‥‥‥ナマニクジャ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_00181a",
@@ -585,7 +642,8 @@
    "jp": "バレナイウチニ‥‥‥サバクノジャ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_0017e2"
   },
   {
    "id": "vm472_001854",
@@ -596,7 +654,9 @@
    "jp": "あわわわ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18346
   },
   {
    "id": "vm472_00186e",
@@ -607,7 +667,8 @@
    "jp": "身の危険を感じて、その場から逃げようと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_0018a8",
@@ -618,7 +679,8 @@
    "jp": "振り返った彼の、その目の前で‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_00186e"
   },
   {
    "id": "vm472_0018dc",
@@ -629,7 +691,8 @@
    "jp": "すうっ、とたき火がかき消えて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_001908",
@@ -640,7 +703,8 @@
    "jp": "囁き声が‥‥‥ぴたりと止んだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_0018dc"
   },
   {
    "id": "vm472_001934",
@@ -651,7 +715,8 @@
    "jp": "次の瞬間‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_00194a",
@@ -662,7 +727,9 @@
    "jp": "うわああああぁぁぁぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルクたち",
+   "voice": 18349
   },
   {
    "id": "vm472_001976",
@@ -684,7 +751,9 @@
    "jp": "うわああああぁぁぁぁ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 18347
   },
   {
    "id": "vm472_0019b2",
@@ -695,7 +764,9 @@
    "jp": "なんですのっ！？　なんですのぉ～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 16926
   },
   {
    "id": "vm472_0019ec",
@@ -706,7 +777,9 @@
    "jp": "うえぇぇぇ‥‥‥っ、もうやだぁ～っ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19797
   },
   {
    "id": "vm472_001a26",
@@ -717,7 +790,8 @@
    "jp": "みんな、よく見る‥‥‥ほら？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm472_001a52",
@@ -728,7 +802,9 @@
    "jp": "偵察完了いたしました‥‥‥が",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ",
+   "voice": 18350
   },
   {
    "id": "vm472_001a7e",
@@ -739,7 +815,8 @@
    "jp": "何か‥‥‥問題でも？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001a52"
   },
   {
    "id": "vm472_001a9e",
@@ -750,7 +827,9 @@
    "jp": "も、問題ないよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18131
   },
   {
    "id": "vm472_001abe",
@@ -761,7 +840,8 @@
    "jp": "ははっ、だいじょうぶだから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001a9e"
   },
   {
    "id": "vm472_001af0",
@@ -772,7 +852,9 @@
    "jp": "も、問題ないよ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 18943
   },
   {
    "id": "vm472_001b10",
@@ -783,7 +865,8 @@
    "jp": "あははっ、だいじょうぶだから‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001af0"
   },
   {
    "id": "vm472_001b44",
@@ -794,7 +877,9 @@
    "jp": "あっはっはっは！　どうじゃ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ",
+   "voice": 18316
   },
   {
    "id": "vm472_001b70",
@@ -805,7 +890,8 @@
    "jp": "よい暇つぶしになったであろう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001b44"
   },
   {
    "id": "vm472_001b9e",
@@ -816,7 +902,8 @@
    "jp": "わ、わざと戻ってくるタイミングで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm472_001bd0",
@@ -827,7 +914,8 @@
    "jp": "あんな話をしたんですのねっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001b9e"
   },
   {
    "id": "vm472_001bfe",
@@ -838,7 +926,8 @@
    "jp": "ひどいよ、ドーズさん！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm472_001c20",
@@ -849,7 +938,8 @@
    "jp": "彩華、泣いちゃったじゃないか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001bfe"
   },
   {
    "id": "vm472_001c52",
@@ -860,7 +950,9 @@
    "jp": "な‥‥‥泣いてなんか‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 19565
   },
   {
    "id": "vm472_001c7e",
@@ -871,7 +963,8 @@
    "jp": "いま、せん‥‥‥っ、ひっく‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001c52"
   },
   {
    "id": "vm472_001cb0",
@@ -882,7 +975,8 @@
    "jp": "すまぬすまぬ、まさかこれほどまでに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm472_001ce4",
@@ -893,7 +987,8 @@
    "jp": "効果てきめんとは思わなんだのじゃ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001cb0"
   },
   {
    "id": "vm472_001d16",
@@ -904,7 +999,8 @@
    "jp": "それはともかく‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm472_001d36",
@@ -915,7 +1011,8 @@
    "jp": "ピア的には、さっきからずっと無言な",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm472_001d6a",
@@ -926,7 +1023,8 @@
    "jp": "プラ姐の落ち着きぶりに‥‥‥感動？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001d36"
   },
   {
    "id": "vm472_001d9e",
@@ -937,7 +1035,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm472_001db2",
@@ -948,7 +1047,8 @@
    "jp": "いえ‥‥‥むしろ、心拍が著しく低下",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "Ａ－ＫＵＭＡ"
   },
   {
    "id": "vm472_001de6",
@@ -959,7 +1059,8 @@
    "jp": "しているのですが‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm472_001db2"
   },
   {
    "id": "vm472_001e08",
@@ -970,7 +1071,8 @@
    "jp": "え！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm472_001e12",
@@ -981,7 +1083,8 @@
    "jp": "（つんつん）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm472_001e26",
@@ -992,7 +1095,8 @@
    "jp": "‥‥‥きゅう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm472_001e42",
@@ -1003,7 +1107,9 @@
    "jp": "うわぁーっ！？　気絶してるうぅっ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 17819
   }
  ]
 }

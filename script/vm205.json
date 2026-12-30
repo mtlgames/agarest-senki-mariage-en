@@ -90,7 +90,9 @@
    "jp": "なあ、ファルシア‥‥‥ちょっと聞きたい",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 7943
   },
   {
    "id": "vm205_00075a",
@@ -101,7 +103,8 @@
    "jp": "ことがあるんだけど、いいか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000720"
   },
   {
    "id": "vm205_000786",
@@ -112,7 +115,9 @@
    "jp": "どうしたの？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7944
   },
   {
    "id": "vm205_00079a",
@@ -123,7 +128,8 @@
    "jp": "ファルシアが乙女になろうと思ったのって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm205_0007d4",
@@ -134,7 +140,8 @@
    "jp": "何でなんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_00079a"
   },
   {
    "id": "vm205_0007e8",
@@ -145,7 +152,8 @@
    "jp": "改まってそう聞かれると困るけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_000820",
@@ -156,7 +164,8 @@
    "jp": "やっぱり、レインの存在だよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_0007e8"
   },
   {
    "id": "vm205_000848",
@@ -167,7 +176,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm205_000850",
@@ -178,7 +188,8 @@
    "jp": "ファルシアが乙女になったのは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm205_000884",
@@ -189,7 +200,8 @@
    "jp": "俺のせい‥‥‥なのか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000850"
   },
   {
    "id": "vm205_0008a4",
@@ -200,7 +212,9 @@
    "jp": "「せい」って言われると違う気がするん",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7945
   },
   {
    "id": "vm205_0008dc",
@@ -211,7 +225,8 @@
    "jp": "だけど‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_0008a4"
   },
   {
    "id": "vm205_0008f0",
@@ -222,7 +237,8 @@
    "jp": "私ね、レインが次の「勇者」なんだって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_000928",
@@ -233,7 +249,8 @@
    "jp": "知った時、すごく寂しかったの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_0008f0"
   },
   {
    "id": "vm205_000954",
@@ -244,7 +261,8 @@
    "jp": "レインはこれから大変で、もう私なんかと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_00098e",
@@ -255,7 +273,8 @@
    "jp": "一緒に遊んでくれないのかなって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000954"
   },
   {
    "id": "vm205_0009c6",
@@ -266,7 +285,8 @@
    "jp": "もう、このまま離れていっちゃうのかも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_0009fe",
@@ -277,7 +297,8 @@
    "jp": "知れないって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_0009c6"
   },
   {
    "id": "vm205_000a1a",
@@ -288,7 +309,8 @@
    "jp": "そんなつもり‥‥‥なかったんだけどな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm205_000a52",
@@ -299,7 +321,8 @@
    "jp": "レインのことを責めてるんじゃないんだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_000a8c",
@@ -310,7 +333,8 @@
    "jp": "ただ、私に自信がなかっただけで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000a52"
   },
   {
    "id": "vm205_000aba",
@@ -321,7 +345,8 @@
    "jp": "それに、一緒にいられる時間は絶対に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_000aee",
@@ -332,7 +357,8 @@
    "jp": "減るでしょう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000aba"
   },
   {
    "id": "vm205_000b04",
@@ -343,7 +369,8 @@
    "jp": "離れ離れになったまま、会えないままで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_000b3c",
@@ -354,7 +381,8 @@
    "jp": "ずっと時だけが過ぎていって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000b04"
   },
   {
    "id": "vm205_000b6e",
@@ -365,7 +393,8 @@
    "jp": "それだけなら、まだいいよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_000b94",
@@ -376,7 +405,8 @@
    "jp": "でも「勇者」の生命には限りがあるから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000b6e"
   },
   {
    "id": "vm205_000bcc",
@@ -387,7 +417,8 @@
    "jp": "貴方が役目を終えるその時、一番近くに",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_000c04",
@@ -398,7 +429,8 @@
    "jp": "いることもできないなんて、つらすぎる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000bcc"
   },
   {
    "id": "vm205_000c3c",
@@ -409,7 +441,9 @@
    "jp": "だから、私は「乙女」になりたかったの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7946
   },
   {
    "id": "vm205_000c74",
@@ -420,7 +454,8 @@
    "jp": "少しでも、貴方と同じ時を過ごしたくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000c3c"
   },
   {
    "id": "vm205_000cac",
@@ -431,7 +466,8 @@
    "jp": "ファルシア‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm205_000cc6",
@@ -442,7 +478,8 @@
    "jp": "勿論、「乙女」になるってことの重みは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_000cfe",
@@ -453,7 +490,8 @@
    "jp": "ちゃんとわかったうえでのことだよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000cc6"
   },
   {
    "id": "vm205_000d30",
@@ -464,7 +502,8 @@
    "jp": "きっかけは不純だったかもしれないけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_000d68",
@@ -475,7 +514,8 @@
    "jp": "たくさんのことを学んで、今は思うの",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000d30"
   },
   {
    "id": "vm205_000d9c",
@@ -486,7 +526,8 @@
    "jp": "より多くの人たちに、救いの手を差し伸べ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_000dd6",
@@ -497,7 +538,8 @@
    "jp": "られるような「乙女」になりたいって",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000d9c"
   },
   {
    "id": "vm205_000e0a",
@@ -508,7 +550,8 @@
    "jp": "まだまだ未熟だって思うけどね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_000e36",
@@ -519,7 +562,8 @@
    "jp": "そっか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm205_000e4a",
@@ -530,7 +574,8 @@
    "jp": "俺もさ‥‥‥「勇者」になりたいと思ってた",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm205_000e88",
@@ -541,7 +586,8 @@
    "jp": "使命だからとか、それだけじゃなくて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000e4a"
   },
   {
    "id": "vm205_000ebc",
@@ -552,7 +598,8 @@
    "jp": "より多くの人たちのことを、その人たちが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm205_000ef6",
@@ -563,7 +610,8 @@
    "jp": "大切に思っているものを、守りたかったんだ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000ebc"
   },
   {
    "id": "vm205_000f34",
@@ -574,7 +622,8 @@
    "jp": "その中には、その‥‥‥ファルシアのことも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm205_000f72",
@@ -585,7 +634,8 @@
    "jp": "含まれていたんだぜ‥‥‥ちゃんと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000f34"
   },
   {
    "id": "vm205_000fac",
@@ -596,7 +646,9 @@
    "jp": "レイン‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7947
   },
   {
    "id": "vm205_000fc0",
@@ -607,7 +659,8 @@
    "jp": "はははっ‥‥‥にしても、なんていうかさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm205_000ffa",
@@ -618,7 +671,8 @@
    "jp": "似たようなこと考えてたんだな、俺たち",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_000fc0"
   },
   {
    "id": "vm205_001032",
@@ -629,7 +683,8 @@
    "jp": "似たもの同士‥‥‥なのかもね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_001060",
@@ -640,7 +695,8 @@
    "jp": "お互い「勇者」と「乙女」として",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア"
   },
   {
    "id": "vm205_00108e",
@@ -651,7 +707,8 @@
    "jp": "ちゃんとやっていけるようにがんばろうね！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm205_001060"
   },
   {
    "id": "vm205_0010cc",
@@ -662,7 +719,8 @@
    "jp": "足りないところは支えあって、な？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm205_0010fe",
@@ -673,7 +731,9 @@
    "jp": "‥‥‥うんっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ファルシア",
+   "voice": 7948
   }
  ]
 }

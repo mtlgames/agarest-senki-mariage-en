@@ -13,7 +13,9 @@
    "jp": "はぁ‥‥‥これ、おいしいわぁ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11100
   },
   {
    "id": "vm360_0009ce",
@@ -24,7 +26,8 @@
    "jp": "入荷を待ってた甲斐があるわねぇ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm360_0009a2"
   },
   {
    "id": "vm360_0009fc",
@@ -35,7 +38,9 @@
    "jp": "指折り数えて、楽しみにしてたもんな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン",
+   "voice": 11101
   },
   {
    "id": "vm360_000a30",
@@ -46,7 +51,8 @@
    "jp": "じっくりと堪能しなくっちゃ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm360_000a5c",
@@ -57,7 +63,8 @@
    "jp": "おつまみ、作ろっかなぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm360_000a30"
   },
   {
    "id": "vm360_000a88",
@@ -68,7 +75,8 @@
    "jp": "お任せでいいなら、俺が作るよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm360_000ab4",
@@ -79,7 +87,8 @@
    "jp": "ゆっくり楽しみたいだろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm360_000a88"
   },
   {
    "id": "vm360_000ada",
@@ -90,7 +99,8 @@
    "jp": "ありがとーっ♪　ご好意に甘えて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm360_000b08",
@@ -101,7 +111,8 @@
    "jp": "今日はとことん、飲んじゃおーっと♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm360_000ada"
   },
   {
    "id": "vm360_000b3c",
@@ -112,7 +123,9 @@
    "jp": "ううぅ‥‥‥っ、アタマ、痛い‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11102
   },
   {
    "id": "vm360_000b74",
@@ -123,7 +136,8 @@
    "jp": "気持ち‥‥‥わるいぃぃ‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm360_000b3c"
   },
   {
    "id": "vm360_000ba2",
@@ -134,7 +148,8 @@
    "jp": "まさか、パニーニャが二日酔いになるとはな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm360_000be0",
@@ -145,7 +160,8 @@
    "jp": "初めて飲む種類のお酒だったから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm360_000c0e",
@@ -156,7 +172,8 @@
    "jp": "ううっ、完全に失敗しちゃったわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm360_000be0"
   },
   {
    "id": "vm360_000c3c",
@@ -167,7 +184,8 @@
    "jp": "ほら、水だよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm360_000c50",
@@ -178,7 +196,8 @@
    "jp": "氷で冷たくしといたから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm360_000c3c"
   },
   {
    "id": "vm360_000c72",
@@ -189,7 +208,8 @@
    "jp": "ありがと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm360_000c88",
@@ -200,7 +220,8 @@
    "jp": "あと、介抱させてごめんね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm360_000c72"
   },
   {
    "id": "vm360_000cae",
@@ -211,7 +232,8 @@
    "jp": "後始末とか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm360_000cc8",
@@ -222,7 +244,8 @@
    "jp": "背中、さすらせたりとか‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm360_000cae"
   },
   {
    "id": "vm360_000cf4",
@@ -233,7 +256,8 @@
    "jp": "夫婦なんだから平気だよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm360_000d16",
@@ -244,7 +268,8 @@
    "jp": "あれぐらいのこと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm360_000cf4"
   },
   {
    "id": "vm360_000d30",
@@ -255,7 +280,8 @@
    "jp": "それより、早く元気になってくれよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm360_000d62",
@@ -266,7 +292,8 @@
    "jp": "つらそうな顔、あまり見たくないしさ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm360_000d30"
   },
   {
    "id": "vm360_000d96",
@@ -277,7 +304,9 @@
    "jp": "うん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 11103
   },
   {
    "id": "vm360_000da6",
@@ -288,7 +317,8 @@
    "jp": "ありがとう、あなた‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   }
  ]
 }

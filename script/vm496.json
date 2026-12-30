@@ -13,7 +13,9 @@
    "jp": "ごめん‥‥‥待たしちまった！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15467
   },
   {
    "id": "vm496_000622",
@@ -24,7 +26,9 @@
    "jp": "ごめん‥‥‥遅れちゃって！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 17387
   },
   {
    "id": "vm496_00064a",
@@ -35,7 +39,9 @@
    "jp": "もぉ～っ、待ってたんだよ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 15468
   },
   {
    "id": "vm496_000672",
@@ -46,7 +52,9 @@
    "jp": "遅いですよ、二人とも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15469
   },
   {
    "id": "vm496_000692",
@@ -57,7 +65,9 @@
    "jp": "お‥‥‥重役出勤‥‥‥？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 15470
   },
   {
    "id": "vm496_0006b8",
@@ -68,7 +78,8 @@
    "jp": "ふたりとも、もう平気なのか！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm496_0006e6",
@@ -79,7 +90,8 @@
    "jp": "あれ！？　みんな‥‥‥どうして？？？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm496_00071e",
@@ -90,7 +102,8 @@
    "jp": "貴方がぐずぐずしてるから、見るに見かねて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア"
   },
   {
    "id": "vm496_00075c",
@@ -101,7 +114,8 @@
    "jp": "余計なお世話を焼いてしまいましたわ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm496_00071e"
   },
   {
    "id": "vm496_000794",
@@ -112,7 +126,8 @@
    "jp": "え？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm496_00079c",
@@ -123,7 +138,8 @@
    "jp": "ティタニアちゃんが、叱ってくれたのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm496_0007d4",
@@ -134,7 +150,8 @@
    "jp": "私たちだって無力じゃない、みんなを励ます",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "キュプラ"
   },
   {
    "id": "vm496_000812",
@@ -145,7 +162,8 @@
    "jp": "ことぐらいできます‥‥‥ってね③",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm496_0007d4"
   },
   {
    "id": "vm496_000844",
@@ -156,7 +174,9 @@
    "jp": "ちょ‥‥‥っ！？　余計なことは！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ティタニア",
+   "voice": 20400
   },
   {
    "id": "vm496_000878",
@@ -167,7 +187,8 @@
    "jp": "‥‥‥というわけで、他の二人も",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm496_0008a6",
@@ -178,7 +199,8 @@
    "jp": "もう大丈夫じゃ、案ずるでないぞ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm496_000878"
   },
   {
    "id": "vm496_0008d4",
@@ -189,7 +211,8 @@
    "jp": "ありがとう‥‥‥みんな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm496_000900",
@@ -200,7 +223,8 @@
    "jp": "さて、みなも立ち直ったところで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ドーズ"
   },
   {
    "id": "vm496_00092e",
@@ -211,7 +235,8 @@
    "jp": "これからのことを決めようではないか",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm496_000900"
   },
   {
    "id": "vm496_000962",
@@ -222,7 +247,8 @@
    "jp": "宝珠が全て揃った今、やることは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm496_000990",
@@ -233,7 +259,8 @@
    "jp": "ひとつしかないだろ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm496_000962"
   },
   {
    "id": "vm496_0009b0",
@@ -244,7 +271,8 @@
    "jp": "「堕ちたる聖域」を越えて、魔①を倒す！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm496_0009ea",
@@ -255,7 +283,8 @@
    "jp": "‥‥‥みんな、覚悟はできてるよな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm496_0009b0"
   },
   {
    "id": "vm496_000a1e",
@@ -266,7 +295,8 @@
    "jp": "宝珠が全て揃った今、やることは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm496_000a4c",
@@ -277,7 +307,8 @@
    "jp": "ひとつしかないでしょ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm496_000a1e"
   },
   {
    "id": "vm496_000a6e",
@@ -288,7 +319,8 @@
    "jp": "「堕ちたる聖域」を越えて、魔①を倒す！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm496_000aa8",
@@ -299,7 +331,8 @@
    "jp": "‥‥‥みんな、覚悟はできてるよねっ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm496_000a6e"
   },
   {
    "id": "vm496_000ae0",
@@ -310,7 +343,9 @@
    "jp": "はい、勇者さま！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "乙女たち",
+   "voice": 17129
   },
   {
    "id": "vm496_000afa",

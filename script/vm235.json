@@ -90,7 +90,8 @@
    "jp": "‥‥‥理想の異性のタイプ占い？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_0010b0",
@@ -101,7 +102,9 @@
    "jp": "そうそう、ちょっとしたお遊びだけど",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8609
   },
   {
    "id": "vm235_0010e4",
@@ -112,7 +115,8 @@
    "jp": "これが意外と当たっちゃうのよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_0010b0"
   },
   {
    "id": "vm235_001110",
@@ -123,7 +127,8 @@
    "jp": "うさんくさいなぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001132",
@@ -134,7 +139,8 @@
    "jp": "いいから、いいから、黙って座って？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001166",
@@ -145,7 +151,8 @@
    "jp": "ピタリと当てちゃいますから♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001132"
   },
   {
    "id": "vm235_001192",
@@ -156,7 +163,9 @@
    "jp": "では、第一の問いです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8610
   },
   {
    "id": "vm235_0011b2",
@@ -167,7 +176,8 @@
    "jp": "あなたは小さな船を持っていて",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_0011de",
@@ -178,7 +188,8 @@
    "jp": "川で渡し守をしています",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_0011b2"
   },
   {
    "id": "vm235_001200",
@@ -189,7 +200,8 @@
    "jp": "そんな時、何者かが川縁までふらふらと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001238",
@@ -200,7 +212,8 @@
    "jp": "辿り着きました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001200"
   },
   {
    "id": "vm235_00124e",
@@ -211,7 +224,8 @@
    "jp": "その人はだーれだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_00126a",
@@ -222,7 +236,8 @@
    "jp": "さあ、次の３つから選んでね？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_00124e"
   },
   {
    "id": "vm235_001296",
@@ -233,7 +248,8 @@
    "jp": "ふむ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_0012a6",
@@ -244,7 +260,8 @@
    "jp": "その１．隣町の市場へと出かける知り合い",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_0012e0",
@@ -255,7 +272,8 @@
    "jp": "その２．向こう岸にいる鳥を捕りたい猫",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_0012a6"
   },
   {
    "id": "vm235_001318",
@@ -266,7 +284,8 @@
    "jp": "で‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001326",
@@ -277,7 +296,8 @@
    "jp": "その３．恋人に逢いに行く途中の踊り子",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001318"
   },
   {
    "id": "vm235_00135e",
@@ -288,7 +308,8 @@
    "jp": "うーん‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001372",
@@ -299,7 +320,8 @@
    "jp": "その猫ってさ、ものすごく腹を",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_00139e",
@@ -310,7 +332,8 @@
    "jp": "減らしていたりするのか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001372"
   },
   {
    "id": "vm235_0013c4",
@@ -321,7 +344,9 @@
    "jp": "お腹は空かしてるかも知れないけど、",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8611
   },
   {
    "id": "vm235_0013f8",
@@ -332,7 +357,8 @@
    "jp": "こっちの岸でも魚は捕れるかもねぇ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_0013c4"
   },
   {
    "id": "vm235_00142c",
@@ -343,7 +369,8 @@
    "jp": "だったら‥‥‥３つめかなあ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001454",
@@ -354,7 +381,8 @@
    "jp": "ふむふむ、踊り子ね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001470",
@@ -365,7 +393,8 @@
    "jp": "じゃあ、次の質問‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001454"
   },
   {
    "id": "vm235_001492",
@@ -376,7 +405,8 @@
    "jp": "踊り子にはすでに想い人がいますが、なんと",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_0014d0",
@@ -387,7 +417,8 @@
    "jp": "貴方も、彼女にひと目惚れしてしまいました",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001492"
   },
   {
    "id": "vm235_00150e",
@@ -398,7 +429,8 @@
    "jp": "いきなりドラマティックだな‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001540",
@@ -409,7 +441,8 @@
    "jp": "他に想い人のいる相手に恋した貴方ですが",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_00157a",
@@ -420,7 +453,8 @@
    "jp": "さらにもうひとつ、難問があったのです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001540"
   },
   {
    "id": "vm235_0015b2",
@@ -431,7 +465,8 @@
    "jp": "貴方は気づいていませんが、実は貴方にも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_0015ec",
@@ -442,7 +477,8 @@
    "jp": "想いを寄せている女性がいたのです",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_0015b2"
   },
   {
    "id": "vm235_00161e",
@@ -453,7 +489,8 @@
    "jp": "お～っ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_00162e",
@@ -464,7 +501,8 @@
    "jp": "それは、貴方のよく知る幼馴染みでした",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001666",
@@ -475,7 +513,8 @@
    "jp": "さて‥‥‥どうしましょうか？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_00162e"
   },
   {
    "id": "vm235_001692",
@@ -486,7 +525,8 @@
    "jp": "難しいぞ、それは‥‥‥うむむ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_0016c6",
@@ -497,7 +537,8 @@
    "jp": "占いだから、あんまり時間をかけないでね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001700",
@@ -508,7 +549,8 @@
    "jp": "直感を大事にしたいから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_0016c6"
   },
   {
    "id": "vm235_001722",
@@ -519,7 +561,8 @@
    "jp": "うーん、踊り子とは初対面なんだろ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001754",
@@ -530,7 +573,8 @@
    "jp": "だったら、幼馴染みの‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001722"
   },
   {
    "id": "vm235_00177c",
@@ -541,7 +585,9 @@
    "jp": "う、うーん？　でも、あなたはその舞姫に",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8612
   },
   {
    "id": "vm235_0017b6",
@@ -552,7 +598,8 @@
    "jp": "ひと目惚れしちゃってるワケよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_00177c"
   },
   {
    "id": "vm235_0017e4",
@@ -563,7 +610,8 @@
    "jp": "しかも、幼馴染みに想われてるってことは",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_00181e",
@@ -574,7 +622,8 @@
    "jp": "今はまだ気づいてないし‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_0017e4"
   },
   {
    "id": "vm235_00184a",
@@ -585,7 +634,8 @@
    "jp": "ああ、そうか‥‥‥だとしたら‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_00187e",
@@ -596,7 +646,8 @@
    "jp": "その友達には、後からちゃんと謝るとして",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_00184a"
   },
   {
    "id": "vm235_0018b8",
@@ -607,7 +658,8 @@
    "jp": "その踊り子に、好きだって言っちゃうかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_0018f6",
@@ -618,7 +670,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_00190a",
@@ -629,7 +682,8 @@
    "jp": "い‥‥‥いきなり、告白しちゃうんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001942",
@@ -640,7 +694,8 @@
    "jp": "だって、ひと目惚れなんだろう？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001970",
@@ -651,7 +706,8 @@
    "jp": "次に会えるのかも、わかんないんだし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001942"
   },
   {
    "id": "vm235_0019a4",
@@ -662,7 +718,8 @@
    "jp": "俺なら、当たって砕けろで告白するよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_0019d8",
@@ -673,7 +730,8 @@
    "jp": "悔いは残したくないもんな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_0019a4"
   },
   {
    "id": "vm235_0019fe",
@@ -684,7 +742,8 @@
    "jp": "そ、そうなんだ‥‥‥うわぁ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001a30",
@@ -695,7 +754,8 @@
    "jp": "そんなことより、結果はどうなんだ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001a64",
@@ -706,7 +766,9 @@
    "jp": "あ、結果ね！　え、えーっと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8613
   },
   {
    "id": "vm235_001a96",
@@ -717,7 +779,8 @@
    "jp": "この占いは‥‥‥そ、そうっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001a64"
   },
   {
    "id": "vm235_001ac2",
@@ -728,7 +791,8 @@
    "jp": "あ、あなたが初めて出逢う何かに対する",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001afa",
@@ -739,7 +803,8 @@
    "jp": "姿勢を表しています",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001ac2"
   },
   {
    "id": "vm235_001b16",
@@ -750,7 +815,8 @@
    "jp": "ほう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001b26",
@@ -761,7 +827,8 @@
    "jp": "レインは、固定観念にとらわれないで",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001b5a",
@@ -772,7 +839,8 @@
    "jp": "冒険できる勇気をもってるってことね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001b26"
   },
   {
    "id": "vm235_001b8e",
@@ -783,7 +851,8 @@
    "jp": "そんな貴方好みの‥‥‥異性は‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001bc2",
@@ -794,7 +863,8 @@
    "jp": "え、えーっと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001b8e"
   },
   {
    "id": "vm235_001bde",
@@ -805,7 +875,8 @@
    "jp": "やんちゃをしても、受け止めてくれる",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001c12",
@@ -816,7 +887,8 @@
    "jp": "年上の女性‥‥‥ど、どうかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001bde"
   },
   {
    "id": "vm235_001c40",
@@ -827,7 +899,8 @@
    "jp": "いや、どうかなって言われても",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001c6c",
@@ -838,7 +911,8 @@
    "jp": "改めて、考えてみないと‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001c40"
   },
   {
    "id": "vm235_001c98",
@@ -849,7 +923,8 @@
    "jp": "じゃあ、部屋でよ～く考えてみるといいわ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ"
   },
   {
    "id": "vm235_001cd2",
@@ -860,7 +935,8 @@
    "jp": "私、そろそろお風呂とか済ませときたいし",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001c98"
   },
   {
    "id": "vm235_001d0c",
@@ -871,7 +947,9 @@
    "jp": "またねっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "パニーニャ",
+   "voice": 8614
   },
   {
    "id": "vm235_001d1c",
@@ -882,7 +960,8 @@
    "jp": "（年上で‥‥‥踊り子‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001d48",
@@ -893,7 +972,8 @@
    "jp": "‥‥‥‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001d5c",
@@ -904,7 +984,8 @@
    "jp": "！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001d64",
@@ -915,7 +996,8 @@
    "jp": "（いや、まさかな‥‥‥いくらなんでも",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   },
   {
    "id": "vm235_001d9c",
@@ -926,7 +1008,8 @@
    "jp": "　それは自意識過剰ってもんだろ‥‥‥）",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm235_001d64"
   },
   {
    "id": "vm235_001dd6",
@@ -937,7 +1020,8 @@
    "jp": "はは、はははは‥‥‥っ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "レイン"
   }
  ]
 }

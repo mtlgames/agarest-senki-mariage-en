@@ -13,7 +13,8 @@
    "jp": "あれは‥‥‥イーリスさまのほこらでは？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm463_0007b6",
@@ -24,7 +25,8 @@
    "jp": "ホントだ！　今回は彩華のお手柄だねっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm463_0007f0",
@@ -35,7 +37,8 @@
    "jp": "なんでだろう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm463_00080c",
@@ -46,7 +49,8 @@
    "jp": "なんか、すっごく負けた気がする‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm463_0007f0"
   },
   {
    "id": "vm463_000844",
@@ -57,7 +61,8 @@
    "jp": "なんでだろう‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm463_000860",
@@ -68,7 +73,8 @@
    "jp": "なんか、すっごく負けた気がする‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm463_000844"
   },
   {
    "id": "vm463_000898",
@@ -79,7 +85,9 @@
    "jp": "勇者くん‥‥‥どんまい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 17999
   },
   {
    "id": "vm463_0008be",
@@ -90,7 +98,8 @@
    "jp": "勇者ちゃん‥‥‥どんまい？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ"
   },
   {
    "id": "vm463_0008e6",
@@ -101,7 +110,8 @@
    "jp": "バカなことやってないで、行きますよ？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm463_00091e",
@@ -112,7 +122,9 @@
    "jp": "‥‥‥って、なんだこりゃ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 15072
   },
   {
    "id": "vm463_00094a",
@@ -123,7 +135,9 @@
    "jp": "‥‥‥って、なにこれ！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19847
   },
   {
    "id": "vm463_000970",
@@ -134,7 +148,8 @@
    "jp": "周りの木が伸びすぎて、埋もれちゃってるよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm463_0009ae",
@@ -145,7 +160,9 @@
    "jp": "恐るべし、なちゅらるぼーんぱわー‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 18318
   },
   {
    "id": "vm463_0009e8",
@@ -156,7 +173,8 @@
    "jp": "笹ですね、これは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm463_000a0a",
@@ -167,7 +185,8 @@
    "jp": "みんな、少し下がって‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm463_0009e8"
   },
   {
    "id": "vm463_000a32",
@@ -178,7 +197,9 @@
    "jp": "せりゃぁーッ！！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 15035
   },
   {
    "id": "vm463_000a4c",
@@ -189,7 +210,9 @@
    "jp": "ふぅ‥‥‥ご無礼をば‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華",
+   "voice": 16884
   },
   {
    "id": "vm463_000a74",
@@ -200,7 +223,9 @@
    "jp": "おー！？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ピアディナ",
+   "voice": 16880
   },
   {
    "id": "vm463_000a82",
@@ -211,7 +236,9 @@
    "jp": "すっごーい、さすがは彩華だねっ♪",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット",
+   "voice": 16858
   },
   {
    "id": "vm463_000ab4",
@@ -222,7 +249,8 @@
    "jp": "これでもう、当分は埋もれる心配はないかな",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm463_000af2",
@@ -233,7 +261,8 @@
    "jp": "これでもう、当分は埋もれる心配はないよね",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ"
   },
   {
    "id": "vm463_000b30",
@@ -244,7 +273,8 @@
    "jp": "いえ、まだ不十分です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm463_000b50",
@@ -255,7 +285,8 @@
    "jp": "笹は地下でつながって群生しますから",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm463_000b30"
   },
   {
    "id": "vm463_000b84",
@@ -266,7 +297,8 @@
    "jp": "掘り出して、根をとりのぞかなくては",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm463_000bb8",
@@ -277,7 +309,8 @@
    "jp": "すぐに元に戻ってしまいますよ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm463_000b84"
   },
   {
    "id": "vm463_000be4",
@@ -288,7 +321,8 @@
    "jp": "ということで、ラルク",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm463_000c04",
@@ -299,7 +333,8 @@
    "jp": "ここからは貴方のお仕事です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm463_000be4"
   },
   {
    "id": "vm463_000c2c",
@@ -310,7 +345,8 @@
    "jp": "ということで、シエラ",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "彩華"
   },
   {
    "id": "vm463_000c4c",
@@ -321,7 +357,8 @@
    "jp": "ここからはみんなのお仕事です",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm463_000c2c"
   },
   {
    "id": "vm463_000c78",
@@ -332,7 +369,9 @@
    "jp": "やれやれ‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19153
   },
   {
    "id": "vm463_000c8e",
@@ -343,7 +382,8 @@
    "jp": "根元を掘っていけばいいんだな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm463_000c78"
   },
   {
    "id": "vm463_000cbc",
@@ -354,7 +394,9 @@
    "jp": "たははは‥‥‥",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ラルク/シエラ",
+   "voice": 19779
   },
   {
    "id": "vm463_000cd2",
@@ -365,7 +407,8 @@
    "jp": "根元を掘っていけばいいのかな？",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm463_000cbc"
   },
   {
    "id": "vm463_000d00",
@@ -376,7 +419,8 @@
    "jp": "ボクもお手伝いしますから、ガンガン",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "speaker": "ジオレット"
   },
   {
    "id": "vm463_000d34",
@@ -387,7 +431,8 @@
    "jp": "掘っちゃいましょ、勇者さまっ！",
    "en": "",
    "box": "dialogue",
-   "status": "todo"
+   "status": "todo",
+   "page": "vm463_000d00"
   }
  ]
 }
