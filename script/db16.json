@@ -12,9 +12,9 @@
     3124
    ],
    "jp": "フレイムシールド",
-   "en": "",
+   "en": "Flame Shield",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0015ad",
@@ -24,9 +24,9 @@
     3128
    ],
    "jp": "物理防御／単体／火　火属性物理ダメージを10％軽減　威力：70+RLv×2",
-   "en": "",
+   "en": "Physical Defense / Single / Fire  Fire physical hits -10%  Power: 70+RLv x 2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00160b",
@@ -36,9 +36,9 @@
     3204
    ],
    "jp": "フレイムアーマー",
-   "en": "",
+   "en": "Flame Armor",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001624",
@@ -48,9 +48,9 @@
     3208
    ],
    "jp": "物理防御／単体／火　火属性物理ダメージを10％軽減　威力：350+RLv×2",
-   "en": "",
+   "en": "Physical Defense / Single / Fire  Fire physical hits -10%  Power: 350+RLv x 2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001683",
@@ -60,9 +60,9 @@
     3284
    ],
    "jp": "フレイムウォール",
-   "en": "",
+   "en": "Flame Wall",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00169c",
@@ -72,9 +72,9 @@
     3288
    ],
    "jp": "物理防御／単体／火　火属性物理ダメージを10％軽減　威力：950+RLv×2",
-   "en": "",
+   "en": "Physical Defense / Single / Fire  Fire physical hits -10%  Power: 950+RLv x 2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0016fb",
@@ -83,9 +83,9 @@
     324
    ],
    "jp": "アースシールド",
-   "en": "",
+   "en": "Earth Shield",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001711",
@@ -94,9 +94,9 @@
     328
    ],
    "jp": "物理防御／単体／地　地属性の物理攻撃を無効化する　威力：200+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Earth  Power: 200+RLv[n]Nullifies Earth physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0017c6",
@@ -105,9 +105,9 @@
     404
    ],
    "jp": "フリーズシールド",
-   "en": "",
+   "en": "Freeze Shield",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0017df",
@@ -116,9 +116,9 @@
     408
    ],
    "jp": "物理防御／単体／水　水属性の物理攻撃を無効化する　威力：200+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Water  Power: 200+RLv[n]Nullifies Water physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001894",
@@ -127,9 +127,9 @@
     484
    ],
    "jp": "ファイアシールド",
-   "en": "",
+   "en": "Fire Shield",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0018ad",
@@ -138,9 +138,9 @@
     488
    ],
    "jp": "物理防御／単体／火　火属性の物理攻撃を無効化する　威力：200+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Fire  Power: 200+RLv[n]Nullifies Fire physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001962",
@@ -149,9 +149,9 @@
     564
    ],
    "jp": "ウィンドシールド",
-   "en": "",
+   "en": "Wind Shield",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00197b",
@@ -160,9 +160,9 @@
     568
    ],
    "jp": "物理防御／単体／風　風属性の物理攻撃を無効化する　威力：200+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Wind  Power: 200+RLv[n]Nullifies Wind physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001a30",
@@ -171,9 +171,9 @@
     644
    ],
    "jp": "アースアーマー",
-   "en": "",
+   "en": "Earth Armor",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001a46",
@@ -182,9 +182,9 @@
     648
    ],
    "jp": "物理防御／単体／地　地属性の物理攻撃を無効化する　威力：350+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Earth  Power: 350+RLv[n]Nullifies Earth physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001afb",
@@ -193,9 +193,9 @@
     724
    ],
    "jp": "フリーズアーマー",
-   "en": "",
+   "en": "Freeze Armor",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001b14",
@@ -204,9 +204,9 @@
     728
    ],
    "jp": "物理防御／単体／水　水属性の物理攻撃を無効化する　威力：350+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Water  Power: 350+RLv[n]Nullifies Water physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001bc9",
@@ -215,9 +215,9 @@
     804
    ],
    "jp": "ファイアアーマー",
-   "en": "",
+   "en": "Fire Armor",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001be2",
@@ -226,9 +226,9 @@
     808
    ],
    "jp": "物理防御／単体／火　火属性の物理攻撃を無効化する　威力：350+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Fire  Power: 350+RLv[n]Nullifies Fire physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001c97",
@@ -237,9 +237,9 @@
     884
    ],
    "jp": "ウィンドアーマー",
-   "en": "",
+   "en": "Wind Armor",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001cb0",
@@ -248,9 +248,9 @@
     888
    ],
    "jp": "物理防御／単体／風　風属性の物理攻撃を無効化する　威力：350+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Wind  Power: 350+RLv[n]Nullifies Wind physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001d65",
@@ -259,9 +259,9 @@
     964
    ],
    "jp": "アースウォール",
-   "en": "",
+   "en": "Earth Wall",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001d7b",
@@ -270,9 +270,9 @@
     968
    ],
    "jp": "物理防御／単体／地　地属性の物理攻撃を無効化する　威力：700+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Earth  Power: 700+RLv[n]Nullifies Earth physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001e30",
@@ -281,9 +281,9 @@
     1044
    ],
    "jp": "フリーズウォール",
-   "en": "",
+   "en": "Freeze Wall",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001e49",
@@ -292,9 +292,9 @@
     1048
    ],
    "jp": "物理防御／単体／水　水属性の物理攻撃を無効化する　威力：700+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Water  Power: 700+RLv[n]Nullifies Water physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001efe",
@@ -303,9 +303,9 @@
     1124
    ],
    "jp": "ファイアウォール",
-   "en": "",
+   "en": "Fire Wall",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001f17",
@@ -314,9 +314,9 @@
     1128
    ],
    "jp": "物理防御／単体／火　火属性の物理攻撃を無効化する　威力：700+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Fire  Power: 700+RLv[n]Nullifies Fire physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001fcc",
@@ -325,9 +325,9 @@
     1204
    ],
    "jp": "ウィンドウォール",
-   "en": "",
+   "en": "Wind Wall",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_001fe5",
@@ -336,9 +336,9 @@
     1208
    ],
    "jp": "物理防御／単体／風　風属性の物理攻撃を無効化する　威力：700+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Physical Defense / Single / Wind  Power: 700+RLv[n]Nullifies Wind physical attacks. Otherwise a normal Defender skill.",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00209a",
@@ -348,9 +348,9 @@
     3364
    ],
    "jp": "ブレイズシールド",
-   "en": "",
+   "en": "Blaze Shield",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0020b3",
@@ -360,9 +360,9 @@
     3368
    ],
    "jp": "物理防御／全体／火　火属性物理ダメージを10％軽減　威力：150+RLv×2",
-   "en": "",
+   "en": "Physical Defense / All / Fire  -10% Fire physical damage  Power: 150+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002112",
@@ -372,9 +372,9 @@
     3524
    ],
    "jp": "ブレイズウォール",
-   "en": "",
+   "en": "Blaze Wall",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00212b",
@@ -384,9 +384,9 @@
     3528
    ],
    "jp": "物理防御／全体／火　火属性物理ダメージを10％軽減　威力：900+RLv×2",
-   "en": "",
+   "en": "Physical Defense / All / Fire  -10% Fire physical damage  Power: 900+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00218a",
@@ -395,9 +395,9 @@
     1444
    ],
    "jp": "アースクローク",
-   "en": "",
+   "en": "Earth Cloak",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0021a0",
@@ -406,9 +406,9 @@
     1448
    ],
    "jp": "魔法防御／単体／地　地属性魔法ダメージを10％軽減　威力：70+RLv×2",
-   "en": "",
+   "en": "Magic Defense / Single / Earth  -10% Earth magic damage  Power: 70+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0021fe",
@@ -417,9 +417,9 @@
     1524
    ],
    "jp": "アースカーテン",
-   "en": "",
+   "en": "Earth Curtain",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002214",
@@ -428,9 +428,9 @@
     1528
    ],
    "jp": "魔法防御／単体／地　地属性魔法ダメージを10％軽減　威力：300+RLv×2",
-   "en": "",
+   "en": "Magic Defense / Single / Earth  -10% Earth magic damage  Power: 300+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002273",
@@ -439,9 +439,9 @@
     1604
    ],
    "jp": "アースバリア",
-   "en": "",
+   "en": "Earth Barrier",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002286",
@@ -450,9 +450,9 @@
     1608
    ],
    "jp": "魔法防御／単体／地　地属性魔法ダメージを10％軽減　威力：950+RLv×2",
-   "en": "",
+   "en": "Magic Defense / Single / Earth  -10% Earth magic damage  Power: 950+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0022e5",
@@ -461,9 +461,9 @@
     1684
    ],
    "jp": "ガイアクローク",
-   "en": "",
+   "en": "Gaia Cloak",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0022fb",
@@ -472,9 +472,9 @@
     1688
    ],
    "jp": "魔法防御／全体／地　地属性魔法ダメージを10％軽減　威力：150+RLv×2",
-   "en": "",
+   "en": "Magic Defense / All / Earth  -10% Earth magic damage  Power: 150+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00235a",
@@ -483,9 +483,9 @@
     1764
    ],
    "jp": "ガイアカーテン",
-   "en": "",
+   "en": "Gaia Curtain",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002370",
@@ -494,9 +494,9 @@
     1768
    ],
    "jp": "魔法防御／全体／地　地属性魔法ダメージを10％軽減　威力：550+RLv×2",
-   "en": "",
+   "en": "Magic Defense / All / Earth  -10% Earth magic damage  Power: 550+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0023cf",
@@ -505,9 +505,9 @@
     1844
    ],
    "jp": "ガイアバリア",
-   "en": "",
+   "en": "Gaia Barrier",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0023e2",
@@ -516,9 +516,9 @@
     1848
    ],
    "jp": "魔法防御／全体／地　地属性魔法ダメージを10％軽減　威力：900+RLv×2",
-   "en": "",
+   "en": "Magic Defense / All / Earth  -10% Earth magic damage  Power: 900+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002441",
@@ -527,9 +527,9 @@
     1924
    ],
    "jp": "ストーンシールド",
-   "en": "",
+   "en": "Stone Shield",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00245a",
@@ -538,9 +538,9 @@
     1928
    ],
    "jp": "物理防御／単体／地　地属性物理ダメージを10％軽減　威力：120+RLv×2",
-   "en": "",
+   "en": "Physical Defense / Single / Earth  -10% Earth physical  Power: 120+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0024b9",
@@ -549,9 +549,9 @@
     2004
    ],
    "jp": "ストーンアーマー",
-   "en": "",
+   "en": "Stone Armor",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0024d2",
@@ -560,9 +560,9 @@
     2008
    ],
    "jp": "物理防御／単体／地　地属性物理ダメージを10％軽減　威力：400+RLv×2",
-   "en": "",
+   "en": "Physical Defense / Single / Earth  -10% Earth physical  Power: 400+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002531",
@@ -571,9 +571,9 @@
     2084
    ],
    "jp": "ストーンウォール",
-   "en": "",
+   "en": "Stone Wall",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00254a",
@@ -582,9 +582,9 @@
     2088
    ],
    "jp": "物理防御／単体／地　地属性物理ダメージを10％軽減　威力：800+RLv×2",
-   "en": "",
+   "en": "Physical Defense / Single / Earth  -10% Earth physical  Power: 800+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0025a9",
@@ -593,9 +593,9 @@
     2164
    ],
    "jp": "雷ノ型守の刃・雷震",
-   "en": "",
+   "en": "Thunder Guard: Jolt",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0025c5",
@@ -604,9 +604,9 @@
     2168
    ],
    "jp": "物理防御／単体／風　風属性物理ダメージを10％軽減　威力：70+RLv×2[n]通常攻撃ダメージの30％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Physical Defense / Single / Wind  -10% Wind physical damage[n]Power: 70+RLv x2  Reflects 30% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00267f",
@@ -615,9 +615,9 @@
     2244
    ],
    "jp": "雷ノ型守の刃・雷断",
-   "en": "",
+   "en": "Thunder Guard: Split",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00269b",
@@ -626,9 +626,9 @@
     2248
    ],
    "jp": "物理防御／単体／風　風属性物理ダメージを10％軽減　威力：300+RLv×2　[n]通常攻撃ダメージの40％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Physical Defense / Single / Wind  -10% Wind physical damage[n]Power: 300+RLv x2  Reflects 40% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002759",
@@ -637,9 +637,9 @@
     2324
    ],
    "jp": "雷ノ型守の刃・雷斬",
-   "en": "",
+   "en": "Thunder Guard: Slash",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002775",
@@ -648,9 +648,9 @@
     2328
    ],
    "jp": "物理防御／単体／風　風属性物理ダメージを10％軽減　威力：950+RLv×2　[n]通常攻撃ダメージの50％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Physical Defense / Single / Wind  -10% Wind physical damage[n]Power: 950+RLv x2  Reflects 50% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002833",
@@ -659,9 +659,9 @@
     2404
    ],
    "jp": "風ノ型守の刃・風震",
-   "en": "",
+   "en": "Wind Guard: Jolt",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00284f",
@@ -670,9 +670,9 @@
     2408
    ],
    "jp": "物理防御／全体／風　風属性物理ダメージを10％軽減　威力：100+RLv[n]通常攻撃ダメージの30％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Physical Defense / All / Wind  -10% Wind physical damage  Power: 100+RLv[n]Reflects 30% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002907",
@@ -681,9 +681,9 @@
     2484
    ],
    "jp": "風ノ型守の刃・風断",
-   "en": "",
+   "en": "Wind Guard: Split",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002923",
@@ -692,9 +692,9 @@
     2488
    ],
    "jp": "物理防御／全体／風　風属性物理ダメージを10％軽減　威力：300+RLv[n]通常攻撃ダメージの40％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Physical Defense / All / Wind  -10% Wind physical damage  Power: 300+RLv[n]Reflects 40% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0029db",
@@ -703,9 +703,9 @@
     2564
    ],
    "jp": "風ノ型守の刃・風斬",
-   "en": "",
+   "en": "Wind Guard: Slash",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0029f7",
@@ -714,9 +714,9 @@
     2568
    ],
    "jp": "物理防御／全体／風　風属性物理ダメージを10％軽減　威力：800+RLv[n]通常攻撃ダメージの50％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Physical Defense / All / Wind  -10% Wind physical damage  Power: 800+RLv[n]Reflects 50% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002aaf",
@@ -725,9 +725,9 @@
     2644
    ],
    "jp": "フローズンシールド",
-   "en": "",
+   "en": "Frozen Shield",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002acb",
@@ -736,9 +736,9 @@
     2648
    ],
    "jp": "物理防御／単体／水　水属性物理ダメージを10％軽減　威力：70+RLv×2[n]状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Physical Defense / Single / Water  -10% Water physical damage[n]Power: 70+RLv x2  Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002b57",
@@ -747,9 +747,9 @@
     2724
    ],
    "jp": "フローズンアーマー",
-   "en": "",
+   "en": "Frozen Armor",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002b73",
@@ -758,9 +758,9 @@
     2728
    ],
    "jp": "物理防御／単体／水　水属性物理ダメージを10％軽減　威力：300+RLv×2[n]状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Physical Defense / Single / Water  -10% Water physical damage[n]Power: 300+RLv x2  Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002c00",
@@ -769,9 +769,9 @@
     2804
    ],
    "jp": "フローズンウォール",
-   "en": "",
+   "en": "Frozen Wall",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002c1c",
@@ -780,9 +780,9 @@
     2808
    ],
    "jp": "物理防御／単体／水　水属性物理ダメージを10％軽減　威力：900+RLv×2[n]状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Physical Defense / Single / Water  -10% Water physical damage[n]Power: 900+RLv x2  Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002ca9",
@@ -791,9 +791,9 @@
     2884
    ],
    "jp": "ミストクローク",
-   "en": "",
+   "en": "Mist Cloak",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002cbf",
@@ -802,9 +802,9 @@
     2888
    ],
    "jp": "魔法防御／単体／水　水属性魔法ダメージを10％軽減　威力：70+RLv×2[n]状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Magic Defense / Single / Water  -10% Water magic damage  Power: 70+RLv x2[n]Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002d4b",
@@ -813,9 +813,9 @@
     2964
    ],
    "jp": "ミストカーテン",
-   "en": "",
+   "en": "Mist Curtain",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002d61",
@@ -824,9 +824,9 @@
     2968
    ],
    "jp": "魔法防御／単体／水　水属性魔法ダメージを10％軽減　威力：300+RLv×2[n]状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Magic Defense / Single / Water  -10% Water magic damage  Power: 300+RLv x2[n]Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002dee",
@@ -835,9 +835,9 @@
     3044
    ],
    "jp": "ミストバリア",
-   "en": "",
+   "en": "Mist Barrier",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002e01",
@@ -846,9 +846,9 @@
     3048
    ],
    "jp": "魔法防御／単体／水　水属性魔法ダメージを10％軽減　威力：900+RLv×2[n]状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Magic Defense / Single / Water  -10% Water magic damage  Power: 900+RLv x2[n]Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002e8e",
@@ -857,9 +857,9 @@
     3444
    ],
    "jp": "ブレイズアーマー",
-   "en": "",
+   "en": "Blaze Armor",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002ea7",
@@ -868,9 +868,9 @@
     3448
    ],
    "jp": "物理防御／全体／火　火属性物理ダメージを10％軽減　威力：400+RLv×2",
-   "en": "",
+   "en": "Physical Defense / All / Fire  -10% Fire physical damage  Power: 400+RLv x2",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002f06",
@@ -879,9 +879,9 @@
     3604
    ],
    "jp": "アイアンメイデン",
-   "en": "",
+   "en": "Iron Maiden",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002f1f",
@@ -890,9 +890,9 @@
     3608
    ],
    "jp": "物理防御／単体／地　地属性物理ダメージを10％軽減　威力：70+RLv×2[n]通常攻撃ダメージの30％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Physical Defense / Single / Earth  -10% Earth physical damage[n]Power: 70+RLv x2  Reflects 30% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002fd9",
@@ -901,9 +901,9 @@
     3684
    ],
    "jp": "リフレクトメイデン",
-   "en": "",
+   "en": "Reflect Maiden",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_002ff5",
@@ -912,9 +912,9 @@
     3688
    ],
    "jp": "物理防御／単体／地　地属性物理ダメージを10％軽減　威力：300+RLv×2[n]通常攻撃ダメージの40％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Physical Defense / Single / Earth  -10% Earth physical damage[n]Power: 300+RLv x2  Reflects 40% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0030b0",
@@ -923,9 +923,9 @@
     3764
    ],
    "jp": "インパクトメイデン",
-   "en": "",
+   "en": "Impact Maiden",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0030cc",
@@ -934,9 +934,9 @@
     3768
    ],
    "jp": "物理防御／単体／地　地属性物理ダメージを10％軽減　威力：950+RLv×2[n]通常攻撃ダメージの50％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Physical Defense / Single / Earth  -10% Earth physical damage[n]Power: 950+RLv x2  Reflects 50% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003187",
@@ -945,9 +945,9 @@
     3844
    ],
    "jp": "カウンターミラー",
-   "en": "",
+   "en": "Counter Mirror",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0031a0",
@@ -956,9 +956,9 @@
     3848
    ],
    "jp": "魔法防御／単体／地　地属性魔法ダメージを10％軽減　威力：70+RLv×2[n]通常攻撃ダメージの30％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Magic Defense / Single / Earth  -10% Earth magic damage  Power: 70+RLv x2[n]Reflects 30% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00325a",
@@ -967,9 +967,9 @@
     3924
    ],
    "jp": "リフレクトミラー",
-   "en": "",
+   "en": "Reflect Mirror",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003273",
@@ -978,9 +978,9 @@
     3928
    ],
    "jp": "魔法防御／単体／地　地属性魔法ダメージを10％軽減　威力：300+RLv×2[n]通常攻撃ダメージの40％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Magic Defense / Single / Earth  -10% Earth magic damage  Power: 300+RLv x2[n]Reflects 40% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00332e",
@@ -989,9 +989,9 @@
     4004
    ],
    "jp": "カオティックミラー",
-   "en": "",
+   "en": "Chaotic Mirror",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00334a",
@@ -1000,9 +1000,9 @@
     4008
    ],
    "jp": "魔法防御／単体／地　地属性魔法ダメージを10％軽減　威力：950+RLv×2[n]通常攻撃ダメージの50％分を攻撃者に返し、HP吸収効果を無効化する",
-   "en": "",
+   "en": "Magic Defense / Single / Earth  -10% Earth magic damage  Power: 950+RLv x2[n]Reflects 50% of normal attack damage, negates HP Drain",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003405",
@@ -1011,9 +1011,9 @@
     4084
    ],
    "jp": "風ノ型守の構・柳風",
-   "en": "",
+   "en": "Wind: Willow Gale",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003421",
@@ -1022,9 +1022,9 @@
     4088
    ],
    "jp": "物理防御／単体／風　風属性物理ダメージを10％軽減　威力：100+RLv×2[n]状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Physical Defense / Single / Wind  -10% Wind physical damage[n]Power: 100+RLv x2  Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0034ae",
@@ -1033,9 +1033,9 @@
     4164
    ],
    "jp": "風ノ型守の構・柳舞",
-   "en": "",
+   "en": "Wind: Willow Dance",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0034ca",
@@ -1044,9 +1044,9 @@
     4168
    ],
    "jp": "物理防御／単体／風　風属性物理ダメージを10％軽減　威力：350+RLv×2[n]状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Physical Defense / Single / Wind  -10% Wind physical damage[n]Power: 350+RLv x2  Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003557",
@@ -1055,9 +1055,9 @@
     4244
    ],
    "jp": "風ノ型守の構・柳流",
-   "en": "",
+   "en": "Wind: Willow Flow",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003573",
@@ -1066,9 +1066,9 @@
     4248
    ],
    "jp": "物理防御／単体／風　風属性物理ダメージを10％軽減[n]威力：1000+RLv×2　状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Physical Defense / Single / Wind  -10% Wind physical damage[n]Power: 1000+RLv x2  Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003601",
@@ -1077,9 +1077,9 @@
     4324
    ],
    "jp": "椿ノ型守の構・風駆",
-   "en": "",
+   "en": "Camellia: Wind Run",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00361d",
@@ -1088,9 +1088,9 @@
     4328
    ],
    "jp": "物理防御／全体／風　風属性物理ダメージを10％軽減　威力：70+RLv×2[n]状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Physical Defense / All / Wind  -10% Wind physical damage  Power: 70+RLv x2[n]Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0036a9",
@@ -1099,9 +1099,9 @@
     4404
    ],
    "jp": "椿ノ型守の構・旋駆",
-   "en": "",
+   "en": "Camellia: Whirl Run",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0036c5",
@@ -1110,9 +1110,9 @@
     4408
    ],
    "jp": "物理防御／全体／風　風属性物理ダメージを10％軽減　威力：300+RLv×2[n]状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Physical Defense / All / Wind  -10% Wind physical damage  Power: 300+RLv x2[n]Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003752",
@@ -1121,9 +1121,9 @@
     4484
    ],
    "jp": "椿ノ型守の構・雷駆",
-   "en": "",
+   "en": "Camellia: Thunder Run",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00376e",
@@ -1132,9 +1132,9 @@
     4488
    ],
    "jp": "物理防御／全体／風　風属性物理ダメージを10％軽減　威力：900+RLv×2[n]状態異常にかかる確率が半減する",
-   "en": "",
+   "en": "Physical Defense / All / Wind  -10% Wind physical damage  Power: 900+RLv x2[n]Halves the chance of suffering an ailment",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0037fb",
@@ -1143,9 +1143,9 @@
     4564
    ],
    "jp": "グランドクローク",
-   "en": "",
+   "en": "Ground Cloak",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003814",
@@ -1154,9 +1154,9 @@
     4568
    ],
    "jp": "魔法防御／単体／地　地属性の魔法攻撃を無効化する　威力：200+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Earth  Nullifies Earth magic  Power: 200+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0038c9",
@@ -1165,9 +1165,9 @@
     4644
    ],
    "jp": "ウォータークローク",
-   "en": "",
+   "en": "Water Cloak",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0038e5",
@@ -1176,9 +1176,9 @@
     4648
    ],
    "jp": "魔法防御／単体／水　水属性の魔法攻撃を無効化する　威力：200+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Water  Nullifies Water magic  Power: 200+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_00399a",
@@ -1187,9 +1187,9 @@
     4724
    ],
    "jp": "フレアクローク",
-   "en": "",
+   "en": "Flare Cloak",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0039b0",
@@ -1198,9 +1198,9 @@
     4728
    ],
    "jp": "魔法防御／単体／火　火属性の魔法攻撃を無効化する　威力：200+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Fire  Nullifies Fire magic  Power: 200+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003a65",
@@ -1209,9 +1209,9 @@
     4804
    ],
    "jp": "シルフィクローク",
-   "en": "",
+   "en": "Sylphy Cloak",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003a7e",
@@ -1220,9 +1220,9 @@
     4808
    ],
    "jp": "魔法防御／単体／風　風属性の魔法攻撃を無効化する　威力：200+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Wind  Nullifies Wind magic  Power: 200+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003b33",
@@ -1231,9 +1231,9 @@
     4884
    ],
    "jp": "グランドカーテン",
-   "en": "",
+   "en": "Ground Curtain",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003b4c",
@@ -1242,9 +1242,9 @@
     4888
    ],
    "jp": "魔法防御／単体／地　地属性の魔法攻撃を無効化する　威力：350+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Earth  Nullifies Earth magic  Power: 350+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003c01",
@@ -1253,9 +1253,9 @@
     4964
    ],
    "jp": "ウォーターカーテン",
-   "en": "",
+   "en": "Water Curtain",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003c1d",
@@ -1264,9 +1264,9 @@
     4968
    ],
    "jp": "魔法防御／単体／水　水属性の魔法攻撃を無効化する　威力：350+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Water  Nullifies Water magic  Power: 350+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003cd2",
@@ -1275,9 +1275,9 @@
     5044
    ],
    "jp": "フレアカーテン",
-   "en": "",
+   "en": "Flare Curtain",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003ce8",
@@ -1286,9 +1286,9 @@
     5048
    ],
    "jp": "魔法防御／単体／火　火属性の魔法攻撃を無効化する　威力：350+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Fire  Nullifies Fire magic  Power: 350+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003d9d",
@@ -1297,9 +1297,9 @@
     5124
    ],
    "jp": "シルフィカーテン",
-   "en": "",
+   "en": "Sylphy Curtain",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003db6",
@@ -1308,9 +1308,9 @@
     5128
    ],
    "jp": "魔法防御／単体／風　風属性の魔法攻撃を無効化する　威力：350+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Wind  Nullifies Wind magic  Power: 350+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003e6b",
@@ -1319,9 +1319,9 @@
     5204
    ],
    "jp": "グランドバリア",
-   "en": "",
+   "en": "Ground Barrier",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003e81",
@@ -1330,9 +1330,9 @@
     5208
    ],
    "jp": "魔法防御／単体／地　地属性の魔法攻撃を無効化する　威力：700+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Earth  Nullifies Earth magic  Power: 700+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003f36",
@@ -1341,9 +1341,9 @@
     5284
    ],
    "jp": "ウォーターバリア",
-   "en": "",
+   "en": "Water Barrier",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_003f4f",
@@ -1352,9 +1352,9 @@
     5288
    ],
    "jp": "魔法防御／単体／水　水属性の魔法攻撃を無効化する　威力：700+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Water  Nullifies Water magic  Power: 700+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_004004",
@@ -1363,9 +1363,9 @@
     5364
    ],
    "jp": "フレアバリア",
-   "en": "",
+   "en": "Flare Barrier",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_004017",
@@ -1374,9 +1374,9 @@
     5368
    ],
    "jp": "魔法防御／単体／火　火属性の魔法攻撃を無効化する　威力：700+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Fire  Nullifies Fire magic  Power: 700+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0040cc",
@@ -1385,9 +1385,9 @@
     5444
    ],
    "jp": "シルフィバリア",
-   "en": "",
+   "en": "Sylphy Barrier",
    "box": "db16_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db16_0040e2",
@@ -1396,9 +1396,9 @@
     5448
    ],
    "jp": "魔法防御／単体／風　風属性の魔法攻撃を無効化する　威力：700+RLv[n]その他の属性攻撃に対しては通常のディフェンダースキルと同じ",
-   "en": "",
+   "en": "Magic Defense / Single / Wind  Nullifies Wind magic  Power: 700+RLv[n]Against other elements, works the same as a normal Defender skill",
    "box": "db16_description",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

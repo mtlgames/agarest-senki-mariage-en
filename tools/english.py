@@ -46,14 +46,9 @@ def limits(row):
     return out
 
 
-def cost(line):
-    """Columns at the font's own spacing."""
-    return sum(1 if ord(c) < 128 else 2 for c in line)
-
-
 def fit(font, line, limit, name):
     """The line as it is, or squeezed when only that fits."""
-    if cost(line) <= limit:
+    if cells.columns_of(line) <= limit:
         return line
     odd = [c for c in line if c not in font.ink]
     if odd or font.width(line) > 8 * limit:
@@ -76,7 +71,7 @@ def finish(docs, font):
                 texts[row["id"]] = row["jp"]
             elif markers.group(row) == "dialogue":
                 lines = cells.wrap(row["en"])
-                if len(lines) > row.get("lines", 2) or max(map(len, lines)) > cells.WIDE:
+                if len(lines) > row.get("lines", 2) or max(map(cells.columns_of, lines)) > cells.WIDE:
                     raise ValueError(f"{row['id']}: {lines} is over its box")
                 english.append(([row["id"], *rest.get(row["id"], [])], lines))
             else:

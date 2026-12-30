@@ -21,9 +21,9 @@
     884
    ],
    "jp": "通常攻撃",
-   "en": "",
+   "en": "Normal Attack",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0030d1",
@@ -42,9 +42,9 @@
     888
    ],
    "jp": "武器による無属性単体物理攻撃",
-   "en": "",
+   "en": "Single-target non-elemental physical attack with a weapon.",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0030fd",
@@ -53,9 +53,9 @@
     964
    ],
    "jp": "シャインスピア",
-   "en": "",
+   "en": "Shine Spear",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003113",
@@ -65,9 +65,9 @@
     4168
    ],
    "jp": "物理攻撃／単体／光　威力：ATK×35％",
-   "en": "",
+   "en": "Physical Attack / Single / Light  Power: ATK x 35%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003146",
@@ -76,9 +76,9 @@
     1044
    ],
    "jp": "シャインスター",
-   "en": "",
+   "en": "Shine Star",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00315c",
@@ -88,9 +88,9 @@
     4248
    ],
    "jp": "物理攻撃／全体／光　威力：ATK×25％",
-   "en": "",
+   "en": "Physical Attack / All / Light  Power: ATK x 25%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00318f",
@@ -99,9 +99,9 @@
     1124
    ],
    "jp": "シャインスレイ",
-   "en": "",
+   "en": "Shine Slay",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0031a5",
@@ -111,9 +111,9 @@
     4328
    ],
    "jp": "物理攻撃／単体／光　威力：ATK×50％",
-   "en": "",
+   "en": "Physical Attack / Single / Light  Power: ATK x 50%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0031d8",
@@ -122,9 +122,9 @@
     1204
    ],
    "jp": "アルカンシェル",
-   "en": "",
+   "en": "Arc-en-ciel",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0031ee",
@@ -134,9 +134,9 @@
     4408
    ],
    "jp": "物理攻撃／全体／光　威力：ATK×40％",
-   "en": "",
+   "en": "Physical Attack / All / Light  Power: ATK x 40%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003221",
@@ -145,9 +145,9 @@
     1764
    ],
    "jp": "シャインシールド",
-   "en": "",
+   "en": "Shine Shield",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00323a",
@@ -157,9 +157,9 @@
     4968
    ],
    "jp": "物理＆魔法防御／単体　威力：DEF×15％,RES+50",
-   "en": "",
+   "en": "Physical & Magic Defense / Single  Power: DEF x 15%, RES+50",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003277",
@@ -168,9 +168,9 @@
     1844
    ],
    "jp": "シャインアーマー",
-   "en": "",
+   "en": "Shine Armor",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003290",
@@ -180,9 +180,9 @@
     5048
    ],
    "jp": "物理＆魔法防御／単体　威力：DEF×25％,RES+280",
-   "en": "",
+   "en": "Physical & Magic Defense / Single  Power: DEF x 25%, RES+280",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0032ce",
@@ -191,9 +191,9 @@
     1924
    ],
    "jp": "シャインウォール",
-   "en": "",
+   "en": "Shine Wall",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0032e7",
@@ -203,9 +203,9 @@
     5128
    ],
    "jp": "物理＆魔法防御／単体　威力：DEF×35％,RES+800",
-   "en": "",
+   "en": "Physical & Magic Defense / Single  Power: DEF x 35%, RES+800",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003325",
@@ -214,9 +214,9 @@
     2004
    ],
    "jp": "サンクテュエール",
-   "en": "",
+   "en": "Sanctuaire",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00333e",
@@ -226,9 +226,9 @@
     5208
    ],
    "jp": "物理＆魔法防御／単体　威力：DEF×30％,RES+600[n]敵からのあらゆる攻撃を一度だけ無効化する",
-   "en": "",
+   "en": "Physical & Magic Defense / Single  Power: DEF x 30%, RES+600[n]Nullifies any enemy attack, one time only.",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0033b9",
@@ -237,9 +237,9 @@
     2564
    ],
    "jp": "セイントスピア",
-   "en": "",
+   "en": "Saint Spear",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0033cf",
@@ -248,9 +248,9 @@
     2568
    ],
    "jp": "魔法攻撃／単体／光　威力：MAG×35％",
-   "en": "",
+   "en": "Magic Attack / Single / Light  Power: MAG x 35%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003402",
@@ -259,9 +259,9 @@
     2644
    ],
    "jp": "セイントスター",
-   "en": "",
+   "en": "Saint Star",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003418",
@@ -270,9 +270,9 @@
     2648
    ],
    "jp": "魔法攻撃／全体／光　威力：MAG×25％",
-   "en": "",
+   "en": "Magic Attack / All / Light  Power: MAG x 25%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00344b",
@@ -281,9 +281,9 @@
     2724
    ],
    "jp": "セイントスレイ",
-   "en": "",
+   "en": "Saint Slay",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003461",
@@ -292,9 +292,9 @@
     2728
    ],
    "jp": "魔法攻撃／単体／光　威力：MAG×50％",
-   "en": "",
+   "en": "Magic Attack / Single / Light  Power: MAG x 50%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003494",
@@ -303,9 +303,9 @@
     2804
    ],
    "jp": "アフェクシオン",
-   "en": "",
+   "en": "Affection",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0034aa",
@@ -314,9 +314,9 @@
     2808
    ],
    "jp": "魔法攻撃／全体／光　威力：MAG×40％",
-   "en": "",
+   "en": "Magic Attack / All / Light  Power: MAG x 40%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0034dd",
@@ -325,9 +325,9 @@
     3364
    ],
    "jp": "セイントクローク",
-   "en": "",
+   "en": "Saint Cloak",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0034f6",
@@ -337,9 +337,9 @@
     6568
    ],
    "jp": "物理＆魔法防御／単体　威力：DEF+50,RES×15％",
-   "en": "",
+   "en": "Physical & Magic Defense / Single  Power: DEF+50, RES x 15%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003533",
@@ -348,9 +348,9 @@
     3444
    ],
    "jp": "セイントカーテン",
-   "en": "",
+   "en": "Saint Curtain",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00354c",
@@ -360,9 +360,9 @@
     6648
    ],
    "jp": "物理＆魔法防御／単体　威力：DEF+280,RES×25％",
-   "en": "",
+   "en": "Physical & Magic Defense / Single  Power: DEF+280, RES x 25%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00358a",
@@ -371,9 +371,9 @@
     3524
    ],
    "jp": "セイントバリア",
-   "en": "",
+   "en": "Saint Barrier",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0035a0",
@@ -383,9 +383,9 @@
     6728
    ],
    "jp": "物理＆魔法防御／単体　威力：DEF+800,RES×35％",
-   "en": "",
+   "en": "Physical & Magic Defense / Single  Power: DEF+800, RES x 35%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0035de",
@@ -394,9 +394,9 @@
     3604
    ],
    "jp": "ヴィエルジュ",
-   "en": "",
+   "en": "Vierge",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0035f1",
@@ -406,9 +406,9 @@
     6808
    ],
    "jp": "物理＆魔法防御／単体　威力：DEF+600,RES×30％[n]敵からのあらゆる攻撃を一度だけ無効化する",
-   "en": "",
+   "en": "Physical & Magic Defense / Single  Power: DEF+600, RES x 30%[n]Nullifies any enemy attack, one time only.",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00366c",
@@ -417,9 +417,9 @@
     4164
    ],
    "jp": "ティンクルスピア",
-   "en": "",
+   "en": "Twinkle Spear",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003685",
@@ -428,9 +428,9 @@
     4244
    ],
    "jp": "ティンクルスター",
-   "en": "",
+   "en": "Twinkle Star",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00369e",
@@ -439,9 +439,9 @@
     4324
    ],
    "jp": "ティンクルスレイ",
-   "en": "",
+   "en": "Twinkle Slay",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0036b7",
@@ -450,9 +450,9 @@
     4404
    ],
    "jp": "グラン・シャリオ",
-   "en": "",
+   "en": "Grand Chariot",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0036d0",
@@ -461,9 +461,9 @@
     4964
    ],
    "jp": "ティンクルシールド",
-   "en": "",
+   "en": "Twinkle Shield",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0036ec",
@@ -472,9 +472,9 @@
     5044
    ],
    "jp": "ティンクルアーマー",
-   "en": "",
+   "en": "Twinkle Armor",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003708",
@@ -483,9 +483,9 @@
     5124
    ],
    "jp": "ティンクルウォール",
-   "en": "",
+   "en": "Twinkle Wall",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003724",
@@ -494,9 +494,9 @@
     5204
    ],
    "jp": "リュミエール",
-   "en": "",
+   "en": "Lumiere",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003737",
@@ -505,9 +505,9 @@
     5764
    ],
    "jp": "オラトリオスピア",
-   "en": "",
+   "en": "Oratorio Spear",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003750",
@@ -516,9 +516,9 @@
     5768
    ],
    "jp": "魔法攻撃／単体／闇　威力：MAG×35％",
-   "en": "",
+   "en": "Magic Attack / Single / Dark  Power: MAG x 35%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003783",
@@ -527,9 +527,9 @@
     5844
    ],
    "jp": "オラトリオスター",
-   "en": "",
+   "en": "Oratorio Star",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00379c",
@@ -538,9 +538,9 @@
     5848
    ],
    "jp": "魔法攻撃／全体／闇　威力：MAG×25％",
-   "en": "",
+   "en": "Magic Attack / All / Dark  Power: MAG x 25%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0037cf",
@@ -549,9 +549,9 @@
     5924
    ],
    "jp": "オラトリオスレイ",
-   "en": "",
+   "en": "Oratorio Slay",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0037e8",
@@ -560,9 +560,9 @@
     5928
    ],
    "jp": "魔法攻撃／単体／闇　威力：MAG×50％",
-   "en": "",
+   "en": "Magic Attack / Single / Dark  Power: MAG x 50%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00381b",
@@ -571,9 +571,9 @@
     6004
    ],
    "jp": "プルミエ・ラムール",
-   "en": "",
+   "en": "Premier Amour",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003837",
@@ -582,9 +582,9 @@
     6008
    ],
    "jp": "魔法攻撃／全体／闇　威力：MAG×40％",
-   "en": "",
+   "en": "Magic Attack / All / Dark  Power: MAG x 40%",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00386a",
@@ -593,9 +593,9 @@
     6564
    ],
    "jp": "オラトリオクローク",
-   "en": "",
+   "en": "Oratorio Cloak",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003886",
@@ -604,9 +604,9 @@
     6644
    ],
    "jp": "オラトリオカーテン",
-   "en": "",
+   "en": "Oratorio Curtain",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0038a2",
@@ -615,9 +615,9 @@
     6724
    ],
    "jp": "オラトリオバリア",
-   "en": "",
+   "en": "Oratorio Barrier",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0038bb",
@@ -626,9 +626,9 @@
     6804
    ],
    "jp": "オルタンシア",
-   "en": "",
+   "en": "Hortensia",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0038ce",
@@ -640,9 +640,9 @@
     8484
    ],
    "jp": "ツインフラッシュ",
-   "en": "",
+   "en": "Twin Flash",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0038e7",
@@ -654,9 +654,9 @@
     8488
    ],
    "jp": "魔法攻撃／単体／無　威力：MAG×150％+50[n]2人での連携攻撃",
-   "en": "",
+   "en": "Magic Attack / Single / None  Power: MAG x 150%+50[n]2-person link attack",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003935",
@@ -669,9 +669,9 @@
     8804
    ],
    "jp": "ツインラッシュ",
-   "en": "",
+   "en": "Twin Rush",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00394b",
@@ -684,9 +684,9 @@
     8808
    ],
    "jp": "物理攻撃／単体／無　威力：ATK×150％+50[n]2人での連携攻撃",
-   "en": "",
+   "en": "Physical Attack / Single / None  Power: ATK x 150%+50[n]2-person link attack",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003999",
@@ -698,9 +698,9 @@
     9044
    ],
    "jp": "バーストトロワ",
-   "en": "",
+   "en": "Burst Trois",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0039af",
@@ -712,9 +712,9 @@
     9048
    ],
    "jp": "魔法攻撃／単体／無　威力：MAG×200％+50[n]3人での連携攻撃",
-   "en": "",
+   "en": "Magic Attack / Single / None  Power: MAG x 200%+50[n]3-person link attack",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0039fd",
@@ -727,9 +727,9 @@
     9364
    ],
    "jp": "ランページトロワ",
-   "en": "",
+   "en": "Rampage Trois",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003a16",
@@ -742,9 +742,9 @@
     9368
    ],
    "jp": "物理攻撃／単体／無　威力：ATK×200％+50[n]3人での連携攻撃",
-   "en": "",
+   "en": "Physical Attack / Single / None  Power: ATK x 200%+50[n]3-person link attack",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003a64",
@@ -756,9 +756,9 @@
     9604
    ],
    "jp": "クワッドブラスト",
-   "en": "",
+   "en": "Quad Blast",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003a7d",
@@ -770,9 +770,9 @@
     9608
    ],
    "jp": "魔法攻撃／単体／無　威力：MAG×250％+50[n]4人での連携攻撃",
-   "en": "",
+   "en": "Magic Attack / Single / None  Power: MAG x 250%+50[n]4-person link attack",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003acb",
@@ -785,9 +785,9 @@
     9924
    ],
    "jp": "クワッドストーム",
-   "en": "",
+   "en": "Quad Storm",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003ae4",
@@ -800,9 +800,9 @@
     9928
    ],
    "jp": "物理攻撃／単体／無　威力：ATK×250％+50[n]4人での連携攻撃",
-   "en": "",
+   "en": "Physical Attack / Single / None  Power: ATK x 250%+50[n]4-person link attack",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003b32",
@@ -812,9 +812,9 @@
     8724
    ],
    "jp": "2人連携攻撃",
-   "en": "",
+   "en": "2-Person Link Attack",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003b43",
@@ -824,9 +824,9 @@
     8728
    ],
    "jp": "2人での無属性単体物理連携攻撃",
-   "en": "",
+   "en": "Single-target non-elemental physical link attack by 2 people.",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003b70",
@@ -836,9 +836,9 @@
     9284
    ],
    "jp": "3人連携攻撃",
-   "en": "",
+   "en": "3-Person Link Attack",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003b81",
@@ -848,9 +848,9 @@
     9288
    ],
    "jp": "3人での無属性単体物理連携攻撃",
-   "en": "",
+   "en": "Single-target non-elemental physical link attack by 3 people.",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003bae",
@@ -860,9 +860,9 @@
     9844
    ],
    "jp": "4人連携攻撃",
-   "en": "",
+   "en": "4-Person Link Attack",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003bbf",
@@ -872,9 +872,9 @@
     9848
    ],
    "jp": "4人での無属性単体物理連携攻撃",
-   "en": "",
+   "en": "Single-target non-elemental physical link attack by 4 people.",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003bec",
@@ -883,9 +883,9 @@
     10004
    ],
    "jp": "ウルフブレイズ",
-   "en": "",
+   "en": "Wolf Blaze",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003c02",
@@ -894,9 +894,9 @@
     10008
    ],
    "jp": "物理必殺技／単体／火　威力：ATK×120％[n]レイン専用",
-   "en": "",
+   "en": "Physical Special Attack / Single / Fire  Power: ATK x 120%[n]Rain only",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003c49",
@@ -905,9 +905,9 @@
     10084
    ],
    "jp": "ハーベストスパイク",
-   "en": "",
+   "en": "Harvest Spike",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003c65",
@@ -916,9 +916,9 @@
     10088
    ],
    "jp": "魔法必殺技／単体／地　威力：MAG×120％[n]ファルシア専用",
-   "en": "",
+   "en": "Magic Special Attack / Single / Earth  Power: MAG x 120%[n]Felicia only",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003cb2",
@@ -927,9 +927,9 @@
     10164
    ],
    "jp": "奥義-絶の刃-風仙華",
-   "en": "",
+   "en": "Sever Art: Wind Bloom",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003ccd",
@@ -938,9 +938,9 @@
     10168
    ],
    "jp": "物理必殺技／単体／風　威力：ATK×120％[n]薫華専用",
-   "en": "",
+   "en": "Physical Special Attack / Single / Wind  Power: ATK x 120%[n]Kunka only",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003d11",
@@ -949,9 +949,9 @@
     10244
    ],
    "jp": "精霊舞・水王龍破",
-   "en": "",
+   "en": "Spirit: Water Dragon",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003d2a",
@@ -960,9 +960,9 @@
     10248
    ],
    "jp": "魔法必殺技／単体／水　威力：MAG×120％[n]パニーニャ専用",
-   "en": "",
+   "en": "Magic Special Attack / Single / Water  Power: MAG x 120%[n]Panina only",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003d77",
@@ -973,9 +973,9 @@
     10484
    ],
    "jp": "フィル・ソレイユ",
-   "en": "",
+   "en": "Fil Soleil",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003d90",
@@ -984,9 +984,9 @@
     10328
    ],
    "jp": "物理必殺技／単体／火　威力：ATK×120％[n]ラルク専用",
-   "en": "",
+   "en": "Physical Special Attack / Single / Fire  Power: ATK x 120%[n]Larc only",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003dd7",
@@ -996,9 +996,9 @@
     10488
    ],
    "jp": "火属性単体物理必殺技",
-   "en": "",
+   "en": "Single-target Fire physical special attack.",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003df7",
@@ -1007,9 +1007,9 @@
     10564
    ],
    "jp": "ヴァルキリーフレア",
-   "en": "",
+   "en": "Valkyrie Flare",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003e13",
@@ -1018,9 +1018,9 @@
     10568
    ],
    "jp": "物理必殺技／単体／火　威力：ATK×120％[n]シエラ専用",
-   "en": "",
+   "en": "Physical Special Attack / Single / Fire  Power: ATK x 120%[n]Ciela only",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003e5a",
@@ -1029,9 +1029,9 @@
     10644
    ],
    "jp": "乙女の鉄拳制裁",
-   "en": "",
+   "en": "Maiden's Iron Fist",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003e70",
@@ -1040,9 +1040,9 @@
     10648
    ],
    "jp": "魔法必殺技／単体／地　威力：MAG×120％[n]ジオレット専用",
-   "en": "",
+   "en": "Magic Special Attack / Single / Earth  Power: MAG x 120%[n]Geolette only",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003ebd",
@@ -1051,9 +1051,9 @@
     10724
    ],
    "jp": "奥義-終の刃-雷閃華",
-   "en": "",
+   "en": "End Art: Flash Bloom",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003ed8",
@@ -1062,9 +1062,9 @@
     10728
    ],
    "jp": "物理必殺技／単体／風　威力：ATK×120％[n]彩華専用",
-   "en": "",
+   "en": "Physical Special Attack / Single / Wind  Power: ATK x 120%[n]Saika only",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003f1c",
@@ -1073,9 +1073,9 @@
     10804
    ],
    "jp": "占精舞・月華氷刃",
-   "en": "",
+   "en": "Oracle: Moonlit Ice",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003f35",
@@ -1084,9 +1084,9 @@
     10808
    ],
    "jp": "魔法必殺技／単体／水　威力：MAG×120％[n]ピアディナ専用",
-   "en": "",
+   "en": "Magic Special Attack / Single / Water  Power: MAG x 120%[n]Piadina only",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003f82",
@@ -1095,9 +1095,9 @@
     10884
    ],
    "jp": "天抱く悠久の杖",
-   "en": "",
+   "en": "Staff of Eternity",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003f98",
@@ -1106,9 +1106,9 @@
     10888
    ],
    "jp": "魔法必殺技／全体／地　威力：MAG×250％[n]レイン＆ファルシア",
-   "en": "",
+   "en": "Magic Special Attack / All / Earth  Power: MAG x 250%[n]Rain & Felicia",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_003feb",
@@ -1117,9 +1117,9 @@
     10964
    ],
    "jp": "無限裂く送葬の刃",
-   "en": "",
+   "en": "Blade of Burial",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_004004",
@@ -1128,9 +1128,9 @@
     10968
    ],
    "jp": "物理必殺技／全体／風　威力：ATK×250％[n]レイン＆薫華",
-   "en": "",
+   "en": "Physical Special Attack / All / Wind  Power: ATK x 250%[n]Rain & Kunka",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00404e",
@@ -1139,9 +1139,9 @@
     11044
    ],
    "jp": "七罪裁く断罪の鎌",
-   "en": "",
+   "en": "Scythe of Judgment",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_004067",
@@ -1150,9 +1150,9 @@
     11048
    ],
    "jp": "魔法必殺技／全体／水　威力：MAG×250％[n]レイン＆パニーニャ",
-   "en": "",
+   "en": "Magic Special Attack / All / Water  Power: MAG x 250%[n]Rain & Panina",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0040ba",
@@ -1161,9 +1161,9 @@
     11124
    ],
    "jp": "終焉誘う黄昏の剣",
-   "en": "",
+   "en": "Sword of Twilight",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0040d3",
@@ -1172,9 +1172,9 @@
     11128
    ],
    "jp": "物理必殺技／全体／光　威力：ATK×400％[n]レイン＆ファルシア＆薫華＆パニーニャ",
-   "en": "",
+   "en": "Physical Special Attack / All / Light  Power: ATK x 400%[n]Rain & Felicia & Kunka & Panina",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_004141",
@@ -1185,9 +1185,9 @@
     11844
    ],
    "jp": "極天示す真理の杖",
-   "en": "",
+   "en": "Staff of Truth",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00415a",
@@ -1196,9 +1196,9 @@
     11208
    ],
    "jp": "魔法必殺技／全体／地　威力：MAG×250％[n]ラルク＆ジオレット",
-   "en": "",
+   "en": "Magic Special Attack / All / Earth  Power: MAG x 250%[n]Larc & Geolette",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0041ad",
@@ -1209,9 +1209,9 @@
     11924
    ],
    "jp": "理破る因果の刃",
-   "en": "",
+   "en": "Blade of Karma",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0041c3",
@@ -1220,9 +1220,9 @@
     11288
    ],
    "jp": "物理必殺技／全体／風　威力：ATK×250％[n]ラルク＆彩華",
-   "en": "",
+   "en": "Physical Special Attack / All / Wind  Power: ATK x 250%[n]Larc & Saika",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00420e",
@@ -1233,9 +1233,9 @@
     12004
    ],
    "jp": "偽り狩る真実の鎌",
-   "en": "",
+   "en": "Scythe of Verity",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_004227",
@@ -1244,9 +1244,9 @@
     11368
    ],
    "jp": "魔法必殺技／全体／水　威力：MAG×250％[n]ラルク＆ピアディナ",
-   "en": "",
+   "en": "Magic Special Attack / All / Water  Power: MAG x 250%[n]Larc & Piadina",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00427a",
@@ -1257,9 +1257,9 @@
     12084
    ],
    "jp": "絶望喰らう星光の剣",
-   "en": "",
+   "en": "Sword of Starlight",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_004296",
@@ -1268,9 +1268,9 @@
     11448
    ],
    "jp": "物理必殺技／全体／光　威力：ATK×400％[n]ラルク＆ジオレット＆彩華＆ピアディナ",
-   "en": "",
+   "en": "Physical Special Attack / All / Light  Power: ATK x 400%[n]Larc & Geolette & Saika & Piadina",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_004304",
@@ -1280,9 +1280,9 @@
     11848
    ],
    "jp": "ラルクと2人で放つ地属性全体魔法必殺技",
-   "en": "",
+   "en": "All-target Earth magic special attack, unleashed together with Larc.",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00433d",
@@ -1292,9 +1292,9 @@
     11928
    ],
    "jp": "ラルクと2人で放つ風属性全体物理必殺技",
-   "en": "",
+   "en": "All-target Wind physical special attack, unleashed together with Larc.",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_004376",
@@ -1304,9 +1304,9 @@
     12008
    ],
    "jp": "ラルクと2人で放つ水属性全体魔法必殺技",
-   "en": "",
+   "en": "All-target Water magic special attack, unleashed together with Larc.",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0043af",
@@ -1316,9 +1316,9 @@
     12088
    ],
    "jp": "パーティー全員で放つ光属性全体物理必殺技",
-   "en": "",
+   "en": "All-target Light physical special attack, unleashed by the whole party.",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0043ed",
@@ -1327,9 +1327,9 @@
     12164
    ],
    "jp": "万象統べる支配の杖",
-   "en": "",
+   "en": "Staff of Dominion",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_004409",
@@ -1338,9 +1338,9 @@
     12168
    ],
    "jp": "魔法必殺技／全体／地　威力：MAG×250％[n]シエラ＆ジオレット",
-   "en": "",
+   "en": "Magic Special Attack / All / Earth  Power: MAG x 250%[n]Ciela & Geolette",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00445c",
@@ -1349,9 +1349,9 @@
     12244
    ],
    "jp": "座天穿つ七煌の刃",
-   "en": "",
+   "en": "Blade of Seven Rays",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_004475",
@@ -1360,9 +1360,9 @@
     12248
    ],
    "jp": "物理必殺技／全体／風　威力：ATK×250％[n]シエラ＆彩華",
-   "en": "",
+   "en": "Physical Special Attack / All / Wind  Power: ATK x 250%[n]Ciela & Saika",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0044bf",
@@ -1371,9 +1371,9 @@
     12324
    ],
    "jp": "星砕く神殺しの鎌",
-   "en": "",
+   "en": "Scythe of Godslaying",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_0044d8",
@@ -1382,9 +1382,9 @@
     12328
    ],
    "jp": "魔法必殺技／全体／水　威力：MAG×250％[n]シエラ＆ピアディナ",
-   "en": "",
+   "en": "Magic Special Attack / All / Water  Power: MAG x 250%[n]Ciela & Piadina",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_00452b",
@@ -1393,9 +1393,9 @@
     12404
    ],
    "jp": "世界断つ始りの剣",
-   "en": "",
+   "en": "Sword of Beginnings",
    "box": "db14_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db14_004544",
@@ -1404,9 +1404,9 @@
     12408
    ],
    "jp": "物理必殺技／全体／光　威力：ATK×400％[n]シエラ＆ジオレット＆彩華＆ピアディナ",
-   "en": "",
+   "en": "Physical Special Attack / All / Light  Power: ATK x 400%[n]Ciela & Geolette & Saika & Piadina",
    "box": "db14_description",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

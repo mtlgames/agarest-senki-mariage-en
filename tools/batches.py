@@ -1,6 +1,7 @@
 """Translation batches (docs/translator-brief.md): split untranslated text, check translator output, merge it back.
 
-    python -X utf8 tools/batches.py split [--size 3500]   work/tl/bNNN.tsv and build/terms_bNNN.txt for untranslated JP
+    python -X utf8 tools/batches.py split [--size 3500] [--files REGEX]   work/tl/bNNN.tsv and build/terms_bNNN.txt for
+                                                          untranslated JP (of the script files whose name matches)
     python -X utf8 tools/batches.py check [bNNN ...] [--overflow-out FILE]   a batch's output; with no batch, all
                                                           shipped English; FILE: only the lines over their box, for
                                                           a fit agent to shorten and `fix` to apply
@@ -23,12 +24,13 @@
                                                           --id: that entry's limit and every check, as check runs them
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
 
-Copied from the skill's assets/batches.py. Fit the ADAPTER section to this game's text format; the rest is shared.
---selftest exercises the shipped ADAPTER's format ([n], [var], max): refit its fixture or drop it once you fit yours.
+Copied from the skill's assets/batches.py; the ADAPTER section is this game's. A dialogue box is one entry (its lines
+joined with " / "). A text that repeats an earlier one (same speaker, for dialogue) is left out of the batches: merge
+and fix carry the first one's English to every repeat that still agrees with it. Tests: tests/test_batches.py.
 Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>English, every id once, same order
 (or bNNN.out.json, one {"id": "English"} object in the same order).
 """
-import csv
+import fnmatch
 import hashlib
 import json
 import re
@@ -37,6 +39,12 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.append(str(ROOT / "tools"))
+import cells
+import english
+import insert
+import markers
+
 TL = ROOT / "work/tl"
 SCRIPT = ROOT / "script"
 GLOSSARY = ROOT / "glossary.md"
@@ -50,136 +58,133 @@ TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must surv
 FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
 VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
-NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
+HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "くん": "-kun", "君": "-kun", "様": "-sama", "さま": "-sama",
+              "殿": "-dono"}
+NEWLINE = "[n]"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
-WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
-LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
-# script/*.csv and *.tsv: this game's header name for each field; a file without the id and jp columns
-# (a name map, a lookup table) is not script and is skipped.
-COLUMNS = {"id": "id", "jp": "jp", "en": "en", "max": "max", "speaker": "speaker", "box": "box", "dup": "dup"}
-ENTRIES = "entries"  # script/*.json: a list of entries, or an object holding it under this key ("strings"); an object
-# without the key (a width table) is skipped
-
-_KEY = {}  # id(entry) -> (entry, its key): id, or file:id when the id repeats across script files; holding the
-# entry keeps its id from being reused by another dict
+LISTS = set()
+ENTRIES = "entries"
 
 
 def docs():
-    """(path, doc, entries) per script file (JSON list / {"entries": [...]}, or CSV/TSV with COLUMNS);
-    entries hold id, jp, en, and optionally speaker, box, max, dup."""
-    loaded = []
-    for path in sorted(p for ext in ("json", "csv", "tsv") for p in SCRIPT.rglob(f"*.{ext}")):
-        if path.suffix == ".json":
-            doc = json.loads(path.read_text(encoding="utf-8"))
-            if isinstance(doc, dict) and ENTRIES not in doc:  # a config beside the script (yggdra's windows.json)
+    """(path, doc, views) per script file. A view stands for one box: id, jp, en, speaker, box (its group in
+    docs/boxes.tsv), limits (columns per line), _row (the stored entry) and, for a repeat, same (the first one's id)."""
+    loaded, heads = [], {}
+    for path in sorted(SCRIPT.glob("*.json")):
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        rest = {}
+        for row in doc[ENTRIES]:
+            rest.setdefault(row.get("page"), []).append(row["jp"])
+        views = []
+        for row in doc[ENTRIES]:
+            box = markers.group(row)
+            if "page" in row or box is None:
                 continue
-            entries = doc[ENTRIES] if isinstance(doc, dict) else doc
-        else:
-            with open(path, encoding="utf-8-sig", newline="") as f:
-                reader = csv.DictReader(f, **dialect(path))
-                doc = {"fields": reader.fieldnames or [], "rows": list(reader)}
-            if COLUMNS["id"] not in doc["fields"] or COLUMNS["jp"] not in doc["fields"]:
-                continue
-            entries = []
-            for row in doc["rows"]:
-                e = {k: row[c] for k, c in COLUMNS.items() if c in row and row[c] is not None}
-                e.setdefault("en", "")
-                if "max" in e:
-                    e["max"] = int(e["max"]) if e["max"].strip().isdigit() else 0
-                e["_row"] = row  # merge writes the English back here
-                entries.append(e)
-        loaded.append((path, doc, entries))
-    files = Counter(i for _, i in {(p.stem, e["id"]) for p, _, es in loaded for e in es})  # files each id is in
-    for path, doc, entries in loaded:
-        for e in entries:
-            _KEY[id(e)] = (e, f"{path.stem}:{e['id']}" if files[e["id"]] > 1 else e["id"])
-    yield from loaded
-
-
-def dialect(path):
-    """TSV is plain tabs: csv's default quoting ate a quote opening a field (guardian: `"I'm starving!" she laughed`
-    lost both quotes) and doubled the rest on write. CSV keeps standard quoting."""
-    return dict(delimiter="\t", quoting=csv.QUOTE_NONE, quotechar=None) if path.suffix == ".tsv" else dict(delimiter=",")
+            view = {"id": row["id"], "jp": row["jp"], "en": row["en"], "speaker": row.get("speaker") or "", "box": box,
+                    "_row": row}
+            if box == "dialogue":
+                view["jp"] = " / ".join([row["jp"], *rest.get(row["id"], [])]).strip(BLANK)
+                view["limits"] = [cells.WIDE] * row.get("lines", 2)
+                key = (view["jp"], view["speaker"], len(view["limits"]))
+            else:
+                view["limits"] = english.limits(row)
+                key = view["jp"]
+            head = heads.setdefault(key, view)
+            if head is not view:
+                view["same"] = head["id"]
+                if box != "dialogue":  # one English for all of them has to fit the tightest box
+                    head["limits"] = [min(pair) for pair in zip(head["limits"], view["limits"])]
+            views.append(view)
+        loaded.append((path, doc, views))
+    return loaded
 
 
 def write_doc(path, doc):
-    if path.suffix == ".json":
-        path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-        return
-    with open(path, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, doc["fields"], lineterminator="\n", **dialect(path))
-        w.writeheader()
-        w.writerows(doc["rows"])
+    path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
 def needs_english(entry):
-    """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
-    already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
+    """Any text not plain ASCII: full-width letters and marks are rewritten too. The game's own symbols stay."""
+    return not entry["en"] and any(ord(c) > 126 and c not in "②③④♪♥♡♥☆★ " for c in entry["jp"])
 
 
 def group_of(entry):
-    """Entries with the same value stay in one batch: fragments of one sentence, split around a drawn number."""
-    return entry.get("dup") or entry["id"]
+    return entry["id"]
 
 
 def entry_key(entry):
-    """id; id@addr when the extractor records one; file:id when the id repeats across script files."""
-    if "addr" in entry:
-        return f"{entry['id']}@{entry['addr']}"
-    known = _KEY.get(id(entry))
-    return known[1] if known and known[0] is entry else entry["id"]
+    return entry["id"]
 
 
 def limit_label(entry):
-    return f"{entry['max']}" if entry.get("max") else ""
+    n, wide = len(entry["limits"]), entry["limits"][0]
+    return f"{n * wide}" if entry["box"] == "dialogue" else f"{wide}" if n == 1 else "/".join(map(str, entry["limits"]))
 
 
 def lines(en):
     """The English as the box shows it, one string per line."""
-    return TOKEN.sub("", en.replace(NEWLINE, "\n")).split("\n")
+    return TOKEN.sub("", en.replace(NEWLINE, "\n").replace("[lf]", "\n")).split("\n")
 
 
 def width(line, entry):
-    """One line's width: replace with pixel widths from the measured font for VWF text (per entry["box"])."""
-    return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
+    """8 px columns, squeezed for labels when only that fits (english.fit)."""
+    wide = cells.columns_of(line)
+    if entry.get("box") == "dialogue" or not line or any(c not in ink() for c in line):
+        return wide
+    return min(wide, -(-cells.squeezed(ink(), line) // 8))
+
+
+_ink = {}
+
+
+def ink():
+    """Each letter's ink span in the game's half-width font, cached: reading it takes the disc."""
+    cache = ROOT / "work/ink.json"
+    if not _ink:
+        if not cache.exists():
+            font = cells.Font(english.ELF.read_bytes(), *insert.fonts(insert.extract.read_disc()))
+            cache.write_text(json.dumps(font.ink), encoding="utf-8")
+        _ink.update(json.loads(cache.read_text(encoding="utf-8")))
+    return _ink
 
 
 def width_problems(entry, en):
-    """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
-        return [f"over the {entry['max']} limit"]
-    return []
+    limits = entry.get("limits")
+    if not limits:
+        return []
+    if entry["box"] == "dialogue":
+        shown = cells.wrap(en)
+        if len(shown) > len(limits) or max(map(cells.columns_of, shown)) > cells.WIDE:
+            return [f"wraps to {len(shown)} lines {shown}, the box has {len(limits)} of {cells.WIDE}"]
+        return []
+    shown = lines(en)
+    if len(shown) != len(limits):
+        return [f"{len(shown)} lines, the box needs {len(limits)} (keep every [n]; a line may be empty)"]
+    return [f"line {n}: {width(line, entry)} columns, limit {limit}: {line!r}"
+            for n, (line, limit) in enumerate(zip(shown, limits), 1) if width(line, entry) > limit]
 
 
 def story(synopsis):
-    """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
+    """[(chapter, [views in story order])]: each `## heading` of the synopsis with a `scripts: NAME ..` line (file
+    stems, globs or vm ranges vm077-vm120, in story order). Repeats are read once, where they first stand."""
+    files = {path.stem: views for path, _, views in docs()}
     out, heading = [], None
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
-            heading = line[3:].strip()  # "Who is who" has no scripts line: no empty chapter to review
+            heading = line[3:].strip()
         elif heading and line.lower().startswith("scripts:"):
-            out.append((heading, []))
+            if not out or out[-1][0] != heading:
+                out.append((heading, []))
             for g in line.split(":", 1)[1].split():
-                for path in sorted(SCRIPT.glob(g)):
-                    doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
+                a, _, b = g.partition("-")
+                for stem in sorted(files):
+                    if a <= stem <= b if b else fnmatch.fnmatch(stem, g):
+                        out[-1][1].extend(files[stem])
     return out
 
 
-TABLES = []  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
-_glyphs = None
-
-
 def encodable(char):
-    """ASCII, or a glyph in TABLES (a heart, "‼"); replace for an encoding a .tbl doesn't describe."""
-    global _glyphs
-    if _glyphs is None:
-        _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (ROOT / t).read_text(encoding="utf-8").splitlines()
-                   if "=" in line and not line.startswith("#")}
-    return " " <= char <= "~" or char in _glyphs
+    return " " <= char <= "~" or char in "②③④♪"
 # ---- end of ADAPTER ----
 
 
@@ -224,7 +229,7 @@ def glossary():
             continue
         if line.startswith("|") and len(cells) >= 2 and cells[0] not in ("JP", "") and not set(cells[0]) <= set("-: "):
             # commas too: "Bran, Plann" read as one form never matched, so the Avoid check passed silently
-            avoid = [x.strip() for x in re.split(r"[/,]", cells[4]) if x.strip()] if len(cells) > 4 else []
+            avoid = [x.strip() for x in re.split(r"[/,]", cells[4]) if x.strip(" -")] if len(cells) > 4 else []
             rows.append(([x.strip() for x in cells[0].split("/")], [x.strip() for x in cells[1].split("/")], avoid))
     return rows
 
@@ -322,7 +327,7 @@ def existing():
     return sorted(TL.glob("b[0-9][0-9][0-9].tsv"))
 
 
-def split(size):
+def split(size, files=""):
     """Numbers on from the last batch and leaves out ids already batched, so a repeat run can't duplicate work."""
     index()  # reject ambiguous ids before writing any batches
     TL.mkdir(parents=True, exist_ok=True)
@@ -330,9 +335,9 @@ def split(size):
     taken = {r[0] for p in existing() for r in read_tsv(p)}
     n = max((int(p.stem[1:]) for p in existing()), default=0)
     groups = {}
-    for _, _, entries in docs():
+    for path, _, entries in docs():
         for e in entries:
-            if needs_english(e) and entry_key(e) not in taken:
+            if re.match(files, path.stem) and needs_english(e) and "same" not in e and entry_key(e) not in taken:
                 groups.setdefault(group_of(e), []).append(e)
     batches, cur, chars = [], [], 0
     for group in groups.values():
@@ -345,16 +350,20 @@ def split(size):
     if cur:
         batches.append(cur)
     terms = glossary()
+    names = {j: ens[0] for jps, ens, _ in terms for j in jps}
+    tables = {e["jp"]: e["en"] for _, _, entries in docs() for e in entries
+              if e["en"] and len(e["jp"]) > 1 and e["box"] in ("item", "area", "enemy", "bestiary_name", "tag")}
     for batch in batches:
         n += 1
         name = f"b{n:03d}"
         path = TL / f"{name}.tsv"
         if path.exists():
             sys.exit(f"{path} already exists")
-        rows = [f"{entry_key(e)}\t{e.get('speaker', '')}\t{e.get('box', '')}\t{limit_label(e)}\t{e['jp']}" for e in batch]
+        rows = [f"{entry_key(e)}\t{names.get(e['speaker'], e['speaker'])}\t{e.get('box', '')}\t{limit_label(e)}\t{e['jp']}" for e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
         jps = " ".join(TOKEN.sub("", e["jp"]) for e in batch)
         used = [(j, ens[0]) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
+        used += [(j, en) for j, en in tables.items() if j not in names and has_term(jps, j)]
         # the user's phrasing rulings (glossary Phrasing table): every batch, checked by check
         never = [f"never write\t{a}" + (f"  (write: {ens[0]})" if ens else "") for jpl, ens, av in terms if not jpl
                  for a in av]
@@ -393,7 +402,11 @@ def check_batch(batch, entries, terms):
 
 
 def merge(new, overwrite):
-    """Refuses to replace different English unless told to, before anything is written."""
+    """Refuses to replace different English unless told to, before anything is written. A repeat follows its first
+    text while their English agrees."""
+    views = index()
+    new |= {k: new[e["same"]] for k, e in views.items()
+            if e.get("same") in new and k not in new and e["en"] == views[e["same"]]["en"]}
     if not overwrite:
         for _, _, entries in docs():
             for e in entries:
@@ -404,12 +417,8 @@ def merge(new, overwrite):
         touched = False
         for e in entries:
             if entry_key(e) in new and e.get("en") != new[entry_key(e)]:
-                if "_row" in e:
-                    e["_row"][COLUMNS["en"]] = new[entry_key(e)]
-                else:
-                    e["en"] = new[entry_key(e)]
-                    if "status" in e:  # a format without the field doesn't get one per merged entry
-                        e["status"] = "done"
+                e["_row"]["en"] = new[entry_key(e)]
+                e["_row"]["status"] = "done"
                 touched = True
                 changed += 1
         if touched:
@@ -541,7 +550,7 @@ def chapters(synopsis, out):
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
+        rows = [f">> {entry_key(e)} | {e['speaker']} | {e['jp']}\n   {e['en']}\n" for e in entries if "same" not in e]
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
@@ -558,13 +567,16 @@ def chapters(synopsis, out):
 def fit(text, box=None, key=None):
     """Dry run for translators: width per line against the limit of an entry in that box; with key, that entry's
     own limit and every check problems() runs (codes, glossary, stub against its JP), as check would see it."""
-    entry = index().get(key) if key else next((e for e in index().values() if e.get("box") == box), None) if box else {}
+    if key or box:
+        entry = index().get(key) if key else next((e for e in index().values() if e["box"] == box), None)
+    else:
+        entry = {"box": "dialogue", "limits": [cells.WIDE] * 2}
     if entry is None:
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
-    for line in lines(text):
+    for line in cells.wrap(text) if entry["box"] == "dialogue" else lines(text):
         print(f"{width(line, entry):5}  {line}")
     bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
-    print(f"limit {entry.get('max') or 'none'}: " + ("; ".join(bad) or "OK"))
+    print(f"limit {entry['limits']}: " + ("; ".join(bad) or "OK"))
     return 1 if bad else 0
 
 
@@ -610,7 +622,7 @@ def main(argv):
         sys.exit(__doc__)
     cmd, args = argv[0], list(argv[1:])
     if cmd == "split":
-        return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500)
+        return split(int(opt(args, "--size", 3500)), opt(args, "--files", ""))
     if cmd == "terms":
         return terms()
     if cmd == "fit":
@@ -670,77 +682,6 @@ def main(argv):
     return 1 if failed else 0
 
 
-def _selftest():
-    import tempfile
-    global ROOT, TL, SCRIPT, GLOSSARY
-    with tempfile.TemporaryDirectory() as d:
-        ROOT = Path(d)
-        TL, SCRIPT, GLOSSARY = ROOT / "work/tl", ROOT / "script", ROOT / "glossary.md"
-        SCRIPT.mkdir()
-        GLOSSARY.write_text("| JP | EN | max | notes | Avoid |\n|---|---|---|---|---|\n| ミン | Min | | | Mynn, Minn |\n", encoding="utf-8")
-        script = [{"id": "a", "jp": "ミンが来た[n]", "en": "", "max": 20}, {"id": "b", "jp": "タイミング", "en": ""},
-                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "[var]番", "en": "", "max": 8}]
-        (SCRIPT / "s.json").write_text(json.dumps(script), encoding="utf-8")
-        assert main(["split"]) is None
-        assert [r[0] for r in read_tsv(TL / "b001.tsv")] == ["a", "b", "d"]  # c has no JP
-        assert "ミン\tMin" in (ROOT / "build/terms_b001.txt").read_text(encoding="utf-8")
-        split(3500)
-        assert len(existing()) == 1  # a repeat run makes no duplicate batch
-        out = TL / "b001.out.tsv"
-        out.write_text("a\tHe came\nb\tTiming\n", encoding="utf-8")
-        assert main(["check", "b001"]) == 1  # d missing, a lacks the glossary term
-        out.write_text("a\tMin came\nb\tTiming\nd\t[var]th\n", encoding="utf-8")
-        assert main(["merge", "b001"]) == 1  # ordinal after a variable: nothing written
-        assert index()["a"]["en"] == ""
-        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. [var]\n", encoding="utf-8")
-        assert main(["check", "b001"]) == 1  # the Avoid spelling
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        assert main(["merge", "b001"]) == 0 and index()["b"]["en"] == "The timing" and "status" not in index()["b"]
-        assert main(["check"]) == 0
-        assert main(["check", "--overflow-out", "work/over.tsv"]) == 0 and not (ROOT / "work/over.tsv").read_text()
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNumber [var] of many\n", encoding="utf-8")
-        assert main(["check", "b001", "--overflow-out", "work/over.tsv"]) == 1
-        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t8\tover the 8 limit\t")
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        try:
-            main(["merge", "b001"])
-            raise AssertionError("merge replaced English")
-        except SystemExit:
-            pass
-        assert main(["merge", "b001", "--overwrite"]) == 0 and index()["a"]["en"] == "Min arrived"
-        assert main(["pairs", "b001", "--out", "work/review/b001.txt"]) == 0
-        menu = [{"id": i, "jp": j, "en": e} for i, j, e in (("m1", "もどる", "Back"), ("m2", "もどる", "Back"), ("m3", "タイミング", "The timing"))]
-        (SCRIPT / "menu.json").write_text(json.dumps(menu), encoding="utf-8")  # written by hand, in no batch
-        for _ in range(2):  # a repeat run gives the same file
-            assert main(["pairs", "--rest", "--out", "work/review/rest.txt"]) == 0
-            assert re.findall(r">> (\w+)", (ROOT / "work/review/rest.txt").read_text(encoding="utf-8")) == ["m2"]
-        (SCRIPT / "menu.json").unlink()
-        (ROOT / "edit.tsv").write_text("b\tThe right timing\n", encoding="utf-8")
-        assert main(["fix", "edit.tsv"]) == 0  # someone edits b after the review
-        (ROOT / "review.tsv").write_text("a\tMin came back\nb\tTiming!\n", encoding="utf-8")
-        assert main(["fix", "review.tsv", "--since", "work/review/b001.txt"]) == 0
-        assert index()["a"]["en"] == "Min came back" and index()["b"]["en"] == "The right timing"  # b skipped
-        assert reviewed("work/tl/fix_b001.tsv") == "work/review/b001.txt"
-        assert not any(map(reviewed, ("story/ch1.fix.tsv", "fix_b0012.tsv", "fix_b001-004.tsv")))
-        (ROOT / "fix_b001.tsv").write_text("a\tMin came back\nb\tTiming!\n", encoding="utf-8")
-        assert not stale([("a", "Min came back")], "work/review/b001.txt")[0]  # already applied: nothing to review
-        assert main(["fix", "fix_b001.tsv"]) == 0 and index()["b"]["en"] == "The right timing"  # by name, no --since
-        assert main(["fix", "fix_b001.tsv", "--since", "none"]) == 0 and index()["b"]["en"] == "Timing!"
-        # a phrasing ruling from play (humanqa.py rule): any line, any case, never read as a name row
-        GLOSSARY.write_text(GLOSSARY.read_text(encoding="utf-8") + "\n## Phrasing (from play)\n\n"
-                            "| Avoid | Prefer | why | from |\n|---|---|---|---|\n"
-                            "| thou art / ye | you are | plain modern speech | human QA 003 |\n", encoding="utf-8")
-        t = glossary()
-        assert ([], ["you are"], ["thou art", "ye"]) in t and not any("Avoid" in j for j, _, _ in t)
-        assert problems({"jp": "タイミング"}, "Thou art late", t) == ["phrasing Avoid: thou art (prefer you are)"]
-        assert problems({"jp": "タイミング"}, "Yes, you are late", t) == []  # 'ye' only as a word
-    print("selftest ok")
-
-
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    if sys.argv[1:] == ["--selftest"]:
-        _selftest()
-    else:
-        sys.exit(main(sys.argv[1:]))
+    sys.exit(main(sys.argv[1:]))

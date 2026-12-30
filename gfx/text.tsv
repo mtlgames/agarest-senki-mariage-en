@@ -1,0 +1,132 @@
+id	class	jp	en
+t0245	header:118	メニュー	Main Menu
+t0280	header:69	ステータス	Status
+t0281	header:65	装備変更	Equip
+t0282	header:109	鑑賞	Character
+t0283	header:49	ロール設定	Role
+t0284	header:176	①器	Sacred treasures
+t0285	header:155	強化	Reinforcement
+t0266	header:59	アルコル	Alcor
+t0273	header:71	ドゥーベ	Dubhe
+t0274	header:71	メラク	Merak
+t0275	header:80	フェクダ	Phekda
+t0276	header:82	メグレス	Megrez
+t0277	header:64	アリオト	Alioth
+t0278	header:64	ミザール	Mizar
+t0279	header:123	ベルトナーシェ	Benetnasch
+t0295	header:46	宿屋	INN
+t0296	header:57	ショップ	Shop
+t0297	header:46	購入	Buy
+t0298	header:42	売却	Sell
+t0299	header:132	合成	Composition
+t0307	header:73	神殿	Shrine
+t0308	header:104	入れ替え	MARIONEIT
+t0309	header:61	ギルド	Guild
+t0310	header:64	クエストメモ	Quest
+t0311	header:67	受注	Order
+t0312	header:74	報告	Report
+t0313	header:75	受注取り消し	Cancel
+t0321	header:50	カフェ	Cafe
+t0597	header:133	戦闘結果	Battle Result
+t0603	header:123	スキル継承	Inheritance
+t0610	header:80	ギャラリー	Gallery
+t0611	header:158	エンディングギャラリー	Ending Gallery
+t0612	header:136	イラストギャラリー	Illust Gallery
+t0613	header:161	モンスター図鑑	Monster Gallery
+t0655	header:74	オプション	Option
+t0247	button	ステータス	Status
+t0248	button	アイテム	Item
+t0249	button	スキル	Skill
+t0250	button	ロール設定	Role
+t0251	button	クエストメモ	Quest
+t0252	button	ギャラリー	Gallery
+t0253	button	セーブ	Save
+t0254	button	オプション	Option
+t0255	button	ロード	Load
+t0268	button	宿	Inn
+t0269	button	ショップ	Shop
+t0270	button	神殿	Shrine
+t0271	button	ギルド	Guild
+t0272	button	カフェ	Cafe
+t0614	button	エンディングギャラリー	Ending Gallery
+t0615	button	イラストギャラリー	Illust Gallery
+t0616	button	モンスター図鑑	Monster Gallery
+t0256	role	アタッカー	Attacker
+t0257	role	ディフェンダー	Defender
+t0258	role	サポーター	Supporter
+t0259	role	コンダクター	Conductor
+x0011	role	アタッカー	Attacker
+x0012	role	ディフェンダー	Defender
+x0013	role	サポーター	Supporter
+x0014	role	コンダクター	Conductor
+t0301	purple	購入個数	Quantity
+t0302	purple	売却個数	Quantity
+t0303	purple	合成個数	Quantity
+t0304	purple	合計金額	Total
+t0305	purple	必要素材	Materials
+t0306	purple	合成費用	Cost
+t0314	purple	依頼人	Client
+t0315	purple	依頼内容	Request
+t0316	purple	達成条件	Objective
+t0317	purple	報酬	Reward
+t0326	purple	必要好感度	Affection
+t0327	purple	必要金額	Cost
+t0052	purple	ドロップ条件	Drop Condition
+t0324	green	強化数	Boosts
+t0325	green	強化内容	Effect
+t0599	green	取得EXP	EXP Gained
+t0620	green	出現Lv.	Level
+t0621	green	生息地域	Habitat
+t0622	green	取得EXP	EXP
+t0623	green	取得金額	Gold
+t0579	banner	うたたねの森	Dozy Forest
+t0580	banner	奈落の顎	Hell Maw
+t0581	banner	ラスタ・バレー	Raster Valley
+t0582	banner	メルネ湖沼	Meren Marsh
+t0583	banner	ズーラ砂漠	Zula Desert
+t0584	banner	ラウエア山	Mt. Rauea
+t0585	banner	堕ちたる聖域	Fell Sanctum
+t0586	banner	怨望の玉座	Throne of Ire
+t0587	banner	虹織の神殿	Rainbow Loom Temple
+t0588	banner	クリーユの森	Creyu Forest
+t0589	banner	ゲデヒト台地	Gedecht Plateau
+t0590	banner	ベルデ岩洞	Verde Cave
+t0591	banner	槍氷連峰	Frost Mountains
+t0592	banner	星の岩棚	Star Point
+t0593	banner	ゲルシア樹海	Geluire Woodland
+t0594	banner	賢しき愚者の塔	Fool's Tower
+t0595	banner	嘆きのゆりかご	Cradle of Lament
+t0596	banner	虹の尖塔	Rainbow Spire
+t0288	prompt	画像切替|鑑賞	Switch|View
+t0555	prompt	マップ確認|メニュー	View Map|Menu
+t0556	prompt	強制エンカウント	Force Encounter
+t0576	area	エリア	Area
+x0264	effect	属性効果	Elements
+e0224	levelup	Levlup!	Level up!
+t0050	resist	無|吸	NUL|ABS
+t0626	resist	無|吸	NUL|ABS
+x0034	card	レイン	Rain
+x0035	card	ファルシア	Felicia
+x0036	card	薫華	Kunka
+x0037	card	パニーニャ	Panina
+x0038	card	ラルク	Larc
+x0039	card	ジオレット	Geolette
+x0040	card	彩華	Saika
+x0041	card	ピアディナ	Piadina
+x0042	card	ラルク	Larc
+x0043	card	ラルク	Larc
+x0044	card	シエラ	Ciela
+x0045	card	シエラ	Ciela
+x0046	card	シエラ	Ciela
+x0191	chapter	1章|虹の剣の勇者と羽衣の乙女たち	Chapter 1|The Hero of the Rainbow Sword|and the Maidens of the Robe
+x0192	chapter	2章|蜜月の時|～ひとときの安らぎ～	Chapter 2|A Honeymoon|~A Moment of Peace~
+x0193	chapter	3章|希望の虹をかける者	Chapter 3|The One Who Bridges|the Rainbow of Hope
+x0351	legal	～ご注意～|ゲームソフトを権利者の許諾なく、|インターネットを通じて配信、配布する行為、|また、違法なインターネット配信と知りながら|ダウンロードする行為は|法律で固く禁じられております。|みなさまのご理解とご協力をお願いいたします。	~ Notice ~|Distributing game software over the Internet|without the rights holder's permission,|and downloading it in the knowledge|that it is distributed illegally,|are strictly prohibited by law.|Thank you for your understanding and cooperation.
+e0227	prologue	アガレスト‥‥‥|それは、光の神々の手によって封じられし|闇の神々を礎として創造された世界‥‥‥||その姿は、ひとつにあらず|無限の可能性を秘めたるがゆえに|夢幻のごとくうつろい、数多へと変じる||そのひとつを伝えよう||神々の代行者の一人として遣わされた|虹の光を織りなす輝①、イーリスと||彼女が加護せし、人間の勇者|二人の間に育まれた愛の物語を||そして‥‥‥||禁忌を破ったがゆえに引き起こされた|無情なる仕打ちと、そこから生じた悲劇を||姫①の紡ぎし三つの羽衣は|乙女たちを導く||虹の剣を携えし勇者を助け、そして|その魂の系譜を、絶やさぬために	Agarest...|A world created by the gods of light|upon the gods of darkness they had sealed...||Its form is not one alone.|Holding infinite possibility,|it shifts like a dream into countless shapes.||Let one of them be told.||A tale of Yiris, weaver of rainbow light,|a Radiant God sent as an agent of the gods,||and of the human Hero under her protection:|the love that grew between the two.||And then...||the merciless punishment brought down|by a broken taboo, and the tragedy it bore.||The three Robes the Sacred Princess wove|guide the Maidens||to aid the Hero who bears the Rainbow Sword,|that the lineage of those souls may never end,
+e0228	prologue	魔物を操り、世界に憎悪をまき散らし続ける|おそるべき魔①を打ち倒す、その時まで||虹の剣と、姫①の羽衣の伝説||今こそ、その真実を‥‥‥伝えよう‥‥‥	until the day they strike down the dread|Archdemon who spreads hatred with monsters.||The legend of the Rainbow Sword and the Robes:||now, its truth... shall be told...
+e0226	logo	アガレスト戦記	AGAREST WAR
+e0219	logo	アガレスト戦記	AGAREST WAR
+icon_game	icon:23	アガレスト戦記	AGAREST WAR
+icon_save	icon:13	アガレスト戦記	AGAREST WAR
+icon_clear	icon:13	アガレスト戦記	AGAREST WAR
+icon_install	icon:13	アガレスト戦記	AGAREST WAR

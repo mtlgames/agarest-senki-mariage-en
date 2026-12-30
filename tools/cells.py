@@ -90,8 +90,7 @@ class Font:
         return out
 
     def width(self, text):
-        """Pixels of the squeezed string."""
-        return sum(b - a + 1 for a, b in (self.ink[c] for c in text)) - 1
+        return squeezed(self.ink, text)
 
     def squeeze(self, text):
         rows = [[] for _ in range(16)]
@@ -121,13 +120,23 @@ def common_pairs(lines, limit):
     return {p: n for n, p in enumerate(sorted(count, key=lambda p: (-count[p], p))[:limit])}
 
 
+def squeezed(ink, text):
+    """Pixels of the squeezed string."""
+    return sum(b - a + 1 for a, b in (ink[c] for c in text)) - 1
+
+
+def columns_of(text):
+    """8 px columns at the font's own spacing: a symbol takes two."""
+    return sum(1 if ord(c) < 128 else 2 for c in text)
+
+
 def wrap(text, columns=WIDE):
     """Greedy word wrap; the writer's own breaks ([n]) stay."""
     lines = []
     for part in text.split("[n]"):
         line = ""
         for word in part.split(" "):
-            if line and len(line) + 1 + len(word) > columns:
+            if line and columns_of(line) + 1 + columns_of(word) > columns:
                 lines.append(line)
                 line = word
             else:

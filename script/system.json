@@ -14,9 +14,9 @@
     ]
    ],
    "jp": "装備なし",
-   "en": "",
+   "en": "Nothing Equipped",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17dd68",
@@ -28,9 +28,9 @@
     ]
    ],
    "jp": "未定",
-   "en": "",
+   "en": "Undecided",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e160",
@@ -42,9 +42,9 @@
     ]
    ],
    "jp": "名称不正",
-   "en": "",
+   "en": "Invalid Name",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e638",
@@ -56,9 +56,9 @@
     ]
    ],
    "jp": "番号不正",
-   "en": "",
+   "en": "Invalid Number",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e648",
@@ -74,9 +74,9 @@
     ]
    ],
    "jp": "行動番号不正",
-   "en": "",
+   "en": "Invalid Action No.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e65c",
@@ -242,9 +242,9 @@
     1656236
    ],
    "jp": "クリティカル",
-   "en": "",
+   "en": "Critical",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e6a8",
@@ -278,9 +278,9 @@
     ]
    ],
    "jp": "％",
-   "en": "",
+   "en": "%",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e6b4",
@@ -314,9 +314,9 @@
     ]
    ],
    "jp": "無",
-   "en": "",
+   "en": "None",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e6bc",
@@ -332,9 +332,9 @@
     ]
    ],
    "jp": "地",
-   "en": "",
+   "en": "Earth",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e6c0",
@@ -350,9 +350,9 @@
     ]
    ],
    "jp": "水",
-   "en": "",
+   "en": "Water",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e6c4",
@@ -368,9 +368,9 @@
     ]
    ],
    "jp": "火",
-   "en": "",
+   "en": "Fire",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e6c8",
@@ -386,9 +386,9 @@
     ]
    ],
    "jp": "風",
-   "en": "",
+   "en": "Wind",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e6cc",
@@ -404,9 +404,9 @@
     ]
    ],
    "jp": "光",
-   "en": "",
+   "en": "Light",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e6d0",
@@ -422,9 +422,9 @@
     ]
    ],
    "jp": "闇",
-   "en": "",
+   "en": "Dark",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e6d4",
@@ -458,9 +458,9 @@
     ]
    ],
    "jp": "耐",
-   "en": "",
+   "en": " Res ",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e6dc",
@@ -476,9 +476,9 @@
     ]
    ],
    "jp": "ランクアップ",
-   "en": "",
+   "en": " Rank Up",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e6f0",
@@ -494,9 +494,9 @@
     ]
    ],
    "jp": "ランクダウン",
-   "en": "",
+   "en": " Rank Down",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e704",
@@ -505,9 +505,9 @@
     1656040
    ],
    "jp": "主人公専用",
-   "en": "",
+   "en": "Hero Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e714",
@@ -516,9 +516,9 @@
     1656044
    ],
    "jp": "ヒロイン専用",
-   "en": "",
+   "en": "Heroines Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e728",
@@ -527,9 +527,9 @@
     1656048
    ],
    "jp": "第一世代ヒロイン専用",
-   "en": "",
+   "en": "1st-Gen Heroines Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e748",
@@ -538,9 +538,9 @@
     1656052
    ],
    "jp": "第二世代女性専用",
-   "en": "",
+   "en": "2nd-Gen Women Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e764",
@@ -549,9 +549,9 @@
     1656056
    ],
    "jp": "第一世代専用",
-   "en": "",
+   "en": "1st-Gen Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e778",
@@ -560,9 +560,9 @@
     1656060
    ],
    "jp": "第二世代専用",
-   "en": "",
+   "en": "2nd-Gen Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e78c",
@@ -571,9 +571,9 @@
     1656064
    ],
    "jp": "レイン専用",
-   "en": "",
+   "en": "Rain Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e79c",
@@ -586,9 +586,9 @@
     1656068
    ],
    "jp": "ファルシア専用",
-   "en": "",
+   "en": "Felicia Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e7b4",
@@ -601,9 +601,9 @@
     1656072
    ],
    "jp": "薫華専用",
-   "en": "",
+   "en": "Kunka Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e7c4",
@@ -616,9 +616,9 @@
     1656076
    ],
    "jp": "パニーニャ専用",
-   "en": "",
+   "en": "Panina Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e7dc",
@@ -631,9 +631,9 @@
     1656080
    ],
    "jp": "ラルク専用",
-   "en": "",
+   "en": "Larc Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e7ec",
@@ -646,9 +646,9 @@
     1656084
    ],
    "jp": "シエラ専用",
-   "en": "",
+   "en": "Ciela Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e7fc",
@@ -661,9 +661,9 @@
     1656088
    ],
    "jp": "ジオレット専用",
-   "en": "",
+   "en": "Geolette Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e814",
@@ -676,9 +676,9 @@
     1656092
    ],
    "jp": "彩華専用",
-   "en": "",
+   "en": "Saika Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e824",
@@ -691,9 +691,9 @@
     1656096
    ],
    "jp": "ピアディナ専用",
-   "en": "",
+   "en": "Piadina Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e83c",
@@ -702,9 +702,9 @@
     1656100
    ],
    "jp": "ラルク・シエラ専用",
-   "en": "",
+   "en": "Larc & Ciela Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e858",
@@ -713,9 +713,9 @@
     1656104
    ],
    "jp": "ファルシア・ジオレット専用",
-   "en": "",
+   "en": "Felicia & Geolette Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e880",
@@ -724,9 +724,9 @@
     1656108
    ],
    "jp": "薫華・彩華専用",
-   "en": "",
+   "en": "Kunka & Saika Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e898",
@@ -735,9 +735,9 @@
     1656112
    ],
    "jp": "パニーニャ・ピアディナ専用",
-   "en": "",
+   "en": "Panina & Piadina Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e8c0",
@@ -746,9 +746,9 @@
     1656116
    ],
    "jp": "初期装備",
-   "en": "",
+   "en": "Starting Equipment",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e8d0",
@@ -757,9 +757,9 @@
     1656120
    ],
    "jp": "第二世代ヒロイン専用",
-   "en": "",
+   "en": "2nd-Gen Heroines Only",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e8f0",
@@ -799,9 +799,9 @@
     ]
    ],
    "jp": "武器の形態が一段階進化します",
-   "en": "",
+   "en": "Weapon form evolves a stage",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e960",
@@ -821,9 +821,9 @@
     ]
    ],
    "jp": "未定",
-   "en": "",
+   "en": "Undecided",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e968",
@@ -839,9 +839,9 @@
     ]
    ],
    "jp": "別に・・・・・・・",
-   "en": "",
+   "en": "Nothing much.......",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e984",
@@ -857,9 +857,9 @@
     ]
    ],
    "jp": "名無しの依頼人",
-   "en": "",
+   "en": "Nameless Client",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e99c",
@@ -875,9 +875,9 @@
     ]
    ],
    "jp": "たいした用事では無い",
-   "en": "",
+   "en": "Nothing important",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e9e0",
@@ -889,9 +889,9 @@
     ]
    ],
    "jp": "ありません",
-   "en": "",
+   "en": "None",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17e9f0",
@@ -921,9 +921,9 @@
     ]
    ],
    "jp": "条件なし",
-   "en": "",
+   "en": "No conditions",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ea04",
@@ -935,9 +935,9 @@
     ]
    ],
    "jp": "地属性の攻撃で撃破する",
-   "en": "",
+   "en": "Defeat with Earth attacks",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ea28",
@@ -949,9 +949,9 @@
     ]
    ],
    "jp": "水属性の攻撃で撃破する",
-   "en": "",
+   "en": "Defeat with Water attacks",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ea4c",
@@ -963,9 +963,9 @@
     ]
    ],
    "jp": "火属性の攻撃で撃破する",
-   "en": "",
+   "en": "Defeat with Fire attacks",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ea70",
@@ -977,9 +977,9 @@
     ]
    ],
    "jp": "風属性の攻撃で撃破する",
-   "en": "",
+   "en": "Defeat with Wind attacks",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ea94",
@@ -991,9 +991,9 @@
     ]
    ],
    "jp": "残りHP5倍ダメージ撃破",
-   "en": "",
+   "en": "Kill for 5x remaining HP",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eab8",
@@ -1005,9 +1005,9 @@
     ]
    ],
    "jp": "誰もいません",
-   "en": "",
+   "en": "Nobody is here",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eacc",
@@ -1019,9 +1019,9 @@
     ]
    ],
    "jp": "ダミー",
-   "en": "",
+   "en": "Dummy",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ead8",
@@ -1041,9 +1041,9 @@
     ]
    ],
    "jp": "名称不正",
-   "en": "",
+   "en": "Invalid Name",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eae8",
@@ -1059,9 +1059,9 @@
     ]
    ],
    "jp": "アタッカー",
-   "en": "",
+   "en": "Attacker",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eaf8",
@@ -1081,9 +1081,9 @@
     ]
    ],
    "jp": "ディフェンダー",
-   "en": "",
+   "en": "Defender",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eb10",
@@ -1099,9 +1099,9 @@
     ]
    ],
    "jp": "サポーター",
-   "en": "",
+   "en": "Supporter",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eb20",
@@ -1117,9 +1117,9 @@
     ]
    ],
    "jp": "コンダクター",
-   "en": "",
+   "en": "Conductor",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eb34",
@@ -1131,9 +1131,9 @@
     ]
    ],
    "jp": "①器",
-   "en": "",
+   "en": "Treasure",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eb3c",
@@ -1145,9 +1145,9 @@
     ]
    ],
    "jp": "連携",
-   "en": "",
+   "en": "Link",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eb44",
@@ -1293,9 +1293,9 @@
     ]
    ],
    "jp": "アイテム",
-   "en": "",
+   "en": "Items",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eb70",
@@ -1311,9 +1311,9 @@
     ]
    ],
    "jp": "素材",
-   "en": "",
+   "en": "Materials",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eb78",
@@ -1337,9 +1337,9 @@
     ]
    ],
    "jp": "インナー",
-   "en": "",
+   "en": "Innerwear",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eb88",
@@ -1351,9 +1351,9 @@
     ]
    ],
    "jp": "貴重品",
-   "en": "",
+   "en": "Valuables",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eb94",
@@ -1369,9 +1369,9 @@
     ]
    ],
    "jp": "？？？？？？？？？",
-   "en": "",
+   "en": "?????????",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ebb0",
@@ -1383,9 +1383,9 @@
     ]
    ],
    "jp": "受注する",
-   "en": "",
+   "en": "Accept",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ebc0",
@@ -1397,9 +1397,9 @@
     ]
    ],
    "jp": "報告する",
-   "en": "",
+   "en": "Report",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ebd0",
@@ -1411,9 +1411,9 @@
     ]
    ],
    "jp": "解除する",
-   "en": "",
+   "en": "Cancel",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ebe0",
@@ -1425,9 +1425,9 @@
     ]
    ],
    "jp": "①器強化",
-   "en": "",
+   "en": "Treasure",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ebf0",
@@ -1439,9 +1439,9 @@
     ]
    ],
    "jp": "マリオネイト",
-   "en": "",
+   "en": "Marioneit",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ec04",
@@ -1453,9 +1453,9 @@
     ]
    ],
    "jp": "購入する",
-   "en": "",
+   "en": "Buy",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ec14",
@@ -1467,9 +1467,9 @@
     ]
    ],
    "jp": "売却する",
-   "en": "",
+   "en": "Sell",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ec24",
@@ -1481,9 +1481,9 @@
     ]
    ],
    "jp": "合成する",
-   "en": "",
+   "en": "Combine",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ec34",
@@ -1495,9 +1495,9 @@
     ]
    ],
    "jp": "素材　　",
-   "en": "",
+   "en": "Material ",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ec44",
@@ -1518,9 +1518,9 @@
     ]
    ],
    "jp": "ダミー",
-   "en": "",
+   "en": "Dummy",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ec54",
@@ -1536,9 +1536,9 @@
     ]
    ],
    "jp": "カテゴリを選択してください。",
-   "en": "",
+   "en": "Choose a category.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ec84",
@@ -1550,9 +1550,9 @@
     ]
    ],
    "jp": "★★デバッグ所持品増減★★　カテゴリを選択してください。",
-   "en": "",
+   "en": "Debug: Add/Remove Items  Choose a category.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ecdc",
@@ -1564,9 +1564,9 @@
     ]
    ],
    "jp": "クエストを受注します。",
-   "en": "",
+   "en": "Accept a quest.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ed00",
@@ -1578,9 +1578,9 @@
     ]
    ],
    "jp": "受注しているクエストを取り消します。",
-   "en": "",
+   "en": "Cancel a quest you have accepted.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ed3c",
@@ -1592,9 +1592,9 @@
     ]
    ],
    "jp": "達成したクエストを報告します。",
-   "en": "",
+   "en": "Report a completed quest.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ed6c",
@@ -1606,9 +1606,9 @@
     ]
    ],
    "jp": "街の施設に戻ります。",
-   "en": "",
+   "en": "Return to the town facilities.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ed90",
@@ -1620,9 +1620,9 @@
     ]
    ],
    "jp": "①器を強化します。",
-   "en": "",
+   "en": "Reinforce a Sacred Treasure.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17edb0",
@@ -1634,9 +1634,9 @@
     ]
    ],
    "jp": "人間と人形を入れ替えます。",
-   "en": "",
+   "en": "Swap people and automata.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eddc",
@@ -1648,9 +1648,9 @@
     ]
    ],
    "jp": "アイテムやインナーを購入します。",
-   "en": "",
+   "en": "Buy items and innerwear.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ee10",
@@ -1662,9 +1662,9 @@
     ]
    ],
    "jp": "アイテムやインナーを売却します。",
-   "en": "",
+   "en": "Sell items and innerwear.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ee44",
@@ -1676,9 +1676,9 @@
     ]
    ],
    "jp": "アイテムやインナーの合成を行います。",
-   "en": "",
+   "en": "Combine items and innerwear.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ee80",
@@ -1690,9 +1690,9 @@
     ]
    ],
    "jp": "アイテムを購入します。",
-   "en": "",
+   "en": "Buy items.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eea4",
@@ -1704,9 +1704,9 @@
     ]
    ],
    "jp": "素材を購入します。",
-   "en": "",
+   "en": "Buy materials.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eec4",
@@ -1718,9 +1718,9 @@
     ]
    ],
    "jp": "インナーを購入します。",
-   "en": "",
+   "en": "Buy innerwear.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17eee8",
@@ -1732,9 +1732,9 @@
     ]
    ],
    "jp": "アイテムを売却します。",
-   "en": "",
+   "en": "Sell items.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ef0c",
@@ -1746,9 +1746,9 @@
     ]
    ],
    "jp": "素材を売却します。",
-   "en": "",
+   "en": "Sell materials.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ef2c",
@@ -1760,9 +1760,9 @@
     ]
    ],
    "jp": "インナーを売却します。",
-   "en": "",
+   "en": "Sell innerwear.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ef50",
@@ -1774,9 +1774,9 @@
     ]
    ],
    "jp": "素材を合成しアイテムを生成します。",
-   "en": "",
+   "en": "Combine materials to make items.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17ef88",
@@ -1788,9 +1788,9 @@
     ]
    ],
    "jp": "素材を合成しインナーを生成します。",
-   "en": "",
+   "en": "Combine materials to make innerwear.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17efc4",
@@ -1802,9 +1802,9 @@
     ]
    ],
    "jp": "は",
-   "en": "",
+   "en": "'s ",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17efc8",
@@ -1816,9 +1816,9 @@
     ]
    ],
    "jp": "の",
-   "en": "",
+   "en": " role:",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17efcc",
@@ -1830,9 +1830,9 @@
     ]
    ],
    "jp": "が",
-   "en": "",
+   "en": " rose by ",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17efd0",
@@ -1844,9 +1844,9 @@
     ]
    ],
    "jp": "上昇した！",
-   "en": "",
+   "en": "!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17efe0",
@@ -1862,9 +1862,9 @@
     ]
    ],
    "jp": "を",
-   "en": "",
+   "en": ":",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17efe4",
@@ -1876,9 +1876,9 @@
     ]
    ],
    "jp": "使えるようになった！",
-   "en": "",
+   "en": "Now usable!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17f004",
@@ -1890,9 +1890,9 @@
     ]
    ],
    "jp": "盗んだ！",
-   "en": "",
+   "en": "Stolen!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17f014",
@@ -1904,9 +1904,9 @@
     ]
    ],
    "jp": "個手に入れた！",
-   "en": "",
+   "en": " obtained!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17f02c",
@@ -1918,9 +1918,9 @@
     ]
    ],
    "jp": "手に入れた！",
-   "en": "",
+   "en": "Obtained!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17f040",
@@ -1932,9 +1932,9 @@
     ]
    ],
    "jp": "アイテムを手に入れました！",
-   "en": "",
+   "en": "You obtained an item!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17f068",
@@ -1946,9 +1946,9 @@
     ]
    ],
    "jp": "回復しますか？",
-   "en": "",
+   "en": "Recover?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17f080",
@@ -1960,9 +1960,9 @@
     ]
    ],
    "jp": "は　い",
-   "en": "",
+   "en": "Yes",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17f08c",
@@ -1974,9 +1974,9 @@
     ]
    ],
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17f098",
@@ -1988,9 +1988,9 @@
     ]
    ],
    "jp": "報酬を受け取りました！",
-   "en": "",
+   "en": "You received a reward!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17f0bc",
@@ -2002,9 +2002,9 @@
     ]
    ],
    "jp": "報酬金",
-   "en": "",
+   "en": "Reward Money",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17fb50",
@@ -2016,9 +2016,9 @@
     ]
    ],
    "jp": "マジックに失敗した…",
-   "en": "",
+   "en": "The magic trick failed...",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17fb70",
@@ -2030,9 +2030,9 @@
     ]
    ],
    "jp": "戦闘員が泣いて帰ってきた…",
-   "en": "",
+   "en": "The trooper ran back crying...",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17fb9c",
@@ -2044,9 +2044,9 @@
     ]
    ],
    "jp": "逃走に失敗しました…",
-   "en": "",
+   "en": "Failed to escape...",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17fbc4",
@@ -2072,9 +2072,9 @@
     ]
    ],
    "jp": "MPを盗んだ！",
-   "en": "",
+   "en": "Stole MP!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17fc3c",
@@ -2086,9 +2086,9 @@
     ]
    ],
    "jp": "%dG 盗んだ！",
-   "en": "",
+   "en": "Stole %dG!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180250",
@@ -2100,9 +2100,9 @@
     ]
    ],
    "jp": "アタッカー",
-   "en": "",
+   "en": "Attacker",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180260",
@@ -2118,9 +2118,9 @@
     ]
    ],
    "jp": "ディフェンダー",
-   "en": "",
+   "en": "Defender",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180278",
@@ -2132,9 +2132,9 @@
     ]
    ],
    "jp": "サポーター",
-   "en": "",
+   "en": "Supporter",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180288",
@@ -2146,9 +2146,9 @@
     ]
    ],
    "jp": "コンダクター",
-   "en": "",
+   "en": "Conductor",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18029c",
@@ -2160,9 +2160,9 @@
     ]
    ],
    "jp": "①器",
-   "en": "",
+   "en": "Treasure",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1802a4",
@@ -2174,9 +2174,9 @@
     ]
    ],
    "jp": "連携",
-   "en": "",
+   "en": "Link",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1802b8",
@@ -2188,9 +2188,9 @@
     ]
    ],
    "jp": "この戦闘は逃走できません！",
-   "en": "",
+   "en": "You can't escape this battle!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1802e4",
@@ -2202,9 +2202,9 @@
     ]
    ],
    "jp": "撤退しますか？[n]は　い[n]いいえ",
-   "en": "",
+   "en": "Retreat?[n]Yes[n]No",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1805f8",
@@ -2216,9 +2216,9 @@
     ]
    ],
    "jp": "HP吸収",
-   "en": "",
+   "en": "HP Drain",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180604",
@@ -2234,9 +2234,9 @@
     ]
    ],
    "jp": "MP吸収",
-   "en": "",
+   "en": "MP Drain",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180610",
@@ -2248,9 +2248,9 @@
     ]
    ],
    "jp": "魔力充填",
-   "en": "",
+   "en": "Mana Charge",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180620",
@@ -2262,9 +2262,9 @@
     ]
    ],
    "jp": "根性",
-   "en": "",
+   "en": "Guts",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180628",
@@ -2276,9 +2276,9 @@
     ]
    ],
    "jp": "緊急行動",
-   "en": "",
+   "en": "Emergency Action",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180638",
@@ -2290,9 +2290,9 @@
     ]
    ],
    "jp": "自然治癒",
-   "en": "",
+   "en": "Natural Healing",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180648",
@@ -2304,9 +2304,9 @@
     ]
    ],
    "jp": "自然充填",
-   "en": "",
+   "en": "Natural Charge",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180658",
@@ -2318,9 +2318,9 @@
     ]
    ],
    "jp": "息吹",
-   "en": "",
+   "en": "Breath of Life",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180660",
@@ -2332,9 +2332,9 @@
     ]
    ],
    "jp": "努力",
-   "en": "",
+   "en": "Effort",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180960",
@@ -2350,9 +2350,9 @@
     ]
    ],
    "jp": "別に・・・・・・・",
-   "en": "",
+   "en": "Nothing much.......",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18097c",
@@ -2368,9 +2368,9 @@
     ]
    ],
    "jp": "名無しの依頼人",
-   "en": "",
+   "en": "Nameless Client",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180994",
@@ -2386,9 +2386,9 @@
     ]
    ],
    "jp": "たいした用事では無い",
-   "en": "",
+   "en": "Nothing important",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1809b8",
@@ -2400,9 +2400,9 @@
     ]
    ],
    "jp": "未定",
-   "en": "",
+   "en": "Undecided",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180aa0",
@@ -2418,9 +2418,9 @@
     ]
    ],
    "jp": "「",
-   "en": "",
+   "en": "\"",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180aa4",
@@ -2436,9 +2436,9 @@
     ]
    ],
    "jp": "」に入りますか？",
-   "en": "",
+   "en": "\" - Enter?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180ac0",
@@ -2470,9 +2470,9 @@
     ]
    ],
    "jp": "は　い",
-   "en": "",
+   "en": "Yes",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180acc",
@@ -2504,9 +2504,9 @@
     ]
    ],
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180ad8",
@@ -2518,9 +2518,9 @@
     ]
    ],
    "jp": "ワールドマップに戻りますか？",
-   "en": "",
+   "en": "Return to the world map?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180b04",
@@ -2532,9 +2532,9 @@
     ]
    ],
    "jp": "イベントへ進みますか？",
-   "en": "",
+   "en": "Proceed to the event?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180b28",
@@ -2546,9 +2546,9 @@
     ]
    ],
    "jp": "バトルへ進みますか？",
-   "en": "",
+   "en": "Proceed to battle?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180b48",
@@ -2560,9 +2560,9 @@
     ]
    ],
    "jp": "を使用しますか？",
-   "en": "",
+   "en": " - Use it?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180b64",
@@ -2574,9 +2574,9 @@
     ]
    ],
    "jp": "所持数(",
-   "en": "",
+   "en": "Owned (",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180b70",
@@ -2602,9 +2602,9 @@
     ]
    ],
    "jp": "HP,MP,状態異常が回復しました",
-   "en": "",
+   "en": "HP, MP and ailments restored",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180ba0",
@@ -2616,9 +2616,9 @@
     ]
    ],
    "jp": "今は通行できません",
-   "en": "",
+   "en": "Can't pass now",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180bc0",
@@ -2630,9 +2630,9 @@
     ]
    ],
    "jp": "「毒の沼地」は通行できません",
-   "en": "",
+   "en": "\"Poison Swamp\" is blocked",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180bf0",
@@ -2644,9 +2644,9 @@
     ]
    ],
    "jp": "「凍った道」は通行できません",
-   "en": "",
+   "en": "\"Frozen Path\" is blocked",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180c20",
@@ -2658,9 +2658,9 @@
     ]
    ],
    "jp": "「炎の道」は通行できません",
-   "en": "",
+   "en": "\"Flaming Path\" is blocked",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180c4c",
@@ -2672,9 +2672,9 @@
     ]
    ],
    "jp": "「電気が流れる道」は通行できません",
-   "en": "",
+   "en": "\"Electrified Path\" is blocked",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180c84",
@@ -2686,9 +2686,9 @@
     ]
    ],
    "jp": "を持っていません",
-   "en": "",
+   "en": ": You have none",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180ca0",
@@ -2700,9 +2700,9 @@
     ]
    ],
    "jp": "やめる",
-   "en": "",
+   "en": "Cancel",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180cac",
@@ -2728,9 +2728,9 @@
     ]
    ],
    "jp": "？？？？？？？？？",
-   "en": "",
+   "en": "?????????",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180e20",
@@ -2742,9 +2742,9 @@
     ]
    ],
    "jp": "音声再生",
-   "en": "",
+   "en": "Play Voice",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180eb0",
@@ -2788,9 +2788,9 @@
     ]
    ],
    "jp": "エラーの愛情度が上がった！",
-   "en": "",
+   "en": "Error's affection rose!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180f8c",
@@ -2802,9 +2802,9 @@
     ]
    ],
    "jp": "レインの愛情度が上がった！",
-   "en": "",
+   "en": "Rain's affection rose!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180fb8",
@@ -2816,9 +2816,9 @@
     ]
    ],
    "jp": "ファルシアの愛情度が上がった！",
-   "en": "",
+   "en": "Felicia's affection rose!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180fe8",
@@ -2830,9 +2830,9 @@
     ]
    ],
    "jp": "薫華の愛情度が上がった！",
-   "en": "",
+   "en": "Kunka's affection rose!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181010",
@@ -2844,9 +2844,9 @@
     ]
    ],
    "jp": "パニーニャの愛情度が上がった！",
-   "en": "",
+   "en": "Panina's affection rose!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181040",
@@ -2858,9 +2858,9 @@
     ]
    ],
    "jp": "二人の愛情度が上がった！",
-   "en": "",
+   "en": "Affection rose for both!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181198",
@@ -2872,9 +2872,9 @@
     ]
    ],
    "jp": "状態確認・装備変更を行います。",
-   "en": "",
+   "en": "Check status and change equipment.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1811cc",
@@ -2886,9 +2886,9 @@
     ]
    ],
    "jp": "道具の使用と確認を行います。",
-   "en": "",
+   "en": "Use and check items.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1811fc",
@@ -2900,9 +2900,9 @@
     ]
    ],
    "jp": "装備変更を行います。",
-   "en": "",
+   "en": "Change equipment.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181220",
@@ -2914,9 +2914,9 @@
     ]
    ],
    "jp": "スキルの使用と確認を行います。",
-   "en": "",
+   "en": "Use and check skills.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181254",
@@ -2928,9 +2928,9 @@
     ]
    ],
    "jp": "ロールの変更を行います。",
-   "en": "",
+   "en": "Change roles.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18127c",
@@ -2942,9 +2942,9 @@
     ]
    ],
    "jp": "クエストの確認を行います。",
-   "en": "",
+   "en": "Check quests.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1812a8",
@@ -2956,9 +2956,9 @@
     ]
    ],
    "jp": "モンスター図鑑の確認及び[n]イラスト、エンディング鑑賞を行います。",
-   "en": "",
+   "en": "Check the monster encyclopedia and[n]view illustrations and endings.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18130c",
@@ -2970,9 +2970,9 @@
     ]
    ],
    "jp": "セーブを行います。",
-   "en": "",
+   "en": "Save the game.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18132c",
@@ -2984,9 +2984,9 @@
     ]
    ],
    "jp": "各種設定の変更を行います。",
-   "en": "",
+   "en": "Change various settings.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181358",
@@ -2998,9 +2998,9 @@
     ]
    ],
    "jp": "ロードを行います。",
-   "en": "",
+   "en": "Load a game.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181378",
@@ -3012,9 +3012,9 @@
     ]
    ],
    "jp": "宿に泊まって休息します。",
-   "en": "",
+   "en": "Stay at the inn and rest.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1813a0",
@@ -3026,9 +3026,9 @@
     ]
    ],
    "jp": "アイテムとインナーの売買・合成を行います。",
-   "en": "",
+   "en": "Buy, sell and combine items and innerwear.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1813e4",
@@ -3040,9 +3040,9 @@
     ]
    ],
    "jp": "①器の強化を行います。",
-   "en": "",
+   "en": "Reinforce a Sacred Treasure.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18140c",
@@ -3054,9 +3054,9 @@
     ]
    ],
    "jp": "クエストの受注・報告を行います。",
-   "en": "",
+   "en": "Accept and report quests.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181440",
@@ -3068,9 +3068,9 @@
     ]
    ],
    "jp": "街の人たちと交流します。",
-   "en": "",
+   "en": "Mingle with the townspeople.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181468",
@@ -3082,9 +3082,9 @@
     ]
    ],
    "jp": "キャラクターを選択してください。",
-   "en": "",
+   "en": "Choose a character.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18149c",
@@ -3096,9 +3096,9 @@
     ]
    ],
    "jp": "Gで宿に泊まりますか？",
-   "en": "",
+   "en": "G for a night at the inn?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1814bc",
@@ -3110,9 +3110,9 @@
     ]
    ],
    "jp": "は　い",
-   "en": "",
+   "en": "Yes",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1814c8",
@@ -3124,9 +3124,9 @@
     ]
    ],
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1814d4",
@@ -3138,9 +3138,9 @@
     ]
    ],
    "jp": "終了してもよろしいですか？",
-   "en": "",
+   "en": "Are you sure you want to quit?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1814fc",
@@ -3152,9 +3152,9 @@
     ]
    ],
    "jp": "宿泊費が足りません",
-   "en": "",
+   "en": "Can't afford the inn",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18151c",
@@ -3166,9 +3166,9 @@
     ]
    ],
    "jp": "バトルの準備をしてください",
-   "en": "",
+   "en": "Please prepare for battle",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1815d8",
@@ -3184,9 +3184,9 @@
     ]
    ],
    "jp": "メニュー",
-   "en": "",
+   "en": "Menu",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1815e8",
@@ -3198,9 +3198,9 @@
     ]
    ],
    "jp": "形状変更",
-   "en": "",
+   "en": "Form",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1815f8",
@@ -3212,9 +3212,9 @@
     ]
    ],
    "jp": "インナー変更",
-   "en": "",
+   "en": "Inner",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18160c",
@@ -3226,9 +3226,9 @@
     ]
    ],
    "jp": "①器スキル",
-   "en": "",
+   "en": "Treasure",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18161c",
@@ -3244,9 +3244,9 @@
     ]
    ],
    "jp": "ロール変更",
-   "en": "",
+   "en": "Role",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18162c",
@@ -3290,9 +3290,9 @@
     ]
    ],
    "jp": "キャラクター変更",
-   "en": "",
+   "en": "Switch",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181648",
@@ -3304,9 +3304,9 @@
     ]
    ],
    "jp": "スキル確認",
-   "en": "",
+   "en": "Skills",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181658",
@@ -3318,9 +3318,9 @@
     ]
    ],
    "jp": "回転",
-   "en": "",
+   "en": "Rotate",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181664",
@@ -3332,9 +3332,9 @@
     ]
    ],
    "jp": "＋",
-   "en": "",
+   "en": "+",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181668",
@@ -3346,9 +3346,9 @@
     ]
    ],
    "jp": "拡縮",
-   "en": "",
+   "en": "Zoom",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181670",
@@ -3360,9 +3360,9 @@
     ]
    ],
    "jp": "移動",
-   "en": "",
+   "en": "Move",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181678",
@@ -3374,9 +3374,9 @@
     ]
    ],
    "jp": "揺れ確認",
-   "en": "",
+   "en": "Jiggle",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181688",
@@ -3388,9 +3388,9 @@
     ]
    ],
    "jp": "報酬・条件",
-   "en": "",
+   "en": "Terms",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181698",
@@ -3402,9 +3402,9 @@
     ]
    ],
    "jp": "依頼内容",
-   "en": "",
+   "en": "Request",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1816a8",
@@ -3416,9 +3416,9 @@
     ]
    ],
    "jp": "ステータス",
-   "en": "",
+   "en": "Status",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1816b8",
@@ -3434,9 +3434,9 @@
     ]
    ],
    "jp": "強化情報",
-   "en": "",
+   "en": "Upgrades",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1816c8",
@@ -3456,9 +3456,9 @@
     ]
    ],
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1816d0",
@@ -3470,9 +3470,9 @@
     ]
    ],
    "jp": "母親スキル",
-   "en": "",
+   "en": "Mother's",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1816e0",
@@ -3488,9 +3488,9 @@
     ]
    ],
    "jp": "選択",
-   "en": "",
+   "en": "Select",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1816e8",
@@ -3502,9 +3502,9 @@
     ]
    ],
    "jp": "父親スキル",
-   "en": "",
+   "en": "Father's",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1816f8",
@@ -3520,9 +3520,9 @@
     ]
    ],
    "jp": "戻る",
-   "en": "",
+   "en": "Back",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181700",
@@ -3534,9 +3534,9 @@
     ]
    ],
    "jp": "決定",
-   "en": "",
+   "en": "OK",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181708",
@@ -3548,9 +3548,9 @@
     ]
    ],
    "jp": "詳細",
-   "en": "",
+   "en": "Details",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181710",
@@ -3562,9 +3562,9 @@
     ]
    ],
    "jp": "所持スキル情報",
-   "en": "",
+   "en": "Skill Info",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181728",
@@ -3580,9 +3580,9 @@
     ]
    ],
    "jp": "リストに戻る",
-   "en": "",
+   "en": "To List",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18173c",
@@ -3594,9 +3594,9 @@
     ]
    ],
    "jp": "ドロップ情報",
-   "en": "",
+   "en": "Drop Info",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181750",
@@ -3608,9 +3608,9 @@
     ]
    ],
    "jp": "SE再生",
-   "en": "",
+   "en": "Play SE",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18175c",
@@ -3622,9 +3622,9 @@
     ]
    ],
    "jp": "VOICE再生",
-   "en": "",
+   "en": "Voice",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181768",
@@ -3636,9 +3636,9 @@
     ]
    ],
    "jp": "表示",
-   "en": "",
+   "en": "Show",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181770",
@@ -3650,9 +3650,9 @@
     ]
    ],
    "jp": "再生",
-   "en": "",
+   "en": "Play",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1818b0",
@@ -3664,9 +3664,9 @@
     ]
    ],
    "jp": "ロールを変更するキャラクターを選択してください。",
-   "en": "",
+   "en": "Choose a character to change roles.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1818fc",
@@ -3678,9 +3678,9 @@
     ]
    ],
    "jp": "ロールを選択してください。",
-   "en": "",
+   "en": "Choose a role.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181b40",
@@ -3692,9 +3692,9 @@
     ]
    ],
    "jp": "エラー",
-   "en": "",
+   "en": "Error",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181b50",
@@ -3706,9 +3706,9 @@
     ]
    ],
    "jp": "アガレスト戦記 Mariage",
-   "en": "",
+   "en": "Record of Agarest War Mariage",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181b70",
@@ -3734,9 +3734,9 @@
     ]
    ],
    "jp": "？？？？？？？？？？？？？？？？",
-   "en": "",
+   "en": "????????????????",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181bb0",
@@ -3748,9 +3748,9 @@
     ]
    ],
    "jp": "ノーマルエンドルート",
-   "en": "",
+   "en": "Normal End Route",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181bd0",
@@ -3762,9 +3762,9 @@
     ]
    ],
    "jp": "真エンドルート",
-   "en": "",
+   "en": "True End Route",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181be8",
@@ -3776,9 +3776,9 @@
     ]
    ],
    "jp": "母親がファルシア",
-   "en": "",
+   "en": "Mother: Felicia",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181c04",
@@ -3790,9 +3790,9 @@
     ]
    ],
    "jp": "母親が薫華",
-   "en": "",
+   "en": "Mother: Kunka",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181c14",
@@ -3804,9 +3804,9 @@
     ]
    ],
    "jp": "母親がパニーニャ",
-   "en": "",
+   "en": "Mother: Panina",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181cd0",
@@ -3818,9 +3818,9 @@
     ]
    ],
    "jp": "ページ切替",
-   "en": "",
+   "en": "Page",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181ce4",
@@ -3832,9 +3832,9 @@
     ]
    ],
    "jp": "ヘルプ非表示",
-   "en": "",
+   "en": "Hide Help",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181cfc",
@@ -3846,9 +3846,9 @@
     ]
    ],
    "jp": "ズーム",
-   "en": "",
+   "en": "Zoom",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181d08",
@@ -3860,9 +3860,9 @@
     ]
    ],
    "jp": "移動",
-   "en": "",
+   "en": "Move",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181d14",
@@ -3874,9 +3874,9 @@
     ]
    ],
    "jp": "再生",
-   "en": "",
+   "en": "Play",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181d20",
@@ -3888,9 +3888,9 @@
     ]
    ],
    "jp": "＋",
-   "en": "",
+   "en": "+",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181d28",
@@ -3902,9 +3902,9 @@
     ]
    ],
    "jp": "高速移動",
-   "en": "",
+   "en": "Fast",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181d3c",
@@ -3916,9 +3916,9 @@
     ]
    ],
    "jp": "？？？？？？？？？？？？？？？？",
-   "en": "",
+   "en": "????????????????",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181e14",
@@ -3934,9 +3934,9 @@
     ]
    ],
    "jp": "？？？？？？？？？",
-   "en": "",
+   "en": "?????????",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181e30",
@@ -3948,9 +3948,9 @@
     ]
    ],
    "jp": "アルコル",
-   "en": "",
+   "en": "Alcor",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181e40",
@@ -3962,9 +3962,9 @@
     ]
    ],
    "jp": "うたたねの森",
-   "en": "",
+   "en": "Dozy Forest",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181e58",
@@ -3976,9 +3976,9 @@
     ]
    ],
    "jp": "ドゥーベ",
-   "en": "",
+   "en": "Dubhe",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181e68",
@@ -3990,9 +3990,9 @@
     ]
    ],
    "jp": "奈落の顎",
-   "en": "",
+   "en": "Hell Maw",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181e78",
@@ -4004,9 +4004,9 @@
     ]
    ],
    "jp": "ラスタ・バレー",
-   "en": "",
+   "en": "Raster Valley",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181e90",
@@ -4018,9 +4018,9 @@
     ]
    ],
    "jp": "メラク",
-   "en": "",
+   "en": "Merak",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181e9c",
@@ -4032,9 +4032,9 @@
     ]
    ],
    "jp": "メルネ湖沼",
-   "en": "",
+   "en": "Meren Marsh",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181eb0",
@@ -4046,9 +4046,9 @@
     ]
    ],
    "jp": "ズーラ砂漠",
-   "en": "",
+   "en": "Zula Desert",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181ec4",
@@ -4060,9 +4060,9 @@
     ]
    ],
    "jp": "フェクダ",
-   "en": "",
+   "en": "Phekda",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181ed4",
@@ -4074,9 +4074,9 @@
     ]
    ],
    "jp": "ラウエア山",
-   "en": "",
+   "en": "Mt. Rauea",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181ee8",
@@ -4088,9 +4088,9 @@
     ]
    ],
    "jp": "堕ちたる聖域",
-   "en": "",
+   "en": "Fell Sanctum",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181f00",
@@ -4102,9 +4102,9 @@
     ]
    ],
    "jp": "怨望の玉座",
-   "en": "",
+   "en": "Throne of Ire",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181f14",
@@ -4116,9 +4116,9 @@
     ]
    ],
    "jp": "メグレス",
-   "en": "",
+   "en": "Megrez",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181f24",
@@ -4130,9 +4130,9 @@
     ]
    ],
    "jp": "虹織の神殿",
-   "en": "",
+   "en": "Rainbow Loom Temple",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181f38",
@@ -4144,9 +4144,9 @@
     ]
    ],
    "jp": "クリーユの森",
-   "en": "",
+   "en": "Creyu Forest",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181f50",
@@ -4158,9 +4158,9 @@
     ]
    ],
    "jp": "アリオト",
-   "en": "",
+   "en": "Alioth",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181f60",
@@ -4172,9 +4172,9 @@
     ]
    ],
    "jp": "ゲデヒト台地",
-   "en": "",
+   "en": "Gedecht Plateau",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181f78",
@@ -4186,9 +4186,9 @@
     ]
    ],
    "jp": "ベルデ岩洞",
-   "en": "",
+   "en": "Verde Cave",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181f8c",
@@ -4200,9 +4200,9 @@
     ]
    ],
    "jp": "ミザール",
-   "en": "",
+   "en": "Mizar",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181f9c",
@@ -4214,9 +4214,9 @@
     ]
    ],
    "jp": "槍氷連峰",
-   "en": "",
+   "en": "Frost Mountains",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181fac",
@@ -4228,9 +4228,9 @@
     ]
    ],
    "jp": "星の岩棚",
-   "en": "",
+   "en": "Star Point",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181fbc",
@@ -4242,9 +4242,9 @@
     ]
    ],
    "jp": "ゲルシア樹海",
-   "en": "",
+   "en": "Geluire Woodland",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181fd4",
@@ -4256,9 +4256,9 @@
     ]
    ],
    "jp": "ベルトナーシェ",
-   "en": "",
+   "en": "Benetnasch",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_181fec",
@@ -4270,9 +4270,9 @@
     ]
    ],
    "jp": "賢しき愚者の塔",
-   "en": "",
+   "en": "Fool's Tower",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182004",
@@ -4284,9 +4284,9 @@
     ]
    ],
    "jp": "嘆きのゆりかご",
-   "en": "",
+   "en": "Cradle of Lament",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18201c",
@@ -4298,9 +4298,9 @@
     ]
    ],
    "jp": "虹の尖塔",
-   "en": "",
+   "en": "Rainbow Spire",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18202c",
@@ -4326,9 +4326,9 @@
     ]
    ],
    "jp": "条件なし",
-   "en": "",
+   "en": "No conditions",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182048",
@@ -4340,9 +4340,9 @@
     ]
    ],
    "jp": "地属性の攻撃で撃破する",
-   "en": "",
+   "en": "Defeat with Earth attacks",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18206c",
@@ -4354,9 +4354,9 @@
     ]
    ],
    "jp": "水属性の攻撃で撃破する",
-   "en": "",
+   "en": "Defeat with Water attacks",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182090",
@@ -4368,9 +4368,9 @@
     ]
    ],
    "jp": "火属性の攻撃で撃破する",
-   "en": "",
+   "en": "Defeat with Fire attacks",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1820b4",
@@ -4382,9 +4382,9 @@
     ]
    ],
    "jp": "風属性の攻撃で撃破する",
-   "en": "",
+   "en": "Defeat with Wind attacks",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182260",
@@ -4396,9 +4396,9 @@
     ]
    ],
    "jp": "一度見たエンディングを再生します。",
-   "en": "",
+   "en": "Replay endings you have already seen.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182298",
@@ -4410,9 +4410,9 @@
     ]
    ],
    "jp": "一度見たイラストを閲覧します。",
-   "en": "",
+   "en": "View illustrations you have already seen.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1822c8",
@@ -4424,9 +4424,9 @@
     ]
    ],
    "jp": "モンスターの詳細を確認します。",
-   "en": "",
+   "en": "Check the details of monsters.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1822f8",
@@ -4442,9 +4442,9 @@
     ]
    ],
    "jp": "エラー",
-   "en": "",
+   "en": "Error",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182304",
@@ -4460,9 +4460,9 @@
     ]
    ],
    "jp": "ゆっくり休む",
-   "en": "",
+   "en": "Rest Up",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182318",
@@ -4478,9 +4478,9 @@
     ]
    ],
    "jp": "と話す",
-   "en": "",
+   "en": ": Talk",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1823d4",
@@ -4492,9 +4492,9 @@
     ]
    ],
    "jp": "インストールデータの読み込みに失敗しました。[lf]オプションのインストールデータ使用をオフに[lf]します。",
-   "en": "",
+   "en": "Failed to load the install data.[lf]The option to use install data[lf]will be turned off.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182464",
@@ -4506,9 +4506,9 @@
     ]
    ],
    "jp": "すでにインストールデータがあります。[n]上書きしますか？[n]は　い[n]いいえ",
-   "en": "",
+   "en": "Install data already exists.[n]Overwrite it?[n]Yes[n]No",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1824cc",
@@ -4520,9 +4520,9 @@
     ]
    ],
    "jp": "インストールが中断されました。",
-   "en": "",
+   "en": "Installation was interrupted.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1824fc",
@@ -4534,9 +4534,9 @@
     ]
    ],
    "jp": "アガレスト戦記 Mariage",
-   "en": "",
+   "en": "Record of Agarest War Mariage",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18251c",
@@ -4548,9 +4548,9 @@
     ]
    ],
    "jp": "インストールデータ",
-   "en": "",
+   "en": "Install Data",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182538",
@@ -4562,9 +4562,9 @@
     ]
    ],
    "jp": "アガレスト戦記 Mariage の インストールデータです",
-   "en": "",
+   "en": "Record of Agarest War Mariage data",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182580",
@@ -4576,9 +4576,9 @@
     ]
    ],
    "jp": "ワールドマップに戻りますか？",
-   "en": "",
+   "en": "Return to the world map?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1825ac",
@@ -4590,9 +4590,9 @@
     ]
    ],
    "jp": "は　い",
-   "en": "",
+   "en": "Yes",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1825b8",
@@ -4604,9 +4604,9 @@
     ]
    ],
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1825c4",
@@ -4646,9 +4646,9 @@
     ]
    ],
    "jp": "BGMの音量を設定します。",
-   "en": "",
+   "en": "Set the BGM volume.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1825f4",
@@ -4660,9 +4660,9 @@
     ]
    ],
    "jp": "SEの音量を設定します。",
-   "en": "",
+   "en": "Set the SE volume.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182618",
@@ -4674,9 +4674,9 @@
     ]
    ],
    "jp": "VOICEの音量を設定します。",
-   "en": "",
+   "en": "Set the VOICE volume.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182640",
@@ -4688,9 +4688,9 @@
     ]
    ],
    "jp": "初心者向けの難易度です。[n]敵が弱く設定されます。",
-   "en": "",
+   "en": "Difficulty for beginners.[n]Enemies are weaker.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18268c",
@@ -4702,9 +4702,9 @@
     ]
    ],
    "jp": "通常の難易度です。",
-   "en": "",
+   "en": "Normal difficulty.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1826ac",
@@ -4716,9 +4716,9 @@
     ]
    ],
    "jp": "上級者向けの難易度です。[n]敵が強く設定されます。",
-   "en": "",
+   "en": "Difficulty for experts.[n]Enemies are stronger.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1826f8",
@@ -4730,9 +4730,9 @@
     ]
    ],
    "jp": "インストールデータを無効にします。",
-   "en": "",
+   "en": "Disable install data.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182730",
@@ -4744,9 +4744,9 @@
     ]
    ],
    "jp": "インストールデータを有効にします。[n]インストールデータがある場合、読み込み速度が上がります。",
-   "en": "",
+   "en": "Enable install data.[n]If install data exists, loading will be faster.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1827c0",
@@ -4758,9 +4758,9 @@
     ]
    ],
    "jp": "行動番号不正",
-   "en": "",
+   "en": "Invalid Action No.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1827d4",
@@ -4772,9 +4772,9 @@
     ]
    ],
    "jp": "？？？？？？？？？",
-   "en": "",
+   "en": "?????????",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1827f0",
@@ -4786,9 +4786,9 @@
     ]
    ],
    "jp": "満たしています",
-   "en": "",
+   "en": "Met",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182808",
@@ -4800,9 +4800,9 @@
     ]
    ],
    "jp": "不足しています",
-   "en": "",
+   "en": "Not met",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182820",
@@ -4814,9 +4814,9 @@
     ]
    ],
    "jp": "強化しますか？",
-   "en": "",
+   "en": "Reinforce it?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182838",
@@ -4828,9 +4828,9 @@
     ]
    ],
    "jp": "は　い",
-   "en": "",
+   "en": "Yes",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182844",
@@ -4842,9 +4842,9 @@
     ]
    ],
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182850",
@@ -4856,9 +4856,9 @@
     ]
    ],
    "jp": "強化済みです",
-   "en": "",
+   "en": "Already reinforced",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182868",
@@ -4870,9 +4870,9 @@
     ]
    ],
    "jp": "経路が到達していません",
-   "en": "",
+   "en": "The path isn't connected yet",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18288c",
@@ -4884,9 +4884,9 @@
     ]
    ],
    "jp": "素材が不足しています",
-   "en": "",
+   "en": "Not enough materials",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1828b0",
@@ -4898,9 +4898,9 @@
     ]
    ],
    "jp": "好感度が不足しています",
-   "en": "",
+   "en": "Affection is too low",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1828d4",
@@ -4912,9 +4912,9 @@
     ]
    ],
    "jp": "ファルシアの好感度が不足しています",
-   "en": "",
+   "en": "Felicia's affection is too low",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18290c",
@@ -4926,9 +4926,9 @@
     ]
    ],
    "jp": "薫華の好感度が不足しています",
-   "en": "",
+   "en": "Kunka's affection is too low",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18293c",
@@ -4940,9 +4940,9 @@
     ]
    ],
    "jp": "パニーニャの好感度が不足しています",
-   "en": "",
+   "en": "Panina's affection is too low",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182974",
@@ -4954,9 +4954,9 @@
     ]
    ],
    "jp": "ジオレットの好感度が不足しています",
-   "en": "",
+   "en": "Geolette's affection is too low",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1829ac",
@@ -4968,9 +4968,9 @@
     ]
    ],
    "jp": "彩華の好感度が不足しています",
-   "en": "",
+   "en": "Saika's affection is too low",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1829dc",
@@ -4982,9 +4982,9 @@
     ]
    ],
    "jp": "ピアディナの好感度が不足しています",
-   "en": "",
+   "en": "Piadina's affection is too low",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182a14",
@@ -4996,9 +4996,9 @@
     ]
    ],
    "jp": "所持金が不足しています",
-   "en": "",
+   "en": "Not enough gold",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182a3c",
@@ -5022,9 +5022,9 @@
     ]
    ],
    "jp": "「",
-   "en": "",
+   "en": "\"",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182a40",
@@ -5048,9 +5048,9 @@
     ]
    ],
    "jp": "」の効果により",
-   "en": "",
+   "en": "\" took effect:",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182a58",
@@ -5062,9 +5062,9 @@
     ]
    ],
    "jp": "「毒の沼地」が通行可能になった！",
-   "en": "",
+   "en": "\"Poison Swamp\" is passable!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182a8c",
@@ -5076,9 +5076,9 @@
     ]
    ],
    "jp": "「炎の道」が通行可能になった！",
-   "en": "",
+   "en": "\"Flaming Path\" is passable!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182abc",
@@ -5090,9 +5090,9 @@
     ]
    ],
    "jp": "「凍った道」が通行可能になった！",
-   "en": "",
+   "en": "\"Frozen Path\" is passable!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182af0",
@@ -5104,9 +5104,9 @@
     ]
    ],
    "jp": "「電気が流れる道」が通行可能になった！",
-   "en": "",
+   "en": "\"Electrified Path\" is passable!",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182c20",
@@ -5126,9 +5126,9 @@
     ]
    ],
    "jp": "？？？？？？？？？",
-   "en": "",
+   "en": "?????????",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182c3c",
@@ -5140,9 +5140,9 @@
     ]
    ],
    "jp": "キュプラ",
-   "en": "",
+   "en": "Cupra",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182c4c",
@@ -5177,9 +5177,9 @@
     ]
    ],
    "jp": "？？？？？？？？？",
-   "en": "",
+   "en": "?????????",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182c78",
@@ -5191,9 +5191,9 @@
     ]
    ],
    "jp": "ティタニアの父の身に",
-   "en": "",
+   "en": "Learn Titania's",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182c98",
@@ -5205,9 +5205,9 @@
     ]
    ],
    "jp": "起きた真実を掴む",
-   "en": "",
+   "en": "father's true fate",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182cb4",
@@ -5219,9 +5219,9 @@
     ]
    ],
    "jp": "毒キノコ駆除",
-   "en": "",
+   "en": "Clear Toadstools",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182cc8",
@@ -5247,9 +5247,9 @@
     ]
    ],
    "jp": "強盗団退治",
-   "en": "",
+   "en": "Defeat the Bandits",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182cf0",
@@ -5261,9 +5261,9 @@
     ]
    ],
    "jp": "貯水池警備",
-   "en": "",
+   "en": "Guard the Reservoir",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182d00",
@@ -5275,9 +5275,9 @@
     ]
    ],
    "jp": "冒険者捜索",
-   "en": "",
+   "en": "Find the Adventurer",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182d10",
@@ -5289,9 +5289,9 @@
     ]
    ],
    "jp": "モンスター討伐",
-   "en": "",
+   "en": "Slay Monsters",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182d28",
@@ -5303,9 +5303,9 @@
     ]
    ],
    "jp": "アイテム納品",
-   "en": "",
+   "en": "Deliver Items",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182d3c",
@@ -5317,9 +5317,9 @@
     ]
    ],
    "jp": "報酬金",
-   "en": "",
+   "en": "Reward Money",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182d48",
@@ -5359,9 +5359,9 @@
     ]
    ],
    "jp": "「",
-   "en": "",
+   "en": "\"",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182d4c",
@@ -5373,9 +5373,9 @@
     ]
    ],
    "jp": "」を受注しますか？",
-   "en": "",
+   "en": "\" - Accept?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182d68",
@@ -5395,9 +5395,9 @@
     ]
    ],
    "jp": "は　い",
-   "en": "",
+   "en": "Yes",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182d74",
@@ -5417,9 +5417,9 @@
     ]
    ],
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182d80",
@@ -5431,9 +5431,9 @@
     ]
    ],
    "jp": "」を解除しますか？",
-   "en": "",
+   "en": "\" - Cancel?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182d9c",
@@ -5445,9 +5445,9 @@
     ]
    ],
    "jp": "」を報告しますか？",
-   "en": "",
+   "en": "\" - Report?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182db8",
@@ -5459,9 +5459,9 @@
     ]
    ],
    "jp": "」は報告済みです",
-   "en": "",
+   "en": "\" was reported",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182dd4",
@@ -5473,9 +5473,9 @@
     ]
    ],
    "jp": "」は達成しています",
-   "en": "",
+   "en": "\" is complete",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182df0",
@@ -5487,9 +5487,9 @@
     ]
    ],
    "jp": "報告してください",
-   "en": "",
+   "en": "Please report it",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182e0c",
@@ -5501,9 +5501,9 @@
     ]
    ],
    "jp": "」は受注していません",
-   "en": "",
+   "en": "\" is not accepted",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182e2c",
@@ -5515,9 +5515,9 @@
     ]
    ],
    "jp": "」は達成していません",
-   "en": "",
+   "en": "\" is not complete",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182e4c",
@@ -5529,9 +5529,9 @@
     ]
    ],
    "jp": "受注しているクエストはありません",
-   "en": "",
+   "en": "You have no accepted quests",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182e80",
@@ -5543,9 +5543,9 @@
     ]
    ],
    "jp": "クエストがありません",
-   "en": "",
+   "en": "There are no quests",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182ea4",
@@ -5557,9 +5557,9 @@
     ]
    ],
    "jp": "」は受注中です",
-   "en": "",
+   "en": "\" is in progress",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182ebc",
@@ -5571,9 +5571,9 @@
     ]
    ],
    "jp": "これ以上受注できません",
-   "en": "",
+   "en": "You can't accept any more",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182ee0",
@@ -5585,9 +5585,9 @@
     ]
    ],
    "jp": "生意気な自称破滅の魔導人形に報告してください",
-   "en": "",
+   "en": "Report to cheeky \"doom doll\"",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182f28",
@@ -5599,9 +5599,9 @@
     ]
    ],
    "jp": "このクエストは取り消せません",
-   "en": "",
+   "en": "This quest can't be canceled",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182fe8",
@@ -5610,9 +5610,9 @@
     1657288
    ],
    "jp": "アガレスト戦記 Mariage",
-   "en": "",
+   "en": "Record of Agarest War Mariage",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183008",
@@ -5621,9 +5621,9 @@
     1657296
    ],
    "jp": "システムデータ",
-   "en": "",
+   "en": "System Data",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183020",
@@ -5632,9 +5632,9 @@
     1657300
    ],
    "jp": "セーブデータ",
-   "en": "",
+   "en": "Save Data",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183034",
@@ -5643,9 +5643,9 @@
     1657304
    ],
    "jp": "クリアデータ",
-   "en": "",
+   "en": "Clear Data",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18304c",
@@ -5654,9 +5654,9 @@
     1657316
    ],
    "jp": "１章　虹の剣の勇者と羽衣の乙女たち",
-   "en": "",
+   "en": "1: Rainbow Sword Hero & Robe Maidens",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183080",
@@ -5665,9 +5665,9 @@
     1657320
    ],
    "jp": "２章　蜜月の時 ～ひとときの安らぎ～",
-   "en": "",
+   "en": "2: Honeymoon ~A Moment's Peace~",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1830b8",
@@ -5676,9 +5676,9 @@
     1657324
    ],
    "jp": "３章　希望の虹をかける者",
-   "en": "",
+   "en": "3: Bridger of the Rainbow of Hope",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1830e0",
@@ -5687,9 +5687,9 @@
     1657336
    ],
    "jp": "ワールドマップ",
-   "en": "",
+   "en": "World Map",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1830f8",
@@ -5698,9 +5698,9 @@
     1657340
    ],
    "jp": "ダンジョンマップ／うたたねの森",
-   "en": "",
+   "en": "Dungeon Map / Dozy Forest",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183128",
@@ -5709,9 +5709,9 @@
     1657344
    ],
    "jp": "ダンジョンマップ／奈落の顎",
-   "en": "",
+   "en": "Dungeon Map / Hell Maw",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183150",
@@ -5720,9 +5720,9 @@
     1657348
    ],
    "jp": "ダンジョンマップ／ラスタ・バレー",
-   "en": "",
+   "en": "Dungeon Map / Raster Valley",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183184",
@@ -5731,9 +5731,9 @@
     1657352
    ],
    "jp": "ダンジョンマップ／メルネ湖沼",
-   "en": "",
+   "en": "Dungeon Map / Meren Marsh",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1831b0",
@@ -5742,9 +5742,9 @@
     1657356
    ],
    "jp": "ダンジョンマップ／ズーラ砂漠",
-   "en": "",
+   "en": "Dungeon Map / Zula Desert",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1831dc",
@@ -5753,9 +5753,9 @@
     1657360
    ],
    "jp": "ダンジョンマップ／ラウエア山",
-   "en": "",
+   "en": "Dungeon Map / Mt. Rauea",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183208",
@@ -5764,9 +5764,9 @@
     1657364
    ],
    "jp": "ダンジョンマップ／堕ちたる聖域",
-   "en": "",
+   "en": "Dungeon Map / Fell Sanctum",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183238",
@@ -5775,9 +5775,9 @@
     1657368
    ],
    "jp": "ダンジョンマップ／怨望の玉座",
-   "en": "",
+   "en": "Dungeon Map / Throne of Ire",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183264",
@@ -5786,9 +5786,9 @@
     1657372
    ],
    "jp": "ダンジョンマップ／虹織の神殿",
-   "en": "",
+   "en": "Dungeon Map / Rainbow Loom Temple",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183290",
@@ -5797,9 +5797,9 @@
     1657376
    ],
    "jp": "ダンジョンマップ／クリーユの森",
-   "en": "",
+   "en": "Dungeon Map / Creyu Forest",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1832c0",
@@ -5808,9 +5808,9 @@
     1657380
    ],
    "jp": "ダンジョンマップ／ゲデヒト台地",
-   "en": "",
+   "en": "Dungeon Map / Gedecht Plateau",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1832f0",
@@ -5819,9 +5819,9 @@
     1657384
    ],
    "jp": "ダンジョンマップ／ベルデ岩洞",
-   "en": "",
+   "en": "Dungeon Map / Verde Cave",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18331c",
@@ -5830,9 +5830,9 @@
     1657388
    ],
    "jp": "ダンジョンマップ／槍氷連峰",
-   "en": "",
+   "en": "Dungeon Map / Frost Mountains",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183344",
@@ -5841,9 +5841,9 @@
     1657392
    ],
    "jp": "ダンジョンマップ／星の岩棚",
-   "en": "",
+   "en": "Dungeon Map / Star Point",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18336c",
@@ -5852,9 +5852,9 @@
     1657396
    ],
    "jp": "ダンジョンマップ／ゲルシア樹海",
-   "en": "",
+   "en": "Dungeon Map / Geluire Woodland",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18339c",
@@ -5863,9 +5863,9 @@
     1657400
    ],
    "jp": "ダンジョンマップ／賢しき愚者の塔",
-   "en": "",
+   "en": "Dungeon Map / Fool's Tower",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1833d0",
@@ -5874,9 +5874,9 @@
     1657404
    ],
    "jp": "ダンジョンマップ／嘆きのゆりかご",
-   "en": "",
+   "en": "Dungeon Map / Cradle of Lament",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183404",
@@ -5885,9 +5885,9 @@
     1657408
    ],
    "jp": "ダンジョンマップ／虹の尖塔",
-   "en": "",
+   "en": "Dungeon Map / Rainbow Spire",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18342c",
@@ -5896,9 +5896,9 @@
     1657420
    ],
    "jp": "街／アルコル",
-   "en": "",
+   "en": "Town / Alcor",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183440",
@@ -5907,9 +5907,9 @@
     1657424
    ],
    "jp": "街／ドゥーベ",
-   "en": "",
+   "en": "Town / Dubhe",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183454",
@@ -5918,9 +5918,9 @@
     1657428
    ],
    "jp": "街／メラク",
-   "en": "",
+   "en": "Town / Merak",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183464",
@@ -5929,9 +5929,9 @@
     1657432
    ],
    "jp": "街／フェクダ",
-   "en": "",
+   "en": "Town / Phekda",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183478",
@@ -5940,9 +5940,9 @@
     1657436
    ],
    "jp": "街／メグレス",
-   "en": "",
+   "en": "Town / Megrez",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_18348c",
@@ -5951,9 +5951,9 @@
     1657440
    ],
    "jp": "街／アリオト",
-   "en": "",
+   "en": "Town / Alioth",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1834a0",
@@ -5962,9 +5962,9 @@
     1657444
    ],
    "jp": "街／ミザール",
-   "en": "",
+   "en": "Town / Mizar",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1834b4",
@@ -5973,9 +5973,9 @@
     1657448
    ],
    "jp": "街／ベルトナーシェ",
-   "en": "",
+   "en": "Town / Benetnasch",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1834d0",
@@ -6028,9 +6028,9 @@
     1657496
    ],
    "jp": "ジオレット　～ぎゅーっと幸せ～",
-   "en": "",
+   "en": "Geolette ~Huggy Happiness~",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183528",
@@ -6039,9 +6039,9 @@
     1657500
    ],
    "jp": "彩華　～当たり前の幸せ～",
-   "en": "",
+   "en": "Saika ~Everyday Happiness~",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183550",
@@ -6050,9 +6050,9 @@
     1657504
    ],
    "jp": "ピアディナ　～てんこ盛りの幸せ～",
-   "en": "",
+   "en": "Piadina ~Heaps of Happiness~",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183584",
@@ -6061,9 +6061,9 @@
     1657508
    ],
    "jp": "ジオレット　～明るく笑って～",
-   "en": "",
+   "en": "Geolette ~Smile Brightly~",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1835b0",
@@ -6072,9 +6072,9 @@
     1657512
    ],
    "jp": "彩華　～心を踊らせ～",
-   "en": "",
+   "en": "Saika ~Dancing Heart~",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1835d0",
@@ -6083,9 +6083,9 @@
     1657516
    ],
    "jp": "ピアディナ　～ずっと一緒に～",
-   "en": "",
+   "en": "Piadina ~Always Together~",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1835fc",
@@ -6094,9 +6094,9 @@
     1657520
    ],
    "jp": "みんなで♥マリアージュ",
-   "en": "",
+   "en": "All Together③ Mariage",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183620",
@@ -6105,9 +6105,9 @@
     1657524
    ],
    "jp": "みんなで♥マリアージュ？",
-   "en": "",
+   "en": "All Together③ Mariage?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183648",
@@ -6120,9 +6120,9 @@
     1657532
    ],
    "jp": "記録メディアを調べています。",
-   "en": "",
+   "en": "Checking the storage media.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183674",
@@ -6131,9 +6131,9 @@
     1657536
    ],
    "jp": "このままゲームを開始しますか？",
-   "en": "",
+   "en": "Start the game anyway?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1836a4",
@@ -6142,9 +6142,9 @@
     1657540
    ],
    "jp": "記録メディアが差し込まれていません。[lf]データを保存するには320KB以上の[lf]空き容量が必要です。[lf][lf]このままゲームを開始しますか？",
-   "en": "",
+   "en": "No storage media is inserted.[lf]Saving data requires at least 320 KB[lf]of free space.[lf][lf]Start the game anyway?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183758",
@@ -6153,9 +6153,9 @@
     1657544
    ],
    "jp": "[lf]データを保存するには320KB以上の[lf]空き容量が必要です。[lf][lf]このままゲームを開始しますか？",
-   "en": "",
+   "en": "[lf]Saving data requires at least 320 KB[lf]of free space.[lf][lf]Start the game anyway?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1837d4",
@@ -6164,9 +6164,9 @@
     1657548
    ],
    "jp": "記録メディアの空き容量が不足しています。[lf]データを保存するには320KB以上の[lf]空き容量が必要です。[lf]不要なセーブデータを削除しますか？",
-   "en": "",
+   "en": "Not enough space on storage media.[lf]Saving data requires at least 320 KB[lf]of free space.[lf]Delete unneeded save data?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183894",
@@ -6175,9 +6175,9 @@
     1657552
    ],
    "jp": "データを保存するには320KB以上の[lf]空き容量が必要です。[lf]不要なセーブデータを削除しますか？",
-   "en": "",
+   "en": "Saving data requires at least 320 KB[lf]of free space.[lf]Delete unneeded save data?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183914",
@@ -6186,9 +6186,9 @@
     1657556
    ],
    "jp": "クリアデータを保存するには320KB以上の[lf]空き容量が必要です。[lf]不要なセーブデータを削除しますか？",
-   "en": "",
+   "en": "Saving clear data requires at least[lf]320 KB of free space.[lf]Delete unneeded save data?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_1839a0",
@@ -6197,9 +6197,9 @@
     1657560
    ],
    "jp": "クリアデータをセーブしておくと、[lf]「ＮＥＷ　ＧＡＭＥ」を選んだ時に[lf]データの一部を引き継いだ状態で[lf]ゲームを開始する事ができます。[lf][lf]クリアデータをセーブしますか？",
-   "en": "",
+   "en": "If you save clear data, choosing[lf]\"NEW GAME\" lets you start the game[lf]with part of that data[lf]carried over.[lf][lf]Save the clear data?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183a90",
@@ -6208,9 +6208,9 @@
     1657564
    ],
    "jp": "記録メディアにクリアデータ[lf]が見つかりました。[lf]クリアデータをロードすると、[lf]データの一部を引き継いだ状態で[lf]ゲームを開始する事ができます。[lf][lf]クリアデータをロードしますか？",
-   "en": "",
+   "en": "Clear data was found on the[lf]storage media.[lf]If you load the clear data, you can[lf]start the game with part of the data[lf]carried over.[lf][lf]Load the clear data?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183b8c",
@@ -6219,9 +6219,9 @@
     1657568
    ],
    "jp": "このデータはクリアデータです。[lf]セーブデータを選択してください。",
-   "en": "",
+   "en": "This data is clear data.[lf]Please select save data.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183bec",
@@ -6230,9 +6230,9 @@
     1657572
    ],
    "jp": "ロードに失敗しました。[lf]古い形式のセーブデータです。",
-   "en": "",
+   "en": "Load failed.[lf]This save data is in an old format.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183c48",
@@ -6244,9 +6244,9 @@
     ]
    ],
    "jp": "セーブしますか？[n]は　い[n]いいえ",
-   "en": "",
+   "en": "Save the game?[n]Yes[n]No",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183ca0",
@@ -6258,9 +6258,9 @@
     ]
    ],
    "jp": "クリア回数 %d回",
-   "en": "",
+   "en": "Times Cleared: %d",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183cb8",
@@ -6276,9 +6276,9 @@
     ]
    ],
    "jp": "%sと%s%s",
-   "en": "",
+   "en": "%s and %s%s",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183cc4",
@@ -6290,9 +6290,9 @@
     ]
    ],
    "jp": "%sの旅立ち",
-   "en": "",
+   "en": "%s's Journey Begins",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183cd4",
@@ -6304,9 +6304,9 @@
     ]
    ],
    "jp": "%s Lv%d　所持金 %dG",
-   "en": "",
+   "en": "%s Lv%d  Gold: %dG",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183cec",
@@ -6318,9 +6318,9 @@
     ]
    ],
    "jp": "プレイ時間 %3d:%02d:%02d",
-   "en": "",
+   "en": "Play Time %3d:%02d:%02d",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183db0",
@@ -6332,9 +6332,9 @@
     ]
    ],
    "jp": "？？？？？？？？？",
-   "en": "",
+   "en": "?????????",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183df8",
@@ -6346,9 +6346,9 @@
     ]
    ],
    "jp": "両親から子供に継承させるスキルを[n]選択して下さい",
-   "en": "",
+   "en": "Choose the skills for the child[n]to inherit from both parents.",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183e44",
@@ -6360,9 +6360,9 @@
     ]
    ],
    "jp": "父親から継承可能なスキルが残っていますが",
-   "en": "",
+   "en": "Father: skills left to inherit",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183e84",
@@ -6386,9 +6386,9 @@
     ]
    ],
    "jp": "よろしいですか？",
-   "en": "",
+   "en": "Is that all right?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183ea0",
@@ -6416,9 +6416,9 @@
     ]
    ],
    "jp": "は　い",
-   "en": "",
+   "en": "Yes",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183eac",
@@ -6446,9 +6446,9 @@
     ]
    ],
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183eb8",
@@ -6460,9 +6460,9 @@
     ]
    ],
    "jp": "母親から継承可能なスキルが残っていますが",
-   "en": "",
+   "en": "Mother: skills left to inherit",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183ef8",
@@ -6474,9 +6474,9 @@
     ]
    ],
    "jp": "両親とも継承可能なスキルが残っていますが",
-   "en": "",
+   "en": "Both: skills left to inherit",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183f38",
@@ -6488,9 +6488,9 @@
     ]
    ],
    "jp": "継承させるスキルは以上でよろしいですか？",
-   "en": "",
+   "en": "Inherit just these skills?",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183f78",
@@ -6502,9 +6502,9 @@
     ]
    ],
    "jp": "継承させるスキルがありませんが",
-   "en": "",
+   "en": "No skills set to inherit",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183fa8",
@@ -6516,9 +6516,9 @@
     ]
    ],
    "jp": "ポイントが不足しています",
-   "en": "",
+   "en": "Not enough points",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_183ff0",
@@ -6530,9 +6530,9 @@
     ]
    ],
    "jp": "チュートリアルを終了しますか？[n]は　い[n]いいえ",
-   "en": "",
+   "en": "End the tutorial?[n]Yes[n]No",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_184034",
@@ -6562,9 +6562,9 @@
     ]
    ],
    "jp": "終了",
-   "en": "",
+   "en": "Quit",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_184040",
@@ -6580,9 +6580,9 @@
     ]
    ],
    "jp": "戻る",
-   "en": "",
+   "en": "Back",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_184048",
@@ -6594,9 +6594,9 @@
     ]
    ],
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_184960",

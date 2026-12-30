@@ -56,7 +56,7 @@ def group(row):
             or 0x1818b0 <= addr <= 0x1818fc or 0x182260 <= addr <= 0x1822c8
             or 0x1825d0 <= addr <= 0x182730 or addr == 0x183df8):
         return "help"
-    if addr == 0x17e694:
+    if addr == 0x17e694 or 0x17e6b8 <= addr <= 0x17e6d8:  # the elements: parts of "Earth.Water Res 2 Rank Up"
         return "label"
     if 0x17e65c <= addr <= 0x17e6d8 or 0x17eb48 <= addr <= 0x17eb5c:
         return "stat"

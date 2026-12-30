@@ -11,9 +11,9 @@
     84
    ],
    "jp": "風の守護紋章",
-   "en": "",
+   "en": "Wind Guard Crest",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002b87",
@@ -22,9 +22,9 @@
     88
    ],
    "jp": "自分の風耐性が50以上の時、MPが毎ターン10％回復する",
-   "en": "",
+   "en": "When own Wind resistance is 50 or higher, restores 10% MP every turn",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002bd1",
@@ -33,9 +33,9 @@
     164
    ],
    "jp": "火の守護紋章",
-   "en": "",
+   "en": "Fire Guard Crest",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002be4",
@@ -44,9 +44,9 @@
     168
    ],
    "jp": "自分の火耐性が50以上の時、与ダメージが50％上昇する",
-   "en": "",
+   "en": "When own Fire resistance is 50 or higher, damage dealt rises by 50%",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002c2f",
@@ -55,9 +55,9 @@
     244
    ],
    "jp": "地の守護紋章",
-   "en": "",
+   "en": "Earth Guard Crest",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002c42",
@@ -66,9 +66,9 @@
     248
    ],
    "jp": "自分の地耐性が50以上の時、被ダメージが30％減少する",
-   "en": "",
+   "en": "When own Earth resistance is 50 or higher, damage taken drops by 30%",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002c8d",
@@ -77,9 +77,9 @@
     324
    ],
    "jp": "水の守護紋章",
-   "en": "",
+   "en": "Water Guard Crest",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002ca0",
@@ -88,9 +88,9 @@
     328
    ],
    "jp": "自分の水耐性が50以上の時、次の行動までの待ち時間が20％減少する",
-   "en": "",
+   "en": "When own Water resistance is 50 or higher, wait for next turn drops by 20%",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002cfd",
@@ -99,9 +99,9 @@
     404
    ],
    "jp": "祝福",
-   "en": "",
+   "en": "Blessing",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002d04",
@@ -110,9 +110,9 @@
     408
    ],
    "jp": "取得経験値が上昇する[n]ロールレベルアップに必要な経験値量は変化しない",
-   "en": "",
+   "en": "Raises EXP earned[n]Does not change the EXP needed to raise Role Level",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002d6a",
@@ -121,9 +121,9 @@
     488
    ],
    "jp": "戦闘フィールドの地属性度がプラスの時パラメータが度数により上昇",
-   "en": "",
+   "en": "While the battlefield's Earth level is positive, stats rise with that level",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002dc9",
@@ -132,9 +132,9 @@
     568
    ],
    "jp": "戦闘フィールドの水属性度がプラスの時パラメータが度数により上昇",
-   "en": "",
+   "en": "While the battlefield's Water level is positive, stats rise with that level",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002e28",
@@ -143,9 +143,9 @@
     648
    ],
    "jp": "戦闘フィールドの火属性度がプラスの時パラメータが度数により上昇",
-   "en": "",
+   "en": "While the battlefield's Fire level is positive, stats rise with that level",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002e87",
@@ -154,9 +154,9 @@
     728
    ],
    "jp": "戦闘フィールドの風属性度がプラスの時パラメータが度数により上昇",
-   "en": "",
+   "en": "While the battlefield's Wind level is positive, stats rise with that level",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002ee6",
@@ -165,9 +165,9 @@
     804
    ],
    "jp": "イーリスの加護",
-   "en": "",
+   "en": "Yiris's Protection",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002efc",
@@ -176,9 +176,9 @@
     808
    ],
    "jp": "GPへダメージを一定確率で0にする",
-   "en": "",
+   "en": "Chance to reduce GP damage to 0",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002f2b",
@@ -187,9 +187,9 @@
     884
    ],
    "jp": "値切り",
-   "en": "",
+   "en": "Haggling",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002f35",
@@ -198,9 +198,9 @@
     888
    ],
    "jp": "ショップでの購入・合成、神殿での強化の値段が安くなる[n]効果は重複する",
-   "en": "",
+   "en": "Lowers prices of shop goods, combining and temple reinforcement[n]Effect stacks",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002f9b",
@@ -209,9 +209,9 @@
     964
    ],
    "jp": "沼地歩行術",
-   "en": "",
+   "en": "Swamp Walking",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002fab",
@@ -220,9 +220,9 @@
     968
    ],
    "jp": "毒の沼地が通行可能になる",
-   "en": "",
+   "en": "Allows passage through poison swamps",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002fd1",
@@ -231,9 +231,9 @@
     1044
    ],
    "jp": "炎道歩行術",
-   "en": "",
+   "en": "Flame Path Walking",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_002fe1",
@@ -242,9 +242,9 @@
     1048
    ],
    "jp": "炎の道が通行可能になる",
-   "en": "",
+   "en": "Allows passage over flaming paths",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003004",
@@ -253,9 +253,9 @@
     1124
    ],
    "jp": "凍結道歩行術",
-   "en": "",
+   "en": "Frozen Path Walking",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003017",
@@ -264,9 +264,9 @@
     1128
    ],
    "jp": "凍った道が通行可能になる",
-   "en": "",
+   "en": "Allows passage over frozen paths",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00303d",
@@ -275,9 +275,9 @@
     1204
    ],
    "jp": "電磁道歩行術",
-   "en": "",
+   "en": "Electric Path Walking",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003050",
@@ -286,9 +286,9 @@
     1208
    ],
    "jp": "電気が流れる道が通行可能になる",
-   "en": "",
+   "en": "Allows passage over electrified paths",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00307f",
@@ -314,9 +314,9 @@
     7528
    ],
    "jp": "ATKが上昇する",
-   "en": "",
+   "en": "Raises ATK",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003098",
@@ -342,9 +342,9 @@
     7608
    ],
    "jp": "DEFが上昇する",
-   "en": "",
+   "en": "Raises DEF",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0030b1",
@@ -370,9 +370,9 @@
     7688
    ],
    "jp": "MAGが上昇する",
-   "en": "",
+   "en": "Raises MAG",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0030ca",
@@ -398,9 +398,9 @@
     7768
    ],
    "jp": "RESが上昇する",
-   "en": "",
+   "en": "Raises RES",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0030e3",
@@ -409,9 +409,9 @@
     1604
    ],
    "jp": "戦士の技",
-   "en": "",
+   "en": "Warrior's Skill",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0030f0",
@@ -420,9 +420,9 @@
     1608
    ],
    "jp": "物理攻撃スキルのダメージ量が上昇する",
-   "en": "",
+   "en": "Raises the damage of physical attack skills",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003128",
@@ -431,9 +431,9 @@
     1684
    ],
    "jp": "魔法の知識",
-   "en": "",
+   "en": "Magic Knowledge",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003138",
@@ -442,9 +442,9 @@
     1688
    ],
    "jp": "魔法攻撃スキルのダメージ量が上昇する",
-   "en": "",
+   "en": "Raises the damage of magic attack skills",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003170",
@@ -453,9 +453,9 @@
     1764
    ],
    "jp": "極め",
-   "en": "",
+   "en": "Mastery",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003177",
@@ -464,9 +464,9 @@
     1768
    ],
    "jp": "攻撃のクリティカル率が上昇する",
-   "en": "",
+   "en": "Raises the critical rate of attacks",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0031a6",
@@ -475,9 +475,9 @@
     1844
    ],
    "jp": "威圧",
-   "en": "",
+   "en": "Intimidation",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0031ad",
@@ -486,9 +486,9 @@
     1848
    ],
    "jp": "攻撃後、敵に反撃をさせない",
-   "en": "",
+   "en": "Enemies cannot counter after your attack",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0031d6",
@@ -497,9 +497,9 @@
     1924
    ],
    "jp": "連撃",
-   "en": "",
+   "en": "Repeat Strike",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0031dd",
@@ -508,9 +508,9 @@
     1928
    ],
    "jp": "通常攻撃後、同じ敵に対して一定確率で再度通常攻撃を行う",
-   "en": "",
+   "en": "After a normal attack, chance to normal attack the same enemy again",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003230",
@@ -519,9 +519,9 @@
     2004
    ],
    "jp": "先制",
-   "en": "",
+   "en": "First Move",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003237",
@@ -530,9 +530,9 @@
     2008
    ],
    "jp": "バトル開始時に行動順が一定確率で先頭になる",
-   "en": "",
+   "en": "Chance to be first in the turn order at the start of battle",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003278",
@@ -541,9 +541,9 @@
     2084
    ],
    "jp": "反撃",
-   "en": "",
+   "en": "Counter",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00327f",
@@ -552,9 +552,9 @@
     2088
    ],
    "jp": "敵の攻撃を受けた時、一定確率で通常攻撃で反撃する",
-   "en": "",
+   "en": "When attacked by an enemy, chance to counter with a normal attack",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0032c9",
@@ -563,9 +563,9 @@
     2164
    ],
    "jp": "HP吸収",
-   "en": "",
+   "en": "HP Drain",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0032d2",
@@ -574,9 +574,9 @@
     2168
    ],
    "jp": "与えたダメージの一定割合分HPが回復する",
-   "en": "",
+   "en": "Restores HP by a set percentage of damage dealt",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00330c",
@@ -585,9 +585,9 @@
     2244
    ],
    "jp": "MP吸収",
-   "en": "",
+   "en": "MP Drain",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003315",
@@ -596,9 +596,9 @@
     2248
    ],
    "jp": "与えたダメージの一定割合分MPが回復する",
-   "en": "",
+   "en": "Restores MP by a set percentage of damage dealt",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00334f",
@@ -607,9 +607,9 @@
     2324
    ],
    "jp": "追撃",
-   "en": "",
+   "en": "Follow-Up",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003356",
@@ -618,9 +618,9 @@
     2328
    ],
    "jp": "味方の通常攻撃後、行動順に関係なく低確率で通常攻撃で攻撃する",
-   "en": "",
+   "en": "Low chance to follow an ally's normal attack with one, in any turn order",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0033b2",
@@ -629,9 +629,9 @@
     2404
    ],
    "jp": "力の抵抗",
-   "en": "",
+   "en": "Power Resistance",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0033bf",
@@ -640,9 +640,9 @@
     2408
    ],
    "jp": "ATK、MAGのパラメータダウンにかかる確率が低下する",
-   "en": "",
+   "en": "Lowers the chance of suffering ATK and MAG reductions",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003406",
@@ -651,9 +651,9 @@
     2484
    ],
    "jp": "痛撃",
-   "en": "",
+   "en": "Crushing Blow",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00340d",
@@ -662,9 +662,9 @@
     2488
    ],
    "jp": "攻撃対象の中で最も弱い属性で攻撃した場合に、クリティカル率が上がる",
-   "en": "",
+   "en": "Critical rate rises when attacking with the target's weakest element",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003472",
@@ -673,9 +673,9 @@
     2564
    ],
    "jp": "抜け駆け",
-   "en": "",
+   "en": "Head Start",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00347f",
@@ -684,9 +684,9 @@
     2568
    ],
    "jp": "瀕死状態になるとAGIが上昇する",
-   "en": "",
+   "en": "Raises AGI when near death",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0034ab",
@@ -695,9 +695,9 @@
     2644
    ],
    "jp": "魔力充填1",
-   "en": "",
+   "en": "Mana Charge 1",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0034b9",
@@ -706,9 +706,9 @@
     2648
    ],
    "jp": "サポーターのHP回復スキルを受けるとMPも3回復する",
-   "en": "",
+   "en": "Also restores 3 MP when healed by a Supporter's HP recovery skill",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0034ff",
@@ -717,9 +717,9 @@
     2724
    ],
    "jp": "魔力充填2",
-   "en": "",
+   "en": "Mana Charge 2",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00350d",
@@ -728,9 +728,9 @@
     2728
    ],
    "jp": "サポーターのHP回復スキルを受けるとMPも6回復する",
-   "en": "",
+   "en": "Also restores 6 MP when healed by a Supporter's HP recovery skill",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003553",
@@ -739,9 +739,9 @@
     2804
    ],
    "jp": "魔力充填3",
-   "en": "",
+   "en": "Mana Charge 3",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003561",
@@ -750,9 +750,9 @@
     2808
    ],
    "jp": "サポーターのHP回復スキルを受けるとMPも9回復する",
-   "en": "",
+   "en": "Also restores 9 MP when healed by a Supporter's HP recovery skill",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0035a7",
@@ -761,9 +761,9 @@
     2884
    ],
    "jp": "魔力充填4",
-   "en": "",
+   "en": "Mana Charge 4",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0035b5",
@@ -772,9 +772,9 @@
     2888
    ],
    "jp": "サポーターのHP回復スキルを受けるとMPも12回復する",
-   "en": "",
+   "en": "Also restores 12 MP when healed by a Supporter's HP recovery skill",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0035fc",
@@ -783,9 +783,9 @@
     2964
    ],
    "jp": "魔力充填5",
-   "en": "",
+   "en": "Mana Charge 5",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00360a",
@@ -794,9 +794,9 @@
     2968
    ],
    "jp": "サポーターのHP回復スキルを受けるとMPも15回復する",
-   "en": "",
+   "en": "Also restores 15 MP when healed by a Supporter's HP recovery skill",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003651",
@@ -805,9 +805,9 @@
     3044
    ],
    "jp": "修羅",
-   "en": "",
+   "en": "Asura",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003658",
@@ -816,9 +816,9 @@
     3048
    ],
    "jp": "自分以外の味方2人以上が瀕死以上の時に一定確率で発生[n]与ダメージが3倍になる",
-   "en": "",
+   "en": "May trigger when 2 or more other allies are near death or worse.[n]Triples damage dealt.",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0036c6",
@@ -827,9 +827,9 @@
     3444
    ],
    "jp": "硬気功",
-   "en": "",
+   "en": "Hard Qigong",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0036d0",
@@ -838,9 +838,9 @@
     3448
    ],
    "jp": "物理攻撃によるダメージを軽減する",
-   "en": "",
+   "en": "Reduces damage from physical attacks",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003702",
@@ -849,9 +849,9 @@
     3524
    ],
    "jp": "魔法結界",
-   "en": "",
+   "en": "Magic Barrier",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00370f",
@@ -860,9 +860,9 @@
     3528
    ],
    "jp": "魔法攻撃によるダメージを軽減する",
-   "en": "",
+   "en": "Reduces damage from magic attacks",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003741",
@@ -871,9 +871,9 @@
     3604
    ],
    "jp": "決死",
-   "en": "",
+   "en": "Desperation",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003748",
@@ -882,9 +882,9 @@
     3608
    ],
    "jp": "残りHPが低くなるほどパラメータが上昇する",
-   "en": "",
+   "en": "The lower the remaining HP, the higher the stats",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003785",
@@ -893,9 +893,9 @@
     3684
    ],
    "jp": "封殺",
-   "en": "",
+   "en": "Suppression",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00378c",
@@ -904,9 +904,9 @@
     3688
    ],
    "jp": "攻撃を受ける際に、相手の「連撃」「追撃」「痛撃」「極め」のスキル[n]効果を発生させない",
-   "en": "",
+   "en": "When attacked, blocks the effects of the opponent's skills[n]\"Repeat Strike\", \"Follow-Up\", \"Crushing Blow\", and \"Mastery\"",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00380a",
@@ -915,9 +915,9 @@
     3764
    ],
    "jp": "見切",
-   "en": "",
+   "en": "Foresight",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003811",
@@ -926,9 +926,9 @@
     3768
    ],
    "jp": "攻撃を受けた時、クリティカルが発生しない",
-   "en": "",
+   "en": "Attacks received never deal critical hits",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00384f",
@@ -937,9 +937,9 @@
     3844
    ],
    "jp": "命の抵抗",
-   "en": "",
+   "en": "Life Resistance",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00385c",
@@ -948,9 +948,9 @@
     3848
    ],
    "jp": "HPの吸収を一定確率で抵抗する",
-   "en": "",
+   "en": "Chance to resist HP Drain",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003887",
@@ -959,9 +959,9 @@
     3924
    ],
    "jp": "魔力の抵抗",
-   "en": "",
+   "en": "Mana Resistance",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003897",
@@ -970,9 +970,9 @@
     3928
    ],
    "jp": "MPの吸収を一定確率で抵抗する",
-   "en": "",
+   "en": "Chance to resist MP Drain",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0038c2",
@@ -981,9 +981,9 @@
     4004
    ],
    "jp": "緊急ガード",
-   "en": "",
+   "en": "Emergency Guard",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0038d2",
@@ -992,9 +992,9 @@
     4008
    ],
    "jp": "ディフェンダースキル未使用時に攻撃を受けると一定確率でガードする",
-   "en": "",
+   "en": "Chance to guard when attacked while no Defender skill is in use",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003934",
@@ -1003,9 +1003,9 @@
     4084
    ],
    "jp": "危機脱出",
-   "en": "",
+   "en": "Narrow Escape",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003941",
@@ -1014,9 +1014,9 @@
     4088
    ],
    "jp": "瀕死時に逃走成功率が上昇する",
-   "en": "",
+   "en": "Raises the escape success rate when near death",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00396d",
@@ -1025,9 +1025,9 @@
     4164
    ],
    "jp": "守りの抵抗",
-   "en": "",
+   "en": "Defense Resistance",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00397d",
@@ -1036,9 +1036,9 @@
     4168
    ],
    "jp": "DEF、RESのパラメータダウンにかかる確率が低下する",
-   "en": "",
+   "en": "Lowers the chance of suffering DEF and RES reductions",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0039c4",
@@ -1047,9 +1047,9 @@
     4244
    ],
    "jp": "根性1",
-   "en": "",
+   "en": "Guts 1",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0039cc",
@@ -1067,9 +1067,9 @@
     4968
    ],
    "jp": "戦闘不能になるダメージを受けた時、一定確率でHP1で耐える[n]1戦闘につき1回だけ発動　毒・泥固・凍結・炎傷・電痺には無効",
-   "en": "",
+   "en": "Chance to survive with 1 HP when taking damage that would cause KO[n]Once per battle  Ineffective against Poison, Mudlock, Freeze, Burn, Shock",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003a76",
@@ -1078,9 +1078,9 @@
     4324
    ],
    "jp": "根性2",
-   "en": "",
+   "en": "Guts 2",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003a7e",
@@ -1089,9 +1089,9 @@
     4404
    ],
    "jp": "根性3",
-   "en": "",
+   "en": "Guts 3",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003a86",
@@ -1100,9 +1100,9 @@
     4484
    ],
    "jp": "根性4",
-   "en": "",
+   "en": "Guts 4",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003a8e",
@@ -1111,9 +1111,9 @@
     4564
    ],
    "jp": "根性5",
-   "en": "",
+   "en": "Guts 5",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003a96",
@@ -1122,9 +1122,9 @@
     4644
    ],
    "jp": "根性6",
-   "en": "",
+   "en": "Guts 6",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003a9e",
@@ -1133,9 +1133,9 @@
     4724
    ],
    "jp": "根性7",
-   "en": "",
+   "en": "Guts 7",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003aa6",
@@ -1144,9 +1144,9 @@
     4804
    ],
    "jp": "根性8",
-   "en": "",
+   "en": "Guts 8",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003aae",
@@ -1155,9 +1155,9 @@
     4884
    ],
    "jp": "根性9",
-   "en": "",
+   "en": "Guts 9",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003ab6",
@@ -1166,9 +1166,9 @@
     4964
    ],
    "jp": "根性10",
-   "en": "",
+   "en": "Guts 10",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003abf",
@@ -1177,9 +1177,9 @@
     5044
    ],
    "jp": "超根性",
-   "en": "",
+   "en": "Super Guts",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003ac9",
@@ -1188,9 +1188,9 @@
     5048
    ],
    "jp": "自分以外の味方2人以上瀕死以上の時に一定確率で発生[n]あらゆる攻撃を受け付けない　効果は次の行動まで持続する",
-   "en": "",
+   "en": "May trigger when 2 or more other allies are near death or worse.[n]Blocks all attacks. The effect lasts until the next action.",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003b66",
@@ -1199,9 +1199,9 @@
     5444
    ],
    "jp": "消費MP減少",
-   "en": "",
+   "en": "Reduced MP Cost",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003b75",
@@ -1210,9 +1210,9 @@
     5448
    ],
    "jp": "MPの消費量が20％低下する",
-   "en": "",
+   "en": "Lowers MP cost by 20%",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003b99",
@@ -1221,9 +1221,9 @@
     5524
    ],
    "jp": "付加知識",
-   "en": "",
+   "en": "Infliction Knowledge",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003ba6",
@@ -1232,9 +1232,9 @@
     5528
    ],
    "jp": "状態異常に成功する確率が上がる",
-   "en": "",
+   "en": "Raises the chance of successfully inflicting ailments",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003bd5",
@@ -1243,9 +1243,9 @@
     5604
    ],
    "jp": "異常耐性",
-   "en": "",
+   "en": "Ailment Resistance",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003be2",
@@ -1254,9 +1254,9 @@
     5608
    ],
    "jp": "状態異常に抵抗する確率が上がる",
-   "en": "",
+   "en": "Raises the chance of resisting ailments",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003c11",
@@ -1265,9 +1265,9 @@
     5684
    ],
    "jp": "アイテム博士",
-   "en": "",
+   "en": "Item Expert",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003c24",
@@ -1276,9 +1276,9 @@
     5688
    ],
    "jp": "スキル所持者がバトル時に使用するアイテムの効果が25％上がる",
-   "en": "",
+   "en": "Items the skill's owner uses in battle are 25% more effective",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003c7c",
@@ -1287,9 +1287,9 @@
     5764
    ],
    "jp": "緊急行動1",
-   "en": "",
+   "en": "Emergency Action 1",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003c8a",
@@ -1302,9 +1302,9 @@
     6088
    ],
    "jp": "仲間が瀕死状態になると低確率で行動順が先頭に割り込む[n]自身が瀕死状態や行動順が先頭のときは効果は発生しない",
-   "en": "",
+   "en": "When an ally is near death, low chance to move to the front of[n]the turn order. No effect if near death or already first yourself.",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003d29",
@@ -1313,9 +1313,9 @@
     5844
    ],
    "jp": "緊急行動2",
-   "en": "",
+   "en": "Emergency Action 2",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003d37",
@@ -1324,9 +1324,9 @@
     5924
    ],
    "jp": "緊急行動3",
-   "en": "",
+   "en": "Emergency Action 3",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003d45",
@@ -1335,9 +1335,9 @@
     6004
    ],
    "jp": "緊急行動4",
-   "en": "",
+   "en": "Emergency Action 4",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003d53",
@@ -1346,9 +1346,9 @@
     6084
    ],
    "jp": "緊急行動5",
-   "en": "",
+   "en": "Emergency Action 5",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003d61",
@@ -1357,9 +1357,9 @@
     6164
    ],
    "jp": "自然治癒1",
-   "en": "",
+   "en": "Natural Healing 1",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003d6f",
@@ -1368,9 +1368,9 @@
     6168
    ],
    "jp": "自分に行動順が回ってくるたびに、HPが1％回復する",
-   "en": "",
+   "en": "Restores 1% HP each time your turn comes around",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003db6",
@@ -1379,9 +1379,9 @@
     6244
    ],
    "jp": "自然治癒2",
-   "en": "",
+   "en": "Natural Healing 2",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003dc4",
@@ -1390,9 +1390,9 @@
     6248
    ],
    "jp": "自分に行動順が回ってくるたびに、HPが2％回復する",
-   "en": "",
+   "en": "Restores 2% HP each time your turn comes around",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003e0b",
@@ -1401,9 +1401,9 @@
     6324
    ],
    "jp": "自然治癒3",
-   "en": "",
+   "en": "Natural Healing 3",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003e19",
@@ -1412,9 +1412,9 @@
     6328
    ],
    "jp": "自分に行動順が回ってくるたびに、HPが3％回復する",
-   "en": "",
+   "en": "Restores 3% HP each time your turn comes around",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003e60",
@@ -1423,9 +1423,9 @@
     6404
    ],
    "jp": "自然充填1",
-   "en": "",
+   "en": "Natural Charge 1",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003e6e",
@@ -1434,9 +1434,9 @@
     6408
    ],
    "jp": "自分に行動順が回ってくるたびに、MPが1％回復する",
-   "en": "",
+   "en": "Restores 1% MP each time your turn comes around",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003eb5",
@@ -1445,9 +1445,9 @@
     6484
    ],
    "jp": "自然充填2",
-   "en": "",
+   "en": "Natural Charge 2",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003ec3",
@@ -1456,9 +1456,9 @@
     6488
    ],
    "jp": "自分に行動順が回ってくるたびに、MPが2％回復する",
-   "en": "",
+   "en": "Restores 2% MP each time your turn comes around",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003f0a",
@@ -1467,9 +1467,9 @@
     6564
    ],
    "jp": "自然充填3",
-   "en": "",
+   "en": "Natural Charge 3",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003f18",
@@ -1478,9 +1478,9 @@
     6568
    ],
    "jp": "自分に行動順が回ってくるたびに、MPが3％回復する",
-   "en": "",
+   "en": "Restores 3% MP each time your turn comes around",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003f5f",
@@ -1489,9 +1489,9 @@
     6644
    ],
    "jp": "息吹1",
-   "en": "",
+   "en": "Breath of Life 1",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003f67",
@@ -1500,9 +1500,9 @@
     6648
    ],
    "jp": "HPを回復させるサポータースキルの回復量が1％上昇する",
-   "en": "",
+   "en": "Supporter skills that restore HP restore 1% more",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003fb4",
@@ -1511,9 +1511,9 @@
     6724
    ],
    "jp": "息吹2",
-   "en": "",
+   "en": "Breath of Life 2",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_003fbc",
@@ -1522,9 +1522,9 @@
     6728
    ],
    "jp": "HPを回復させるサポータースキルの回復量が2％上昇する",
-   "en": "",
+   "en": "Supporter skills that restore HP restore 2% more",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004009",
@@ -1533,9 +1533,9 @@
     6804
    ],
    "jp": "息吹3",
-   "en": "",
+   "en": "Breath of Life 3",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004011",
@@ -1544,9 +1544,9 @@
     6808
    ],
    "jp": "HPを回復させるサポータースキルの回復量が3％上昇する",
-   "en": "",
+   "en": "Supporter skills that restore HP restore 3% more",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00405e",
@@ -1555,9 +1555,9 @@
     6884
    ],
    "jp": "息吹4",
-   "en": "",
+   "en": "Breath of Life 4",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004066",
@@ -1566,9 +1566,9 @@
     6888
    ],
    "jp": "HPを回復させるサポータースキルの回復量が4％上昇する",
-   "en": "",
+   "en": "Supporter skills that restore HP restore 4% more",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0040b3",
@@ -1577,9 +1577,9 @@
     6964
    ],
    "jp": "息吹5",
-   "en": "",
+   "en": "Breath of Life 5",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0040bb",
@@ -1588,9 +1588,9 @@
     6968
    ],
    "jp": "HPを回復させるサポータースキルの回復量が5％上昇する",
-   "en": "",
+   "en": "Supporter skills that restore HP restore 5% more",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004108",
@@ -1599,9 +1599,9 @@
     7044
    ],
    "jp": "息吹6",
-   "en": "",
+   "en": "Breath of Life 6",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004110",
@@ -1610,9 +1610,9 @@
     7048
    ],
    "jp": "HPを回復させるサポータースキルの回復量が6％上昇する",
-   "en": "",
+   "en": "Supporter skills that restore HP restore 6% more",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00415d",
@@ -1621,9 +1621,9 @@
     7124
    ],
    "jp": "息吹7",
-   "en": "",
+   "en": "Breath of Life 7",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004165",
@@ -1632,9 +1632,9 @@
     7128
    ],
    "jp": "HPを回復させるサポータースキルの回復量が7％上昇する",
-   "en": "",
+   "en": "Supporter skills that restore HP restore 7% more",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0041b2",
@@ -1643,9 +1643,9 @@
     7204
    ],
    "jp": "息吹8",
-   "en": "",
+   "en": "Breath of Life 8",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0041ba",
@@ -1654,9 +1654,9 @@
     7208
    ],
    "jp": "HPを回復させるサポータースキルの回復量が8％上昇する",
-   "en": "",
+   "en": "Supporter skills that restore HP restore 8% more",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004207",
@@ -1665,9 +1665,9 @@
     7284
    ],
    "jp": "息吹9",
-   "en": "",
+   "en": "Breath of Life 9",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00420f",
@@ -1676,9 +1676,9 @@
     7288
    ],
    "jp": "HPを回復させるサポータースキルの回復量が9％上昇する",
-   "en": "",
+   "en": "Supporter skills that restore HP restore 9% more",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00425c",
@@ -1687,9 +1687,9 @@
     7364
    ],
    "jp": "息吹10",
-   "en": "",
+   "en": "Breath of Life 10",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004265",
@@ -1698,9 +1698,9 @@
     7368
    ],
    "jp": "HPを回復させるサポータースキルの回復量が10％上昇する",
-   "en": "",
+   "en": "Supporter skills that restore HP restore 10% more",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0042b3",
@@ -1709,9 +1709,9 @@
     7444
    ],
    "jp": "広域治癒",
-   "en": "",
+   "en": "Wide-Area Healing",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0042c0",
@@ -1720,9 +1720,9 @@
     7448
    ],
    "jp": "自分以外の味方2人以上が瀕死以上の時に一定確率で発生[n]サポータースキルの回復効果が味方全員対象となる",
-   "en": "",
+   "en": "May trigger when 2 or more other allies are near death or worse.[n]The healing of Supporter skills then affects all allies.",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004354",
@@ -1742,9 +1742,9 @@
     7848
    ],
    "jp": "AGIが上昇する",
-   "en": "",
+   "en": "Raises AGI",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00436d",
@@ -1753,9 +1753,9 @@
     7924
    ],
    "jp": "奇襲",
-   "en": "",
+   "en": "Ambush",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004374",
@@ -1764,9 +1764,9 @@
     7928
    ],
    "jp": "ADVANTAGE ATTACKが発生し、味方のバトル開始時における行動順が有利に[n]なる",
-   "en": "",
+   "en": "ADVANTAGE ATTACKs occur, giving allies a better place in the turn[n]order at the start of battle",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0043d8",
@@ -1775,9 +1775,9 @@
     8004
    ],
    "jp": "金運",
-   "en": "",
+   "en": "Money Luck",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0043df",
@@ -1786,9 +1786,9 @@
     8008
    ],
    "jp": "バトル後のお金の入手量が増える",
-   "en": "",
+   "en": "Increases the money gained after battle",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00440e",
@@ -1797,9 +1797,9 @@
     8084
    ],
    "jp": "気配殺し",
-   "en": "",
+   "en": "Hidden Presence",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00441b",
@@ -1808,9 +1808,9 @@
     8088
    ],
    "jp": "敵とのエンカウント率が低下する",
-   "en": "",
+   "en": "Lowers the enemy encounter rate",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00444a",
@@ -1819,9 +1819,9 @@
     8164
    ],
    "jp": "全方位警戒",
-   "en": "",
+   "en": "All-Around Alert",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00445a",
@@ -1830,9 +1830,9 @@
     8168
    ],
    "jp": "SURPRISE ATTACKされなくなる",
-   "en": "",
+   "en": "Prevents SURPRISE ATTACKs against you",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00447d",
@@ -1841,9 +1841,9 @@
     8244
    ],
    "jp": "逃げ足",
-   "en": "",
+   "en": "Quick Escape",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004487",
@@ -1852,9 +1852,9 @@
     8248
    ],
    "jp": "バトルから逃走できる確率が上がる",
-   "en": "",
+   "en": "Raises the chance of escaping from battle",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0044b9",
@@ -1863,9 +1863,9 @@
     8324
    ],
    "jp": "努力1",
-   "en": "",
+   "en": "Effort 1",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0044c1",
@@ -1878,9 +1878,9 @@
     8648
    ],
    "jp": "全員の取得経験値量がアップする",
-   "en": "",
+   "en": "Increases the EXP everyone gains",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0044f0",
@@ -1889,9 +1889,9 @@
     8404
    ],
    "jp": "努力2",
-   "en": "",
+   "en": "Effort 2",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0044f8",
@@ -1900,9 +1900,9 @@
     8484
    ],
    "jp": "努力3",
-   "en": "",
+   "en": "Effort 3",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004500",
@@ -1911,9 +1911,9 @@
     8564
    ],
    "jp": "努力4",
-   "en": "",
+   "en": "Effort 4",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004508",
@@ -1922,9 +1922,9 @@
     8644
    ],
    "jp": "努力5",
-   "en": "",
+   "en": "Effort 5",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004510",
@@ -1933,9 +1933,9 @@
     8724
    ],
    "jp": "鈍重",
-   "en": "",
+   "en": "Sluggish",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004517",
@@ -1944,9 +1944,9 @@
     8728
    ],
    "jp": "攻撃を受けた時、低確率で攻撃者の待ち時間を倍にする",
-   "en": "",
+   "en": "When attacked, low chance to double the attacker's wait time",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004564",
@@ -1955,9 +1955,9 @@
     8804
    ],
    "jp": "戦闘支配",
-   "en": "",
+   "en": "Battle Domination",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004571",
@@ -1966,9 +1966,9 @@
     8808
    ],
    "jp": "自分以外の味方2人以上が瀕死以上の時に一定確率で発生[n]味方全員を行動状態にし、かつ自分は連続で行動できる",
-   "en": "",
+   "en": "May trigger when 2 or more other allies are near death or worse.[n]Readies all allies to act and lets you act repeatedly in a row.",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00460b",
@@ -1977,9 +1977,9 @@
     8884
    ],
    "jp": "幸運",
-   "en": "",
+   "en": "Good Luck",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004612",
@@ -1988,9 +1988,9 @@
     8888
    ],
    "jp": "バトル後のアイテム入手率が上昇する",
-   "en": "",
+   "en": "Raises the rate of obtaining items after battle",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004647",
@@ -1999,9 +1999,9 @@
     8964
    ],
    "jp": "マジックバースト",
-   "en": "",
+   "en": "Magic Burst",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004660",
@@ -2010,9 +2010,9 @@
     8968
    ],
    "jp": "魔法攻撃に分類されるアタッカースキルの威力が上昇する",
-   "en": "",
+   "en": "Raises the Power of Attacker skills classed as Magic Attack",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0046b0",
@@ -2021,9 +2021,9 @@
     9044
    ],
    "jp": "森の営み",
-   "en": "",
+   "en": "Life of the Forest",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0046bd",
@@ -2032,9 +2032,9 @@
     9048
    ],
    "jp": "戦闘不能を除く状態異常をすべて無効化する",
-   "en": "",
+   "en": "Nullifies all ailments except KO",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0046fb",
@@ -2043,9 +2043,9 @@
     9124
    ],
    "jp": "撤退",
-   "en": "",
+   "en": "Retreat",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004702",
@@ -2054,9 +2054,9 @@
     9128
    ],
    "jp": "通常バトルにおいて、必ず逃走が成功する",
-   "en": "",
+   "en": "Escape always succeeds in normal battles",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00473d",
@@ -2065,9 +2065,9 @@
     9204
    ],
    "jp": "バトルマニア",
-   "en": "",
+   "en": "Battle Maniac",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004750",
@@ -2076,9 +2076,9 @@
     9208
    ],
    "jp": "自身よりレベルが高い敵に対してダメージが上昇する",
-   "en": "",
+   "en": "Deals more damage to enemies of a higher level than your own",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00479a",
@@ -2087,9 +2087,9 @@
     9284
    ],
    "jp": "代謝促進",
-   "en": "",
+   "en": "Metabolism Boost",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0047a7",
@@ -2098,9 +2098,9 @@
     9288
    ],
    "jp": "移動中にHPが少しずつ回復する",
-   "en": "",
+   "en": "Gradually restores HP while moving",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0047d2",
@@ -2109,9 +2109,9 @@
     9364
    ],
    "jp": "極みの波動",
-   "en": "",
+   "en": "Supreme Wave",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0047e2",
@@ -2120,9 +2120,9 @@
     9368
    ],
    "jp": "同等の強さの相手以外からのいかなる行動効果も受け付けない",
-   "en": "",
+   "en": "Unaffected by any action except those of an equal in strength",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004838",
@@ -2131,9 +2131,9 @@
     9444
    ],
    "jp": "神の領域",
-   "en": "",
+   "en": "Divine Realm",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004845",
@@ -2142,9 +2142,9 @@
     9448
    ],
    "jp": "神に匹敵する力を持たないもの以外からの攻撃とパラメータダウンを[n]受け付けない",
-   "en": "",
+   "en": "Immune to attacks and stat reductions from any who lack power[n]rivaling that of a god",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0048b7",
@@ -2153,9 +2153,9 @@
     9524
    ],
    "jp": "オールキャンセラー",
-   "en": "",
+   "en": "All Canceler",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0048d3",
@@ -2164,9 +2164,9 @@
     9528
    ],
    "jp": "いかなる行動効果も受け付けない",
-   "en": "",
+   "en": "Unaffected by any action",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004902",
@@ -2175,9 +2175,9 @@
     9604
    ],
    "jp": "即死無効",
-   "en": "",
+   "en": "Null Instant Death",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_00490f",
@@ -2186,9 +2186,9 @@
     9608
    ],
    "jp": "即死の効果を無効化する",
-   "en": "",
+   "en": "Nullifies the effect of Instant Death",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004932",
@@ -2197,9 +2197,9 @@
     9684
    ],
    "jp": "バーサーク無効",
-   "en": "",
+   "en": "Null Berserk",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004948",
@@ -2208,9 +2208,9 @@
     9688
    ],
    "jp": "バーサークの状態異常にならない",
-   "en": "",
+   "en": "Immune to the Berserk ailment",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004977",
@@ -2219,9 +2219,9 @@
     9764
    ],
    "jp": "眠り無効",
-   "en": "",
+   "en": "Null Sleep",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004984",
@@ -2230,9 +2230,9 @@
     9768
    ],
    "jp": "眠りの状態異常にならない",
-   "en": "",
+   "en": "Immune to the Sleep ailment",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0049aa",
@@ -2241,9 +2241,9 @@
     9844
    ],
    "jp": "封印無効",
-   "en": "",
+   "en": "Null Seal",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0049b7",
@@ -2252,9 +2252,9 @@
     9848
    ],
    "jp": "封印の状態異常にならない",
-   "en": "",
+   "en": "Immune to the Seal ailment",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0049dd",
@@ -2263,9 +2263,9 @@
     9924
    ],
    "jp": "スロー無効",
-   "en": "",
+   "en": "Null Slow",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_0049ed",
@@ -2274,9 +2274,9 @@
     9928
    ],
    "jp": "スローの状態異常にならない",
-   "en": "",
+   "en": "Immune to the Slow ailment",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004a16",
@@ -2285,9 +2285,9 @@
     10004
    ],
    "jp": "毒無効",
-   "en": "",
+   "en": "Null Poison",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004a20",
@@ -2296,9 +2296,9 @@
     10008
    ],
    "jp": "毒の状態異常にならない",
-   "en": "",
+   "en": "Immune to the Poison ailment",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004a43",
@@ -2307,9 +2307,9 @@
     10084
    ],
    "jp": "泥固無効",
-   "en": "",
+   "en": "Null Mudlock",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004a50",
@@ -2318,9 +2318,9 @@
     10088
    ],
    "jp": "泥固の状態異常にならない",
-   "en": "",
+   "en": "Immune to the Mudlock ailment",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004a76",
@@ -2329,9 +2329,9 @@
     10164
    ],
    "jp": "炎傷無効",
-   "en": "",
+   "en": "Null Burn",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004a83",
@@ -2340,9 +2340,9 @@
     10168
    ],
    "jp": "炎傷の状態異常にならない",
-   "en": "",
+   "en": "Immune to the Burn ailment",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004aa9",
@@ -2351,9 +2351,9 @@
     10244
    ],
    "jp": "凍結無効",
-   "en": "",
+   "en": "Null Freeze",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004ab6",
@@ -2362,9 +2362,9 @@
     10248
    ],
    "jp": "凍結の状態異常にならない",
-   "en": "",
+   "en": "Immune to the Freeze ailment",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004adc",
@@ -2373,9 +2373,9 @@
     10324
    ],
    "jp": "電痺無効",
-   "en": "",
+   "en": "Null Shock",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004ae9",
@@ -2384,9 +2384,9 @@
     10328
    ],
    "jp": "電痺の状態異常にならない",
-   "en": "",
+   "en": "Immune to the Shock ailment",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004b0f",
@@ -2395,9 +2395,9 @@
     10404
    ],
    "jp": "全異常無効",
-   "en": "",
+   "en": "Null All Ailments",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004b1f",
@@ -2406,9 +2406,9 @@
     10408
    ],
    "jp": "全ての状態異常にならない",
-   "en": "",
+   "en": "Immune to all ailments",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004b45",
@@ -2417,9 +2417,9 @@
     10484
    ],
    "jp": "ATKダウン無効",
-   "en": "",
+   "en": "Null ATK Down",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004b58",
@@ -2428,9 +2428,9 @@
     10488
    ],
    "jp": "ATKダウンにならない",
-   "en": "",
+   "en": "Immune to ATK Down",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004b75",
@@ -2439,9 +2439,9 @@
     10564
    ],
    "jp": "DEFダウン無効",
-   "en": "",
+   "en": "Null DEF Down",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004b88",
@@ -2450,9 +2450,9 @@
     10568
    ],
    "jp": "DEFダウンにならない",
-   "en": "",
+   "en": "Immune to DEF Down",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004ba5",
@@ -2461,9 +2461,9 @@
     10644
    ],
    "jp": "MAGダウン無効",
-   "en": "",
+   "en": "Null MAG Down",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004bb8",
@@ -2472,9 +2472,9 @@
     10648
    ],
    "jp": "MAGダウンにならない",
-   "en": "",
+   "en": "Immune to MAG Down",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004bd5",
@@ -2483,9 +2483,9 @@
     10724
    ],
    "jp": "RESダウン無効",
-   "en": "",
+   "en": "Null RES Down",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004be8",
@@ -2494,9 +2494,9 @@
     10728
    ],
    "jp": "RESダウンにならない",
-   "en": "",
+   "en": "Immune to RES Down",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004c05",
@@ -2505,9 +2505,9 @@
     10804
    ],
    "jp": "AGIダウン無効",
-   "en": "",
+   "en": "Null AGI Down",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004c18",
@@ -2516,9 +2516,9 @@
     10808
    ],
    "jp": "AGIダウンにならない",
-   "en": "",
+   "en": "Immune to AGI Down",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004c35",
@@ -2527,9 +2527,9 @@
     10884
    ],
    "jp": "全ダウン無効",
-   "en": "",
+   "en": "Null All Down",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004c48",
@@ -2538,9 +2538,9 @@
     10888
    ],
    "jp": "全てのパラメータダウン効果を受け付けない",
-   "en": "",
+   "en": "Immune to all stat-lowering effects",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004c86",
@@ -2549,9 +2549,9 @@
     10964
    ],
    "jp": "オートヒール",
-   "en": "",
+   "en": "Auto Heal",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004c99",
@@ -2560,9 +2560,9 @@
     10968
    ],
    "jp": "自分に行動順が回ってくるたびに、HPが10％回復する",
-   "en": "",
+   "en": "Restores 10% HP each time your turn comes around",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004ce1",
@@ -2571,9 +2571,9 @@
     11044
    ],
    "jp": "GPダメージ",
-   "en": "",
+   "en": "GP Damage",
    "box": "db19_name",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "db19_004cf0",
@@ -2582,9 +2582,9 @@
     11048
    ],
    "jp": "与えたダメージの一定割合分、相手のGPを減らす",
-   "en": "",
+   "en": "Lowers the target's GP by a set share of the damage dealt",
    "box": "db19_description",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }
