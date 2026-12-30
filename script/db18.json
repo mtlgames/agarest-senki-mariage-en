@@ -413,7 +413,7 @@
     2888
    ],
    "jp": "ボス戦以外の通常戦闘において必ず逃げる",
-   "en": "Always escapes from normal battles, except boss battles",
+   "en": "Guarantees escape from non-boss battles",
    "box": "db18_description",
    "status": "done"
   },
@@ -437,7 +437,7 @@
     3448
    ],
    "jp": "順番が隣接する任意の敵味方の行動順を入れ替える",
-   "en": "Swaps the turns of any two adjacent allies or enemies in the turn order",
+   "en": "Swaps any two adjacent turns, regardless of side",
    "box": "db18_description",
    "status": "done"
   },
@@ -1182,7 +1182,7 @@
     5848
    ],
    "jp": "【ティタニア】戦闘員が対象のMP、お金、アイテムのいずれかを1つ盗む",
-   "en": "(Titania) A trooper steals either MP, money, or an item from the target",
+   "en": "(Titania) A Butcher Grunt steals MP, money, or an item from the target",
    "box": "db18_description",
    "status": "done"
   },
@@ -1193,7 +1193,7 @@
     5928
    ],
    "jp": "【ティタニア】戦闘員がスキルを相殺するトラップを設置[n]敵が発動した魔法攻撃のスキルに対し発動する",
-   "en": "(Titania) A trooper sets a trap canceling out a skill[n]Triggers when an enemy uses a magic attack skill",
+   "en": "(Titania) A Butcher Grunt sets a trap that cancels a skill[n]Triggers when an enemy uses a magic attack skill",
    "box": "db18_description",
    "status": "done"
   },
@@ -1204,7 +1204,7 @@
     6008
    ],
    "jp": "【ティタニア】戦闘員が味方1体のHPを30％回復するトラップを設置[n]味方のいずれかのHP量が50％以下になることで発動する",
-   "en": "(Titania) A trooper sets a trap restoring 30% HP to one ally[n]Triggers when any ally's HP falls to 50% or less",
+   "en": "(Titania) A Butcher Grunt sets a trap restoring 30% HP to one ally[n]Triggers when any ally's HP falls to 50% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1215,7 +1215,7 @@
     6088
    ],
    "jp": "【ティタニア】戦闘員が味方1体のHPを60％回復するトラップを設置[n]味方のいずれかのHP量が25％以下になることで発動する",
-   "en": "(Titania) A trooper sets a trap restoring 60% HP to one ally[n]Triggers when any ally's HP falls to 25% or less",
+   "en": "(Titania) A Butcher Grunt sets a trap restoring 60% HP to one ally[n]Triggers when any ally's HP falls to 25% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1226,7 +1226,7 @@
     6168
    ],
    "jp": "【ティタニア】戦闘員が味方全体のHPを30％回復するトラップを設置[n]味方のいずれかのHP量が50％以下になることで発動する",
-   "en": "(Titania) A trooper sets a trap restoring 30% HP to all allies[n]Triggers when any ally's HP falls to 50% or less",
+   "en": "(Titania) A Butcher Grunt sets a trap restoring 30% HP to all allies[n]Triggers when any ally's HP falls to 50% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1237,7 +1237,7 @@
     6248
    ],
    "jp": "【ティタニア】戦闘員が味方全体のHPを50％回復するトラップを設置[n]味方のいずれかのHP量が25％以下になることで発動する",
-   "en": "(Titania) A trooper sets a trap restoring 50% HP to all allies[n]Triggers when any ally's HP falls to 25% or less",
+   "en": "(Titania) A Butcher Grunt sets a trap restoring 50% HP to all allies[n]Triggers when any ally's HP falls to 25% or less",
    "box": "db18_description",
    "status": "done"
   },
@@ -1248,7 +1248,7 @@
     6328
    ],
    "jp": "【ティタニア】戦闘員が戦闘不能の味方1体をHP100％の状態で復帰[n]させるトラップを設置　味方のいずれかが戦闘不能になることで発動する",
-   "en": "(Titania) A trooper sets a trap reviving one ally from KO with 100% HP[n]Triggers when any ally is KO'd",
+   "en": "(Titania) A Butcher Grunt sets a trap reviving one ally with 100% HP[n]Triggers when any ally is KO'd",
    "box": "db18_description",
    "status": "done"
   },
@@ -1259,7 +1259,7 @@
     6404
    ],
    "jp": "戦闘員の皆さん！",
-   "en": "Everyone, Troopers!",
+   "en": "Calling All Grunts!",
    "box": "db18_name",
    "status": "done"
   },
@@ -1270,7 +1270,7 @@
     6408
    ],
    "jp": "【ティタニア】戦闘員が何かやらかす",
-   "en": "(Titania) The troopers pull some kind of stunt",
+   "en": "(Titania) The Butcher Grunts get up to some mischief",
    "box": "db18_description",
    "status": "done"
   }

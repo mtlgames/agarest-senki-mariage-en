@@ -11,9 +11,9 @@
     2840
    ],
    "jp": "ここが、最後のほこら‥‥‥",
-   "en": "",
+   "en": "So this is the last shrine... To think it was hidden in a place like this.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華"
   },
   {
@@ -35,9 +35,9 @@
     2884
    ],
    "jp": "虹の色数‥‥‥なるほど、納得？",
-   "en": "",
+   "en": "The colors of the rainbow... Ah. That adds up?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ピアディナ"
   },
   {
@@ -47,9 +47,9 @@
     2942
    ],
    "jp": "うん、それに今までのものよりも大きい",
-   "en": "",
+   "en": "Yeah, and it's bigger than all the others. It's almost like a little altar.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ジオレット"
   },
   {
@@ -71,9 +71,9 @@
     3002
    ],
    "jp": "‥‥‥で、来たはよいですが、どうすれば",
-   "en": "",
+   "en": "...Well, here we are. And how, pray, are we to meet this Yiris-sama of yours?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ティタニア"
   },
   {
@@ -95,9 +95,9 @@
     3046
    ],
    "jp": "自信は無いけど、多分‥‥‥",
-   "en": "",
+   "en": "I'm not too sure, but maybe...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -107,9 +107,9 @@
     3134
    ],
    "jp": "イーリスよ！　当代の「勇者」ラルク",
-   "en": "",
+   "en": "Hear me, Yiris! I, Larc, Hero of this age, have come bearing the Rainbow Sword!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -131,9 +131,9 @@
     3162
    ],
    "jp": "イーリスよ！　当代の「勇者」シエラ",
-   "en": "",
+   "en": "Hear me, Yiris! I, Ciela, Hero of this age, have come bearing the Rainbow Sword!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -155,9 +155,9 @@
     3334
    ],
    "jp": "ななっ、なんじゃ、このエナジー量は！？",
-   "en": "",
+   "en": "Wh-Wh-What is this enormous energy reading!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ドーズ"
   },
   {
@@ -167,9 +167,9 @@
     3370
    ],
    "jp": "まぶしくて‥‥‥あったかい光‥‥‥",
-   "en": "",
+   "en": "Such a bright... warm light...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "キュプラ"
   },
   {
@@ -179,9 +179,9 @@
     3560
    ],
    "jp": "よくぞ‥‥‥よくぞ、来てくれましたね",
-   "en": "",
+   "en": "You have come... Truly, you have come, Hero and Maidens of this age...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス",
    "voice": 15476
   },
@@ -204,9 +204,9 @@
     3576
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_001626",
@@ -215,9 +215,9 @@
     3610
    ],
    "jp": "イーリスさまっ♪",
-   "en": "",
+   "en": "Yiris-sama! ♪",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ジオレット"
   },
   {
@@ -227,9 +227,9 @@
     3646
    ],
    "jp": "‥‥‥ご無沙汰？",
-   "en": "",
+   "en": "...Long time no see?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ピアディナ"
   },
   {
@@ -239,9 +239,9 @@
     3704
    ],
    "jp": "おかげさまで、なんとか",
-   "en": "",
+   "en": "We are managing, thanks to you.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華"
   },
   {
@@ -251,9 +251,9 @@
     3768
    ],
    "jp": "（そういえば、みんなは「乙女」に選ばれた時",
-   "en": "",
+   "en": "(Right, the others talked with Yiris-sama when they were chosen as Maidens...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -275,9 +275,9 @@
     3792
    ],
    "jp": "（初対面は俺だけか‥‥‥なんか、緊張する）",
-   "en": "",
+   "en": "(So I'm the only one meeting her for the first time... Man, I'm kinda nervous.)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -287,9 +287,9 @@
     3812
    ],
    "jp": "（そういえば、みんなは「乙女」に選ばれた時",
-   "en": "",
+   "en": "(Right, the others talked with Yiris-sama when they were chosen as Maidens...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -311,9 +311,9 @@
     3836
    ],
    "jp": "（初対面はあたしだけか‥‥‥",
-   "en": "",
+   "en": "(I'm the only one who hasn't met her... Ohh, I might be getting nervous...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -335,9 +335,9 @@
     3880
    ],
    "jp": "「勇者」ラルクよ、貴方とは初めてでしたね",
-   "en": "",
+   "en": "Hero Larc, you and I have not met before, have we?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス",
    "voice": 15478
   },
@@ -348,9 +348,9 @@
     3888
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_001872",
@@ -359,9 +359,9 @@
     3912
    ],
    "jp": "「勇者」シエラよ、貴方とは初めてでしたね",
-   "en": "",
+   "en": "Hero Ciela, you and I have not met before, have we?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス",
    "voice": 17388
   },
@@ -372,9 +372,9 @@
     3920
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_0018c4",
@@ -383,9 +383,9 @@
     3944
    ],
    "jp": "は、はいっ！",
-   "en": "",
+   "en": "Y-Yes, ma'am!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -395,9 +395,9 @@
     3960
    ],
    "jp": "どうか、そんなに緊張しないでください",
-   "en": "",
+   "en": "Please, do not be so tense. For it is I who must beg your forgiveness.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス"
   },
   {
@@ -419,9 +419,9 @@
     3976
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_00195c",
@@ -430,9 +430,9 @@
     4000
    ],
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -442,9 +442,9 @@
     4016
    ],
    "jp": "予期せぬ事態とはいえ、魔①の急襲から",
-   "en": "",
+   "en": "Unforeseen or not, I failed to protect your family from the Archdemon's raid.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス"
   },
   {
@@ -466,9 +466,9 @@
     4032
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_0019ee",
@@ -477,9 +477,9 @@
     4044
    ],
    "jp": "そのせいで、貴方に他の「勇者」たちよりも",
-   "en": "",
+   "en": "And so I laid on you a mission more cruel than that of any other Hero.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス"
   },
   {
@@ -501,9 +501,9 @@
     4060
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_001a74",
@@ -512,9 +512,9 @@
     4072
    ],
    "jp": "本当に、もうしわけなく思っています‥‥‥",
-   "en": "",
+   "en": "For this, I am truly, deeply sorry...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス"
   },
   {
@@ -524,9 +524,9 @@
     4080
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_001ac6",
@@ -535,9 +535,9 @@
     4104
    ],
    "jp": "そんな！？　そんなの、イーリスさまの",
-   "en": "",
+   "en": "What!? No, that wasn't your fault at all, Yiris-sama!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -559,9 +559,9 @@
     4128
    ],
    "jp": "ありがとう‥‥‥",
-   "en": "",
+   "en": "Thank you... And yet, the beginning of it all was...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス"
   },
   {
@@ -583,9 +583,9 @@
     4144
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_001b92",
@@ -594,9 +594,9 @@
     4156
    ],
    "jp": "この私の‥‥‥愚かな「過ち」なのです",
-   "en": "",
+   "en": "My own... foolish \"mistake\". I called you here because I wished to tell you so.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス"
   },
   {
@@ -618,9 +618,9 @@
     4172
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_001c18",
@@ -629,9 +629,9 @@
     4240
    ],
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華"
   },
   {
@@ -641,9 +641,9 @@
     4264
    ],
    "jp": "「星の岩棚」へ‥‥‥",
-   "en": "",
+   "en": "Go to Star Point... The beginning of it all, the truth that was erased...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス",
    "voice": 15480
   },
@@ -666,9 +666,9 @@
     4280
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_001c8e",
@@ -677,9 +677,9 @@
     4300
    ],
    "jp": "見届けてください‥‥‥",
-   "en": "",
+   "en": "Bear witness to it... And once you have...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス",
    "voice": 15481
   },
@@ -702,9 +702,9 @@
     4316
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_001cde",
@@ -713,9 +713,9 @@
     4336
    ],
    "jp": "決断してください‥‥‥",
-   "en": "",
+   "en": "Make your decision... I entrust everything... to all of you...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "姫①イーリス",
    "voice": 15482
   },
@@ -738,9 +738,9 @@
     4352
    ],
    "jp": "姫①イーリス",
-   "en": "",
+   "en": "Yiris",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm498_001d4e",
@@ -749,9 +749,9 @@
     4464
    ],
    "jp": "「過ち」って‥‥‥なんなんだ？",
-   "en": "",
+   "en": "A \"mistake\"...? What's she mean by that?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -761,9 +761,9 @@
     4480
    ],
    "jp": "「決断」って‥‥‥全てを委ねるって",
-   "en": "",
+   "en": "A \"decision\"...? Entrust everything to us? What the heck is going on!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -785,9 +785,9 @@
     4508
    ],
    "jp": "「過ち」って‥‥‥なんなの？",
-   "en": "",
+   "en": "What does she mean... \"mistake\"?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -797,9 +797,9 @@
     4524
    ],
    "jp": "「決断」って‥‥‥全てを委ねるって",
-   "en": "",
+   "en": "What \"decision\"...? She's entrusting everything to us? What's that all about!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -821,9 +821,9 @@
     4570
    ],
    "jp": "わかんないですよ！？",
-   "en": "",
+   "en": "I don't get it, either! But...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ジオレット"
   },
   {
@@ -845,9 +845,9 @@
     4594
    ],
    "jp": "イーリスさまの声、すごく、つらそうだった",
-   "en": "",
+   "en": "Yiris-sama's voice sounded like she was really hurting.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ジオレット"
   },
   {
@@ -857,9 +857,9 @@
     4652
    ],
    "jp": "ええ‥‥‥以前、お目にかかった時とは",
-   "en": "",
+   "en": "Yes... She seemed nothing at all like she did when I met her before...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華"
   },
   {
@@ -881,9 +881,9 @@
     4676
    ],
    "jp": "（いったい、なにが‥‥‥？）",
-   "en": "",
+   "en": "(What in the world is going on...?)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -893,9 +893,9 @@
     4734
    ],
    "jp": "下手な考え‥‥‥休むに似たり",
-   "en": "",
+   "en": "If we're just guessing... might as well nap. Let's go see?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ピアディナ"
   },
   {
@@ -917,9 +917,9 @@
     4758
    ],
    "jp": "「星の岩棚」へ‥‥‥",
-   "en": "",
+   "en": "Off to Star Point...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ピアディナ"
   }
  ]

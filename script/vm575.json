@@ -11,9 +11,9 @@
     2976
    ],
    "jp": "乙女たちの好感度が上がった！",
-   "en": "",
+   "en": "The Maidens' affection rose!",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm575_001f66",
@@ -22,9 +22,9 @@
     3004
    ],
    "jp": "ファルシアの好感度が上がった！",
-   "en": "",
+   "en": "Felicia's affection rose!",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm575_001f94",
@@ -33,9 +33,9 @@
     3032
    ],
    "jp": "薫華の好感度が上がった！",
-   "en": "",
+   "en": "Kunka's affection rose!",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm575_001fba",
@@ -44,9 +44,9 @@
     3060
    ],
    "jp": "パニーニャの好感度が上がった！",
-   "en": "",
+   "en": "Panina's affection rose!",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm575_001fe8",
@@ -55,9 +55,9 @@
     3090
    ],
    "jp": "ジオレットの好感度が上がった！",
-   "en": "",
+   "en": "Geolette's affection rose!",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm575_002016",
@@ -66,9 +66,9 @@
     3120
    ],
    "jp": "彩華の好感度が上がった！",
-   "en": "",
+   "en": "Saika's affection rose!",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm575_00203c",
@@ -77,9 +77,9 @@
     3150
    ],
    "jp": "ピアディナの好感度が上がった！",
-   "en": "",
+   "en": "Piadina's affection rose!",
    "box": "event",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm575_00206a",
@@ -88,9 +88,9 @@
     3276
    ],
    "jp": "‥‥‥くちゅんっ！",
-   "en": "",
+   "en": "...Achoo!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19575
   },
@@ -101,9 +101,9 @@
     3324
    ],
    "jp": "ううっ　誰か、私の噂をしてるのかも",
-   "en": "",
+   "en": "Ugh. Someone must be gossiping about me. Perhaps Larc is speaking ill of me...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19576
   },
@@ -126,9 +126,9 @@
     3360
    ],
    "jp": "ううっ　誰か、私の噂をしてるのかも",
-   "en": "",
+   "en": "Ugh. Someone must be gossiping about me. Perhaps Ciela is speaking ill of me...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19964
   },
@@ -151,9 +151,9 @@
     3404
    ],
    "jp": "おい待て、目の前にいるだろっ！？",
-   "en": "",
+   "en": "Hey, hold it! I'm right in front of you!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19577
   },
@@ -164,9 +164,9 @@
     3432
    ],
    "jp": "こーらっ、目の前にいるでしょっ！？",
-   "en": "",
+   "en": "Heeey! I'm right here in front of you!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19965
   },
@@ -177,9 +177,9 @@
     3466
    ],
    "jp": "ふふっ、冗談に決まってるじゃな‥‥‥",
-   "en": "",
+   "en": "Hehe, obviously I was only jok... ...Achoo!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19578
   },
@@ -202,9 +202,9 @@
     3534
    ],
    "jp": "おいおい、ホントにだいじょうぶかよ",
-   "en": "",
+   "en": "Whoa, you sure you're okay?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19579
   },
@@ -215,9 +215,9 @@
     3562
    ],
    "jp": "ちょっと、ホントにだいじょうぶなの？",
-   "en": "",
+   "en": "Hey, are you really all right?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19966
   },
@@ -228,9 +228,9 @@
     3596
    ],
    "jp": "うーん、カゼのひきはじめかも",
-   "en": "",
+   "en": "Hmm, I may be coming down with a cold. My nose is itching...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19580
   },
@@ -253,9 +253,9 @@
     3640
    ],
    "jp": "ひきはじめが肝心だからな",
-   "en": "",
+   "en": "Gotta nip a cold in the bud. Better play it safe, yeah?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19581
   },
@@ -278,9 +278,9 @@
     3676
    ],
    "jp": "ひきはじめが肝心なんだから",
-   "en": "",
+   "en": "You've got to nip a cold in the bud, so you'd better play it safe!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19967
   },
@@ -303,9 +303,9 @@
     3718
    ],
    "jp": "ええ、よくお風呂であったまってから",
-   "en": "",
+   "en": "Yes, I shall warm up well in the bath and turn in early today.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19582
   },
@@ -328,9 +328,9 @@
     3750
    ],
    "jp": "せっかくたずねてきてくれたのに",
-   "en": "",
+   "en": "You came all this way to see me, and here I am sending you off. I am sorry.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19583
   },
@@ -353,9 +353,9 @@
     3794
    ],
    "jp": "気にすんなって",
-   "en": "",
+   "en": "Don't sweat it. If you start feeling bad, tell me right away, got it?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19584
   },
@@ -378,9 +378,9 @@
     3826
    ],
    "jp": "夜でも看病してやるからさ",
-   "en": "",
+   "en": "I'll look after you, even at night.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19585
   },
@@ -391,9 +391,9 @@
     3862
    ],
    "jp": "いえ、さすがに殿方に",
-   "en": "",
+   "en": "No, that is hardly something I could ask of a gentleman.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19586
   },
@@ -416,9 +416,9 @@
     3894
    ],
    "jp": "はは、そうだな‥‥‥",
-   "en": "",
+   "en": "Haha, guess not...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19587
   },
@@ -429,9 +429,9 @@
     3922
    ],
    "jp": "気にしないで",
-   "en": "",
+   "en": "Don't worry about it! If you feel worse, tell me right away, okay?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19968
   },
@@ -454,9 +454,9 @@
     3954
    ],
    "jp": "夜でも看病くらいするから",
-   "en": "",
+   "en": "I'll nurse you, even if it's the middle of the night.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19969
   },
@@ -467,9 +467,9 @@
     4036
    ],
    "jp": "（怒られるってわかってたから",
-   "en": "",
+   "en": "(I knew she'd get mad, so I kept it to myself, but...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -491,9 +491,9 @@
     4084
    ],
    "jp": "（彩華の垂れ耳って、くしゃみするたび",
-   "en": "",
+   "en": "(Every time Saika sneezes, those droopy ears of hers go boing! ♪)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -515,9 +515,9 @@
     4108
    ],
    "jp": "（ああいうトコは、やっぱネオコロム",
-   "en": "",
+   "en": "(Times like that, she's got that cute Neocolom thing going on, all right.)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -539,9 +539,9 @@
     4136
    ],
    "jp": "（彩華の垂れ耳って、くしゃみするたび",
-   "en": "",
+   "en": "(Whenever Saika sneezes, her droopy ears give a little hop! ♪)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -563,9 +563,9 @@
     4160
    ],
    "jp": "（ああいうトコは、やっぱネオコロム",
-   "en": "",
+   "en": "(That's the Neocolom side of her, and it's just sooo cute...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -587,9 +587,9 @@
     4246
    ],
    "jp": "（出会った頃は、半獣人の生まれを引け目に",
-   "en": "",
+   "en": "(When we met, she was ashamed of being half beastfolk, and so on edge hiding it.)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -611,9 +611,9 @@
     4282
    ],
    "jp": "（あの大喧嘩の後は、吹っ切れたみたいで",
-   "en": "",
+   "en": "(After that huge fight, she kinda let it go, and she's opened up to me a lot.)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -635,9 +635,9 @@
     4310
    ],
    "jp": "（あの大喧嘩の後は、吹っ切れたみたいで",
-   "en": "",
+   "en": "(After that big fight, she seemed to let it go, and she's really opened up to me.)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -659,9 +659,9 @@
     4334
    ],
    "jp": "（そう言えば、あの垂れ耳の下に隠れている",
-   "en": "",
+   "en": "(Come to think of it, the human ears hidden under those droopy ones...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -683,9 +683,9 @@
     4370
    ],
    "jp": "（彩華的には、見られると恥ずかしいって",
-   "en": "",
+   "en": "(Saika did say she gets embarrassed if anyone sees 'em...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -707,9 +707,9 @@
     4394
    ],
    "jp": "（そう考えると‥‥‥",
-   "en": "",
+   "en": "(So if you think about it... what I just saw was basically a panty shot!?)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -731,9 +731,9 @@
     4422
    ],
    "jp": "（彩華的には、見られると恥ずかしいって",
-   "en": "",
+   "en": "(Saika did say it's embarrassing for her if anyone sees them...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -755,9 +755,9 @@
     4446
    ],
    "jp": "（そう考えると‥‥‥さっきのアレって下着",
-   "en": "",
+   "en": "(So that means... just now, it was like I peeked at her undies or something!?)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -779,9 +779,9 @@
     4578
    ],
    "jp": "（いやいやいや、それは違うだろっ！？）",
-   "en": "",
+   "en": "(No, no, no, that's not the same thing at all!?)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -791,9 +791,9 @@
     4594
    ],
    "jp": "（たしかに、前にふざけて触った時には",
-   "en": "",
+   "en": "(Sure, she was crazy sensitive when I touched 'em as a joke that time, but...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -815,9 +815,9 @@
     4622
    ],
    "jp": "（そういえば、前にふざけて触った時も",
-   "en": "",
+   "en": "(Now that I think of it, she really reacted when I touched them for fun, too.)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -839,9 +839,9 @@
     4646
    ],
    "jp": "（やっぱり、敏感なところなのかな‥‥‥）",
-   "en": "",
+   "en": "(I guess it really is a sensitive spot...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -851,9 +851,9 @@
     4696
    ],
    "jp": "‥‥‥‥‥‥",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -863,9 +863,9 @@
     4712
    ],
    "jp": "‥‥‥‥‥‥‥‥‥",
-   "en": "",
+   "en": ".........",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -875,9 +875,9 @@
     4736
    ],
    "jp": "きゃうっ！？　や、やめて‥‥‥っ",
-   "en": "",
+   "en": "Kyau!? S-Stop it...! Not there...! Not theeere!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19588
   },
@@ -900,9 +900,9 @@
     4816
    ],
    "jp": "こら、彩華！　暴れたりしたら",
-   "en": "",
+   "en": "Hey, Saika! How am I supposed to get you nice and clean if you thrash around?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19589
   },
@@ -925,9 +925,9 @@
     4852
    ],
    "jp": "ちょっと、彩華！　暴れたりしたら",
-   "en": "",
+   "en": "Hey, Saika! I can't get you nice and clean if you keep thrashing about, can I?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19971
   },
@@ -950,9 +950,9 @@
     4884
    ],
    "jp": "だだだ、だって‥‥‥",
-   "en": "",
+   "en": "B-B-But... you are touching... somewhere strange...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19590
   },
@@ -975,9 +975,9 @@
     4928
    ],
    "jp": "変って‥‥‥耳じゃないか",
-   "en": "",
+   "en": "Strange...? It's just your ear.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19591
   },
@@ -988,9 +988,9 @@
     4952
    ],
    "jp": "ここだって毛が生えてるんだから",
-   "en": "",
+   "en": "There's fur here too, so it's gotta be washed properly, same as your hair.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19592
   },
@@ -1013,9 +1013,9 @@
     4988
    ],
    "jp": "変って言ったって‥‥‥耳だよ？",
-   "en": "",
+   "en": "What do you mean, strange...? It's an ear!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19972
   },
@@ -1026,9 +1026,9 @@
     5012
    ],
    "jp": "ここだって毛が生えてるんだから",
-   "en": "",
+   "en": "There's fur here too, so it's gotta be washed properly, same as your hair.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19973
   },
@@ -1051,9 +1051,9 @@
     5044
    ],
    "jp": "じ、自分でやりますうっ！？",
-   "en": "",
+   "en": "I-I'll do it myselfff!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19593
   },
@@ -1064,9 +1064,9 @@
     5080
    ],
    "jp": "うまく洗えないって、頼んできたのはそっち",
-   "en": "",
+   "en": "You're the one who asked, 'cause you couldn't wash 'em right. So hold still...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19594
   },
@@ -1089,9 +1089,9 @@
     5116
    ],
    "jp": "うまく洗えないって、頼んできたのはそっち",
-   "en": "",
+   "en": "You asked me to, because you can't wash them well yourself. So sit still!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19975
   },
@@ -1114,9 +1114,9 @@
     5148
    ],
    "jp": "やっぱり、いいったら",
-   "en": "",
+   "en": "I said never mind, I am fi... iii-eeek!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19595
   },
@@ -1139,9 +1139,9 @@
     5310
    ],
    "jp": "おいおい、だいじょうぶかよ？",
-   "en": "",
+   "en": "Whoa, you okay?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19596
   },
@@ -1152,9 +1152,9 @@
     5338
    ],
    "jp": "ちょっと、だいじょうぶ？",
-   "en": "",
+   "en": "Hey, are you all right?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19976
   },
@@ -1165,9 +1165,9 @@
     5362
    ],
    "jp": "い、いったぁい‥‥‥",
-   "en": "",
+   "en": "O-Owww...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19597
   },
@@ -1178,9 +1178,9 @@
     5398
    ],
    "jp": "ケガはしてないんだな？",
-   "en": "",
+   "en": "You're not hurt, are you?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19598
   },
@@ -1191,9 +1191,9 @@
     5426
    ],
    "jp": "ケガはない？",
-   "en": "",
+   "en": "No injuries?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19977
   },
@@ -1204,9 +1204,9 @@
     5450
    ],
    "jp": "は、はい‥‥‥",
-   "en": "",
+   "en": "N-No...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19599
   },
@@ -1217,9 +1217,9 @@
     5486
    ],
    "jp": "なら、ちょうどいい",
-   "en": "",
+   "en": "Then that works out great.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19600
   },
@@ -1230,9 +1230,9 @@
     5510
    ],
    "jp": "せっかくだから、この機に乗じて",
-   "en": "",
+   "en": "Long as you're down there, I'm gonna seize the moment and wash you!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19601
   },
@@ -1255,9 +1255,9 @@
     5546
    ],
    "jp": "じゃあ、ちょうどいいかな‥‥‥",
-   "en": "",
+   "en": "Then this is kind of perfect...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19978
   },
@@ -1268,9 +1268,9 @@
     5570
    ],
    "jp": "せっかくだから、この機に乗じて",
-   "en": "",
+   "en": "While you're down there, I'll just seize my chance and wash you up!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19979
   },
@@ -1293,9 +1293,9 @@
     5602
    ],
    "jp": "え！？　ちょ‥‥‥っ、きゃあぁっ！？",
-   "en": "",
+   "en": "What!? W-Wait... eeeek!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19602
   },
@@ -1306,9 +1306,9 @@
     5638
    ],
    "jp": "まずは外側の耳、っと‥‥‥",
-   "en": "",
+   "en": "First, the outer ears... (Scrub, scrub, scrub...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19603
   },
@@ -1331,9 +1331,9 @@
     5674
    ],
    "jp": "まずは外側の耳、っと‥‥‥",
-   "en": "",
+   "en": "First, the outer ears... (Scrub, scrub, scrub...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19980
   },
@@ -1356,9 +1356,9 @@
     5706
    ],
    "jp": "くうぅ‥‥‥っ、こ、こそばゆい‥‥‥っ",
-   "en": "",
+   "en": "Kuuu...! Th-That tickles...! My s-strength... it's leaving meee...!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19604
   },
@@ -1381,9 +1381,9 @@
     5750
    ],
    "jp": "気持ちイイ、って素直に言えよな？",
-   "en": "",
+   "en": "Just admit it feels good, why don't you?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19605
   },
@@ -1394,9 +1394,9 @@
     5778
    ],
    "jp": "あ、もしかして‥‥‥気持ちイイ？",
-   "en": "",
+   "en": "Oh, could it be... that feels good?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19981
   },
@@ -1407,9 +1407,9 @@
     5802
    ],
    "jp": "だ、誰がっ！？　んっ！　くふぅ‥‥‥っ！",
-   "en": "",
+   "en": "Wh-Who would...!? Nn! Kufuu...!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19606
   },
@@ -1420,9 +1420,9 @@
     5838
    ],
    "jp": "内側も、と‥‥‥耳に泡が入らないように",
-   "en": "",
+   "en": "Now the inside... Sit tight so no suds get in your ears, all right?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19607
   },
@@ -1445,9 +1445,9 @@
     5874
    ],
    "jp": "内側も、と‥‥‥耳に泡が入らないように",
-   "en": "",
+   "en": "And the inside, too... Stay still for me, so the bubbles don't get in your ears!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19982
   },
@@ -1470,9 +1470,9 @@
     5898
    ],
    "jp": "（くしゅくしゅくしゅ‥‥‥）",
-   "en": "",
+   "en": "(Swish, swish, swish...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -1482,9 +1482,9 @@
     5922
    ],
    "jp": "ふぁあ‥‥‥っ、ん、んんんん‥‥‥っ",
-   "en": "",
+   "en": "Fwaah...! Nn, nnnngh...!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19608
   },
@@ -1495,9 +1495,9 @@
     5958
    ],
    "jp": "よしよし‥‥‥そんじゃ、次は",
-   "en": "",
+   "en": "There we go... Right, time to get started on your other ears.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19609
   },
@@ -1520,9 +1520,9 @@
     5994
    ],
    "jp": "こっちは終わりっと‥‥‥じゃ、次は",
-   "en": "",
+   "en": "All done here... Now I'll move on to your other ears, okay?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19983
   },
@@ -1545,9 +1545,9 @@
     6026
    ],
    "jp": "そ‥‥‥そっちはホントにダメぇ‥‥‥っ",
-   "en": "",
+   "en": "N-Not those... really, don't...! It is so... em... barrassing...!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19610
   },
@@ -1570,9 +1570,9 @@
     6070
    ],
    "jp": "そんなことないって",
-   "en": "",
+   "en": "No way, it's not. Guess it's 'cause they're hidden under the droopy ones.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19611
   },
@@ -1595,9 +1595,9 @@
     6102
    ],
    "jp": "ちっちゃくて、ほんのりピンク色しててさ",
-   "en": "",
+   "en": "They're tiny and a little pink, like flower petals... They're cute, y'know?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19612
   },
@@ -1620,9 +1620,9 @@
     6138
    ],
    "jp": "そんなことないよ！",
-   "en": "",
+   "en": "No, it isn't! Maybe it's from being hidden under the droopy ones...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19984
   },
@@ -1645,9 +1645,9 @@
     6170
    ],
    "jp": "ちっちゃくて、ほんのりピンク色してて",
-   "en": "",
+   "en": "They're so tiny and faintly pink, just like flower petals. They're super cute!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19986
   },
@@ -1670,9 +1670,9 @@
     6214
    ],
    "jp": "ばばっ、バカぁ‥‥‥っ",
-   "en": "",
+   "en": "Y-Y-You idiot...! P-Pervert... Hero...!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19613
   },
@@ -1695,9 +1695,9 @@
     6250
    ],
    "jp": "もお‥‥‥っ",
-   "en": "",
+   "en": "Nooo...! Don't say such strange things...!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19987
   },
@@ -1720,9 +1720,9 @@
     6294
    ],
    "jp": "なんとでも言え　ほら、洗うからな？",
-   "en": "",
+   "en": "Call me whatever you want. C'mon, I'm washing 'em, okay?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19614
   },
@@ -1733,9 +1733,9 @@
     6318
    ],
    "jp": "そーっと‥‥‥",
-   "en": "",
+   "en": "Niiice and easy...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19615
   },
@@ -1746,9 +1746,9 @@
     6346
    ],
    "jp": "女の子同士なんだから気にしないの",
-   "en": "",
+   "en": "We're both girls, so don't worry about it. Come on, here I gooo!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19988
   },
@@ -1771,9 +1771,9 @@
     6378
    ],
    "jp": "だいじょうぶ、そぉーっと‥‥‥",
-   "en": "",
+   "en": "It's okay, I'll be veeery gentle...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19989
   },
@@ -1784,9 +1784,9 @@
     6418
    ],
    "jp": "はくぅんっ！？　あっ、やだぁ‥‥‥っ",
-   "en": "",
+   "en": "Hakuun!? Ah, nooo...! Don't pinch... aaah...!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19616
   },
@@ -1809,9 +1809,9 @@
     6442
    ],
    "jp": "（ぷにぷにぷに‥‥‥）",
-   "en": "",
+   "en": "(Squish, squish, squish...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -1821,9 +1821,9 @@
     6466
    ],
    "jp": "ぷ、ぷにぷにしないでぇ‥‥‥っ",
-   "en": "",
+   "en": "S-Stop squishing them...! They're really... my weak spot...!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19617
   },
@@ -1846,9 +1846,9 @@
     6498
    ],
    "jp": "あっ！　あぁ！？　はっ、ああぁ‥‥‥っ",
-   "en": "",
+   "en": "Ah! Aah!? Hah, aaah...!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19618
   },
@@ -1859,9 +1859,9 @@
     6522
    ],
    "jp": "ああああぁぁ‥‥‥っ！！",
-   "en": "",
+   "en": "Aaaaaah...!!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19619
   },
@@ -1872,9 +1872,9 @@
     6600
    ],
    "jp": "はぁ、はぁ‥‥‥もぉ‥‥‥",
-   "en": "",
+   "en": "Haah, haah... Honestly... doing just as you please with me...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19990
   },
@@ -1897,9 +1897,9 @@
     6632
    ],
    "jp": "だって、ちゃんと洗わないとダメでしょ？",
-   "en": "",
+   "en": "Well, you have to wash properly, don't you?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19991
   },
@@ -1910,9 +1910,9 @@
     6656
    ],
    "jp": "では、お礼に‥‥‥私があなたを洗って",
-   "en": "",
+   "en": "Then, as thanks... I shall wash you in return... ever so thoroughly.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19992
   },
@@ -1935,9 +1935,9 @@
     6688
    ],
    "jp": "え‥‥‥？",
-   "en": "",
+   "en": "Huh...?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19993
   },
@@ -1948,9 +1948,9 @@
     6728
    ],
    "jp": "やっ、あ‥‥‥はぁぁあっ！？",
-   "en": "",
+   "en": "Eek, ah... Haaaah!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19994
   },
@@ -1961,9 +1961,9 @@
     6752
    ],
    "jp": "シエラは‥‥‥ここが敏感なんですね？",
-   "en": "",
+   "en": "Ciela... so this is where you are sensitive?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19995
   },
@@ -1974,9 +1974,9 @@
     6776
    ],
    "jp": "はぁっ、あ、あああっ！？",
-   "en": "",
+   "en": "Haah, ah, aaah!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19997
   },
@@ -1987,9 +1987,9 @@
     6800
    ],
    "jp": "なら、ここはどうですか‥‥‥？",
-   "en": "",
+   "en": "Then how about here...?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19998
   },
@@ -2000,9 +2000,9 @@
     6842
    ],
    "jp": "んっ、あっ、あっ！",
-   "en": "",
+   "en": "Nn, ah, ah! I said... don't...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19999
   },
@@ -2025,9 +2025,9 @@
     6874
    ],
    "jp": "ん‥‥‥ああああっ！",
-   "en": "",
+   "en": "Nn... Aaaaah!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 20000
   },
@@ -2038,9 +2038,9 @@
     7020
    ],
    "jp": "‥‥‥ッ！？",
-   "en": "",
+   "en": "...!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 20001
   },
@@ -2051,9 +2051,9 @@
     7056
    ],
    "jp": "夢‥‥‥なんだよな？",
-   "en": "",
+   "en": "That was... a dream, right? (But still, man...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19621
   },
@@ -2076,9 +2076,9 @@
     7092
    ],
    "jp": "（なんつー妄想ドリームを見てんだよ、オレ",
-   "en": "",
+   "en": "(What kinda crazy fantasy was I dreaming!? Ugh, I dunno how to deal with this...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -2100,9 +2100,9 @@
     7128
    ],
    "jp": "うわーっ、何て夢見てんのあたしは！",
-   "en": "",
+   "en": "Waaah, what am I dreaming about!?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 20002
   },
@@ -2113,9 +2113,9 @@
     7164
    ],
    "jp": "ううっ、彩華に顔見せられないよ‥‥‥",
-   "en": "",
+   "en": "Ugh, I can't face Saika now... I'm so embarrassed...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 20003
   },
@@ -2138,9 +2138,9 @@
     7284
    ],
    "jp": "おはようございます、ラルク",
-   "en": "",
+   "en": "Good morning, Larc.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19622
   },
@@ -2151,9 +2151,9 @@
     7312
    ],
    "jp": "おはようございます、シエラ",
-   "en": "",
+   "en": "Good morning, Ciela.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 20004
   },
@@ -2164,9 +2164,9 @@
     7360
    ],
    "jp": "お、おはようっ、彩華っ",
-   "en": "",
+   "en": "M-Morning, Saika! You feeling... better now?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19623
   },
@@ -2189,9 +2189,9 @@
     7396
    ],
    "jp": "お、おはようっ、彩華っ",
-   "en": "",
+   "en": "G-Good morning, Saika! Are you... all better now?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 20005
   },
@@ -2214,9 +2214,9 @@
     7440
    ],
    "jp": "ええ、すっかり復調しましたよ",
-   "en": "",
+   "en": "Yes, I have made a full recovery.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19624
   },
@@ -2227,9 +2227,9 @@
     7464
    ],
    "jp": "お風呂でたっぷり汗をかいたのが",
-   "en": "",
+   "en": "Working up a good sweat in the bath seems to have done the trick.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19625
   },
@@ -2252,9 +2252,9 @@
     7500
    ],
    "jp": "（お風呂、お風呂ね‥‥‥ははははっ）",
-   "en": "",
+   "en": "(The bath. Right, the bath... Hahahaha!)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -2264,9 +2264,9 @@
     7520
    ],
    "jp": "（お風呂、お風呂ね‥‥‥あはは‥‥‥）",
-   "en": "",
+   "en": "(The bath, the bath, huh... Ahaha...)",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -2276,9 +2276,9 @@
     7554
    ],
    "jp": "どうしたんですか？　貴方のほうこそ",
-   "en": "",
+   "en": "What is the matter? You are the one who looks rather feverish.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19626
   },
@@ -2301,9 +2301,9 @@
     7598
    ],
    "jp": "もしかして‥‥‥",
-   "en": "",
+   "en": "Do not tell me... you caught it from me...?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19627
   },
@@ -2326,9 +2326,9 @@
     7654
    ],
    "jp": "ち、違う違うっ！？",
-   "en": "",
+   "en": "N-No, no way! This is just, uh...!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19628
   },
@@ -2351,9 +2351,9 @@
     7686
    ],
    "jp": "つ、冷たい水で顔を洗って",
-   "en": "",
+   "en": "I-I'm gonna splash cold water on my face and come back later!!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 19629
   },
@@ -2376,9 +2376,9 @@
     7722
    ],
    "jp": "ち、違うのっ！",
-   "en": "",
+   "en": "N-No, it's not that! This is, um...!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 20006
   },
@@ -2401,9 +2401,9 @@
     7754
    ],
    "jp": "あ、で、でもっ",
-   "en": "",
+   "en": "Oh, b-but I'll go lie down, just to be safe!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "voice": 20008
   },
@@ -2426,9 +2426,9 @@
     7836
    ],
    "jp": "‥‥‥‥‥‥",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華"
   },
   {
@@ -2438,9 +2438,9 @@
     7860
    ],
    "jp": "深くは、追求しないほうがよさげですね",
-   "en": "",
+   "en": "I had best not look into it any further. Chiefly for my own peace of mind...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19630
   },
@@ -2463,9 +2463,9 @@
     7904
    ],
    "jp": "やれやれ‥‥‥",
-   "en": "",
+   "en": "Good grief...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 19631
   },
@@ -2476,9 +2476,9 @@
     7932
    ],
    "jp": "変なシエラ‥‥‥",
-   "en": "",
+   "en": "Ciela is being strange...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "voice": 20009
   }

@@ -1494,7 +1494,7 @@
     9288
    ],
    "jp": "戦闘フィールドの闇属性を増幅し、光属性を縮小する",
-   "en": "Amplifies battlefield Dark, shrinks Light",
+   "en": "Boosts Dark and weakens Light on the battlefield",
    "box": "db20_description",
    "status": "done"
   },
@@ -1920,7 +1920,7 @@
     15848
    ],
    "jp": "戦闘フィールドの水属性を増幅し、火属性を縮小する",
-   "en": "Amplifies battlefield Water, shrinks Fire",
+   "en": "Boosts Water and weakens Fire on the battlefield",
    "box": "db20_description",
    "status": "done"
   },
@@ -2016,7 +2016,7 @@
     21844
    ],
    "jp": "雷帝「神槍」",
-   "en": "Thunder Lord Spear",
+   "en": "Thunder God's Spear",
    "box": "db20_name",
    "status": "done"
   },
@@ -2149,7 +2149,7 @@
     25608
    ],
    "jp": "戦闘フィールドの火属性を増幅し、水属性を縮小する",
-   "en": "Amplifies battlefield Fire, shrinks Water",
+   "en": "Boosts Fire and weakens Water on the battlefield",
    "box": "db20_description",
    "status": "done"
   },
@@ -2528,7 +2528,7 @@
     24164
    ],
    "jp": "氷皇「覇鉾」",
-   "en": "Ice Lord Halberd",
+   "en": "Ice Tyrant's Halberd",
    "box": "db20_name",
    "status": "done"
   },
@@ -3541,7 +3541,7 @@
     33448
    ],
    "jp": "魔法攻撃／全体／水　異常：凍結　トラップ攻撃[n]サポーターがロールのスキルを使用すると発動する",
-   "en": "Magic Attack / All / Water  Ailment: Freeze[n]Trap Attack  Triggers when a Supporter uses a skill of that role",
+   "en": "Magic Attack / All / Water  Ailment: Freeze[n]Trap Attack  Triggers when a Supporter skill is used",
    "box": "db20_description",
    "status": "done"
   },

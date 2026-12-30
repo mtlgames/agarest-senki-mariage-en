@@ -11,9 +11,9 @@
     96
    ],
    "jp": "◆行動順について◆[n]　　　　　　行動順の一番上のキャラクターから順に[n]　　　　　　行動することができます。[n]　　　　　　どのような行動をしたかで次に回ってくる[n]　　　　　　行動順が決まり、効果の高いスキルを使用[n]　　　　　　するほど行動順が遅くなります。[n]　　　　　　行動が終了すると次のキャラクターまたは[n]　　　　　　敵に行動順が移ります。",
-   "en": "",
+   "en": "About Turn Order[n]            The character at the top[n]            of the list acts first.[n]            What you do decides your[n]            next turn: stronger[n]            skills delay it more.[n]            When done, the turn goes[n]            to the next ally or foe.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_005c65",
@@ -22,9 +22,9 @@
     1144
    ],
    "jp": "◆行動コマンドについて◆[n]行動順が回ってきたキャラクターが行える行動です。[n]　　　　　　＜Attack＞[n]　　　　　　通常物理攻撃をします。[n]　　　　　　＜Skill＞[n]　　　　　　ロールスキル、①器スキル、連携スキルを[n]　　　　　　使用します。",
-   "en": "",
+   "en": "About Battle Commands[n]Actions to take on your turn.[n]            <Attack>[n]            Normal physical attack.[n]            <Skill>[n]            Use Role Skills, Sacred[n]            Treasure or Link Skills.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_005db6",
@@ -33,9 +33,9 @@
     2192
    ],
    "jp": "　　　　　　＜Item＞[n]　　　　　　所持しているアイテムを使用します。[n]　　　　　　＜Guard＞[n]　　　　　　防御して受けるダメージを軽減します。[n]　　　　　　＜Escape＞[n]　　　　　　一定の確率でバトルから逃走できます。[n]　　　　　　イベントバトルなど一部のバトルでは[n]　　　　　　逃走できない場合があります。",
-   "en": "",
+   "en": "            <Item>[n]            Use an item you carry.[n]            <Guard>[n]            Defend to reduce damage.[n]            <Escape>[n]            A chance to flee battle.[n]            Event battles and some[n]            others allow no escape.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_005f6c",
@@ -44,9 +44,9 @@
     3240
    ],
    "jp": "◆数値の色について◆[n]攻撃や回復を行った時に表示される数値は、色で効果を[n]判別することができます。[n]　　　　　　　白色　　　　　　　　　　紫色[n]　　　　　　　HPダメージ　　　　　　　MPダメージ[n]　　　　　　　橙色　　　　　　　　　　緑色[n]　　　　　　　HP回復　　　　　　　　　MP回復",
-   "en": "",
+   "en": "About Number Colors[n]Numbers shown for attacks and[n]healing are colored by effect.[n]              White                   Purple[n]              HP Loss                 MP Loss[n]              Orange                  Green[n]              HP Gain                 MP Gain",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_006106",
@@ -55,9 +55,9 @@
     4288
    ],
    "jp": "◆ロールについて◆[n]アタッカー、ディフェンダー、サポーター、[n]コンダクターと呼ばれる4つのロール（役割）に[n]各キャラクターを割り当てることで、ロールに対応した[n]様々な行動や効果を得ることができます。[n]各ロールの効果は、そのロールに割り当てられている時[n]のみ発揮されます。",
-   "en": "",
+   "en": "About Roles[n]Each character takes a Role:[n]Attacker, Defender, Supporter[n]or Conductor. Each of the four[n]brings its own actions and[n]effects. A Role's effects work[n]only while it is assigned.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_00628f",
@@ -66,9 +66,9 @@
     5336
    ],
    "jp": "　　　　　　＜アタッカー＞[n]　　　　　　攻撃の要となるロールです。[n]　　　　　　属性を帯びた攻撃スキルや攻撃を補助する[n]　　　　　　スキルを取得します。[n]　　　　　　＜ディフェンダー＞[n]　　　　　　防御の要となるロールです。[n]　　　　　　仲間をかばって防御するスキルや生き残る[n]　　　　　　事に特化したスキルを取得します。",
-   "en": "",
+   "en": "            <Attacker>[n]            The key Role in attack.[n]            Learns elemental attacks[n]            and skills to aid them.[n]            <Defender>[n]            The key Role in defense.[n]            Learns skills to shield[n]            allies and to survive.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_006466",
@@ -77,9 +77,9 @@
     6384
    ],
    "jp": "　　　　　　＜サポーター＞[n]　　　　　　主に回復や補助を担うロールです。[n]　　　　　　回復スキルや回復を補助するスキルに加え[n]　　　　　　魔法攻撃スキルも取得します。[n]　　　　　　＜コンダクター＞[n]　　　　　　戦略面に特化したロールです。[n]　　　　　　行動順を操作するスキルや条件によって[n]　　　　　　発動するトラップなどが使用できます。",
-   "en": "",
+   "en": "            <Supporter>[n]            A healing and aid Role.[n]            Learns healing, healing[n]            aids and magic attacks.[n]            <Conductor>[n]            The Role for strategy.[n]            Can shift turn order and[n]            set conditional traps.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_006655",
@@ -88,9 +88,9 @@
     7432
    ],
    "jp": "◆連携スキルについて◆[n]　　　　　　行動キャラクターとパーティーメンバーの[n]　　　　　　行動順が連続している時に使用できる攻撃[n]　　　　　　スキルです。[n]　　　　　　連携に参加したキャラクター全員のMPを[n]　　　　　　消費します。キャラクターが眠りや封印の[n]　　　　　　状態異常にかかっていたり、MPが足りない[n]　　　　　　場合はそこで連携が途切れてしまいます。",
-   "en": "",
+   "en": "About Link Skills[n]            Attack skills for party[n]            turns that are in a row.[n]            Each one who joins in[n]            pays MP. Sleep, Seal or[n]            a lack of MP on anyone's[n]            part breaks the Link at[n]            that point.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_006861",
@@ -99,9 +99,9 @@
     8480
    ],
    "jp": "　　　　　　連携に参加したキャラクターが多いほど[n]　　　　　　大きなダメージを与えることができますが[n]　　　　　　次に回ってくる行動順が遅くなります。[n]　　　　　　主人公を含めた状態で連携スキルを使用[n]　　　　　　すると、参加したヒロインの好感度が[n]　　　　　　上昇します。",
-   "en": "",
+   "en": "            The more who join, the[n]            greater the damage, but[n]            the later you go next.[n]            A Link with the Hero in[n]            it raises affection with[n]            the heroines who joined.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_0069f4",
@@ -110,9 +110,9 @@
     9528
    ],
    "jp": "◆①器スキルについて◆[n]　　　　　　　　　　　①器の力により、攻撃や防御に[n]　　　　　　　　　　　関連する様々な①器スキルを[n]　　　　　　　　　　　使用することができます。[n]　　　　　　　　　　　①器スキルの使用にはGPを消費[n]　　　　　　　　　　　します。",
-   "en": "",
+   "en": "About Sacred Treasure Skills[n]                      The power of Sacred[n]                      Treasures lets you[n]                      use many attack and[n]                      defense skills.[n]                      They cost GP.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_006b6d",
@@ -121,9 +121,9 @@
     10576
    ],
    "jp": "　　　　　　　　　　　必殺技は①器スキルの中でも、[n]　　　　　　　　　　　より強力な攻撃スキルです。[n]　　　　　　　　　　　個人で使用するものと複数人で[n]　　　　　　　　　　　使用するものがあります。[n]　　　　　　　　　　　複数人で使用するものは、参加[n]するキャラクターの行動順に関係なく使用できますが、[n]参加したキャラクター全員のGPを消費します。[n]参加したヒロインの好感度が上昇します。",
-   "en": "",
+   "en": "                      Special Attacks are[n]                      powerful Sacred[n]                      Treasure Skills.[n]                      Some need one user,[n]                      some need a group.[n]The latter ignore turn order,[n]cost GP from all who join, and[n]raise the heroines' affection.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_006da6",
@@ -132,9 +132,9 @@
     11624
    ],
    "jp": "◆衣心念身の儀（サイクロナイズ）について◆[n]　　　　　　　　　　　宿でヒロインと会話する時に[n]　　　　　　　　　　　好感度が一定値を超えていると[n]　　　　　　　　　　　発生するコミュニケーション[n]　　　　　　　　　　　イベントです。[n]　　　　　　　　　　　主人公がヒロインに①器の力を[n]送ることでヒロインの羽衣の力を解放することができ、[n]バトル中の羽衣の消滅段階を増やすことができます。",
-   "en": "",
+   "en": "About the Rite of Unification[n]                      At the inn, talk to[n]                      a heroine with high[n]                      affection. Send her[n]                      power from your[n]                      Sacred Treasure to[n]awaken her Robe. It then takes[n]more stages to fade in battle.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_006fde",
@@ -143,9 +143,9 @@
     12672
    ],
    "jp": "　　　　　　　　　　　方向キーの上下で①器の力を　[n]　　　　　　　　　　　送るポイントを決めて、[n]　　　　　　　　　　　○ボタンで決定してください。[n]　　　　　　　　　　　うまく①器の力を送ることが[n]　　　　　　　　　　　できるとヒロインの気持ちが[n]高揚し、画面にハートのエフェクトが広がります。[n]最大まで高揚するとヒロインが纏っていた羽衣が一段階[n]消滅します。バトル中の消滅段階も増えます。",
-   "en": "",
+   "en": "                      Press up or down to[n]                      aim your Sacred[n]                      Treasure's power.[n]                      Press O to confirm.[n]                      If it works, hearts[n]fill the screen as her mood[n]soars. At its peak, her Robe[n]vanishes a stage, battle too.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_00721f",
@@ -154,9 +154,9 @@
     13720
    ],
    "jp": "◆街の施設について◆[n]＜宿＞[n]　　　　　　　　　　　Gを支払うことで利用できます。　[n]　　　　　　　　　　　HP・MP・GP・状態異常が回復[n]　　　　　　　　　　　します。泊まる時にヒロインを[n]　　　　　　　　　　　選択して会話をすると、会話を[n]　　　　　　　　　　　したヒロインの好感度が上昇[n]します。新規の会話には　　　マークが表示されます。",
-   "en": "",
+   "en": "About Town Facilities[n]<Inn>[n]                      Pay G to stay.[n]                      Restores HP, MP, GP[n]                      and cures ailments.[n]                      Pick a heroine and[n]                      talk to raise her[n]affection. New talks:",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_00740c",
@@ -165,9 +165,9 @@
     14768
    ],
    "jp": "＜ショップ＞[n]アイテムやインナーの購入や売却、合成ができます。[n]＜神殿＞[n]　　　　　　　　　　　①器を強化できます。[n]　　　　　　　　　　　武器の威力や①器の防御力を[n]　　　　　　　　　　　上昇させたり、スキルを取得[n]　　　　　　　　　　　したりできます。[n]　　　　　　　　　　　強化には素材とGが必要です。",
-   "en": "",
+   "en": "<Shop> Buy, sell or combine[n]items and Innerwear.[n]<Temple>[n]                      Reinforce Sacred[n]                      Treasures with G[n]                      and materials for[n]                      more weapon power,[n]                      defense or skills.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_0075cc",
@@ -176,9 +176,9 @@
     15816
    ],
    "jp": "＜ギルド＞[n]様々な依頼をこなして報酬を受け取ることができます。[n]ストーリーの進行に関わるものには　　　　マークが[n]表示されます。[n]＜カフェ＞[n]街の人々と会話ができます。[n]ストーリーの進行に関わるものには　　　　マークが、[n]新規の会話には　　　マークが表示されます。",
-   "en": "",
+   "en": "<Guild>[n]Fulfill requests for rewards.[n]Requests tied to the story:[n][n]<Cafe>[n]Talk with the townspeople.[n]Talks tied to the story:[n]New talks:",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_00774c",
@@ -187,9 +187,9 @@
     16864
    ],
    "jp": "◆インナーについて◆[n]　　　　　　　　　　　ショップで購入したり合成する[n]　　　　　　　　　　　ことで入手できます。[n]　　　　　　　　　　　装備することで、属性耐性を[n]　　　　　　　　　　　変化させたり、スキルを発動[n]　　　　　　　　　　　させたりすることができます。[n]インナーには複数のキャラクターが共通で装備できる[n]ものと、各キャラクター専用のものがあります。",
-   "en": "",
+   "en": "About Innerwear[n]                      Get it by buying or[n]                      combining in shops.[n]                      Worn, it alters[n]                      element resistance[n]                      or triggers skills.[n]Some can be worn by several,[n]others by just one character.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_007962",
@@ -198,9 +198,9 @@
     17912
    ],
    "jp": "◆属性について◆[n]　　　　　　　　　属性には地・風・水・火・光・闇に[n]　　　　　　　　　加え、どの属性の影響も受けない[n]　　　　　　　　　無属性があります。[n]　　　　　　　　　地と風、水と火、光と闇が対関係と[n]　　　　　　　　　なっており、片方が強い場合はもう[n]　　　　　　　　　片方が弱くなります。[n]数値が大きいほど属性耐性が強いことを示しています。",
-   "en": "",
+   "en": "About Elements[n]                  Earth opposes Wind,[n]                  Water opposes Fire,[n]                  Light opposes Dark.[n]                  If one is strong, its[n]                  opposite is weak.[n]                  \"None\" is unaffected.[n]Higher means more resistance.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_007b66",
@@ -209,9 +209,9 @@
     18960
    ],
    "jp": "　　　　　　　　　バトルフィールドの属性効果は、[n]　　　　　　　　　全てのキャラクターに影響します。[n]↑の属性耐性がアップ、↓の属性耐性がダウンします。[n]＜ワンポイントアドバイス＞[n]ダンジョンごとに敵やバトルフィールドの属性の傾向が[n]異なります。敵の攻撃属性や弱点属性に合ったインナー[n]装備やロール配置にすることで、バトルを有利に進める[n]ことができるようになります。",
-   "en": "",
+   "en": "                  The field's elements[n]                  affect everyone.[n]Arrows show resistance up/down[n]<Quick Tip>[n]Enemy and field elements[n]vary by dungeon. Set Innerwear[n]and Roles to suit enemy attack[n]and weak elements for an edge.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_007d7f",
@@ -220,9 +220,9 @@
     20008
    ],
    "jp": "　　　　　　　　　　　敵のスキルや属性耐性などは、[n]　　　　　　　　　　　メインメニューのギャラリーに[n]　　　　　　　　　　　あるモンスター図鑑で確認する[n]　　　　　　　　　　　ことができます。[n]　　　　　　　　　　　バトル中もコマンド選択時に[n]△ボタンを押すことで属性耐性や状態異常耐性を確認[n]することができます。これらを活用してバトルが有利に[n]なるようなインナー装備やロール配置を考えましょう。",
-   "en": "",
+   "en": "                      View enemy skills,[n]                      resistances etc. in[n]                      the Gallery monster[n]                      encyclopedia.[n]                      In battle, when you[n]pick a command, press Triangle[n]to see resistances. Plan your[n]Innerwear and Roles with this.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_007fc8",
@@ -231,9 +231,9 @@
     21056
    ],
    "jp": "◆トラップについて◆[n]　　　　　　　　　　　コンダクタースキルの[n]　　　　　　　　　　　トラップは、スキルを使用した[n]　　　　　　　　　　　時にすぐに効果が発動される[n]　　　　　　　　　　　ものではありません。[n]　　　　　　　　　　　トラップを仕掛けておくと、[n]設定された条件を満たした時に効果が発動します。",
-   "en": "",
+   "en": "About Traps[n]                      The traps set by[n]                      Conductor Skills do[n]                      not go off at once[n]                      when used.[n]                      Once set, a trap[n]triggers on a set condition.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "tutorial_00818c",
@@ -242,9 +242,9 @@
     22104
    ],
    "jp": "　　　　　　　　　　　トラップには敵にダメージを[n]　　　　　　　　　　　与えるものや味方を回復する[n]　　　　　　　　　　　ものなどがあります。[n]　　　　　　　　　　　うまく利用できればバトルを[n]　　　　　　　　　　　有利に進めることができるかも[n]しれません。ただし敵がトラップを仕掛けてくる場合も[n]ありますので注意が必要です。",
-   "en": "",
+   "en": "                      Some traps damage[n]                      enemies, some heal[n]                      allies. Used well,[n]                      they may turn the[n]                      fight your way.[n]But beware: enemies may set[n]traps as well.",
    "box": "tutorial_page",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

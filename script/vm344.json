@@ -11,9 +11,9 @@
     340
    ],
    "jp": "いよいよ、俺たちの新生活の始まりだ！",
-   "en": "",
+   "en": "At last, our new life together begins!",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "レイン",
    "voice": 10018
   },
@@ -24,9 +24,9 @@
     384
    ],
    "jp": "ほんの些細な出来事でも、二人一緒だと",
-   "en": "",
+   "en": "Even the smallest things feel many times more fun when we're together, huh?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "レイン",
    "voice": 10019
   },
@@ -49,9 +49,9 @@
     436
    ],
    "jp": "んーっ、空気が美味しい！",
-   "en": "",
+   "en": "Mmm, the air's so good! Building our new home here was the perfect choice.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "レイン",
    "voice": 10081
   },
@@ -74,9 +74,9 @@
     486
    ],
    "jp": "こんな穏やかな時を過ごすことができる",
-   "en": "",
+   "en": "To think we can spend our days in such peace... It's like a dream...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "レイン",
    "voice": 10082
   },
@@ -99,9 +99,9 @@
     538
    ],
    "jp": "いい天気だ‥‥‥どこかへ出かけるのも",
-   "en": "",
+   "en": "Nice weather... Going out somewhere or just lazing around, both sound good.",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "レイン",
    "voice": 10137
   },
@@ -124,9 +124,9 @@
     588
    ],
    "jp": "当たり前に続く毎日が、すごく愛おしい",
-   "en": "",
+   "en": "Ordinary days, one after another, feel so precious. Ahh... I really am happy...",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "レイン",
    "voice": 10138
   },
@@ -149,9 +149,9 @@
     624
    ],
    "jp": "さて、何をして過ごそうか？",
-   "en": "",
+   "en": "Now then, what should we do today?",
    "box": "dialogue",
-   "status": "todo",
+   "status": "done",
    "speaker": "レイン"
   },
   {
@@ -161,9 +161,9 @@
     882
    ],
    "jp": "たまには朝食でも作るか",
-   "en": "",
+   "en": "Make breakfast for once",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm344_00097e",
@@ -172,9 +172,9 @@
     904
    ],
    "jp": "今日は掃除をしよう",
-   "en": "",
+   "en": "Do some cleaning today",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm344_00099a",
@@ -183,9 +183,9 @@
     926
    ],
    "jp": "街へ買い出しに行こう",
-   "en": "",
+   "en": "Go shopping in town",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm344_0009ba",
@@ -194,9 +194,9 @@
     948
    ],
    "jp": "ん、贈り物がとどいたぞ？",
-   "en": "",
+   "en": "Oh, did a gift arrive?",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm344_0009e0",
@@ -205,9 +205,9 @@
     998
    ],
    "jp": "まだ、眠いな‥‥‥",
-   "en": "",
+   "en": "Still sleepy...",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm344_0009fc",
@@ -216,9 +216,9 @@
     1020
    ],
    "jp": "気になってた本を読むぞ",
-   "en": "",
+   "en": "Read that book at last",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm344_000a1e",
@@ -227,9 +227,9 @@
     1042
    ],
    "jp": "おっ、いい匂い‥‥‥",
-   "en": "",
+   "en": "Ooh, something smells good",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm344_000a3e",
@@ -238,9 +238,9 @@
     1064
    ],
    "jp": "肩もんであげたら喜ぶかな",
-   "en": "",
+   "en": "Would she like a shoulder rub?",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm344_000a64",
@@ -249,9 +249,9 @@
     1102
    ],
    "jp": "ううん‥‥‥むにゃむにゃ‥‥‥",
-   "en": "",
+   "en": "Mmm... Mumble, mumble...",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm344_000a92",
@@ -260,9 +260,9 @@
     1124
    ],
    "jp": "今日はふたりで飲むか",
-   "en": "",
+   "en": "Drinks for two tonight",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm344_000ab2",
@@ -271,9 +271,9 @@
     1146
    ],
    "jp": "ちょっと用事を済ませて来よう",
-   "en": "",
+   "en": "Go run a quick errand",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "vm344_000ade",
@@ -282,9 +282,9 @@
     1168
    ],
    "jp": "雨だし、部屋で遊ぶかな",
-   "en": "",
+   "en": "It's raining. Play indoors",
    "box": "choice",
-   "status": "todo"
+   "status": "done"
   }
  ]
 }

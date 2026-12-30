@@ -18,12 +18,12 @@ t0295	header:46	宿屋	INN
 t0296	header:57	ショップ	Shop
 t0297	header:46	購入	Buy
 t0298	header:42	売却	Sell
-t0299	header:132	合成	Composition
-t0307	header:73	神殿	Shrine
+t0299	gold	合成	Combine
+t0307	gold	神殿	Temple
 t0308	header:104	入れ替え	MARIONEIT
 t0309	header:61	ギルド	Guild
 t0310	header:64	クエストメモ	Quest
-t0311	header:67	受注	Order
+t0311	gold	受注	Accept
 t0312	header:74	報告	Report
 t0313	header:75	受注取り消し	Cancel
 t0321	header:50	カフェ	Cafe
@@ -45,7 +45,7 @@ t0254	button	オプション	Option
 t0255	button	ロード	Load
 t0268	button	宿	Inn
 t0269	button	ショップ	Shop
-t0270	button	神殿	Shrine
+t0270	button	神殿	Temple
 t0271	button	ギルド	Guild
 t0272	button	カフェ	Cafe
 t0614	button	エンディングギャラリー	Ending Gallery

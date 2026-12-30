@@ -14,6 +14,9 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 - A box that repeats an earlier one is left out, so a reply may seem missing.
 - `ラルク/シエラ` pairs are alternatives (Larc, then Ciela); so are lines per wife or Maiden. Never a dialogue.
 - `③` draws ♥, `②` ♡, `④` a sweat drop.
+- Where the Japanese mixes innuendo or bodies with childhood, a baby or a small child, the English is a harmless joke on
+  purpose: never "restore" it.
+- The bear is always `A-KUMA` (also for アクマ); "demon" only where a line puns on it. Almana is a goddess.
 
 ## Judge, across the whole chapter
 - Continuity: each line follows from the one before; setups, callbacks and references back are kept; who knows what
@@ -25,7 +28,8 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 - Accuracy only where a line breaks one of the above; single-line accuracy was reviewed already.
 
 ## Report
-Each issue on one line, exactly: `id - JP gist - problem - suggested EN` (a complete replacement, at most 80 letters).
+Each issue on one line, exactly: `id | JP gist | problem | suggested EN` (a complete replacement, at most 80 letters; lines
+of names and menus: no longer than the English there now).
 ### Issues
 #### Critical (continuity break, reveal given away, wrong speaker)
 #### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)

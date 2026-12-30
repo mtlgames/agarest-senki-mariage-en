@@ -29,9 +29,9 @@
     16
    ],
    "jp": "指定番号の会話はありません",
-   "en": "",
+   "en": "No conversation matches that number.",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "レイン",
    "lines": 1
   },
@@ -46,9 +46,9 @@
     652
    ],
    "jp": "冒険者",
-   "en": "",
+   "en": "Adventurer",
    "box": "dungeon1_speaker",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "dungeon1_000e6e",
@@ -57,9 +57,9 @@
     296
    ],
    "jp": "のわああぁぁぁ！！",
-   "en": "",
+   "en": "Nwaaaaagh!! Somebody heeelp meee!!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "冒険者"
   },
   {
@@ -81,9 +81,9 @@
     324
    ],
    "jp": "人が魔物に襲われてる！？　もしかして",
-   "en": "",
+   "en": "Monsters are attacking someone!? Could that be the adventurer from the request?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "パニーニャ"
   },
   {
@@ -105,9 +105,9 @@
     352
    ],
    "jp": "とにかく、助けよう！！",
-   "en": "",
+   "en": "Either way, let's help him!!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "レイン",
    "lines": 1
   },
@@ -118,9 +118,9 @@
     576
    ],
    "jp": "いやぁ～助かったぜ！　レンズ苔を探して",
-   "en": "",
+   "en": "Whew, you saved me! I was out looking for Lens Moss when monsters jumped me!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "冒険者"
   },
   {
@@ -142,9 +142,9 @@
     604
    ],
    "jp": "それにしても、あんたたち！",
-   "en": "",
+   "en": "But hey, I gotta say! You lot are pretty darn good!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "冒険者"
   },
   {
@@ -166,9 +166,9 @@
     632
    ],
    "jp": "未来の勇者たるこの俺でもヤバかった魔物を",
-   "en": "",
+   "en": "They had me in a pinch, and I'm a future Hero! That's a win worth bragging about!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "冒険者"
   },
   {
@@ -190,9 +190,9 @@
     660
    ],
    "jp": "はっはっは！じゃ、縁があったらまた会おう！",
-   "en": "",
+   "en": "Hahaha! Well, if fate wills it, we'll meet again! Farewell!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "冒険者"
   },
   {
@@ -214,9 +214,9 @@
     688
    ],
    "jp": "‥‥‥ははは",
-   "en": "",
+   "en": "...Hahaha. Well, I'm just glad we got to him in time.",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "レイン"
   },
   {
@@ -269,9 +269,9 @@
     3480
    ],
    "jp": "自称・勇者",
-   "en": "",
+   "en": "Would-Be Hero",
    "box": "dungeon1_speaker",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "dungeon1_001124",
@@ -280,9 +280,9 @@
     856
    ],
    "jp": "ひえぇぇ～！！",
-   "en": "",
+   "en": "Eeeeek!! C-Cold! I'm gonna freeze to death out here!!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -304,9 +304,9 @@
     884
    ],
    "jp": "やっぱり、にせ勇者のひとだったのだ",
-   "en": "",
+   "en": "Kunka knew it! It's the fake Hero man!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "薫華",
    "lines": 1
   },
@@ -317,9 +317,9 @@
     912
    ],
    "jp": "こりない人ね‥‥‥",
-   "en": "",
+   "en": "Some people never learn...",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "パニーニャ",
    "lines": 1
   },
@@ -330,9 +330,9 @@
     940
    ],
    "jp": "あきれてないで助けましょう！",
-   "en": "",
+   "en": "Stop rolling your eyes and help him!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ファルシア",
    "lines": 1
   },
@@ -343,9 +343,9 @@
     1136
    ],
    "jp": "いよぉ、兄弟！　また助けられちまったな！",
-   "en": "",
+   "en": "Yo, brother! Seems you saved me again!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者",
    "lines": 1
   },
@@ -356,9 +356,9 @@
     1164
    ],
    "jp": "ここは危険でいっぱいです",
-   "en": "",
+   "en": "This place is full of danger. You'd be better off going back to town.",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "レイン"
   },
   {
@@ -380,9 +380,9 @@
     1192
    ],
    "jp": "おいおい、バカ言っちゃいけないぜ！",
-   "en": "",
+   "en": "Whoa, whoa, don't talk nonsense! What kind of Hero runs away from danger!?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -404,9 +404,9 @@
     1220
    ],
    "jp": "すべての人々が平和に暮らせるようになるまで",
-   "en": "",
+   "en": "Until everyone can live in peace, my adventure goes on! And so, farewell!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -428,9 +428,9 @@
     1248
    ],
    "jp": "私たちもあの人を見習って",
-   "en": "",
+   "en": "We should follow his example and do our best, too.",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ファルシア"
   },
   {
@@ -452,9 +452,9 @@
     1276
    ],
    "jp": "あの人が無事でいられるうちに‥‥‥",
-   "en": "",
+   "en": "While he's still in one piece, that is...",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ファルシア",
    "lines": 1
   },
@@ -465,9 +465,9 @@
     1304
    ],
    "jp": "ファルシア‥‥‥",
-   "en": "",
+   "en": "Felicia... You just said something awful without batting an eye...",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "パニーニャ"
   },
   {
@@ -490,9 +490,9 @@
     1976
    ],
    "jp": "あららら？",
-   "en": "",
+   "en": "Oh my, my? Could that man be...",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "キュプラ"
   },
   {
@@ -516,9 +516,9 @@
     2004
    ],
    "jp": "のわぁぁぁぁ！！",
-   "en": "",
+   "en": "Nwaaaaagh!!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者",
    "lines": 1
   },
@@ -530,9 +530,9 @@
     2032
    ],
    "jp": "レイン君たちと張り合ってた",
-   "en": "",
+   "en": "Isn't that the Would-Be Hero who used to compete with Rain-kun and friends, hmm?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "キュプラ"
   },
   {
@@ -556,9 +556,9 @@
     2060
    ],
    "jp": "なん‥‥‥じゃと！？",
-   "en": "",
+   "en": "What... did you say!?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ドーズ",
    "lines": 1
   },
@@ -569,9 +569,9 @@
     1528
    ],
    "jp": "もしかして、すごい人なのかっ？",
-   "en": "",
+   "en": "Hold on, is he some kinda big shot?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "lines": 1
   },
@@ -583,9 +583,9 @@
     2116
    ],
    "jp": "見ればわかるであろう‥‥‥",
-   "en": "",
+   "en": "One look should tell you that...",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ドーズ",
    "lines": 1
   },
@@ -597,9 +597,9 @@
     2144
    ],
    "jp": "うわああぁぁ！！　わしが今ここで倒れたら",
-   "en": "",
+   "en": "Uwaaagh!! If I fall here and now, who's going to save the wooorld!?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -623,9 +623,9 @@
     2172
    ],
    "jp": "見てないで助けないと！",
-   "en": "",
+   "en": "Don't just watch, we've gotta help him!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "lines": 1
   },
@@ -637,9 +637,9 @@
     2256
    ],
    "jp": "大丈夫ですか？",
-   "en": "",
+   "en": "Are you all right?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "lines": 1
   },
@@ -651,9 +651,9 @@
     2284
    ],
    "jp": "ふぅ、ひどい目にあった‥‥‥苦節２０年",
-   "en": "",
+   "en": "Phew, what an ordeal... Twenty years of adventuring, and I nearly met my end!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -677,9 +677,9 @@
     2312
    ],
    "jp": "ん？　お嬢ちゃんたちの恰好、どこかで見た",
-   "en": "",
+   "en": "Hm? Those outfits, young ladies... Haven't I seen them somewhere before...?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -703,9 +703,9 @@
     2340
    ],
    "jp": "それどころか見覚えのある顔もおるような",
-   "en": "",
+   "en": "Come to think of it, I even see a face I know... Hmmm, must be my imagination!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -729,9 +729,9 @@
     2368
    ],
    "jp": "いやぁ、しかしお前たちなかなかやるのう！",
-   "en": "",
+   "en": "My, you youngsters are quite something!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者",
    "lines": 1
   },
@@ -743,9 +743,9 @@
     2396
    ],
    "jp": "あやつと競い合った‥‥‥",
-   "en": "",
+   "en": "It takes me right back to the days of my youth, when he and I were rivals!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -769,9 +769,9 @@
     2424
    ],
    "jp": "はっはっは！　では、さらばじゃ！",
-   "en": "",
+   "en": "Hahaha! Well then, farewell! If fate wills it, we'll meet again!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -795,9 +795,9 @@
     2452
    ],
    "jp": "あはは‥‥‥",
-   "en": "",
+   "en": "Ahaha...",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "lines": 1
   },
@@ -809,9 +809,9 @@
     2480
    ],
    "jp": "恐ろしく自己中心的な人でしたね‥‥‥",
-   "en": "",
+   "en": "That man was frightfully self-centered...",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "彩華",
    "lines": 1
   },
@@ -823,9 +823,9 @@
     2508
    ],
    "jp": "ある意味‥‥‥大物？",
-   "en": "",
+   "en": "In a way... a great man?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ピアディナ",
    "lines": 1
   },
@@ -836,9 +836,9 @@
     2088
    ],
    "jp": "もしかして、すごい人なのっ？",
-   "en": "",
+   "en": "Wait, is he actually somebody amazing?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "lines": 1
   },
@@ -850,9 +850,9 @@
     3096
    ],
    "jp": "のわあああぁぁ！！",
-   "en": "",
+   "en": "Nwaaaaagh!! Is this where my adventure ends!?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -876,9 +876,9 @@
     3124
    ],
    "jp": "ま　た　お　ま　え　か　！　？",
-   "en": "",
+   "en": "Not. You. Again!?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ピアディナ",
    "lines": 1
   },
@@ -890,9 +890,9 @@
     3152
    ],
    "jp": "しかし、娘の誕生日プレゼントの花だけは",
-   "en": "",
+   "en": "But I must bring home this flower for my daughter's birthday, no matter whaaat!!!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -916,9 +916,9 @@
     3180
    ],
    "jp": "‥‥‥",
-   "en": "",
+   "en": "...",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "lines": 1
   },
@@ -929,9 +929,9 @@
     2648
    ],
    "jp": "助太刀するぜ、勇者のおじさん！",
-   "en": "",
+   "en": "We've got your back, Mister Hero!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "lines": 1
   },
@@ -943,9 +943,9 @@
     3376
    ],
    "jp": "よくやった！　わしとお前、二人の勇者が",
-   "en": "",
+   "en": "Well done! With two Heroes like you and me joining forces, we're invincible!!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -969,9 +969,9 @@
     3404
    ],
    "jp": "おじさん、何もしてないじゃん‥‥‥",
-   "en": "",
+   "en": "You didn't do anything, though, mister...",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ジオレット",
    "lines": 1
   },
@@ -983,9 +983,9 @@
     3432
    ],
    "jp": "お前たちのような若き力が育っているのなら",
-   "en": "",
+   "en": "If young talents like you are coming up, then I can retire with an easy mind...",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -1009,9 +1009,9 @@
     3460
    ],
    "jp": "後は任せたぞ、次代の勇者よ！！",
-   "en": "",
+   "en": "I leave the rest to you, Hero of the next generation!! And so, farewell!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者"
   },
   {
@@ -1035,9 +1035,9 @@
     3488
    ],
    "jp": "わーっはっはっはっは！！",
-   "en": "",
+   "en": "Wahahahaha!!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "自称・勇者",
    "lines": 1
   },
@@ -1049,9 +1049,9 @@
     3516
    ],
    "jp": "最初から最後まで、クライマックスな男で",
-   "en": "",
+   "en": "From start to finish, that man was one long grand finale, I daresay...",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ドーズ"
   },
   {
@@ -1074,9 +1074,9 @@
     2984
    ],
    "jp": "いいんじゃないかな　これで、娘さんも",
-   "en": "",
+   "en": "I think it's for the best. His daughter won't have to worry anymore this way.",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {
@@ -1098,9 +1098,9 @@
     3208
    ],
    "jp": "助太刀するよ、勇者のおじさん！",
-   "en": "",
+   "en": "We're here to help, Mister Hero!",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ",
    "lines": 1
   },
@@ -1111,9 +1111,9 @@
     3544
    ],
    "jp": "うん　でもこれからは",
-   "en": "",
+   "en": "Yeah. But from now on, his daughter won't have to worry anymore, right?",
    "box": "dungeon1_line",
-   "status": "todo",
+   "status": "done",
    "speaker": "ラルク/シエラ"
   },
   {

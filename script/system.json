@@ -74,7 +74,7 @@
     ]
    ],
    "jp": "行動番号不正",
-   "en": "Invalid Action No.",
+   "en": "Invalid Action Number",
    "box": "system",
    "status": "done"
   },
@@ -458,7 +458,7 @@
     ]
    ],
    "jp": "耐",
-   "en": " Res ",
+   "en": "Resistance",
    "box": "system",
    "status": "done"
   },
@@ -799,7 +799,7 @@
     ]
    ],
    "jp": "武器の形態が一段階進化します",
-   "en": "Weapon form evolves a stage",
+   "en": "Weapon advances one stage",
    "box": "system",
    "status": "done"
   },
@@ -839,7 +839,7 @@
     ]
    ],
    "jp": "別に・・・・・・・",
-   "en": "Nothing much.......",
+   "en": "Nothing much...",
    "box": "system",
    "status": "done"
   },
@@ -2030,7 +2030,7 @@
     ]
    ],
    "jp": "戦闘員が泣いて帰ってきた…",
-   "en": "The trooper ran back crying...",
+   "en": "The grunt came back crying...",
    "box": "system",
    "status": "done"
   },
@@ -2058,9 +2058,9 @@
     ]
    ],
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_17fc28",
@@ -2350,7 +2350,7 @@
     ]
    ],
    "jp": "別に・・・・・・・",
-   "en": "Nothing much.......",
+   "en": "Nothing much...",
    "box": "system",
    "status": "done"
   },
@@ -2602,7 +2602,7 @@
     ]
    ],
    "jp": "HP,MP,状態異常が回復しました",
-   "en": "HP, MP and ailments restored",
+   "en": "HP, MP and ailments healed",
    "box": "system",
    "status": "done"
   },
@@ -2774,9 +2774,9 @@
     ]
    ],
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_180f60",
@@ -4312,9 +4312,9 @@
     ]
    ],
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182038",
@@ -4424,7 +4424,7 @@
     ]
    ],
    "jp": "モンスターの詳細を確認します。",
-   "en": "Check the details of monsters.",
+   "en": "View monster details.",
    "box": "system",
    "status": "done"
   },
@@ -4758,7 +4758,7 @@
     ]
    ],
    "jp": "行動番号不正",
-   "en": "Invalid Action No.",
+   "en": "Invalid Action Number",
    "box": "system",
    "status": "done"
   },
@@ -5233,9 +5233,9 @@
     ]
    ],
    "jp": "天変地異の調査",
-   "en": "",
+   "en": "Omens of Disaster",
    "box": "system",
-   "status": "todo"
+   "status": "done"
   },
   {
    "id": "system_182ce0",
@@ -5501,7 +5501,7 @@
     ]
    ],
    "jp": "」は受注していません",
-   "en": "\" is not accepted",
+   "en": "\" not yet accepted",
    "box": "system",
    "status": "done"
   },
@@ -6028,7 +6028,7 @@
     1657496
    ],
    "jp": "ジオレット　～ぎゅーっと幸せ～",
-   "en": "Geolette ~Huggy Happiness~",
+   "en": "Geolette ~Happiness in a Hug~",
    "box": "system",
    "status": "done"
   },
@@ -6186,7 +6186,7 @@
     1657556
    ],
    "jp": "クリアデータを保存するには320KB以上の[lf]空き容量が必要です。[lf]不要なセーブデータを削除しますか？",
-   "en": "Saving clear data requires at least[lf]320 KB of free space.[lf]Delete unneeded save data?",
+   "en": "Saving Clear Data requires at least[lf]320 KB of free space.[lf]Delete unneeded save data?",
    "box": "system",
    "status": "done"
   },
@@ -6197,7 +6197,7 @@
     1657560
    ],
    "jp": "クリアデータをセーブしておくと、[lf]「ＮＥＷ　ＧＡＭＥ」を選んだ時に[lf]データの一部を引き継いだ状態で[lf]ゲームを開始する事ができます。[lf][lf]クリアデータをセーブしますか？",
-   "en": "If you save clear data, choosing[lf]\"NEW GAME\" lets you start the game[lf]with part of that data[lf]carried over.[lf][lf]Save the clear data?",
+   "en": "If you save Clear Data, choosing[lf]\"NEW GAME\" lets you start the game[lf]with part of that data[lf]carried over.[lf][lf]Save the Clear Data?",
    "box": "system",
    "status": "done"
   },
@@ -6208,7 +6208,7 @@
     1657564
    ],
    "jp": "記録メディアにクリアデータ[lf]が見つかりました。[lf]クリアデータをロードすると、[lf]データの一部を引き継いだ状態で[lf]ゲームを開始する事ができます。[lf][lf]クリアデータをロードしますか？",
-   "en": "Clear data was found on the[lf]storage media.[lf]If you load the clear data, you can[lf]start the game with part of the data[lf]carried over.[lf][lf]Load the clear data?",
+   "en": "Clear Data was found on the[lf]storage media.[lf]If you load the Clear Data, you can[lf]start the game with part of the data[lf]carried over.[lf][lf]Load the Clear Data?",
    "box": "system",
    "status": "done"
   },
@@ -6219,7 +6219,7 @@
     1657568
    ],
    "jp": "このデータはクリアデータです。[lf]セーブデータを選択してください。",
-   "en": "This data is clear data.[lf]Please select save data.",
+   "en": "This is Clear Data.[lf]Please select save data.",
    "box": "system",
    "status": "done"
   },

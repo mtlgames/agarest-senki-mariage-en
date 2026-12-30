@@ -27,7 +27,7 @@ characters, one or two short sentences. Voice comes from word choice and rhythm,
 | Piadina | fragments, ‥‥‥, statements ending in ？, net slang | Deadpan scraps with a stray question mark: "Leave it... to Pia?" "Victory...?" Nicknames: Hero-kun/Hero-chan, Geo-tan, Sai-nyan, Tita-chin, Sis Cupra, Sis Doze, Bear Guy, Mr. Ham. Whole sentences when it is real. |
 | Titania | ですわ, ことよ, おーっほっほ | "Ohohoho!" Grand villainess that collapses when embarrassed. "Father". |
 | Yiris | ませぬ, なり, そなた | Elevated and quiet, no thee/thou. Raw in vm499. |
-| Hiogi | わし, じゃ, くだされ, 婿殿 | Courtly old master: "my boy", "Sir Rain". |
+| Hiogi | わし, じゃ, くだされ, 婿殿 | Courtly old master: "my boy", "Rain-dono". |
 | Administrator | 我, 汝, 「視る」 | Stone-like, short formal clauses. |
 | Troupe elders | じゃ, 婿殿 | Cackling old folk: "eh?", "back in my day". |
 | Townspeople | per label | Match the label: farmer, nun, child, scholar. |

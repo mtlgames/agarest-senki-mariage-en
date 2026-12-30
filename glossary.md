@@ -34,7 +34,7 @@ Spellings follow the 2019 PC release (Steam achievements and store page), docs/d
 | リフル | Riffle | - | F. Lemurorian fairy, the thief Shuffle | Lifre, Rifle |
 | ティタニア | Titania | - | F. moon elf, 2nd boss of BUTCHER, Riberos's daughter | - |
 | ペルチェ | Pelche | - | F. small child; later Eclipse's vessel | Peltier |
-| Ａ－ＫＵＭＡ / アクマ | A-KUMA / Akuma / demon | - | bear-shaped butler automaton; アクマ also puns on "demon" | - |
+| Ａ－ＫＵＭＡ / アクマ | A-KUMA / demon | - | bear-shaped butler automaton; A-KUMA for アクマ too, "demon" only where a line puns on it | - |
 | ノーヴァ | Nova | - | boss: 怒り/憤怒の = the Wrathful | - |
 | ルグレ | Regret | - | boss: 恨み/怨嗟の = the Rancorous | - |
 | エギーユ | Aiguille | - | boss: 嘆き/慨嘆の = the Lamenting | - |
@@ -70,6 +70,7 @@ Dungeon names follow the PC release's achievements where they name them.
 | 奈落の顎 / アギト | Hell Maw | - | official | - |
 | ラスタ・バレー | Raster Valley | - | official | Rasta |
 | メルネ湖沼 | Meren Marsh | - | official | - |
+| ネコリス | Nekoris | - | monster (cat + squirrel) | Nekolis |
 | ズーラ砂漠 | Zula Desert | - | official | - |
 | ラウエア山 | Mt. Rauea | - | official "Rauea Mountain" | Lauea |
 | 堕ちたる聖域 | Fell Sanctum | - | official; 虹の聖域 = Rainbow Sanctum | - |

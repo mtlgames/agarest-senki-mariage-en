@@ -14,7 +14,9 @@ Return the report as your final message; the controller saves it.
 - A dialogue box holds two lines of 42 letters: tight wording is fine, lost information is not.
 - `ラルク/シエラ` lines come in pairs, Larc's version then Ciela's; wives and Maidens have variants. Not a dialogue.
 - `③` draws ♥, `②` ♡, `④` a sweat drop. Honorifics stay.
-- Suggestive lines are kept as playful as the original, never more explicit.
+- Suggestive lines are kept as playful as the original, never more explicit. Where the Japanese mixes innuendo or bodies with
+  childhood, a baby or a small child, the English is a harmless joke on purpose: never "restore" it.
+- The bear is always `A-KUMA` (also for アクマ); "demon" only where a line puns on it. Almana is a goddess.
 
 ## Judge
 - Accuracy: mistranslation, omission, addition, wrong speaker or addressee, reversed meaning. Quote the JP and say

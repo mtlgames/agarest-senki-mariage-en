@@ -22,7 +22,7 @@
     88
    ],
    "jp": "自分の風耐性が50以上の時、MPが毎ターン10％回復する",
-   "en": "When own Wind resistance is 50 or higher, restores 10% MP every turn",
+   "en": "Restores 10% MP each turn if your Wind resistance is 50 or higher",
    "box": "db19_description",
    "status": "done"
   },
@@ -44,7 +44,7 @@
     168
    ],
    "jp": "自分の火耐性が50以上の時、与ダメージが50％上昇する",
-   "en": "When own Fire resistance is 50 or higher, damage dealt rises by 50%",
+   "en": "Raises damage dealt by 50% if your Fire resistance is 50 or higher",
    "box": "db19_description",
    "status": "done"
   },
@@ -66,7 +66,7 @@
     248
    ],
    "jp": "自分の地耐性が50以上の時、被ダメージが30％減少する",
-   "en": "When own Earth resistance is 50 or higher, damage taken drops by 30%",
+   "en": "Reduces damage taken by 30% if your Earth resistance is 50 or higher",
    "box": "db19_description",
    "status": "done"
   },
@@ -88,7 +88,7 @@
     328
    ],
    "jp": "自分の水耐性が50以上の時、次の行動までの待ち時間が20％減少する",
-   "en": "When own Water resistance is 50 or higher, wait for next turn drops by 20%",
+   "en": "Cuts turn wait time by 20% if your Water resistance is 50 or higher",
    "box": "db19_description",
    "status": "done"
   },
@@ -220,7 +220,7 @@
     968
    ],
    "jp": "毒の沼地が通行可能になる",
-   "en": "Allows passage through poison swamps",
+   "en": "Allows passage through Poison Swamps",
    "box": "db19_description",
    "status": "done"
   },
@@ -242,7 +242,7 @@
     1048
    ],
    "jp": "炎の道が通行可能になる",
-   "en": "Allows passage over flaming paths",
+   "en": "Allows passage over Flaming Paths",
    "box": "db19_description",
    "status": "done"
   },
@@ -264,7 +264,7 @@
     1128
    ],
    "jp": "凍った道が通行可能になる",
-   "en": "Allows passage over frozen paths",
+   "en": "Allows passage over Frozen Paths",
    "box": "db19_description",
    "status": "done"
   },
@@ -286,7 +286,7 @@
     1208
    ],
    "jp": "電気が流れる道が通行可能になる",
-   "en": "Allows passage over electrified paths",
+   "en": "Allows passage over Electrified Paths",
    "box": "db19_description",
    "status": "done"
   },
@@ -464,7 +464,7 @@
     1768
    ],
    "jp": "攻撃のクリティカル率が上昇する",
-   "en": "Raises the critical rate of attacks",
+   "en": "Raises critical hit chance",
    "box": "db19_description",
    "status": "done"
   },
@@ -508,7 +508,7 @@
     1928
    ],
    "jp": "通常攻撃後、同じ敵に対して一定確率で再度通常攻撃を行う",
-   "en": "After a normal attack, chance to normal attack the same enemy again",
+   "en": "A normal attack may trigger a second normal attack on the same enemy",
    "box": "db19_description",
    "status": "done"
   },
@@ -618,7 +618,7 @@
     2328
    ],
    "jp": "味方の通常攻撃後、行動順に関係なく低確率で通常攻撃で攻撃する",
-   "en": "Low chance to follow an ally's normal attack with one, in any turn order",
+   "en": "Low chance to follow an ally's normal attack with your own, even out of turn",
    "box": "db19_description",
    "status": "done"
   },
@@ -926,7 +926,7 @@
     3768
    ],
    "jp": "攻撃を受けた時、クリティカルが発生しない",
-   "en": "Attacks received never deal critical hits",
+   "en": "Incoming attacks cannot score critical hits",
    "box": "db19_description",
    "status": "done"
   },
@@ -1302,7 +1302,7 @@
     6088
    ],
    "jp": "仲間が瀕死状態になると低確率で行動順が先頭に割り込む[n]自身が瀕死状態や行動順が先頭のときは効果は発生しない",
-   "en": "When an ally is near death, low chance to move to the front of[n]the turn order. No effect if near death or already first yourself.",
+   "en": "When an ally nears death, you may move first.[n]No effect if you're near death or already first.",
    "box": "db19_description",
    "status": "done"
   },
@@ -1720,7 +1720,7 @@
     7448
    ],
    "jp": "自分以外の味方2人以上が瀕死以上の時に一定確率で発生[n]サポータースキルの回復効果が味方全員対象となる",
-   "en": "May trigger when 2 or more other allies are near death or worse.[n]The healing of Supporter skills then affects all allies.",
+   "en": "May trigger when 2 or more other allies are near death or worse.[n]Supporter skills then heal all allies.",
    "box": "db19_description",
    "status": "done"
   },
@@ -1944,7 +1944,7 @@
     8728
    ],
    "jp": "攻撃を受けた時、低確率で攻撃者の待ち時間を倍にする",
-   "en": "When attacked, low chance to double the attacker's wait time",
+   "en": "When attacked, you have a small chance to double the attacker's wait time",
    "box": "db19_description",
    "status": "done"
   },
@@ -1966,7 +1966,7 @@
     8808
    ],
    "jp": "自分以外の味方2人以上が瀕死以上の時に一定確率で発生[n]味方全員を行動状態にし、かつ自分は連続で行動できる",
-   "en": "May trigger when 2 or more other allies are near death or worse.[n]Readies all allies to act and lets you act repeatedly in a row.",
+   "en": "May trigger when 2 or more other allies are near death or worse.[n]Readies all allies and lets you take consecutive turns.",
    "box": "db19_description",
    "status": "done"
   },
@@ -1988,7 +1988,7 @@
     8888
    ],
    "jp": "バトル後のアイテム入手率が上昇する",
-   "en": "Raises the rate of obtaining items after battle",
+   "en": "Increases the chance of finding items after battle",
    "box": "db19_description",
    "status": "done"
   },
@@ -2142,7 +2142,7 @@
     9448
    ],
    "jp": "神に匹敵する力を持たないもの以外からの攻撃とパラメータダウンを[n]受け付けない",
-   "en": "Immune to attacks and stat reductions from any who lack power[n]rivaling that of a god",
+   "en": "Immune to attacks and stat reductions from those whose power[n]rivals that of a god",
    "box": "db19_description",
    "status": "done"
   },

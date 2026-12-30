@@ -69,6 +69,15 @@ def header(image, arg, en):
     return Image.fromarray(data)
 
 
+def gold(image, arg, en):
+    """A header whose English is ours, in the style of the game's own."""
+    out = Image.new("RGBA", image.size, CLEAR)
+    cover = mask(image.size, en[0], (3, 2, image.width - 4, 29), ITALIC, 25, align="l")
+    paint(out, glow(grown(cover), 0.8, 1.2), (92, 46, 18))
+    paint(out, cover, gradient([(255, 252, 238), (255, 242, 200), (252, 196, 100), (236, 146, 44)], 7, 24, image.height))
+    return out
+
+
 def button(image, arg, en):
     out = Image.new("RGBA", image.size, CLEAR)
     cover = mask(image.size, en[0], (3, 0, 114, 24), ITALIC, 17, align="l", valign="m")
