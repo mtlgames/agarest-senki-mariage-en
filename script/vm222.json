@@ -1,0 +1,789 @@
+{
+ "sources": [
+  "00.DAT[222]"
+ ],
+ "pool": 1670,
+ "entries": [
+  {
+   "id": "vm222_000688",
+   "offset": 1672,
+   "ptr": [
+    440
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0006b4",
+   "offset": 1716,
+   "ptr": [
+    468
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0006e2",
+   "offset": 1762,
+   "ptr": [
+    496
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000708",
+   "offset": 1800,
+   "ptr": [
+    524
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000736",
+   "offset": 1846,
+   "ptr": [
+    554
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000764",
+   "offset": 1892,
+   "ptr": [
+    584
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_00078a",
+   "offset": 1930,
+   "ptr": [
+    614
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0007b8",
+   "offset": 1976,
+   "ptr": [
+    724
+   ],
+   "jp": "パニーニャ、ちょっと聞いていいかな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0007ec",
+   "offset": 2028,
+   "ptr": [
+    746
+   ],
+   "jp": "なぁに、真面目な顔して？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000812",
+   "offset": 2066,
+   "ptr": [
+    760
+   ],
+   "jp": "パニーニャが、羽衣の乙女になったきっかけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000850",
+   "offset": 2128,
+   "ptr": [
+    768
+   ],
+   "jp": "聞かせてほしいんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_00086c",
+   "offset": 2156,
+   "ptr": [
+    800
+   ],
+   "jp": "むぅ‥‥‥ついに、その話題に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000898",
+   "offset": 2200,
+   "ptr": [
+    808
+   ],
+   "jp": "触れられちゃったかぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0008c0",
+   "offset": 2240,
+   "ptr": [
+    822
+   ],
+   "jp": "興味本位で聞いただけだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0008e8",
+   "offset": 2280,
+   "ptr": [
+    830
+   ],
+   "jp": "無理に話さなくたっていいんだぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000916",
+   "offset": 2326,
+   "ptr": [
+    852
+   ],
+   "jp": "別にそこまでデリケートな話じゃないわよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000950",
+   "offset": 2384,
+   "ptr": [
+    860
+   ],
+   "jp": "ただ、今になって思い返すとね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_00097c",
+   "offset": 2428,
+   "ptr": [
+    874
+   ],
+   "jp": "若さゆえのアレとかで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_00099c",
+   "offset": 2460,
+   "ptr": [
+    882
+   ],
+   "jp": "ちょっぴり恥ずかしいってだけよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0009ca",
+   "offset": 2506,
+   "ptr": [
+    896
+   ],
+   "jp": "そ、そうなのか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0009ea",
+   "offset": 2538,
+   "ptr": [
+    918
+   ],
+   "jp": "まあ、レインにはいつか話しておこうと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000a22",
+   "offset": 2594,
+   "ptr": [
+    926
+   ],
+   "jp": "思ってたから、いい機会かもね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000a4e",
+   "offset": 2638,
+   "ptr": [
+    940
+   ],
+   "jp": "私はね‥‥‥自分が「乙女」になるって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000a86",
+   "offset": 2694,
+   "ptr": [
+    948
+   ],
+   "jp": "あらかじめ、知っていた変わり種なの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000aba",
+   "offset": 2746,
+   "ptr": [
+    962
+   ],
+   "jp": "そうなのか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000ad0",
+   "offset": 2768,
+   "ptr": [
+    976
+   ],
+   "jp": "うん、精霊たちが予知して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000af6",
+   "offset": 2806,
+   "ptr": [
+    984
+   ],
+   "jp": "「報せて」くれたのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000b16",
+   "offset": 2838,
+   "ptr": [
+    998
+   ],
+   "jp": "びっくりもしたけど、昔の私って、妙に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000b4e",
+   "offset": 2894,
+   "ptr": [
+    1006
+   ],
+   "jp": "生真面目な性格だったから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000b7c",
+   "offset": 2940,
+   "ptr": [
+    1020
+   ],
+   "jp": "え！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000b86",
+   "offset": 2950,
+   "ptr": [
+    1052
+   ],
+   "jp": "‥‥‥話、やめちゃうわよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000bae",
+   "offset": 2990,
+   "ptr": [
+    1066
+   ],
+   "jp": "いや、ゴメン‥‥‥続けてくれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000bda",
+   "offset": 3034,
+   "ptr": [
+    1106
+   ],
+   "jp": "コホン！　とにかく、昔の私はそれを深刻に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000c18",
+   "offset": 3096,
+   "ptr": [
+    1114
+   ],
+   "jp": "受け止めて、密かに鍛錬を始めたのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000c4c",
+   "offset": 3148,
+   "ptr": [
+    1128
+   ],
+   "jp": "戦い方とか魔術とか、生きていくための知恵や",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000c8c",
+   "offset": 3212,
+   "ptr": [
+    1136
+   ],
+   "jp": "世界の色々な知識を学んだりとか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000cc4",
+   "offset": 3268,
+   "ptr": [
+    1158
+   ],
+   "jp": "「旅団」はうってつけの場所だったわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000cf8",
+   "offset": 3320,
+   "ptr": [
+    1166
+   ],
+   "jp": "本当にたくさんのことを学べたもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000d2a",
+   "offset": 3370,
+   "ptr": [
+    1180
+   ],
+   "jp": "でもって‥‥‥自信をつけた私は、実戦で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000d64",
+   "offset": 3428,
+   "ptr": [
+    1188
+   ],
+   "jp": "それを試すために、魔物退治の旅に出たのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000da2",
+   "offset": 3490,
+   "ptr": [
+    1202
+   ],
+   "jp": "それが前に言ってた、ひとりで魔物と戦う旅",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000de0",
+   "offset": 3552,
+   "ptr": [
+    1210
+   ],
+   "jp": "をしてたってヤツか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000e06",
+   "offset": 3590,
+   "ptr": [
+    1234
+   ],
+   "jp": "いやあ、思い返すと恥ずかしいよねぇ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000e3e",
+   "offset": 3646,
+   "ptr": [
+    1242
+   ],
+   "jp": "おかしな使命感に燃えちゃってさぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000e70",
+   "offset": 3696,
+   "ptr": [
+    1272
+   ],
+   "jp": "でもね、そのおかげで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000e98",
+   "offset": 3736,
+   "ptr": [
+    1286
+   ],
+   "jp": "「旅団」が魔物に襲われた時、私は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000eca",
+   "offset": 3786,
+   "ptr": [
+    1294
+   ],
+   "jp": "みんなを守ることができたの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000ef2",
+   "offset": 3826,
+   "ptr": [
+    1308
+   ],
+   "jp": "その時、イーリスさまのお告げを受けて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000f2a",
+   "offset": 3882,
+   "ptr": [
+    1316
+   ],
+   "jp": "「羽衣」を初めてまとうことになった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000f5e",
+   "offset": 3934,
+   "ptr": [
+    1338
+   ],
+   "jp": "これが、私が「乙女」になるまでのお話よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000f98",
+   "offset": 3992,
+   "ptr": [
+    1352
+   ],
+   "jp": "なんていうか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000fb4",
+   "offset": 4020,
+   "ptr": [
+    1360
+   ],
+   "jp": "やっぱ、パニーニャはすごいな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_000fe0",
+   "offset": 4064,
+   "ptr": [
+    1374
+   ],
+   "jp": "いつかそうなるってわかっていても、努力を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_00101e",
+   "offset": 4126,
+   "ptr": [
+    1382
+   ],
+   "jp": "続けるなんて、なかなかできないことだぜ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_001058",
+   "offset": 4184,
+   "ptr": [
+    1406
+   ],
+   "jp": "なに言ってるのやら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_00107e",
+   "offset": 4222,
+   "ptr": [
+    1414
+   ],
+   "jp": "「勇者」さまだって、同じでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0010b0",
+   "offset": 4272,
+   "ptr": [
+    1428
+   ],
+   "jp": "お父さまたちの遺志を継いで、今日まで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0010e8",
+   "offset": 4328,
+   "ptr": [
+    1436
+   ],
+   "jp": "ひたすら修行を積んできたんじゃない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_00111c",
+   "offset": 4380,
+   "ptr": [
+    1450
+   ],
+   "jp": "あ、そうか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_001136",
+   "offset": 4406,
+   "ptr": [
+    1458
+   ],
+   "jp": "当たり前すぎて、忘れてた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_001164",
+   "offset": 4452,
+   "ptr": [
+    1480
+   ],
+   "jp": "まったく‥‥‥まあ、私の場合も同じよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_00119c",
+   "offset": 4508,
+   "ptr": [
+    1488
+   ],
+   "jp": "当たり前のことを、当たり前にしてただけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0011d6",
+   "offset": 4566,
+   "ptr": [
+    1502
+   ],
+   "jp": "だから「乙女」になるってことに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_001204",
+   "offset": 4612,
+   "ptr": [
+    1510
+   ],
+   "jp": "特別な気概とかはなかったワケ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_001230",
+   "offset": 4656,
+   "ptr": [
+    1524
+   ],
+   "jp": "つまんなくて、ごめんなさいね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_00125c",
+   "offset": 4700,
+   "ptr": [
+    1538
+   ],
+   "jp": "いや、聞かせてもらってよかったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_00128e",
+   "offset": 4750,
+   "ptr": [
+    1552
+   ],
+   "jp": "まあ、首尾よく魔①を倒したらさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0012bc",
+   "offset": 4796,
+   "ptr": [
+    1560
+   ],
+   "jp": "今まで、はりきりすぎちゃってたぶんだけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_0012f6",
+   "offset": 4854,
+   "ptr": [
+    1592
+   ],
+   "jp": "のんびりダラダラ過ごしたいなぁ‥‥‥って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_001334",
+   "offset": 4916,
+   "ptr": [
+    1600
+   ],
+   "jp": "今のところは、それが今後の野望ね♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm222_001368",
+   "offset": 4968,
+   "ptr": [
+    1614
+   ],
+   "jp": "ははっ、パニーニャらしいな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

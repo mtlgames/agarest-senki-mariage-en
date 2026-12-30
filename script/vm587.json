@@ -1,0 +1,404 @@
+{
+ "sources": [
+  "00.DAT[587]"
+ ],
+ "pool": 3256,
+ "entries": [
+  {
+   "id": "vm587_000cba",
+   "offset": 3258,
+   "ptr": [
+    2408
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000ce6",
+   "offset": 3302,
+   "ptr": [
+    2436
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000d14",
+   "offset": 3348,
+   "ptr": [
+    2464
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000d3a",
+   "offset": 3386,
+   "ptr": [
+    2492
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000d68",
+   "offset": 3432,
+   "ptr": [
+    2522
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000d96",
+   "offset": 3478,
+   "ptr": [
+    2552
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000dbc",
+   "offset": 3516,
+   "ptr": [
+    2582
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000dea",
+   "offset": 3562,
+   "ptr": [
+    2694
+   ],
+   "jp": "ん？　勇者くんの服‥‥‥シミついてる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000e24",
+   "offset": 3620,
+   "ptr": [
+    2718
+   ],
+   "jp": "ああ、これか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000e40",
+   "offset": 3648,
+   "ptr": [
+    2726
+   ],
+   "jp": "洗っても、なんか落ちなくってさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000e6e",
+   "offset": 3694,
+   "ptr": [
+    2742
+   ],
+   "jp": "そういう時は‥‥‥ピアに、お任せ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000ea2",
+   "offset": 3746,
+   "ptr": [
+    2758
+   ],
+   "jp": "「旅団」の女は、洗濯に命を賭ける",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000ed4",
+   "offset": 3796,
+   "ptr": [
+    2766
+   ],
+   "jp": "　ぶっちゃけ‥‥‥匠の領域？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000f00",
+   "offset": 3840,
+   "ptr": [
+    2782
+   ],
+   "jp": "でも‥‥‥さすがにこれは無理だろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000f34",
+   "offset": 3892,
+   "ptr": [
+    2790
+   ],
+   "jp": "時間もたってるし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000f56",
+   "offset": 3926,
+   "ptr": [
+    2824
+   ],
+   "jp": "問題ない‥‥‥だいじょうぶだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000f84",
+   "offset": 3972,
+   "ptr": [
+    2884
+   ],
+   "jp": "ん‥‥‥乾いた‥‥‥ほら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000fac",
+   "offset": 4012,
+   "ptr": [
+    2908
+   ],
+   "jp": "すげぇ！？　綺麗に落ちてるっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_000fda",
+   "offset": 4058,
+   "ptr": [
+    2932
+   ],
+   "jp": "ふっふっふ‥‥‥劇的なビフォーでアフター♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_00101a",
+   "offset": 4122,
+   "ptr": [
+    2948
+   ],
+   "jp": "どうやったんだ？　魔法とか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_001046",
+   "offset": 4166,
+   "ptr": [
+    2964
+   ],
+   "jp": "ううん、魔法は不使用‥‥‥化学の勝利？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_001080",
+   "offset": 4224,
+   "ptr": [
+    2980
+   ],
+   "jp": "アンモニア水と重曹を混ぜ混ぜして、シミに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_0010be",
+   "offset": 4286,
+   "ptr": [
+    2988
+   ],
+   "jp": "塗っては、火であぶって乾かして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_0010f6",
+   "offset": 4342,
+   "ptr": [
+    3004
+   ],
+   "jp": "それから一晩、つけ置きしといて洗った",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_00112e",
+   "offset": 4398,
+   "ptr": [
+    3012
+   ],
+   "jp": "結果は‥‥‥ご覧のありさまだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_001160",
+   "offset": 4448,
+   "ptr": [
+    3028
+   ],
+   "jp": "すごいもんだなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_00117a",
+   "offset": 4474,
+   "ptr": [
+    3044
+   ],
+   "jp": "汚れた直後だったら、灰汁の上澄みを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_0011ae",
+   "offset": 4526,
+   "ptr": [
+    3052
+   ],
+   "jp": "使って洗うと、もっと簡単にできる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_0011e2",
+   "offset": 4578,
+   "ptr": [
+    3068
+   ],
+   "jp": "ははは、めんどくさがりの俺には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_001210",
+   "offset": 4624,
+   "ptr": [
+    3076
+   ],
+   "jp": "なかなか真似できそうにないけどな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_001242",
+   "offset": 4674,
+   "ptr": [
+    3104
+   ],
+   "jp": "なら‥‥‥勇者くんの汚れ物は、みんな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_00127a",
+   "offset": 4730,
+   "ptr": [
+    3112
+   ],
+   "jp": "ピアが、洗ってあげようか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_0012a2",
+   "offset": 4770,
+   "ptr": [
+    3136
+   ],
+   "jp": "い、いいよっ！？　恥ずかしいし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_0012da",
+   "offset": 4826,
+   "ptr": [
+    3172
+   ],
+   "jp": "恥ずかしいシミだって、心をこめて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_00130c",
+   "offset": 4876,
+   "ptr": [
+    3180
+   ],
+   "jp": "ゴシゴシしてあげるのに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm587_001338",
+   "offset": 4920,
+   "ptr": [
+    3196
+   ],
+   "jp": "だからぁ、そーいうこと言うなってば！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

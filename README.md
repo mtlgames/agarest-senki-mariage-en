@@ -47,6 +47,9 @@ python -X utf8 build.py                                # -> build/agarest_mariag
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
+The full extraction checks also need the original plaintext `work/re/EBOOT.ELF` from this disc revision.
+See [Text extraction](docs/re/text.md#4-extraction-and-verification) for its hash, the dump command and the script format.
+
 ## Support
 
 If you enjoy this translation, you can support my work on Ko-fi:

@@ -1,0 +1,64 @@
+{
+ "sources": [
+  "02.DAT[736][0]"
+ ],
+ "pool": 5812,
+ "entries": [
+  {
+   "id": "map736_0016b4",
+   "offset": 5812,
+   "ptr": [
+    180
+   ],
+   "jp": "槍氷連峰麓",
+   "en": "",
+   "box": "map736_area",
+   "status": "todo"
+  },
+  {
+   "id": "map736_0016c4",
+   "offset": 5828,
+   "ptr": [
+    1940,
+    4052
+   ],
+   "jp": "エリア2へ",
+   "en": "",
+   "box": "map736_area",
+   "status": "todo"
+  },
+  {
+   "id": "map736_0016d2",
+   "offset": 5842,
+   "ptr": [
+    2116
+   ],
+   "jp": "エリア1へ",
+   "en": "",
+   "box": "map736_area",
+   "status": "todo"
+  },
+  {
+   "id": "map736_0016e0",
+   "offset": 5856,
+   "ptr": [
+    3172
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map736_area",
+   "status": "todo"
+  },
+  {
+   "id": "map736_0016ed",
+   "offset": 5869,
+   "ptr": [
+    3876
+   ],
+   "jp": "エリア3へ",
+   "en": "",
+   "box": "map736_area",
+   "status": "todo"
+  }
+ ]
+}

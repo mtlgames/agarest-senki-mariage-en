@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "00.DAT[109]"
+ ],
+ "pool": 440,
+ "entries": [
+  {
+   "id": "vm109_0001ba",
+   "offset": 442,
+   "ptr": [
+    360
+   ],
+   "jp": "いや、無理だってば‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm109_0001e0",
+   "offset": 480,
+   "ptr": [
+    368
+   ],
+   "jp": "これって多分、魔法が関係してるもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm109_000214",
+   "offset": 532,
+   "ptr": [
+    382
+   ],
+   "jp": "‥‥‥だとしら、これは普通の手段じゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm109_00024c",
+   "offset": 588,
+   "ptr": [
+    390
+   ],
+   "jp": "何ともできそうにないな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

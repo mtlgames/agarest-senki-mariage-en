@@ -1,0 +1,701 @@
+{
+ "sources": [
+  "00.DAT[200]"
+ ],
+ "pool": 4746,
+ "entries": [
+  {
+   "id": "vm200_00128c",
+   "offset": 4748,
+   "ptr": [
+    2912
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0012b8",
+   "offset": 4792,
+   "ptr": [
+    2940
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0012e6",
+   "offset": 4838,
+   "ptr": [
+    2968
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_00130c",
+   "offset": 4876,
+   "ptr": [
+    2996
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_00133a",
+   "offset": 4922,
+   "ptr": [
+    3026
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001368",
+   "offset": 4968,
+   "ptr": [
+    3056
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_00138e",
+   "offset": 5006,
+   "ptr": [
+    3086
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0013bc",
+   "offset": 5052,
+   "ptr": [
+    3208
+   ],
+   "jp": "ファルシア、ちょっといいか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0013e8",
+   "offset": 5096,
+   "ptr": [
+    3216
+   ],
+   "jp": "‥‥‥って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0013f8",
+   "offset": 5112,
+   "ptr": [
+    3264
+   ],
+   "jp": "っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001402",
+   "offset": 5122,
+   "ptr": [
+    3408
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001410",
+   "offset": 5136,
+   "ptr": [
+    3430
+   ],
+   "jp": "‥‥‥‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_00142c",
+   "offset": 5164,
+   "ptr": [
+    3452
+   ],
+   "jp": "え、えーっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001448",
+   "offset": 5192,
+   "ptr": [
+    3474
+   ],
+   "jp": "っきゃああぁ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001468",
+   "offset": 5224,
+   "ptr": [
+    3614
+   ],
+   "jp": "のわぷっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_00147c",
+   "offset": 5244,
+   "ptr": [
+    3636
+   ],
+   "jp": "バカっ！　バカバカバカバカぁ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0014b4",
+   "offset": 5300,
+   "ptr": [
+    3658
+   ],
+   "jp": "ごっ、ごめんっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0014d0",
+   "offset": 5328,
+   "ptr": [
+    3736
+   ],
+   "jp": "（まさか、着替え中だったなんて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001508",
+   "offset": 5384,
+   "ptr": [
+    3744
+   ],
+   "jp": "　っていうか‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001528",
+   "offset": 5416,
+   "ptr": [
+    3768
+   ],
+   "jp": "（ちっちゃかった頃とは、やっぱ、身体つき",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001566",
+   "offset": 5478,
+   "ptr": [
+    3776
+   ],
+   "jp": "　とか、見違えちゃってたよな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_00159e",
+   "offset": 5534,
+   "ptr": [
+    3790
+   ],
+   "jp": "（全体的に、こう‥‥‥ふっくらしていて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0015d8",
+   "offset": 5592,
+   "ptr": [
+    3798
+   ],
+   "jp": "　柔らかそうな、丸みを帯びていて‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001616",
+   "offset": 5654,
+   "ptr": [
+    3812
+   ],
+   "jp": "（湯上がりで、ほかほかしていて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001644",
+   "offset": 5700,
+   "ptr": [
+    3820
+   ],
+   "jp": "　肌も、ほんのり桜色でさ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001676",
+   "offset": 5750,
+   "ptr": [
+    3834
+   ],
+   "jp": "（おいしそう、っていうか‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0016a8",
+   "offset": 5800,
+   "ptr": [
+    3858
+   ],
+   "jp": "（‥‥‥って、いかんいかん！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0016d4",
+   "offset": 5844,
+   "ptr": [
+    3866
+   ],
+   "jp": "　おかしなコトを考えるな、俺っ！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_00170c",
+   "offset": 5900,
+   "ptr": [
+    3888
+   ],
+   "jp": "とりあえず、ちゃんと謝らないとな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_00173e",
+   "offset": 5950,
+   "ptr": [
+    3896
+   ],
+   "jp": "ぶつけられた枕も、返しとかないとだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001776",
+   "offset": 6006,
+   "ptr": [
+    3926
+   ],
+   "jp": "も、もう‥‥‥入ってもいいかな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0017a4",
+   "offset": 6052,
+   "ptr": [
+    3934
+   ],
+   "jp": "ファルシア？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0017b8",
+   "offset": 6072,
+   "ptr": [
+    3990
+   ],
+   "jp": "ふぁ、ファルシアさーん？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0017e4",
+   "offset": 6116,
+   "ptr": [
+    4070
+   ],
+   "jp": "‥‥‥‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001800",
+   "offset": 6144,
+   "ptr": [
+    4092
+   ],
+   "jp": "え、えーっと？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001816",
+   "offset": 6166,
+   "ptr": [
+    4114
+   ],
+   "jp": "‥‥‥座ってください",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001836",
+   "offset": 6198,
+   "ptr": [
+    4136
+   ],
+   "jp": "いや、その‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001850",
+   "offset": 6224,
+   "ptr": [
+    4158
+   ],
+   "jp": "お座りください、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001870",
+   "offset": 6256,
+   "ptr": [
+    4166
+   ],
+   "jp": "言ってるんですっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_00188c",
+   "offset": 6284,
+   "ptr": [
+    4188
+   ],
+   "jp": "あ、うん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0018a2",
+   "offset": 6306,
+   "ptr": [
+    4220
+   ],
+   "jp": "ベッドの隣にじゃなくって、床の上っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0018da",
+   "offset": 6362,
+   "ptr": [
+    4242
+   ],
+   "jp": "はっ、はいぃ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0018fa",
+   "offset": 6394,
+   "ptr": [
+    4298
+   ],
+   "jp": "それは、きちんとドアノブを確認して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_00192e",
+   "offset": 6446,
+   "ptr": [
+    4306
+   ],
+   "jp": "いなかった私も、うっかりしてたけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001962",
+   "offset": 6498,
+   "ptr": [
+    4328
+   ],
+   "jp": "だからって、普通、ノックする時に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001994",
+   "offset": 6548,
+   "ptr": [
+    4336
+   ],
+   "jp": "気づくのが当然ってものでしょう！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0019c8",
+   "offset": 6600,
+   "ptr": [
+    4358
+   ],
+   "jp": "‥‥‥で、見たんですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_0019ee",
+   "offset": 6638,
+   "ptr": [
+    4380
+   ],
+   "jp": "なにが‥‥‥って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001a10",
+   "offset": 6672,
+   "ptr": [
+    4388
+   ],
+   "jp": "い、言わせないでくださいっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001a3e",
+   "offset": 6718,
+   "ptr": [
+    4410
+   ],
+   "jp": "ど・こ・ま・で・見・た・の・か",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001a6c",
+   "offset": 6764,
+   "ptr": [
+    4418
+   ],
+   "jp": "‥‥‥って、聞いてるんですっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001a9e",
+   "offset": 6814,
+   "ptr": [
+    4440
+   ],
+   "jp": "‥‥‥本当に？　イーリスさまに誓って？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001ad8",
+   "offset": 6872,
+   "ptr": [
+    4462
+   ],
+   "jp": "ウソついてたら‥‥‥お仕置きですよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001b10",
+   "offset": 6928,
+   "ptr": [
+    4484
+   ],
+   "jp": "ふむ、よろしいそこまで言うのなら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001b42",
+   "offset": 6978,
+   "ptr": [
+    4492
+   ],
+   "jp": "事故ってことで、目を瞑って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001b74",
+   "offset": 7028,
+   "ptr": [
+    4514
+   ],
+   "jp": "え？　い、色っぽかった‥‥‥って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001ba6",
+   "offset": 7078,
+   "ptr": [
+    4536
+   ],
+   "jp": "バカぁーっ！？　やっぱり、しっかり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001bda",
+   "offset": 7130,
+   "ptr": [
+    4544
+   ],
+   "jp": "見てるじゃないですかぁーっ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001c0e",
+   "offset": 7182,
+   "ptr": [
+    4566
+   ],
+   "jp": "エッチ！　スケベ！　猛省なさぁ～いっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001c4c",
+   "offset": 7244,
+   "ptr": [
+    4644
+   ],
+   "jp": "あは、ははは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001c6c",
+   "offset": 7276,
+   "ptr": [
+    4658
+   ],
+   "jp": "（怒りっぷりは‥‥‥やっぱ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001c9e",
+   "offset": 7326,
+   "ptr": [
+    4666
+   ],
+   "jp": "　昔と、変わってなかった‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm200_001cd0",
+   "offset": 7376,
+   "ptr": [
+    4690
+   ],
+   "jp": "（‥‥‥がくっ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

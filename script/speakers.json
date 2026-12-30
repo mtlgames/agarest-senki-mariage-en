@@ -1,0 +1,380 @@
+{
+ "sources": [
+  "02.DAT[59][0]",
+  "02.DAT[64][0]",
+  "02.DAT[68][0]"
+ ],
+ "pool": 10284,
+ "entries": [
+  {
+   "id": "speakers_00282c",
+   "offset": 10284,
+   "ptr": [
+    4
+   ],
+   "jp": "？？？",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002836",
+   "offset": 10294,
+   "ptr": [
+    44
+   ],
+   "jp": "レイン",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002840",
+   "offset": 10304,
+   "ptr": [
+    164
+   ],
+   "jp": "ファルシア",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002850",
+   "offset": 10320,
+   "ptr": [
+    284
+   ],
+   "jp": "薫華",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002857",
+   "offset": 10327,
+   "ptr": [
+    404
+   ],
+   "jp": "パニーニャ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002867",
+   "offset": 10343,
+   "ptr": [
+    524,
+    604,
+    684
+   ],
+   "jp": "ラルク",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002871",
+   "offset": 10353,
+   "ptr": [
+    764,
+    844,
+    924
+   ],
+   "jp": "シエラ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_00287b",
+   "offset": 10363,
+   "ptr": [
+    1004
+   ],
+   "jp": "ジオレット",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_00288b",
+   "offset": 10379,
+   "ptr": [
+    1124
+   ],
+   "jp": "彩華",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002892",
+   "offset": 10386,
+   "ptr": [
+    1244
+   ],
+   "jp": "ピアディナ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_0028a2",
+   "offset": 10402,
+   "ptr": [
+    1364
+   ],
+   "jp": "キュプラ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_0028af",
+   "offset": 10415,
+   "ptr": [
+    1444,
+    1484
+   ],
+   "jp": "ドーズ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_0028b9",
+   "offset": 10425,
+   "ptr": [
+    1524,
+    1564,
+    1804
+   ],
+   "jp": "リフル",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_0028c3",
+   "offset": 10435,
+   "ptr": [
+    1604
+   ],
+   "jp": "ティタニア",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_0028d3",
+   "offset": 10451,
+   "ptr": [
+    1684
+   ],
+   "jp": "ペルチェ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_0028e0",
+   "offset": 10464,
+   "ptr": [
+    1764
+   ],
+   "jp": "Ａ－ＫＵＭＡ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_0028f3",
+   "offset": 10483,
+   "ptr": [
+    2004,
+    2204
+   ],
+   "jp": "ノーヴァ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002900",
+   "offset": 10496,
+   "ptr": [
+    2044,
+    2244
+   ],
+   "jp": "ルグレ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_00290a",
+   "offset": 10506,
+   "ptr": [
+    2084,
+    2284
+   ],
+   "jp": "エギーユ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002917",
+   "offset": 10519,
+   "ptr": [
+    2124,
+    2164,
+    2324,
+    2364
+   ],
+   "jp": "魔①エクリプス",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_00292d",
+   "offset": 10541,
+   "ptr": [
+    2404
+   ],
+   "jp": "首領・リベロス",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002943",
+   "offset": 10563,
+   "ptr": [
+    2444
+   ],
+   "jp": "隊長・パストラム",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_00295c",
+   "offset": 10588,
+   "ptr": [
+    2484
+   ],
+   "jp": "ブッチャー戦闘員",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002975",
+   "offset": 10613,
+   "ptr": [
+    2524
+   ],
+   "jp": "リベロス",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_002982",
+   "offset": 10626,
+   "ptr": [
+    2764,
+    2884,
+    2924,
+    2964,
+    3004,
+    3044,
+    3084,
+    3124,
+    3164,
+    3204,
+    3244,
+    3284,
+    3324,
+    3364,
+    3404,
+    3444,
+    3484,
+    3524,
+    3564,
+    3604,
+    3644,
+    3684,
+    3724,
+    3764,
+    3804,
+    3844,
+    3884,
+    3924,
+    3964,
+    4004,
+    4044,
+    4084,
+    4124,
+    4164,
+    4204,
+    4244,
+    4284,
+    4324,
+    4364,
+    4404,
+    4444,
+    4484,
+    4524,
+    4564,
+    4604,
+    4644,
+    4684,
+    4724,
+    4764,
+    4804,
+    4844,
+    4884,
+    4924,
+    4964,
+    5004,
+    5044,
+    5084,
+    5124,
+    5164,
+    5204,
+    5244,
+    5284,
+    5324,
+    5364,
+    5404,
+    5444,
+    5484,
+    5524,
+    5564,
+    5604,
+    5644
+   ],
+   "jp": "リザーブ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  },
+  {
+   "id": "speakers_00298f",
+   "offset": 10639,
+   "ptr": [
+    2804,
+    2844
+   ],
+   "jp": "簡易会話キャラ",
+   "en": "",
+   "box": "speakers_name",
+   "status": "todo"
+  }
+ ]
+}

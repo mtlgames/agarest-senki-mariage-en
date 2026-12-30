@@ -1,0 +1,404 @@
+{
+ "sources": [
+  "00.DAT[206]"
+ ],
+ "pool": 1470,
+ "entries": [
+  {
+   "id": "vm206_0005c0",
+   "offset": 1472,
+   "ptr": [
+    598
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_0005ec",
+   "offset": 1516,
+   "ptr": [
+    626
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_00061a",
+   "offset": 1562,
+   "ptr": [
+    654
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000640",
+   "offset": 1600,
+   "ptr": [
+    682
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_00066e",
+   "offset": 1646,
+   "ptr": [
+    712
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_00069c",
+   "offset": 1692,
+   "ptr": [
+    742
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_0006c2",
+   "offset": 1730,
+   "ptr": [
+    772
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_0006f0",
+   "offset": 1776,
+   "ptr": [
+    882
+   ],
+   "jp": "ファルシア、あのさ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000716",
+   "offset": 1814,
+   "ptr": [
+    924
+   ],
+   "jp": "は‥‥‥ひっ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000736",
+   "offset": 1846,
+   "ptr": [
+    938
+   ],
+   "jp": "どうしたんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_00074c",
+   "offset": 1868,
+   "ptr": [
+    960
+   ],
+   "jp": "あ‥‥‥えーと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_00076c",
+   "offset": 1900,
+   "ptr": [
+    974
+   ],
+   "jp": "何だよ　俺、何かしたのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000794",
+   "offset": 1940,
+   "ptr": [
+    998
+   ],
+   "jp": "何かしたんじゃなくて‥‥‥その‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_0007cc",
+   "offset": 1996,
+   "ptr": [
+    1012
+   ],
+   "jp": "何かついてるとか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_0007e8",
+   "offset": 2024,
+   "ptr": [
+    1026
+   ],
+   "jp": "そ、そういうのでもなくて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000816",
+   "offset": 2070,
+   "ptr": [
+    1040
+   ],
+   "jp": "なあ、何かあるならちゃんと言ってくれよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000850",
+   "offset": 2128,
+   "ptr": [
+    1062
+   ],
+   "jp": "あうぅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000864",
+   "offset": 2148,
+   "ptr": [
+    1076
+   ],
+   "jp": "でないと、何か悪いことしてるんじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000898",
+   "offset": 2200,
+   "ptr": [
+    1084
+   ],
+   "jp": "ないかって不安になるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_0008ba",
+   "offset": 2234,
+   "ptr": [
+    1108
+   ],
+   "jp": "う、うう‥‥‥そ、そのぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_0008e8",
+   "offset": 2280,
+   "ptr": [
+    1140
+   ],
+   "jp": "開けっぱなしっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000902",
+   "offset": 2306,
+   "ptr": [
+    1154
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_00090a",
+   "offset": 2314,
+   "ptr": [
+    1206
+   ],
+   "jp": "はっ、早く言ってくれよぉ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000936",
+   "offset": 2358,
+   "ptr": [
+    1230
+   ],
+   "jp": "そんなの無理に決まってる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_00095c",
+   "offset": 2396,
+   "ptr": [
+    1238
+   ],
+   "jp": "じゃないですか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000978",
+   "offset": 2424,
+   "ptr": [
+    1262
+   ],
+   "jp": "ズボンの‥‥‥ま、前とか‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_0009aa",
+   "offset": 2474,
+   "ptr": [
+    1270
+   ],
+   "jp": "恥ずかしくて言えませんよぉ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_0009d8",
+   "offset": 2520,
+   "ptr": [
+    1284
+   ],
+   "jp": "だ‥‥‥だろうけどさっ、このまま外に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000a10",
+   "offset": 2576,
+   "ptr": [
+    1292
+   ],
+   "jp": "出かけてたらとんでもないことに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000a48",
+   "offset": 2632,
+   "ptr": [
+    1306
+   ],
+   "jp": "う、ううっ‥‥‥それは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000a74",
+   "offset": 2676,
+   "ptr": [
+    1338
+   ],
+   "jp": "でも、女の子の気持ちもわかってください！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000ab2",
+   "offset": 2738,
+   "ptr": [
+    1352
+   ],
+   "jp": "そういうのを指摘するのって、死ぬほど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000aea",
+   "offset": 2794,
+   "ptr": [
+    1360
+   ],
+   "jp": "恥ずかしいんですから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000b12",
+   "offset": 2834,
+   "ptr": [
+    1392
+   ],
+   "jp": "で、できるだけ戸締まりを確認してから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000b4a",
+   "offset": 2890,
+   "ptr": [
+    1400
+   ],
+   "jp": "出歩くようにしてくださいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm206_000b76",
+   "offset": 2934,
+   "ptr": [
+    1414
+   ],
+   "jp": "はい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

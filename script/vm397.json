@@ -1,0 +1,954 @@
+{
+ "sources": [
+  "00.DAT[397]"
+ ],
+ "pool": 3024,
+ "entries": [
+  {
+   "id": "vm397_000bd2",
+   "offset": 3026,
+   "ptr": [
+    814
+   ],
+   "jp": "ここは通行止めじゃ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000bf2",
+   "offset": 3058,
+   "ptr": [
+    822
+   ],
+   "jp": "さあ、ひき返せ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000c0c",
+   "offset": 3084,
+   "ptr": [
+    862
+   ],
+   "jp": "ちょっと待った！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000c26",
+   "offset": 3110,
+   "ptr": [
+    870
+   ],
+   "jp": "あんた、いったい何者だよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000c52",
+   "offset": 3154,
+   "ptr": [
+    890
+   ],
+   "jp": "ちょっと待った！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000c6c",
+   "offset": 3180,
+   "ptr": [
+    898
+   ],
+   "jp": "あんた、いったい何者なの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000c98",
+   "offset": 3224,
+   "ptr": [
+    922
+   ],
+   "jp": "なんじゃい、ヤブから棒に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000cc6",
+   "offset": 3270,
+   "ptr": [
+    950
+   ],
+   "jp": "街の人から聞いてるぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000ce6",
+   "offset": 3302,
+   "ptr": [
+    958
+   ],
+   "jp": "このあたりに強盗団が出没していて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000d18",
+   "offset": 3352,
+   "ptr": [
+    978
+   ],
+   "jp": "街の人から聞いてるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000d38",
+   "offset": 3384,
+   "ptr": [
+    986
+   ],
+   "jp": "このあたりに強盗団が出没していて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000d6a",
+   "offset": 3434,
+   "ptr": [
+    1002
+   ],
+   "jp": "その根城が森の中にあるんじゃないか、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000da8",
+   "offset": 3496,
+   "ptr": [
+    1018
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000dbc",
+   "offset": 3516,
+   "ptr": [
+    1054
+   ],
+   "jp": "補足‥‥‥街の人たちは、ここを通行止めに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000dfa",
+   "offset": 3578,
+   "ptr": [
+    1062
+   ],
+   "jp": "なんてしてない‥‥‥確認済み？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000e28",
+   "offset": 3624,
+   "ptr": [
+    1120
+   ],
+   "jp": "貴方はいったい、なんのつもりで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000e56",
+   "offset": 3670,
+   "ptr": [
+    1128
+   ],
+   "jp": "こんなことをしているんですか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000e88",
+   "offset": 3720,
+   "ptr": [
+    1152
+   ],
+   "jp": "‥‥‥ぶひっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000e9c",
+   "offset": 3740,
+   "ptr": [
+    1188
+   ],
+   "jp": "ぶひっ、ぶひひひひ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000ec4",
+   "offset": 3780,
+   "ptr": [
+    1196
+   ],
+   "jp": "ブヒハハハハハハハハ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000ef0",
+   "offset": 3824,
+   "ptr": [
+    1356
+   ],
+   "jp": "か、皮が剥けたぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000f16",
+   "offset": 3862,
+   "ptr": [
+    1394
+   ],
+   "jp": "落ち着いて！　あれは変装で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000f3e",
+   "offset": 3902,
+   "ptr": [
+    1402
+   ],
+   "jp": "あいつらの十八番なの！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000f60",
+   "offset": 3936,
+   "ptr": [
+    1460
+   ],
+   "jp": "十八番って‥‥‥キュプラ殿、あいつの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000f98",
+   "offset": 3992,
+   "ptr": [
+    1468
+   ],
+   "jp": "正体をご存じなのですか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000fc0",
+   "offset": 4032,
+   "ptr": [
+    1504
+   ],
+   "jp": "ええ、よく知っているわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_000fec",
+   "offset": 4076,
+   "ptr": [
+    1564
+   ],
+   "jp": "よもや、生き残っておったとは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001018",
+   "offset": 4120,
+   "ptr": [
+    1572
+   ],
+   "jp": "思いもせなんだがな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00103e",
+   "offset": 4158,
+   "ptr": [
+    1588
+   ],
+   "jp": "「BUTCHER」行動隊長",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001058",
+   "offset": 4184,
+   "ptr": [
+    1596
+   ],
+   "jp": "ハイオークのパストラム！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00107e",
+   "offset": 4222,
+   "ptr": [
+    1656
+   ],
+   "jp": "ブハハハハハッ！　ひさしいなァ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0010b0",
+   "offset": 4272,
+   "ptr": [
+    1664
+   ],
+   "jp": "先代「勇者」の供の者たちよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0010d8",
+   "offset": 4312,
+   "ptr": [
+    1680
+   ],
+   "jp": "よもや、こんな場所で出くわすとは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00110a",
+   "offset": 4362,
+   "ptr": [
+    1688
+   ],
+   "jp": "思いもせなんだぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001124",
+   "offset": 4388,
+   "ptr": [
+    1726
+   ],
+   "jp": "「BUTCHER」って、たしか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00114e",
+   "offset": 4430,
+   "ptr": [
+    1734
+   ],
+   "jp": "　世界征服を企む、悪の秘密結社で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001180",
+   "offset": 4480,
+   "ptr": [
+    1762
+   ],
+   "jp": "でも、父さんたちに「首領」を倒されて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0011b8",
+   "offset": 4536,
+   "ptr": [
+    1770
+   ],
+   "jp": "壊滅したんじゃなかったのか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0011e6",
+   "offset": 4582,
+   "ptr": [
+    1790
+   ],
+   "jp": "でも、パパたちに「首領」を倒されて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00121a",
+   "offset": 4634,
+   "ptr": [
+    1798
+   ],
+   "jp": "壊滅したんじゃなかったの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001246",
+   "offset": 4678,
+   "ptr": [
+    1826
+   ],
+   "jp": "いかにも‥‥‥前「首領」たるリベロスは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001280",
+   "offset": 4736,
+   "ptr": [
+    1834
+   ],
+   "jp": "ズーラ砂漠の奥底へと沈んだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0012b2",
+   "offset": 4786,
+   "ptr": [
+    1850
+   ],
+   "jp": "だが‥‥‥「BUTCHER」は滅びず！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0012de",
+   "offset": 4830,
+   "ptr": [
+    1858
+   ],
+   "jp": "新たな「首領」と共に、力を蓄え続け",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001312",
+   "offset": 4882,
+   "ptr": [
+    1874
+   ],
+   "jp": "素晴らしき「NEO-BUTCHER」として",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00133c",
+   "offset": 4924,
+   "ptr": [
+    1882
+   ],
+   "jp": "世界征服の作戦を開始したのだッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001370",
+   "offset": 4976,
+   "ptr": [
+    1950
+   ],
+   "jp": "なんですって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00138a",
+   "offset": 5002,
+   "ptr": [
+    2000
+   ],
+   "jp": "つまるところ、懲りもせず、敗残兵が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0013be",
+   "offset": 5054,
+   "ptr": [
+    2008
+   ],
+   "jp": "再起しようと旗をあげたわけですか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0013f0",
+   "offset": 5104,
+   "ptr": [
+    2044
+   ],
+   "jp": "とってつけた感、ぷんぷんの名前",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00141e",
+   "offset": 5150,
+   "ptr": [
+    2052
+   ],
+   "jp": "‥‥‥ダメっぽい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00143a",
+   "offset": 5178,
+   "ptr": [
+    2112
+   ],
+   "jp": "おおむね同意じゃが、気は抜くでない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00146e",
+   "offset": 5230,
+   "ptr": [
+    2120
+   ],
+   "jp": "見た目は、あんな連中ではあるがな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0014a0",
+   "offset": 5280,
+   "ptr": [
+    2136
+   ],
+   "jp": "世界征服を企む、その執念だけは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0014ce",
+   "offset": 5326,
+   "ptr": [
+    2144
+   ],
+   "jp": "侮れんものがあるぞよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0014ee",
+   "offset": 5358,
+   "ptr": [
+    2194
+   ],
+   "jp": "それだけではないぞ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00150e",
+   "offset": 5390,
+   "ptr": [
+    2230
+   ],
+   "jp": "当代の「勇者」は‥‥‥貴様かァ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001542",
+   "offset": 5442,
+   "ptr": [
+    2268
+   ],
+   "jp": "‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001552",
+   "offset": 5458,
+   "ptr": [
+    2284
+   ],
+   "jp": "我が親友であり、恩人たるリベロスを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001586",
+   "offset": 5510,
+   "ptr": [
+    2292
+   ],
+   "jp": "破滅に追いやった、貴様の父親への恨みは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0015c0",
+   "offset": 5568,
+   "ptr": [
+    2320
+   ],
+   "jp": "息子である貴様を討つことによって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0015f2",
+   "offset": 5618,
+   "ptr": [
+    2328
+   ],
+   "jp": "晴らさせてもらうぞッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001618",
+   "offset": 5656,
+   "ptr": [
+    2348
+   ],
+   "jp": "娘である貴様を討つことによって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001646",
+   "offset": 5702,
+   "ptr": [
+    2356
+   ],
+   "jp": "晴らさせてもらうぞッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00166c",
+   "offset": 5740,
+   "ptr": [
+    2384
+   ],
+   "jp": "な！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001676",
+   "offset": 5750,
+   "ptr": [
+    2444
+   ],
+   "jp": "それってば、逆恨みじゃないか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0016a8",
+   "offset": 5800,
+   "ptr": [
+    2480
+   ],
+   "jp": "やかましいわッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0016c4",
+   "offset": 5828,
+   "ptr": [
+    2496
+   ],
+   "jp": "その一念にすがり、我らは耐えがたきを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0016fc",
+   "offset": 5884,
+   "ptr": [
+    2504
+   ],
+   "jp": "耐えて、生き延びてきたのだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00172e",
+   "offset": 5934,
+   "ptr": [
+    2528
+   ],
+   "jp": "戦闘員の野郎どもッ、出てこいやァ～ッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001768",
+   "offset": 5992,
+   "ptr": [
+    2552
+   ],
+   "jp": "ブヒイイィィ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001788",
+   "offset": 6024,
+   "ptr": [
+    2576
+   ],
+   "jp": "あったまきたっ！　そういうことなら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0017bc",
+   "offset": 6076,
+   "ptr": [
+    2584
+   ],
+   "jp": "ボクは受けて立っちゃうぞっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0017ea",
+   "offset": 6122,
+   "ptr": [
+    2644
+   ],
+   "jp": "是非もなし、ですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001806",
+   "offset": 6150,
+   "ptr": [
+    2708
+   ],
+   "jp": "クソぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00181c",
+   "offset": 6172,
+   "ptr": [
+    2728
+   ],
+   "jp": "そんな‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001832",
+   "offset": 6194,
+   "ptr": [
+    2784
+   ],
+   "jp": "勇者くん、気持ちはわかるけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00185e",
+   "offset": 6238,
+   "ptr": [
+    2792
+   ],
+   "jp": "この場は‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_00187a",
+   "offset": 6266,
+   "ptr": [
+    2820
+   ],
+   "jp": "勇者ちゃん、気持ちはわかるけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0018a8",
+   "offset": 6312,
+   "ptr": [
+    2828
+   ],
+   "jp": "この場は‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0018c4",
+   "offset": 6340,
+   "ptr": [
+    2856
+   ],
+   "jp": "ああ、わかってるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_0018e0",
+   "offset": 6368,
+   "ptr": [
+    2876
+   ],
+   "jp": "うん、わかってる‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001902",
+   "offset": 6402,
+   "ptr": [
+    2936
+   ],
+   "jp": "「NEO-BUTCHER」め‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001920",
+   "offset": 6432,
+   "ptr": [
+    2944
+   ],
+   "jp": "望みどおり、俺が相手になるぞ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001952",
+   "offset": 6482,
+   "ptr": [
+    2964
+   ],
+   "jp": "「NEO-BUTCHER」め‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm397_001970",
+   "offset": 6512,
+   "ptr": [
+    2972
+   ],
+   "jp": "望みどおり、相手になってあげるわ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

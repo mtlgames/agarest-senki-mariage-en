@@ -1,0 +1,591 @@
+{
+ "sources": [
+  "00.DAT[274]"
+ ],
+ "pool": 4724,
+ "entries": [
+  {
+   "id": "vm274_001276",
+   "offset": 4726,
+   "ptr": [
+    3872
+   ],
+   "jp": "うわぁ、お花が咲いてる！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_00129c",
+   "offset": 4764,
+   "ptr": [
+    3886
+   ],
+   "jp": "森で暮らしてると、こういうので",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0012ca",
+   "offset": 4810,
+   "ptr": [
+    3894
+   ],
+   "jp": "季節を感じられていいよなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0012f2",
+   "offset": 4850,
+   "ptr": [
+    3916
+   ],
+   "jp": "昔　花冠をどのくらい早く作れるかで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001326",
+   "offset": 4902,
+   "ptr": [
+    3924
+   ],
+   "jp": "競争したよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_00133c",
+   "offset": 4924,
+   "ptr": [
+    3938
+   ],
+   "jp": "ああ、強引にやらされたっけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001364",
+   "offset": 4964,
+   "ptr": [
+    3946
+   ],
+   "jp": "手先の器用さじゃ勝てないのにな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001392",
+   "offset": 5010,
+   "ptr": [
+    3960
+   ],
+   "jp": "そんなこと言わないで、ねえ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0013ba",
+   "offset": 5050,
+   "ptr": [
+    3968
+   ],
+   "jp": "もう一度やってみない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0013dc",
+   "offset": 5084,
+   "ptr": [
+    3982
+   ],
+   "jp": "うーん‥‥‥あ、そうだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001402",
+   "offset": 5122,
+   "ptr": [
+    3996
+   ],
+   "jp": "本気で競争なら、なにか賭けようぜ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001436",
+   "offset": 5174,
+   "ptr": [
+    4004
+   ],
+   "jp": "そしたら、俺もやる気が出るし♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001464",
+   "offset": 5220,
+   "ptr": [
+    4028
+   ],
+   "jp": "いいよ？　花冠作るのだったら、私が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001498",
+   "offset": 5272,
+   "ptr": [
+    4036
+   ],
+   "jp": "負けるはずないもん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0014b4",
+   "offset": 5300,
+   "ptr": [
+    4050
+   ],
+   "jp": "じゃあ、勝ったほうが負けたほうに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0014e6",
+   "offset": 5350,
+   "ptr": [
+    4058
+   ],
+   "jp": "ひとつだけ命令できるってことで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001514",
+   "offset": 5396,
+   "ptr": [
+    4082
+   ],
+   "jp": "うん‥‥‥それじゃあ、いくよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001542",
+   "offset": 5442,
+   "ptr": [
+    4090
+   ],
+   "jp": "よーい‥‥‥どんっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001562",
+   "offset": 5474,
+   "ptr": [
+    4150
+   ],
+   "jp": "う、うそぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_00157c",
+   "offset": 5500,
+   "ptr": [
+    4158
+   ],
+   "jp": "私が負けちゃうなんて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0015a4",
+   "offset": 5540,
+   "ptr": [
+    4172
+   ],
+   "jp": "花冠の作り方は、私が１から教えて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0015d6",
+   "offset": 5590,
+   "ptr": [
+    4180
+   ],
+   "jp": "あげたのに‥‥‥なんで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001602",
+   "offset": 5634,
+   "ptr": [
+    4194
+   ],
+   "jp": "手先の器用さってのは、そのまま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001630",
+   "offset": 5680,
+   "ptr": [
+    4202
+   ],
+   "jp": "サバイバルで有利になるからな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_00165c",
+   "offset": 5724,
+   "ptr": [
+    4216
+   ],
+   "jp": "「勇者」修行で、徹底的に鍛えたんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001690",
+   "offset": 5776,
+   "ptr": [
+    4224
+   ],
+   "jp": "昔の俺じゃあないってことさ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0016bc",
+   "offset": 5820,
+   "ptr": [
+    4248
+   ],
+   "jp": "聞いてないよぉ～～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0016e2",
+   "offset": 5858,
+   "ptr": [
+    4256
+   ],
+   "jp": "ズルイぃ～～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0016fe",
+   "offset": 5886,
+   "ptr": [
+    4270
+   ],
+   "jp": "で、俺が勝ったら何でも言うこと聞いて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001736",
+   "offset": 5942,
+   "ptr": [
+    4278
+   ],
+   "jp": "くれるんだって？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001750",
+   "offset": 5968,
+   "ptr": [
+    4310
+   ],
+   "jp": "あう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001760",
+   "offset": 5984,
+   "ptr": [
+    4324
+   ],
+   "jp": "さあ、何してもらおうかなあ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_00178c",
+   "offset": 6028,
+   "ptr": [
+    4338
+   ],
+   "jp": "あ、あの‥‥‥そのぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0017b4",
+   "offset": 6068,
+   "ptr": [
+    4346
+   ],
+   "jp": "お手柔らかにして‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0017dc",
+   "offset": 6108,
+   "ptr": [
+    4414
+   ],
+   "jp": "ご‥‥‥ご主人さまぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001804",
+   "offset": 6148,
+   "ptr": [
+    4422
+   ],
+   "jp": "ゴハン‥‥‥できました‥‥‥ニャン③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_00183c",
+   "offset": 6204,
+   "ptr": [
+    4436
+   ],
+   "jp": "うむ、ご苦労",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001850",
+   "offset": 6224,
+   "ptr": [
+    4450
+   ],
+   "jp": "ねえ、そろそろ許してよぉ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001878",
+   "offset": 6264,
+   "ptr": [
+    4464
+   ],
+   "jp": "ダメダメ、今日一日は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001898",
+   "offset": 6296,
+   "ptr": [
+    4472
+   ],
+   "jp": "ファルシアはメイドさんなんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0018ca",
+   "offset": 6346,
+   "ptr": [
+    4486
+   ],
+   "jp": "ご主人さまに口答えするなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0018f6",
+   "offset": 6390,
+   "ptr": [
+    4494
+   ],
+   "jp": "もっての他だぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001910",
+   "offset": 6416,
+   "ptr": [
+    4526
+   ],
+   "jp": "だ、だってぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_00192c",
+   "offset": 6444,
+   "ptr": [
+    4534
+   ],
+   "jp": "ただでさえ、恥ずかしいのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001954",
+   "offset": 6484,
+   "ptr": [
+    4548
+   ],
+   "jp": "ニャン、とか‥‥‥ううぅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001982",
+   "offset": 6530,
+   "ptr": [
+    4556
+   ],
+   "jp": "顔が燃えちゃいそうだよぉ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0019ae",
+   "offset": 6574,
+   "ptr": [
+    4570
+   ],
+   "jp": "泣き言は言わない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0019c8",
+   "offset": 6600,
+   "ptr": [
+    4578
+   ],
+   "jp": "ほら、おかわり頼むよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_0019e8",
+   "offset": 6632,
+   "ptr": [
+    4602
+   ],
+   "jp": "か、かしこまりました‥‥‥ニャン",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001a1a",
+   "offset": 6682,
+   "ptr": [
+    4616
+   ],
+   "jp": "がんばったメイドさんには、あとで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001a4c",
+   "offset": 6732,
+   "ptr": [
+    4624
+   ],
+   "jp": "ご褒美をあげるから‥‥‥な？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001a78",
+   "offset": 6776,
+   "ptr": [
+    4648
+   ],
+   "jp": "ご主人さま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm274_001a92",
+   "offset": 6802,
+   "ptr": [
+    4670
+   ],
+   "jp": "えへへ‥‥‥がんばるニャン③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

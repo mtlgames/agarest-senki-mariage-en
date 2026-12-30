@@ -1,0 +1,910 @@
+{
+ "sources": [
+  "00.DAT[202]"
+ ],
+ "pool": 2058,
+ "entries": [
+  {
+   "id": "vm202_00080c",
+   "offset": 2060,
+   "ptr": [
+    598
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000838",
+   "offset": 2104,
+   "ptr": [
+    626
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000866",
+   "offset": 2150,
+   "ptr": [
+    654
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00088c",
+   "offset": 2188,
+   "ptr": [
+    682
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0008ba",
+   "offset": 2234,
+   "ptr": [
+    712
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0008e8",
+   "offset": 2280,
+   "ptr": [
+    742
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00090e",
+   "offset": 2318,
+   "ptr": [
+    772
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00093c",
+   "offset": 2364,
+   "ptr": [
+    894
+   ],
+   "jp": "ふんふんふふーん、ふんふんふーん♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000970",
+   "offset": 2416,
+   "ptr": [
+    908
+   ],
+   "jp": "どうしたんだ、薫華",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00098c",
+   "offset": 2444,
+   "ptr": [
+    916
+   ],
+   "jp": "随分とご機嫌みたいだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0009b2",
+   "offset": 2482,
+   "ptr": [
+    930
+   ],
+   "jp": "ふっふっふ、これを見るのだぁーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0009e6",
+   "offset": 2534,
+   "ptr": [
+    944
+   ],
+   "jp": "バナナ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0009fa",
+   "offset": 2554,
+   "ptr": [
+    952
+   ],
+   "jp": "まあ、数が多いのはともかくとして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000a2c",
+   "offset": 2604,
+   "ptr": [
+    966
+   ],
+   "jp": "なんで、逆さ吊りにして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000a4e",
+   "offset": 2638,
+   "ptr": [
+    974
+   ],
+   "jp": "ぶらさげてなんかあるんだ？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000a7c",
+   "offset": 2684,
+   "ptr": [
+    1006
+   ],
+   "jp": "あれーっ、レイン知らないんだぁ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000aae",
+   "offset": 2734,
+   "ptr": [
+    1014
+   ],
+   "jp": "おっくれてるぅーっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000ace",
+   "offset": 2766,
+   "ptr": [
+    1028
+   ],
+   "jp": "な、なんだよ　その生温かくて自慢げな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000b06",
+   "offset": 2822,
+   "ptr": [
+    1036
+   ],
+   "jp": "視線と物言いは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000b26",
+   "offset": 2854,
+   "ptr": [
+    1058
+   ],
+   "jp": "知りたい？　ねえねえ、知りたい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000b58",
+   "offset": 2904,
+   "ptr": [
+    1072
+   ],
+   "jp": "別にいいよ　割とどうでもいいし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000b86",
+   "offset": 2950,
+   "ptr": [
+    1096
+   ],
+   "jp": "わーっ、そんなこと言わないで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000bb2",
+   "offset": 2994,
+   "ptr": [
+    1104
+   ],
+   "jp": "聞いてほしいのだぁーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000bda",
+   "offset": 3034,
+   "ptr": [
+    1118
+   ],
+   "jp": "はいはい、わかったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000bfa",
+   "offset": 3066,
+   "ptr": [
+    1126
+   ],
+   "jp": "どういう理由でこんなことを？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000c26",
+   "offset": 3110,
+   "ptr": [
+    1156
+   ],
+   "jp": "チョコバナナを作ってるのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000c52",
+   "offset": 3154,
+   "ptr": [
+    1170
+   ],
+   "jp": "‥‥‥‥‥‥は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000c6c",
+   "offset": 3180,
+   "ptr": [
+    1184
+   ],
+   "jp": "だーかーらっ、こうやって熟成させて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000ca0",
+   "offset": 3232,
+   "ptr": [
+    1192
+   ],
+   "jp": "チョコバナナを作っているのだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000cce",
+   "offset": 3278,
+   "ptr": [
+    1206
+   ],
+   "jp": "は、話の筋がさっぱりなんだが？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000d02",
+   "offset": 3330,
+   "ptr": [
+    1256
+   ],
+   "jp": "‥‥‥というわけで、熟したバナナを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000d36",
+   "offset": 3382,
+   "ptr": [
+    1264
+   ],
+   "jp": "さらに寝かせておくことによって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000d64",
+   "offset": 3428,
+   "ptr": [
+    1278
+   ],
+   "jp": "天然モノのチョコバナナが完成すると",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000d98",
+   "offset": 3480,
+   "ptr": [
+    1286
+   ],
+   "jp": "いう次第でござるよ、えっへん！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000dc6",
+   "offset": 3526,
+   "ptr": [
+    1300
+   ],
+   "jp": "天然モノ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000ddc",
+   "offset": 3548,
+   "ptr": [
+    1322
+   ],
+   "jp": "「くるクル☆あいアイ」で売っているのも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000e16",
+   "offset": 3606,
+   "ptr": [
+    1330
+   ],
+   "jp": "すっごく美味しいけど、あれは加工品で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000e4e",
+   "offset": 3662,
+   "ptr": [
+    1344
+   ],
+   "jp": "美食家としてはおすすめできないわね、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000e8c",
+   "offset": 3724,
+   "ptr": [
+    1352
+   ],
+   "jp": "パニーニャも言ってたし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000eae",
+   "offset": 3758,
+   "ptr": [
+    1366
+   ],
+   "jp": "一度くらいは、薫華も天然モノというヤツを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000eec",
+   "offset": 3820,
+   "ptr": [
+    1374
+   ],
+   "jp": "食べてみたいと思った次第なのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000f1a",
+   "offset": 3866,
+   "ptr": [
+    1388
+   ],
+   "jp": "今ので、おおよその事情はわかったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000f4e",
+   "offset": 3918,
+   "ptr": [
+    1402
+   ],
+   "jp": "（しかし、パニーニャのやつ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000f76",
+   "offset": 3958,
+   "ptr": [
+    1410
+   ],
+   "jp": "　また、罪深いことを‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000fa2",
+   "offset": 4002,
+   "ptr": [
+    1442
+   ],
+   "jp": "できあがったら、レインにも１本",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000fd0",
+   "offset": 4048,
+   "ptr": [
+    1450
+   ],
+   "jp": "わけてあげるからねー♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_000ff2",
+   "offset": 4082,
+   "ptr": [
+    1464
+   ],
+   "jp": "いや、気持ちは嬉しいんだけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001020",
+   "offset": 4128,
+   "ptr": [
+    1472
+   ],
+   "jp": "薫華、落ち着いて聞いてほしいんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001052",
+   "offset": 4178,
+   "ptr": [
+    1486
+   ],
+   "jp": "チョコバナナってのは全て加工品で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001084",
+   "offset": 4228,
+   "ptr": [
+    1494
+   ],
+   "jp": "天然モノなんてものはないんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0010b2",
+   "offset": 4274,
+   "ptr": [
+    1518
+   ],
+   "jp": "あっはっは　さては、レインってば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0010e4",
+   "offset": 4324,
+   "ptr": [
+    1526
+   ],
+   "jp": "薫華をかつごうとしてるな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00110c",
+   "offset": 4364,
+   "ptr": [
+    1540
+   ],
+   "jp": "違うって！　からかったのは俺じゃなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001146",
+   "offset": 4422,
+   "ptr": [
+    1548
+   ],
+   "jp": "パニーニャなんだってば！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00116e",
+   "offset": 4462,
+   "ptr": [
+    1578
+   ],
+   "jp": "にゃ？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00117e",
+   "offset": 4478,
+   "ptr": [
+    1592
+   ],
+   "jp": "いくら、バナナを熟成させたって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0011ac",
+   "offset": 4524,
+   "ptr": [
+    1600
+   ],
+   "jp": "チョコバナナにはならないんだよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0011de",
+   "offset": 4574,
+   "ptr": [
+    1614
+   ],
+   "jp": "え‥‥‥でも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0011fa",
+   "offset": 4602,
+   "ptr": [
+    1622
+   ],
+   "jp": "こっちのとか、だいぶ黒くなってて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00122c",
+   "offset": 4652,
+   "ptr": [
+    1636
+   ],
+   "jp": "甘苦い香りとお汁が、ポタポタって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00125e",
+   "offset": 4702,
+   "ptr": [
+    1644
+   ],
+   "jp": "こぼれてきてて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00127e",
+   "offset": 4734,
+   "ptr": [
+    1658
+   ],
+   "jp": "腐ってるんだよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00129a",
+   "offset": 4762,
+   "ptr": [
+    1700
+   ],
+   "jp": "にゃ！？　にゃああああぁぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0012ce",
+   "offset": 4814,
+   "ptr": [
+    1760
+   ],
+   "jp": "くすん‥‥‥食べたいのをガマンして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001302",
+   "offset": 4866,
+   "ptr": [
+    1768
+   ],
+   "jp": "ずぅーっと大事に寝かせておいたのにぃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00133a",
+   "offset": 4922,
+   "ptr": [
+    1782
+   ],
+   "jp": "半分が無事だっただけでも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001360",
+   "offset": 4960,
+   "ptr": [
+    1790
+   ],
+   "jp": "よかったじゃないか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001380",
+   "offset": 4992,
+   "ptr": [
+    1804
+   ],
+   "jp": "くすん‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001396",
+   "offset": 5014,
+   "ptr": [
+    1818
+   ],
+   "jp": "（やれやれ　パニーニャには、あとで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0013ca",
+   "offset": 5066,
+   "ptr": [
+    1826
+   ],
+   "jp": "　きつーく説教をしておくとして‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001404",
+   "offset": 5124,
+   "ptr": [
+    1840
+   ],
+   "jp": "とにかく、残りのバナナは早めに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001432",
+   "offset": 5170,
+   "ptr": [
+    1848
+   ],
+   "jp": "食べちゃうんだぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00144e",
+   "offset": 5198,
+   "ptr": [
+    1862
+   ],
+   "jp": "そしたら、俺がダメになっちゃったぶん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001486",
+   "offset": 5254,
+   "ptr": [
+    1870
+   ],
+   "jp": "代わりのチョコバナナを買ってやるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0014be",
+   "offset": 5310,
+   "ptr": [
+    1894
+   ],
+   "jp": "ほ、ホントにっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0014da",
+   "offset": 5338,
+   "ptr": [
+    1908
+   ],
+   "jp": "いっぺんにはダメだぞ？　１日１本",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_00150c",
+   "offset": 5388,
+   "ptr": [
+    1916
+   ],
+   "jp": "虫歯にならないように、歯もみがいてな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001544",
+   "offset": 5444,
+   "ptr": [
+    1958
+   ],
+   "jp": "うんうんっ！　約束するのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_001570",
+   "offset": 5488,
+   "ptr": [
+    1966
+   ],
+   "jp": "勇者さまっ、大好きなのだぁーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0015a2",
+   "offset": 5538,
+   "ptr": [
+    1980
+   ],
+   "jp": "まったく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0015b8",
+   "offset": 5560,
+   "ptr": [
+    1994
+   ],
+   "jp": "（手のかかる妹の世話してるみたいだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm202_0015f0",
+   "offset": 5616,
+   "ptr": [
+    2002
+   ],
+   "jp": "　まあ‥‥‥イヤな気分ではないけどさ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

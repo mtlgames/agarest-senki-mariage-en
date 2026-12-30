@@ -1,0 +1,646 @@
+{
+ "sources": [
+  "00.DAT[179]"
+ ],
+ "pool": 2278,
+ "entries": [
+  {
+   "id": "vm179_0008e8",
+   "offset": 2280,
+   "ptr": [
+    420
+   ],
+   "jp": "ようこそ「虹の剣の勇者」よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000910",
+   "offset": 2320,
+   "ptr": [
+    428
+   ],
+   "jp": "そして「姫①の羽衣の乙女」たちよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000942",
+   "offset": 2370,
+   "ptr": [
+    464
+   ],
+   "jp": "我こそが‥‥‥魔①エクリプスなり！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000976",
+   "offset": 2422,
+   "ptr": [
+    698
+   ],
+   "jp": "（なんて威圧感だ‥‥‥　幻影として対峙",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_0009b0",
+   "offset": 2480,
+   "ptr": [
+    706
+   ],
+   "jp": "　していた時とは、まるで違う‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_0009e8",
+   "offset": 2536,
+   "ptr": [
+    766
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_0009fc",
+   "offset": 2556,
+   "ptr": [
+    796
+   ],
+   "jp": "ファルシア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000a16",
+   "offset": 2582,
+   "ptr": [
+    804
+   ],
+   "jp": "うん‥‥‥だいじょうぶだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000a42",
+   "offset": 2626,
+   "ptr": [
+    862
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000a56",
+   "offset": 2646,
+   "ptr": [
+    892
+   ],
+   "jp": "薫華‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000a66",
+   "offset": 2662,
+   "ptr": [
+    900
+   ],
+   "jp": "うん‥‥‥だいじょうぶだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000a92",
+   "offset": 2706,
+   "ptr": [
+    958
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000aa6",
+   "offset": 2726,
+   "ptr": [
+    988
+   ],
+   "jp": "パニーニャ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000ac0",
+   "offset": 2752,
+   "ptr": [
+    996
+   ],
+   "jp": "うん‥‥‥だいじょうぶだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000aec",
+   "offset": 2796,
+   "ptr": [
+    1096
+   ],
+   "jp": "魔①よ、決着をつけよう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000b12",
+   "offset": 2834,
+   "ptr": [
+    1118
+   ],
+   "jp": "それは構わぬがな、勇者よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000b38",
+   "offset": 2872,
+   "ptr": [
+    1126
+   ],
+   "jp": "あらかじめ、言っておかねばならぬ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000b6a",
+   "offset": 2922,
+   "ptr": [
+    1150
+   ],
+   "jp": "我を滅ぼすことはできぬぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000b92",
+   "offset": 2962,
+   "ptr": [
+    1184
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000b9a",
+   "offset": 2970,
+   "ptr": [
+    1240
+   ],
+   "jp": "耳を貸したらダメよ、レイン！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000bc6",
+   "offset": 3014,
+   "ptr": [
+    1282
+   ],
+   "jp": "そーなのだっ！　そんなのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000bee",
+   "offset": 3054,
+   "ptr": [
+    1290
+   ],
+   "jp": "口からデマデマに決まってるのだっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000c22",
+   "offset": 3106,
+   "ptr": [
+    1346
+   ],
+   "jp": "そう思いたい気持ちもわかるがな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000c50",
+   "offset": 3152,
+   "ptr": [
+    1354
+   ],
+   "jp": "よくよく考えれば、自然と察せよう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000c84",
+   "offset": 3204,
+   "ptr": [
+    1378
+   ],
+   "jp": "貴様らも含めた歴代の勇者と乙女たちは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000cbc",
+   "offset": 3260,
+   "ptr": [
+    1386
+   ],
+   "jp": "我に幾度となく挑戦を繰り返してきた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000cf0",
+   "offset": 3312,
+   "ptr": [
+    1420
+   ],
+   "jp": "我はたった一人で、それらを退けてきた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000d28",
+   "offset": 3368,
+   "ptr": [
+    1428
+   ],
+   "jp": "そう‥‥‥たった一人で、だ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000d50",
+   "offset": 3408,
+   "ptr": [
+    1452
+   ],
+   "jp": "我がいくら桁外れの強さを誇ろうとも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000d84",
+   "offset": 3460,
+   "ptr": [
+    1460
+   ],
+   "jp": "さすがにこれは奇妙だとは思わんかね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000dbc",
+   "offset": 3516,
+   "ptr": [
+    1504
+   ],
+   "jp": "そ、それは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000dd8",
+   "offset": 3544,
+   "ptr": [
+    1576
+   ],
+   "jp": "これは、最期の忠告でもある",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000e00",
+   "offset": 3584,
+   "ptr": [
+    1600
+   ],
+   "jp": "どうあがいても徒労となる「使命」など",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000e38",
+   "offset": 3640,
+   "ptr": [
+    1608
+   ],
+   "jp": "捨てて、今すぐここから立ち去るのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000e6c",
+   "offset": 3692,
+   "ptr": [
+    1632
+   ],
+   "jp": "ここまでの戦いの中で削られてきた生命を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000ea6",
+   "offset": 3750,
+   "ptr": [
+    1640
+   ],
+   "jp": "取り戻すことはかなわぬとしても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000ed4",
+   "offset": 3796,
+   "ptr": [
+    1664
+   ],
+   "jp": "残り少ないその生を、穏やかに過ごせ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000f08",
+   "offset": 3848,
+   "ptr": [
+    1672
+   ],
+   "jp": "それくらいの間なら我も待ってやろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000f3c",
+   "offset": 3900,
+   "ptr": [
+    1696
+   ],
+   "jp": "‥‥‥どうだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000f52",
+   "offset": 3922,
+   "ptr": [
+    1720
+   ],
+   "jp": "愚問だよ、エクリプス‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000f7a",
+   "offset": 3962,
+   "ptr": [
+    1742
+   ],
+   "jp": "俺たちが欲しいのは、自分たちだけの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000fae",
+   "offset": 4014,
+   "ptr": [
+    1750
+   ],
+   "jp": "ささやかな幸福なんかじゃない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_000fda",
+   "offset": 4058,
+   "ptr": [
+    1782
+   ],
+   "jp": "もっと多くの人たちが、安心して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_001008",
+   "offset": 4104,
+   "ptr": [
+    1790
+   ],
+   "jp": "笑っていられる世界なんだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_001030",
+   "offset": 4144,
+   "ptr": [
+    1812
+   ],
+   "jp": "そのためにも‥‥‥お前を倒す！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_001062",
+   "offset": 4194,
+   "ptr": [
+    1834
+   ],
+   "jp": "是非もなし‥‥‥か",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_00107e",
+   "offset": 4222,
+   "ptr": [
+    1904
+   ],
+   "jp": "心配しないで、ファルシア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_0010a4",
+   "offset": 4260,
+   "ptr": [
+    1912
+   ],
+   "jp": "魔①は私たちに脅威を感じてる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_0010d0",
+   "offset": 4304,
+   "ptr": [
+    1934
+   ],
+   "jp": "じゃなきゃ、懐柔しようなんて思わない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_001108",
+   "offset": 4360,
+   "ptr": [
+    1966
+   ],
+   "jp": "あ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_001110",
+   "offset": 4368,
+   "ptr": [
+    2026
+   ],
+   "jp": "むつかしいことは、薫華には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_001138",
+   "offset": 4408,
+   "ptr": [
+    2034
+   ],
+   "jp": "よくわかんないけどさ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_001160",
+   "offset": 4448,
+   "ptr": [
+    2076
+   ],
+   "jp": "今さら逃げ帰ったりしたら、尻尾が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_001192",
+   "offset": 4498,
+   "ptr": [
+    2084
+   ],
+   "jp": "すたるってもんだよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_0011b2",
+   "offset": 4530,
+   "ptr": [
+    2126
+   ],
+   "jp": "うん、そうだよね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_0011d4",
+   "offset": 4564,
+   "ptr": [
+    2134
+   ],
+   "jp": "私たちが、終わらせなくっちゃ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_001202",
+   "offset": 4610,
+   "ptr": [
+    2190
+   ],
+   "jp": "よかろう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm179_001218",
+   "offset": 4632,
+   "ptr": [
+    2226
+   ],
+   "jp": "相手になってくれる！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

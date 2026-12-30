@@ -1,0 +1,107 @@
+{
+ "sources": [
+  "00.DAT[104]"
+ ],
+ "pool": 644,
+ "entries": [
+  {
+   "id": "vm104_000286",
+   "offset": 646,
+   "ptr": [
+    372
+   ],
+   "jp": "何だか‥‥‥独特の景色ですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm104_0002b2",
+   "offset": 690,
+   "ptr": [
+    414
+   ],
+   "jp": "クンクンクン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm104_0002ce",
+   "offset": 718,
+   "ptr": [
+    466
+   ],
+   "jp": "どうした、薫華？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm104_0002e8",
+   "offset": 744,
+   "ptr": [
+    498
+   ],
+   "jp": "なんだろ‥‥‥見通しが悪いからかな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm104_00031c",
+   "offset": 796,
+   "ptr": [
+    506
+   ],
+   "jp": "ムズムズするっていうか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm104_000348",
+   "offset": 840,
+   "ptr": [
+    520
+   ],
+   "jp": "いやーなカンジが、メキメキしてるのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm104_000380",
+   "offset": 896,
+   "ptr": [
+    572
+   ],
+   "jp": "岩が崩れた跡もあるみたいだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm104_0003ac",
+   "offset": 940,
+   "ptr": [
+    580
+   ],
+   "jp": "気をつけて進みましょう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm104_0003ce",
+   "offset": 974,
+   "ptr": [
+    594
+   ],
+   "jp": "そうだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

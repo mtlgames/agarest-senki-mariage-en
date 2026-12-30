@@ -1,0 +1,1284 @@
+{
+ "sources": [
+  "00.DAT[239]"
+ ],
+ "pool": 6142,
+ "entries": [
+  {
+   "id": "vm239_001800",
+   "offset": 6144,
+   "ptr": [
+    2504
+   ],
+   "jp": "さぁーて、お立ち会いだゾ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001828",
+   "offset": 6184,
+   "ptr": [
+    2512
+   ],
+   "jp": "今日はよい子にしてる、ペルチェのためニ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001862",
+   "offset": 6242,
+   "ptr": [
+    2536
+   ],
+   "jp": "リフルが、すっごい「超魔術」を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001890",
+   "offset": 6288,
+   "ptr": [
+    2544
+   ],
+   "jp": "見せてあげちゃうゾーっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0018b6",
+   "offset": 6326,
+   "ptr": [
+    2580
+   ],
+   "jp": "わぁい♪　ぱちぱちぱちぱち‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0018e8",
+   "offset": 6376,
+   "ptr": [
+    2646
+   ],
+   "jp": "薫華もお手伝いするのだーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001914",
+   "offset": 6420,
+   "ptr": [
+    2724
+   ],
+   "jp": "もともと、リフルの「幻術」ってのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001948",
+   "offset": 6472,
+   "ptr": [
+    2732
+   ],
+   "jp": "ああやって、ペルチェを喜ばすために",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00197c",
+   "offset": 6524,
+   "ptr": [
+    2754
+   ],
+   "jp": "色々と工夫をこらして、自分なりに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0019ae",
+   "offset": 6574,
+   "ptr": [
+    2762
+   ],
+   "jp": "アレンジしてきたものなんだそうだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0019e0",
+   "offset": 6624,
+   "ptr": [
+    2802
+   ],
+   "jp": "なるほどね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0019fa",
+   "offset": 6650,
+   "ptr": [
+    2810
+   ],
+   "jp": "道理で、並の芸じゃないわけだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001a26",
+   "offset": 6694,
+   "ptr": [
+    2868
+   ],
+   "jp": "魔法の力に手品のタネを組み合わせた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001a5a",
+   "offset": 6746,
+   "ptr": [
+    2876
+   ],
+   "jp": "まったく新しい自分だけのオリジナル",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001a8e",
+   "offset": 6798,
+   "ptr": [
+    2898
+   ],
+   "jp": "それが「超魔術」なんですって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001aba",
+   "offset": 6842,
+   "ptr": [
+    2954
+   ],
+   "jp": "タネも仕掛けもアリアリということか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001aee",
+   "offset": 6894,
+   "ptr": [
+    2962
+   ],
+   "jp": "くだらぬのう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001b0a",
+   "offset": 6922,
+   "ptr": [
+    3004
+   ],
+   "jp": "穿った見方をするなよ、ドーズ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001b36",
+   "offset": 6966,
+   "ptr": [
+    3026
+   ],
+   "jp": "見てる相手が、それをすごいって思って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001b6e",
+   "offset": 7022,
+   "ptr": [
+    3034
+   ],
+   "jp": "おおいに楽しんでいるんなら、それは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001ba2",
+   "offset": 7074,
+   "ptr": [
+    3056
+   ],
+   "jp": "ちゃんと価値のあるものなんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001bce",
+   "offset": 7118,
+   "ptr": [
+    3064
+   ],
+   "jp": "くだらなくなんかないんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001bf6",
+   "offset": 7158,
+   "ptr": [
+    3086
+   ],
+   "jp": "ふぅむ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001c0a",
+   "offset": 7178,
+   "ptr": [
+    3192
+   ],
+   "jp": "あイタタ‥‥‥っ！　薫華ってバぁ、",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001c3e",
+   "offset": 7230,
+   "ptr": [
+    3200
+   ],
+   "jp": "ちょっと‥‥‥キツく縛りすぎ‥‥‥ッ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001c76",
+   "offset": 7286,
+   "ptr": [
+    3234
+   ],
+   "jp": "にゃははっ、なーに言ってるでござるか♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001cb0",
+   "offset": 7344,
+   "ptr": [
+    3242
+   ],
+   "jp": "リフルの「超魔術」にかかっちゃえば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001ce4",
+   "offset": 7396,
+   "ptr": [
+    3264
+   ],
+   "jp": "これくらい、数の子ポリポリでござろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001d1e",
+   "offset": 7454,
+   "ptr": [
+    3298
+   ],
+   "jp": "ムムム‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001d34",
+   "offset": 7476,
+   "ptr": [
+    3358
+   ],
+   "jp": "（どきどき、どきどき‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001d60",
+   "offset": 7520,
+   "ptr": [
+    3428
+   ],
+   "jp": "あ、あったり前だヨっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001d82",
+   "offset": 7554,
+   "ptr": [
+    3436
+   ],
+   "jp": "じゃあ、このまま箱に入れて、カギかけテ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001dbc",
+   "offset": 7612,
+   "ptr": [
+    3470
+   ],
+   "jp": "御意なのだっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001dd2",
+   "offset": 7634,
+   "ptr": [
+    3550
+   ],
+   "jp": "身体をロープで縛ってから、箱の中に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001e06",
+   "offset": 7686,
+   "ptr": [
+    3558
+   ],
+   "jp": "閉じ込められて‥‥‥大脱出する、か",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001e3a",
+   "offset": 7738,
+   "ptr": [
+    3580
+   ],
+   "jp": "本当にそんなことができるのか？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001e6e",
+   "offset": 7790,
+   "ptr": [
+    3622
+   ],
+   "jp": "アイディア自体は、ずっと前から",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001e9c",
+   "offset": 7836,
+   "ptr": [
+    3630
+   ],
+   "jp": "練っていたみたいよ～？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001ebe",
+   "offset": 7870,
+   "ptr": [
+    3654
+   ],
+   "jp": "ひとりじゃ難しいからって、ずっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001ef0",
+   "offset": 7920,
+   "ptr": [
+    3662
+   ],
+   "jp": "お蔵入りになっていたんですって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001f1e",
+   "offset": 7966,
+   "ptr": [
+    3722
+   ],
+   "jp": "それはそれは、期待も高まっちゃうわねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001f58",
+   "offset": 8024,
+   "ptr": [
+    3778
+   ],
+   "jp": "で、タネはどうなっておるのじゃ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001f8a",
+   "offset": 8074,
+   "ptr": [
+    3822
+   ],
+   "jp": "だから、ドーズさん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001fb0",
+   "offset": 8112,
+   "ptr": [
+    3886
+   ],
+   "jp": "しっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001fba",
+   "offset": 8122,
+   "ptr": [
+    3894
+   ],
+   "jp": "いよいよ見せ場みたいよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_001fe0",
+   "offset": 8160,
+   "ptr": [
+    3984
+   ],
+   "jp": "さてさて、リフルが入ったこの箱の中に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002018",
+   "offset": 8216,
+   "ptr": [
+    3992
+   ],
+   "jp": "ばさぁーっと布を引っかけまして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002050",
+   "offset": 8272,
+   "ptr": [
+    4014
+   ],
+   "jp": "みっつ数えたら‥‥‥にゃにゃ、にゃんと！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00208e",
+   "offset": 8334,
+   "ptr": [
+    4022
+   ],
+   "jp": "箱と一緒にリフルも消えちゃうのだっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0020c6",
+   "offset": 8390,
+   "ptr": [
+    4056
+   ],
+   "jp": "ええっ、リフルおねえちゃん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0020ee",
+   "offset": 8430,
+   "ptr": [
+    4064
+   ],
+   "jp": "いなくなっちゃうのっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002114",
+   "offset": 8468,
+   "ptr": [
+    4098
+   ],
+   "jp": "んー、それはペルチェのお祈り次第かな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00214e",
+   "offset": 8526,
+   "ptr": [
+    4120
+   ],
+   "jp": "一生懸命、がんばれってお祈りをしたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002186",
+   "offset": 8582,
+   "ptr": [
+    4128
+   ],
+   "jp": "きっと戻ってきてくれるのだっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0021b4",
+   "offset": 8628,
+   "ptr": [
+    4162
+   ],
+   "jp": "うん、わかったよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0021d0",
+   "offset": 8656,
+   "ptr": [
+    4170
+   ],
+   "jp": "ペルチェ、いっぱいお祈りするっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002202",
+   "offset": 8706,
+   "ptr": [
+    4202
+   ],
+   "jp": "ではでは‥‥‥数え始めるぞぉ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002230",
+   "offset": 8752,
+   "ptr": [
+    4210
+   ],
+   "jp": "声を合わせて、ご一緒に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002252",
+   "offset": 8786,
+   "ptr": [
+    4232
+   ],
+   "jp": "いーち‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002266",
+   "offset": 8806,
+   "ptr": [
+    4264
+   ],
+   "jp": "にぃいー‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00227c",
+   "offset": 8828,
+   "ptr": [
+    4314
+   ],
+   "jp": "‥‥‥うにゃっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002298",
+   "offset": 8856,
+   "ptr": [
+    4394
+   ],
+   "jp": "なんか‥‥‥様子が変ですよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0022ca",
+   "offset": 8906,
+   "ptr": [
+    4438
+   ],
+   "jp": "もしかして、トラブルとか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0022f6",
+   "offset": 8950,
+   "ptr": [
+    4500
+   ],
+   "jp": "‥‥‥リフル！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002310",
+   "offset": 8976,
+   "ptr": [
+    4596
+   ],
+   "jp": "ヤダヤダヤあぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002332",
+   "offset": 9010,
+   "ptr": [
+    4672
+   ],
+   "jp": "ヤだあぁぁ～っ！　カエルぅっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002364",
+   "offset": 9060,
+   "ptr": [
+    4680
+   ],
+   "jp": "食べられちゃうヨォぉ～っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002396",
+   "offset": 9110,
+   "ptr": [
+    4704
+   ],
+   "jp": "食べられる、って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0023b8",
+   "offset": 9144,
+   "ptr": [
+    4712
+   ],
+   "jp": "この、ちっちゃなアマガエルに、か？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0023ec",
+   "offset": 9196,
+   "ptr": [
+    4766
+   ],
+   "jp": "近づけないデぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00240e",
+   "offset": 9230,
+   "ptr": [
+    4790
+   ],
+   "jp": "わわっ、暴れたらカエルさんが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00243a",
+   "offset": 9274,
+   "ptr": [
+    4798
+   ],
+   "jp": "潰れちゃうのだ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00245a",
+   "offset": 9306,
+   "ptr": [
+    4820
+   ],
+   "jp": "ひゥ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002474",
+   "offset": 9332,
+   "ptr": [
+    4844
+   ],
+   "jp": "これでよし‥‥‥っと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002494",
+   "offset": 9364,
+   "ptr": [
+    4852
+   ],
+   "jp": "カエルさん、バイバイなのだーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0024c6",
+   "offset": 9414,
+   "ptr": [
+    4890
+   ],
+   "jp": "ぐすっ、ぐス‥‥‥っ、うウぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0024fe",
+   "offset": 9470,
+   "ptr": [
+    4914
+   ],
+   "jp": "リフルおねえちゃん、だいじょうぶ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002532",
+   "offset": 9522,
+   "ptr": [
+    4922
+   ],
+   "jp": "もうカエルさん、帰ってっちゃったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00256a",
+   "offset": 9578,
+   "ptr": [
+    4946
+   ],
+   "jp": "だから、泣かないで？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00258a",
+   "offset": 9610,
+   "ptr": [
+    4970
+   ],
+   "jp": "う、うん‥‥‥ッ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0025a4",
+   "offset": 9636,
+   "ptr": [
+    5058
+   ],
+   "jp": "意外だったわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0025c0",
+   "offset": 9664,
+   "ptr": [
+    5066
+   ],
+   "jp": "レムロリアンの弱点がカエルだったなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0025fa",
+   "offset": 9722,
+   "ptr": [
+    5088
+   ],
+   "jp": "両生類は、虫にとっては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00261c",
+   "offset": 9756,
+   "ptr": [
+    5096
+   ],
+   "jp": "天敵だからのう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00263c",
+   "offset": 9788,
+   "ptr": [
+    5158
+   ],
+   "jp": "お二人とも、茶化しちゃダメですっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002670",
+   "offset": 9840,
+   "ptr": [
+    5216
+   ],
+   "jp": "他のコたちがどうかは知らないけド‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0026aa",
+   "offset": 9898,
+   "ptr": [
+    5224
+   ],
+   "jp": "リフルは、どうにもダメなんだヨ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0026e2",
+   "offset": 9954,
+   "ptr": [
+    5248
+   ],
+   "jp": "見ただけで、身がすくんじゃっテ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00271a",
+   "offset": 10010,
+   "ptr": [
+    5256
+   ],
+   "jp": "頭の中、真っ白になっちゃっテ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00274e",
+   "offset": 10062,
+   "ptr": [
+    5302
+   ],
+   "jp": "箱の中の暗がりに、そのカエルがいて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002782",
+   "offset": 10114,
+   "ptr": [
+    5310
+   ],
+   "jp": "びっくりして、失敗しちゃったのね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0027b4",
+   "offset": 10164,
+   "ptr": [
+    5374
+   ],
+   "jp": "カエルさんは暗いトコが好きだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0027e6",
+   "offset": 10214,
+   "ptr": [
+    5382
+   ],
+   "jp": "きっと、居心地がよかったのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002812",
+   "offset": 10258,
+   "ptr": [
+    5416
+   ],
+   "jp": "でも‥‥‥情けないトコロ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002840",
+   "offset": 10304,
+   "ptr": [
+    5424
+   ],
+   "jp": "ペルチェに、見られちゃっタ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002872",
+   "offset": 10354,
+   "ptr": [
+    5448
+   ],
+   "jp": "リフルは、しっかりしたお姉ちゃんじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0028aa",
+   "offset": 10410,
+   "ptr": [
+    5456
+   ],
+   "jp": "なくっちゃ、イケナイのニ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0028dc",
+   "offset": 10460,
+   "ptr": [
+    5516
+   ],
+   "jp": "‥‥‥そんなことないさ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002902",
+   "offset": 10498,
+   "ptr": [
+    5568
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002916",
+   "offset": 10518,
+   "ptr": [
+    5604
+   ],
+   "jp": "ペルチェ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00292c",
+   "offset": 10540,
+   "ptr": [
+    5640
+   ],
+   "jp": "おねえちゃん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002948",
+   "offset": 10568,
+   "ptr": [
+    5648
+   ],
+   "jp": "ペルチェ、決めたからっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_00296e",
+   "offset": 10606,
+   "ptr": [
+    5672
+   ],
+   "jp": "エ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002976",
+   "offset": 10614,
+   "ptr": [
+    5696
+   ],
+   "jp": "おねえちゃんが苦手なカエルさんは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0029a8",
+   "offset": 10664,
+   "ptr": [
+    5704
+   ],
+   "jp": "ペルチェが全部、追い払ってあげるから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_0029e2",
+   "offset": 10722,
+   "ptr": [
+    5740
+   ],
+   "jp": "だから、安心してっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002a02",
+   "offset": 10754,
+   "ptr": [
+    5774
+   ],
+   "jp": "ペルチェ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002a18",
+   "offset": 10776,
+   "ptr": [
+    5830
+   ],
+   "jp": "ペルチェはリフルの妹だから、大好きな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002a50",
+   "offset": 10832,
+   "ptr": [
+    5838
+   ],
+   "jp": "お姉ちゃんを守ってあげたいんだもんな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002a8a",
+   "offset": 10890,
+   "ptr": [
+    5908
+   ],
+   "jp": "（こくん）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002a9a",
+   "offset": 10906,
+   "ptr": [
+    5944
+   ],
+   "jp": "あハ、はははハ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002abc",
+   "offset": 10940,
+   "ptr": [
+    5978
+   ],
+   "jp": "それじゃア、次から狭いトコに入る時は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002af4",
+   "offset": 10996,
+   "ptr": [
+    5986
+   ],
+   "jp": "あらかじめ、カエルがいないかどうか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002b28",
+   "offset": 11048,
+   "ptr": [
+    6010
+   ],
+   "jp": "ペルチェに‥‥‥見てもらうネ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002b56",
+   "offset": 11094,
+   "ptr": [
+    6034
+   ],
+   "jp": "うんっ、任せてっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm239_002b72",
+   "offset": 11122,
+   "ptr": [
+    6092
+   ],
+   "jp": "めでたしめでたし‥‥‥なのだっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,2421 @@
+{
+ "sources": [
+  "02.DAT[66][0]"
+ ],
+ "pool": 5324,
+ "entries": [
+  {
+   "id": "credits_0014cc",
+   "offset": 5324,
+   "ptr": [
+    4
+   ],
+   "jp": "声の出演",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0014d9",
+   "offset": 5337,
+   "ptr": [
+    32
+   ],
+   "jp": "レイン",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0014e3",
+   "offset": 5347,
+   "ptr": [
+    36
+   ],
+   "jp": "　柳田 淳一",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0014f4",
+   "offset": 5364,
+   "ptr": [
+    72
+   ],
+   "jp": "ファルシア",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001504",
+   "offset": 5380,
+   "ptr": [
+    76
+   ],
+   "jp": "　三森 すずこ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001518",
+   "offset": 5400,
+   "ptr": [
+    92
+   ],
+   "jp": "薫華",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00151f",
+   "offset": 5407,
+   "ptr": [
+    96
+   ],
+   "jp": "　沼倉 愛美",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001530",
+   "offset": 5424,
+   "ptr": [
+    112
+   ],
+   "jp": "パニーニャ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001540",
+   "offset": 5440,
+   "ptr": [
+    116
+   ],
+   "jp": "　櫻井 浩美",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001551",
+   "offset": 5457,
+   "ptr": [
+    152
+   ],
+   "jp": "ラルク",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00155b",
+   "offset": 5467,
+   "ptr": [
+    156
+   ],
+   "jp": "　浅利 遼太",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00156c",
+   "offset": 5484,
+   "ptr": [
+    172
+   ],
+   "jp": "シエラ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001576",
+   "offset": 5494,
+   "ptr": [
+    176
+   ],
+   "jp": "　中村 繪里子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00158a",
+   "offset": 5514,
+   "ptr": [
+    212
+   ],
+   "jp": "ジオレット",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00159a",
+   "offset": 5530,
+   "ptr": [
+    216
+   ],
+   "jp": "　清水 愛",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0015a8",
+   "offset": 5544,
+   "ptr": [
+    232
+   ],
+   "jp": "彩華",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0015af",
+   "offset": 5551,
+   "ptr": [
+    236
+   ],
+   "jp": "　浅川 悠",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0015bd",
+   "offset": 5565,
+   "ptr": [
+    252
+   ],
+   "jp": "ピアディナ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0015cd",
+   "offset": 5581,
+   "ptr": [
+    256
+   ],
+   "jp": "　吉田 真弓",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0015de",
+   "offset": 5598,
+   "ptr": [
+    292
+   ],
+   "jp": "キュプラ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0015eb",
+   "offset": 5611,
+   "ptr": [
+    296
+   ],
+   "jp": "　小野 涼子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0015fc",
+   "offset": 5628,
+   "ptr": [
+    312
+   ],
+   "jp": "ドーズ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001606",
+   "offset": 5638,
+   "ptr": [
+    316
+   ],
+   "jp": "　佐々木 未来",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00161a",
+   "offset": 5658,
+   "ptr": [
+    332
+   ],
+   "jp": "Ａ－ＫＵＭＡ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00162d",
+   "offset": 5677,
+   "ptr": [
+    336,
+    436
+   ],
+   "jp": "　田丸 裕臣",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00163e",
+   "offset": 5694,
+   "ptr": [
+    352
+   ],
+   "jp": "リフル",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001648",
+   "offset": 5704,
+   "ptr": [
+    356
+   ],
+   "jp": "　眞田 朱音",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001659",
+   "offset": 5721,
+   "ptr": [
+    372
+   ],
+   "jp": "ペルチェ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001666",
+   "offset": 5734,
+   "ptr": [
+    376,
+    536
+   ],
+   "jp": "　石川 綾乃",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001677",
+   "offset": 5751,
+   "ptr": [
+    392
+   ],
+   "jp": "ティタニア",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001687",
+   "offset": 5767,
+   "ptr": [
+    396
+   ],
+   "jp": "　瑞沢 渓",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001695",
+   "offset": 5781,
+   "ptr": [
+    432
+   ],
+   "jp": "首領・リベロス",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0016ab",
+   "offset": 5803,
+   "ptr": [
+    452
+   ],
+   "jp": "行動隊長パストラム",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0016c7",
+   "offset": 5831,
+   "ptr": [
+    456
+   ],
+   "jp": "　桜木 章人",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0016d8",
+   "offset": 5848,
+   "ptr": [
+    492
+   ],
+   "jp": "魔①エクリプス",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0016ee",
+   "offset": 5870,
+   "ptr": [
+    512
+   ],
+   "jp": "　覇王体",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0016fb",
+   "offset": 5883,
+   "ptr": [
+    516
+   ],
+   "jp": "　大羽 武士",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00170c",
+   "offset": 5900,
+   "ptr": [
+    532
+   ],
+   "jp": "　憑依体",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001719",
+   "offset": 5913,
+   "ptr": [
+    552
+   ],
+   "jp": "　ソウル体",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001729",
+   "offset": 5929,
+   "ptr": [
+    556,
+    596
+   ],
+   "jp": "　小林 眞紀",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00173a",
+   "offset": 5946,
+   "ptr": [
+    592
+   ],
+   "jp": "イーリス",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001747",
+   "offset": 5959,
+   "ptr": [
+    632
+   ],
+   "jp": "ナレーション",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00175a",
+   "offset": 5978,
+   "ptr": [
+    636
+   ],
+   "jp": "　小林 範雄",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00176b",
+   "offset": 5995,
+   "ptr": [
+    672
+   ],
+   "jp": "その他",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001775",
+   "offset": 6005,
+   "ptr": [
+    676
+   ],
+   "jp": "　増田 雄市",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001786",
+   "offset": 6022,
+   "ptr": [
+    696
+   ],
+   "jp": "　宮脇 税",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001794",
+   "offset": 6036,
+   "ptr": [
+    716
+   ],
+   "jp": "　石原 大彦",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0017a5",
+   "offset": 6053,
+   "ptr": [
+    736
+   ],
+   "jp": "　水口 まつり",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0017b9",
+   "offset": 6073,
+   "ptr": [
+    756
+   ],
+   "jp": "　近藤 祐記",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0017ca",
+   "offset": 6090,
+   "ptr": [
+    776
+   ],
+   "jp": "　佐藤 るみ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0017db",
+   "offset": 6107,
+   "ptr": [
+    796
+   ],
+   "jp": "　石井 咲",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0017e9",
+   "offset": 6121,
+   "ptr": [
+    844
+   ],
+   "jp": "ＣＶ音声制作",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0017fc",
+   "offset": 6140,
+   "ptr": [
+    872
+   ],
+   "jp": "有限会社ロックンバナナ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00181e",
+   "offset": 6174,
+   "ptr": [
+    904
+   ],
+   "jp": "音声ディレクター",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001837",
+   "offset": 6199,
+   "ptr": [
+    932
+   ],
+   "jp": "村上 和紀",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001845",
+   "offset": 6213,
+   "ptr": [
+    964
+   ],
+   "jp": "音声編集",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001852",
+   "offset": 6226,
+   "ptr": [
+    992
+   ],
+   "jp": "坂元 裕紀",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001860",
+   "offset": 6240,
+   "ptr": [
+    1012
+   ],
+   "jp": "安部 航介",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00186e",
+   "offset": 6254,
+   "ptr": [
+    1044
+   ],
+   "jp": "キャスティング",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001884",
+   "offset": 6276,
+   "ptr": [
+    1072
+   ],
+   "jp": "磯崎 絵里（有限会社イエローテイル）",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0018b9",
+   "offset": 6329,
+   "ptr": [
+    1104
+   ],
+   "jp": "録音スタジオ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0018cc",
+   "offset": 6348,
+   "ptr": [
+    1132
+   ],
+   "jp": "Ｒ／Ｂ２ ＳＴＵＤＩＯ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0018ec",
+   "offset": 6380,
+   "ptr": [
+    1164
+   ],
+   "jp": "キャスティング協力",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001908",
+   "offset": 6408,
+   "ptr": [
+    1192
+   ],
+   "jp": "株式会社アーツビジョン　　",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001930",
+   "offset": 6448,
+   "ptr": [
+    1212
+   ],
+   "jp": "株式会社アイムエンタープライズ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00195e",
+   "offset": 6494,
+   "ptr": [
+    1232
+   ],
+   "jp": "株式会社オフィスCHK",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00197a",
+   "offset": 6522,
+   "ptr": [
+    1252
+   ],
+   "jp": "株式会社オフィス ワタナベ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0019a0",
+   "offset": 6560,
+   "ptr": [
+    1272
+   ],
+   "jp": "株式会社賢プロダクション",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0019c5",
+   "offset": 6597,
+   "ptr": [
+    1292
+   ],
+   "jp": "株式会社ピアレスガーベラ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0019ea",
+   "offset": 6634,
+   "ptr": [
+    1312
+   ],
+   "jp": "株式会社響 -HiBiKi-",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001a03",
+   "offset": 6659,
+   "ptr": [
+    1332
+   ],
+   "jp": "俳協",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001a0a",
+   "offset": 6666,
+   "ptr": [
+    1352
+   ],
+   "jp": "有限会社イエローテイル",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001a2c",
+   "offset": 6700,
+   "ptr": [
+    1372
+   ],
+   "jp": "有限会社オフィス薫",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001a48",
+   "offset": 6728,
+   "ptr": [
+    1392
+   ],
+   "jp": "有限会社ビーボ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001a5e",
+   "offset": 6750,
+   "ptr": [
+    1424
+   ],
+   "jp": "オープニングテーマ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001a7a",
+   "offset": 6778,
+   "ptr": [
+    1448
+   ],
+   "jp": "「つなぐ想い」",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001a90",
+   "offset": 6800,
+   "ptr": [
+    1472,
+    1612
+   ],
+   "jp": "歌",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001a94",
+   "offset": 6804,
+   "ptr": [
+    1476,
+    1496,
+    1616
+   ],
+   "jp": "mao",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001a98",
+   "offset": 6808,
+   "ptr": [
+    1492,
+    1632
+   ],
+   "jp": "作詞",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001a9f",
+   "offset": 6815,
+   "ptr": [
+    1512
+   ],
+   "jp": "作曲・編曲",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001aaf",
+   "offset": 6831,
+   "ptr": [
+    1516
+   ],
+   "jp": "東 タカゴー",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001ac0",
+   "offset": 6848,
+   "ptr": [
+    1564
+   ],
+   "jp": "エンディングテーマ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001adc",
+   "offset": 6876,
+   "ptr": [
+    1588
+   ],
+   "jp": "「星の海」",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001aec",
+   "offset": 6892,
+   "ptr": [
+    1636,
+    1656
+   ],
+   "jp": "rino",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001af1",
+   "offset": 6897,
+   "ptr": [
+    1652
+   ],
+   "jp": "作曲",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001af8",
+   "offset": 6904,
+   "ptr": [
+    1672
+   ],
+   "jp": "編曲",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001aff",
+   "offset": 6911,
+   "ptr": [
+    1676
+   ],
+   "jp": "戸田 章世",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001b0d",
+   "offset": 6925,
+   "ptr": [
+    1724
+   ],
+   "jp": "制作",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001b14",
+   "offset": 6932,
+   "ptr": [
+    1736
+   ],
+   "jp": "ティームエンタテインメント",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001b3c",
+   "offset": 6972,
+   "ptr": [
+    1764,
+    2168
+   ],
+   "jp": "ディレクター",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001b4f",
+   "offset": 6991,
+   "ptr": [
+    1776
+   ],
+   "jp": "中村 貢",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001b5a",
+   "offset": 7002,
+   "ptr": [
+    1804
+   ],
+   "jp": "キャラクターデザイン・イラストレーション",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001b97",
+   "offset": 7063,
+   "ptr": [
+    1832
+   ],
+   "jp": "平野 克幸",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001ba5",
+   "offset": 7077,
+   "ptr": [
+    1852
+   ],
+   "jp": "ＢＬＡＤＥ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001bb5",
+   "offset": 7093,
+   "ptr": [
+    1884
+   ],
+   "jp": "シナリオ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001bc2",
+   "offset": 7106,
+   "ptr": [
+    1912
+   ],
+   "jp": "都月 景",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001bcd",
+   "offset": 7117,
+   "ptr": [
+    1932
+   ],
+   "jp": "館山 緑",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001bd8",
+   "offset": 7128,
+   "ptr": [
+    1964
+   ],
+   "jp": "イベントアイディア",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001bf4",
+   "offset": 7156,
+   "ptr": [
+    1988,
+    5192
+   ],
+   "jp": "株式会社レッド・エンタテインメント",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001c28",
+   "offset": 7208,
+   "ptr": [
+    2012
+   ],
+   "jp": "芦田 俊太郎",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001c39",
+   "offset": 7225,
+   "ptr": [
+    2032
+   ],
+   "jp": "大島 悠",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001c44",
+   "offset": 7236,
+   "ptr": [
+    2064,
+    5124
+   ],
+   "jp": "開発",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001c4b",
+   "offset": 7243,
+   "ptr": [
+    2088
+   ],
+   "jp": "プロデューサー",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001c61",
+   "offset": 7265,
+   "ptr": [
+    2112
+   ],
+   "jp": "北野 誠",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001c6c",
+   "offset": 7276,
+   "ptr": [
+    2132
+   ],
+   "jp": "木下 貴之",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001c7a",
+   "offset": 7290,
+   "ptr": [
+    2192,
+    2372
+   ],
+   "jp": "安藤 知晃",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001c88",
+   "offset": 7304,
+   "ptr": [
+    2212,
+    2392
+   ],
+   "jp": "吉田 圭太郎",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001c99",
+   "offset": 7321,
+   "ptr": [
+    2248
+   ],
+   "jp": "監修",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001ca0",
+   "offset": 7328,
+   "ptr": [
+    2272
+   ],
+   "jp": "菅野 健太",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001cae",
+   "offset": 7342,
+   "ptr": [
+    2308
+   ],
+   "jp": "プランナー",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001cbe",
+   "offset": 7358,
+   "ptr": [
+    2332
+   ],
+   "jp": "山口 有司",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001ccc",
+   "offset": 7372,
+   "ptr": [
+    2352,
+    2672
+   ],
+   "jp": "村井 知幸",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001cda",
+   "offset": 7386,
+   "ptr": [
+    2428
+   ],
+   "jp": "プログラム",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001cea",
+   "offset": 7402,
+   "ptr": [
+    2452
+   ],
+   "jp": "生田 伸治",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001cf8",
+   "offset": 7416,
+   "ptr": [
+    2472
+   ],
+   "jp": "小山 知佳男",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001d09",
+   "offset": 7433,
+   "ptr": [
+    2492,
+    2572
+   ],
+   "jp": "井上 拓也",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001d17",
+   "offset": 7447,
+   "ptr": [
+    2528
+   ],
+   "jp": "スクリプト",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001d27",
+   "offset": 7463,
+   "ptr": [
+    2552
+   ],
+   "jp": "岩本 涼子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001d35",
+   "offset": 7477,
+   "ptr": [
+    2608
+   ],
+   "jp": "グラフィック",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001d48",
+   "offset": 7496,
+   "ptr": [
+    2632
+   ],
+   "jp": "新宅 麻衣子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001d59",
+   "offset": 7513,
+   "ptr": [
+    2652
+   ],
+   "jp": "岩垣 知恵",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001d67",
+   "offset": 7527,
+   "ptr": [
+    2692
+   ],
+   "jp": "西森 諒",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001d72",
+   "offset": 7538,
+   "ptr": [
+    2748
+   ],
+   "jp": "サウンドコンポーザー＆ミュージックデザイン",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001db2",
+   "offset": 7602,
+   "ptr": [
+    2772
+   ],
+   "jp": "金子 憲次",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001dc0",
+   "offset": 7616,
+   "ptr": [
+    2808
+   ],
+   "jp": "ムービーデザイン",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001dd9",
+   "offset": 7641,
+   "ptr": [
+    2832
+   ],
+   "jp": "川村 イヅミ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001dea",
+   "offset": 7658,
+   "ptr": [
+    2868
+   ],
+   "jp": "ムービーマネージャー",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001e09",
+   "offset": 7689,
+   "ptr": [
+    2892
+   ],
+   "jp": "小畑 敦彦",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001e17",
+   "offset": 7703,
+   "ptr": [
+    2928
+   ],
+   "jp": "デバッグ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001e24",
+   "offset": 7716,
+   "ptr": [
+    2952
+   ],
+   "jp": "白坂 啓明",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001e32",
+   "offset": 7730,
+   "ptr": [
+    2972
+   ],
+   "jp": "工藤 靖子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001e40",
+   "offset": 7744,
+   "ptr": [
+    2992
+   ],
+   "jp": "天野 瑠佳 ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001e4f",
+   "offset": 7759,
+   "ptr": [
+    3032
+   ],
+   "jp": "ポールトゥウィン株式会社",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001e74",
+   "offset": 7796,
+   "ptr": [
+    3088
+   ],
+   "jp": "マーケティングマネージャー",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001e9c",
+   "offset": 7836,
+   "ptr": [
+    3112
+   ],
+   "jp": "小関 琢哉",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001eaa",
+   "offset": 7850,
+   "ptr": [
+    3148
+   ],
+   "jp": "セールスプロモーション",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001ecc",
+   "offset": 7884,
+   "ptr": [
+    3172
+   ],
+   "jp": "吉井 辰仁",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001eda",
+   "offset": 7898,
+   "ptr": [
+    3192
+   ],
+   "jp": "三谷 梓",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001ee5",
+   "offset": 7909,
+   "ptr": [
+    3228
+   ],
+   "jp": "パブリックリレーションズ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001f0a",
+   "offset": 7946,
+   "ptr": [
+    3252
+   ],
+   "jp": "真下 好",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001f15",
+   "offset": 7957,
+   "ptr": [
+    3272
+   ],
+   "jp": "星川 幸枝",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001f23",
+   "offset": 7971,
+   "ptr": [
+    3292
+   ],
+   "jp": "金子 雄介",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001f31",
+   "offset": 7985,
+   "ptr": [
+    3312
+   ],
+   "jp": "藤原 望 ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001f3d",
+   "offset": 7997,
+   "ptr": [
+    3332
+   ],
+   "jp": "室井 沙樹",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001f4b",
+   "offset": 8011,
+   "ptr": [
+    3352
+   ],
+   "jp": "白井 美帆",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001f59",
+   "offset": 8025,
+   "ptr": [
+    3372
+   ],
+   "jp": "説田 茉莉花",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001f6a",
+   "offset": 8042,
+   "ptr": [
+    3408
+   ],
+   "jp": "Webデザイン",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001f7a",
+   "offset": 8058,
+   "ptr": [
+    3432
+   ],
+   "jp": "伊藤 良子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001f88",
+   "offset": 8072,
+   "ptr": [
+    3452
+   ],
+   "jp": "高井 友美",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001f96",
+   "offset": 8086,
+   "ptr": [
+    3488
+   ],
+   "jp": "Web進行",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001fa0",
+   "offset": 8096,
+   "ptr": [
+    3512
+   ],
+   "jp": "菊池 千恵子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001fb1",
+   "offset": 8113,
+   "ptr": [
+    3548
+   ],
+   "jp": "印刷物進行",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001fc1",
+   "offset": 8129,
+   "ptr": [
+    3572
+   ],
+   "jp": "藤井 麗子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001fcf",
+   "offset": 8143,
+   "ptr": [
+    3628
+   ],
+   "jp": "進行サポート",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001fe2",
+   "offset": 8162,
+   "ptr": [
+    3652
+   ],
+   "jp": "永田 英己",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001ff0",
+   "offset": 8176,
+   "ptr": [
+    3672
+   ],
+   "jp": "照井 菜月",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_001ffe",
+   "offset": 8190,
+   "ptr": [
+    3708
+   ],
+   "jp": "グラフィックサポート",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00201d",
+   "offset": 8221,
+   "ptr": [
+    3732
+   ],
+   "jp": "比留川 久美子 ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002032",
+   "offset": 8242,
+   "ptr": [
+    3752
+   ],
+   "jp": "榊田 佳小里",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002043",
+   "offset": 8259,
+   "ptr": [
+    3788
+   ],
+   "jp": "開発サポート",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002056",
+   "offset": 8278,
+   "ptr": [
+    3812
+   ],
+   "jp": "指田 かおり",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002067",
+   "offset": 8295,
+   "ptr": [
+    3844
+   ],
+   "jp": "開発協力",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002074",
+   "offset": 8308,
+   "ptr": [
+    3868
+   ],
+   "jp": "ＣＧ彩色サポート",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00208d",
+   "offset": 8333,
+   "ptr": [
+    3892
+   ],
+   "jp": "吉田 祥子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00209b",
+   "offset": 8347,
+   "ptr": [
+    3928
+   ],
+   "jp": "背景美術",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0020a8",
+   "offset": 8360,
+   "ptr": [
+    3952
+   ],
+   "jp": "有限会社アトリエ・ムサ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0020ca",
+   "offset": 8394,
+   "ptr": [
+    3972
+   ],
+   "jp": "　池田 繁美",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0020db",
+   "offset": 8411,
+   "ptr": [
+    3992
+   ],
+   "jp": "　丸山 由紀子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0020ef",
+   "offset": 8431,
+   "ptr": [
+    4012
+   ],
+   "jp": "　大久保 修一",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002103",
+   "offset": 8451,
+   "ptr": [
+    4032
+   ],
+   "jp": "　峯田 佳実",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002114",
+   "offset": 8468,
+   "ptr": [
+    4052
+   ],
+   "jp": "　加藤 正樹",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002125",
+   "offset": 8485,
+   "ptr": [
+    4072
+   ],
+   "jp": "　小嶋 しず子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002139",
+   "offset": 8505,
+   "ptr": [
+    4112
+   ],
+   "jp": "株式会社キューン・プラント",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002161",
+   "offset": 8545,
+   "ptr": [
+    4132
+   ],
+   "jp": "　小阪 綾",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00216f",
+   "offset": 8559,
+   "ptr": [
+    4152
+   ],
+   "jp": "　三田 千恵美",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002183",
+   "offset": 8579,
+   "ptr": [
+    4172
+   ],
+   "jp": "　草間 徹也",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002194",
+   "offset": 8596,
+   "ptr": [
+    4192
+   ],
+   "jp": "　中尾 陽子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0021a5",
+   "offset": 8613,
+   "ptr": [
+    4232
+   ],
+   "jp": "池田 裕輔",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0021b3",
+   "offset": 8627,
+   "ptr": [
+    4252
+   ],
+   "jp": "平澤 晃弘",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0021c1",
+   "offset": 8641,
+   "ptr": [
+    4288
+   ],
+   "jp": "３Ｄグラフィック",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0021da",
+   "offset": 8666,
+   "ptr": [
+    4308
+   ],
+   "jp": "キャラクター・モンスター他",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002202",
+   "offset": 8706,
+   "ptr": [
+    4332
+   ],
+   "jp": "吉田 有希",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002210",
+   "offset": 8720,
+   "ptr": [
+    4352
+   ],
+   "jp": "久富 幹也",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00221e",
+   "offset": 8734,
+   "ptr": [
+    4392
+   ],
+   "jp": "ＳＴＵＤＩＯ ＸＥＬＦＬＥＸ",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002247",
+   "offset": 8775,
+   "ptr": [
+    4412
+   ],
+   "jp": "　市川 宏",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002255",
+   "offset": 8789,
+   "ptr": [
+    4432
+   ],
+   "jp": "　村田 藍子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002266",
+   "offset": 8806,
+   "ptr": [
+    4452
+   ],
+   "jp": "　市川 修二郎",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00227a",
+   "offset": 8826,
+   "ptr": [
+    4488
+   ],
+   "jp": "エフェクトグラフィック",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00229c",
+   "offset": 8860,
+   "ptr": [
+    4512
+   ],
+   "jp": "大下 岳志",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0022aa",
+   "offset": 8874,
+   "ptr": [
+    4532
+   ],
+   "jp": "澤村 敦美",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0022b8",
+   "offset": 8888,
+   "ptr": [
+    4552
+   ],
+   "jp": "冠 雅人",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0022c3",
+   "offset": 8899,
+   "ptr": [
+    4572
+   ],
+   "jp": "井上 登紀子",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0022d4",
+   "offset": 8916,
+   "ptr": [
+    4592
+   ],
+   "jp": "高橋 洋平",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0022e2",
+   "offset": 8930,
+   "ptr": [
+    4628
+   ],
+   "jp": "戦闘背景グラフィック",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002301",
+   "offset": 8961,
+   "ptr": [
+    4652
+   ],
+   "jp": "大連折紙時代伝媒有限公司",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002326",
+   "offset": 8998,
+   "ptr": [
+    4672
+   ],
+   "jp": "　郭 軍",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002331",
+   "offset": 9009,
+   "ptr": [
+    4692
+   ],
+   "jp": "　田 向東",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00233f",
+   "offset": 9023,
+   "ptr": [
+    4712
+   ],
+   "jp": "　陶 勳",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00234a",
+   "offset": 9034,
+   "ptr": [
+    4732
+   ],
+   "jp": "　範 勝翔",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002358",
+   "offset": 9048,
+   "ptr": [
+    4752
+   ],
+   "jp": "　張 華陽",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002366",
+   "offset": 9062,
+   "ptr": [
+    4788
+   ],
+   "jp": "サウンドエフェクト協力",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002388",
+   "offset": 9096,
+   "ptr": [
+    4812
+   ],
+   "jp": "MIDI CLUB (WEST)",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002399",
+   "offset": 9113,
+   "ptr": [
+    4832
+   ],
+   "jp": "　桜井 謙悟",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0023aa",
+   "offset": 9130,
+   "ptr": [
+    4888
+   ],
+   "jp": "スペシャルサンクス",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0023c6",
+   "offset": 9158,
+   "ptr": [
+    4912
+   ],
+   "jp": "株式会社甲南電機製作所（メカニック・アームズ）",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00240c",
+   "offset": 9228,
+   "ptr": [
+    4932
+   ],
+   "jp": "　井上 一彦",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00241d",
+   "offset": 9245,
+   "ptr": [
+    4972
+   ],
+   "jp": "森 貞江",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002428",
+   "offset": 9256,
+   "ptr": [
+    5004
+   ],
+   "jp": "エグゼクティブプロデューサー",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002453",
+   "offset": 9299,
+   "ptr": [
+    5032
+   ],
+   "jp": "桑名 真吾",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002461",
+   "offset": 9313,
+   "ptr": [
+    5052
+   ],
+   "jp": "佐藤 嘉晃",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00246f",
+   "offset": 9327,
+   "ptr": [
+    5072
+   ],
+   "jp": "福谷 大",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00247a",
+   "offset": 9338,
+   "ptr": [
+    5092
+   ],
+   "jp": "東風輪 敬久",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00248b",
+   "offset": 9355,
+   "ptr": [
+    5152
+   ],
+   "jp": "株式会社コンパイルハート",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0024b0",
+   "offset": 9392,
+   "ptr": [
+    5172
+   ],
+   "jp": "ＦＥＬＩＳＴＥＬＬＡ合同会社",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0024db",
+   "offset": 9435,
+   "ptr": [
+    5224
+   ],
+   "jp": "発売",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_0024e2",
+   "offset": 9442,
+   "ptr": [
+    5252
+   ],
+   "jp": "アイディアファクトリー株式会社",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_002510",
+   "offset": 9488,
+   "ptr": [
+    5284
+   ],
+   "jp": "アガレスト戦記 Mariage",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  },
+  {
+   "id": "credits_00252e",
+   "offset": 9518,
+   "ptr": [
+    5304
+   ],
+   "jp": "(C)2012 COMPILE HEART / FELISTELLA / RED",
+   "en": "",
+   "box": "credits_credit",
+   "status": "todo"
+  }
+ ]
+}

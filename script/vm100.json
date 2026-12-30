@@ -1,0 +1,393 @@
+{
+ "sources": [
+  "00.DAT[100]"
+ ],
+ "pool": 1450,
+ "entries": [
+  {
+   "id": "vm100_0005ac",
+   "offset": 1452,
+   "ptr": [
+    386
+   ],
+   "jp": "キュプラ、受け取ってくれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_0005d2",
+   "offset": 1490,
+   "ptr": [
+    420
+   ],
+   "jp": "これが「煌めきの金糸」なのね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_0005fe",
+   "offset": 1534,
+   "ptr": [
+    428
+   ],
+   "jp": "本当に、とても綺麗だわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000620",
+   "offset": 1568,
+   "ptr": [
+    452
+   ],
+   "jp": "めったに手に入らない素晴らしい糸‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_00065a",
+   "offset": 1626,
+   "ptr": [
+    460
+   ],
+   "jp": "みんな、本当にありがとう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000680",
+   "offset": 1664,
+   "ptr": [
+    512
+   ],
+   "jp": "依頼を受けたっていう形なんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_0006b2",
+   "offset": 1714,
+   "ptr": [
+    520
+   ],
+   "jp": "気にすることないわよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_0006d2",
+   "offset": 1746,
+   "ptr": [
+    572
+   ],
+   "jp": "パニーニャさんの言う通りです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_0006fe",
+   "offset": 1790,
+   "ptr": [
+    580
+   ],
+   "jp": "ちゃんと無事に帰ってこられましたし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000732",
+   "offset": 1842,
+   "ptr": [
+    614
+   ],
+   "jp": "帰って‥‥‥こられた？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_00075a",
+   "offset": 1882,
+   "ptr": [
+    668
+   ],
+   "jp": "コレ、すっごい大蜘蛛の糸だったんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000792",
+   "offset": 1938,
+   "ptr": [
+    676
+   ],
+   "jp": "あんな大きなの、薫華、初めて見たのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_0007ca",
+   "offset": 1994,
+   "ptr": [
+    722
+   ],
+   "jp": "ええっ！？　これ、蜘蛛の糸だったの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000804",
+   "offset": 2052,
+   "ptr": [
+    730
+   ],
+   "jp": "しかも、そんな‥‥‥危ない目に遭って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_00083c",
+   "offset": 2108,
+   "ptr": [
+    758
+   ],
+   "jp": "ごめんなさい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000858",
+   "offset": 2136,
+   "ptr": [
+    766
+   ],
+   "jp": "私、軽い気持ちで無茶を‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000884",
+   "offset": 2180,
+   "ptr": [
+    826
+   ],
+   "jp": "いいんだよ、キュプラ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_0008a4",
+   "offset": 2212,
+   "ptr": [
+    834
+   ],
+   "jp": "ほら、みんな無事だったんだしさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_0008d2",
+   "offset": 2258,
+   "ptr": [
+    848
+   ],
+   "jp": "それに俺たちは、魔物とそれを操っている",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_00090c",
+   "offset": 2316,
+   "ptr": [
+    856
+   ],
+   "jp": "魔①を倒すため、旅をしてるんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_00093a",
+   "offset": 2362,
+   "ptr": [
+    908
+   ],
+   "jp": "それが「勇者」と「乙女」の使命なんですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000978",
+   "offset": 2424,
+   "ptr": [
+    930
+   ],
+   "jp": "でも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000988",
+   "offset": 2440,
+   "ptr": [
+    982
+   ],
+   "jp": "へーきなのだ　薫華たちは強いから♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_0009bc",
+   "offset": 2492,
+   "ptr": [
+    1032
+   ],
+   "jp": "貴方が「魔装士」として、プロ意識をもって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_0009fa",
+   "offset": 2554,
+   "ptr": [
+    1040
+   ],
+   "jp": "この素材を手に入れようとしたのと同じこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000a38",
+   "offset": 2616,
+   "ptr": [
+    1062
+   ],
+   "jp": "私たちも、やるべきことをやっただけなの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000a72",
+   "offset": 2674,
+   "ptr": [
+    1070
+   ],
+   "jp": "気にしちゃダメ‥‥‥わかるでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000aa6",
+   "offset": 2726,
+   "ptr": [
+    1084
+   ],
+   "jp": "え、ええ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000abc",
+   "offset": 2748,
+   "ptr": [
+    1136
+   ],
+   "jp": "それじゃあ、俺たちは行くから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000ae8",
+   "offset": 2792,
+   "ptr": [
+    1186
+   ],
+   "jp": "失礼しますね、キュプラさん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000b10",
+   "offset": 2832,
+   "ptr": [
+    1238
+   ],
+   "jp": "またねーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000b24",
+   "offset": 2852,
+   "ptr": [
+    1288
+   ],
+   "jp": "いい仕事、しなさいよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000b4a",
+   "offset": 2890,
+   "ptr": [
+    1338
+   ],
+   "jp": "‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000b54",
+   "offset": 2900,
+   "ptr": [
+    1362
+   ],
+   "jp": "やるべきこと‥‥‥できること‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm100_000b88",
+   "offset": 2952,
+   "ptr": [
+    1398
+   ],
+   "jp": "‥‥‥‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

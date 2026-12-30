@@ -1,0 +1,437 @@
+{
+ "sources": [
+  "00.DAT[208]"
+ ],
+ "pool": 1316,
+ "entries": [
+  {
+   "id": "vm208_000526",
+   "offset": 1318,
+   "ptr": [
+    440
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000552",
+   "offset": 1362,
+   "ptr": [
+    468
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000580",
+   "offset": 1408,
+   "ptr": [
+    496
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_0005a6",
+   "offset": 1446,
+   "ptr": [
+    524
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_0005d4",
+   "offset": 1492,
+   "ptr": [
+    554
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000602",
+   "offset": 1538,
+   "ptr": [
+    584
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000628",
+   "offset": 1576,
+   "ptr": [
+    614
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000656",
+   "offset": 1622,
+   "ptr": [
+    724
+   ],
+   "jp": "おーい、薫華？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_00066c",
+   "offset": 1644,
+   "ptr": [
+    732
+   ],
+   "jp": "暇なら、どこか遊びに行か‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_00069a",
+   "offset": 1690,
+   "ptr": [
+    764
+   ],
+   "jp": "うにゃッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_0006ae",
+   "offset": 1710,
+   "ptr": [
+    778
+   ],
+   "jp": "な、なんだよ‥‥‥コワイ目して‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_0006e6",
+   "offset": 1766,
+   "ptr": [
+    786
+   ],
+   "jp": "なんか俺、怒られるようなことでもしたか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000724",
+   "offset": 1828,
+   "ptr": [
+    826
+   ],
+   "jp": "くんくん‥‥‥くんくん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000750",
+   "offset": 1872,
+   "ptr": [
+    850
+   ],
+   "jp": "‥‥‥匂うぞ！　間違いない！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_00077e",
+   "offset": 1918,
+   "ptr": [
+    864
+   ],
+   "jp": "レインってば、薫華に内緒で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_0007a6",
+   "offset": 1958,
+   "ptr": [
+    872
+   ],
+   "jp": "チョコバナナ食べたでしょ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_0007d2",
+   "offset": 2002,
+   "ptr": [
+    886
+   ],
+   "jp": "ああ、食べたけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_0007f4",
+   "offset": 2036,
+   "ptr": [
+    894
+   ],
+   "jp": "だって昨日、薫華が分けてくれたろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000828",
+   "offset": 2088,
+   "ptr": [
+    908
+   ],
+   "jp": "うう～っ、お腹が空いてる時にその匂いを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000862",
+   "offset": 2146,
+   "ptr": [
+    916
+   ],
+   "jp": "嗅ぐと‥‥‥ますます、お腹が空くのだぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_00089c",
+   "offset": 2204,
+   "ptr": [
+    940
+   ],
+   "jp": "うにゃああぁ‥‥‥もぉガマンできないっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_0008da",
+   "offset": 2266,
+   "ptr": [
+    972
+   ],
+   "jp": "‥‥‥うわぁっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_0008f6",
+   "offset": 2294,
+   "ptr": [
+    1008
+   ],
+   "jp": "んふふふ、口元にチョコのシミを発見♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_00092e",
+   "offset": 2350,
+   "ptr": [
+    1016
+   ],
+   "jp": "薫華の鼻は、ごまかせないのだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000960",
+   "offset": 2400,
+   "ptr": [
+    1040
+   ],
+   "jp": "おい！？　よせ、やめ‥‥‥わあぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_00099e",
+   "offset": 2462,
+   "ptr": [
+    1064
+   ],
+   "jp": "ぺろ‥‥‥ぺろぺろ‥‥‥ちゅっちゅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_0009dc",
+   "offset": 2524,
+   "ptr": [
+    1072
+   ],
+   "jp": "うにゃあ‥‥‥ほんのりバナナ風味なのだぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000a1a",
+   "offset": 2586,
+   "ptr": [
+    1086
+   ],
+   "jp": "（まだだ‥‥‥端っこだけ‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000a4e",
+   "offset": 2638,
+   "ptr": [
+    1094
+   ],
+   "jp": "　まだ、ギリギリでセーフ‥‥‥っ！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000a86",
+   "offset": 2694,
+   "ptr": [
+    1116
+   ],
+   "jp": "他にも、もっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000aa6",
+   "offset": 2726,
+   "ptr": [
+    1130
+   ],
+   "jp": "ストップだ、薫華っ！　これ以上は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000ad8",
+   "offset": 2776,
+   "ptr": [
+    1138
+   ],
+   "jp": "色んな意味で、マズイから！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000b04",
+   "offset": 2820,
+   "ptr": [
+    1152
+   ],
+   "jp": "チョコバナナなら、新しいの買ってやるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000b42",
+   "offset": 2882,
+   "ptr": [
+    1160
+   ],
+   "jp": "カンベンしてくれえぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000b6e",
+   "offset": 2926,
+   "ptr": [
+    1192
+   ],
+   "jp": "ホントにっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000b84",
+   "offset": 2948,
+   "ptr": [
+    1206
+   ],
+   "jp": "（守り抜いたぞ‥‥‥尊いものを‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000bbe",
+   "offset": 3006,
+   "ptr": [
+    1238
+   ],
+   "jp": "さあ、早くチョコバナナを買いに行くのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000bfc",
+   "offset": 3068,
+   "ptr": [
+    1252
+   ],
+   "jp": "（まるで、気にもしてない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm208_000c2a",
+   "offset": 3114,
+   "ptr": [
+    1260
+   ],
+   "jp": "　これはこれで‥‥‥虚しいな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

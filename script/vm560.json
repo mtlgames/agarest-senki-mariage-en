@@ -1,0 +1,723 @@
+{
+ "sources": [
+  "00.DAT[560]"
+ ],
+ "pool": 1910,
+ "entries": [
+  {
+   "id": "vm560_000778",
+   "offset": 1912,
+   "ptr": [
+    440
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0007a4",
+   "offset": 1956,
+   "ptr": [
+    468
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0007d2",
+   "offset": 2002,
+   "ptr": [
+    496
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0007f8",
+   "offset": 2040,
+   "ptr": [
+    524
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000826",
+   "offset": 2086,
+   "ptr": [
+    554
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000854",
+   "offset": 2132,
+   "ptr": [
+    584
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_00087a",
+   "offset": 2170,
+   "ptr": [
+    614
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0008a8",
+   "offset": 2216,
+   "ptr": [
+    738
+   ],
+   "jp": "彩華、ちょっといいか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0008ca",
+   "offset": 2250,
+   "ptr": [
+    766
+   ],
+   "jp": "ねえ、彩華、ちょっといい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0008f2",
+   "offset": 2290,
+   "ptr": [
+    790
+   ],
+   "jp": "何ですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000902",
+   "offset": 2306,
+   "ptr": [
+    806
+   ],
+   "jp": "彩華が乙女になったきっかけって何なのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_00093c",
+   "offset": 2364,
+   "ptr": [
+    814
+   ],
+   "jp": "興味あるんだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000956",
+   "offset": 2390,
+   "ptr": [
+    854
+   ],
+   "jp": "‥‥‥姉弟子に指名されたようです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000988",
+   "offset": 2440,
+   "ptr": [
+    874
+   ],
+   "jp": "貴方のお母さまが‥‥‥指名したそうです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0009c2",
+   "offset": 2498,
+   "ptr": [
+    902
+   ],
+   "jp": "指名って‥‥‥そんなのできるのか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0009fa",
+   "offset": 2554,
+   "ptr": [
+    922
+   ],
+   "jp": "指名するって‥‥‥そんなのありなの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000a32",
+   "offset": 2610,
+   "ptr": [
+    946
+   ],
+   "jp": "イーリスさまがお告げに現れた時には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000a66",
+   "offset": 2662,
+   "ptr": [
+    954
+   ],
+   "jp": "そうおっしゃっていました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000a8c",
+   "offset": 2700,
+   "ptr": [
+    980
+   ],
+   "jp": "「後は任せたのだっ♪」と伝言つきで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000ac0",
+   "offset": 2752,
+   "ptr": [
+    988
+   ],
+   "jp": "まったく‥‥‥困った人です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000ae8",
+   "offset": 2792,
+   "ptr": [
+    1004
+   ],
+   "jp": "ははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000afc",
+   "offset": 2812,
+   "ptr": [
+    1030
+   ],
+   "jp": "まあ、魔①を倒しきれなかった原因の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000b30",
+   "offset": 2864,
+   "ptr": [
+    1038
+   ],
+   "jp": "ひとつは、姉弟子の未熟さなのでしょうし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000b6a",
+   "offset": 2922,
+   "ptr": [
+    1054
+   ],
+   "jp": "妹弟子として、尻ぬぐいをしろということで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000ba8",
+   "offset": 2984,
+   "ptr": [
+    1062
+   ],
+   "jp": "選ばれたのかもしれませんね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000bd0",
+   "offset": 3024,
+   "ptr": [
+    1078
+   ],
+   "jp": "それ以外には、私が「乙女」に選ばれる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000c08",
+   "offset": 3080,
+   "ptr": [
+    1086
+   ],
+   "jp": "理由なんて、心当たりがありませんから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000c40",
+   "offset": 3136,
+   "ptr": [
+    1134
+   ],
+   "jp": "そうかなあ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000c54",
+   "offset": 3156,
+   "ptr": [
+    1142
+   ],
+   "jp": "いくら、指名があったからって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000c80",
+   "offset": 3200,
+   "ptr": [
+    1158
+   ],
+   "jp": "彩華にそれだけの資質がなかったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000cb2",
+   "offset": 3250,
+   "ptr": [
+    1166
+   ],
+   "jp": "イーリスさまも、選ばないと思うけど？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000cea",
+   "offset": 3306,
+   "ptr": [
+    1194
+   ],
+   "jp": "でも、姉弟子だって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000d10",
+   "offset": 3344,
+   "ptr": [
+    1210
+   ],
+   "jp": "それだよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000d20",
+   "offset": 3360,
+   "ptr": [
+    1238
+   ],
+   "jp": "彩華は、先代の薫華さんにいろいろと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000d54",
+   "offset": 3412,
+   "ptr": [
+    1246
+   ],
+   "jp": "含むところがあるみたいだけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000d82",
+   "offset": 3458,
+   "ptr": [
+    1278
+   ],
+   "jp": "彩華は、俺の母さんにいろいろと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000db0",
+   "offset": 3504,
+   "ptr": [
+    1286
+   ],
+   "jp": "含むところがあるみたいだけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000dde",
+   "offset": 3550,
+   "ptr": [
+    1306
+   ],
+   "jp": "彩華は、あたしのママにいろいろと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000e10",
+   "offset": 3600,
+   "ptr": [
+    1314
+   ],
+   "jp": "含むところがあるみたいだけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000e3e",
+   "offset": 3646,
+   "ptr": [
+    1330
+   ],
+   "jp": "「乙女」の一員だった以上は、それなりに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000e78",
+   "offset": 3704,
+   "ptr": [
+    1338
+   ],
+   "jp": "　抜きんでた何かがあったはずなんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000eb0",
+   "offset": 3760,
+   "ptr": [
+    1366
+   ],
+   "jp": "あんまりこき下ろすのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000ed2",
+   "offset": 3794,
+   "ptr": [
+    1374
+   ],
+   "jp": "正直、どうかって思うぜ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000ef8",
+   "offset": 3832,
+   "ptr": [
+    1394
+   ],
+   "jp": "あんまりこき下ろすのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000f1a",
+   "offset": 3866,
+   "ptr": [
+    1402
+   ],
+   "jp": "正直、どうかなあと思うよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000f40",
+   "offset": 3904,
+   "ptr": [
+    1438
+   ],
+   "jp": "それは‥‥‥貴方が知らないだけで！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000f78",
+   "offset": 3960,
+   "ptr": [
+    1454
+   ],
+   "jp": "それは認めるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000f8e",
+   "offset": 3982,
+   "ptr": [
+    1482
+   ],
+   "jp": "でも、その理屈だと彩華自身だけじゃなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_000fcc",
+   "offset": 4044,
+   "ptr": [
+    1490
+   ],
+   "jp": "ジオレットやピア、歴代の「乙女」たちまで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_00100a",
+   "offset": 4106,
+   "ptr": [
+    1518
+   ],
+   "jp": "侮辱してるってことにならないか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_00103c",
+   "offset": 4156,
+   "ptr": [
+    1538
+   ],
+   "jp": "侮辱してるってことになっちゃわない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_001074",
+   "offset": 4212,
+   "ptr": [
+    1574
+   ],
+   "jp": "それは‥‥‥そんな、つもりじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0010ac",
+   "offset": 4268,
+   "ptr": [
+    1602
+   ],
+   "jp": "こ、言葉のアヤですっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0010d2",
+   "offset": 4306,
+   "ptr": [
+    1610
+   ],
+   "jp": "揚げ足とって、喜ばないでくださいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_00110a",
+   "offset": 4362,
+   "ptr": [
+    1658
+   ],
+   "jp": "わかったよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_001124",
+   "offset": 4388,
+   "ptr": [
+    1666
+   ],
+   "jp": "そういうことなら、別にもういい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_001152",
+   "offset": 4434,
+   "ptr": [
+    1706
+   ],
+   "jp": "時間とらせて、悪かった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_001174",
+   "offset": 4468,
+   "ptr": [
+    1714
+   ],
+   "jp": "じゃあな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_00118a",
+   "offset": 4490,
+   "ptr": [
+    1734
+   ],
+   "jp": "時間とらせて、ごめんね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0011ac",
+   "offset": 4524,
+   "ptr": [
+    1742
+   ],
+   "jp": "じゃあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0011c0",
+   "offset": 4544,
+   "ptr": [
+    1782
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_0011ce",
+   "offset": 4558,
+   "ptr": [
+    1810
+   ],
+   "jp": "なによ‥‥‥別に、私だって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_001200",
+   "offset": 4608,
+   "ptr": [
+    1818
+   ],
+   "jp": "そんなの、わかってるのに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_00122e",
+   "offset": 4654,
+   "ptr": [
+    1842
+   ],
+   "jp": "姉さまが、本当は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm560_001250",
+   "offset": 4688,
+   "ptr": [
+    1850
+   ],
+   "jp": "私の将来を心配してたことぐらい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

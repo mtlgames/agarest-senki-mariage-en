@@ -1,0 +1,525 @@
+{
+ "sources": [
+  "00.DAT[524]"
+ ],
+ "pool": 2100,
+ "entries": [
+  {
+   "id": "vm524_000836",
+   "offset": 2102,
+   "ptr": [
+    420
+   ],
+   "jp": "はしゃぐのは、帰ってからにせい！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000868",
+   "offset": 2152,
+   "ptr": [
+    428
+   ],
+   "jp": "かしまし娘どもめが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_00088e",
+   "offset": 2190,
+   "ptr": [
+    474
+   ],
+   "jp": "まあ、気持ちはわかるけどね～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_0008ba",
+   "offset": 2234,
+   "ptr": [
+    482
+   ],
+   "jp": "みんな‥‥‥本当に、おめでとう♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_0008ec",
+   "offset": 2284,
+   "ptr": [
+    616
+   ],
+   "jp": "ラルクぅっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000900",
+   "offset": 2304,
+   "ptr": [
+    644
+   ],
+   "jp": "シエラぁっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000914",
+   "offset": 2324,
+   "ptr": [
+    732
+   ],
+   "jp": "のわっ！？　さ、彩華‥‥‥っ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000942",
+   "offset": 2370,
+   "ptr": [
+    760
+   ],
+   "jp": "わわっ！？　さ、彩華‥‥‥っ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000970",
+   "offset": 2416,
+   "ptr": [
+    796
+   ],
+   "jp": "おめでとう‥‥‥ほんと、ホントにっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_0009a4",
+   "offset": 2468,
+   "ptr": [
+    804
+   ],
+   "jp": "がんばったんだよ、ラルクは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_0009d8",
+   "offset": 2520,
+   "ptr": [
+    832
+   ],
+   "jp": "おめでとう‥‥‥ほんと、ホントにっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000a0c",
+   "offset": 2572,
+   "ptr": [
+    840
+   ],
+   "jp": "がんばったんだよ、シエラは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000a40",
+   "offset": 2624,
+   "ptr": [
+    864
+   ],
+   "jp": "私、ずっと見てたから‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000a6c",
+   "offset": 2668,
+   "ptr": [
+    872
+   ],
+   "jp": "だから、だからぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000a92",
+   "offset": 2706,
+   "ptr": [
+    918
+   ],
+   "jp": "彩華‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000aa2",
+   "offset": 2722,
+   "ptr": [
+    942
+   ],
+   "jp": "それもきっと、お前が俺のことを叱ったり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000adc",
+   "offset": 2780,
+   "ptr": [
+    950
+   ],
+   "jp": "辛抱強く、支え続けてくれたおかげだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000b16",
+   "offset": 2838,
+   "ptr": [
+    986
+   ],
+   "jp": "がんばったのは、彩華も一緒さ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000b42",
+   "offset": 2882,
+   "ptr": [
+    994
+   ],
+   "jp": "ありがとうな、本当に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000b6a",
+   "offset": 2922,
+   "ptr": [
+    1022
+   ],
+   "jp": "彩華‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000b7a",
+   "offset": 2938,
+   "ptr": [
+    1046
+   ],
+   "jp": "きっと、彩華があたしのこと叱ってくれたり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000bb8",
+   "offset": 3000,
+   "ptr": [
+    1054
+   ],
+   "jp": "辛抱強く、支え続けてくれたおかげだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000bf2",
+   "offset": 3058,
+   "ptr": [
+    1090
+   ],
+   "jp": "がんばったのは、彩華も一緒だよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000c20",
+   "offset": 3104,
+   "ptr": [
+    1098
+   ],
+   "jp": "ありがとうね、本当に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000c48",
+   "offset": 3144,
+   "ptr": [
+    1122
+   ],
+   "jp": "うんっ、うん‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000c68",
+   "offset": 3176,
+   "ptr": [
+    1180
+   ],
+   "jp": "あー‥‥‥コホン？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000c84",
+   "offset": 3204,
+   "ptr": [
+    1304
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000c92",
+   "offset": 3218,
+   "ptr": [
+    1312
+   ],
+   "jp": "ラルクたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000ca2",
+   "offset": 3234,
+   "ptr": [
+    1336
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000cb0",
+   "offset": 3248,
+   "ptr": [
+    1402
+   ],
+   "jp": "仲良しさんなのはいいけれど、続きは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000ce4",
+   "offset": 3300,
+   "ptr": [
+    1410
+   ],
+   "jp": "ふたりっきりの時にしてちょうだいね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000d1c",
+   "offset": 3356,
+   "ptr": [
+    1468
+   ],
+   "jp": "ラブラブめ‥‥‥こっちが、爆発しそう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000d56",
+   "offset": 3414,
+   "ptr": [
+    1514
+   ],
+   "jp": "ち、違いますっ！？　これは‥‥‥ッ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000d8a",
+   "offset": 3466,
+   "ptr": [
+    1592
+   ],
+   "jp": "あー、せっかく素直になったんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000dbe",
+   "offset": 3518,
+   "ptr": [
+    1600
+   ],
+   "jp": "また元に戻っちゃうのはナシだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000df0",
+   "offset": 3568,
+   "ptr": [
+    1636
+   ],
+   "jp": "悔しいけど‥‥‥彩華になら譲っても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000e24",
+   "offset": 3620,
+   "ptr": [
+    1644
+   ],
+   "jp": "いいかなって、ふんぎりつけたんだからさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000e5e",
+   "offset": 3678,
+   "ptr": [
+    1710
+   ],
+   "jp": "同感‥‥‥意地っぱり同士、お似合いすぎ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000e9c",
+   "offset": 3740,
+   "ptr": [
+    1744
+   ],
+   "jp": "ジオレット‥‥‥ピア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000ec4",
+   "offset": 3780,
+   "ptr": [
+    1780
+   ],
+   "jp": "うん‥‥‥ありがとう、ふたりとも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000ef6",
+   "offset": 3830,
+   "ptr": [
+    1850
+   ],
+   "jp": "今さら気どったって、バレバレだってば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000f2e",
+   "offset": 3886,
+   "ptr": [
+    1858
+   ],
+   "jp": "彩華、すっかりデレデレだもん♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000f5c",
+   "offset": 3932,
+   "ptr": [
+    1924
+   ],
+   "jp": "フラグ‥‥‥立ちまくり？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000f82",
+   "offset": 3970,
+   "ptr": [
+    1960
+   ],
+   "jp": "ふ、ふたりとも‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000fa4",
+   "offset": 4004,
+   "ptr": [
+    1968
+   ],
+   "jp": "ゆゆっ、許しませんよおぉ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_000fd6",
+   "offset": 4054,
+   "ptr": [
+    2028
+   ],
+   "jp": "ちょっと、彩華！？　刀を振り回したり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm524_00100e",
+   "offset": 4110,
+   "ptr": [
+    2036
+   ],
+   "jp": "しちゃダメだよぉ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "sources": [
+  "00.DAT[198]"
+ ],
+ "pool": 1642,
+ "entries": [
+  {
+   "id": "vm198_00066c",
+   "offset": 1644,
+   "ptr": [
+    440
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000698",
+   "offset": 1688,
+   "ptr": [
+    468
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_0006c6",
+   "offset": 1734,
+   "ptr": [
+    496
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_0006ec",
+   "offset": 1772,
+   "ptr": [
+    524
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_00071a",
+   "offset": 1818,
+   "ptr": [
+    554
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000748",
+   "offset": 1864,
+   "ptr": [
+    584
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_00076e",
+   "offset": 1902,
+   "ptr": [
+    614
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_00079c",
+   "offset": 1948,
+   "ptr": [
+    724
+   ],
+   "jp": "ちょっと、おどかしすぎちゃったかしら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_0007d6",
+   "offset": 2006,
+   "ptr": [
+    732
+   ],
+   "jp": "これからの戦いのこととか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000804",
+   "offset": 2052,
+   "ptr": [
+    754
+   ],
+   "jp": "こわいもの知らずの薫華はともかく",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000836",
+   "offset": 2102,
+   "ptr": [
+    762
+   ],
+   "jp": "ファルシアは、かなり不安がっていたから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000870",
+   "offset": 2160,
+   "ptr": [
+    784
+   ],
+   "jp": "貴方から、うまいことフォローして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_0008a2",
+   "offset": 2210,
+   "ptr": [
+    792
+   ],
+   "jp": "あげてちょうだいね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_0008be",
+   "offset": 2238,
+   "ptr": [
+    814
+   ],
+   "jp": "ああ、わかってるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_0008da",
+   "offset": 2266,
+   "ptr": [
+    822
+   ],
+   "jp": "すまないな、色々と気をつかわせて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_00090c",
+   "offset": 2316,
+   "ptr": [
+    844
+   ],
+   "jp": "本当なら、俺が言わなくちゃいけないこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000946",
+   "offset": 2374,
+   "ptr": [
+    852
+   ],
+   "jp": "代わりに言ってもらってさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_00096c",
+   "offset": 2412,
+   "ptr": [
+    882
+   ],
+   "jp": "そりゃまあ‥‥‥お姉さんですからねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_0009a4",
+   "offset": 2468,
+   "ptr": [
+    890
+   ],
+   "jp": "一応、乙女の中では最年長だし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_0009d0",
+   "offset": 2512,
+   "ptr": [
+    912
+   ],
+   "jp": "口うるさく思われても、それであの娘たちが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000a0e",
+   "offset": 2574,
+   "ptr": [
+    920
+   ],
+   "jp": "ケガせずにすむなら言っとかないと、ね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000a46",
+   "offset": 2630,
+   "ptr": [
+    942
+   ],
+   "jp": "しっかりしてるんだな、パニーニャは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000a7a",
+   "offset": 2682,
+   "ptr": [
+    950
+   ],
+   "jp": "俺なんかよりも、ずっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000aa6",
+   "offset": 2726,
+   "ptr": [
+    980
+   ],
+   "jp": "旅慣れてるだけよ　私たちの「旅団」はひとつ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000ae6",
+   "offset": 2790,
+   "ptr": [
+    988
+   ],
+   "jp": "のところにとどまって暮らすんじゃなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000b20",
+   "offset": 2848,
+   "ptr": [
+    1010
+   ],
+   "jp": "キャラバンを組んで旅しながら、身につけた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000b5e",
+   "offset": 2910,
+   "ptr": [
+    1018
+   ],
+   "jp": "様々な芸を披露して、糧を得てるんだもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000b98",
+   "offset": 2968,
+   "ptr": [
+    1040
+   ],
+   "jp": "生まれた時から、ずーっと旅の空ってこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000bd2",
+   "offset": 3026,
+   "ptr": [
+    1048
+   ],
+   "jp": "自慢にもなんないけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000bf4",
+   "offset": 3060,
+   "ptr": [
+    1070
+   ],
+   "jp": "いや、充分にすごいって思うけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000c22",
+   "offset": 3106,
+   "ptr": [
+    1102
+   ],
+   "jp": "うふふっ、ありがと♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000c42",
+   "offset": 3138,
+   "ptr": [
+    1110
+   ],
+   "jp": "でもね、レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000c62",
+   "offset": 3170,
+   "ptr": [
+    1142
+   ],
+   "jp": "このパーティーのリーダーは、あくまで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000c9a",
+   "offset": 3226,
+   "ptr": [
+    1150
+   ],
+   "jp": "「勇者」である貴方なんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000cc6",
+   "offset": 3270,
+   "ptr": [
+    1172
+   ],
+   "jp": "それだけは忘れちゃダメよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000cee",
+   "offset": 3310,
+   "ptr": [
+    1194
+   ],
+   "jp": "パニーニャ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000d08",
+   "offset": 3336,
+   "ptr": [
+    1224
+   ],
+   "jp": "頼ってくれるのはうれしいし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000d30",
+   "offset": 3376,
+   "ptr": [
+    1232
+   ],
+   "jp": "甘えられるのもキライじゃないわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000d5e",
+   "offset": 3422,
+   "ptr": [
+    1254
+   ],
+   "jp": "でも、貴方は「勇者」さまなんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000d92",
+   "offset": 3474,
+   "ptr": [
+    1262
+   ],
+   "jp": "「乙女」たちを不安がらせちゃいけない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000dca",
+   "offset": 3530,
+   "ptr": [
+    1294
+   ],
+   "jp": "男の子なんだし、ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000dea",
+   "offset": 3562,
+   "ptr": [
+    1316
+   ],
+   "jp": "そうだよな‥‥‥うん、わかった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000e18",
+   "offset": 3608,
+   "ptr": [
+    1324
+   ],
+   "jp": "なるだけ、がんばってみるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000e40",
+   "offset": 3648,
+   "ptr": [
+    1354
+   ],
+   "jp": "あ、でも無茶はダメよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000e62",
+   "offset": 3682,
+   "ptr": [
+    1362
+   ],
+   "jp": "本気できつい時は、私に言いなさい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000e94",
+   "offset": 3732,
+   "ptr": [
+    1394
+   ],
+   "jp": "甘えさせてあ・げ・る・か・ら♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000ec2",
+   "offset": 3778,
+   "ptr": [
+    1416
+   ],
+   "jp": "で、でもっ、パニーニャだって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000eee",
+   "offset": 3822,
+   "ptr": [
+    1424
+   ],
+   "jp": "乙女の一人なんだし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000f14",
+   "offset": 3860,
+   "ptr": [
+    1446
+   ],
+   "jp": "あら、頼ってくれるのはうれしいって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000f48",
+   "offset": 3912,
+   "ptr": [
+    1454
+   ],
+   "jp": "言ったでしょ？　それにぃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000f76",
+   "offset": 3958,
+   "ptr": [
+    1486
+   ],
+   "jp": "甘えてもらうことで、私も癒されたり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000faa",
+   "offset": 4010,
+   "ptr": [
+    1494
+   ],
+   "jp": "しちゃいそうかもーっ、てね♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_000fd6",
+   "offset": 4054,
+   "ptr": [
+    1524
+   ],
+   "jp": "いいっ、今はだいじょうぶだからっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_00100e",
+   "offset": 4110,
+   "ptr": [
+    1532
+   ],
+   "jp": "そうゆうのは、また今度で‥‥‥っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_001046",
+   "offset": 4166,
+   "ptr": [
+    1578
+   ],
+   "jp": "あらら、逃げてっちゃった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm198_001074",
+   "offset": 4212,
+   "ptr": [
+    1586
+   ],
+   "jp": "うふふっ　「勇者さま」ってばカワイイ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

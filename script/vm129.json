@@ -1,0 +1,63 @@
+{
+ "sources": [
+  "00.DAT[129]"
+ ],
+ "pool": 454,
+ "entries": [
+  {
+   "id": "vm129_0001c8",
+   "offset": 456,
+   "ptr": [
+    360
+   ],
+   "jp": "こんなにひどい砂嵐じゃあ、とても前に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm129_000200",
+   "offset": 512,
+   "ptr": [
+    368
+   ],
+   "jp": "進めませんよぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm129_000220",
+   "offset": 544,
+   "ptr": [
+    382
+   ],
+   "jp": "無理に危険の中に飛びこむことはない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm129_000254",
+   "offset": 596,
+   "ptr": [
+    390
+   ],
+   "jp": "迂回して、別の道から先へと進もう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm129_000286",
+   "offset": 646,
+   "ptr": [
+    404
+   ],
+   "jp": "（気にはなるけど、今はどうしようもない）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,547 @@
+{
+ "sources": [
+  "00.DAT[359]"
+ ],
+ "pool": 2840,
+ "entries": [
+  {
+   "id": "vm359_000b1a",
+   "offset": 2842,
+   "ptr": [
+    2002
+   ],
+   "jp": "レインっっ！！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000b34",
+   "offset": 2868,
+   "ptr": [
+    2024
+   ],
+   "jp": "‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000b48",
+   "offset": 2888,
+   "ptr": [
+    2072
+   ],
+   "jp": "んもぉ、あったまきちゃった！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000b74",
+   "offset": 2932,
+   "ptr": [
+    2080
+   ],
+   "jp": "今のは、絶対に許せな～いっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000ba2",
+   "offset": 2978,
+   "ptr": [
+    2094
+   ],
+   "jp": "な、なんだよ‥‥‥起き抜けに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000bd6",
+   "offset": 3030,
+   "ptr": [
+    2102
+   ],
+   "jp": "わけがわからないよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000bfc",
+   "offset": 3068,
+   "ptr": [
+    2116
+   ],
+   "jp": "もしかして、俺、寝てる時に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000c24",
+   "offset": 3108,
+   "ptr": [
+    2124
+   ],
+   "jp": "パニーニャのこと蹴っとばしたのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000c58",
+   "offset": 3160,
+   "ptr": [
+    2138
+   ],
+   "jp": "寝相のことで、私が怒ったことなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000c8c",
+   "offset": 3212,
+   "ptr": [
+    2146
+   ],
+   "jp": "今まで一度もなかったでしょっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000cbe",
+   "offset": 3262,
+   "ptr": [
+    2170
+   ],
+   "jp": "むしろ、蹴ってるのは私だし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000cf0",
+   "offset": 3312,
+   "ptr": [
+    2184
+   ],
+   "jp": "たしかに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000d06",
+   "offset": 3334,
+   "ptr": [
+    2208
+   ],
+   "jp": "はぐらかさないでっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000d26",
+   "offset": 3366,
+   "ptr": [
+    2222
+   ],
+   "jp": "そんなこと言ったって、無意識にした",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000d5a",
+   "offset": 3418,
+   "ptr": [
+    2230
+   ],
+   "jp": "ことだから‥‥‥わかんないよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000d8e",
+   "offset": 3470,
+   "ptr": [
+    2262
+   ],
+   "jp": "‥‥‥寝言‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000da8",
+   "offset": 3496,
+   "ptr": [
+    2276
+   ],
+   "jp": "寝言？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000db8",
+   "offset": 3512,
+   "ptr": [
+    2290
+   ],
+   "jp": "寝言で‥‥‥名前、呼んだもん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000dec",
+   "offset": 3564,
+   "ptr": [
+    2304
+   ],
+   "jp": "「ファルシア」って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000e12",
+   "offset": 3602,
+   "ptr": [
+    2326
+   ],
+   "jp": "げ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000e1c",
+   "offset": 3612,
+   "ptr": [
+    2358
+   ],
+   "jp": "そうだよね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000e36",
+   "offset": 3638,
+   "ptr": [
+    2366
+   ],
+   "jp": "ファルシア、とってもいい子だったし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000e6a",
+   "offset": 3690,
+   "ptr": [
+    2380
+   ],
+   "jp": "貴方のこと、本気で想っていたし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000e98",
+   "offset": 3736,
+   "ptr": [
+    2388
+   ],
+   "jp": "私なんかより‥‥‥若いし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000ec6",
+   "offset": 3782,
+   "ptr": [
+    2402
+   ],
+   "jp": "移り気したって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000ee6",
+   "offset": 3814,
+   "ptr": [
+    2426
+   ],
+   "jp": "ストップ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000ef6",
+   "offset": 3830,
+   "ptr": [
+    2440
+   ],
+   "jp": "俺の奥さんはパニーニャだけだから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000f2a",
+   "offset": 3882,
+   "ptr": [
+    2448
+   ],
+   "jp": "イーリスさまに誓ったっていい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000f56",
+   "offset": 3926,
+   "ptr": [
+    2462
+   ],
+   "jp": "パニーニャも、本当はちゃんと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000f82",
+   "offset": 3970,
+   "ptr": [
+    2470
+   ],
+   "jp": "わかってくれてるんだろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000faa",
+   "offset": 4010,
+   "ptr": [
+    2492
+   ],
+   "jp": "うん、でも‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000fc6",
+   "offset": 4038,
+   "ptr": [
+    2506
+   ],
+   "jp": "夢を見てたんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000fe0",
+   "offset": 4064,
+   "ptr": [
+    2514
+   ],
+   "jp": "子供の頃のさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_000ff4",
+   "offset": 4084,
+   "ptr": [
+    2528
+   ],
+   "jp": "ファルシアが、俺のことお馬さんにして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_00102c",
+   "offset": 4140,
+   "ptr": [
+    2536
+   ],
+   "jp": "尻を叩かれる‥‥‥悪夢だった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_001060",
+   "offset": 4192,
+   "ptr": [
+    2560
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_001074",
+   "offset": 4212,
+   "ptr": [
+    2592
+   ],
+   "jp": "ぷ‥‥‥っ、あはははっ、なによそれぇ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_0010ae",
+   "offset": 4270,
+   "ptr": [
+    2600
+   ],
+   "jp": "いくら夢だからって、そんなこと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_0010e6",
+   "offset": 4326,
+   "ptr": [
+    2614
+   ],
+   "jp": "事実に基づくから、余計にタチが悪い",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_00111a",
+   "offset": 4378,
+   "ptr": [
+    2628
+   ],
+   "jp": "うわぁ‥‥‥意外すぎだわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_001148",
+   "offset": 4424,
+   "ptr": [
+    2642
+   ],
+   "jp": "不可抗力だって、わかってくれたか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_00117c",
+   "offset": 4476,
+   "ptr": [
+    2674
+   ],
+   "jp": "うん‥‥‥ごめんなさい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_0011a8",
+   "offset": 4520,
+   "ptr": [
+    2688
+   ],
+   "jp": "まあ、不安にさせちゃった俺も悪いし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_0011dc",
+   "offset": 4572,
+   "ptr": [
+    2696
+   ],
+   "jp": "仲直りしてくれるなら、それでいいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_001210",
+   "offset": 4624,
+   "ptr": [
+    2710
+   ],
+   "jp": "さあ、寝直そうぜ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_00122a",
+   "offset": 4650,
+   "ptr": [
+    2732
+   ],
+   "jp": "ねぇ‥‥‥抱っこして、寝てもいい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_00125e",
+   "offset": 4702,
+   "ptr": [
+    2746
+   ],
+   "jp": "いいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_001268",
+   "offset": 4712,
+   "ptr": [
+    2754
+   ],
+   "jp": "好きなだけ、独占してくれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm359_00128e",
+   "offset": 4750,
+   "ptr": [
+    2786
+   ],
+   "jp": "‥‥‥うんっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

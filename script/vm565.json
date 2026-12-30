@@ -1,0 +1,789 @@
+{
+ "sources": [
+  "00.DAT[565]"
+ ],
+ "pool": 1922,
+ "entries": [
+  {
+   "id": "vm565_000784",
+   "offset": 1924,
+   "ptr": [
+    440
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0007b0",
+   "offset": 1968,
+   "ptr": [
+    468
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0007de",
+   "offset": 2014,
+   "ptr": [
+    496
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000804",
+   "offset": 2052,
+   "ptr": [
+    524
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000832",
+   "offset": 2098,
+   "ptr": [
+    554
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000860",
+   "offset": 2144,
+   "ptr": [
+    584
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000886",
+   "offset": 2182,
+   "ptr": [
+    614
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0008b4",
+   "offset": 2228,
+   "ptr": [
+    738
+   ],
+   "jp": "なあ、ジオレットってさ‥‥‥何がきっかけで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0008f4",
+   "offset": 2292,
+   "ptr": [
+    746
+   ],
+   "jp": "乙女になった訳？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_00090e",
+   "offset": 2318,
+   "ptr": [
+    774
+   ],
+   "jp": "ねえ、ジオレットってさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000930",
+   "offset": 2352,
+   "ptr": [
+    782
+   ],
+   "jp": "どういうきっかけで「乙女」になったの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_00096a",
+   "offset": 2410,
+   "ptr": [
+    818
+   ],
+   "jp": "きっかけですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000984",
+   "offset": 2436,
+   "ptr": [
+    826
+   ],
+   "jp": "それならファルシアさまですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0009b0",
+   "offset": 2480,
+   "ptr": [
+    842
+   ],
+   "jp": "ボク、生まれる前にファルシアさまにご縁が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0009ee",
+   "offset": 2542,
+   "ptr": [
+    850
+   ],
+   "jp": "あったから、ずっと憧れてたんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000a20",
+   "offset": 2592,
+   "ptr": [
+    866
+   ],
+   "jp": "ボクの母が、ファルシアさまと同窓でして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000a5a",
+   "offset": 2650,
+   "ptr": [
+    874
+   ],
+   "jp": "色々な話を聞かされて、育ってきたから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000a92",
+   "offset": 2706,
+   "ptr": [
+    900
+   ],
+   "jp": "ボクもファルシアさまみたいな「乙女」に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000acc",
+   "offset": 2764,
+   "ptr": [
+    908
+   ],
+   "jp": "なるんだ、って思うようになったんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000b04",
+   "offset": 2820,
+   "ptr": [
+    936
+   ],
+   "jp": "アリエッタさん、だったよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000b2c",
+   "offset": 2860,
+   "ptr": [
+    944
+   ],
+   "jp": "小さい頃、一度だけ会ったことがあるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000b64",
+   "offset": 2916,
+   "ptr": [
+    960
+   ],
+   "jp": "母さんたちのお墓参りの時に、ね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000b92",
+   "offset": 2962,
+   "ptr": [
+    988
+   ],
+   "jp": "抱きしめて、頭を撫でてくれたっけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000bc4",
+   "offset": 3012,
+   "ptr": [
+    996
+   ],
+   "jp": "ぼんやりとだけど、おぼえているよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000bf6",
+   "offset": 3062,
+   "ptr": [
+    1016
+   ],
+   "jp": "抱きしめて、頭を撫でてくれたっけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000c28",
+   "offset": 3112,
+   "ptr": [
+    1024
+   ],
+   "jp": "ぼんやりとだけど、おぼえてる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000c54",
+   "offset": 3156,
+   "ptr": [
+    1040
+   ],
+   "jp": "そうだったんですか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000c7a",
+   "offset": 3194,
+   "ptr": [
+    1076
+   ],
+   "jp": "しかし、すごいよな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000c96",
+   "offset": 3222,
+   "ptr": [
+    1092
+   ],
+   "jp": "そんな小さな頃から、乙女になるって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000cca",
+   "offset": 3274,
+   "ptr": [
+    1100
+   ],
+   "jp": "思ってたのか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000ce6",
+   "offset": 3302,
+   "ptr": [
+    1128
+   ],
+   "jp": "でも、すごいよねえ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000d02",
+   "offset": 3330,
+   "ptr": [
+    1144
+   ],
+   "jp": "そんな小さな頃から、乙女になるって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000d36",
+   "offset": 3382,
+   "ptr": [
+    1152
+   ],
+   "jp": "思ってたなんて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000d56",
+   "offset": 3414,
+   "ptr": [
+    1178
+   ],
+   "jp": "でも、順風満帆だった訳でもないんですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000d90",
+   "offset": 3472,
+   "ptr": [
+    1194
+   ],
+   "jp": "母には‥‥‥猛反対されちゃって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000dbe",
+   "offset": 3518,
+   "ptr": [
+    1242
+   ],
+   "jp": "え？　なんで！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000dd8",
+   "offset": 3544,
+   "ptr": [
+    1258
+   ],
+   "jp": "うん、ボクもワケがわかんなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000e06",
+   "offset": 3590,
+   "ptr": [
+    1266
+   ],
+   "jp": "絶対に賛成してくれるって思ってたから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000e3e",
+   "offset": 3646,
+   "ptr": [
+    1282
+   ],
+   "jp": "大ゲンカしちゃって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000e64",
+   "offset": 3684,
+   "ptr": [
+    1290
+   ],
+   "jp": "そのまま、家を飛び出しちゃったんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000e9c",
+   "offset": 3740,
+   "ptr": [
+    1306
+   ],
+   "jp": "「乙女」になるまでは、絶対に帰らないって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000eda",
+   "offset": 3802,
+   "ptr": [
+    1314
+   ],
+   "jp": "ずーっと音信不通のままでした",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000f06",
+   "offset": 3846,
+   "ptr": [
+    1330
+   ],
+   "jp": "うひゃあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000f1c",
+   "offset": 3868,
+   "ptr": [
+    1358
+   ],
+   "jp": "もしかして、お母さんとは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000f42",
+   "offset": 3906,
+   "ptr": [
+    1366
+   ],
+   "jp": "今でも喧嘩をしたままなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000f6e",
+   "offset": 3950,
+   "ptr": [
+    1386
+   ],
+   "jp": "もしかして、お母さんとは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000f94",
+   "offset": 3988,
+   "ptr": [
+    1394
+   ],
+   "jp": "今も‥‥‥ケンカしたままなの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000fc2",
+   "offset": 4034,
+   "ptr": [
+    1430
+   ],
+   "jp": "あははっ、ちゃんと仲直りしましたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_000ff6",
+   "offset": 4086,
+   "ptr": [
+    1438
+   ],
+   "jp": "「乙女」になってから、里帰りして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001028",
+   "offset": 4136,
+   "ptr": [
+    1454
+   ],
+   "jp": "きちんと母の口から、どうして反対したか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001062",
+   "offset": 4194,
+   "ptr": [
+    1462
+   ],
+   "jp": "理由も‥‥‥教えてもらいましたし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001094",
+   "offset": 4244,
+   "ptr": [
+    1478
+   ],
+   "jp": "それは？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0010a2",
+   "offset": 4258,
+   "ptr": [
+    1514
+   ],
+   "jp": "こわかったんだそうです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0010c4",
+   "offset": 4292,
+   "ptr": [
+    1530
+   ],
+   "jp": "親友だけじゃなくて、娘までイーリスさまに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001102",
+   "offset": 4354,
+   "ptr": [
+    1538
+   ],
+   "jp": "取られてしまう‥‥‥って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001128",
+   "offset": 4392,
+   "ptr": [
+    1554
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001136",
+   "offset": 4406,
+   "ptr": [
+    1580
+   ],
+   "jp": "「乙女」を目指して色々と学ぶうちに、薄々と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001176",
+   "offset": 4470,
+   "ptr": [
+    1588
+   ],
+   "jp": "　気がついてはいたんですけどね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0011a8",
+   "offset": 4520,
+   "ptr": [
+    1604
+   ],
+   "jp": "ボク、とっても親不孝だったんだなあ、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0011e6",
+   "offset": 4582,
+   "ptr": [
+    1652
+   ],
+   "jp": "ジオレット‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001200",
+   "offset": 4608,
+   "ptr": [
+    1680
+   ],
+   "jp": "帰った時、真っ先に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_00121c",
+   "offset": 4636,
+   "ptr": [
+    1688
+   ],
+   "jp": "ごめんなさいって謝りました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001244",
+   "offset": 4676,
+   "ptr": [
+    1704
+   ],
+   "jp": "お母さんは？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001258",
+   "offset": 4696,
+   "ptr": [
+    1730
+   ],
+   "jp": "言い出したら聞かないのは、私の娘だし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001290",
+   "offset": 4752,
+   "ptr": [
+    1738
+   ],
+   "jp": "しょうがないよね、って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0012bc",
+   "offset": 4796,
+   "ptr": [
+    1754
+   ],
+   "jp": "夢がかなって、おめでとう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0012e2",
+   "offset": 4834,
+   "ptr": [
+    1762
+   ],
+   "jp": "後悔しないように生きなさい、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001314",
+   "offset": 4884,
+   "ptr": [
+    1778
+   ],
+   "jp": "泣き笑いで、頭‥‥‥撫でてくれました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_00134c",
+   "offset": 4940,
+   "ptr": [
+    1806
+   ],
+   "jp": "そっか‥‥‥うん、いいお母さんだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_001380",
+   "offset": 4992,
+   "ptr": [
+    1826
+   ],
+   "jp": "そっか‥‥‥うん、いいお母さんだね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm565_0013b4",
+   "offset": 5044,
+   "ptr": [
+    1862
+   ],
+   "jp": "はいっ！　自慢のお母さんですっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

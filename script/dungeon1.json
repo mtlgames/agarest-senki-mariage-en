@@ -1,0 +1,1026 @@
+{
+ "sources": [
+  "02.DAT[723][20][1]",
+  "02.DAT[724][20][1]",
+  "02.DAT[725][20][1]",
+  "02.DAT[726][20][1]",
+  "02.DAT[727][20][1]",
+  "02.DAT[728][20][1]",
+  "02.DAT[729][20][1]",
+  "02.DAT[730][20][1]",
+  "02.DAT[731][20][1]",
+  "02.DAT[732][20][1]",
+  "02.DAT[733][20][1]",
+  "02.DAT[734][20][1]",
+  "02.DAT[735][20][1]",
+  "02.DAT[736][20][1]",
+  "02.DAT[737][20][1]",
+  "02.DAT[738][20][1]",
+  "02.DAT[739][20][1]",
+  "02.DAT[740][20][1]",
+  "02.DAT[741][20][1]"
+ ],
+ "pool": 3644,
+ "entries": [
+  {
+   "id": "dungeon1_000e3c",
+   "offset": 3644,
+   "ptr": [
+    16
+   ],
+   "jp": "指定番号の会話はありません",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_000e64",
+   "offset": 3684,
+   "ptr": [
+    288,
+    568,
+    596,
+    624,
+    652
+   ],
+   "jp": "冒険者",
+   "en": "",
+   "box": "dungeon1_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_000e6e",
+   "offset": 3694,
+   "ptr": [
+    296
+   ],
+   "jp": "のわああぁぁぁ！！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_000e8a",
+   "offset": 3722,
+   "ptr": [
+    300
+   ],
+   "jp": "たぁ～すけてくれぇ～っ！！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_000eb2",
+   "offset": 3762,
+   "ptr": [
+    324
+   ],
+   "jp": "人が魔物に襲われてる！？　もしかして",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_000ee9",
+   "offset": 3817,
+   "ptr": [
+    328
+   ],
+   "jp": "あの人が依頼にあった「冒険者」じゃない？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_000f26",
+   "offset": 3878,
+   "ptr": [
+    352
+   ],
+   "jp": "とにかく、助けよう！！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_000f48",
+   "offset": 3912,
+   "ptr": [
+    576
+   ],
+   "jp": "いやぁ～助かったぜ！　レンズ苔を探して",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_000f82",
+   "offset": 3970,
+   "ptr": [
+    580
+   ],
+   "jp": "いたら、急に魔物に襲われてなぁ",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_000fb0",
+   "offset": 4016,
+   "ptr": [
+    604
+   ],
+   "jp": "それにしても、あんたたち！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_000fd8",
+   "offset": 4056,
+   "ptr": [
+    608
+   ],
+   "jp": "なかなかのモンだったぜぇ！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001000",
+   "offset": 4096,
+   "ptr": [
+    632
+   ],
+   "jp": "未来の勇者たるこの俺でもヤバかった魔物を",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00103d",
+   "offset": 4157,
+   "ptr": [
+    636
+   ],
+   "jp": "倒しちまうなんてな！コリャ自慢していいぜ！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00107d",
+   "offset": 4221,
+   "ptr": [
+    660
+   ],
+   "jp": "はっはっは！じゃ、縁があったらまた会おう！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0010bd",
+   "offset": 4285,
+   "ptr": [
+    664
+   ],
+   "jp": "さらばだ！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0010cd",
+   "offset": 4301,
+   "ptr": [
+    688
+   ],
+   "jp": "‥‥‥ははは",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0010e0",
+   "offset": 4320,
+   "ptr": [
+    692
+   ],
+   "jp": "とにかく、無事に助けられてよかった",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001114",
+   "offset": 4372,
+   "ptr": [
+    848,
+    1128,
+    1184,
+    1212,
+    1436,
+    1576,
+    1716,
+    1744,
+    1772,
+    1800,
+    1828,
+    1856,
+    1996,
+    2136,
+    2276,
+    2304,
+    2332,
+    2360,
+    2388,
+    2416,
+    2528,
+    2584,
+    2808,
+    2864,
+    2892,
+    2920,
+    3088,
+    3144,
+    3368,
+    3424,
+    3452,
+    3480
+   ],
+   "jp": "自称・勇者",
+   "en": "",
+   "box": "dungeon1_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001124",
+   "offset": 4388,
+   "ptr": [
+    856
+   ],
+   "jp": "ひえぇぇ～！！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00113a",
+   "offset": 4410,
+   "ptr": [
+    860
+   ],
+   "jp": "さむいっ！さむくて死ぬぜぇ～！！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00116b",
+   "offset": 4459,
+   "ptr": [
+    884
+   ],
+   "jp": "やっぱり、にせ勇者のひとだったのだ",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00119f",
+   "offset": 4511,
+   "ptr": [
+    912
+   ],
+   "jp": "こりない人ね‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0011bb",
+   "offset": 4539,
+   "ptr": [
+    940
+   ],
+   "jp": "あきれてないで助けましょう！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0011e6",
+   "offset": 4582,
+   "ptr": [
+    1136
+   ],
+   "jp": "いよぉ、兄弟！　また助けられちまったな！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001223",
+   "offset": 4643,
+   "ptr": [
+    1164
+   ],
+   "jp": "ここは危険でいっぱいです",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001248",
+   "offset": 4680,
+   "ptr": [
+    1168
+   ],
+   "jp": "街に戻ったほうがいいですよ",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001270",
+   "offset": 4720,
+   "ptr": [
+    1192
+   ],
+   "jp": "おいおい、バカ言っちゃいけないぜ！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0012a4",
+   "offset": 4772,
+   "ptr": [
+    1196
+   ],
+   "jp": "勇者が危険から逃げてどうするんだ！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0012d8",
+   "offset": 4824,
+   "ptr": [
+    1220
+   ],
+   "jp": "すべての人々が平和に暮らせるようになるまで",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001318",
+   "offset": 4888,
+   "ptr": [
+    1224
+   ],
+   "jp": "おれの冒険は続く！　では、さらばだ！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00134f",
+   "offset": 4943,
+   "ptr": [
+    1248
+   ],
+   "jp": "私たちもあの人を見習って",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001374",
+   "offset": 4980,
+   "ptr": [
+    1252
+   ],
+   "jp": "頑張らなくちゃいけませんね",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00139c",
+   "offset": 5020,
+   "ptr": [
+    1276
+   ],
+   "jp": "あの人が無事でいられるうちに‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0013d0",
+   "offset": 5072,
+   "ptr": [
+    1304
+   ],
+   "jp": "ファルシア‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0013e9",
+   "offset": 5097,
+   "ptr": [
+    1308
+   ],
+   "jp": "さらっとひどいこと言うわね‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00141a",
+   "offset": 5146,
+   "ptr": [
+    1416,
+    1976
+   ],
+   "jp": "あららら？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00142a",
+   "offset": 5162,
+   "ptr": [
+    1420,
+    1980
+   ],
+   "jp": "もしかして、あの人‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00144f",
+   "offset": 5199,
+   "ptr": [
+    1444,
+    2004
+   ],
+   "jp": "のわぁぁぁぁ！！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001468",
+   "offset": 5224,
+   "ptr": [
+    1472,
+    2032
+   ],
+   "jp": "レイン君たちと張り合ってた",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001490",
+   "offset": 5264,
+   "ptr": [
+    1476,
+    2036
+   ],
+   "jp": "「自称・勇者」さんじゃないかしら～？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0014c7",
+   "offset": 5319,
+   "ptr": [
+    1500,
+    2060
+   ],
+   "jp": "なん‥‥‥じゃと！？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0014e6",
+   "offset": 5350,
+   "ptr": [
+    1528
+   ],
+   "jp": "もしかして、すごい人なのかっ？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001514",
+   "offset": 5396,
+   "ptr": [
+    1556,
+    2116
+   ],
+   "jp": "見ればわかるであろう‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00153c",
+   "offset": 5436,
+   "ptr": [
+    1584,
+    2144
+   ],
+   "jp": "うわああぁぁ！！　わしが今ここで倒れたら",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001579",
+   "offset": 5497,
+   "ptr": [
+    1588,
+    2148
+   ],
+   "jp": "誰が世界を救うんじゃああああぁ！？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0015ad",
+   "offset": 5549,
+   "ptr": [
+    1612,
+    2172
+   ],
+   "jp": "見てないで助けないと！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0015cf",
+   "offset": 5583,
+   "ptr": [
+    1696,
+    2256
+   ],
+   "jp": "大丈夫ですか？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0015e5",
+   "offset": 5605,
+   "ptr": [
+    1724,
+    2284
+   ],
+   "jp": "ふぅ、ひどい目にあった‥‥‥苦節２０年",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00161f",
+   "offset": 5663,
+   "ptr": [
+    1728,
+    2288
+   ],
+   "jp": "わしの冒険もここまでかと思ったぞ",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001650",
+   "offset": 5712,
+   "ptr": [
+    1752,
+    2312
+   ],
+   "jp": "ん？　お嬢ちゃんたちの恰好、どこかで見た",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00168d",
+   "offset": 5773,
+   "ptr": [
+    1756,
+    2316
+   ],
+   "jp": "ような気がするな‥‥‥？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0016b2",
+   "offset": 5810,
+   "ptr": [
+    1780,
+    2340
+   ],
+   "jp": "それどころか見覚えのある顔もおるような",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0016ec",
+   "offset": 5868,
+   "ptr": [
+    1784,
+    2344
+   ],
+   "jp": "‥‥‥う～む、気のせいか！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001714",
+   "offset": 5908,
+   "ptr": [
+    1808,
+    2368
+   ],
+   "jp": "いやぁ、しかしお前たちなかなかやるのう！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001751",
+   "offset": 5969,
+   "ptr": [
+    1836,
+    2396
+   ],
+   "jp": "あやつと競い合った‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001776",
+   "offset": 6006,
+   "ptr": [
+    1840,
+    2400
+   ],
+   "jp": "「青春の日々」を思い出さずにはおれんわい！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0017b6",
+   "offset": 6070,
+   "ptr": [
+    1864,
+    2424
+   ],
+   "jp": "はっはっは！　では、さらばじゃ！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0017e7",
+   "offset": 6119,
+   "ptr": [
+    1868,
+    2428
+   ],
+   "jp": "縁があったらまた会おう！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00180c",
+   "offset": 6156,
+   "ptr": [
+    1892,
+    2452
+   ],
+   "jp": "あはは‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00181f",
+   "offset": 6175,
+   "ptr": [
+    1920,
+    2480
+   ],
+   "jp": "恐ろしく自己中心的な人でしたね‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001856",
+   "offset": 6230,
+   "ptr": [
+    1948,
+    2508
+   ],
+   "jp": "ある意味‥‥‥大物？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001875",
+   "offset": 6261,
+   "ptr": [
+    2088
+   ],
+   "jp": "もしかして、すごい人なのっ？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0018a0",
+   "offset": 6304,
+   "ptr": [
+    2536,
+    3096
+   ],
+   "jp": "のわあああぁぁ！！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0018bc",
+   "offset": 6332,
+   "ptr": [
+    2540,
+    3100
+   ],
+   "jp": "わしの冒険もここまでか～っ！？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0018ea",
+   "offset": 6378,
+   "ptr": [
+    2564,
+    3124
+   ],
+   "jp": "ま　た　お　ま　え　か　！　？",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001918",
+   "offset": 6424,
+   "ptr": [
+    2592,
+    3152
+   ],
+   "jp": "しかし、娘の誕生日プレゼントの花だけは",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001952",
+   "offset": 6482,
+   "ptr": [
+    2596,
+    3156
+   ],
+   "jp": "絶対持って帰らねば～っ！！！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_00197d",
+   "offset": 6525,
+   "ptr": [
+    2620,
+    3180
+   ],
+   "jp": "‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001987",
+   "offset": 6535,
+   "ptr": [
+    2648
+   ],
+   "jp": "助太刀するぜ、勇者のおじさん！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0019b5",
+   "offset": 6581,
+   "ptr": [
+    2816,
+    3376
+   ],
+   "jp": "よくやった！　わしとお前、二人の勇者が",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_0019ef",
+   "offset": 6639,
+   "ptr": [
+    2820,
+    3380
+   ],
+   "jp": "力を合わせれば無敵だなっ！！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001a1a",
+   "offset": 6682,
+   "ptr": [
+    2844,
+    3404
+   ],
+   "jp": "おじさん、何もしてないじゃん‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001a4e",
+   "offset": 6734,
+   "ptr": [
+    2872,
+    3432
+   ],
+   "jp": "お前たちのような若き力が育っているのなら",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001a8b",
+   "offset": 6795,
+   "ptr": [
+    2876,
+    3436
+   ],
+   "jp": "わしも安心して引退できるわい‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001abc",
+   "offset": 6844,
+   "ptr": [
+    2900,
+    3460
+   ],
+   "jp": "後は任せたぞ、次代の勇者よ！！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001aea",
+   "offset": 6890,
+   "ptr": [
+    2904,
+    3464
+   ],
+   "jp": "では、さらばじゃ！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001b06",
+   "offset": 6918,
+   "ptr": [
+    2928,
+    3488
+   ],
+   "jp": "わーっはっはっはっは！！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001b2b",
+   "offset": 6955,
+   "ptr": [
+    2956,
+    3516
+   ],
+   "jp": "最初から最後まで、クライマックスな男で",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001b65",
+   "offset": 7013,
+   "ptr": [
+    2960,
+    3520
+   ],
+   "jp": "あったのう‥‥‥",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001b7e",
+   "offset": 7038,
+   "ptr": [
+    2984
+   ],
+   "jp": "いいんじゃないかな　これで、娘さんも",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001bb5",
+   "offset": 7093,
+   "ptr": [
+    2988
+   ],
+   "jp": "心配しなくてすむと思うしさ",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001bdd",
+   "offset": 7133,
+   "ptr": [
+    3208
+   ],
+   "jp": "助太刀するよ、勇者のおじさん！",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001c0b",
+   "offset": 7179,
+   "ptr": [
+    3544
+   ],
+   "jp": "うん　でもこれからは",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  },
+  {
+   "id": "dungeon1_001c2a",
+   "offset": 7210,
+   "ptr": [
+    3548
+   ],
+   "jp": "娘さんも心配しなくてすむよね",
+   "en": "",
+   "box": "dungeon1_line",
+   "status": "todo"
+  }
+ ]
+}

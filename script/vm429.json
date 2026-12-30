@@ -1,0 +1,536 @@
+{
+ "sources": [
+  "00.DAT[429]"
+ ],
+ "pool": 1750,
+ "entries": [
+  {
+   "id": "vm429_0006d8",
+   "offset": 1752,
+   "ptr": [
+    418
+   ],
+   "jp": "うおっ！？　あ、危な‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000706",
+   "offset": 1798,
+   "ptr": [
+    446
+   ],
+   "jp": "きゃっ！？　あ、危な‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000734",
+   "offset": 1844,
+   "ptr": [
+    482
+   ],
+   "jp": "また落石‥‥‥これは、想像以上に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000766",
+   "offset": 1894,
+   "ptr": [
+    490
+   ],
+   "jp": "地盤が脆くなっているようですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000794",
+   "offset": 1940,
+   "ptr": [
+    548
+   ],
+   "jp": "でも、元々は坑道だったんでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_0007c6",
+   "offset": 1990,
+   "ptr": [
+    572
+   ],
+   "jp": "こんなに不安定な場所で、今まで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_0007f4",
+   "offset": 2036,
+   "ptr": [
+    580
+   ],
+   "jp": "採掘してたなんて、理解できないよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000826",
+   "offset": 2086,
+   "ptr": [
+    638
+   ],
+   "jp": "原因は、多分‥‥‥魔物のせい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000854",
+   "offset": 2132,
+   "ptr": [
+    688
+   ],
+   "jp": "正確には、アリオトから逃げる人々と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000888",
+   "offset": 2184,
+   "ptr": [
+    696
+   ],
+   "jp": "それを追いかけてきた魔物たちとの間で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_0008c0",
+   "offset": 2240,
+   "ptr": [
+    712
+   ],
+   "jp": "激しい追撃戦が繰り広げられたから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_0008f2",
+   "offset": 2290,
+   "ptr": [
+    720
+   ],
+   "jp": "記録では、そう伝わっているわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_00091e",
+   "offset": 2334,
+   "ptr": [
+    778
+   ],
+   "jp": "私たちのような「①器」も持たず",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_00094c",
+   "offset": 2380,
+   "ptr": [
+    786
+   ],
+   "jp": "よく立ち向かえたものですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000974",
+   "offset": 2420,
+   "ptr": [
+    814
+   ],
+   "jp": "そうね‥‥‥だから、しんがりを守った",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_0009ac",
+   "offset": 2476,
+   "ptr": [
+    822
+   ],
+   "jp": "勇敢な戦士たちは、代わりに命を賭けた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_0009e4",
+   "offset": 2532,
+   "ptr": [
+    838
+   ],
+   "jp": "戦う術をもたぬ人々を外まで逃がした後",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000a1c",
+   "offset": 2588,
+   "ptr": [
+    846
+   ],
+   "jp": "彼らは、落石によって出口を塞ぐことで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000a54",
+   "offset": 2644,
+   "ptr": [
+    862
+   ],
+   "jp": "魔物の追撃を完全に断ったのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000a80",
+   "offset": 2688,
+   "ptr": [
+    954
+   ],
+   "jp": "な！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000a8a",
+   "offset": 2698,
+   "ptr": [
+    1022
+   ],
+   "jp": "それじゃあ、その人たちは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000ab8",
+   "offset": 2744,
+   "ptr": [
+    1038
+   ],
+   "jp": "時を経て、魔①の脅威が沈静化し",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000ae6",
+   "offset": 2790,
+   "ptr": [
+    1046
+   ],
+   "jp": "崩落した岩盤が取り去られた時には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000b18",
+   "offset": 2840,
+   "ptr": [
+    1062
+   ],
+   "jp": "みな、出口を背に守るようにして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000b46",
+   "offset": 2886,
+   "ptr": [
+    1070
+   ],
+   "jp": "息絶えていたそうよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000b6c",
+   "offset": 2924,
+   "ptr": [
+    1086
+   ],
+   "jp": "多くの魔物たちの死骸と共に、ね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000b9a",
+   "offset": 2970,
+   "ptr": [
+    1136
+   ],
+   "jp": "凄まじくて‥‥‥痛ましい話‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000bcc",
+   "offset": 3020,
+   "ptr": [
+    1184
+   ],
+   "jp": "本当の「勇者」だったんだろうな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000bfa",
+   "offset": 3066,
+   "ptr": [
+    1192
+   ],
+   "jp": "きっと、その人たちは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000c22",
+   "offset": 3106,
+   "ptr": [
+    1212
+   ],
+   "jp": "本当の「勇者」だったんだろうね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000c50",
+   "offset": 3152,
+   "ptr": [
+    1220
+   ],
+   "jp": "きっと、その人たちは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000c78",
+   "offset": 3192,
+   "ptr": [
+    1236
+   ],
+   "jp": "選ばれたからとか、特別な力があるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000cb0",
+   "offset": 3248,
+   "ptr": [
+    1244
+   ],
+   "jp": "とか、そういうことじゃなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000cdc",
+   "offset": 3292,
+   "ptr": [
+    1260
+   ],
+   "jp": "目の前の人々を守るために、自分たちで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000d14",
+   "offset": 3348,
+   "ptr": [
+    1268
+   ],
+   "jp": "できることの全てをやり尽くしたんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000d48",
+   "offset": 3400,
+   "ptr": [
+    1314
+   ],
+   "jp": "俺は‥‥‥尊敬するよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000d70",
+   "offset": 3440,
+   "ptr": [
+    1342
+   ],
+   "jp": "あたし‥‥‥尊敬するよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000d9c",
+   "offset": 3484,
+   "ptr": [
+    1408
+   ],
+   "jp": "ですね‥‥‥その心根、見習わねば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000dce",
+   "offset": 3534,
+   "ptr": [
+    1460
+   ],
+   "jp": "だからといって、命の賭け時を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000dfa",
+   "offset": 3578,
+   "ptr": [
+    1468
+   ],
+   "jp": "見誤るではないぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000e16",
+   "offset": 3606,
+   "ptr": [
+    1484
+   ],
+   "jp": "魔①打倒の道半ばで倒れては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000e3e",
+   "offset": 3646,
+   "ptr": [
+    1492
+   ],
+   "jp": "それこそ本末転倒じゃからな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000e66",
+   "offset": 3686,
+   "ptr": [
+    1530
+   ],
+   "jp": "うん、わかってますって！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000e8c",
+   "offset": 3724,
+   "ptr": [
+    1588
+   ],
+   "jp": "落石でぺちゃんことか、段差につまずいて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000ec6",
+   "offset": 3782,
+   "ptr": [
+    1596
+   ],
+   "jp": "転倒死とかは‥‥‥笑えない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000ef2",
+   "offset": 3826,
+   "ptr": [
+    1622
+   ],
+   "jp": "そういうことじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000f0c",
+   "offset": 3852,
+   "ptr": [
+    1630
+   ],
+   "jp": "Ａ－ＫＵＭＡよ、索敵は入念に頼むぞよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm429_000f44",
+   "offset": 3908,
+   "ptr": [
+    1698
+   ],
+   "jp": "了解しました、御主人様",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

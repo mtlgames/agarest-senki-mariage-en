@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "00.DAT[509]"
+ ],
+ "pool": 124,
+ "entries": [
+  {
+   "id": "vm509_00007e",
+   "offset": 126,
+   "ptr": [
+    50
+   ],
+   "jp": "No2135",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm509_000086",
+   "offset": 134,
+   "ptr": [
+    58
+   ],
+   "jp": "S3_09_5D",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm509_000090",
+   "offset": 144,
+   "ptr": [
+    66
+   ],
+   "jp": "フェクダの街",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm509_0000a4",
+   "offset": 164,
+   "ptr": [
+    74
+   ],
+   "jp": "　告白イベント　全員好感度高",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  }
+ ]
+}

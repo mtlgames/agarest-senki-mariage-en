@@ -1,0 +1,789 @@
+{
+ "sources": [
+  "00.DAT[567]"
+ ],
+ "pool": 4348,
+ "entries": [
+  {
+   "id": "vm567_0010fe",
+   "offset": 4350,
+   "ptr": [
+    2522
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00112a",
+   "offset": 4394,
+   "ptr": [
+    2550
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001158",
+   "offset": 4440,
+   "ptr": [
+    2578
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00117e",
+   "offset": 4478,
+   "ptr": [
+    2606
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0011ac",
+   "offset": 4524,
+   "ptr": [
+    2636
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0011da",
+   "offset": 4570,
+   "ptr": [
+    2666
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001200",
+   "offset": 4608,
+   "ptr": [
+    2696
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00122e",
+   "offset": 4654,
+   "ptr": [
+    2848
+   ],
+   "jp": "おーい、彩華？　ありゃ、留守か‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001266",
+   "offset": 4710,
+   "ptr": [
+    2876
+   ],
+   "jp": "ねーえ、彩華？　ありゃ、留守か‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00129e",
+   "offset": 4766,
+   "ptr": [
+    2912
+   ],
+   "jp": "彩華ちゃんなら、剣のお稽古に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0012ca",
+   "offset": 4810,
+   "ptr": [
+    2920
+   ],
+   "jp": "行くって、出かけたわよ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0012f0",
+   "offset": 4848,
+   "ptr": [
+    2936
+   ],
+   "jp": "近くに滝のある、いい場所を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001318",
+   "offset": 4888,
+   "ptr": [
+    2944
+   ],
+   "jp": "見つけたんですって～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001338",
+   "offset": 4920,
+   "ptr": [
+    2972
+   ],
+   "jp": "ああ、だとしたら山のほうか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001360",
+   "offset": 4960,
+   "ptr": [
+    2980
+   ],
+   "jp": "よし‥‥‥行ってみるか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001382",
+   "offset": 4994,
+   "ptr": [
+    3000
+   ],
+   "jp": "だったら山のほうか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00139e",
+   "offset": 5022,
+   "ptr": [
+    3008
+   ],
+   "jp": "よ～し、のぞきに行っちゃお♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0013ca",
+   "offset": 5066,
+   "ptr": [
+    3092
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0013de",
+   "offset": 5086,
+   "ptr": [
+    3108
+   ],
+   "jp": "（修行って‥‥‥滝に打たれてる！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001416",
+   "offset": 5142,
+   "ptr": [
+    3124
+   ],
+   "jp": "（ヤマトでは、精神修養のために色々と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00144e",
+   "offset": 5198,
+   "ptr": [
+    3132
+   ],
+   "jp": "　不思議なことをやるって聞いてたけど）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001488",
+   "offset": 5256,
+   "ptr": [
+    3160
+   ],
+   "jp": "（あれもそうなのか？　というか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0014c0",
+   "offset": 5312,
+   "ptr": [
+    3168
+   ],
+   "jp": "　寒かったり、痛かったりしないのか？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0014fa",
+   "offset": 5370,
+   "ptr": [
+    3188
+   ],
+   "jp": "（あれもそうなの？　なんというか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00152c",
+   "offset": 5420,
+   "ptr": [
+    3196
+   ],
+   "jp": "　冷たくって、すごく痛そう‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001560",
+   "offset": 5472,
+   "ptr": [
+    3212
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001574",
+   "offset": 5492,
+   "ptr": [
+    3240
+   ],
+   "jp": "（それも含めての修行、なのか）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0015a2",
+   "offset": 5538,
+   "ptr": [
+    3264
+   ],
+   "jp": "すごいな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0015b8",
+   "offset": 5560,
+   "ptr": [
+    3284
+   ],
+   "jp": "（それも含めての修行、なのかな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0015ea",
+   "offset": 5610,
+   "ptr": [
+    3308
+   ],
+   "jp": "すごいなぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001604",
+   "offset": 5636,
+   "ptr": [
+    3344
+   ],
+   "jp": "何者ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001614",
+   "offset": 5652,
+   "ptr": [
+    3494
+   ],
+   "jp": "うわわっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001628",
+   "offset": 5672,
+   "ptr": [
+    3514
+   ],
+   "jp": "わ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001638",
+   "offset": 5688,
+   "ptr": [
+    3560
+   ],
+   "jp": "なんだ、ラルクでしたか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00165a",
+   "offset": 5722,
+   "ptr": [
+    3580
+   ],
+   "jp": "なんだ、シエラでしたか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00167c",
+   "offset": 5756,
+   "ptr": [
+    3608
+   ],
+   "jp": "い、いきなり斬りかかられるとは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0016aa",
+   "offset": 5802,
+   "ptr": [
+    3616
+   ],
+   "jp": "思ってなかった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0016ca",
+   "offset": 5834,
+   "ptr": [
+    3636
+   ],
+   "jp": "い、いきなり斬りかかられるとは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0016f8",
+   "offset": 5880,
+   "ptr": [
+    3644
+   ],
+   "jp": "思ってなかったよぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00171e",
+   "offset": 5918,
+   "ptr": [
+    3660
+   ],
+   "jp": "滝行で心を研ぎ澄ませていたので",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00174c",
+   "offset": 5964,
+   "ptr": [
+    3668
+   ],
+   "jp": "つい、過剰に反応をば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00176c",
+   "offset": 5996,
+   "ptr": [
+    3694
+   ],
+   "jp": "未熟にて、お恥ずかしい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00178e",
+   "offset": 6030,
+   "ptr": [
+    3710
+   ],
+   "jp": "けど、こんな激しい修行をやってるだけで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0017c8",
+   "offset": 6088,
+   "ptr": [
+    3718
+   ],
+   "jp": "充分にすごいって思うけどなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0017f4",
+   "offset": 6132,
+   "ptr": [
+    3744
+   ],
+   "jp": "精神修養は、普通だと思いますが？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001826",
+   "offset": 6182,
+   "ptr": [
+    3760
+   ],
+   "jp": "いや、彩華の基準ではそうかも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001852",
+   "offset": 6226,
+   "ptr": [
+    3768
+   ],
+   "jp": "しれないけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00186e",
+   "offset": 6254,
+   "ptr": [
+    3796
+   ],
+   "jp": "‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001882",
+   "offset": 6274,
+   "ptr": [
+    3820
+   ],
+   "jp": "どうかしましたか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00189e",
+   "offset": 6302,
+   "ptr": [
+    3836
+   ],
+   "jp": "いや、その‥‥‥ええと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0018ca",
+   "offset": 6346,
+   "ptr": [
+    3870
+   ],
+   "jp": "はっきり言いなさい！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0018ea",
+   "offset": 6378,
+   "ptr": [
+    3886
+   ],
+   "jp": "す、透け透けになって‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001916",
+   "offset": 6422,
+   "ptr": [
+    3894
+   ],
+   "jp": "見えてる‥‥‥いろいろ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001944",
+   "offset": 6468,
+   "ptr": [
+    3930
+   ],
+   "jp": "あ‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00195a",
+   "offset": 6490,
+   "ptr": [
+    3958
+   ],
+   "jp": "あたしには、真似できそうにもないや",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_00198e",
+   "offset": 6542,
+   "ptr": [
+    3966
+   ],
+   "jp": "あはははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0019a8",
+   "offset": 6568,
+   "ptr": [
+    4000
+   ],
+   "jp": "やれやれ、それだからシエラは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_0019d4",
+   "offset": 6612,
+   "ptr": [
+    4008
+   ],
+   "jp": "肝心なところで失敗するんですよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001a06",
+   "offset": 6662,
+   "ptr": [
+    4032
+   ],
+   "jp": "ぐぬぬ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001a1a",
+   "offset": 6682,
+   "ptr": [
+    4060
+   ],
+   "jp": "いい機会ですし、打たれてみては？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001a4c",
+   "offset": 6732,
+   "ptr": [
+    4068
+   ],
+   "jp": "いや‥‥‥むしろ、そうすべきです！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001a80",
+   "offset": 6784,
+   "ptr": [
+    4092
+   ],
+   "jp": "ちょ‥‥‥待って！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001aa0",
+   "offset": 6816,
+   "ptr": [
+    4100
+   ],
+   "jp": "心の準備が‥‥‥きゃあああぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001ad8",
+   "offset": 6872,
+   "ptr": [
+    4170
+   ],
+   "jp": "この、変態勇者～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001af8",
+   "offset": 6904,
+   "ptr": [
+    4186
+   ],
+   "jp": "成敗してやる～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001b18",
+   "offset": 6936,
+   "ptr": [
+    4202
+   ],
+   "jp": "せ、精神修養はどうした～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001b46",
+   "offset": 6982,
+   "ptr": [
+    4222
+   ],
+   "jp": "さぶい！　ちべたいっ！　いたいぃ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001b84",
+   "offset": 7044,
+   "ptr": [
+    4230
+   ],
+   "jp": "うえぇぇ～ん、もうダメえぇぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001bbc",
+   "offset": 7100,
+   "ptr": [
+    4254
+   ],
+   "jp": "精進なさい！　私がいいと言うまで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001bee",
+   "offset": 7150,
+   "ptr": [
+    4262
+   ],
+   "jp": "出ることはまかりなりませんよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm567_001c20",
+   "offset": 7200,
+   "ptr": [
+    4286
+   ],
+   "jp": "さ、彩華のオニっ！　あくまぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

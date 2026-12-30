@@ -1,0 +1,525 @@
+{
+ "sources": [
+  "00.DAT[593]"
+ ],
+ "pool": 3790,
+ "entries": [
+  {
+   "id": "vm593_000ed0",
+   "offset": 3792,
+   "ptr": [
+    2536
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_000efc",
+   "offset": 3836,
+   "ptr": [
+    2564
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_000f2a",
+   "offset": 3882,
+   "ptr": [
+    2592
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_000f50",
+   "offset": 3920,
+   "ptr": [
+    2620
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_000f7e",
+   "offset": 3966,
+   "ptr": [
+    2650
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_000fac",
+   "offset": 4012,
+   "ptr": [
+    2680
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_000fd2",
+   "offset": 4050,
+   "ptr": [
+    2710
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001000",
+   "offset": 4096,
+   "ptr": [
+    2824
+   ],
+   "jp": "ねえ、勇者さま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001016",
+   "offset": 4118,
+   "ptr": [
+    2832
+   ],
+   "jp": "お買い物につきあってくれません？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001048",
+   "offset": 4168,
+   "ptr": [
+    2848
+   ],
+   "jp": "いいけど、何を買いに行くんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001076",
+   "offset": 4214,
+   "ptr": [
+    2872
+   ],
+   "jp": "えっへへ～♪　ボク、今日は食事当番でして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0010b4",
+   "offset": 4276,
+   "ptr": [
+    2880
+   ],
+   "jp": "おいしいシチューを作るための材料です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0010ec",
+   "offset": 4332,
+   "ptr": [
+    2906
+   ],
+   "jp": "おっ、いいね！　ジオレットのシチューは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001126",
+   "offset": 4390,
+   "ptr": [
+    2914
+   ],
+   "jp": "めちゃくちゃおいしいからなあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_00115a",
+   "offset": 4442,
+   "ptr": [
+    2930
+   ],
+   "jp": "うん、今日の夕飯が楽しみだ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001186",
+   "offset": 4486,
+   "ptr": [
+    2946
+   ],
+   "jp": "じゃあ、ご期待に応えて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0011a8",
+   "offset": 4520,
+   "ptr": [
+    2954
+   ],
+   "jp": "とびっきりのを作りますねっ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0011d4",
+   "offset": 4564,
+   "ptr": [
+    3026
+   ],
+   "jp": "え～っと、これとこれとこれ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001206",
+   "offset": 4614,
+   "ptr": [
+    3034
+   ],
+   "jp": "すみませ～ん、こっちもお願いしま～す！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001240",
+   "offset": 4672,
+   "ptr": [
+    3050
+   ],
+   "jp": "か‥‥‥買い過ぎじゃないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_00126e",
+   "offset": 4718,
+   "ptr": [
+    3076
+   ],
+   "jp": "ていうか、俺もう、これ以上は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_00129a",
+   "offset": 4762,
+   "ptr": [
+    3084
+   ],
+   "jp": "さすがに持ちきれないぞ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0012c2",
+   "offset": 4802,
+   "ptr": [
+    3108
+   ],
+   "jp": "ふむ‥‥‥じゃあ、このニンジンと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0012f4",
+   "offset": 4852,
+   "ptr": [
+    3116
+   ],
+   "jp": "アスパラガスは、ここに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001320",
+   "offset": 4896,
+   "ptr": [
+    3158
+   ],
+   "jp": "（む、胸の谷間に‥‥‥だとォ！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001354",
+   "offset": 4948,
+   "ptr": [
+    3182
+   ],
+   "jp": "ん‥‥‥セロリもいけちゃうかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001386",
+   "offset": 4998,
+   "ptr": [
+    3190
+   ],
+   "jp": "よいしょ、よいしょ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0013ae",
+   "offset": 5038,
+   "ptr": [
+    3232
+   ],
+   "jp": "ななっ、なんちゅうトコに‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0013e0",
+   "offset": 5088,
+   "ptr": [
+    3260
+   ],
+   "jp": "あ、ちゃんとよく洗って使いますから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001414",
+   "offset": 5140,
+   "ptr": [
+    3268
+   ],
+   "jp": "心配しなくっていいですよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_00143c",
+   "offset": 5180,
+   "ptr": [
+    3284
+   ],
+   "jp": "いや、その‥‥‥落っこちないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001470",
+   "offset": 5232,
+   "ptr": [
+    3308
+   ],
+   "jp": "なんとかなるもんですよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001496",
+   "offset": 5270,
+   "ptr": [
+    3316
+   ],
+   "jp": "雨の日に、傘を差したこともありますし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0014ce",
+   "offset": 5326,
+   "ptr": [
+    3332
+   ],
+   "jp": "（すげぇ‥‥‥圧迫力、マジすげぇ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_00150c",
+   "offset": 5388,
+   "ptr": [
+    3416
+   ],
+   "jp": "ん、ジオたんのシチュー‥‥‥美味③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001540",
+   "offset": 5440,
+   "ptr": [
+    3452
+   ],
+   "jp": "煮込みと味の加減が絶妙ですものね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001572",
+   "offset": 5490,
+   "ptr": [
+    3460
+   ],
+   "jp": "これだけは、真似できません",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_00159a",
+   "offset": 5530,
+   "ptr": [
+    3518
+   ],
+   "jp": "ミルクの風味がたまらないわ～③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0015c8",
+   "offset": 5576,
+   "ptr": [
+    3578
+   ],
+   "jp": "えへへっ♪　いっぱいあるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0015f4",
+   "offset": 5620,
+   "ptr": [
+    3586
+   ],
+   "jp": "どんどん、おかわりしてよねっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001622",
+   "offset": 5666,
+   "ptr": [
+    3634
+   ],
+   "jp": "って‥‥‥勇者さま？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001642",
+   "offset": 5698,
+   "ptr": [
+    3642
+   ],
+   "jp": "食べないんですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_00165e",
+   "offset": 5726,
+   "ptr": [
+    3670
+   ],
+   "jp": "いや、食べるよっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_00167e",
+   "offset": 5758,
+   "ptr": [
+    3678
+   ],
+   "jp": "そりゃもう、どんどん食べるさ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0016ac",
+   "offset": 5804,
+   "ptr": [
+    3706
+   ],
+   "jp": "（食べる、けど‥‥‥ううぅ‥‥‥っ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_0016e4",
+   "offset": 5860,
+   "ptr": [
+    3722
+   ],
+   "jp": "（ニンジンとか、セロリ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm593_001710",
+   "offset": 5904,
+   "ptr": [
+    3730
+   ],
+   "jp": "　なんか、直視できない‥‥‥っ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

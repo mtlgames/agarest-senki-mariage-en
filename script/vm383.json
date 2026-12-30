@@ -1,0 +1,349 @@
+{
+ "sources": [
+  "00.DAT[383]"
+ ],
+ "pool": 1248,
+ "entries": [
+  {
+   "id": "vm383_0004e2",
+   "offset": 1250,
+   "ptr": [
+    416
+   ],
+   "jp": "よかった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_0004f0",
+   "offset": 1264,
+   "ptr": [
+    424
+   ],
+   "jp": "みんな、いつもと変わらないな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_00051c",
+   "offset": 1308,
+   "ptr": [
+    440
+   ],
+   "jp": "魔物の襲撃のせいで、もっとパニックに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000554",
+   "offset": 1364,
+   "ptr": [
+    448
+   ],
+   "jp": "なってるかもって心配してたけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000586",
+   "offset": 1414,
+   "ptr": [
+    476
+   ],
+   "jp": "よかった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000594",
+   "offset": 1428,
+   "ptr": [
+    484
+   ],
+   "jp": "みんな、いつもと変わらないね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_0005c0",
+   "offset": 1472,
+   "ptr": [
+    500
+   ],
+   "jp": "魔物の襲撃のせいで、もっとパニックに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_0005f8",
+   "offset": 1528,
+   "ptr": [
+    508
+   ],
+   "jp": "なってるかもって心配してたけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000626",
+   "offset": 1574,
+   "ptr": [
+    544
+   ],
+   "jp": "‥‥‥そうでもありませんよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_00064e",
+   "offset": 1614,
+   "ptr": [
+    604
+   ],
+   "jp": "えっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000658",
+   "offset": 1624,
+   "ptr": [
+    620
+   ],
+   "jp": "魔物除けのお守りがあちこちに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000684",
+   "offset": 1668,
+   "ptr": [
+    628
+   ],
+   "jp": "貼られています",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_00069a",
+   "offset": 1690,
+   "ptr": [
+    694
+   ],
+   "jp": "ホントだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_0006b0",
+   "offset": 1712,
+   "ptr": [
+    702
+   ],
+   "jp": "でも、みんな思ったより明るいね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_0006de",
+   "offset": 1758,
+   "ptr": [
+    772
+   ],
+   "jp": "勇者くんの顔の描かれたお守り",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_00070a",
+   "offset": 1802,
+   "ptr": [
+    780
+   ],
+   "jp": "‥‥‥売ってるよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000726",
+   "offset": 1830,
+   "ptr": [
+    800
+   ],
+   "jp": "勇者ちゃんの顔の描かれたお守り",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000754",
+   "offset": 1876,
+   "ptr": [
+    808
+   ],
+   "jp": "‥‥‥売ってるよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000770",
+   "offset": 1904,
+   "ptr": [
+    868
+   ],
+   "jp": "えっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_00077e",
+   "offset": 1918,
+   "ptr": [
+    876
+   ],
+   "jp": "‥‥‥うわ、ホントだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_00079e",
+   "offset": 1950,
+   "ptr": [
+    892
+   ],
+   "jp": "ピアも、さっき買った",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_0007be",
+   "offset": 1982,
+   "ptr": [
+    900
+   ],
+   "jp": "ほら‥‥‥カワイイよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_0007e0",
+   "offset": 2016,
+   "ptr": [
+    948
+   ],
+   "jp": "う‥‥‥俺って、こんな潰れた顔",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_00080e",
+   "offset": 2062,
+   "ptr": [
+    956
+   ],
+   "jp": "してるのかよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_00082a",
+   "offset": 2090,
+   "ptr": [
+    996
+   ],
+   "jp": "う‥‥‥あたし、こんなに丸い顔",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000858",
+   "offset": 2136,
+   "ptr": [
+    1004
+   ],
+   "jp": "してないのにぃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000878",
+   "offset": 2168,
+   "ptr": [
+    1064
+   ],
+   "jp": "愛嬌があっていいじゃないですか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_0008a6",
+   "offset": 2214,
+   "ptr": [
+    1072
+   ],
+   "jp": "ボクも、一個買っておこうかなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_0008d4",
+   "offset": 2260,
+   "ptr": [
+    1124
+   ],
+   "jp": "なんという商魂‥‥‥呆れたものです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_000908",
+   "offset": 2312,
+   "ptr": [
+    1160
+   ],
+   "jp": "サイにゃんも‥‥‥おひとつ、どう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm383_00093c",
+   "offset": 2364,
+   "ptr": [
+    1196
+   ],
+   "jp": "いりませんっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

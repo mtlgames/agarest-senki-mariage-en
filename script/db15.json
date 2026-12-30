@@ -1,0 +1,1234 @@
+{
+ "sources": [
+  "10.DAT[13][15]"
+ ],
+ "pool": 5524,
+ "entries": [
+  {
+   "id": "db15_001594",
+   "offset": 5524,
+   "ptr": [
+    84,
+    2804
+   ],
+   "jp": "フレイムソード",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0015aa",
+   "offset": 5546,
+   "ptr": [
+    88,
+    2808
+   ],
+   "jp": "物理攻撃／単体／火　威力：10",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0015d5",
+   "offset": 5589,
+   "ptr": [
+    164,
+    2884
+   ],
+   "jp": "バーンブラスト",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0015eb",
+   "offset": 5611,
+   "ptr": [
+    168,
+    2888
+   ],
+   "jp": "物理攻撃／単体／火　威力：100+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00161e",
+   "offset": 5662,
+   "ptr": [
+    244,
+    2964
+   ],
+   "jp": "バーンリアクター",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001637",
+   "offset": 5687,
+   "ptr": [
+    248,
+    2968
+   ],
+   "jp": "物理攻撃／単体／火　威力：700+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00166a",
+   "offset": 5738,
+   "ptr": [
+    324,
+    3044
+   ],
+   "jp": "バーンストレイフ",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001683",
+   "offset": 5763,
+   "ptr": [
+    328,
+    3048
+   ],
+   "jp": "物理攻撃／単体／火　威力：1600+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0016b7",
+   "offset": 5815,
+   "ptr": [
+    404,
+    3124
+   ],
+   "jp": "ナパームブラスト",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0016d0",
+   "offset": 5840,
+   "ptr": [
+    408,
+    3128
+   ],
+   "jp": "物理攻撃／単体／火　異常：炎傷　威力：200+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001715",
+   "offset": 5909,
+   "ptr": [
+    484,
+    3204
+   ],
+   "jp": "ナパームリアクター",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001731",
+   "offset": 5937,
+   "ptr": [
+    488,
+    3208
+   ],
+   "jp": "物理攻撃／単体／火　異常：炎傷　威力：800+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001776",
+   "offset": 6006,
+   "ptr": [
+    564,
+    3284
+   ],
+   "jp": "ナパームストレイフ",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001792",
+   "offset": 6034,
+   "ptr": [
+    568,
+    3288
+   ],
+   "jp": "物理攻撃／単体／火　異常：炎傷　威力：1500+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0017d8",
+   "offset": 6104,
+   "ptr": [
+    644,
+    3364
+   ],
+   "jp": "イグニス",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0017e5",
+   "offset": 6117,
+   "ptr": [
+    648,
+    3368
+   ],
+   "jp": "物理攻撃／全体／火　威力：200+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001818",
+   "offset": 6168,
+   "ptr": [
+    724,
+    3444
+   ],
+   "jp": "ダインスレイヴ",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00182e",
+   "offset": 6190,
+   "ptr": [
+    728,
+    3448
+   ],
+   "jp": "物理攻撃／全体／火　威力：600+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001861",
+   "offset": 6241,
+   "ptr": [
+    804,
+    3524
+   ],
+   "jp": "デュランダル",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001874",
+   "offset": 6260,
+   "ptr": [
+    808,
+    3528
+   ],
+   "jp": "物理攻撃／全体／火　威力：1100+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0018a8",
+   "offset": 6312,
+   "ptr": [
+    884
+   ],
+   "jp": "ストーンスパイク",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0018c1",
+   "offset": 6337,
+   "ptr": [
+    888
+   ],
+   "jp": "魔法攻撃／単体／地　威力：10",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0018ec",
+   "offset": 6380,
+   "ptr": [
+    964
+   ],
+   "jp": "ガイアスパイク",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001902",
+   "offset": 6402,
+   "ptr": [
+    968
+   ],
+   "jp": "魔法攻撃／単体／地　威力：100+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001935",
+   "offset": 6453,
+   "ptr": [
+    1044
+   ],
+   "jp": "ガイアスマッシュ",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00194e",
+   "offset": 6478,
+   "ptr": [
+    1048
+   ],
+   "jp": "魔法攻撃／単体／地　威力：600+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001981",
+   "offset": 6529,
+   "ptr": [
+    1124
+   ],
+   "jp": "ガイアクラッシュ",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00199a",
+   "offset": 6554,
+   "ptr": [
+    1128
+   ],
+   "jp": "魔法攻撃／単体／地　威力：1500+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0019ce",
+   "offset": 6606,
+   "ptr": [
+    1204
+   ],
+   "jp": "コメットスパイク",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0019e7",
+   "offset": 6631,
+   "ptr": [
+    1208
+   ],
+   "jp": "魔法攻撃／全体／地　威力：150+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001a1a",
+   "offset": 6682,
+   "ptr": [
+    1284
+   ],
+   "jp": "コメットスマッシュ",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001a36",
+   "offset": 6710,
+   "ptr": [
+    1288
+   ],
+   "jp": "魔法攻撃／全体／地　威力：500+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001a69",
+   "offset": 6761,
+   "ptr": [
+    1364
+   ],
+   "jp": "コメットクラッシュ",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001a85",
+   "offset": 6789,
+   "ptr": [
+    1368
+   ],
+   "jp": "魔法攻撃／全体／地　威力：900+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001ab8",
+   "offset": 6840,
+   "ptr": [
+    1444,
+    4164
+   ],
+   "jp": "風ノ型初の刃・風巻",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001ad4",
+   "offset": 6868,
+   "ptr": [
+    1448,
+    4168
+   ],
+   "jp": "物理攻撃／単体／風　威力：10",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001aff",
+   "offset": 6911,
+   "ptr": [
+    1524
+   ],
+   "jp": "風ノ型壱の刃・椛風",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001b1b",
+   "offset": 6939,
+   "ptr": [
+    1528
+   ],
+   "jp": "物理攻撃／単体／風　威力：100+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001b4e",
+   "offset": 6990,
+   "ptr": [
+    1604
+   ],
+   "jp": "風ノ型肆の刃・藤風",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001b6a",
+   "offset": 7018,
+   "ptr": [
+    1608
+   ],
+   "jp": "物理攻撃／単体／風　威力：600+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001b9d",
+   "offset": 7069,
+   "ptr": [
+    1684
+   ],
+   "jp": "風ノ型漆の刃・桜風",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001bb9",
+   "offset": 7097,
+   "ptr": [
+    1688
+   ],
+   "jp": "物理攻撃／単体／風　威力：1500+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001bed",
+   "offset": 7149,
+   "ptr": [
+    1764,
+    4484
+   ],
+   "jp": "雷ノ型壱の刃・雷呪",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001c09",
+   "offset": 7177,
+   "ptr": [
+    1768
+   ],
+   "jp": "物理攻撃／単体／風　異常：電痺　威力：250+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001c4e",
+   "offset": 7246,
+   "ptr": [
+    1844,
+    4564
+   ],
+   "jp": "雷ノ型肆の刃・雷崩",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001c6a",
+   "offset": 7274,
+   "ptr": [
+    1848,
+    4568
+   ],
+   "jp": "物理攻撃／単体／風　異常：電痺　威力：800+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001caf",
+   "offset": 7343,
+   "ptr": [
+    1924,
+    4644
+   ],
+   "jp": "雷ノ型漆の刃・雷霆",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001ccb",
+   "offset": 7371,
+   "ptr": [
+    1928,
+    4648
+   ],
+   "jp": "物理攻撃／単体／風　異常：電痺　威力：1400+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001d11",
+   "offset": 7441,
+   "ptr": [
+    2004
+   ],
+   "jp": "嵐ノ型参の刃・霞嵐",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001d2d",
+   "offset": 7469,
+   "ptr": [
+    2008
+   ],
+   "jp": "物理攻撃／全体／風　威力：150+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001d60",
+   "offset": 7520,
+   "ptr": [
+    2084
+   ],
+   "jp": "嵐ノ型陸の刃・霧嵐",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001d7c",
+   "offset": 7548,
+   "ptr": [
+    2088
+   ],
+   "jp": "物理攻撃／全体／風　威力：500+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001daf",
+   "offset": 7599,
+   "ptr": [
+    2164
+   ],
+   "jp": "嵐ノ型玖の刃・雲嵐",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001dcb",
+   "offset": 7627,
+   "ptr": [
+    2168
+   ],
+   "jp": "物理攻撃／全体／風　威力：900+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001dfe",
+   "offset": 7678,
+   "ptr": [
+    2244
+   ],
+   "jp": "氷精の舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001e0b",
+   "offset": 7691,
+   "ptr": [
+    2248
+   ],
+   "jp": "物理攻撃／単体／水　威力：10",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001e36",
+   "offset": 7734,
+   "ptr": [
+    2324
+   ],
+   "jp": "氷精女王の戦舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001e4c",
+   "offset": 7756,
+   "ptr": [
+    2328
+   ],
+   "jp": "物理攻撃／全体／水　威力：100+RLv[n]対象のDEFを25％分無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001eb8",
+   "offset": 7864,
+   "ptr": [
+    2404
+   ],
+   "jp": "氷精女王の闘舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001ece",
+   "offset": 7886,
+   "ptr": [
+    2408
+   ],
+   "jp": "物理攻撃／全体／水　威力：450+RLv[n]対象のDEFを50％分無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001f3a",
+   "offset": 7994,
+   "ptr": [
+    2484
+   ],
+   "jp": "氷精女王の武舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001f50",
+   "offset": 8016,
+   "ptr": [
+    2488
+   ],
+   "jp": "物理攻撃／全体／水　威力：900+RLv[n]対象のDEFを75％分無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001fbc",
+   "offset": 8124,
+   "ptr": [
+    2564
+   ],
+   "jp": "水精妃の戦舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_001fcf",
+   "offset": 8143,
+   "ptr": [
+    2568
+   ],
+   "jp": "魔法攻撃／単体／水　威力：100+RLv×2[n]対象のRESを50％分無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00203e",
+   "offset": 8254,
+   "ptr": [
+    2644
+   ],
+   "jp": "水精妃の闘舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002051",
+   "offset": 8273,
+   "ptr": [
+    2648
+   ],
+   "jp": "魔法攻撃／単体／水　威力：500+RLv×2[n]対象のRESを75％分無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0020c0",
+   "offset": 8384,
+   "ptr": [
+    2724
+   ],
+   "jp": "水精妃の武舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0020d3",
+   "offset": 8403,
+   "ptr": [
+    2728
+   ],
+   "jp": "魔法攻撃／単体／水　威力：50+RLv×2[n]対象のRESを無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002139",
+   "offset": 8505,
+   "ptr": [
+    3604
+   ],
+   "jp": "全力殴り",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002146",
+   "offset": 8518,
+   "ptr": [
+    3608
+   ],
+   "jp": "物理攻撃／単体／地　威力：10",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002171",
+   "offset": 8561,
+   "ptr": [
+    3684
+   ],
+   "jp": "メテオショット",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002187",
+   "offset": 8583,
+   "ptr": [
+    3688
+   ],
+   "jp": "物理攻撃／全体／地　威力：100+RLv×2[n]敵が設置したトラップを破壊する",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0021e8",
+   "offset": 8680,
+   "ptr": [
+    3764
+   ],
+   "jp": "メテオシュート",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0021fe",
+   "offset": 8702,
+   "ptr": [
+    3768
+   ],
+   "jp": "物理攻撃／全体／地　威力：500+RLv×2[n]敵が設置したトラップを破壊する",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00225f",
+   "offset": 8799,
+   "ptr": [
+    3844
+   ],
+   "jp": "メテオストライク",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002278",
+   "offset": 8824,
+   "ptr": [
+    3848
+   ],
+   "jp": "物理攻撃／全体／地　威力：1300+RLv×2[n]敵が設置したトラップを破壊する",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0022da",
+   "offset": 8922,
+   "ptr": [
+    3924
+   ],
+   "jp": "アースショット",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0022f0",
+   "offset": 8944,
+   "ptr": [
+    3928
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　威力：100+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002335",
+   "offset": 9013,
+   "ptr": [
+    4004
+   ],
+   "jp": "アースシュート",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00234b",
+   "offset": 9035,
+   "ptr": [
+    4008
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　威力：600+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002390",
+   "offset": 9104,
+   "ptr": [
+    4084
+   ],
+   "jp": "アースストライク",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0023a9",
+   "offset": 9129,
+   "ptr": [
+    4088
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　威力：1500+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0023ef",
+   "offset": 9199,
+   "ptr": [
+    4244
+   ],
+   "jp": "風ノ型弐の刃・斬風",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00240b",
+   "offset": 9227,
+   "ptr": [
+    4248
+   ],
+   "jp": "物理攻撃／単体／風　威力：100+RLv×2[n]対象のDEFを50％分無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00247a",
+   "offset": 9338,
+   "ptr": [
+    4324
+   ],
+   "jp": "風ノ型伍の刃・穿風",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002496",
+   "offset": 9366,
+   "ptr": [
+    4328
+   ],
+   "jp": "物理攻撃／単体／風　威力：500+RLv×2[n]対象のDEFを75％分無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002505",
+   "offset": 9477,
+   "ptr": [
+    4404
+   ],
+   "jp": "風ノ型捌の刃・琥風",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002521",
+   "offset": 9505,
+   "ptr": [
+    4408
+   ],
+   "jp": "物理攻撃／単体／風　威力：50+RLv×2[n]対象のDEFを無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002587",
+   "offset": 9607,
+   "ptr": [
+    4488
+   ],
+   "jp": "物理攻撃／単体／風　異常：電痺　威力：300+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0025cc",
+   "offset": 9676,
+   "ptr": [
+    4724
+   ],
+   "jp": "椿ノ型参の刃・風椿",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0025e8",
+   "offset": 9704,
+   "ptr": [
+    4728
+   ],
+   "jp": "物理攻撃／全体／風　威力：100+RLv[n]対象のDEFを25％分無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002654",
+   "offset": 9812,
+   "ptr": [
+    4804
+   ],
+   "jp": "椿ノ型陸の刃・旋椿",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002670",
+   "offset": 9840,
+   "ptr": [
+    4808
+   ],
+   "jp": "物理攻撃／全体／風　威力：450+RLv[n]対象のDEFを50％分無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0026dc",
+   "offset": 9948,
+   "ptr": [
+    4884
+   ],
+   "jp": "椿ノ型玖の刃・朧椿",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0026f8",
+   "offset": 9976,
+   "ptr": [
+    4888
+   ],
+   "jp": "物理攻撃／全体／風　威力：900+RLv[n]対象のDEFを75％分無視してダメージを与える",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002764",
+   "offset": 10084,
+   "ptr": [
+    4964
+   ],
+   "jp": "水精の舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002771",
+   "offset": 10097,
+   "ptr": [
+    4968
+   ],
+   "jp": "魔法攻撃／単体／水　威力：10",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00279c",
+   "offset": 10140,
+   "ptr": [
+    5044
+   ],
+   "jp": "水乙女の連舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0027af",
+   "offset": 10159,
+   "ptr": [
+    5048
+   ],
+   "jp": "魔法攻撃／単体／水　威力：100+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0027e2",
+   "offset": 10210,
+   "ptr": [
+    5124
+   ],
+   "jp": "水乙女の円舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0027f5",
+   "offset": 10229,
+   "ptr": [
+    5128
+   ],
+   "jp": "魔法攻撃／単体／水　威力：700+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002828",
+   "offset": 10280,
+   "ptr": [
+    5204
+   ],
+   "jp": "水乙女の輪舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00283b",
+   "offset": 10299,
+   "ptr": [
+    5208
+   ],
+   "jp": "魔法攻撃／単体／水　威力：1700+RLv×5",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00286f",
+   "offset": 10351,
+   "ptr": [
+    5284
+   ],
+   "jp": "水精姫の連舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_002882",
+   "offset": 10370,
+   "ptr": [
+    5288
+   ],
+   "jp": "魔法攻撃／全体／水　威力：200+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0028b5",
+   "offset": 10421,
+   "ptr": [
+    5364
+   ],
+   "jp": "水精姫の円舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0028c8",
+   "offset": 10440,
+   "ptr": [
+    5368
+   ],
+   "jp": "魔法攻撃／全体／水　威力：600+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  },
+  {
+   "id": "db15_0028fb",
+   "offset": 10491,
+   "ptr": [
+    5444
+   ],
+   "jp": "水精姫の輪舞",
+   "en": "",
+   "box": "db15_name",
+   "status": "todo"
+  },
+  {
+   "id": "db15_00290e",
+   "offset": 10510,
+   "ptr": [
+    5448
+   ],
+   "jp": "魔法攻撃／全体／水　威力：1100+RLv×2",
+   "en": "",
+   "box": "db15_description",
+   "status": "todo"
+  }
+ ]
+}

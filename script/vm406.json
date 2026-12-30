@@ -1,0 +1,657 @@
+{
+ "sources": [
+  "00.DAT[406]"
+ ],
+ "pool": 1976,
+ "entries": [
+  {
+   "id": "vm406_0007ba",
+   "offset": 1978,
+   "ptr": [
+    626
+   ],
+   "jp": "（俺が、この子のためにできること‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_0007f8",
+   "offset": 2040,
+   "ptr": [
+    648
+   ],
+   "jp": "（いずれ必ずやってくる、別れの時までに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000832",
+   "offset": 2098,
+   "ptr": [
+    656
+   ],
+   "jp": "　なにか、ひとつだけでいい‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000866",
+   "offset": 2150,
+   "ptr": [
+    678
+   ],
+   "jp": "（俺は‥‥‥この子のためになるものを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_00089e",
+   "offset": 2206,
+   "ptr": [
+    686
+   ],
+   "jp": "　与えてやることができるんだろうか？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_0008d8",
+   "offset": 2264,
+   "ptr": [
+    782
+   ],
+   "jp": "うわぁっ！？　どうしようパニーニャ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_00090c",
+   "offset": 2316,
+   "ptr": [
+    790
+   ],
+   "jp": "どうしたらいいんだっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_00092e",
+   "offset": 2350,
+   "ptr": [
+    822
+   ],
+   "jp": "さっき、ミルクも飲んでるし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000956",
+   "offset": 2390,
+   "ptr": [
+    830
+   ],
+   "jp": "おむつだって替えたのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000978",
+   "offset": 2424,
+   "ptr": [
+    852
+   ],
+   "jp": "もしかして俺　悪いことをしたか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_0009aa",
+   "offset": 2474,
+   "ptr": [
+    882
+   ],
+   "jp": "慌てすぎだってば　ほら、落ち着いて？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_0009e2",
+   "offset": 2530,
+   "ptr": [
+    904
+   ],
+   "jp": "お腹いっぱいになって、眠くなったから、",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000a1c",
+   "offset": 2588,
+   "ptr": [
+    912
+   ],
+   "jp": "ちょっとぐずっちゃってるだけよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000a4a",
+   "offset": 2634,
+   "ptr": [
+    934
+   ],
+   "jp": "そう‥‥‥なのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000a66",
+   "offset": 2662,
+   "ptr": [
+    956
+   ],
+   "jp": "体温も変わらないし、どこかかゆかったり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000aa0",
+   "offset": 2720,
+   "ptr": [
+    964
+   ],
+   "jp": "痛かったりする訳でもないし、吐き気もない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000ade",
+   "offset": 2782,
+   "ptr": [
+    996
+   ],
+   "jp": "「ねーむーたーいー！」って泣いてるの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000b16",
+   "offset": 2838,
+   "ptr": [
+    1004
+   ],
+   "jp": "　それだけだから、心配しない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000b42",
+   "offset": 2882,
+   "ptr": [
+    1026
+   ],
+   "jp": "ま、「勇者」さまも、泣く子には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000b70",
+   "offset": 2928,
+   "ptr": [
+    1034
+   ],
+   "jp": "勝てないってことなのかしらねぇ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000ba2",
+   "offset": 2978,
+   "ptr": [
+    1066
+   ],
+   "jp": "だってさ、仕方ないだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000bc8",
+   "offset": 3016,
+   "ptr": [
+    1074
+   ],
+   "jp": "こんなにふにふにで、すごく無防備で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000bfc",
+   "offset": 3068,
+   "ptr": [
+    1096
+   ],
+   "jp": "強く抱きすぎて、泣かせたらどうしようとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000c3a",
+   "offset": 3130,
+   "ptr": [
+    1104
+   ],
+   "jp": "いつだって、不安いっぱいなんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000c6e",
+   "offset": 3182,
+   "ptr": [
+    1146
+   ],
+   "jp": "あ、もしかすると原因はそれかもよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000ca2",
+   "offset": 3234,
+   "ptr": [
+    1178
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000caa",
+   "offset": 3242,
+   "ptr": [
+    1200
+   ],
+   "jp": "抱っこしてるパパの不安が、この子にも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000ce2",
+   "offset": 3298,
+   "ptr": [
+    1208
+   ],
+   "jp": "伝わってるのかもしれないわね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000d0e",
+   "offset": 3342,
+   "ptr": [
+    1238
+   ],
+   "jp": "そっか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000d22",
+   "offset": 3362,
+   "ptr": [
+    1268
+   ],
+   "jp": "この子も日に日に育って、丈夫になって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000d5a",
+   "offset": 3418,
+   "ptr": [
+    1276
+   ],
+   "jp": "いってるんだから、過剰な心配はせずに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000d92",
+   "offset": 3474,
+   "ptr": [
+    1298
+   ],
+   "jp": "優しい気持ちで抱いてあげればいいの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000dc6",
+   "offset": 3526,
+   "ptr": [
+    1306
+   ],
+   "jp": "だいじょうぶ、すぐに慣れるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000df4",
+   "offset": 3572,
+   "ptr": [
+    1340
+   ],
+   "jp": "まあ、今日はちょっと派手に泣いてたから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000e2e",
+   "offset": 3630,
+   "ptr": [
+    1348
+   ],
+   "jp": "不安になっちゃうのもわかるけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000e60",
+   "offset": 3680,
+   "ptr": [
+    1370
+   ],
+   "jp": "優しい気持ちで抱いてあげればいいの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000e94",
+   "offset": 3732,
+   "ptr": [
+    1378
+   ],
+   "jp": "だいじょうぶ、すぐに慣れるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000ec2",
+   "offset": 3778,
+   "ptr": [
+    1444
+   ],
+   "jp": "はい、寝かしつけてきたわよ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000eee",
+   "offset": 3822,
+   "ptr": [
+    1466
+   ],
+   "jp": "さすが、お母さんだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000f14",
+   "offset": 3860,
+   "ptr": [
+    1508
+   ],
+   "jp": "ふふ～ん、すごいでしょ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000f3a",
+   "offset": 3898,
+   "ptr": [
+    1516
+   ],
+   "jp": "偉大だなあって尊敬しちゃうかな～？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000f6e",
+   "offset": 3950,
+   "ptr": [
+    1548
+   ],
+   "jp": "するする！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000f7e",
+   "offset": 3966,
+   "ptr": [
+    1570
+   ],
+   "jp": "では、感謝とねぎらいの気持ちで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000fac",
+   "offset": 4012,
+   "ptr": [
+    1578
+   ],
+   "jp": "肩もみしてほしいなぁ～？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_000fd2",
+   "offset": 4050,
+   "ptr": [
+    1608
+   ],
+   "jp": "おっぱいあげる時に少し猫背になっちゃう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_00100c",
+   "offset": 4108,
+   "ptr": [
+    1616
+   ],
+   "jp": "みたいで、肩が凝っちゃうのよね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_001044",
+   "offset": 4164,
+   "ptr": [
+    1638
+   ],
+   "jp": "はいはい、それぐらいなら喜んで！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_001076",
+   "offset": 4214,
+   "ptr": [
+    1680
+   ],
+   "jp": "はふぅ～っ♪　あぁ、気持ちいい③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_0010a8",
+   "offset": 4264,
+   "ptr": [
+    1716
+   ],
+   "jp": "しかし、ちっちゃくても女の子よねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_0010dc",
+   "offset": 4316,
+   "ptr": [
+    1724
+   ],
+   "jp": "もう、男の人を振り回してるんだから♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_001114",
+   "offset": 4372,
+   "ptr": [
+    1746
+   ],
+   "jp": "私に似て、男泣かせになったりして？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_001148",
+   "offset": 4424,
+   "ptr": [
+    1778
+   ],
+   "jp": "おいおい、勘弁してくれよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_001174",
+   "offset": 4468,
+   "ptr": [
+    1800
+   ],
+   "jp": "うふふ、嘘よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_001188",
+   "offset": 4488,
+   "ptr": [
+    1830
+   ],
+   "jp": "大きな声で泣けるのは　腹筋が育ってきて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_0011c2",
+   "offset": 4546,
+   "ptr": [
+    1838
+   ],
+   "jp": "いるからよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_0011d2",
+   "offset": 4562,
+   "ptr": [
+    1860
+   ],
+   "jp": "大きな声が出るようになれば、喋る準備も",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_00120c",
+   "offset": 4620,
+   "ptr": [
+    1868
+   ],
+   "jp": "ハイハイする準備もできてくる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_001238",
+   "offset": 4664,
+   "ptr": [
+    1890
+   ],
+   "jp": "そうやって、大きくなっていくのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm406_00126a",
+   "offset": 4714,
+   "ptr": [
+    1920
+   ],
+   "jp": "そうなんだ‥‥‥すごいな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

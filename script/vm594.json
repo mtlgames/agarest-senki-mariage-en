@@ -1,0 +1,525 @@
+{
+ "sources": [
+  "00.DAT[594]"
+ ],
+ "pool": 3666,
+ "entries": [
+  {
+   "id": "vm594_000e54",
+   "offset": 3668,
+   "ptr": [
+    2456
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_000e80",
+   "offset": 3712,
+   "ptr": [
+    2484
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_000eae",
+   "offset": 3758,
+   "ptr": [
+    2512
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_000ed4",
+   "offset": 3796,
+   "ptr": [
+    2540
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_000f02",
+   "offset": 3842,
+   "ptr": [
+    2570
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_000f30",
+   "offset": 3888,
+   "ptr": [
+    2600
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_000f56",
+   "offset": 3926,
+   "ptr": [
+    2630
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_000f84",
+   "offset": 3972,
+   "ptr": [
+    2742
+   ],
+   "jp": "美しいお方‥‥‥どうか、踊っていただけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_000fbe",
+   "offset": 4030,
+   "ptr": [
+    2750
+   ],
+   "jp": "ませんか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_000fcc",
+   "offset": 4044,
+   "ptr": [
+    2774
+   ],
+   "jp": "は‥‥‥ええっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_000fe8",
+   "offset": 4072,
+   "ptr": [
+    2790
+   ],
+   "jp": "（あれっ、これ一体何が起こってるの）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001020",
+   "offset": 4128,
+   "ptr": [
+    2806
+   ],
+   "jp": "（ジオレットが何でいただけませんかとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_00105a",
+   "offset": 4186,
+   "ptr": [
+    2814
+   ],
+   "jp": "　美しいとか‥‥‥あれあれあれっ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_00108e",
+   "offset": 4238,
+   "ptr": [
+    2848
+   ],
+   "jp": "あなたに魅了されたボクの思いを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0010bc",
+   "offset": 4284,
+   "ptr": [
+    2856
+   ],
+   "jp": "どうか受け入れてはいただけませんか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0010f0",
+   "offset": 4336,
+   "ptr": [
+    2880
+   ],
+   "jp": "は、はい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001106",
+   "offset": 4358,
+   "ptr": [
+    2896
+   ],
+   "jp": "（うわ～っ、本物のジオレットは絶対",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_00113a",
+   "offset": 4410,
+   "ptr": [
+    2904
+   ],
+   "jp": "　魅了とか言わないよ～っ！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001166",
+   "offset": 4454,
+   "ptr": [
+    2920
+   ],
+   "jp": "（しかもあたしも何を「はい」とか答え",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_00119e",
+   "offset": 4510,
+   "ptr": [
+    2928
+   ],
+   "jp": "　ちゃってるのっ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0011ba",
+   "offset": 4538,
+   "ptr": [
+    2962
+   ],
+   "jp": "初めてあなたのお姿を拝見した時から",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0011ee",
+   "offset": 4590,
+   "ptr": [
+    2970
+   ],
+   "jp": "ボクの心はあなたに奪われてしまった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001222",
+   "offset": 4642,
+   "ptr": [
+    3022
+   ],
+   "jp": "あ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001232",
+   "offset": 4658,
+   "ptr": [
+    3058
+   ],
+   "jp": "お願いです　どうかあなたの全てを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001264",
+   "offset": 4708,
+   "ptr": [
+    3066
+   ],
+   "jp": "ボクにください‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001284",
+   "offset": 4740,
+   "ptr": [
+    3090
+   ],
+   "jp": "全てって‥‥‥全てって‥‥‥！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0012b2",
+   "offset": 4786,
+   "ptr": [
+    3098
+   ],
+   "jp": "全部ってことっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0012cc",
+   "offset": 4812,
+   "ptr": [
+    3122
+   ],
+   "jp": "あなたの可愛らしいお声も、その瞳の輝きも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_00130a",
+   "offset": 4874,
+   "ptr": [
+    3130
+   ],
+   "jp": "やわらかな唇も、なめらかな肌も‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001342",
+   "offset": 4930,
+   "ptr": [
+    3154
+   ],
+   "jp": "は、肌！　肌はいろんな意味でまずいんじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001380",
+   "offset": 4992,
+   "ptr": [
+    3162
+   ],
+   "jp": "ないのかな‥‥‥うわぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0013a2",
+   "offset": 5026,
+   "ptr": [
+    3186
+   ],
+   "jp": "あなたの全てがボクのものになるのなら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0013da",
+   "offset": 5082,
+   "ptr": [
+    3194
+   ],
+   "jp": "きっと‥‥‥死んでも悔いはない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001408",
+   "offset": 5128,
+   "ptr": [
+    3218
+   ],
+   "jp": "いやっ、そのっ、死んだらあたしが大後悔",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001442",
+   "offset": 5186,
+   "ptr": [
+    3226
+   ],
+   "jp": "することに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_00145c",
+   "offset": 5212,
+   "ptr": [
+    3260
+   ],
+   "jp": "‥‥‥ならば、ボクと共に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001482",
+   "offset": 5250,
+   "ptr": [
+    3268
+   ],
+   "jp": "‥‥‥どこまでも堕ちて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0014ae",
+   "offset": 5294,
+   "ptr": [
+    3354
+   ],
+   "jp": "ひゃあああぁぁぁぁあああっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0014dc",
+   "offset": 5340,
+   "ptr": [
+    3466
+   ],
+   "jp": "（う、うわっ、何‥‥‥何なのこれは！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001514",
+   "offset": 5396,
+   "ptr": [
+    3474
+   ],
+   "jp": "　夢だ‥‥‥夢だよね？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_00153a",
+   "offset": 5434,
+   "ptr": [
+    3502
+   ],
+   "jp": "（ドキドキしたぁ‥‥‥死ぬかと思った）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001574",
+   "offset": 5492,
+   "ptr": [
+    3518
+   ],
+   "jp": "（それにしても、あんな至近距離で見たら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0015ae",
+   "offset": 5550,
+   "ptr": [
+    3526
+   ],
+   "jp": "　心臓止まっちゃうよ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_0015d0",
+   "offset": 5584,
+   "ptr": [
+    3554
+   ],
+   "jp": "（でも、ジオレット‥‥‥まつ毛長かった）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_00160e",
+   "offset": 5646,
+   "ptr": [
+    3570
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001622",
+   "offset": 5666,
+   "ptr": [
+    3598
+   ],
+   "jp": "（わわっ、これ以上考えると自分がいろいろ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm594_001660",
+   "offset": 5728,
+   "ptr": [
+    3606
+   ],
+   "jp": "　まずすぎる）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "sources": [
+  "02.DAT[729][0]"
+ ],
+ "pool": 5988,
+ "entries": [
+  {
+   "id": "map729_001764",
+   "offset": 5988,
+   "ptr": [
+    180
+   ],
+   "jp": "ラウエア山麓",
+   "en": "",
+   "box": "map729_area",
+   "status": "todo"
+  },
+  {
+   "id": "map729_001777",
+   "offset": 6007,
+   "ptr": [
+    2116,
+    4228,
+    4404
+   ],
+   "jp": "エリア2へ",
+   "en": "",
+   "box": "map729_area",
+   "status": "todo"
+  },
+  {
+   "id": "map729_001785",
+   "offset": 6021,
+   "ptr": [
+    2292
+   ],
+   "jp": "エリア1へ",
+   "en": "",
+   "box": "map729_area",
+   "status": "todo"
+  },
+  {
+   "id": "map729_001793",
+   "offset": 6035,
+   "ptr": [
+    2820
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map729_area",
+   "status": "todo"
+  },
+  {
+   "id": "map729_0017a0",
+   "offset": 6048,
+   "ptr": [
+    3876,
+    4052
+   ],
+   "jp": "エリア3へ",
+   "en": "",
+   "box": "map729_area",
+   "status": "todo"
+  }
+ ]
+}

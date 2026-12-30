@@ -1,0 +1,866 @@
+{
+ "sources": [
+  "00.DAT[491]"
+ ],
+ "pool": 2784,
+ "entries": [
+  {
+   "id": "vm491_000ae2",
+   "offset": 2786,
+   "ptr": [
+    606
+   ],
+   "jp": "おつかれさま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000afe",
+   "offset": 2814,
+   "ptr": [
+    614
+   ],
+   "jp": "よくがんばったな、ファルシア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000b2a",
+   "offset": 2858,
+   "ptr": [
+    656
+   ],
+   "jp": "おつかれさま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000b46",
+   "offset": 2886,
+   "ptr": [
+    664
+   ],
+   "jp": "よくがんばったな、薫華",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000b68",
+   "offset": 2920,
+   "ptr": [
+    706
+   ],
+   "jp": "おつかれさま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000b84",
+   "offset": 2948,
+   "ptr": [
+    714
+   ],
+   "jp": "よくがんばったな、パニーニャ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000bb0",
+   "offset": 2992,
+   "ptr": [
+    770
+   ],
+   "jp": "‥‥‥ねえ、レイン‥‥‥赤ちゃんは？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000be8",
+   "offset": 3048,
+   "ptr": [
+    820
+   ],
+   "jp": "‥‥‥ねえ、レイン‥‥‥赤ちゃんは？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000c20",
+   "offset": 3104,
+   "ptr": [
+    870
+   ],
+   "jp": "‥‥‥ねえ、レイン‥‥‥赤ちゃんは？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000c58",
+   "offset": 3160,
+   "ptr": [
+    912
+   ],
+   "jp": "ああ、無事に生まれてくれたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000c84",
+   "offset": 3204,
+   "ptr": [
+    920
+   ],
+   "jp": "元気な男の子だ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000c9a",
+   "offset": 3226,
+   "ptr": [
+    946
+   ],
+   "jp": "ああ、無事に生まれてくれたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000cc6",
+   "offset": 3270,
+   "ptr": [
+    954
+   ],
+   "jp": "元気な女の子だ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000cdc",
+   "offset": 3292,
+   "ptr": [
+    976
+   ],
+   "jp": "ほら、キミのすぐ隣で眠ってる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000d08",
+   "offset": 3336,
+   "ptr": [
+    1026
+   ],
+   "jp": "ホントだ‥‥‥わたし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000d30",
+   "offset": 3376,
+   "ptr": [
+    1034
+   ],
+   "jp": "お母さんに、なれたんだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000d5c",
+   "offset": 3420,
+   "ptr": [
+    1076
+   ],
+   "jp": "男の子かぁ‥‥‥じゃあ、この子の名前は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000d96",
+   "offset": 3478,
+   "ptr": [
+    1098
+   ],
+   "jp": "ラルク‥‥‥だよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000db6",
+   "offset": 3510,
+   "ptr": [
+    1124
+   ],
+   "jp": "女の子かぁ‥‥‥じゃあ、この子の名前は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000df0",
+   "offset": 3568,
+   "ptr": [
+    1146
+   ],
+   "jp": "シエラ‥‥‥だよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000e10",
+   "offset": 3600,
+   "ptr": [
+    1198
+   ],
+   "jp": "ホントだぁ‥‥‥にゃははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000e42",
+   "offset": 3650,
+   "ptr": [
+    1206
+   ],
+   "jp": "ちっこくて、かわいいなぁ‥‥‥♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000e74",
+   "offset": 3700,
+   "ptr": [
+    1248
+   ],
+   "jp": "男の子かぁ‥‥‥なら、この子の名前は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000eac",
+   "offset": 3756,
+   "ptr": [
+    1270
+   ],
+   "jp": "ラルク‥‥‥だよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000ecc",
+   "offset": 3788,
+   "ptr": [
+    1296
+   ],
+   "jp": "女の子かぁ‥‥‥なら、この子の名前は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000f04",
+   "offset": 3844,
+   "ptr": [
+    1318
+   ],
+   "jp": "シエラ‥‥‥だよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000f24",
+   "offset": 3876,
+   "ptr": [
+    1370
+   ],
+   "jp": "ホントだ‥‥‥うふふ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000f4c",
+   "offset": 3916,
+   "ptr": [
+    1378
+   ],
+   "jp": "気持ちよさそうな寝息‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000f74",
+   "offset": 3956,
+   "ptr": [
+    1422
+   ],
+   "jp": "男の子かぁ‥‥‥じゃあ、この子の名前は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000fae",
+   "offset": 4014,
+   "ptr": [
+    1444
+   ],
+   "jp": "ラルク‥‥‥だよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_000fce",
+   "offset": 4046,
+   "ptr": [
+    1470
+   ],
+   "jp": "女の子かぁ‥‥‥じゃあ、この子の名前は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001008",
+   "offset": 4104,
+   "ptr": [
+    1492
+   ],
+   "jp": "シエラ‥‥‥だよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001028",
+   "offset": 4136,
+   "ptr": [
+    1542
+   ],
+   "jp": "ああ、ふたりで一生懸命に考えたもんな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001060",
+   "offset": 4192,
+   "ptr": [
+    1550
+   ],
+   "jp": "「尊き架け橋」‥‥‥ラルク、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001092",
+   "offset": 4242,
+   "ptr": [
+    1576
+   ],
+   "jp": "ああ、君が、一生懸命に考えたもんな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0010c6",
+   "offset": 4294,
+   "ptr": [
+    1584
+   ],
+   "jp": "「澄んだ青空」‥‥‥シエラ、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0010f8",
+   "offset": 4344,
+   "ptr": [
+    1646
+   ],
+   "jp": "はじめまして、ラルク‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001120",
+   "offset": 4384,
+   "ptr": [
+    1654
+   ],
+   "jp": "ずっと、待っていたんだよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_00114e",
+   "offset": 4430,
+   "ptr": [
+    1680
+   ],
+   "jp": "はじめまして、シエラ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001176",
+   "offset": 4470,
+   "ptr": [
+    1688
+   ],
+   "jp": "ずっと、待っていたんだよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0011a4",
+   "offset": 4516,
+   "ptr": [
+    1710
+   ],
+   "jp": "これから、よろしくね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0011cc",
+   "offset": 4556,
+   "ptr": [
+    1764
+   ],
+   "jp": "はじめましてなのだ、ラルク‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0011fe",
+   "offset": 4606,
+   "ptr": [
+    1772
+   ],
+   "jp": "薫華が‥‥‥キミのお母さんだぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001230",
+   "offset": 4656,
+   "ptr": [
+    1798
+   ],
+   "jp": "はじめましてなのだ、シエラ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001262",
+   "offset": 4706,
+   "ptr": [
+    1806
+   ],
+   "jp": "薫華が‥‥‥キミのお母さんだぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001294",
+   "offset": 4756,
+   "ptr": [
+    1838
+   ],
+   "jp": "いっぱい、仲良くしようね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0012c2",
+   "offset": 4802,
+   "ptr": [
+    1892
+   ],
+   "jp": "はじめまして、ラルク‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0012ea",
+   "offset": 4842,
+   "ptr": [
+    1900
+   ],
+   "jp": "私たちの、可愛い赤ちゃん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001318",
+   "offset": 4888,
+   "ptr": [
+    1926
+   ],
+   "jp": "はじめまして、シエラ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001340",
+   "offset": 4928,
+   "ptr": [
+    1934
+   ],
+   "jp": "私たちの、可愛い赤ちゃん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_00136e",
+   "offset": 4974,
+   "ptr": [
+    1966
+   ],
+   "jp": "これから、よろしくね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001396",
+   "offset": 5014,
+   "ptr": [
+    2022
+   ],
+   "jp": "無理しないで、ファルシア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0013bc",
+   "offset": 5052,
+   "ptr": [
+    2030
+   ],
+   "jp": "今は、ゆっくりと休むんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0013e2",
+   "offset": 5090,
+   "ptr": [
+    2072
+   ],
+   "jp": "無理しないで、薫華",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0013fe",
+   "offset": 5118,
+   "ptr": [
+    2080
+   ],
+   "jp": "今は、ゆっくりと休むんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001424",
+   "offset": 5156,
+   "ptr": [
+    2122
+   ],
+   "jp": "無理しないで、パニーニャ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_00144a",
+   "offset": 5194,
+   "ptr": [
+    2130
+   ],
+   "jp": "今は、ゆっくりと休むんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001470",
+   "offset": 5232,
+   "ptr": [
+    2160
+   ],
+   "jp": "この子も、君も、すぐ側で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001496",
+   "offset": 5270,
+   "ptr": [
+    2168
+   ],
+   "jp": "俺が、こうして見守っているから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0014c4",
+   "offset": 5316,
+   "ptr": [
+    2216
+   ],
+   "jp": "うん‥‥‥おやすみ、レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0014f6",
+   "offset": 5366,
+   "ptr": [
+    2266
+   ],
+   "jp": "うん‥‥‥おやすみ、レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001528",
+   "offset": 5416,
+   "ptr": [
+    2316
+   ],
+   "jp": "うん‥‥‥おやすみ、あなた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_00155a",
+   "offset": 5466,
+   "ptr": [
+    2364
+   ],
+   "jp": "おやすみ、ファルシア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001582",
+   "offset": 5506,
+   "ptr": [
+    2406
+   ],
+   "jp": "おやすみ、薫華‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0015a2",
+   "offset": 5538,
+   "ptr": [
+    2448
+   ],
+   "jp": "おやすみ、パニーニャ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0015ca",
+   "offset": 5578,
+   "ptr": [
+    2494
+   ],
+   "jp": "すまない‥‥‥ラルク‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0015f2",
+   "offset": 5618,
+   "ptr": [
+    2520
+   ],
+   "jp": "すまない‥‥‥シエラ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_00161a",
+   "offset": 5658,
+   "ptr": [
+    2542
+   ],
+   "jp": "生まれたばかりのお前の側に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001642",
+   "offset": 5698,
+   "ptr": [
+    2550
+   ],
+   "jp": "俺たちは、長くはいられない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_00166a",
+   "offset": 5738,
+   "ptr": [
+    2572
+   ],
+   "jp": "それどころか‥‥‥平穏とは程遠い",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_00169c",
+   "offset": 5788,
+   "ptr": [
+    2580
+   ],
+   "jp": "過酷な生き方を強いてしまうだろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0016ce",
+   "offset": 5838,
+   "ptr": [
+    2602
+   ],
+   "jp": "恨まれても、仕方ないと思ってる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0016fc",
+   "offset": 5884,
+   "ptr": [
+    2610
+   ],
+   "jp": "けど‥‥‥でもな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_00171e",
+   "offset": 5918,
+   "ptr": [
+    2632
+   ],
+   "jp": "お前が生まれてきてくれて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001744",
+   "offset": 5956,
+   "ptr": [
+    2640
+   ],
+   "jp": "俺たちは、本当にうれしいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_00176c",
+   "offset": 5996,
+   "ptr": [
+    2662
+   ],
+   "jp": "ありがとう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_001786",
+   "offset": 6022,
+   "ptr": [
+    2684
+   ],
+   "jp": "俺たちの大切な宝物‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm491_0017ac",
+   "offset": 6060,
+   "ptr": [
+    2692
+   ],
+   "jp": "愛しい、我が子よ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

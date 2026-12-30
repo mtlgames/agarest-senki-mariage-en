@@ -1,0 +1,811 @@
+{
+ "sources": [
+  "00.DAT[216]"
+ ],
+ "pool": 4238,
+ "entries": [
+  {
+   "id": "vm216_001090",
+   "offset": 4240,
+   "ptr": [
+    2472
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0010bc",
+   "offset": 4284,
+   "ptr": [
+    2500
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0010ea",
+   "offset": 4330,
+   "ptr": [
+    2528
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001110",
+   "offset": 4368,
+   "ptr": [
+    2556
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00113e",
+   "offset": 4414,
+   "ptr": [
+    2586
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00116c",
+   "offset": 4460,
+   "ptr": [
+    2616
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001192",
+   "offset": 4498,
+   "ptr": [
+    2646
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0011c0",
+   "offset": 4544,
+   "ptr": [
+    2750
+   ],
+   "jp": "（ファルシアの「ダイエット大作戦」も",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0011f8",
+   "offset": 4600,
+   "ptr": [
+    2758
+   ],
+   "jp": "　始まってから、それなりに経つけど）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001230",
+   "offset": 4656,
+   "ptr": [
+    2772
+   ],
+   "jp": "（頃合いからして、そろそろ限界だな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001264",
+   "offset": 4708,
+   "ptr": [
+    2780
+   ],
+   "jp": "　ていうか‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001280",
+   "offset": 4736,
+   "ptr": [
+    2804
+   ],
+   "jp": "（何もないところで転んだりとか、明らかに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0012be",
+   "offset": 4798,
+   "ptr": [
+    2812
+   ],
+   "jp": "　旅に支障も出始めてるからなあ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0012f0",
+   "offset": 4848,
+   "ptr": [
+    2826
+   ],
+   "jp": "（差し入れでもして、やめるように説得",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001328",
+   "offset": 4904,
+   "ptr": [
+    2834
+   ],
+   "jp": "　しなくちゃな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00134a",
+   "offset": 4938,
+   "ptr": [
+    2932
+   ],
+   "jp": "おーい、ファルシア　市場でいいのを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00137e",
+   "offset": 4990,
+   "ptr": [
+    2940
+   ],
+   "jp": "見かけたからさ、桃を買ってきたぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0013b0",
+   "offset": 5040,
+   "ptr": [
+    2962
+   ],
+   "jp": "好物だったろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0013c6",
+   "offset": 5062,
+   "ptr": [
+    2984
+   ],
+   "jp": "ふぁ‥‥‥も、もも‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0013f4",
+   "offset": 5108,
+   "ptr": [
+    3016
+   ],
+   "jp": "（ぶんぶんぶんぶんっ！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00141a",
+   "offset": 5146,
+   "ptr": [
+    3038
+   ],
+   "jp": "い、今ダイエット中だから‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00144c",
+   "offset": 5196,
+   "ptr": [
+    3046
+   ],
+   "jp": "い、いら、いりません‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001478",
+   "offset": 5240,
+   "ptr": [
+    3068
+   ],
+   "jp": "そんなこと言わないでさ、食べようよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0014ac",
+   "offset": 5292,
+   "ptr": [
+    3100
+   ],
+   "jp": "ふたりで食べるつもりで、たくさん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0014de",
+   "offset": 5342,
+   "ptr": [
+    3108
+   ],
+   "jp": "買ってきちゃったし、それに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001510",
+   "offset": 5392,
+   "ptr": [
+    3130
+   ],
+   "jp": "最近、あんまり食べてないだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00153e",
+   "offset": 5438,
+   "ptr": [
+    3138
+   ],
+   "jp": "それじゃあ、旅の途中でバテちまうぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001572",
+   "offset": 5490,
+   "ptr": [
+    3160
+   ],
+   "jp": "う、ううぅ‥‥‥でもぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00159e",
+   "offset": 5534,
+   "ptr": [
+    3182
+   ],
+   "jp": "ほれ、剥いてやるから？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0015c0",
+   "offset": 5568,
+   "ptr": [
+    3190
+   ],
+   "jp": "‥‥‥おおっ、すごい果汁たっぷりだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0015f4",
+   "offset": 5620,
+   "ptr": [
+    3222
+   ],
+   "jp": "ふわあぁ‥‥‥甘そうでぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001622",
+   "offset": 5666,
+   "ptr": [
+    3230
+   ],
+   "jp": "すっごく、いい匂いだよぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001654",
+   "offset": 5716,
+   "ptr": [
+    3252
+   ],
+   "jp": "じゅるって、果汁が‥‥‥じゅるるる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001688",
+   "offset": 5768,
+   "ptr": [
+    3274
+   ],
+   "jp": "熟れてて美味しそうなヤツを選び抜いて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0016c0",
+   "offset": 5824,
+   "ptr": [
+    3282
+   ],
+   "jp": "きたからな‥‥‥ほら、食べようぜ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0016f4",
+   "offset": 5876,
+   "ptr": [
+    3314
+   ],
+   "jp": "うう‥‥‥っ、ひっく、うううう‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00172e",
+   "offset": 5934,
+   "ptr": [
+    3336
+   ],
+   "jp": "おい、ファルシア！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00174e",
+   "offset": 5966,
+   "ptr": [
+    3358
+   ],
+   "jp": "ひっく、レインの意地悪ぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001780",
+   "offset": 6016,
+   "ptr": [
+    3366
+   ],
+   "jp": "私がダイエットしてるって、知っててぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0017b8",
+   "offset": 6072,
+   "ptr": [
+    3388
+   ],
+   "jp": "私の大好物の桃で誘惑するなんて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0017f0",
+   "offset": 6128,
+   "ptr": [
+    3396
+   ],
+   "jp": "ひどい‥‥‥ひどいよぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00181c",
+   "offset": 6172,
+   "ptr": [
+    3418
+   ],
+   "jp": "悪かったよ‥‥‥ゴメン",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00183e",
+   "offset": 6206,
+   "ptr": [
+    3426
+   ],
+   "jp": "ちょっと、無神経すぎたかもしれない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001872",
+   "offset": 6258,
+   "ptr": [
+    3458
+   ],
+   "jp": "無理押しはやめるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_00188e",
+   "offset": 6286,
+   "ptr": [
+    3466
+   ],
+   "jp": "でも、せっかくだからさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0018b0",
+   "offset": 6320,
+   "ptr": [
+    3488
+   ],
+   "jp": "剥いたこいつを、ひと口だけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0018d8",
+   "offset": 6360,
+   "ptr": [
+    3496
+   ],
+   "jp": "それだったら、いいだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0018fe",
+   "offset": 6398,
+   "ptr": [
+    3526
+   ],
+   "jp": "う、うん‥‥‥気持ちは嬉しいから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001930",
+   "offset": 6448,
+   "ptr": [
+    3534
+   ],
+   "jp": "じゃあ、ひと口だけ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001956",
+   "offset": 6486,
+   "ptr": [
+    3594
+   ],
+   "jp": "ん‥‥‥かぷ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001976",
+   "offset": 6518,
+   "ptr": [
+    3624
+   ],
+   "jp": "うんっ‥‥‥はむはむ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001996",
+   "offset": 6550,
+   "ptr": [
+    3646
+   ],
+   "jp": "んう‥‥‥おいひ‥‥‥んんっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0019c4",
+   "offset": 6596,
+   "ptr": [
+    3668
+   ],
+   "jp": "うーん、おいしひよぉ‥‥‥っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_0019f2",
+   "offset": 6642,
+   "ptr": [
+    3690
+   ],
+   "jp": "ほらほら、汁が垂れてるぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001a1a",
+   "offset": 6682,
+   "ptr": [
+    3722
+   ],
+   "jp": "だってぇ‥‥‥唇を当てただけで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001a48",
+   "offset": 6728,
+   "ptr": [
+    3730
+   ],
+   "jp": "こぼれてくるんだもぉん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001a6a",
+   "offset": 6762,
+   "ptr": [
+    3752
+   ],
+   "jp": "‥‥‥もう一個、いくか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001a90",
+   "offset": 6800,
+   "ptr": [
+    3782
+   ],
+   "jp": "うん、ちょうだい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001aac",
+   "offset": 6828,
+   "ptr": [
+    3790
+   ],
+   "jp": "‥‥‥もっと‥‥‥♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001acc",
+   "offset": 6860,
+   "ptr": [
+    3850
+   ],
+   "jp": "うわああぁ～んっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001aec",
+   "offset": 6892,
+   "ptr": [
+    3858
+   ],
+   "jp": "誘惑に負けて、５個も食べちゃったぁ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001b26",
+   "offset": 6950,
+   "ptr": [
+    3890
+   ],
+   "jp": "こんなに食べたら　横幅５倍だよぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001b60",
+   "offset": 7008,
+   "ptr": [
+    3912
+   ],
+   "jp": "いや、それはないって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001b88",
+   "offset": 7048,
+   "ptr": [
+    3934
+   ],
+   "jp": "そもそも、身体が栄養を欲しがってるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001bc2",
+   "offset": 7106,
+   "ptr": [
+    3942
+   ],
+   "jp": "夢中になって食べちゃったんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001bf0",
+   "offset": 7152,
+   "ptr": [
+    3964
+   ],
+   "jp": "だから、ダイエットはもうやめようぜ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001c28",
+   "offset": 7208,
+   "ptr": [
+    3996
+   ],
+   "jp": "イヤったら、イヤですぅっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001c54",
+   "offset": 7252,
+   "ptr": [
+    4004
+   ],
+   "jp": "もう、レインのバカぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001c80",
+   "offset": 7296,
+   "ptr": [
+    4046
+   ],
+   "jp": "うわああああああぁぁぁ～んっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001cb2",
+   "offset": 7346,
+   "ptr": [
+    4138
+   ],
+   "jp": "ダメだったか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001cce",
+   "offset": 7374,
+   "ptr": [
+    4160
+   ],
+   "jp": "（でもまあ、差し入れのぶんは食べて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001d02",
+   "offset": 7426,
+   "ptr": [
+    4168
+   ],
+   "jp": "　くれただけでも、よしとしなくちゃな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm216_001d3c",
+   "offset": 7484,
+   "ptr": [
+    4182
+   ],
+   "jp": "（時間をかけて‥‥‥根比べだ！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

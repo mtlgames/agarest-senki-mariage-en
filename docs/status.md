@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started (3. Identity build passed 2026-12-30). Last build matches the Japanese dump.
+- **Phase:** 5. Engine spike and marker build, not started (4. Extract passed 2026-12-30). Last build matches the Japanese dump.
 - **Done:**
   - Phase 0: repo wired (hook, guard, doctor gate), build/check/smoke commands, PPSSPP headless selfcheck, boot route to prologue text, owner's rulings in `docs/decisions.md`.
   - Phase 1: full verified RE in `docs/re/` (`disc-and-archives.md`, `compression.md`, `text.md`, `font.md`, `graphics.md`) and initial official English spellings in `glossary.md`:
@@ -23,7 +23,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/check.py` passed 15/15. The rebuilt ISO cold-booted in PPSSPP to the Japanese prologue (1,668 frames, `work/qa/smoke/final.png`).
     - Reuse `build.unpack`, `tools/mariage_dat.py` (`Index.read`, `unpack`, `pack`) and `tools/mariage_lz.py` (`decompress` returns bytes and seed). The encoder searches 255 bytes. `01010010` has a different size convention from `01010410`.
     - The no-edit path preserves the signed EBOOT and stored PGD extents. Updating these for changed executable strings or install data remains insertion work. Keep `build_identity` independent of translated builds.
-- **Next:** phase 4 (Extract). Read `docs/re/text.md`, port the VM walker and table parsers from the recon notes to repo tools, extract the script and other text to `script/`, and prove byte roundtrips and full original-range coverage including duplicates, system strings and metadata.
+  - Phase 4: `python -X utf8 -m pytest -q tests/test_extract.py` passed 5/5. Committed source format in `script/` has 42,551 entries (48,489 counting duplicate tables) in 553 files. All 1,793,286 source bytes roundtrip. The original ISO and the matching local `work/re/EBOOT.ELF` are required for this gate.
+    - `tools/extract.py`, `tools/mariage_text.py` and `tools/tbl.py` cover 508 VM scripts, 43 distinct tables (81 physical), 461 executable entries and the XMB title. See `docs/re/text.md` §4 for the JSON, pointer units, [n] vs [lf], aliases and 17 data rows. The 383-string recon count missed short labels, punctuation, and text adjacent to binary data.
+- **Next:** phase 5. Read the skill's pipeline marker and width sections and PSP notes. Keep the identity build separate. Implement insertion and a cold-boot marker build, verify the native ASCII font and measure each box in-game. Refine provisional box groups (especially VM event and system), verify multi-line layouts, and review the data exclusions. Keep all copies in sync. No English translations yet.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Not blocking: windowed PPSSPP boots the game and its keyboard bindings are set, but no key press was tested: that needs the window in front, which takes over the desktop. Start `tools/ppsspp/PPSSPPWindows64.exe`, load the ISO, press X or Space once.

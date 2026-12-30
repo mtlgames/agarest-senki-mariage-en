@@ -1,0 +1,679 @@
+{
+ "sources": [
+  "00.DAT[205]"
+ ],
+ "pool": 1518,
+ "entries": [
+  {
+   "id": "vm205_0005f0",
+   "offset": 1520,
+   "ptr": [
+    440
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_00061c",
+   "offset": 1564,
+   "ptr": [
+    468
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_00064a",
+   "offset": 1610,
+   "ptr": [
+    496
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000670",
+   "offset": 1648,
+   "ptr": [
+    524
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_00069e",
+   "offset": 1694,
+   "ptr": [
+    554
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_0006cc",
+   "offset": 1740,
+   "ptr": [
+    584
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_0006f2",
+   "offset": 1778,
+   "ptr": [
+    614
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000720",
+   "offset": 1824,
+   "ptr": [
+    724
+   ],
+   "jp": "なあ、ファルシア‥‥‥ちょっと聞きたい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_00075a",
+   "offset": 1882,
+   "ptr": [
+    732
+   ],
+   "jp": "ことがあるんだけど、いいか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000786",
+   "offset": 1926,
+   "ptr": [
+    754
+   ],
+   "jp": "どうしたの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_00079a",
+   "offset": 1946,
+   "ptr": [
+    768
+   ],
+   "jp": "ファルシアが乙女になろうと思ったのって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_0007d4",
+   "offset": 2004,
+   "ptr": [
+    776
+   ],
+   "jp": "何でなんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_0007e8",
+   "offset": 2024,
+   "ptr": [
+    790
+   ],
+   "jp": "改まってそう聞かれると困るけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000820",
+   "offset": 2080,
+   "ptr": [
+    798
+   ],
+   "jp": "やっぱり、レインの存在だよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000848",
+   "offset": 2120,
+   "ptr": [
+    812
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000850",
+   "offset": 2128,
+   "ptr": [
+    826
+   ],
+   "jp": "ファルシアが乙女になったのは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000884",
+   "offset": 2180,
+   "ptr": [
+    834
+   ],
+   "jp": "俺のせい‥‥‥なのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_0008a4",
+   "offset": 2212,
+   "ptr": [
+    866
+   ],
+   "jp": "「せい」って言われると違う気がするん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_0008dc",
+   "offset": 2268,
+   "ptr": [
+    874
+   ],
+   "jp": "だけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_0008f0",
+   "offset": 2288,
+   "ptr": [
+    896
+   ],
+   "jp": "私ね、レインが次の「勇者」なんだって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000928",
+   "offset": 2344,
+   "ptr": [
+    904
+   ],
+   "jp": "知った時、すごく寂しかったの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000954",
+   "offset": 2388,
+   "ptr": [
+    918
+   ],
+   "jp": "レインはこれから大変で、もう私なんかと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_00098e",
+   "offset": 2446,
+   "ptr": [
+    926
+   ],
+   "jp": "一緒に遊んでくれないのかなって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_0009c6",
+   "offset": 2502,
+   "ptr": [
+    940
+   ],
+   "jp": "もう、このまま離れていっちゃうのかも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_0009fe",
+   "offset": 2558,
+   "ptr": [
+    948
+   ],
+   "jp": "知れないって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000a1a",
+   "offset": 2586,
+   "ptr": [
+    962
+   ],
+   "jp": "そんなつもり‥‥‥なかったんだけどな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000a52",
+   "offset": 2642,
+   "ptr": [
+    976
+   ],
+   "jp": "レインのことを責めてるんじゃないんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000a8c",
+   "offset": 2700,
+   "ptr": [
+    984
+   ],
+   "jp": "ただ、私に自信がなかっただけで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000aba",
+   "offset": 2746,
+   "ptr": [
+    998
+   ],
+   "jp": "それに、一緒にいられる時間は絶対に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000aee",
+   "offset": 2798,
+   "ptr": [
+    1006
+   ],
+   "jp": "減るでしょう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000b04",
+   "offset": 2820,
+   "ptr": [
+    1020
+   ],
+   "jp": "離れ離れになったまま、会えないままで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000b3c",
+   "offset": 2876,
+   "ptr": [
+    1028
+   ],
+   "jp": "ずっと時だけが過ぎていって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000b6e",
+   "offset": 2926,
+   "ptr": [
+    1052
+   ],
+   "jp": "それだけなら、まだいいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000b94",
+   "offset": 2964,
+   "ptr": [
+    1060
+   ],
+   "jp": "でも「勇者」の生命には限りがあるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000bcc",
+   "offset": 3020,
+   "ptr": [
+    1074
+   ],
+   "jp": "貴方が役目を終えるその時、一番近くに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000c04",
+   "offset": 3076,
+   "ptr": [
+    1082
+   ],
+   "jp": "いることもできないなんて、つらすぎる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000c3c",
+   "offset": 3132,
+   "ptr": [
+    1112
+   ],
+   "jp": "だから、私は「乙女」になりたかったの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000c74",
+   "offset": 3188,
+   "ptr": [
+    1120
+   ],
+   "jp": "少しでも、貴方と同じ時を過ごしたくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000cac",
+   "offset": 3244,
+   "ptr": [
+    1134
+   ],
+   "jp": "ファルシア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000cc6",
+   "offset": 3270,
+   "ptr": [
+    1148
+   ],
+   "jp": "勿論、「乙女」になるってことの重みは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000cfe",
+   "offset": 3326,
+   "ptr": [
+    1156
+   ],
+   "jp": "ちゃんとわかったうえでのことだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000d30",
+   "offset": 3376,
+   "ptr": [
+    1170
+   ],
+   "jp": "きっかけは不純だったかもしれないけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000d68",
+   "offset": 3432,
+   "ptr": [
+    1178
+   ],
+   "jp": "たくさんのことを学んで、今は思うの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000d9c",
+   "offset": 3484,
+   "ptr": [
+    1192
+   ],
+   "jp": "より多くの人たちに、救いの手を差し伸べ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000dd6",
+   "offset": 3542,
+   "ptr": [
+    1200
+   ],
+   "jp": "られるような「乙女」になりたいって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000e0a",
+   "offset": 3594,
+   "ptr": [
+    1224
+   ],
+   "jp": "まだまだ未熟だって思うけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000e36",
+   "offset": 3638,
+   "ptr": [
+    1238
+   ],
+   "jp": "そっか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000e4a",
+   "offset": 3658,
+   "ptr": [
+    1260
+   ],
+   "jp": "俺もさ‥‥‥「勇者」になりたいと思ってた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000e88",
+   "offset": 3720,
+   "ptr": [
+    1268
+   ],
+   "jp": "使命だからとか、それだけじゃなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000ebc",
+   "offset": 3772,
+   "ptr": [
+    1282
+   ],
+   "jp": "より多くの人たちのことを、その人たちが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000ef6",
+   "offset": 3830,
+   "ptr": [
+    1290
+   ],
+   "jp": "大切に思っているものを、守りたかったんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000f34",
+   "offset": 3892,
+   "ptr": [
+    1304
+   ],
+   "jp": "その中には、その‥‥‥ファルシアのことも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000f72",
+   "offset": 3954,
+   "ptr": [
+    1312
+   ],
+   "jp": "含まれていたんだぜ‥‥‥ちゃんと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000fac",
+   "offset": 4012,
+   "ptr": [
+    1342
+   ],
+   "jp": "レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000fc0",
+   "offset": 4032,
+   "ptr": [
+    1356
+   ],
+   "jp": "はははっ‥‥‥にしても、なんていうかさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_000ffa",
+   "offset": 4090,
+   "ptr": [
+    1364
+   ],
+   "jp": "似たようなこと考えてたんだな、俺たち",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_001032",
+   "offset": 4146,
+   "ptr": [
+    1386
+   ],
+   "jp": "似たもの同士‥‥‥なのかもね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_001060",
+   "offset": 4192,
+   "ptr": [
+    1408
+   ],
+   "jp": "お互い「勇者」と「乙女」として",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_00108e",
+   "offset": 4238,
+   "ptr": [
+    1416
+   ],
+   "jp": "ちゃんとやっていけるようにがんばろうね！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_0010cc",
+   "offset": 4300,
+   "ptr": [
+    1430
+   ],
+   "jp": "足りないところは支えあって、な？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm205_0010fe",
+   "offset": 4350,
+   "ptr": [
+    1462
+   ],
+   "jp": "‥‥‥うんっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

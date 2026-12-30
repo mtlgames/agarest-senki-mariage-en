@@ -1,0 +1,63 @@
+{
+ "sources": [
+  "00.DAT[515]"
+ ],
+ "pool": 604,
+ "entries": [
+  {
+   "id": "vm515_00025e",
+   "offset": 606,
+   "ptr": [
+    398
+   ],
+   "jp": "門が‥‥‥開く‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm515_000280",
+   "offset": 640,
+   "ptr": [
+    436
+   ],
+   "jp": "魔①は、きっとあの先におる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm515_0002a8",
+   "offset": 680,
+   "ptr": [
+    444
+   ],
+   "jp": "みな‥‥‥心せよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm515_0002c4",
+   "offset": 708,
+   "ptr": [
+    524
+   ],
+   "jp": "ああ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm515_0002ce",
+   "offset": 718,
+   "ptr": [
+    552
+   ],
+   "jp": "うんっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

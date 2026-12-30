@@ -1,0 +1,558 @@
+{
+ "sources": [
+  "00.DAT[551]"
+ ],
+ "pool": 1970,
+ "entries": [
+  {
+   "id": "vm551_0007b4",
+   "offset": 1972,
+   "ptr": [
+    674
+   ],
+   "jp": "私は‥‥‥きっと愚かなのでしょう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_0007e6",
+   "offset": 2022,
+   "ptr": [
+    682
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_0007fa",
+   "offset": 2042,
+   "ptr": [
+    694
+   ],
+   "jp": "自分の感情を抑えきれず、心のままに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_00082e",
+   "offset": 2094,
+   "ptr": [
+    702
+   ],
+   "jp": "絶対の掟へと背いて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000854",
+   "offset": 2132,
+   "ptr": [
+    710
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000868",
+   "offset": 2152,
+   "ptr": [
+    722
+   ],
+   "jp": "でも、けれど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000884",
+   "offset": 2180,
+   "ptr": [
+    730
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000898",
+   "offset": 2200,
+   "ptr": [
+    742
+   ],
+   "jp": "やはり、私はこの子を産もうと思う",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_0008ca",
+   "offset": 2250,
+   "ptr": [
+    750
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_0008de",
+   "offset": 2270,
+   "ptr": [
+    762
+   ],
+   "jp": "それが許されぬ罪だとしても、罰を受けようと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_00091e",
+   "offset": 2334,
+   "ptr": [
+    770
+   ],
+   "jp": "我が身に宿った、この小さな愛おしい命には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_00095c",
+   "offset": 2396,
+   "ptr": [
+    778
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000970",
+   "offset": 2416,
+   "ptr": [
+    790
+   ],
+   "jp": "一片の咎も無いはずなのだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_00099c",
+   "offset": 2460,
+   "ptr": [
+    798
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_0009b0",
+   "offset": 2480,
+   "ptr": [
+    810
+   ],
+   "jp": "例え、神の裁きによって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_0009d2",
+   "offset": 2514,
+   "ptr": [
+    818
+   ],
+   "jp": "この身が千々に引き裂かれようとも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000a04",
+   "offset": 2564,
+   "ptr": [
+    826
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000a18",
+   "offset": 2584,
+   "ptr": [
+    838
+   ],
+   "jp": "この子だけは‥‥‥守りたい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000a4a",
+   "offset": 2634,
+   "ptr": [
+    846
+   ],
+   "jp": "それが、母親となるこの私の‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000a7c",
+   "offset": 2684,
+   "ptr": [
+    854
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000a90",
+   "offset": 2704,
+   "ptr": [
+    866
+   ],
+   "jp": "誓いにして、願いなのだから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000ac2",
+   "offset": 2754,
+   "ptr": [
+    874
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000ad6",
+   "offset": 2774,
+   "ptr": [
+    984
+   ],
+   "jp": "ありがとう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000af0",
+   "offset": 2800,
+   "ptr": [
+    992
+   ],
+   "jp": "優しき勇者と、乙女たちよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000b1e",
+   "offset": 2846,
+   "ptr": [
+    1156
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000b4a",
+   "offset": 2890,
+   "ptr": [
+    1232
+   ],
+   "jp": "今のは‥‥‥イーリスさまの‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000b7c",
+   "offset": 2940,
+   "ptr": [
+    1270
+   ],
+   "jp": "残留思念‥‥‥多分、ここが姫①さまの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000bb4",
+   "offset": 2996,
+   "ptr": [
+    1278
+   ],
+   "jp": "暮らしていた場所だったから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000be6",
+   "offset": 3046,
+   "ptr": [
+    1338
+   ],
+   "jp": "なんか、すごく悲しそうだったね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000c14",
+   "offset": 3092,
+   "ptr": [
+    1364
+   ],
+   "jp": "でも、強い決意も感じました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000c3c",
+   "offset": 3132,
+   "ptr": [
+    1372
+   ],
+   "jp": "揺るぎなくて、とても強い‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000c6a",
+   "offset": 3178,
+   "ptr": [
+    1438
+   ],
+   "jp": "母親としての覚悟‥‥‥かも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000c96",
+   "offset": 3222,
+   "ptr": [
+    1446
+   ],
+   "jp": "ピアたちには、まだ早いかもだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000cc8",
+   "offset": 3272,
+   "ptr": [
+    1462
+   ],
+   "jp": "なんとなく、同じ女として共感できる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000d00",
+   "offset": 3328,
+   "ptr": [
+    1470
+   ],
+   "jp": "そんな気がした‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000d20",
+   "offset": 3360,
+   "ptr": [
+    1530
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000d34",
+   "offset": 3380,
+   "ptr": [
+    1598
+   ],
+   "jp": "けど、イーリスさまに子供がいたなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000d6c",
+   "offset": 3436,
+   "ptr": [
+    1606
+   ],
+   "jp": "初耳だよ‥‥‥記録に残ってもいないし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000da4",
+   "offset": 3492,
+   "ptr": [
+    1650
+   ],
+   "jp": "なにか、事情があったのであろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000dd2",
+   "offset": 3538,
+   "ptr": [
+    1658
+   ],
+   "jp": "我々には、うかがい知れぬことが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000e00",
+   "offset": 3584,
+   "ptr": [
+    1674
+   ],
+   "jp": "ネプリナとやらはきっと、その秘密も含めて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000e3e",
+   "offset": 3646,
+   "ptr": [
+    1682
+   ],
+   "jp": "この塔の番人をしていたのだろうな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000e70",
+   "offset": 3696,
+   "ptr": [
+    1740
+   ],
+   "jp": "だとしたら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000e8a",
+   "offset": 3722,
+   "ptr": [
+    1768
+   ],
+   "jp": "このことは、俺たちの胸のうちだけに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000ebe",
+   "offset": 3774,
+   "ptr": [
+    1776
+   ],
+   "jp": "しまっておいたほうがいいな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000ee6",
+   "offset": 3814,
+   "ptr": [
+    1796
+   ],
+   "jp": "このことは、あたしたちの胸のうちだけに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000f20",
+   "offset": 3872,
+   "ptr": [
+    1804
+   ],
+   "jp": "しまっておいたほうがいいよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000f4e",
+   "offset": 3918,
+   "ptr": [
+    1844
+   ],
+   "jp": "ネプリナさんはきっと、その秘密も含めて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000f88",
+   "offset": 3976,
+   "ptr": [
+    1852
+   ],
+   "jp": "この塔の番人をしていたんだろうし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm551_000fba",
+   "offset": 4026,
+   "ptr": [
+    1910
+   ],
+   "jp": "うん、きっとそれがいいですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,536 @@
+{
+ "sources": [
+  "00.DAT[456]"
+ ],
+ "pool": 2474,
+ "entries": [
+  {
+   "id": "vm456_0009ac",
+   "offset": 2476,
+   "ptr": [
+    880
+   ],
+   "jp": "ここが、ドーズの眠っていた場所なのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_0009e4",
+   "offset": 2532,
+   "ptr": [
+    908
+   ],
+   "jp": "ここが、ドーズの眠っていた場所なのね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000a1c",
+   "offset": 2588,
+   "ptr": [
+    932
+   ],
+   "jp": "正確には、事故で身体が分解した結果",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000a50",
+   "offset": 2640,
+   "ptr": [
+    940
+   ],
+   "jp": "やむなく半停止しておったのじゃがな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000a84",
+   "offset": 2692,
+   "ptr": [
+    992
+   ],
+   "jp": "水辺独特のニオイ‥‥‥ピア的には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000ab6",
+   "offset": 2742,
+   "ptr": [
+    1000
+   ],
+   "jp": "あんまり‥‥‥苦手かも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000adc",
+   "offset": 2780,
+   "ptr": [
+    1036
+   ],
+   "jp": "そうかな？　ボクは結構、好きだけどな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000b14",
+   "offset": 2836,
+   "ptr": [
+    1094
+   ],
+   "jp": "これでも、昔と比べたらずいぶんと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000b46",
+   "offset": 2886,
+   "ptr": [
+    1102
+   ],
+   "jp": "水とかも綺麗になっているのよ～？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000b78",
+   "offset": 2936,
+   "ptr": [
+    1118
+   ],
+   "jp": "最初に来た時は、それはもう悪臭で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000baa",
+   "offset": 2986,
+   "ptr": [
+    1126
+   ],
+   "jp": "お鼻が曲がりそうだったんだから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000bdc",
+   "offset": 3036,
+   "ptr": [
+    1192
+   ],
+   "jp": "植物を見れば、それはわかります",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000c0a",
+   "offset": 3082,
+   "ptr": [
+    1200
+   ],
+   "jp": "この場所に、自浄作用が働いているのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000c42",
+   "offset": 3138,
+   "ptr": [
+    1216
+   ],
+   "jp": "時間はかかるでしょうけど、きっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000c74",
+   "offset": 3188,
+   "ptr": [
+    1224
+   ],
+   "jp": "美しい本来の姿を取り戻すでしょうね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000ca8",
+   "offset": 3240,
+   "ptr": [
+    1274
+   ],
+   "jp": "それはともかく、こんな僻地に来たのには",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000ce2",
+   "offset": 3298,
+   "ptr": [
+    1282
+   ],
+   "jp": "何か理由があるのでしょう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000d0a",
+   "offset": 3338,
+   "ptr": [
+    1328
+   ],
+   "jp": "うむ‥‥‥先代の「勇者」との旅では",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000d3e",
+   "offset": 3390,
+   "ptr": [
+    1336
+   ],
+   "jp": "あえて必要とはせなんだがな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000d70",
+   "offset": 3440,
+   "ptr": [
+    1352
+   ],
+   "jp": "実はこの先に、より奥地へと続く道が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000da4",
+   "offset": 3492,
+   "ptr": [
+    1360
+   ],
+   "jp": "広がっておるのじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000dc0",
+   "offset": 3520,
+   "ptr": [
+    1428
+   ],
+   "jp": "え！？　そんなの初耳よ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000de8",
+   "offset": 3560,
+   "ptr": [
+    1454
+   ],
+   "jp": "当然じゃ　古来よりずっと、偽装した",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000e1c",
+   "offset": 3612,
+   "ptr": [
+    1462
+   ],
+   "jp": "ままになっておったのじゃからな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000e4a",
+   "offset": 3658,
+   "ptr": [
+    1478
+   ],
+   "jp": "「槍氷連峰」で出くわしたアレと同様",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000e7e",
+   "offset": 3710,
+   "ptr": [
+    1486
+   ],
+   "jp": "　無闇に人を近づけさせぬように、な",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000eb2",
+   "offset": 3762,
+   "ptr": [
+    1514
+   ],
+   "jp": "じゃが‥‥‥もはや、その必要もなかろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000eec",
+   "offset": 3820,
+   "ptr": [
+    1522
+   ],
+   "jp": "‥‥‥Ａ－ＫＵＭＡよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000f0e",
+   "offset": 3854,
+   "ptr": [
+    1602
+   ],
+   "jp": "はい、御主人様",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000f24",
+   "offset": 3876,
+   "ptr": [
+    1626
+   ],
+   "jp": "時空摩擦低減外装へ接続、偽装処理を解除",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000f5e",
+   "offset": 3934,
+   "ptr": [
+    1634
+   ],
+   "jp": "余剰エナジーは極力回収し‥‥‥廃棄せよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000f9c",
+   "offset": 3996,
+   "ptr": [
+    1670
+   ],
+   "jp": "承りました‥‥‥廃棄作業を開始します！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_000fd6",
+   "offset": 4054,
+   "ptr": [
+    1974
+   ],
+   "jp": "行き止まりだったはずの先に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_001008",
+   "offset": 4104,
+   "ptr": [
+    1982
+   ],
+   "jp": "新しい道が開けた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_00102a",
+   "offset": 4138,
+   "ptr": [
+    2018
+   ],
+   "jp": "「ゲルシア樹海」と、その先にある",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_00105c",
+   "offset": 4188,
+   "ptr": [
+    2026
+   ],
+   "jp": "「ベルトナーシェ」へと続く道じゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_00108e",
+   "offset": 4238,
+   "ptr": [
+    2086
+   ],
+   "jp": "それって、もともとボクたちが海路で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_0010c2",
+   "offset": 4290,
+   "ptr": [
+    2094
+   ],
+   "jp": "向かうはずだった街だ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_0010e4",
+   "offset": 4324,
+   "ptr": [
+    2122
+   ],
+   "jp": "「宝珠」が未だ揃わぬ以上、可能性のある",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_00111e",
+   "offset": 4382,
+   "ptr": [
+    2130
+   ],
+   "jp": "　場所は、全て回ったほうがよかろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_001152",
+   "offset": 4434,
+   "ptr": [
+    2166
+   ],
+   "jp": "さあ、我に感謝して進むがよいぞよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_001186",
+   "offset": 4486,
+   "ptr": [
+    2174
+   ],
+   "jp": "あーっはっはっは♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_0011a2",
+   "offset": 4514,
+   "ptr": [
+    2234
+   ],
+   "jp": "ですね‥‥‥せっかくのご厚意です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_0011d4",
+   "offset": 4564,
+   "ptr": [
+    2242
+   ],
+   "jp": "なんとしても「宝珠」を見つけましょう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_00120e",
+   "offset": 4622,
+   "ptr": [
+    2286
+   ],
+   "jp": "ん‥‥‥いざ、未開の地へ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_00123c",
+   "offset": 4668,
+   "ptr": [
+    2350
+   ],
+   "jp": "さらばじゃ‥‥‥我が揺りかごよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_001274",
+   "offset": 4724,
+   "ptr": [
+    2358
+   ],
+   "jp": "久遠の彼方で、また会おうぞ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm456_0012a6",
+   "offset": 4774,
+   "ptr": [
+    2386
+   ],
+   "jp": "最終段階‥‥‥自壊装置、起動‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

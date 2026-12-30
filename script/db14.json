@@ -1,0 +1,1412 @@
+{
+ "sources": [
+  "10.DAT[13][14]"
+ ],
+ "pool": 12484,
+ "entries": [
+  {
+   "id": "db14_0030c4",
+   "offset": 12484,
+   "ptr": [
+    84,
+    164,
+    244,
+    324,
+    404,
+    484,
+    564,
+    644,
+    724,
+    804,
+    884
+   ],
+   "jp": "通常攻撃",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0030d1",
+   "offset": 12497,
+   "ptr": [
+    88,
+    168,
+    248,
+    328,
+    408,
+    488,
+    568,
+    648,
+    728,
+    808,
+    888
+   ],
+   "jp": "武器による無属性単体物理攻撃",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0030fd",
+   "offset": 12541,
+   "ptr": [
+    964
+   ],
+   "jp": "シャインスピア",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003113",
+   "offset": 12563,
+   "ptr": [
+    968,
+    4168
+   ],
+   "jp": "物理攻撃／単体／光　威力：ATK×35％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003146",
+   "offset": 12614,
+   "ptr": [
+    1044
+   ],
+   "jp": "シャインスター",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00315c",
+   "offset": 12636,
+   "ptr": [
+    1048,
+    4248
+   ],
+   "jp": "物理攻撃／全体／光　威力：ATK×25％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00318f",
+   "offset": 12687,
+   "ptr": [
+    1124
+   ],
+   "jp": "シャインスレイ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0031a5",
+   "offset": 12709,
+   "ptr": [
+    1128,
+    4328
+   ],
+   "jp": "物理攻撃／単体／光　威力：ATK×50％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0031d8",
+   "offset": 12760,
+   "ptr": [
+    1204
+   ],
+   "jp": "アルカンシェル",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0031ee",
+   "offset": 12782,
+   "ptr": [
+    1208,
+    4408
+   ],
+   "jp": "物理攻撃／全体／光　威力：ATK×40％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003221",
+   "offset": 12833,
+   "ptr": [
+    1764
+   ],
+   "jp": "シャインシールド",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00323a",
+   "offset": 12858,
+   "ptr": [
+    1768,
+    4968
+   ],
+   "jp": "物理＆魔法防御／単体　威力：DEF×15％,RES+50",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003277",
+   "offset": 12919,
+   "ptr": [
+    1844
+   ],
+   "jp": "シャインアーマー",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003290",
+   "offset": 12944,
+   "ptr": [
+    1848,
+    5048
+   ],
+   "jp": "物理＆魔法防御／単体　威力：DEF×25％,RES+280",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0032ce",
+   "offset": 13006,
+   "ptr": [
+    1924
+   ],
+   "jp": "シャインウォール",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0032e7",
+   "offset": 13031,
+   "ptr": [
+    1928,
+    5128
+   ],
+   "jp": "物理＆魔法防御／単体　威力：DEF×35％,RES+800",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003325",
+   "offset": 13093,
+   "ptr": [
+    2004
+   ],
+   "jp": "サンクテュエール",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00333e",
+   "offset": 13118,
+   "ptr": [
+    2008,
+    5208
+   ],
+   "jp": "物理＆魔法防御／単体　威力：DEF×30％,RES+600[n]敵からのあらゆる攻撃を一度だけ無効化する",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0033b9",
+   "offset": 13241,
+   "ptr": [
+    2564
+   ],
+   "jp": "セイントスピア",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0033cf",
+   "offset": 13263,
+   "ptr": [
+    2568
+   ],
+   "jp": "魔法攻撃／単体／光　威力：MAG×35％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003402",
+   "offset": 13314,
+   "ptr": [
+    2644
+   ],
+   "jp": "セイントスター",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003418",
+   "offset": 13336,
+   "ptr": [
+    2648
+   ],
+   "jp": "魔法攻撃／全体／光　威力：MAG×25％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00344b",
+   "offset": 13387,
+   "ptr": [
+    2724
+   ],
+   "jp": "セイントスレイ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003461",
+   "offset": 13409,
+   "ptr": [
+    2728
+   ],
+   "jp": "魔法攻撃／単体／光　威力：MAG×50％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003494",
+   "offset": 13460,
+   "ptr": [
+    2804
+   ],
+   "jp": "アフェクシオン",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0034aa",
+   "offset": 13482,
+   "ptr": [
+    2808
+   ],
+   "jp": "魔法攻撃／全体／光　威力：MAG×40％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0034dd",
+   "offset": 13533,
+   "ptr": [
+    3364
+   ],
+   "jp": "セイントクローク",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0034f6",
+   "offset": 13558,
+   "ptr": [
+    3368,
+    6568
+   ],
+   "jp": "物理＆魔法防御／単体　威力：DEF+50,RES×15％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003533",
+   "offset": 13619,
+   "ptr": [
+    3444
+   ],
+   "jp": "セイントカーテン",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00354c",
+   "offset": 13644,
+   "ptr": [
+    3448,
+    6648
+   ],
+   "jp": "物理＆魔法防御／単体　威力：DEF+280,RES×25％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00358a",
+   "offset": 13706,
+   "ptr": [
+    3524
+   ],
+   "jp": "セイントバリア",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0035a0",
+   "offset": 13728,
+   "ptr": [
+    3528,
+    6728
+   ],
+   "jp": "物理＆魔法防御／単体　威力：DEF+800,RES×35％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0035de",
+   "offset": 13790,
+   "ptr": [
+    3604
+   ],
+   "jp": "ヴィエルジュ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0035f1",
+   "offset": 13809,
+   "ptr": [
+    3608,
+    6808
+   ],
+   "jp": "物理＆魔法防御／単体　威力：DEF+600,RES×30％[n]敵からのあらゆる攻撃を一度だけ無効化する",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00366c",
+   "offset": 13932,
+   "ptr": [
+    4164
+   ],
+   "jp": "ティンクルスピア",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003685",
+   "offset": 13957,
+   "ptr": [
+    4244
+   ],
+   "jp": "ティンクルスター",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00369e",
+   "offset": 13982,
+   "ptr": [
+    4324
+   ],
+   "jp": "ティンクルスレイ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0036b7",
+   "offset": 14007,
+   "ptr": [
+    4404
+   ],
+   "jp": "グラン・シャリオ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0036d0",
+   "offset": 14032,
+   "ptr": [
+    4964
+   ],
+   "jp": "ティンクルシールド",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0036ec",
+   "offset": 14060,
+   "ptr": [
+    5044
+   ],
+   "jp": "ティンクルアーマー",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003708",
+   "offset": 14088,
+   "ptr": [
+    5124
+   ],
+   "jp": "ティンクルウォール",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003724",
+   "offset": 14116,
+   "ptr": [
+    5204
+   ],
+   "jp": "リュミエール",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003737",
+   "offset": 14135,
+   "ptr": [
+    5764
+   ],
+   "jp": "オラトリオスピア",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003750",
+   "offset": 14160,
+   "ptr": [
+    5768
+   ],
+   "jp": "魔法攻撃／単体／闇　威力：MAG×35％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003783",
+   "offset": 14211,
+   "ptr": [
+    5844
+   ],
+   "jp": "オラトリオスター",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00379c",
+   "offset": 14236,
+   "ptr": [
+    5848
+   ],
+   "jp": "魔法攻撃／全体／闇　威力：MAG×25％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0037cf",
+   "offset": 14287,
+   "ptr": [
+    5924
+   ],
+   "jp": "オラトリオスレイ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0037e8",
+   "offset": 14312,
+   "ptr": [
+    5928
+   ],
+   "jp": "魔法攻撃／単体／闇　威力：MAG×50％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00381b",
+   "offset": 14363,
+   "ptr": [
+    6004
+   ],
+   "jp": "プルミエ・ラムール",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003837",
+   "offset": 14391,
+   "ptr": [
+    6008
+   ],
+   "jp": "魔法攻撃／全体／闇　威力：MAG×40％",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00386a",
+   "offset": 14442,
+   "ptr": [
+    6564
+   ],
+   "jp": "オラトリオクローク",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003886",
+   "offset": 14470,
+   "ptr": [
+    6644
+   ],
+   "jp": "オラトリオカーテン",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0038a2",
+   "offset": 14498,
+   "ptr": [
+    6724
+   ],
+   "jp": "オラトリオバリア",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0038bb",
+   "offset": 14523,
+   "ptr": [
+    6804
+   ],
+   "jp": "オルタンシア",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0038ce",
+   "offset": 14542,
+   "ptr": [
+    7364,
+    7524,
+    8324,
+    8484
+   ],
+   "jp": "ツインフラッシュ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0038e7",
+   "offset": 14567,
+   "ptr": [
+    7368,
+    7528,
+    8328,
+    8488
+   ],
+   "jp": "魔法攻撃／単体／無　威力：MAG×150％+50[n]2人での連携攻撃",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003935",
+   "offset": 14645,
+   "ptr": [
+    7444,
+    7604,
+    8404,
+    8564,
+    8804
+   ],
+   "jp": "ツインラッシュ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00394b",
+   "offset": 14667,
+   "ptr": [
+    7448,
+    7608,
+    8408,
+    8568,
+    8808
+   ],
+   "jp": "物理攻撃／単体／無　威力：ATK×150％+50[n]2人での連携攻撃",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003999",
+   "offset": 14745,
+   "ptr": [
+    7684,
+    7844,
+    8884,
+    9044
+   ],
+   "jp": "バーストトロワ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0039af",
+   "offset": 14767,
+   "ptr": [
+    7688,
+    7848,
+    8888,
+    9048
+   ],
+   "jp": "魔法攻撃／単体／無　威力：MAG×200％+50[n]3人での連携攻撃",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0039fd",
+   "offset": 14845,
+   "ptr": [
+    7764,
+    7924,
+    8964,
+    9124,
+    9364
+   ],
+   "jp": "ランページトロワ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003a16",
+   "offset": 14870,
+   "ptr": [
+    7768,
+    7928,
+    8968,
+    9128,
+    9368
+   ],
+   "jp": "物理攻撃／単体／無　威力：ATK×200％+50[n]3人での連携攻撃",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003a64",
+   "offset": 14948,
+   "ptr": [
+    8004,
+    8164,
+    9444,
+    9604
+   ],
+   "jp": "クワッドブラスト",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003a7d",
+   "offset": 14973,
+   "ptr": [
+    8008,
+    8168,
+    9448,
+    9608
+   ],
+   "jp": "魔法攻撃／単体／無　威力：MAG×250％+50[n]4人での連携攻撃",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003acb",
+   "offset": 15051,
+   "ptr": [
+    8084,
+    8244,
+    9524,
+    9684,
+    9924
+   ],
+   "jp": "クワッドストーム",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003ae4",
+   "offset": 15076,
+   "ptr": [
+    8088,
+    8248,
+    9528,
+    9688,
+    9928
+   ],
+   "jp": "物理攻撃／単体／無　威力：ATK×250％+50[n]4人での連携攻撃",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003b32",
+   "offset": 15154,
+   "ptr": [
+    8644,
+    8724
+   ],
+   "jp": "2人連携攻撃",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003b43",
+   "offset": 15171,
+   "ptr": [
+    8648,
+    8728
+   ],
+   "jp": "2人での無属性単体物理連携攻撃",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003b70",
+   "offset": 15216,
+   "ptr": [
+    9204,
+    9284
+   ],
+   "jp": "3人連携攻撃",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003b81",
+   "offset": 15233,
+   "ptr": [
+    9208,
+    9288
+   ],
+   "jp": "3人での無属性単体物理連携攻撃",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003bae",
+   "offset": 15278,
+   "ptr": [
+    9764,
+    9844
+   ],
+   "jp": "4人連携攻撃",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003bbf",
+   "offset": 15295,
+   "ptr": [
+    9768,
+    9848
+   ],
+   "jp": "4人での無属性単体物理連携攻撃",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003bec",
+   "offset": 15340,
+   "ptr": [
+    10004
+   ],
+   "jp": "ウルフブレイズ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003c02",
+   "offset": 15362,
+   "ptr": [
+    10008
+   ],
+   "jp": "物理必殺技／単体／火　威力：ATK×120％[n]レイン専用",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003c49",
+   "offset": 15433,
+   "ptr": [
+    10084
+   ],
+   "jp": "ハーベストスパイク",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003c65",
+   "offset": 15461,
+   "ptr": [
+    10088
+   ],
+   "jp": "魔法必殺技／単体／地　威力：MAG×120％[n]ファルシア専用",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003cb2",
+   "offset": 15538,
+   "ptr": [
+    10164
+   ],
+   "jp": "奥義-絶の刃-風仙華",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003ccd",
+   "offset": 15565,
+   "ptr": [
+    10168
+   ],
+   "jp": "物理必殺技／単体／風　威力：ATK×120％[n]薫華専用",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003d11",
+   "offset": 15633,
+   "ptr": [
+    10244
+   ],
+   "jp": "精霊舞・水王龍破",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003d2a",
+   "offset": 15658,
+   "ptr": [
+    10248
+   ],
+   "jp": "魔法必殺技／単体／水　威力：MAG×120％[n]パニーニャ専用",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003d77",
+   "offset": 15735,
+   "ptr": [
+    10324,
+    10404,
+    10484
+   ],
+   "jp": "フィル・ソレイユ",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003d90",
+   "offset": 15760,
+   "ptr": [
+    10328
+   ],
+   "jp": "物理必殺技／単体／火　威力：ATK×120％[n]ラルク専用",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003dd7",
+   "offset": 15831,
+   "ptr": [
+    10408,
+    10488
+   ],
+   "jp": "火属性単体物理必殺技",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003df7",
+   "offset": 15863,
+   "ptr": [
+    10564
+   ],
+   "jp": "ヴァルキリーフレア",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003e13",
+   "offset": 15891,
+   "ptr": [
+    10568
+   ],
+   "jp": "物理必殺技／単体／火　威力：ATK×120％[n]シエラ専用",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003e5a",
+   "offset": 15962,
+   "ptr": [
+    10644
+   ],
+   "jp": "乙女の鉄拳制裁",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003e70",
+   "offset": 15984,
+   "ptr": [
+    10648
+   ],
+   "jp": "魔法必殺技／単体／地　威力：MAG×120％[n]ジオレット専用",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003ebd",
+   "offset": 16061,
+   "ptr": [
+    10724
+   ],
+   "jp": "奥義-終の刃-雷閃華",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003ed8",
+   "offset": 16088,
+   "ptr": [
+    10728
+   ],
+   "jp": "物理必殺技／単体／風　威力：ATK×120％[n]彩華専用",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003f1c",
+   "offset": 16156,
+   "ptr": [
+    10804
+   ],
+   "jp": "占精舞・月華氷刃",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003f35",
+   "offset": 16181,
+   "ptr": [
+    10808
+   ],
+   "jp": "魔法必殺技／単体／水　威力：MAG×120％[n]ピアディナ専用",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003f82",
+   "offset": 16258,
+   "ptr": [
+    10884
+   ],
+   "jp": "天抱く悠久の杖",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003f98",
+   "offset": 16280,
+   "ptr": [
+    10888
+   ],
+   "jp": "魔法必殺技／全体／地　威力：MAG×250％[n]レイン＆ファルシア",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_003feb",
+   "offset": 16363,
+   "ptr": [
+    10964
+   ],
+   "jp": "無限裂く送葬の刃",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_004004",
+   "offset": 16388,
+   "ptr": [
+    10968
+   ],
+   "jp": "物理必殺技／全体／風　威力：ATK×250％[n]レイン＆薫華",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00404e",
+   "offset": 16462,
+   "ptr": [
+    11044
+   ],
+   "jp": "七罪裁く断罪の鎌",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_004067",
+   "offset": 16487,
+   "ptr": [
+    11048
+   ],
+   "jp": "魔法必殺技／全体／水　威力：MAG×250％[n]レイン＆パニーニャ",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0040ba",
+   "offset": 16570,
+   "ptr": [
+    11124
+   ],
+   "jp": "終焉誘う黄昏の剣",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0040d3",
+   "offset": 16595,
+   "ptr": [
+    11128
+   ],
+   "jp": "物理必殺技／全体／光　威力：ATK×400％[n]レイン＆ファルシア＆薫華＆パニーニャ",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_004141",
+   "offset": 16705,
+   "ptr": [
+    11204,
+    11524,
+    11844
+   ],
+   "jp": "極天示す真理の杖",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00415a",
+   "offset": 16730,
+   "ptr": [
+    11208
+   ],
+   "jp": "魔法必殺技／全体／地　威力：MAG×250％[n]ラルク＆ジオレット",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0041ad",
+   "offset": 16813,
+   "ptr": [
+    11284,
+    11604,
+    11924
+   ],
+   "jp": "理破る因果の刃",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0041c3",
+   "offset": 16835,
+   "ptr": [
+    11288
+   ],
+   "jp": "物理必殺技／全体／風　威力：ATK×250％[n]ラルク＆彩華",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00420e",
+   "offset": 16910,
+   "ptr": [
+    11364,
+    11684,
+    12004
+   ],
+   "jp": "偽り狩る真実の鎌",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_004227",
+   "offset": 16935,
+   "ptr": [
+    11368
+   ],
+   "jp": "魔法必殺技／全体／水　威力：MAG×250％[n]ラルク＆ピアディナ",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00427a",
+   "offset": 17018,
+   "ptr": [
+    11444,
+    11764,
+    12084
+   ],
+   "jp": "絶望喰らう星光の剣",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_004296",
+   "offset": 17046,
+   "ptr": [
+    11448
+   ],
+   "jp": "物理必殺技／全体／光　威力：ATK×400％[n]ラルク＆ジオレット＆彩華＆ピアディナ",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_004304",
+   "offset": 17156,
+   "ptr": [
+    11528,
+    11848
+   ],
+   "jp": "ラルクと2人で放つ地属性全体魔法必殺技",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00433d",
+   "offset": 17213,
+   "ptr": [
+    11608,
+    11928
+   ],
+   "jp": "ラルクと2人で放つ風属性全体物理必殺技",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_004376",
+   "offset": 17270,
+   "ptr": [
+    11688,
+    12008
+   ],
+   "jp": "ラルクと2人で放つ水属性全体魔法必殺技",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0043af",
+   "offset": 17327,
+   "ptr": [
+    11768,
+    12088
+   ],
+   "jp": "パーティー全員で放つ光属性全体物理必殺技",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0043ed",
+   "offset": 17389,
+   "ptr": [
+    12164
+   ],
+   "jp": "万象統べる支配の杖",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_004409",
+   "offset": 17417,
+   "ptr": [
+    12168
+   ],
+   "jp": "魔法必殺技／全体／地　威力：MAG×250％[n]シエラ＆ジオレット",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00445c",
+   "offset": 17500,
+   "ptr": [
+    12244
+   ],
+   "jp": "座天穿つ七煌の刃",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_004475",
+   "offset": 17525,
+   "ptr": [
+    12248
+   ],
+   "jp": "物理必殺技／全体／風　威力：ATK×250％[n]シエラ＆彩華",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0044bf",
+   "offset": 17599,
+   "ptr": [
+    12324
+   ],
+   "jp": "星砕く神殺しの鎌",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_0044d8",
+   "offset": 17624,
+   "ptr": [
+    12328
+   ],
+   "jp": "魔法必殺技／全体／水　威力：MAG×250％[n]シエラ＆ピアディナ",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  },
+  {
+   "id": "db14_00452b",
+   "offset": 17707,
+   "ptr": [
+    12404
+   ],
+   "jp": "世界断つ始りの剣",
+   "en": "",
+   "box": "db14_name",
+   "status": "todo"
+  },
+  {
+   "id": "db14_004544",
+   "offset": 17732,
+   "ptr": [
+    12408
+   ],
+   "jp": "物理必殺技／全体／光　威力：ATK×400％[n]シエラ＆ジオレット＆彩華＆ピアディナ",
+   "en": "",
+   "box": "db14_description",
+   "status": "todo"
+  }
+ ]
+}

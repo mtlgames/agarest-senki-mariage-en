@@ -1,0 +1,2802 @@
+{
+ "sources": [
+  "00.DAT[601]"
+ ],
+ "pool": 9030,
+ "entries": [
+  {
+   "id": "vm601_002348",
+   "offset": 9032,
+   "ptr": [
+    3206
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002374",
+   "offset": 9076,
+   "ptr": [
+    3234
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0023a2",
+   "offset": 9122,
+   "ptr": [
+    3262
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0023c8",
+   "offset": 9160,
+   "ptr": [
+    3290
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0023f6",
+   "offset": 9206,
+   "ptr": [
+    3320
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002424",
+   "offset": 9252,
+   "ptr": [
+    3350
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00244a",
+   "offset": 9290,
+   "ptr": [
+    3380
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002478",
+   "offset": 9336,
+   "ptr": [
+    3496
+   ],
+   "jp": "陽のささない場所だから、わかりづらいけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0024b6",
+   "offset": 9398,
+   "ptr": [
+    3504
+   ],
+   "jp": "そろそろ夜になるみたいだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0024de",
+   "offset": 9438,
+   "ptr": [
+    3524
+   ],
+   "jp": "陽のささない場所だから、わかりづらいけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00251c",
+   "offset": 9500,
+   "ptr": [
+    3532
+   ],
+   "jp": "そろそろ夜になるみたいだね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002544",
+   "offset": 9540,
+   "ptr": [
+    3548
+   ],
+   "jp": "風が冷たくなってきた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00256c",
+   "offset": 9580,
+   "ptr": [
+    3584
+   ],
+   "jp": "それだけじゃ‥‥‥ない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002592",
+   "offset": 9618,
+   "ptr": [
+    3592
+   ],
+   "jp": "魔物の気配も、強くなってきてる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0025c4",
+   "offset": 9668,
+   "ptr": [
+    3650
+   ],
+   "jp": "野宿をするにしても、見張りは常より",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0025f8",
+   "offset": 9720,
+   "ptr": [
+    3658
+   ],
+   "jp": "増やしたほうがよさそうですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002624",
+   "offset": 9764,
+   "ptr": [
+    3716
+   ],
+   "jp": "それなのだがな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002644",
+   "offset": 9796,
+   "ptr": [
+    3732
+   ],
+   "jp": "もし、貴様たちが不快でないのならば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002678",
+   "offset": 9848,
+   "ptr": [
+    3740
+   ],
+   "jp": "我らの集落で、宿をとるのはどうだろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0026b2",
+   "offset": 9906,
+   "ptr": [
+    3778
+   ],
+   "jp": "え、ホントに！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0026cc",
+   "offset": 9932,
+   "ptr": [
+    3794
+   ],
+   "jp": "人間の貴様たちからすれば、粗末で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0026fe",
+   "offset": 9982,
+   "ptr": [
+    3802
+   ],
+   "jp": "みすぼらしいブタ小屋かもしれぬが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002730",
+   "offset": 10032,
+   "ptr": [
+    3818
+   ],
+   "jp": "魔物におびえて眠るよりは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002756",
+   "offset": 10070,
+   "ptr": [
+    3826
+   ],
+   "jp": "それでも、マシであろうて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00277c",
+   "offset": 10108,
+   "ptr": [
+    3898
+   ],
+   "jp": "そんなこと思ってないって！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0027a4",
+   "offset": 10148,
+   "ptr": [
+    3906
+   ],
+   "jp": "すごく、ありがたい申し出だよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0027d0",
+   "offset": 10192,
+   "ptr": [
+    3922
+   ],
+   "jp": "余所者なのは、俺たちのほうなんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002804",
+   "offset": 10244,
+   "ptr": [
+    3930
+   ],
+   "jp": "むしろ、恐縮するくらいさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00282a",
+   "offset": 10282,
+   "ptr": [
+    3950
+   ],
+   "jp": "そんなこと思ってないってば！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002856",
+   "offset": 10326,
+   "ptr": [
+    3958
+   ],
+   "jp": "すごく、ありがたいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002876",
+   "offset": 10358,
+   "ptr": [
+    3974
+   ],
+   "jp": "余所者なのは、あたしたちのほうなんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0028b0",
+   "offset": 10416,
+   "ptr": [
+    3982
+   ],
+   "jp": "むしろ、恐縮しちゃうくらいだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0028de",
+   "offset": 10462,
+   "ptr": [
+    4006
+   ],
+   "jp": "ぬ‥‥‥ブヌゥ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002900",
+   "offset": 10496,
+   "ptr": [
+    4072
+   ],
+   "jp": "私からも、是非お願いしますわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00292c",
+   "offset": 10540,
+   "ptr": [
+    4080
+   ],
+   "jp": "パストラムさん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002942",
+   "offset": 10562,
+   "ptr": [
+    4104
+   ],
+   "jp": "お嬢‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002952",
+   "offset": 10578,
+   "ptr": [
+    4120
+   ],
+   "jp": "貴方や、戦闘員の皆さんには",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00297a",
+   "offset": 10618,
+   "ptr": [
+    4128
+   ],
+   "jp": "本当にお世話になっていますもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0029a8",
+   "offset": 10664,
+   "ptr": [
+    4144
+   ],
+   "jp": "ご家族の方にもきちんと挨拶して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0029d6",
+   "offset": 10710,
+   "ptr": [
+    4152
+   ],
+   "jp": "お礼を言わせてくださいな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0029fc",
+   "offset": 10748,
+   "ptr": [
+    4168
+   ],
+   "jp": "わかりました‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002a18",
+   "offset": 10776,
+   "ptr": [
+    4176
+   ],
+   "jp": "そういうことならば‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002a3e",
+   "offset": 10814,
+   "ptr": [
+    4224
+   ],
+   "jp": "戦闘員の野郎どもッ！　一足先に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002a6c",
+   "offset": 10860,
+   "ptr": [
+    4232
+   ],
+   "jp": "走って、里のオンナ共に伝えろッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002a9e",
+   "offset": 10910,
+   "ptr": [
+    4248
+   ],
+   "jp": "我が一族の恩人のご息女が、おみえに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002ad2",
+   "offset": 10962,
+   "ptr": [
+    4256
+   ],
+   "jp": "なった‥‥‥歓迎の支度をしろ、と！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002b06",
+   "offset": 11014,
+   "ptr": [
+    4272
+   ],
+   "jp": "ブヒイイィィ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002b26",
+   "offset": 11046,
+   "ptr": [
+    4338
+   ],
+   "jp": "なんというカリスマ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002b4c",
+   "offset": 11084,
+   "ptr": [
+    4346
+   ],
+   "jp": "ティタちん、恐るべし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002b74",
+   "offset": 11124,
+   "ptr": [
+    4374
+   ],
+   "jp": "いえ、その‥‥‥そういうつもりじゃあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002bac",
+   "offset": 11180,
+   "ptr": [
+    4382
+   ],
+   "jp": "なかったんですけど‥‥‥あう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002be0",
+   "offset": 11232,
+   "ptr": [
+    4486
+   ],
+   "jp": "おかえんなさい、あんたっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002c08",
+   "offset": 11272,
+   "ptr": [
+    4510
+   ],
+   "jp": "おう、我らが留守をよく守ってくれたな！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002c42",
+   "offset": 11330,
+   "ptr": [
+    4518
+   ],
+   "jp": "感謝するぞ、我が妻よ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002c6a",
+   "offset": 11370,
+   "ptr": [
+    4584
+   ],
+   "jp": "つまぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002c80",
+   "offset": 11392,
+   "ptr": [
+    4592
+   ],
+   "jp": "彩華たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002c8e",
+   "offset": 11406,
+   "ptr": [
+    4638
+   ],
+   "jp": "あら、言っておりませんでしたっけ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002cc2",
+   "offset": 11458,
+   "ptr": [
+    4646
+   ],
+   "jp": "パストラムさんは、一族の長ですもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002cf6",
+   "offset": 11510,
+   "ptr": [
+    4662
+   ],
+   "jp": "当然のごとく、妻帯していますのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002d28",
+   "offset": 11560,
+   "ptr": [
+    4712
+   ],
+   "jp": "そりゃ言われてみれば、それが当然だって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002d62",
+   "offset": 11618,
+   "ptr": [
+    4720
+   ],
+   "jp": "ことぐらいは、わかるけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002d90",
+   "offset": 11664,
+   "ptr": [
+    4736
+   ],
+   "jp": "（思いっきり、不意をつかれた気分だ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002dc8",
+   "offset": 11720,
+   "ptr": [
+    4772
+   ],
+   "jp": "そっか‥‥言われてみれば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002dee",
+   "offset": 11758,
+   "ptr": [
+    4780
+   ],
+   "jp": "それも当然だよね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002e10",
+   "offset": 11792,
+   "ptr": [
+    4822
+   ],
+   "jp": "お初にお目にかかります",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002e32",
+   "offset": 11826,
+   "ptr": [
+    4830
+   ],
+   "jp": "パストラムの家内でございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002e5e",
+   "offset": 11870,
+   "ptr": [
+    4846
+   ],
+   "jp": "夫が、いつもお世話になっております",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002e92",
+   "offset": 11922,
+   "ptr": [
+    4874
+   ],
+   "jp": "いえ、こちらこそ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002eac",
+   "offset": 11948,
+   "ptr": [
+    4882
+   ],
+   "jp": "パストラムさんには助けられてばかりで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002ee4",
+   "offset": 12004,
+   "ptr": [
+    4918
+   ],
+   "jp": "ささ、お嬢はこちらへ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002f0c",
+   "offset": 12044,
+   "ptr": [
+    4926
+   ],
+   "jp": "おもだった者たちにお目見えをば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002f3a",
+   "offset": 12090,
+   "ptr": [
+    4942
+   ],
+   "jp": "え、ええ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002f50",
+   "offset": 12112,
+   "ptr": [
+    4994
+   ],
+   "jp": "ぶーっ、なんかティタニアだけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002f7c",
+   "offset": 12156,
+   "ptr": [
+    5002
+   ],
+   "jp": "特別扱いでズルイなぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002fa4",
+   "offset": 12196,
+   "ptr": [
+    5018
+   ],
+   "jp": "ごめんなさいね　あの人は、ひとつのこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_002fde",
+   "offset": 12254,
+   "ptr": [
+    5026
+   ],
+   "jp": "にしか頭の回らない、不器用者だから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003012",
+   "offset": 12306,
+   "ptr": [
+    5072
+   ],
+   "jp": "いえ、お気になさらず",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003032",
+   "offset": 12338,
+   "ptr": [
+    5080
+   ],
+   "jp": "それより‥‥‥人間の言葉、お上手ですね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003070",
+   "offset": 12400,
+   "ptr": [
+    5096
+   ],
+   "jp": "あの人の言いつけで、集落の者たちはみな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0030aa",
+   "offset": 12458,
+   "ptr": [
+    5104
+   ],
+   "jp": "少しずつ勉強をしているんですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0030d8",
+   "offset": 12504,
+   "ptr": [
+    5120
+   ],
+   "jp": "争うにしろ、共存するにしろ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003100",
+   "offset": 12544,
+   "ptr": [
+    5128
+   ],
+   "jp": "いずれ我らには必要になるから、と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003132",
+   "offset": 12594,
+   "ptr": [
+    5186
+   ],
+   "jp": "なるほど～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003142",
+   "offset": 12610,
+   "ptr": [
+    5202
+   ],
+   "jp": "さあ、こちらへどうぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003162",
+   "offset": 12642,
+   "ptr": [
+    5210
+   ],
+   "jp": "田舎の味で恐縮ですが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003182",
+   "offset": 12674,
+   "ptr": [
+    5226
+   ],
+   "jp": "キノコの紅茶と、木の実の焼き菓子を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0031b6",
+   "offset": 12726,
+   "ptr": [
+    5234
+   ],
+   "jp": "召し上がってくださいな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0031d8",
+   "offset": 12760,
+   "ptr": [
+    5298
+   ],
+   "jp": "わーいっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0031e8",
+   "offset": 12776,
+   "ptr": [
+    5334
+   ],
+   "jp": "ジオたん‥‥‥現金すぎ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003214",
+   "offset": 12820,
+   "ptr": [
+    5398
+   ],
+   "jp": "ふむ、リベロスやティタニアを立てて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003248",
+   "offset": 12872,
+   "ptr": [
+    5406
+   ],
+   "jp": "あまり主張の見えぬ男であったが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003276",
+   "offset": 12918,
+   "ptr": [
+    5422
+   ],
+   "jp": "あやつも、指導者としては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00329c",
+   "offset": 12956,
+   "ptr": [
+    5430
+   ],
+   "jp": "かなりの器をもっておったのじゃな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0032ce",
+   "offset": 13006,
+   "ptr": [
+    5458
+   ],
+   "jp": "うん、なんていうかさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0032ee",
+   "offset": 13038,
+   "ptr": [
+    5466
+   ],
+   "jp": "男として、いろいろ学ぶところがあるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003326",
+   "offset": 13094,
+   "ptr": [
+    5486
+   ],
+   "jp": "うん、なんていうかさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003346",
+   "offset": 13126,
+   "ptr": [
+    5494
+   ],
+   "jp": "いいお父さん、って感じだね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00336e",
+   "offset": 13166,
+   "ptr": [
+    5630
+   ],
+   "jp": "必勝祈願の儀式？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00338e",
+   "offset": 13198,
+   "ptr": [
+    5654
+   ],
+   "jp": "うむ、我が一族に古来から伝わる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0033bc",
+   "offset": 13244,
+   "ptr": [
+    5662
+   ],
+   "jp": "由緒正しき、出陣前の儀式なのである",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0033f0",
+   "offset": 13296,
+   "ptr": [
+    5686
+   ],
+   "jp": "お嬢の決定によって、魔①を敵とみなし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003428",
+   "offset": 13352,
+   "ptr": [
+    5694
+   ],
+   "jp": "共闘する間柄になったとはいえども‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003462",
+   "offset": 13410,
+   "ptr": [
+    5718
+   ],
+   "jp": "正直、お前たち「勇者」の一行に、根強い",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00349c",
+   "offset": 13468,
+   "ptr": [
+    5726
+   ],
+   "jp": "不信感をもっている者たちは少なくない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0034d4",
+   "offset": 13524,
+   "ptr": [
+    5762
+   ],
+   "jp": "まあ、そりゃそうだろうな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003502",
+   "offset": 13570,
+   "ptr": [
+    5790
+   ],
+   "jp": "まあ、確かにそうかもね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00352e",
+   "offset": 13614,
+   "ptr": [
+    5814
+   ],
+   "jp": "が、それでは到底、魔①には勝てん！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003562",
+   "offset": 13666,
+   "ptr": [
+    5822
+   ],
+   "jp": "信頼できぬ味方など、不安要素でしかない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00359c",
+   "offset": 13724,
+   "ptr": [
+    5846
+   ],
+   "jp": "そこで、我が輩と愛妻が考えたのが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0035d6",
+   "offset": 13782,
+   "ptr": [
+    5892
+   ],
+   "jp": "一族古来の祭事に、俺たちを参加させて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00360e",
+   "offset": 13838,
+   "ptr": [
+    5900
+   ],
+   "jp": "信頼感を築いていこう、ってことだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003646",
+   "offset": 13894,
+   "ptr": [
+    5928
+   ],
+   "jp": "一族古来の祭事に、あたしたちを参加させて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003684",
+   "offset": 13956,
+   "ptr": [
+    5936
+   ],
+   "jp": "信頼感を築いていこう、ってことかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0036bc",
+   "offset": 14012,
+   "ptr": [
+    5960
+   ],
+   "jp": "うむ、そのとおり！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0036d8",
+   "offset": 14040,
+   "ptr": [
+    5968
+   ],
+   "jp": "のみこみが早くて、助かるわい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003704",
+   "offset": 14084,
+   "ptr": [
+    5992
+   ],
+   "jp": "では、さっそく‥‥‥コレに着替えよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003738",
+   "offset": 14136,
+   "ptr": [
+    6040
+   ],
+   "jp": "‥‥‥って、着替えっていったって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00376a",
+   "offset": 14186,
+   "ptr": [
+    6048
+   ],
+   "jp": "布きれ一枚だけなんですけどっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00379c",
+   "offset": 14236,
+   "ptr": [
+    6076
+   ],
+   "jp": "って、これ‥‥‥服じゃなくって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0037ca",
+   "offset": 14282,
+   "ptr": [
+    6084
+   ],
+   "jp": "ただの布きれなんですけど～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0037fc",
+   "offset": 14332,
+   "ptr": [
+    6120
+   ],
+   "jp": "当たり前じゃ！　素っ裸に下帯一枚のみ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003836",
+   "offset": 14390,
+   "ptr": [
+    6128
+   ],
+   "jp": "これぞ、真の戦士の最強礼装ぞっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00386a",
+   "offset": 14442,
+   "ptr": [
+    6176
+   ],
+   "jp": "わかんなくはないけどさぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003898",
+   "offset": 14488,
+   "ptr": [
+    6184
+   ],
+   "jp": "みんなに、どん引きされるって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0038c4",
+   "offset": 14532,
+   "ptr": [
+    6224
+   ],
+   "jp": "絶対に無理っ！　女の子なら恥ずかしくって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003902",
+   "offset": 14594,
+   "ptr": [
+    6232
+   ],
+   "jp": "満場一致で、完全に否決だよぉ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00393a",
+   "offset": 14650,
+   "ptr": [
+    6280
+   ],
+   "jp": "ブヒハハハハッ！　なぁーに、心配無用！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003974",
+   "offset": 14708,
+   "ptr": [
+    6288
+   ],
+   "jp": "多少、布地の面積こそ増してはおるが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0039a8",
+   "offset": 14760,
+   "ptr": [
+    6312
+   ],
+   "jp": "戦地に向かう勇士に、男女の区別なしッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0039e2",
+   "offset": 14818,
+   "ptr": [
+    6320
+   ],
+   "jp": "例え、それがお嬢であろうとも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003a16",
+   "offset": 14870,
+   "ptr": [
+    6344
+   ],
+   "jp": "聖なる戦祭りには、ふさわしき格好にて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003a4e",
+   "offset": 14926,
+   "ptr": [
+    6352
+   ],
+   "jp": "参加していただいておるのだッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003a80",
+   "offset": 14976,
+   "ptr": [
+    6400
+   ],
+   "jp": "な、なんだってぇッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003aa2",
+   "offset": 15010,
+   "ptr": [
+    6428
+   ],
+   "jp": "えええぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003abc",
+   "offset": 15036,
+   "ptr": [
+    6528
+   ],
+   "jp": "魔①エクリプスを倒すと誓った‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003af0",
+   "offset": 15088,
+   "ptr": [
+    6536
+   ],
+   "jp": "恐れ知らずの‥‥‥真の勇士たち‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003b28",
+   "offset": 15144,
+   "ptr": [
+    6584
+   ],
+   "jp": "でてこいやァ～ッ！！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003b4a",
+   "offset": 15178,
+   "ptr": [
+    6862
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003b76",
+   "offset": 15222,
+   "ptr": [
+    6870
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003b86",
+   "offset": 15238,
+   "ptr": [
+    6890
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003bb2",
+   "offset": 15282,
+   "ptr": [
+    6898
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003bc2",
+   "offset": 15298,
+   "ptr": [
+    6930
+   ],
+   "jp": "（な、なんというカオス状態‥‥‥っ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003bfa",
+   "offset": 15354,
+   "ptr": [
+    6954
+   ],
+   "jp": "（お立ち台に載った俺たちを、オークの群れが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003c3a",
+   "offset": 15418,
+   "ptr": [
+    6962
+   ],
+   "jp": "　もちあげて、胴上げみたく運んでいく）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003c74",
+   "offset": 15476,
+   "ptr": [
+    6986
+   ],
+   "jp": "め、滅茶苦茶っ、揺れる‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003ca8",
+   "offset": 15528,
+   "ptr": [
+    6994
+   ],
+   "jp": "つーか、男の俺がキツイってことは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003ce6",
+   "offset": 15590,
+   "ptr": [
+    7022
+   ],
+   "jp": "なにこれ？　ナニコレ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003d08",
+   "offset": 15624,
+   "ptr": [
+    7038
+   ],
+   "jp": "（お立ち台に載ったあたしたちを、みんなで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003d46",
+   "offset": 15686,
+   "ptr": [
+    7046
+   ],
+   "jp": "　もちあげて胴上げみたく運んでいく‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003d86",
+   "offset": 15750,
+   "ptr": [
+    7070
+   ],
+   "jp": "め、滅茶苦茶っ、揺れる‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003dba",
+   "offset": 15802,
+   "ptr": [
+    7078
+   ],
+   "jp": "うわわっ、眼が回るぅ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003de6",
+   "offset": 15846,
+   "ptr": [
+    7102
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003e12",
+   "offset": 15890,
+   "ptr": [
+    7110
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003e22",
+   "offset": 15906,
+   "ptr": [
+    7130
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003e4e",
+   "offset": 15950,
+   "ptr": [
+    7138
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003e5e",
+   "offset": 15966,
+   "ptr": [
+    7158
+   ],
+   "jp": "うわわわわっ！？　お、落ちちゃうっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003e98",
+   "offset": 16024,
+   "ptr": [
+    7166
+   ],
+   "jp": "やだぁっ、やだやだやだあぁ～っ！！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003ed0",
+   "offset": 16080,
+   "ptr": [
+    7202
+   ],
+   "jp": "（彩華とか、ガン泣きしてるし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003f04",
+   "offset": 16132,
+   "ptr": [
+    7210
+   ],
+   "jp": "　うわ、色々と乱れまくりだけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003f3e",
+   "offset": 16190,
+   "ptr": [
+    7234
+   ],
+   "jp": "（多分、気にしてる余裕ないだろうなぁ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003f78",
+   "offset": 16248,
+   "ptr": [
+    7254
+   ],
+   "jp": "（彩華とか、ガン泣きしてるし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003fac",
+   "offset": 16300,
+   "ptr": [
+    7262
+   ],
+   "jp": "　うわ、色々と乱れまくりだけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_003fe6",
+   "offset": 16358,
+   "ptr": [
+    7278
+   ],
+   "jp": "（多分、気にしてる余裕ないよね‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004020",
+   "offset": 16416,
+   "ptr": [
+    7302
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00404c",
+   "offset": 16460,
+   "ptr": [
+    7310
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00405c",
+   "offset": 16476,
+   "ptr": [
+    7330
+   ],
+   "jp": "あっははは、すっごくたーのしぃーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004094",
+   "offset": 16532,
+   "ptr": [
+    7338
+   ],
+   "jp": "そーれっ！　それそれぇーっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0040c2",
+   "offset": 16578,
+   "ptr": [
+    7362
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0040ee",
+   "offset": 16622,
+   "ptr": [
+    7370
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0040fe",
+   "offset": 16638,
+   "ptr": [
+    7390
+   ],
+   "jp": "あのぉ～っ、あんまり揺するとぉ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004136",
+   "offset": 16694,
+   "ptr": [
+    7398
+   ],
+   "jp": "こ、こぼれちゃうんですけどぉ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00416e",
+   "offset": 16750,
+   "ptr": [
+    7434
+   ],
+   "jp": "（ジオレットはノリノリで、キュプラもまあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0041ac",
+   "offset": 16812,
+   "ptr": [
+    7442
+   ],
+   "jp": "　割と取り乱してなさげ、だけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0041e6",
+   "offset": 16870,
+   "ptr": [
+    7462
+   ],
+   "jp": "（ジオレットはノリノリで、キュプラもまあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004224",
+   "offset": 16932,
+   "ptr": [
+    7470
+   ],
+   "jp": "　割と取り乱してなさげ、だけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00425e",
+   "offset": 16990,
+   "ptr": [
+    7532
+   ],
+   "jp": "む、胸元のあたりは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004284",
+   "offset": 17028,
+   "ptr": [
+    7540
+   ],
+   "jp": "暴れたい放題で、大変なことに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0042b8",
+   "offset": 17080,
+   "ptr": [
+    7564
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0042e4",
+   "offset": 17124,
+   "ptr": [
+    7572
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0042f4",
+   "offset": 17140,
+   "ptr": [
+    7592
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004320",
+   "offset": 17184,
+   "ptr": [
+    7600
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004330",
+   "offset": 17200,
+   "ptr": [
+    7620
+   ],
+   "jp": "うおおぅっ！？　身体が‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00435e",
+   "offset": 17246,
+   "ptr": [
+    7628
+   ],
+   "jp": "吹っ飛んでぇ‥‥‥っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00438a",
+   "offset": 17290,
+   "ptr": [
+    7652
+   ],
+   "jp": "姿勢制御、全力サポート中‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0043b8",
+   "offset": 17336,
+   "ptr": [
+    7660
+   ],
+   "jp": "御主人様、しばしご辛抱を‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0043e6",
+   "offset": 17382,
+   "ptr": [
+    7684
+   ],
+   "jp": "ううぅぅ‥‥‥三半規管、ズタボロ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004424",
+   "offset": 17444,
+   "ptr": [
+    7692
+   ],
+   "jp": "ぎ‥‥‥ぎぼち、悪い‥‥‥っ？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004458",
+   "offset": 17496,
+   "ptr": [
+    7728
+   ],
+   "jp": "（ドーズのことはアクマさんに任せとけば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004492",
+   "offset": 17554,
+   "ptr": [
+    7736
+   ],
+   "jp": "　いいとしても、ピアはダウン寸前みたいだ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0044d2",
+   "offset": 17618,
+   "ptr": [
+    7760
+   ],
+   "jp": "（なんとか無事に、生き延びてくれ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004510",
+   "offset": 17680,
+   "ptr": [
+    7788
+   ],
+   "jp": "（ドーズのことはアクマさんに任せとけば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00454a",
+   "offset": 17738,
+   "ptr": [
+    7796
+   ],
+   "jp": "　いいとしても、ピアはダウン寸前みたい）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004588",
+   "offset": 17800,
+   "ptr": [
+    7812
+   ],
+   "jp": "（なんとか無事に、生き延びてね‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0045c2",
+   "offset": 17858,
+   "ptr": [
+    7828
+   ],
+   "jp": "（けど、誰よりも一番すごいのは‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0045fc",
+   "offset": 17916,
+   "ptr": [
+    7852
+   ],
+   "jp": "おーっほっほっほ！　皆さん、この私を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004634",
+   "offset": 17972,
+   "ptr": [
+    7860
+   ],
+   "jp": "大いに讃えてくださいませっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004662",
+   "offset": 18018,
+   "ptr": [
+    7884
+   ],
+   "jp": "なぜならば、私の名前はティタニア！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004696",
+   "offset": 18070,
+   "ptr": [
+    7892
+   ],
+   "jp": "今は亡き、首領リベロスの一人娘であり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0046ce",
+   "offset": 18126,
+   "ptr": [
+    7916
+   ],
+   "jp": "父に代わって、貴方がたに幸せな日々を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004706",
+   "offset": 18182,
+   "ptr": [
+    7924
+   ],
+   "jp": "必ずもたらすと誓った者なのですから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00473e",
+   "offset": 18238,
+   "ptr": [
+    7948
+   ],
+   "jp": "おっ嬢っ！　おっ嬢っ！　おっ嬢っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004772",
+   "offset": 18290,
+   "ptr": [
+    7956
+   ],
+   "jp": "おっ嬢っ！　おっ嬢っ！　おっ嬢っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0047a6",
+   "offset": 18342,
+   "ptr": [
+    7964
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0047b6",
+   "offset": 18358,
+   "ptr": [
+    7984
+   ],
+   "jp": "ティタニアさまーっ、ご武運をーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0047ea",
+   "offset": 18410,
+   "ptr": [
+    8008
+   ],
+   "jp": "ブッヒィーッ！　ブヒッ、ブヒヒィーッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004828",
+   "offset": 18472,
+   "ptr": [
+    8032
+   ],
+   "jp": "ティタねぇさまぁーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_00484a",
+   "offset": 18506,
+   "ptr": [
+    8056
+   ],
+   "jp": "ありがとう‥‥‥ありがとう、皆さんっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004884",
+   "offset": 18564,
+   "ptr": [
+    8064
+   ],
+   "jp": "私‥‥‥必ず、勝ってまいりますから！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0048be",
+   "offset": 18622,
+   "ptr": [
+    8100
+   ],
+   "jp": "（俺たちからしたら、悪の秘密結社の女首領で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0048fe",
+   "offset": 18686,
+   "ptr": [
+    8108
+   ],
+   "jp": "　かなり困ったヤツだけど、でも‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004938",
+   "offset": 18744,
+   "ptr": [
+    8132
+   ],
+   "jp": "（ここにいる、オークたちにとっちゃあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004970",
+   "offset": 18800,
+   "ptr": [
+    8140
+   ],
+   "jp": "　彼女こそ、真の「勇者」なのかもな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0049a8",
+   "offset": 18856,
+   "ptr": [
+    8164
+   ],
+   "jp": "（‥‥‥あ、目が合った）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0049ce",
+   "offset": 18894,
+   "ptr": [
+    8188
+   ],
+   "jp": "かっこいいぜーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_0049ea",
+   "offset": 18922,
+   "ptr": [
+    8196
+   ],
+   "jp": "悪の「勇者」ティタニアーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004a16",
+   "offset": 18966,
+   "ptr": [
+    8220
+   ],
+   "jp": "な‥‥‥っ、ななななっ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004a44",
+   "offset": 19012,
+   "ptr": [
+    8244
+   ],
+   "jp": "べ、別に‥‥‥っ、貴方とお揃いで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004a76",
+   "offset": 19062,
+   "ptr": [
+    8252
+   ],
+   "jp": "「勇者」呼ばわりされたって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004aa8",
+   "offset": 19112,
+   "ptr": [
+    8276
+   ],
+   "jp": "う、嬉しくなんか‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004ad4",
+   "offset": 19156,
+   "ptr": [
+    8284
+   ],
+   "jp": "ないん‥‥‥ですからね‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004b08",
+   "offset": 19208,
+   "ptr": [
+    8324
+   ],
+   "jp": "く、口笛とかっ、おやめなさいなっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004b40",
+   "offset": 19264,
+   "ptr": [
+    8332
+   ],
+   "jp": "ああっ、もぉ、恥ずかしいぃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004b72",
+   "offset": 19314,
+   "ptr": [
+    8356
+   ],
+   "jp": "あっははははっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004b8c",
+   "offset": 19340,
+   "ptr": [
+    8384
+   ],
+   "jp": "さあ、シエラ殿も！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004ba8",
+   "offset": 19368,
+   "ptr": [
+    8392
+   ],
+   "jp": "お嬢に続いていただこう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004bce",
+   "offset": 19406,
+   "ptr": [
+    8416
+   ],
+   "jp": "う、ううう‥‥‥えーいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004bf6",
+   "offset": 19446,
+   "ptr": [
+    8424
+   ],
+   "jp": "こうなったら開き直ってやるっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004c28",
+   "offset": 19496,
+   "ptr": [
+    8448
+   ],
+   "jp": "あたしの名はシエラ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004c48",
+   "offset": 19528,
+   "ptr": [
+    8490
+   ],
+   "jp": "先代の勇者レインと‥‥‥羽衣の乙女",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004c7c",
+   "offset": 19580,
+   "ptr": [
+    8498
+   ],
+   "jp": "ファルシアの娘っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004c98",
+   "offset": 19608,
+   "ptr": [
+    8542
+   ],
+   "jp": "先代の勇者レインと‥‥‥羽衣の乙女",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004ccc",
+   "offset": 19660,
+   "ptr": [
+    8550
+   ],
+   "jp": "薫華の娘っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004ce0",
+   "offset": 19680,
+   "ptr": [
+    8594
+   ],
+   "jp": "先代の勇者レインと‥‥‥羽衣の乙女",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004d14",
+   "offset": 19732,
+   "ptr": [
+    8602
+   ],
+   "jp": "パニーニャの娘っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004d30",
+   "offset": 19760,
+   "ptr": [
+    8634
+   ],
+   "jp": "どんなことがあっても、みんなに平和を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004d68",
+   "offset": 19816,
+   "ptr": [
+    8642
+   ],
+   "jp": "もたらしてみせるからっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004d8e",
+   "offset": 19854,
+   "ptr": [
+    8666
+   ],
+   "jp": "頑張るからね～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004dae",
+   "offset": 19886,
+   "ptr": [
+    8690
+   ],
+   "jp": "応援、よろしくねぇ～～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004dd6",
+   "offset": 19926,
+   "ptr": [
+    8714
+   ],
+   "jp": "ブーブーッ、勇者もがんばれ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004e08",
+   "offset": 19976,
+   "ptr": [
+    8738
+   ],
+   "jp": "ブッヒィーッ！　ブヒッ、ブヒヒィーッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004e46",
+   "offset": 20038,
+   "ptr": [
+    8762
+   ],
+   "jp": "正義と悪の「勇者」パゥワー！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004e72",
+   "offset": 20082,
+   "ptr": [
+    8770
+   ],
+   "jp": "両方備われば、即ち、最強に見えるッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004eac",
+   "offset": 20140,
+   "ptr": [
+    8794
+   ],
+   "jp": "皆の者っ、あらん限りの声で讃えよ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004ee4",
+   "offset": 20196,
+   "ptr": [
+    8802
+   ],
+   "jp": "そなたらの雄叫びを力に変えて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004f18",
+   "offset": 20248,
+   "ptr": [
+    8826
+   ],
+   "jp": "魔①を滅ぼす者たちに、想いの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004f44",
+   "offset": 20292,
+   "ptr": [
+    8834
+   ],
+   "jp": "全てを託し、見送るのだッ！！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004f72",
+   "offset": 20338,
+   "ptr": [
+    8858
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004f9e",
+   "offset": 20382,
+   "ptr": [
+    8866
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004fae",
+   "offset": 20398,
+   "ptr": [
+    8886
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004fda",
+   "offset": 20442,
+   "ptr": [
+    8894
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_004fea",
+   "offset": 20458,
+   "ptr": [
+    8914
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_005016",
+   "offset": 20502,
+   "ptr": [
+    8922
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_005026",
+   "offset": 20518,
+   "ptr": [
+    8942
+   ],
+   "jp": "ブッヒ！ブッヒ！ブッヒッハ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm601_005052",
+   "offset": 20562,
+   "ptr": [
+    8950
+   ],
+   "jp": "オークたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  }
+ ]
+}

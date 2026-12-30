@@ -1,0 +1,1394 @@
+{
+ "sources": [
+  "00.DAT[425]"
+ ],
+ "pool": 4286,
+ "entries": [
+  {
+   "id": "vm425_0010c0",
+   "offset": 4288,
+   "ptr": [
+    1164
+   ],
+   "jp": "夜更けに貯水池をうろつくなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0010ee",
+   "offset": 4334,
+   "ptr": [
+    1172
+   ],
+   "jp": "いったい、どういうつもりなのかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001122",
+   "offset": 4386,
+   "ptr": [
+    1188
+   ],
+   "jp": "散歩したって、真っ暗なのにさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00114e",
+   "offset": 4430,
+   "ptr": [
+    1224
+   ],
+   "jp": "そうでも‥‥‥ない？　暗くなくちゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001182",
+   "offset": 4482,
+   "ptr": [
+    1232
+   ],
+   "jp": "見れないもの‥‥‥結構、あるよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0011b4",
+   "offset": 4532,
+   "ptr": [
+    1256
+   ],
+   "jp": "たとえば？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0011c4",
+   "offset": 4548,
+   "ptr": [
+    1272
+   ],
+   "jp": "優しい月の光‥‥‥星のきらめき‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0011fc",
+   "offset": 4604,
+   "ptr": [
+    1280
+   ],
+   "jp": "精霊たちの‥‥‥じゃれあう声‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001230",
+   "offset": 4656,
+   "ptr": [
+    1314
+   ],
+   "jp": "あとは‥‥‥半透明の生首とか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00125e",
+   "offset": 4702,
+   "ptr": [
+    1394
+   ],
+   "jp": "にゃ‥‥‥っ、にゃまっ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00128c",
+   "offset": 4748,
+   "ptr": [
+    1462
+   ],
+   "jp": "最後のは、あんまり見たくないなぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0012be",
+   "offset": 4798,
+   "ptr": [
+    1514
+   ],
+   "jp": "おぬしら‥‥‥もうちょっと真面目にやれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0012f8",
+   "offset": 4856,
+   "ptr": [
+    1530
+   ],
+   "jp": "偵察に行かせたＡ－ＫＵＭＡの報告待ちとは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001336",
+   "offset": 4918,
+   "ptr": [
+    1538
+   ],
+   "jp": "いえ、さすがに緊張感がなさすぎるぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00136e",
+   "offset": 4974,
+   "ptr": [
+    1586
+   ],
+   "jp": "すみません‥‥‥いつの間にやら、ラルクの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0013ac",
+   "offset": 5036,
+   "ptr": [
+    1594
+   ],
+   "jp": "色に染まってしまっていたようで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0013e4",
+   "offset": 5092,
+   "ptr": [
+    1614
+   ],
+   "jp": "すみません‥‥‥いつの間にやら、シエラの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001422",
+   "offset": 5154,
+   "ptr": [
+    1622
+   ],
+   "jp": "色に染まってしまっていたようで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00145a",
+   "offset": 5210,
+   "ptr": [
+    1698
+   ],
+   "jp": "俺のせいかよっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001476",
+   "offset": 5238,
+   "ptr": [
+    1726
+   ],
+   "jp": "あたしのせいにしないでよ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0014a8",
+   "offset": 5288,
+   "ptr": [
+    1764
+   ],
+   "jp": "やかましいと言うておる！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0014ce",
+   "offset": 5326,
+   "ptr": [
+    1810
+   ],
+   "jp": "あだっ！？　うぅ‥‥‥横暴だぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001508",
+   "offset": 5384,
+   "ptr": [
+    1840
+   ],
+   "jp": "‥‥‥む？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001518",
+   "offset": 5400,
+   "ptr": [
+    1872
+   ],
+   "jp": "不審者、発見いたしました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00153e",
+   "offset": 5438,
+   "ptr": [
+    1880
+   ],
+   "jp": "どうやら‥‥‥集団でございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00156c",
+   "offset": 5484,
+   "ptr": [
+    1896
+   ],
+   "jp": "映像と音声、転送いたします‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00159e",
+   "offset": 5534,
+   "ptr": [
+    1996
+   ],
+   "jp": "お～っほっほっほ！　ついに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0015c6",
+   "offset": 5574,
+   "ptr": [
+    2004
+   ],
+   "jp": "この時が、き・ま・し・た・わぁーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0015fe",
+   "offset": 5630,
+   "ptr": [
+    2020
+   ],
+   "jp": "美しき悪の華「NEO-BUTCHER」による",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00162c",
+   "offset": 5676,
+   "ptr": [
+    2028
+   ],
+   "jp": "世界征服の第一歩！　その名も‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001660",
+   "offset": 5728,
+   "ptr": [
+    2044
+   ],
+   "jp": "「ニガイお野菜ボク食べない！」作戦ですっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0016a0",
+   "offset": 5792,
+   "ptr": [
+    2068
+   ],
+   "jp": "ブヒイイィィ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0016c0",
+   "offset": 5824,
+   "ptr": [
+    2094
+   ],
+   "jp": "この貯水池に、苦心の末に私が調合した",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0016f8",
+   "offset": 5880,
+   "ptr": [
+    2102
+   ],
+   "jp": "「NEO-BUTCHER」エキスを混入すると",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001726",
+   "offset": 5926,
+   "ptr": [
+    2130
+   ],
+   "jp": "あら不思議！？　トマトも、キュウリも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00175e",
+   "offset": 5982,
+   "ptr": [
+    2138
+   ],
+   "jp": "タマネギさんに、ポテトちゃんまでもが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001796",
+   "offset": 6038,
+   "ptr": [
+    2162
+   ],
+   "jp": "私の大っ嫌いなピーマンの味に早変わり！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0017d0",
+   "offset": 6096,
+   "ptr": [
+    2170
+   ],
+   "jp": "な‥‥‥なんて恐ろしい‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001804",
+   "offset": 6148,
+   "ptr": [
+    2208
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001818",
+   "offset": 6168,
+   "ptr": [
+    2236
+   ],
+   "jp": "アリオトの市場は大混乱！　さらに野菜を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001852",
+   "offset": 6226,
+   "ptr": [
+    2244
+   ],
+   "jp": "食べられなくなってしまった人々は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00188c",
+   "offset": 6284,
+   "ptr": [
+    2260
+   ],
+   "jp": "栄養不足で元気をなくし、我々の軍門に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0018c4",
+   "offset": 6340,
+   "ptr": [
+    2268
+   ],
+   "jp": "くだるより他はなくなってしまうのです！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0018fe",
+   "offset": 6398,
+   "ptr": [
+    2304
+   ],
+   "jp": "ああ‥‥‥我ながら、悪逆非道すぎて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001932",
+   "offset": 6450,
+   "ptr": [
+    2312
+   ],
+   "jp": "身の毛がよだちますわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00195a",
+   "offset": 6490,
+   "ptr": [
+    2336
+   ],
+   "jp": "あの‥‥‥お嬢‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00197c",
+   "offset": 6524,
+   "ptr": [
+    2364
+   ],
+   "jp": "止めてもムダですわよ、パストラムさん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0019b6",
+   "offset": 6582,
+   "ptr": [
+    2372
+   ],
+   "jp": "私は、やるといったらやるのです！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0019e8",
+   "offset": 6632,
+   "ptr": [
+    2388
+   ],
+   "jp": "いえ、そうではなくて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001a10",
+   "offset": 6672,
+   "ptr": [
+    2404
+   ],
+   "jp": "どうせなら、猛毒を流したほうが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001a3e",
+   "offset": 6718,
+   "ptr": [
+    2412
+   ],
+   "jp": "てっとり早くありませんか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001a66",
+   "offset": 6758,
+   "ptr": [
+    2460
+   ],
+   "jp": "な‥‥‥っ、何をおっしゃるんですか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001aa0",
+   "offset": 6816,
+   "ptr": [
+    2468
+   ],
+   "jp": "パストラムさんのおバカっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001acc",
+   "offset": 6860,
+   "ptr": [
+    2500
+   ],
+   "jp": "ブヒイィィンっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001ae8",
+   "offset": 6888,
+   "ptr": [
+    2528
+   ],
+   "jp": "そんなことしたら、無差別殺人とかに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001b1c",
+   "offset": 6940,
+   "ptr": [
+    2536
+   ],
+   "jp": "なっちゃうじゃないですかっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001b4a",
+   "offset": 6986,
+   "ptr": [
+    2552
+   ],
+   "jp": "し、しかし、世界征服するなら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001b7e",
+   "offset": 7038,
+   "ptr": [
+    2568
+   ],
+   "jp": "臣民の命をないがしろにする者には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001bb0",
+   "offset": 7088,
+   "ptr": [
+    2576
+   ],
+   "jp": "統治者たる資格などありません！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001bde",
+   "offset": 7134,
+   "ptr": [
+    2592
+   ],
+   "jp": "‥‥‥と、帝王学の授業で習いました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001c12",
+   "offset": 7186,
+   "ptr": [
+    2608
+   ],
+   "jp": "大量虐殺などせずとも、世界征服の野望は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001c4c",
+   "offset": 7244,
+   "ptr": [
+    2616
+   ],
+   "jp": "成し遂げられるものなのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001c74",
+   "offset": 7284,
+   "ptr": [
+    2632
+   ],
+   "jp": "は、はぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001c8a",
+   "offset": 7306,
+   "ptr": [
+    2666
+   ],
+   "jp": "よいですこと？　戦闘員の皆さんも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001cbc",
+   "offset": 7356,
+   "ptr": [
+    2674
+   ],
+   "jp": "改めて、よぉ～くお聞きなさいな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001cea",
+   "offset": 7402,
+   "ptr": [
+    2690
+   ],
+   "jp": "「NEO-BUTCHER」は無意味な殺戮は禁止！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001d1e",
+   "offset": 7454,
+   "ptr": [
+    2698
+   ],
+   "jp": "殺してもよいのは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001d40",
+   "offset": 7488,
+   "ptr": [
+    2726
+   ],
+   "jp": "お父さまの仇‥‥‥憎き「勇者」の末裔と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001d7a",
+   "offset": 7546,
+   "ptr": [
+    2734
+   ],
+   "jp": "その取り巻きの小娘たちだけですわっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001db2",
+   "offset": 7602,
+   "ptr": [
+    2758
+   ],
+   "jp": "ブヒイイィィ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001dd2",
+   "offset": 7634,
+   "ptr": [
+    2774
+   ],
+   "jp": "言うにことかいて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001df4",
+   "offset": 7668,
+   "ptr": [
+    2782
+   ],
+   "jp": "無茶苦茶なことを口にしていますね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001e28",
+   "offset": 7720,
+   "ptr": [
+    2806
+   ],
+   "jp": "‥‥‥どなた様ですかっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001e50",
+   "offset": 7760,
+   "ptr": [
+    2870
+   ],
+   "jp": "ほら、ラルク‥‥‥当事者として、貴方も",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001e8a",
+   "offset": 7818,
+   "ptr": [
+    2878
+   ],
+   "jp": "文句のひとつくらい、言ってあげなさいな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001ec4",
+   "offset": 7876,
+   "ptr": [
+    2898
+   ],
+   "jp": "ほら、シエラ‥‥‥当事者として、貴方も",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001efe",
+   "offset": 7934,
+   "ptr": [
+    2906
+   ],
+   "jp": "文句のひとつくらい、言ってあげなさいな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001f38",
+   "offset": 7992,
+   "ptr": [
+    2944
+   ],
+   "jp": "いや‥‥‥ここまで徹底的だと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001f6c",
+   "offset": 8044,
+   "ptr": [
+    2952
+   ],
+   "jp": "本気で凹むっていうか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001f94",
+   "offset": 8084,
+   "ptr": [
+    3012
+   ],
+   "jp": "勇者さま、しっかり！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001fb6",
+   "offset": 8118,
+   "ptr": [
+    3092
+   ],
+   "jp": "勇者くん‥‥‥メンタル弱すぎ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_001fea",
+   "offset": 8170,
+   "ptr": [
+    3120
+   ],
+   "jp": "勇者ちゃん‥‥‥メンタル弱すぎ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002022",
+   "offset": 8226,
+   "ptr": [
+    3192
+   ],
+   "jp": "でましたわねっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00203e",
+   "offset": 8254,
+   "ptr": [
+    3200
+   ],
+   "jp": "「勇者」ラルクと、その一味っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002070",
+   "offset": 8304,
+   "ptr": [
+    3220
+   ],
+   "jp": "でましたわねっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00208c",
+   "offset": 8332,
+   "ptr": [
+    3228
+   ],
+   "jp": "「勇者」シエラと、その一味っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0020be",
+   "offset": 8382,
+   "ptr": [
+    3266
+   ],
+   "jp": "それはこっちのセリフだよっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0020ec",
+   "offset": 8428,
+   "ptr": [
+    3282
+   ],
+   "jp": "野菜を全部、ピーマンの味にするなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002124",
+   "offset": 8484,
+   "ptr": [
+    3290
+   ],
+   "jp": "恐ろしい企みは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002144",
+   "offset": 8516,
+   "ptr": [
+    3306
+   ],
+   "jp": "絶対に許さないぞっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002164",
+   "offset": 8548,
+   "ptr": [
+    3314
+   ],
+   "jp": "「NEO-BUTCHER」めっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002182",
+   "offset": 8578,
+   "ptr": [
+    3380
+   ],
+   "jp": "ジオたんも‥‥‥ピーマン嫌いだからって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0021bc",
+   "offset": 8636,
+   "ptr": [
+    3388
+   ],
+   "jp": "ムダに熱く、なりすぎ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0021e4",
+   "offset": 8676,
+   "ptr": [
+    3440
+   ],
+   "jp": "まったくじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002200",
+   "offset": 8704,
+   "ptr": [
+    3456
+   ],
+   "jp": "「BUTCHER」の時は、奇天烈ではあっても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002236",
+   "offset": 8758,
+   "ptr": [
+    3464
+   ],
+   "jp": "真面目に世界征服をしておったのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002268",
+   "offset": 8808,
+   "ptr": [
+    3514
+   ],
+   "jp": "どうしてこうなった？　教育を間違えたの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0022a2",
+   "offset": 8866,
+   "ptr": [
+    3522
+   ],
+   "jp": "ではないのか‥‥‥なあ、パストラムよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0022dc",
+   "offset": 8924,
+   "ptr": [
+    3558
+   ],
+   "jp": "やかましいわッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0022f6",
+   "offset": 8950,
+   "ptr": [
+    3574
+   ],
+   "jp": "お嬢のやり方に、我らは従うのだッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00232e",
+   "offset": 9006,
+   "ptr": [
+    3582
+   ],
+   "jp": "それが、親友との誓いなのだッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002360",
+   "offset": 9056,
+   "ptr": [
+    3598
+   ],
+   "jp": "貴様らに、難癖をつけられる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002388",
+   "offset": 9096,
+   "ptr": [
+    3606
+   ],
+   "jp": "謂われなど無いッ！！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0023aa",
+   "offset": 9130,
+   "ptr": [
+    3656
+   ],
+   "jp": "まあ、どうでもよいですけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0023dc",
+   "offset": 9180,
+   "ptr": [
+    3710
+   ],
+   "jp": "出会った以上は、ここで決着を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002408",
+   "offset": 9224,
+   "ptr": [
+    3718
+   ],
+   "jp": "つけさせてもらいます！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00242a",
+   "offset": 9258,
+   "ptr": [
+    3788
+   ],
+   "jp": "望むところですわっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00244c",
+   "offset": 9292,
+   "ptr": [
+    3826
+   ],
+   "jp": "お嬢‥‥‥下がってくだされ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00247e",
+   "offset": 9342,
+   "ptr": [
+    3862
+   ],
+   "jp": "パストラムさんっ、私は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0024aa",
+   "offset": 9386,
+   "ptr": [
+    3886
+   ],
+   "jp": "お下がりくだされ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0024ca",
+   "offset": 9418,
+   "ptr": [
+    3914
+   ],
+   "jp": "‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0024de",
+   "offset": 9438,
+   "ptr": [
+    3930
+   ],
+   "jp": "首領というものは、最後の最後まで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002510",
+   "offset": 9488,
+   "ptr": [
+    3938
+   ],
+   "jp": "どんと控えておるものです‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00253e",
+   "offset": 9534,
+   "ptr": [
+    3954
+   ],
+   "jp": "お父上もそうでありました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002564",
+   "offset": 9572,
+   "ptr": [
+    3962
+   ],
+   "jp": "ですから、どうか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002586",
+   "offset": 9606,
+   "ptr": [
+    3988
+   ],
+   "jp": "わ、わかりました‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0025a8",
+   "offset": 9640,
+   "ptr": [
+    3996
+   ],
+   "jp": "言うとおりに、いたしますわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0025d0",
+   "offset": 9680,
+   "ptr": [
+    4060
+   ],
+   "jp": "（あいつ、もしかして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0025f8",
+   "offset": 9720,
+   "ptr": [
+    4068
+   ],
+   "jp": "　ティタニアを、戦わせたくないのか？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002632",
+   "offset": 9778,
+   "ptr": [
+    4088
+   ],
+   "jp": "（あいつ、もしかして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_00265a",
+   "offset": 9818,
+   "ptr": [
+    4096
+   ],
+   "jp": "　ティタニアを、戦わせたくないの？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002692",
+   "offset": 9874,
+   "ptr": [
+    4154
+   ],
+   "jp": "戦闘員の野郎どもッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0026b2",
+   "offset": 9906,
+   "ptr": [
+    4178
+   ],
+   "jp": "ブヒイイィィ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0026d2",
+   "offset": 9938,
+   "ptr": [
+    4202
+   ],
+   "jp": "リベロスの仇討ちだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_0026f8",
+   "offset": 9976,
+   "ptr": [
+    4210
+   ],
+   "jp": "恩義に報いて‥‥‥ここで死ぬぞォッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm425_002732",
+   "offset": 10034,
+   "ptr": [
+    4234
+   ],
+   "jp": "ブヒイイィィ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

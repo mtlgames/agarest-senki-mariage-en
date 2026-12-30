@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "00.DAT[484]"
+ ],
+ "pool": 124,
+ "entries": [
+  {
+   "id": "vm484_00007e",
+   "offset": 126,
+   "ptr": [
+    50
+   ],
+   "jp": "No2110",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm484_000086",
+   "offset": 134,
+   "ptr": [
+    58
+   ],
+   "jp": "S3_24_A",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm484_00008e",
+   "offset": 142,
+   "ptr": [
+    66
+   ],
+   "jp": "賢しき愚者の塔",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm484_0000a4",
+   "offset": 164,
+   "ptr": [
+    74
+   ],
+   "jp": "宝珠感知＆魔［神］との対峙",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  }
+ ]
+}

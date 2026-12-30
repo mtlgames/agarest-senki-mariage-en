@@ -1,0 +1,1218 @@
+{
+ "sources": [
+  "00.DAT[230]"
+ ],
+ "pool": 5482,
+ "entries": [
+  {
+   "id": "vm230_00156c",
+   "offset": 5484,
+   "ptr": [
+    3038
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001598",
+   "offset": 5528,
+   "ptr": [
+    3066
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0015c6",
+   "offset": 5574,
+   "ptr": [
+    3094
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0015ec",
+   "offset": 5612,
+   "ptr": [
+    3122
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00161a",
+   "offset": 5658,
+   "ptr": [
+    3152
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001648",
+   "offset": 5704,
+   "ptr": [
+    3182
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00166e",
+   "offset": 5742,
+   "ptr": [
+    3212
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00169c",
+   "offset": 5788,
+   "ptr": [
+    3332
+   ],
+   "jp": "あ、レイン！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0016b0",
+   "offset": 5808,
+   "ptr": [
+    3340
+   ],
+   "jp": "ちょーどいいところにきたのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0016dc",
+   "offset": 5852,
+   "ptr": [
+    3362
+   ],
+   "jp": "さっき、チョコバナナを買いに行ったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001714",
+   "offset": 5908,
+   "ptr": [
+    3370
+   ],
+   "jp": "お店のヒトが、こんなものくれたんだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00174e",
+   "offset": 5966,
+   "ptr": [
+    3392
+   ],
+   "jp": "むつかしいから、よくわかんなくって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001782",
+   "offset": 6018,
+   "ptr": [
+    3400
+   ],
+   "jp": "読んで説明してほしいのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0017a8",
+   "offset": 6056,
+   "ptr": [
+    3422
+   ],
+   "jp": "どれどれ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0017be",
+   "offset": 6078,
+   "ptr": [
+    3480
+   ],
+   "jp": "前略　ネコ耳のお嬢さまへ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0017e4",
+   "offset": 6116,
+   "ptr": [
+    3496
+   ],
+   "jp": "当店をいつもご利用いただき、まことに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00181c",
+   "offset": 6172,
+   "ptr": [
+    3504
+   ],
+   "jp": "ありがとうございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00183c",
+   "offset": 6204,
+   "ptr": [
+    3520
+   ],
+   "jp": "各街の店舗責任者から、お客さまの活躍ぶりは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00187c",
+   "offset": 6268,
+   "ptr": [
+    3528
+   ],
+   "jp": "いくつも報告を受けております",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0018a8",
+   "offset": 6312,
+   "ptr": [
+    3544
+   ],
+   "jp": "１分でバナナ１３本をたいらげられた武勇伝",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0018e6",
+   "offset": 6374,
+   "ptr": [
+    3552
+   ],
+   "jp": "チョコの厚さと食感に対する的確な分析と指摘",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001926",
+   "offset": 6438,
+   "ptr": [
+    3568
+   ],
+   "jp": "などなど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00193c",
+   "offset": 6460,
+   "ptr": [
+    3584
+   ],
+   "jp": "経営者として、貴重な意見に恐縮すると共に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00197a",
+   "offset": 6522,
+   "ptr": [
+    3592
+   ],
+   "jp": "そのごひいきぶりに、いたく感激しております",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0019ba",
+   "offset": 6586,
+   "ptr": [
+    3608
+   ],
+   "jp": "そんなお客様に感謝をこめて、このたび",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0019f2",
+   "offset": 6642,
+   "ptr": [
+    3616
+   ],
+   "jp": "「バナナ大使」として表彰したく思います",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001a2c",
+   "offset": 6700,
+   "ptr": [
+    3632
+   ],
+   "jp": "つきましては‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001a48",
+   "offset": 6728,
+   "ptr": [
+    3696
+   ],
+   "jp": "これって‥‥‥つまり、薫華が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001a74",
+   "offset": 6772,
+   "ptr": [
+    3704
+   ],
+   "jp": "表彰されるってことか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001a9a",
+   "offset": 6810,
+   "ptr": [
+    3726
+   ],
+   "jp": "そーなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001aae",
+   "offset": 6830,
+   "ptr": [
+    3748
+   ],
+   "jp": "いや、すごいことだって！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001ad4",
+   "offset": 6868,
+   "ptr": [
+    3756
+   ],
+   "jp": "「くるクル☆あいアイ」っていったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001b08",
+   "offset": 6920,
+   "ptr": [
+    3778
+   ],
+   "jp": "どこの街にもある",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001b22",
+   "offset": 6946,
+   "ptr": [
+    3786
+   ],
+   "jp": "人気のチョコバナナショップなんだぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001b5a",
+   "offset": 7002,
+   "ptr": [
+    3816
+   ],
+   "jp": "（おそるべし、薫華‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001b82",
+   "offset": 7042,
+   "ptr": [
+    3848
+   ],
+   "jp": "んー、薫華はただ、美味しいから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001bb0",
+   "offset": 7088,
+   "ptr": [
+    3856
+   ],
+   "jp": "食べてただけなんだけどなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001bd8",
+   "offset": 7128,
+   "ptr": [
+    3878
+   ],
+   "jp": "しょーじょーとか、タワシとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001c04",
+   "offset": 7172,
+   "ptr": [
+    3886
+   ],
+   "jp": "メンドくさいなあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001c26",
+   "offset": 7206,
+   "ptr": [
+    3916
+   ],
+   "jp": "「バナナ大使」になると、特典として",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001c5a",
+   "offset": 7258,
+   "ptr": [
+    3924
+   ],
+   "jp": "世界中どこの店舗にいっても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001c82",
+   "offset": 7298,
+   "ptr": [
+    3946
+   ],
+   "jp": "１日５本まで、タダでチョコバナナを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001cb6",
+   "offset": 7350,
+   "ptr": [
+    3954
+   ],
+   "jp": "もらえるらしいけど？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001cd6",
+   "offset": 7382,
+   "ptr": [
+    3986
+   ],
+   "jp": "‥‥‥ホントっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001cf2",
+   "offset": 7410,
+   "ptr": [
+    4008
+   ],
+   "jp": "ああ、他にも試作中の新商品の味見を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001d26",
+   "offset": 7462,
+   "ptr": [
+    4016
+   ],
+   "jp": "担当してもらいたい、とか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001d54",
+   "offset": 7508,
+   "ptr": [
+    4058
+   ],
+   "jp": "なるなるっ♪　薫華、絶対に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001d7c",
+   "offset": 7548,
+   "ptr": [
+    4066
+   ],
+   "jp": "「ばにゃにゃ大使」になるーっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001dae",
+   "offset": 7598,
+   "ptr": [
+    4196
+   ],
+   "jp": "にしても、まさか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001dd0",
+   "offset": 7632,
+   "ptr": [
+    4204
+   ],
+   "jp": "こんな日がやってこようとはねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001dfe",
+   "offset": 7678,
+   "ptr": [
+    4226
+   ],
+   "jp": "好きこそモノの上手なれ～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001e26",
+   "offset": 7718,
+   "ptr": [
+    4234
+   ],
+   "jp": "かどうかは、ともかくとしても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001e52",
+   "offset": 7762,
+   "ptr": [
+    4258
+   ],
+   "jp": "薫華ちゃんのバナナへのこだわりは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001e84",
+   "offset": 7812,
+   "ptr": [
+    4266
+   ],
+   "jp": "たしかに唸らせられるほどだったもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001eb8",
+   "offset": 7864,
+   "ptr": [
+    4290
+   ],
+   "jp": "ある意味、これも立派な才能だと思うわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001ef0",
+   "offset": 7920,
+   "ptr": [
+    4298
+   ],
+   "jp": "うんうんっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001f04",
+   "offset": 7940,
+   "ptr": [
+    4358
+   ],
+   "jp": "どんな才能ぞよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001f24",
+   "offset": 7972,
+   "ptr": [
+    4366
+   ],
+   "jp": "捨ててしまうべきかと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001f4c",
+   "offset": 8012,
+   "ptr": [
+    4410
+   ],
+   "jp": "ど、ドーズさん‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001f6e",
+   "offset": 8046,
+   "ptr": [
+    4490
+   ],
+   "jp": "それでは「バナナ大使」となった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001f9c",
+   "offset": 8092,
+   "ptr": [
+    4498
+   ],
+   "jp": "薫華さんの最初のお仕事として",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001fc8",
+   "offset": 8136,
+   "ptr": [
+    4506
+   ],
+   "jp": "司会者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001fd2",
+   "offset": 8146,
+   "ptr": [
+    4526
+   ],
+   "jp": "今ここで、早速イベントを開始",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_001ffe",
+   "offset": 8190,
+   "ptr": [
+    4534
+   ],
+   "jp": "したいと思います！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00201a",
+   "offset": 8218,
+   "ptr": [
+    4542
+   ],
+   "jp": "司会者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002024",
+   "offset": 8228,
+   "ptr": [
+    4562
+   ],
+   "jp": "はりきっていきましょう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00204a",
+   "offset": 8266,
+   "ptr": [
+    4570
+   ],
+   "jp": "名づけて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002060",
+   "offset": 8288,
+   "ptr": [
+    4578
+   ],
+   "jp": "司会者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00206a",
+   "offset": 8298,
+   "ptr": [
+    4598
+   ],
+   "jp": "「ドキッ☆新作だらけのチョコバナナ早食い",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0020a8",
+   "offset": 8360,
+   "ptr": [
+    4606
+   ],
+   "jp": "　トライアル　～ポロリもあるかもっ！？～」",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0020e8",
+   "offset": 8424,
+   "ptr": [
+    4614
+   ],
+   "jp": "司会者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0020f2",
+   "offset": 8434,
+   "ptr": [
+    4634
+   ],
+   "jp": "スタートぉ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00210e",
+   "offset": 8462,
+   "ptr": [
+    4642
+   ],
+   "jp": "司会者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002118",
+   "offset": 8472,
+   "ptr": [
+    4786
+   ],
+   "jp": "あむっ♪　あむあむ、あむっ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002144",
+   "offset": 8516,
+   "ptr": [
+    4808
+   ],
+   "jp": "まずは、シンプルなチョコバナナっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002178",
+   "offset": 8568,
+   "ptr": [
+    4816
+   ],
+   "jp": "ほんのりビターなチョコレートが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0021a6",
+   "offset": 8614,
+   "ptr": [
+    4838
+   ],
+   "jp": "甘いバナナを引きたてて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0021d2",
+   "offset": 8658,
+   "ptr": [
+    4846
+   ],
+   "jp": "とっても美味しーのだっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0021f8",
+   "offset": 8696,
+   "ptr": [
+    4868
+   ],
+   "jp": "お次は新作、ホワイトバナナーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00222a",
+   "offset": 8746,
+   "ptr": [
+    4876
+   ],
+   "jp": "ぺろぺろ‥‥‥っ、はむっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002252",
+   "offset": 8786,
+   "ptr": [
+    4898
+   ],
+   "jp": "牛さんのミルクで作ったチョコが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002280",
+   "offset": 8832,
+   "ptr": [
+    4906
+   ],
+   "jp": "こってり濃厚でぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0022a2",
+   "offset": 8866,
+   "ptr": [
+    4928
+   ],
+   "jp": "チョー美味しいぞっ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0022c2",
+   "offset": 8898,
+   "ptr": [
+    4950
+   ],
+   "jp": "こっちはメガバナナ‥‥‥んっく？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0022f4",
+   "offset": 8948,
+   "ptr": [
+    4958
+   ],
+   "jp": "お、お口に入らにゃあ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002320",
+   "offset": 8992,
+   "ptr": [
+    4980
+   ],
+   "jp": "横から‥‥‥あむっ！　んっ、はぷっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002358",
+   "offset": 9048,
+   "ptr": [
+    4988
+   ],
+   "jp": "ふわあああああぁぁぁ‥‥‥っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002386",
+   "offset": 9094,
+   "ptr": [
+    5010
+   ],
+   "jp": "栄養満点の王様バナナ、まろやかで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0023b8",
+   "offset": 9144,
+   "ptr": [
+    5018
+   ],
+   "jp": "ほわあんってとろけてぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0023e4",
+   "offset": 9188,
+   "ptr": [
+    5040
+   ],
+   "jp": "極上‥‥‥すぎるのだぁ‥‥‥③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002412",
+   "offset": 9234,
+   "ptr": [
+    5062
+   ],
+   "jp": "あむあむっ！　はぐっ！　んちゅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00244c",
+   "offset": 9292,
+   "ptr": [
+    5070
+   ],
+   "jp": "もぐもぐ‥‥‥ぢゅ、ぢゅるる‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002486",
+   "offset": 9350,
+   "ptr": [
+    5092
+   ],
+   "jp": "ヨーグルトソースのは爽やかだしぃ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0024ba",
+   "offset": 9402,
+   "ptr": [
+    5100
+   ],
+   "jp": "蜜づけバナナも、すんごく甘ぁ～い♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0024ee",
+   "offset": 9454,
+   "ptr": [
+    5122
+   ],
+   "jp": "ん‥‥‥っ、ベトベトになっちゃっても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002526",
+   "offset": 9510,
+   "ptr": [
+    5130
+   ],
+   "jp": "やめられ、ないのだぁ‥‥‥っ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002554",
+   "offset": 9556,
+   "ptr": [
+    5152
+   ],
+   "jp": "いくらでも食べられちゃう‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002586",
+   "offset": 9606,
+   "ptr": [
+    5160
+   ],
+   "jp": "んーっ、もっと欲しいのだぁ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0025b2",
+   "offset": 9650,
+   "ptr": [
+    5182
+   ],
+   "jp": "はむっ、はぐっ、ちゅぷぷぷ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0025e6",
+   "offset": 9702,
+   "ptr": [
+    5190
+   ],
+   "jp": "んっ、んんん‥‥‥っ、ん～～～っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00261a",
+   "offset": 9754,
+   "ptr": [
+    5212
+   ],
+   "jp": "幸せなのだぁ～③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002634",
+   "offset": 9780,
+   "ptr": [
+    5278
+   ],
+   "jp": "（なんか、思いっきり行儀悪く食べてる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00266c",
+   "offset": 9836,
+   "ptr": [
+    5286
+   ],
+   "jp": "　だけにしか見えないんだけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0026a4",
+   "offset": 9892,
+   "ptr": [
+    5300
+   ],
+   "jp": "（いいんだろうか‥‥‥？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0026cc",
+   "offset": 9932,
+   "ptr": [
+    5324
+   ],
+   "jp": "（っていうか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_0026e8",
+   "offset": 9960,
+   "ptr": [
+    5332
+   ],
+   "jp": "　じっと見てると、物を食べてる姿って）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002722",
+   "offset": 10018,
+   "ptr": [
+    5346
+   ],
+   "jp": "（意外と‥‥‥艶めかしいのな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00275a",
+   "offset": 10074,
+   "ptr": [
+    5360
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_00276e",
+   "offset": 10094,
+   "ptr": [
+    5416
+   ],
+   "jp": "にゃあーんっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm230_002784",
+   "offset": 10116,
+   "ptr": [
+    5424
+   ],
+   "jp": "バナナ大好きっ、なのだぁ～っ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

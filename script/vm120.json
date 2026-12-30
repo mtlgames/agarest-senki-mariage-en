@@ -1,0 +1,305 @@
+{
+ "sources": [
+  "00.DAT[120]"
+ ],
+ "pool": 1290,
+ "entries": [
+  {
+   "id": "vm120_00050c",
+   "offset": 1292,
+   "ptr": [
+    490
+   ],
+   "jp": "残るパーツは‥‥‥あと２個でございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000546",
+   "offset": 1350,
+   "ptr": [
+    502
+   ],
+   "jp": "残るパーツは‥‥‥あと１個でございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000580",
+   "offset": 1408,
+   "ptr": [
+    526
+   ],
+   "jp": "お手間をおかけしますが、探索の続行",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_0005b4",
+   "offset": 1460,
+   "ptr": [
+    534
+   ],
+   "jp": "どうぞ、よろしくお願いいたします",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_0005e6",
+   "offset": 1510,
+   "ptr": [
+    604
+   ],
+   "jp": "これは‥‥‥何だろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000608",
+   "offset": 1544,
+   "ptr": [
+    612
+   ],
+   "jp": "何だか、よくわからない形だけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000640",
+   "offset": 1600,
+   "ptr": [
+    646
+   ],
+   "jp": "Ｃパーツ‥‥‥通称”コアブロック”",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000674",
+   "offset": 1652,
+   "ptr": [
+    654
+   ],
+   "jp": "機体の動力中枢部でございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_0006a0",
+   "offset": 1696,
+   "ptr": [
+    706
+   ],
+   "jp": "つんつん♪　‥‥‥なんか、生温かいのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_0006da",
+   "offset": 1754,
+   "ptr": [
+    732
+   ],
+   "jp": "お気をつけくださいませ、お嬢様がた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_00070e",
+   "offset": 1806,
+   "ptr": [
+    740
+   ],
+   "jp": "うかつに触ると‥‥‥大爆発いたします",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000746",
+   "offset": 1862,
+   "ptr": [
+    800
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_00075a",
+   "offset": 1882,
+   "ptr": [
+    808
+   ],
+   "jp": "ファルシアたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000770",
+   "offset": 1904,
+   "ptr": [
+    872
+   ],
+   "jp": "えええぇぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_00078c",
+   "offset": 1932,
+   "ptr": [
+    880
+   ],
+   "jp": "ファルシアたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_0007a2",
+   "offset": 1954,
+   "ptr": [
+    938
+   ],
+   "jp": "あんたのご主人って、とんでもない部品で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_0007dc",
+   "offset": 2012,
+   "ptr": [
+    946
+   ],
+   "jp": "できてるのね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_0007f8",
+   "offset": 2040,
+   "ptr": [
+    980
+   ],
+   "jp": "そんな大仰にお褒めいただいてしまっては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000832",
+   "offset": 2098,
+   "ptr": [
+    988
+   ],
+   "jp": "御主人様もさぞ、面映ゆく感じることかと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_00086c",
+   "offset": 2156,
+   "ptr": [
+    1014
+   ],
+   "jp": "いや‥‥‥全然、褒めてないし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_0008a0",
+   "offset": 2208,
+   "ptr": [
+    1066
+   ],
+   "jp": "でも、どーして爆発なんかするのだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_0008d4",
+   "offset": 2260,
+   "ptr": [
+    1074
+   ],
+   "jp": "まさか、爆弾じゃあるまいし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000906",
+   "offset": 2310,
+   "ptr": [
+    1106
+   ],
+   "jp": "いえ、まさにそのための‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000932",
+   "offset": 2354,
+   "ptr": [
+    1160
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_00093a",
+   "offset": 2362,
+   "ptr": [
+    1194
+   ],
+   "jp": "失言でございました‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000960",
+   "offset": 2400,
+   "ptr": [
+    1202
+   ],
+   "jp": "しばらく、お口にチャックでございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm120_000998",
+   "offset": 2456,
+   "ptr": [
+    1218
+   ],
+   "jp": "‥‥‥‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

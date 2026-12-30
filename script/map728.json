@@ -1,0 +1,63 @@
+{
+ "sources": [
+  "02.DAT[728][0]"
+ ],
+ "pool": 4052,
+ "entries": [
+  {
+   "id": "map728_000fd4",
+   "offset": 4052,
+   "ptr": [
+    180
+   ],
+   "jp": "ズーラ砂漠・南",
+   "en": "",
+   "box": "map728_area",
+   "status": "todo"
+  },
+  {
+   "id": "map728_000fea",
+   "offset": 4074,
+   "ptr": [
+    2116
+   ],
+   "jp": "エリア2へ",
+   "en": "",
+   "box": "map728_area",
+   "status": "todo"
+  },
+  {
+   "id": "map728_000ff8",
+   "offset": 4088,
+   "ptr": [
+    2292
+   ],
+   "jp": "エリア1へ",
+   "en": "",
+   "box": "map728_area",
+   "status": "todo"
+  },
+  {
+   "id": "map728_001006",
+   "offset": 4102,
+   "ptr": [
+    2468
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map728_area",
+   "status": "todo"
+  },
+  {
+   "id": "map728_001013",
+   "offset": 4115,
+   "ptr": [
+    3876
+   ],
+   "jp": "ズーラ砂漠・北",
+   "en": "",
+   "box": "map728_area",
+   "status": "todo"
+  }
+ ]
+}

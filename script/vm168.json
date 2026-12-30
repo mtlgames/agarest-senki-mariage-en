@@ -1,0 +1,954 @@
+{
+ "sources": [
+  "00.DAT[168]"
+ ],
+ "pool": 4164,
+ "entries": [
+  {
+   "id": "vm168_001046",
+   "offset": 4166,
+   "ptr": [
+    1054
+   ],
+   "jp": "‥‥‥おままごと？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001062",
+   "offset": 4194,
+   "ptr": [
+    1076
+   ],
+   "jp": "うん、そうだよ　ペルチェ、勇者さまたちと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0010a0",
+   "offset": 4256,
+   "ptr": [
+    1084
+   ],
+   "jp": "おままごとして、遊んでみたいの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0010ce",
+   "offset": 4302,
+   "ptr": [
+    1138
+   ],
+   "jp": "そういえバ、前から言ってたよネ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0010fc",
+   "offset": 4348,
+   "ptr": [
+    1154
+   ],
+   "jp": "リフルとふたりだけじャ、役がたりなくっテ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00113a",
+   "offset": 4410,
+   "ptr": [
+    1162
+   ],
+   "jp": "さみしいなっテ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00115a",
+   "offset": 4442,
+   "ptr": [
+    1218
+   ],
+   "jp": "まあ、それはそうよねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00117c",
+   "offset": 4476,
+   "ptr": [
+    1280
+   ],
+   "jp": "よし、それなら薫華はつきあうのだっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0011b4",
+   "offset": 4532,
+   "ptr": [
+    1338
+   ],
+   "jp": "おままごとかぁ　ちっちゃな時にレ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0011ee",
+   "offset": 4590,
+   "ptr": [
+    1346
+   ],
+   "jp": "じゃなくって、勇者さまとしてましたっけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001228",
+   "offset": 4648,
+   "ptr": [
+    1370
+   ],
+   "jp": "（なぜか、俺はお父さん役じゃなくって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001260",
+   "offset": 4704,
+   "ptr": [
+    1378
+   ],
+   "jp": "　子供役ばっかりだったんだけどな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00129e",
+   "offset": 4766,
+   "ptr": [
+    1428
+   ],
+   "jp": "わらわは、パスさせて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0012c6",
+   "offset": 4806,
+   "ptr": [
+    1472
+   ],
+   "jp": "まあまあ、ドーズちゃん　経験だと思って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001300",
+   "offset": 4864,
+   "ptr": [
+    1480
+   ],
+   "jp": "ここはひとつ、つきあってちょうだいな～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00133a",
+   "offset": 4922,
+   "ptr": [
+    1538
+   ],
+   "jp": "それじゃあ、役を決めるねっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001366",
+   "offset": 4966,
+   "ptr": [
+    1626
+   ],
+   "jp": "ただいまー、今帰ったよー",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00138c",
+   "offset": 5004,
+   "ptr": [
+    1670
+   ],
+   "jp": "おかえりなさい、あなた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0013ae",
+   "offset": 5038,
+   "ptr": [
+    1736
+   ],
+   "jp": "ばうわう、ばうわう、なのだーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0013e0",
+   "offset": 5088,
+   "ptr": [
+    1778
+   ],
+   "jp": "こらこら、ポチ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0013f6",
+   "offset": 5110,
+   "ptr": [
+    1786
+   ],
+   "jp": "そんなにじゃれつくなって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00141c",
+   "offset": 5148,
+   "ptr": [
+    1844
+   ],
+   "jp": "おやおや、おかえり～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00143c",
+   "offset": 5180,
+   "ptr": [
+    1852
+   ],
+   "jp": "ずいぶんと、早かったのう～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001464",
+   "offset": 5220,
+   "ptr": [
+    1896
+   ],
+   "jp": "キュプラばあさんや、メシはまだかいのう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0014a2",
+   "offset": 5282,
+   "ptr": [
+    1904
+   ],
+   "jp": "‥‥‥でございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0014be",
+   "offset": 5310,
+   "ptr": [
+    1970
+   ],
+   "jp": "アクマおじいちゃん、ご飯はもうすぐですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0014fc",
+   "offset": 5372,
+   "ptr": [
+    2030
+   ],
+   "jp": "全自動調理機械、絶賛稼動中デスヨー",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001530",
+   "offset": 5424,
+   "ptr": [
+    2038
+   ],
+   "jp": "とんとんとん、ぐつぐつぐつ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001562",
+   "offset": 5474,
+   "ptr": [
+    2106
+   ],
+   "jp": "今日はペルチェと僕の結婚記念日ですから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00159c",
+   "offset": 5532,
+   "ptr": [
+    2114
+   ],
+   "jp": "がんばって、早く仕事を終わらせたんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0015d6",
+   "offset": 5590,
+   "ptr": [
+    2136
+   ],
+   "jp": "はい、プレゼントだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0015f6",
+   "offset": 5622,
+   "ptr": [
+    2168
+   ],
+   "jp": "わあ、うれしい♪　素敵な指輪‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00162a",
+   "offset": 5674,
+   "ptr": [
+    2202
+   ],
+   "jp": "ありがとう、貴方",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001644",
+   "offset": 5700,
+   "ptr": [
+    2210
+   ],
+   "jp": "愛しているわ‥‥‥チュッ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00166c",
+   "offset": 5740,
+   "ptr": [
+    2256
+   ],
+   "jp": "ちょ、ペルチェ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001688",
+   "offset": 5768,
+   "ptr": [
+    2290
+   ],
+   "jp": "えへへへっ、ほっぺにだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0016b0",
+   "offset": 5808,
+   "ptr": [
+    2298
+   ],
+   "jp": "ホントにしちゃった‥‥‥♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0016d8",
+   "offset": 5848,
+   "ptr": [
+    2390
+   ],
+   "jp": "あ‥‥‥っ、貴方がたっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001700",
+   "offset": 5888,
+   "ptr": [
+    2398
+   ],
+   "jp": "玄関口で何をなさっているのですか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001738",
+   "offset": 5944,
+   "ptr": [
+    2442
+   ],
+   "jp": "え、隣の奥さま？　出番はまだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00176c",
+   "offset": 5996,
+   "ptr": [
+    2466
+   ],
+   "jp": "おちおち出番なんか待ってられませんわ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0017a6",
+   "offset": 6054,
+   "ptr": [
+    2474
+   ],
+   "jp": "ききっ、キスだなんて‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0017d2",
+   "offset": 6098,
+   "ptr": [
+    2538
+   ],
+   "jp": "落ち着けよ、ファルシア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0017f4",
+   "offset": 6132,
+   "ptr": [
+    2546
+   ],
+   "jp": "これくらい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00180e",
+   "offset": 6158,
+   "ptr": [
+    2578
+   ],
+   "jp": "これくらいィ～？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001828",
+   "offset": 6184,
+   "ptr": [
+    2644
+   ],
+   "jp": "きゃいん、きゃいん　ファルシアの目",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00185c",
+   "offset": 6236,
+   "ptr": [
+    2652
+   ],
+   "jp": "ホントにこわいのだぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001888",
+   "offset": 6280,
+   "ptr": [
+    2708
+   ],
+   "jp": "ええ、隣の奥さまの言うとおりだわ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0018bc",
+   "offset": 6332,
+   "ptr": [
+    2752
+   ],
+   "jp": "ちょっと、パニーニャちゃん！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0018ea",
+   "offset": 6378,
+   "ptr": [
+    2760
+   ],
+   "jp": "貴方も娘の役じゃあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001910",
+   "offset": 6416,
+   "ptr": [
+    2784
+   ],
+   "jp": "うっさいよ、ババア！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001930",
+   "offset": 6448,
+   "ptr": [
+    2818
+   ],
+   "jp": "ババ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_00194a",
+   "offset": 6474,
+   "ptr": [
+    2894
+   ],
+   "jp": "こちとら思春期なのに、ラブラブ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001978",
+   "offset": 6520,
+   "ptr": [
+    2902
+   ],
+   "jp": "イチャイチャしまくって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0019a4",
+   "offset": 6564,
+   "ptr": [
+    2924
+   ],
+   "jp": "そりゃあ、積み木だって崩れるし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_0019d2",
+   "offset": 6610,
+   "ptr": [
+    2932
+   ],
+   "jp": "反抗期バリバリにもなるってものよね！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001a0a",
+   "offset": 6666,
+   "ptr": [
+    2964
+   ],
+   "jp": "おりゃあーっ♪　げしげしっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001a36",
+   "offset": 6710,
+   "ptr": [
+    3018
+   ],
+   "jp": "いてててっ！？　父親を蹴るなぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001a70",
+   "offset": 6768,
+   "ptr": [
+    3078
+   ],
+   "jp": "こうなったら暴露しちゃいますわよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001aa4",
+   "offset": 6820,
+   "ptr": [
+    3086
+   ],
+   "jp": "この人、実は私と昼下がりに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001ad6",
+   "offset": 6870,
+   "ptr": [
+    3118
+   ],
+   "jp": "そっちも、変なねつ造するなぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001b0e",
+   "offset": 6926,
+   "ptr": [
+    3176
+   ],
+   "jp": "ぴーぴーぴー、料理が焦ゲテマスヨ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001b40",
+   "offset": 6976,
+   "ptr": [
+    3184
+   ],
+   "jp": "ぴーぴーぴーぴーぴーぴーぴーぴー",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001b72",
+   "offset": 7026,
+   "ptr": [
+    3230
+   ],
+   "jp": "色々と炎上しまくりでございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001ba0",
+   "offset": 7072,
+   "ptr": [
+    3290
+   ],
+   "jp": "あわわ‥‥‥た、大変だわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001bce",
+   "offset": 7118,
+   "ptr": [
+    3298
+   ],
+   "jp": "そうだ、困った時にはこの笛を‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001c02",
+   "offset": 7170,
+   "ptr": [
+    3398
+   ],
+   "jp": "あーっはっはっハ！　正義の味方",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001c30",
+   "offset": 7216,
+   "ptr": [
+    3406
+   ],
+   "jp": "「怪傑シャッフル」登場だゾっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001c5e",
+   "offset": 7262,
+   "ptr": [
+    3476
+   ],
+   "jp": "へ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001c68",
+   "offset": 7272,
+   "ptr": [
+    3484
+   ],
+   "jp": "レインたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001c78",
+   "offset": 7288,
+   "ptr": [
+    3544
+   ],
+   "jp": "くらえッ、困った時の‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001ca0",
+   "offset": 7328,
+   "ptr": [
+    3552
+   ],
+   "jp": "「お悩み解決爆弾」だーッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001ccc",
+   "offset": 7372,
+   "ptr": [
+    3740
+   ],
+   "jp": "ファルシアちゃん？　パニーニャ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001cfe",
+   "offset": 7422,
+   "ptr": [
+    3748
+   ],
+   "jp": "さあ、そこに正座なさい！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001d24",
+   "offset": 7460,
+   "ptr": [
+    3792
+   ],
+   "jp": "あはは‥‥‥やりすぎちゃった？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001d52",
+   "offset": 7506,
+   "ptr": [
+    3844
+   ],
+   "jp": "ついカッとなって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001d74",
+   "offset": 7540,
+   "ptr": [
+    3852
+   ],
+   "jp": "ううっ、申し訳ないです‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001da0",
+   "offset": 7584,
+   "ptr": [
+    3920
+   ],
+   "jp": "ごめんな、ペルチェ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001dbc",
+   "offset": 7612,
+   "ptr": [
+    3928
+   ],
+   "jp": "なんか、おかしなことになって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001de8",
+   "offset": 7656,
+   "ptr": [
+    3962
+   ],
+   "jp": "ううん、すっごく楽しかった♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001e14",
+   "offset": 7700,
+   "ptr": [
+    3986
+   ],
+   "jp": "は？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001e22",
+   "offset": 7714,
+   "ptr": [
+    4000
+   ],
+   "jp": "みんなと一緒にバタバタ騒ぐのって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001e54",
+   "offset": 7764,
+   "ptr": [
+    4008
+   ],
+   "jp": "とっても楽しいんだねえ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001e76",
+   "offset": 7798,
+   "ptr": [
+    4034
+   ],
+   "jp": "今度はまた役を変えて、遊ぼうね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001ea8",
+   "offset": 7848,
+   "ptr": [
+    4090
+   ],
+   "jp": "ペルチェって‥‥‥大物なのだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm168_001edc",
+   "offset": 7900,
+   "ptr": [
+    4114
+   ],
+   "jp": "はは、はははは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

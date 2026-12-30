@@ -1,0 +1,3209 @@
+{
+ "sources": [
+  "00.DAT[327]"
+ ],
+ "pool": 7244,
+ "entries": [
+  {
+   "id": "vm327_001c4e",
+   "offset": 7246,
+   "ptr": [
+    3016
+   ],
+   "jp": "おお、薫華よ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001c64",
+   "offset": 7268,
+   "ptr": [
+    3024
+   ],
+   "jp": "ここじゃ、ここじゃ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001c84",
+   "offset": 7300,
+   "ptr": [
+    3056
+   ],
+   "jp": "にゃ、その声は‥‥‥お師匠さまっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001cbc",
+   "offset": 7356,
+   "ptr": [
+    3078
+   ],
+   "jp": "久しぶりじゃのう、薫華",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001cde",
+   "offset": 7390,
+   "ptr": [
+    3086
+   ],
+   "jp": "ふむ‥‥‥どうやら、一皮むけたな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001d12",
+   "offset": 7442,
+   "ptr": [
+    3112
+   ],
+   "jp": "にゃははっ♪　バナナじゃあるまいし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001d46",
+   "offset": 7494,
+   "ptr": [
+    3120
+   ],
+   "jp": "そう簡単に剥けたりしないのだっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001d74",
+   "offset": 7540,
+   "ptr": [
+    3134
+   ],
+   "jp": "ははは、相変わらずじゃのう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001d9c",
+   "offset": 7580,
+   "ptr": [
+    3142
+   ],
+   "jp": "‥‥‥と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001daa",
+   "offset": 7594,
+   "ptr": [
+    3166
+   ],
+   "jp": "ご挨拶が遅れてもうしわけない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001dd6",
+   "offset": 7638,
+   "ptr": [
+    3174
+   ],
+   "jp": "貴方が「勇者」殿ですな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001df8",
+   "offset": 7672,
+   "ptr": [
+    3206
+   ],
+   "jp": "あ、はい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001e0e",
+   "offset": 7694,
+   "ptr": [
+    3214
+   ],
+   "jp": "レインと申します",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001e28",
+   "offset": 7720,
+   "ptr": [
+    3228
+   ],
+   "jp": "緋扇と申す　恥ずかしながら、この娘",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001e5c",
+   "offset": 7772,
+   "ptr": [
+    3236
+   ],
+   "jp": "薫華に剣を授けたものでござります",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001e8e",
+   "offset": 7822,
+   "ptr": [
+    3244
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001e96",
+   "offset": 7830,
+   "ptr": [
+    3256
+   ],
+   "jp": "貴方が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001eaa",
+   "offset": 7850,
+   "ptr": [
+    3270
+   ],
+   "jp": "（お師匠は人間だって、薫華から聞いては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001ee4",
+   "offset": 7908,
+   "ptr": [
+    3278
+   ],
+   "jp": "　いたけど、なんというか‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001f16",
+   "offset": 7958,
+   "ptr": [
+    3302
+   ],
+   "jp": "（枯れた風貌とは裏腹に、ぴんとしたものを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001f54",
+   "offset": 8020,
+   "ptr": [
+    3310
+   ],
+   "jp": "　秘めてる感じが‥‥‥かなり、強い！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001f92",
+   "offset": 8082,
+   "ptr": [
+    3324
+   ],
+   "jp": "いかがなされた？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001fac",
+   "offset": 8108,
+   "ptr": [
+    3332
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001fb4",
+   "offset": 8116,
+   "ptr": [
+    3354
+   ],
+   "jp": "いや、その‥‥‥おみそれしました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_001fe6",
+   "offset": 8166,
+   "ptr": [
+    3368
+   ],
+   "jp": "いやいや、お恥ずかしい　異国の剣士には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002020",
+   "offset": 8224,
+   "ptr": [
+    3376
+   ],
+   "jp": "ついつい負けん気が働いてしまいましてな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00205a",
+   "offset": 8282,
+   "ptr": [
+    3384
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002062",
+   "offset": 8290,
+   "ptr": [
+    3396
+   ],
+   "jp": "じゃが、試しを見抜いた眼力は流石のもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00209c",
+   "offset": 8348,
+   "ptr": [
+    3404
+   ],
+   "jp": "ご無礼な振る舞い、堪忍してくだされ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0020d0",
+   "offset": 8400,
+   "ptr": [
+    3412
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0020d8",
+   "offset": 8408,
+   "ptr": [
+    3434
+   ],
+   "jp": "ははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0020ec",
+   "offset": 8428,
+   "ptr": [
+    3464
+   ],
+   "jp": "ねーねー、お師匠さまっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00210e",
+   "offset": 8462,
+   "ptr": [
+    3472
+   ],
+   "jp": "彩華は一緒じゃないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002134",
+   "offset": 8500,
+   "ptr": [
+    3494
+   ],
+   "jp": "彩華？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002144",
+   "offset": 8516,
+   "ptr": [
+    3508
+   ],
+   "jp": "わしの養女ですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00215e",
+   "offset": 8542,
+   "ptr": [
+    3516
+   ],
+   "jp": "薫華にとっては、妹弟子ですな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00218a",
+   "offset": 8586,
+   "ptr": [
+    3524
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002192",
+   "offset": 8594,
+   "ptr": [
+    3536
+   ],
+   "jp": "彩華なら、今朝から山ごもりに出かけとるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0021d0",
+   "offset": 8656,
+   "ptr": [
+    3544
+   ],
+   "jp": "引き止めたんじゃが、きかなくてなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002204",
+   "offset": 8708,
+   "ptr": [
+    3552
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00220c",
+   "offset": 8716,
+   "ptr": [
+    3572
+   ],
+   "jp": "うーっ、せっかくレインのことを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00223a",
+   "offset": 8762,
+   "ptr": [
+    3580
+   ],
+   "jp": "紹介しようと思ってたのにぃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00226c",
+   "offset": 8812,
+   "ptr": [
+    3604
+   ],
+   "jp": "ちょっと、探してくるのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002294",
+   "offset": 8852,
+   "ptr": [
+    3644
+   ],
+   "jp": "あ‥‥‥おいっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0022b0",
+   "offset": 8880,
+   "ptr": [
+    3668
+   ],
+   "jp": "まったく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0022c6",
+   "offset": 8902,
+   "ptr": [
+    3676
+   ],
+   "jp": "自分の身体のこと、わかってるのかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0022fe",
+   "offset": 8958,
+   "ptr": [
+    3690
+   ],
+   "jp": "ははは、そのあたりは大丈夫でしょう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002332",
+   "offset": 9010,
+   "ptr": [
+    3698
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00233a",
+   "offset": 9018,
+   "ptr": [
+    3710
+   ],
+   "jp": "奔放に見えて、物事の本質では聡い",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00236c",
+   "offset": 9068,
+   "ptr": [
+    3718
+   ],
+   "jp": "あの子は、そういう娘ですからな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00239a",
+   "offset": 9114,
+   "ptr": [
+    3726
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0023a2",
+   "offset": 9122,
+   "ptr": [
+    3738
+   ],
+   "jp": "妻に迎えた貴方ならば、言わずもがな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0023d6",
+   "offset": 9174,
+   "ptr": [
+    3746
+   ],
+   "jp": "ご承知のことでしょう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0023f8",
+   "offset": 9208,
+   "ptr": [
+    3754
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002400",
+   "offset": 9216,
+   "ptr": [
+    3774
+   ],
+   "jp": "ええ、彼女のさりげない言葉のおかげで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002438",
+   "offset": 9272,
+   "ptr": [
+    3782
+   ],
+   "jp": "俺たちが、どれだけ心救われたことか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00246c",
+   "offset": 9324,
+   "ptr": [
+    3796
+   ],
+   "jp": "「乙女」としても、男としても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002498",
+   "offset": 9368,
+   "ptr": [
+    3804
+   ],
+   "jp": "俺は、良き出会いに恵まれました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0024c6",
+   "offset": 9414,
+   "ptr": [
+    3826
+   ],
+   "jp": "ほっほっほ！　いや、それは重畳",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0024f4",
+   "offset": 9460,
+   "ptr": [
+    3834
+   ],
+   "jp": "胸のつかえが、すうっとしましたぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002526",
+   "offset": 9510,
+   "ptr": [
+    3842
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00252e",
+   "offset": 9518,
+   "ptr": [
+    3854
+   ],
+   "jp": "迷惑をかけておらぬかと、これでも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002560",
+   "offset": 9568,
+   "ptr": [
+    3862
+   ],
+   "jp": "気にかけておりましたのでな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002588",
+   "offset": 9608,
+   "ptr": [
+    3870
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002590",
+   "offset": 9616,
+   "ptr": [
+    3892
+   ],
+   "jp": "はははっ、気持ちはわかります",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0025bc",
+   "offset": 9660,
+   "ptr": [
+    3906
+   ],
+   "jp": "ささ、こちらへ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0025d2",
+   "offset": 9682,
+   "ptr": [
+    3914
+   ],
+   "jp": "あの子が帰ってくるまで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0025f4",
+   "offset": 9716,
+   "ptr": [
+    3922
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0025fc",
+   "offset": 9724,
+   "ptr": [
+    3934
+   ],
+   "jp": "茶でも飲みつつ、話に花を咲かせましょう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002636",
+   "offset": 9782,
+   "ptr": [
+    3942
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00263e",
+   "offset": 9790,
+   "ptr": [
+    4006
+   ],
+   "jp": "島にいた時の薫華について",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002664",
+   "offset": 9828,
+   "ptr": [
+    4016
+   ],
+   "jp": "乙女としての薫華について",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00268a",
+   "offset": 9866,
+   "ptr": [
+    4058
+   ],
+   "jp": "島での薫華は‥‥‥まあ、なんというか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0026c2",
+   "offset": 9922,
+   "ptr": [
+    4066
+   ],
+   "jp": "小さな頃から変わり者扱いでしてな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0026f4",
+   "offset": 9972,
+   "ptr": [
+    4074
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0026fc",
+   "offset": 9980,
+   "ptr": [
+    4086
+   ],
+   "jp": "礼儀作法を学べということで、周りから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002734",
+   "offset": 10036,
+   "ptr": [
+    4094
+   ],
+   "jp": "半ば強引に、入門させられてきたのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00276c",
+   "offset": 10092,
+   "ptr": [
+    4102
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002774",
+   "offset": 10100,
+   "ptr": [
+    4124
+   ],
+   "jp": "変わり者、って‥‥‥今よりも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0027a2",
+   "offset": 10146,
+   "ptr": [
+    4138
+   ],
+   "jp": "ははは、何も変わっておりませぬよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0027d4",
+   "offset": 10196,
+   "ptr": [
+    4146
+   ],
+   "jp": "三つ子の時からずっと、あの調子でして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00280c",
+   "offset": 10252,
+   "ptr": [
+    4154
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002814",
+   "offset": 10260,
+   "ptr": [
+    4166
+   ],
+   "jp": "それはそれで、周りの大人からすれば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002848",
+   "offset": 10312,
+   "ptr": [
+    4174
+   ],
+   "jp": "厄介千万だったのでしょうな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002870",
+   "offset": 10352,
+   "ptr": [
+    4182
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002878",
+   "offset": 10360,
+   "ptr": [
+    4194
+   ],
+   "jp": "たしかに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00288e",
+   "offset": 10382,
+   "ptr": [
+    4208
+   ],
+   "jp": "ですが、わしは、すぐに気づきました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0028c2",
+   "offset": 10434,
+   "ptr": [
+    4216
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0028ca",
+   "offset": 10442,
+   "ptr": [
+    4228
+   ],
+   "jp": "あの子の奔放さは、持ち前の「器量」が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002902",
+   "offset": 10498,
+   "ptr": [
+    4236
+   ],
+   "jp": "並外れて大きいがゆえのことであって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002936",
+   "offset": 10550,
+   "ptr": [
+    4244
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00293e",
+   "offset": 10558,
+   "ptr": [
+    4256
+   ],
+   "jp": "無理にそれを削ったり、歪めたりしては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002976",
+   "offset": 10614,
+   "ptr": [
+    4264
+   ],
+   "jp": "おかしなことになってしまうだろう、と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0029ae",
+   "offset": 10670,
+   "ptr": [
+    4272
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0029b6",
+   "offset": 10678,
+   "ptr": [
+    4292
+   ],
+   "jp": "「器量」ですか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0029d6",
+   "offset": 10710,
+   "ptr": [
+    4314
+   ],
+   "jp": "左様、人としての「器量」です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002a02",
+   "offset": 10754,
+   "ptr": [
+    4322
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002a0a",
+   "offset": 10762,
+   "ptr": [
+    4334
+   ],
+   "jp": "あの子が「乙女」に選ばれたという事実が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002a44",
+   "offset": 10820,
+   "ptr": [
+    4342
+   ],
+   "jp": "その証拠と、わしは思うておりまする",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002a78",
+   "offset": 10872,
+   "ptr": [
+    4350
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002a80",
+   "offset": 10880,
+   "ptr": [
+    4370
+   ],
+   "jp": "なるほど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002a96",
+   "offset": 10902,
+   "ptr": [
+    4378
+   ],
+   "jp": "貴方は、それを見抜いて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002ab8",
+   "offset": 10936,
+   "ptr": [
+    4392
+   ],
+   "jp": "薫華を無理に型にはめず、最低限のしつけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002af2",
+   "offset": 10994,
+   "ptr": [
+    4400
+   ],
+   "jp": "だけをして、育ててくださったのですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002b2a",
+   "offset": 11050,
+   "ptr": [
+    4422
+   ],
+   "jp": "わしごときが、どうにかできる相手では",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002b62",
+   "offset": 11106,
+   "ptr": [
+    4430
+   ],
+   "jp": "ありませんでしたしな‥‥‥はっはっは！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002b9c",
+   "offset": 11164,
+   "ptr": [
+    4438
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002ba4",
+   "offset": 11172,
+   "ptr": [
+    4450
+   ],
+   "jp": "（薫華自身も言ってたように、この人は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002bdc",
+   "offset": 11228,
+   "ptr": [
+    4458
+   ],
+   "jp": "　本当にあいつの恩人なんだな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002c14",
+   "offset": 11284,
+   "ptr": [
+    4480
+   ],
+   "jp": "ありがとうございます、緋扇さま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002c42",
+   "offset": 11330,
+   "ptr": [
+    4494
+   ],
+   "jp": "いやいや、礼を言うのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002c64",
+   "offset": 11364,
+   "ptr": [
+    4502
+   ],
+   "jp": "こちらのほうですわい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002c84",
+   "offset": 11396,
+   "ptr": [
+    4510
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002c8c",
+   "offset": 11404,
+   "ptr": [
+    4534
+   ],
+   "jp": "それは、本当に難儀な旅でしたな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002cc4",
+   "offset": 11460,
+   "ptr": [
+    4542
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002ccc",
+   "offset": 11468,
+   "ptr": [
+    4554
+   ],
+   "jp": "わしが思うておったものより、はるかに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002d04",
+   "offset": 11524,
+   "ptr": [
+    4562
+   ],
+   "jp": "過酷な戦いだったと、思い知らされましたわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002d42",
+   "offset": 11586,
+   "ptr": [
+    4570
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002d4a",
+   "offset": 11594,
+   "ptr": [
+    4590
+   ],
+   "jp": "ええ‥‥‥ですが、その激戦の連続の中で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002d84",
+   "offset": 11652,
+   "ptr": [
+    4598
+   ],
+   "jp": "薫華の剣は、本当に頼りになりました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002db8",
+   "offset": 11704,
+   "ptr": [
+    4612
+   ],
+   "jp": "これも緋扇さまの指導あればこそ、ですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002df2",
+   "offset": 11762,
+   "ptr": [
+    4634
+   ],
+   "jp": "いや、それは違いまするぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002e18",
+   "offset": 11800,
+   "ptr": [
+    4642
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002e20",
+   "offset": 11808,
+   "ptr": [
+    4664
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002e28",
+   "offset": 11816,
+   "ptr": [
+    4678
+   ],
+   "jp": "あやつの剣は天性のもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002e4a",
+   "offset": 11850,
+   "ptr": [
+    4686
+   ],
+   "jp": "基本こそ、教えはしましたが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002e72",
+   "offset": 11890,
+   "ptr": [
+    4694
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002e7a",
+   "offset": 11898,
+   "ptr": [
+    4706
+   ],
+   "jp": "あとは無手勝流‥‥‥薫華自身の閃きで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002eb2",
+   "offset": 11954,
+   "ptr": [
+    4714
+   ],
+   "jp": "異風ながらも、あの強さを得たのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002ee6",
+   "offset": 12006,
+   "ptr": [
+    4722
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002eee",
+   "offset": 12014,
+   "ptr": [
+    4734
+   ],
+   "jp": "それって、いわゆる‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002f14",
+   "offset": 12052,
+   "ptr": [
+    4748
+   ],
+   "jp": "そう‥‥‥「天才」というやつですな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002f48",
+   "offset": 12104,
+   "ptr": [
+    4756
+   ],
+   "jp": "いや、むしろ「天然」というべきか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002f7a",
+   "offset": 12154,
+   "ptr": [
+    4764
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002f82",
+   "offset": 12162,
+   "ptr": [
+    4776
+   ],
+   "jp": "いずれにしろ、凡人が到達できる剣理では",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002fbc",
+   "offset": 12220,
+   "ptr": [
+    4784
+   ],
+   "jp": "ありませぬ　あやつ一代の剣でしょうな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002ff4",
+   "offset": 12276,
+   "ptr": [
+    4792
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_002ffc",
+   "offset": 12284,
+   "ptr": [
+    4814
+   ],
+   "jp": "（我が妻ながら‥‥‥とんでもない話だな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00303a",
+   "offset": 12346,
+   "ptr": [
+    4828
+   ],
+   "jp": "むしろ、わしが驚かされたのは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00306e",
+   "offset": 12398,
+   "ptr": [
+    4836
+   ],
+   "jp": "あやつが色恋沙汰に目覚めたことですな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0030a6",
+   "offset": 12454,
+   "ptr": [
+    4844
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0030ae",
+   "offset": 12462,
+   "ptr": [
+    4894
+   ],
+   "jp": "ぶふ‥‥‥っ！？　げほっ、げほっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0030e2",
+   "offset": 12514,
+   "ptr": [
+    4908
+   ],
+   "jp": "いやいや失敬、しかし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00310a",
+   "offset": 12554,
+   "ptr": [
+    4916
+   ],
+   "jp": "勇者殿も、その‥‥‥おわかりであろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003142",
+   "offset": 12610,
+   "ptr": [
+    4924
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00314a",
+   "offset": 12618,
+   "ptr": [
+    4946
+   ],
+   "jp": "まあ‥‥‥色気より食い気でしたからね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003182",
+   "offset": 12674,
+   "ptr": [
+    4954
+   ],
+   "jp": "あんまり、今も変わってませんけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0031b4",
+   "offset": 12724,
+   "ptr": [
+    4976
+   ],
+   "jp": "それは貴方さまが、常に一緒におられるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0031f2",
+   "offset": 12786,
+   "ptr": [
+    4984
+   ],
+   "jp": "こそでございましょう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003212",
+   "offset": 12818,
+   "ptr": [
+    4992
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00321a",
+   "offset": 12826,
+   "ptr": [
+    5004
+   ],
+   "jp": "さきほど、久方ぶりにあやつの顔を見て",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003252",
+   "offset": 12882,
+   "ptr": [
+    5012
+   ],
+   "jp": "わしは驚かされました‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00327a",
+   "offset": 12922,
+   "ptr": [
+    5020
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003282",
+   "offset": 12930,
+   "ptr": [
+    5032
+   ],
+   "jp": "異風ゆえに輪に交われず、心強きゆえに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0032ba",
+   "offset": 12986,
+   "ptr": [
+    5040
+   ],
+   "jp": "孤であることを、苦にもせなんだあの娘が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0032f4",
+   "offset": 13044,
+   "ptr": [
+    5048
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0032fc",
+   "offset": 13052,
+   "ptr": [
+    5060
+   ],
+   "jp": "貴方さまにぴたりと寄り添うて、じつに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003334",
+   "offset": 13108,
+   "ptr": [
+    5068
+   ],
+   "jp": "満ち足りた顔で笑うておった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003366",
+   "offset": 13158,
+   "ptr": [
+    5076
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00336e",
+   "offset": 13166,
+   "ptr": [
+    5088
+   ],
+   "jp": "島に留まっていたならば、あのような顔は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0033a8",
+   "offset": 13224,
+   "ptr": [
+    5096
+   ],
+   "jp": "生涯得られなかったやもしれませぬ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0033da",
+   "offset": 13274,
+   "ptr": [
+    5104
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0033e2",
+   "offset": 13282,
+   "ptr": [
+    5124
+   ],
+   "jp": "そんな‥‥‥買いかぶりですよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003416",
+   "offset": 13334,
+   "ptr": [
+    5146
+   ],
+   "jp": "いいえ、わしは本当に安堵したのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00344a",
+   "offset": 13386,
+   "ptr": [
+    5154
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003452",
+   "offset": 13394,
+   "ptr": [
+    5174
+   ],
+   "jp": "あの子を受け入れてくださって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00347e",
+   "offset": 13438,
+   "ptr": [
+    5182
+   ],
+   "jp": "ありがとうございます、勇者殿",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0034aa",
+   "offset": 13482,
+   "ptr": [
+    5190
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0034b2",
+   "offset": 13490,
+   "ptr": [
+    5218
+   ],
+   "jp": "緋扇さま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0034c8",
+   "offset": 13512,
+   "ptr": [
+    5232
+   ],
+   "jp": "薫華はたしかに「大器」でござりました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003500",
+   "offset": 13568,
+   "ptr": [
+    5240
+   ],
+   "jp": "この島程度では、とても満たせぬほどに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003538",
+   "offset": 13624,
+   "ptr": [
+    5248
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003540",
+   "offset": 13632,
+   "ptr": [
+    5260
+   ],
+   "jp": "ですから、わしは「乙女」として島を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003574",
+   "offset": 13684,
+   "ptr": [
+    5268
+   ],
+   "jp": "出ることを、止めようとは思わなんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0035a8",
+   "offset": 13736,
+   "ptr": [
+    5276
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0035b0",
+   "offset": 13744,
+   "ptr": [
+    5288
+   ],
+   "jp": "が、同時に不安でもあったのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0035de",
+   "offset": 13790,
+   "ptr": [
+    5296
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0035e6",
+   "offset": 13798,
+   "ptr": [
+    5308
+   ],
+   "jp": "あの「大器」を満たすものが、果たして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00361e",
+   "offset": 13854,
+   "ptr": [
+    5316
+   ],
+   "jp": "あの子を幸せにするものであるか否かを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003656",
+   "offset": 13910,
+   "ptr": [
+    5324
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00365e",
+   "offset": 13918,
+   "ptr": [
+    5346
+   ],
+   "jp": "‥‥‥！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00366c",
+   "offset": 13932,
+   "ptr": [
+    5360
+   ],
+   "jp": "魔①との死闘の日々をくぐり抜けて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00369e",
+   "offset": 13982,
+   "ptr": [
+    5368
+   ],
+   "jp": "貴方という良人を得て、妻となって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0036d0",
+   "offset": 14032,
+   "ptr": [
+    5376
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0036d8",
+   "offset": 14040,
+   "ptr": [
+    5388
+   ],
+   "jp": "あの子は、輝きに満ちておりました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00370a",
+   "offset": 14090,
+   "ptr": [
+    5396
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003712",
+   "offset": 14098,
+   "ptr": [
+    5408
+   ],
+   "jp": "レイン殿‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003728",
+   "offset": 14120,
+   "ptr": [
+    5416
+   ],
+   "jp": "貴方が満たしてくれたのじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00375a",
+   "offset": 14170,
+   "ptr": [
+    5424
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003762",
+   "offset": 14178,
+   "ptr": [
+    5446
+   ],
+   "jp": "そんな！？　満たしてもらってるのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003796",
+   "offset": 14230,
+   "ptr": [
+    5454
+   ],
+   "jp": "むしろ、俺のほうですよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0037be",
+   "offset": 14270,
+   "ptr": [
+    5468
+   ],
+   "jp": "それは貴方が、あの子以上の「大器」で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0037f6",
+   "offset": 14326,
+   "ptr": [
+    5476
+   ],
+   "jp": "あったがゆえのこと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00381c",
+   "offset": 14364,
+   "ptr": [
+    5484
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003824",
+   "offset": 14372,
+   "ptr": [
+    5504
+   ],
+   "jp": "「琴瑟相和す」‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003844",
+   "offset": 14404,
+   "ptr": [
+    5512
+   ],
+   "jp": "ゆえに、合して妙音を響かせるのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003878",
+   "offset": 14456,
+   "ptr": [
+    5520
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003880",
+   "offset": 14464,
+   "ptr": [
+    5540
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003894",
+   "offset": 14484,
+   "ptr": [
+    5554
+   ],
+   "jp": "どうぞ、よろしく添うてやってくだされ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0038cc",
+   "offset": 14540,
+   "ptr": [
+    5562
+   ],
+   "jp": "定めの時が来る、その時まで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0038fe",
+   "offset": 14590,
+   "ptr": [
+    5570
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003906",
+   "offset": 14598,
+   "ptr": [
+    5590
+   ],
+   "jp": "お頼み申します",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00391c",
+   "offset": 14620,
+   "ptr": [
+    5598
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003924",
+   "offset": 14628,
+   "ptr": [
+    5626
+   ],
+   "jp": "わかりました、緋扇さま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003946",
+   "offset": 14662,
+   "ptr": [
+    5640
+   ],
+   "jp": "今のお言葉、しかと胸に刻んでおきます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00397e",
+   "offset": 14718,
+   "ptr": [
+    5690
+   ],
+   "jp": "うにゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003992",
+   "offset": 14738,
+   "ptr": [
+    5698
+   ],
+   "jp": "見つからないのだぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0039b8",
+   "offset": 14776,
+   "ptr": [
+    5712
+   ],
+   "jp": "もうやめよ、薫華",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0039d2",
+   "offset": 14802,
+   "ptr": [
+    5720
+   ],
+   "jp": "彩華には、わしから、よう言うておく",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003a06",
+   "offset": 14854,
+   "ptr": [
+    5728
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003a0e",
+   "offset": 14862,
+   "ptr": [
+    5740
+   ],
+   "jp": "そなたらが発つまでに、必ず顔を見せて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003a46",
+   "offset": 14918,
+   "ptr": [
+    5748
+   ],
+   "jp": "ご挨拶をするように‥‥‥とな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003a72",
+   "offset": 14962,
+   "ptr": [
+    5756
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003a7a",
+   "offset": 14970,
+   "ptr": [
+    5776
+   ],
+   "jp": "うん、よろしく頼むのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003a9c",
+   "offset": 15004,
+   "ptr": [
+    5790
+   ],
+   "jp": "ささ、婿殿にくつろいでいただけるよう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003ad4",
+   "offset": 15060,
+   "ptr": [
+    5798
+   ],
+   "jp": "馴染みの宿に部屋をとってあります",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003b06",
+   "offset": 15110,
+   "ptr": [
+    5806
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003b0e",
+   "offset": 15118,
+   "ptr": [
+    5818
+   ],
+   "jp": "この島のもてなしを、存分に楽しんで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003b42",
+   "offset": 15170,
+   "ptr": [
+    5826
+   ],
+   "jp": "魂の疲れを癒していってくだされ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003b70",
+   "offset": 15216,
+   "ptr": [
+    5834
+   ],
+   "jp": "緋扇",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003b78",
+   "offset": 15224,
+   "ptr": [
+    5846
+   ],
+   "jp": "ありがとうございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003b98",
+   "offset": 15256,
+   "ptr": [
+    5912
+   ],
+   "jp": "島の宿屋に泊まるのって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003bba",
+   "offset": 15290,
+   "ptr": [
+    5920
+   ],
+   "jp": "薫華も初めてだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003bd4",
+   "offset": 15316,
+   "ptr": [
+    5942
+   ],
+   "jp": "わ～、こんな風になってるのか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003c08",
+   "offset": 15368,
+   "ptr": [
+    5950
+   ],
+   "jp": "面白ーい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003c18",
+   "offset": 15384,
+   "ptr": [
+    5972
+   ],
+   "jp": "ああ、そうだよな　地元だもんな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003c46",
+   "offset": 15430,
+   "ptr": [
+    5980
+   ],
+   "jp": "泊まったことがなくて当たり前か",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003c74",
+   "offset": 15476,
+   "ptr": [
+    6002
+   ],
+   "jp": "そろそろ　夕食をお運びしましょうか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003ca8",
+   "offset": 15528,
+   "ptr": [
+    6010
+   ],
+   "jp": "仲居",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003cb0",
+   "offset": 15536,
+   "ptr": [
+    6038
+   ],
+   "jp": "そうしてもらえますか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003cd0",
+   "offset": 15568,
+   "ptr": [
+    6060
+   ],
+   "jp": "新婚さんですから、お飲み物をサービスして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003d0e",
+   "offset": 15630,
+   "ptr": [
+    6068
+   ],
+   "jp": "おきますね‥‥‥むふふふ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003d34",
+   "offset": 15668,
+   "ptr": [
+    6076
+   ],
+   "jp": "仲居",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003d3c",
+   "offset": 15676,
+   "ptr": [
+    6104
+   ],
+   "jp": "うにゃ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003d4a",
+   "offset": 15690,
+   "ptr": [
+    6136
+   ],
+   "jp": "新婚夫婦が珍しいのかな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003d6c",
+   "offset": 15724,
+   "ptr": [
+    6168
+   ],
+   "jp": "薫華、お腹空いたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003d88",
+   "offset": 15752,
+   "ptr": [
+    6176
+   ],
+   "jp": "夕食楽しみだな～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003da4",
+   "offset": 15780,
+   "ptr": [
+    6246
+   ],
+   "jp": "ん‥‥‥あははっ、体が熱～い‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003dd8",
+   "offset": 15832,
+   "ptr": [
+    6268
+   ],
+   "jp": "お、おい、飲み過ぎじゃないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003e0a",
+   "offset": 15882,
+   "ptr": [
+    6282
+   ],
+   "jp": "（このお茶、なんだか独特の香りが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003e3c",
+   "offset": 15932,
+   "ptr": [
+    6290
+   ],
+   "jp": "　これって‥‥‥薬草なのか？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003e6a",
+   "offset": 15978,
+   "ptr": [
+    6322
+   ],
+   "jp": "そんなことないよ‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003e90",
+   "offset": 16016,
+   "ptr": [
+    6330
+   ],
+   "jp": "おいしいし‥‥‥何だか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003ebc",
+   "offset": 16060,
+   "ptr": [
+    6352
+   ],
+   "jp": "身体が火照って‥‥‥にゃははっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003eee",
+   "offset": 16110,
+   "ptr": [
+    6360
+   ],
+   "jp": "いい気持ちだニャあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003f14",
+   "offset": 16148,
+   "ptr": [
+    6392
+   ],
+   "jp": "お、おいっ！？　薫華っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003f3c",
+   "offset": 16188,
+   "ptr": [
+    6528
+   ],
+   "jp": "熱うぃからぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003f5c",
+   "offset": 16220,
+   "ptr": [
+    6536
+   ],
+   "jp": "脱ぐうぅ～っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003f72",
+   "offset": 16242,
+   "ptr": [
+    6558
+   ],
+   "jp": "わーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003f82",
+   "offset": 16258,
+   "ptr": [
+    6572
+   ],
+   "jp": "（お茶なのに‥‥‥完全に酔っ払ってる！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003fc0",
+   "offset": 16320,
+   "ptr": [
+    6580
+   ],
+   "jp": "　てか、この反応、もしや‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_003ff2",
+   "offset": 16370,
+   "ptr": [
+    6594
+   ],
+   "jp": "（これって「マタタビ」が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004018",
+   "offset": 16408,
+   "ptr": [
+    6602
+   ],
+   "jp": "　入ってるのか！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004038",
+   "offset": 16440,
+   "ptr": [
+    6624
+   ],
+   "jp": "うにゃあぁ～ん♪　ごろごろごろ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004070",
+   "offset": 16496,
+   "ptr": [
+    6632
+   ],
+   "jp": "ごろにゃああぁァ‥‥‥ん③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004098",
+   "offset": 16536,
+   "ptr": [
+    6654
+   ],
+   "jp": "ちょ、着物を直せっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0040ba",
+   "offset": 16570,
+   "ptr": [
+    6662
+   ],
+   "jp": "す、スリスリしてくるなぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0040ec",
+   "offset": 16620,
+   "ptr": [
+    6684
+   ],
+   "jp": "ねえ、レイン‥‥‥もっと、欲しいよぉ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004124",
+   "offset": 16676,
+   "ptr": [
+    6692
+   ],
+   "jp": "もっとぉ、ちょうだぁい‥‥‥③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004152",
+   "offset": 16722,
+   "ptr": [
+    6714
+   ],
+   "jp": "うあ、あぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00416e",
+   "offset": 16750,
+   "ptr": [
+    6728
+   ],
+   "jp": "（あの薫華が、なんて強烈な色気を‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0041ac",
+   "offset": 16812,
+   "ptr": [
+    6742
+   ],
+   "jp": "（クラクラしてきた‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0041d4",
+   "offset": 16852,
+   "ptr": [
+    6764
+   ],
+   "jp": "一緒にぃ、気持ちよくなろぉ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004200",
+   "offset": 16896,
+   "ptr": [
+    6772
+   ],
+   "jp": "にゃははははははは‥‥‥っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00422c",
+   "offset": 16940,
+   "ptr": [
+    6860
+   ],
+   "jp": "う‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00423c",
+   "offset": 16956,
+   "ptr": [
+    6874
+   ],
+   "jp": "おはようございます　食器を片付けに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004270",
+   "offset": 17008,
+   "ptr": [
+    6882
+   ],
+   "jp": "来ましたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004280",
+   "offset": 17024,
+   "ptr": [
+    6890
+   ],
+   "jp": "仲居",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004288",
+   "offset": 17032,
+   "ptr": [
+    6910
+   ],
+   "jp": "んーっ、にゃむにゃむ‥‥‥っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0042b6",
+   "offset": 17078,
+   "ptr": [
+    6934
+   ],
+   "jp": "あ‥‥‥その‥‥‥こ、これは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0042ee",
+   "offset": 17134,
+   "ptr": [
+    6948
+   ],
+   "jp": "むふふ、昨夜はお楽しみでしたね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004320",
+   "offset": 17184,
+   "ptr": [
+    6956
+   ],
+   "jp": "仲居",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004328",
+   "offset": 17192,
+   "ptr": [
+    6978
+   ],
+   "jp": "なっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004336",
+   "offset": 17206,
+   "ptr": [
+    6992
+   ],
+   "jp": "あのお飲み物、ネオコロムの女の子なら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00436e",
+   "offset": 17262,
+   "ptr": [
+    7000
+   ],
+   "jp": "み～んな、メロメロですからねぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0043a6",
+   "offset": 17318,
+   "ptr": [
+    7008
+   ],
+   "jp": "仲居",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0043ae",
+   "offset": 17326,
+   "ptr": [
+    7020
+   ],
+   "jp": "夜もバッチリですよ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0043ce",
+   "offset": 17358,
+   "ptr": [
+    7028
+   ],
+   "jp": "オホホホホ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0043e8",
+   "offset": 17384,
+   "ptr": [
+    7036
+   ],
+   "jp": "仲居",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0043f0",
+   "offset": 17392,
+   "ptr": [
+    7058
+   ],
+   "jp": "（あ、あんたの企みだったのか‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004428",
+   "offset": 17448,
+   "ptr": [
+    7072
+   ],
+   "jp": "早いところお孫さんの顔を、ご両親に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00445c",
+   "offset": 17500,
+   "ptr": [
+    7080
+   ],
+   "jp": "見せてあげなくちゃですものね♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00448a",
+   "offset": 17546,
+   "ptr": [
+    7088
+   ],
+   "jp": "仲居",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004492",
+   "offset": 17554,
+   "ptr": [
+    7100
+   ],
+   "jp": "いや、俺たち‥‥‥妻の実家まで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0044c0",
+   "offset": 17600,
+   "ptr": [
+    7108
+   ],
+   "jp": "妊娠報告に来たんですけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_0044ee",
+   "offset": 17646,
+   "ptr": [
+    7122
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004502",
+   "offset": 17666,
+   "ptr": [
+    7130
+   ],
+   "jp": "仲居",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00450a",
+   "offset": 17674,
+   "ptr": [
+    7142
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_00451e",
+   "offset": 17694,
+   "ptr": [
+    7164
+   ],
+   "jp": "おほほほっ♪　ごゆっくりぃ～っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004550",
+   "offset": 17744,
+   "ptr": [
+    7172
+   ],
+   "jp": "仲居",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm327_004558",
+   "offset": 17752,
+   "ptr": [
+    7194
+   ],
+   "jp": "笑ってごまかして、逃げるなぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "sources": [
+  "00.DAT[209]"
+ ],
+ "pool": 3370,
+ "entries": [
+  {
+   "id": "vm209_000d2c",
+   "offset": 3372,
+   "ptr": [
+    2408
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000d58",
+   "offset": 3416,
+   "ptr": [
+    2436
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000d86",
+   "offset": 3462,
+   "ptr": [
+    2464
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000dac",
+   "offset": 3500,
+   "ptr": [
+    2492
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000dda",
+   "offset": 3546,
+   "ptr": [
+    2522
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000e08",
+   "offset": 3592,
+   "ptr": [
+    2552
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000e2e",
+   "offset": 3630,
+   "ptr": [
+    2582
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000e5c",
+   "offset": 3676,
+   "ptr": [
+    2670
+   ],
+   "jp": "（うーん、早起きはやっぱり気分がいいな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000e96",
+   "offset": 3734,
+   "ptr": [
+    2678
+   ],
+   "jp": "　静かな空気が心地いい‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000ec4",
+   "offset": 3780,
+   "ptr": [
+    2692
+   ],
+   "jp": "（って、あれ？　薫華の部屋のドア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000efe",
+   "offset": 3838,
+   "ptr": [
+    2700
+   ],
+   "jp": "　開けっ放しになってるぞ？？？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000f30",
+   "offset": 3888,
+   "ptr": [
+    2780
+   ],
+   "jp": "‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000f3a",
+   "offset": 3898,
+   "ptr": [
+    2794
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000f4e",
+   "offset": 3918,
+   "ptr": [
+    2836
+   ],
+   "jp": "‥‥‥せりゃああああぁァッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000f7c",
+   "offset": 3964,
+   "ptr": [
+    2868
+   ],
+   "jp": "せいッ！　りゃっ！　はッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000fa4",
+   "offset": 4004,
+   "ptr": [
+    2876
+   ],
+   "jp": "‥‥‥とりゃあアァァーーッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000fd2",
+   "offset": 4050,
+   "ptr": [
+    2890
+   ],
+   "jp": "（すごい‥‥‥普段の薫華とは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_000ffe",
+   "offset": 4094,
+   "ptr": [
+    2898
+   ],
+   "jp": "　まるで別人じゃないか‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_00102c",
+   "offset": 4140,
+   "ptr": [
+    2952
+   ],
+   "jp": "ふぅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_00103c",
+   "offset": 4156,
+   "ptr": [
+    2990
+   ],
+   "jp": "うにゃ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_00104c",
+   "offset": 4172,
+   "ptr": [
+    3004
+   ],
+   "jp": "すごいな、薫華",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_001062",
+   "offset": 4194,
+   "ptr": [
+    3012
+   ],
+   "jp": "つい見とれちまったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_001082",
+   "offset": 4226,
+   "ptr": [
+    3026
+   ],
+   "jp": "いつもこんな風に、しっかり朝稽古を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_0010b6",
+   "offset": 4278,
+   "ptr": [
+    3034
+   ],
+   "jp": "していたんだなあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_0010d8",
+   "offset": 4312,
+   "ptr": [
+    3066
+   ],
+   "jp": "にゃ、にゃははは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_0010fe",
+   "offset": 4350,
+   "ptr": [
+    3074
+   ],
+   "jp": "なんか、恥ずかしいでござるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_00112a",
+   "offset": 4394,
+   "ptr": [
+    3096
+   ],
+   "jp": "稽古だけはちゃんとしないと、必要な時に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_001164",
+   "offset": 4452,
+   "ptr": [
+    3104
+   ],
+   "jp": "身体が動いてくれなくなっちゃうから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_001198",
+   "offset": 4504,
+   "ptr": [
+    3118
+   ],
+   "jp": "怠けたらあっという間に錆びついちゃうし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_0011d2",
+   "offset": 4562,
+   "ptr": [
+    3126
+   ],
+   "jp": "最低限のことはしなくちゃなのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_001200",
+   "offset": 4608,
+   "ptr": [
+    3140
+   ],
+   "jp": "それもお師匠さまの教えかい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_00122c",
+   "offset": 4652,
+   "ptr": [
+    3154
+   ],
+   "jp": "うん‥‥‥でも、やかましかったのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_001260",
+   "offset": 4704,
+   "ptr": [
+    3162
+   ],
+   "jp": "妹弟子のほうかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_00127c",
+   "offset": 4732,
+   "ptr": [
+    3176
+   ],
+   "jp": "妹弟子って‥‥‥姉弟子のほうが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_0012aa",
+   "offset": 4778,
+   "ptr": [
+    3184
+   ],
+   "jp": "怒られてたってことなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_0012d2",
+   "offset": 4818,
+   "ptr": [
+    3216
+   ],
+   "jp": "にゃはははははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_0012f4",
+   "offset": 4852,
+   "ptr": [
+    3252
+   ],
+   "jp": "お腹が鳴ったから‥‥‥今日はオシマイ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_00132e",
+   "offset": 4910,
+   "ptr": [
+    3260
+   ],
+   "jp": "運動すると、美味しく食べられるのだ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_001366",
+   "offset": 4966,
+   "ptr": [
+    3274
+   ],
+   "jp": "もう、市も開いてる頃だしな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_00138e",
+   "offset": 5006,
+   "ptr": [
+    3282
+   ],
+   "jp": "よし、今日は俺がおごってやるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm209_0013bc",
+   "offset": 5052,
+   "ptr": [
+    3314
+   ],
+   "jp": "やった～～～～～～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

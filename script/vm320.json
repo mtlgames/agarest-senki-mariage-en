@@ -1,0 +1,668 @@
+{
+ "sources": [
+  "00.DAT[320]"
+ ],
+ "pool": 3126,
+ "entries": [
+  {
+   "id": "vm320_000c38",
+   "offset": 3128,
+   "ptr": [
+    2138
+   ],
+   "jp": "随分と買いこんだけど、これで終わりか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000c72",
+   "offset": 3186,
+   "ptr": [
+    2160
+   ],
+   "jp": "んーん、まだだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000c8c",
+   "offset": 3212,
+   "ptr": [
+    2168
+   ],
+   "jp": "新しいシーツも買わなくっちゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000cb8",
+   "offset": 3256,
+   "ptr": [
+    2182
+   ],
+   "jp": "そうだった！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000ccc",
+   "offset": 3276,
+   "ptr": [
+    2196
+   ],
+   "jp": "（寝ぼけた薫華が、引っ掻いてダメに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000d00",
+   "offset": 3328,
+   "ptr": [
+    2204
+   ],
+   "jp": "　しちゃったんだよなあ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000d2e",
+   "offset": 3374,
+   "ptr": [
+    2218
+   ],
+   "jp": "けど、予算オーバーしてないか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000d5c",
+   "offset": 3420,
+   "ptr": [
+    2240
+   ],
+   "jp": "だいじょーぶ！　ちょっと待ってて♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000d90",
+   "offset": 3472,
+   "ptr": [
+    2270
+   ],
+   "jp": "あ、おい‥‥‥！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000dac",
+   "offset": 3500,
+   "ptr": [
+    2284
+   ],
+   "jp": "（ずっとあの調子で、さっさと買って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000de0",
+   "offset": 3552,
+   "ptr": [
+    2292
+   ],
+   "jp": "　戻ってくるんだよなあ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000e06",
+   "offset": 3590,
+   "ptr": [
+    2306
+   ],
+   "jp": "（まさか‥‥‥勝手に持ってきてるとか！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000e46",
+   "offset": 3654,
+   "ptr": [
+    2372
+   ],
+   "jp": "くっださいなぁーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000e66",
+   "offset": 3686,
+   "ptr": [
+    2394
+   ],
+   "jp": "おや、お嬢ちゃん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000e80",
+   "offset": 3712,
+   "ptr": [
+    2402
+   ],
+   "jp": "ひとりで買い物かい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000ea0",
+   "offset": 3744,
+   "ptr": [
+    2410
+   ],
+   "jp": "商人",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000ea8",
+   "offset": 3752,
+   "ptr": [
+    2430
+   ],
+   "jp": "うん、そーだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000ebe",
+   "offset": 3774,
+   "ptr": [
+    2438
+   ],
+   "jp": "新しいシーツが欲しいのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000ee4",
+   "offset": 3812,
+   "ptr": [
+    2452
+   ],
+   "jp": "ちっちゃいのに、そんなものまで買いに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000f1c",
+   "offset": 3868,
+   "ptr": [
+    2460
+   ],
+   "jp": "来るなんて、エライねぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000f48",
+   "offset": 3912,
+   "ptr": [
+    2468
+   ],
+   "jp": "商人",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000f50",
+   "offset": 3920,
+   "ptr": [
+    2480
+   ],
+   "jp": "はい、これだけで足りる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000f76",
+   "offset": 3958,
+   "ptr": [
+    2494
+   ],
+   "jp": "う‥‥‥っ、こいつは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000f9e",
+   "offset": 3998,
+   "ptr": [
+    2502
+   ],
+   "jp": "商人",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000fa6",
+   "offset": 4006,
+   "ptr": [
+    2524
+   ],
+   "jp": "‥‥‥ダメ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000fba",
+   "offset": 4026,
+   "ptr": [
+    2538
+   ],
+   "jp": "うむむむ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000fd0",
+   "offset": 4048,
+   "ptr": [
+    2546
+   ],
+   "jp": "商人",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_000fd8",
+   "offset": 4056,
+   "ptr": [
+    2558
+   ],
+   "jp": "破いちゃったのは薫華だから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001000",
+   "offset": 4096,
+   "ptr": [
+    2566
+   ],
+   "jp": "買えないと、困るのだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001028",
+   "offset": 4136,
+   "ptr": [
+    2580
+   ],
+   "jp": "‥‥‥わかった、特別にオマケだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_00105a",
+   "offset": 4186,
+   "ptr": [
+    2588
+   ],
+   "jp": "商人",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001062",
+   "offset": 4194,
+   "ptr": [
+    2628
+   ],
+   "jp": "わぁーい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001072",
+   "offset": 4210,
+   "ptr": [
+    2636
+   ],
+   "jp": "おじさん、ありがとうっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001098",
+   "offset": 4248,
+   "ptr": [
+    2686
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_0010ac",
+   "offset": 4268,
+   "ptr": [
+    2700
+   ],
+   "jp": "あ、レイン③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_0010c0",
+   "offset": 4288,
+   "ptr": [
+    2708
+   ],
+   "jp": "心配で見に来てくれたの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_0010e6",
+   "offset": 4326,
+   "ptr": [
+    2722
+   ],
+   "jp": "もしかして、今まで買ったものも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001114",
+   "offset": 4372,
+   "ptr": [
+    2730
+   ],
+   "jp": "全部、オマケしてもらったのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001142",
+   "offset": 4418,
+   "ptr": [
+    2754
+   ],
+   "jp": "うん、そーだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_00115c",
+   "offset": 4444,
+   "ptr": [
+    2762
+   ],
+   "jp": "にゃははっ、買い物上手なのだ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_00118a",
+   "offset": 4490,
+   "ptr": [
+    2776
+   ],
+   "jp": "いや、あれは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_0011a6",
+   "offset": 4518,
+   "ptr": [
+    2784
+   ],
+   "jp": "反則というか、なんというか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_0011ce",
+   "offset": 4558,
+   "ptr": [
+    2814
+   ],
+   "jp": "にゃんで？　薫華からは、オマケして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001202",
+   "offset": 4610,
+   "ptr": [
+    2822
+   ],
+   "jp": "ほしいって、おねだりしてないよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001234",
+   "offset": 4660,
+   "ptr": [
+    2836
+   ],
+   "jp": "それに、ちゃあんと儲けの出る程度の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001268",
+   "offset": 4712,
+   "ptr": [
+    2844
+   ],
+   "jp": "金額は、最初っから見せてるのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001296",
+   "offset": 4758,
+   "ptr": [
+    2858
+   ],
+   "jp": "え！？　適当じゃなかったのか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_0012c8",
+   "offset": 4808,
+   "ptr": [
+    2880
+   ],
+   "jp": "お店屋さんだって、お仕事だもん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_0012f6",
+   "offset": 4854,
+   "ptr": [
+    2888
+   ],
+   "jp": "損をさせたら、かわいそうだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001322",
+   "offset": 4898,
+   "ptr": [
+    2902
+   ],
+   "jp": "は、ははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_00133c",
+   "offset": 4924,
+   "ptr": [
+    2916
+   ],
+   "jp": "はい、おつりは返すね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_00135e",
+   "offset": 4958,
+   "ptr": [
+    2924
+   ],
+   "jp": "そんでもって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_00137a",
+   "offset": 4986,
+   "ptr": [
+    2948
+   ],
+   "jp": "上手にお買い物できたご褒美に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_0013a6",
+   "offset": 5030,
+   "ptr": [
+    2956
+   ],
+   "jp": "チョコバナナ‥‥‥買って③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_0013ce",
+   "offset": 5070,
+   "ptr": [
+    2970
+   ],
+   "jp": "ああ、ほら‥‥‥買っておいで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_0013fa",
+   "offset": 5114,
+   "ptr": [
+    3012
+   ],
+   "jp": "わーい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001408",
+   "offset": 5128,
+   "ptr": [
+    3042
+   ],
+   "jp": "（なるほど‥‥‥薫華の金銭感覚って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_00143c",
+   "offset": 5180,
+   "ptr": [
+    3050
+   ],
+   "jp": "　このために磨かれてきたのか‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_001474",
+   "offset": 5236,
+   "ptr": [
+    3064
+   ],
+   "jp": "頼もしいんだか、恐ろしいんだか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm320_0014a2",
+   "offset": 5282,
+   "ptr": [
+    3072
+   ],
+   "jp": "侮りがたし‥‥‥我が妻よ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

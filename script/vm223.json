@@ -1,0 +1,503 @@
+{
+ "sources": [
+  "00.DAT[223]"
+ ],
+ "pool": 3434,
+ "entries": [
+  {
+   "id": "vm223_000d6c",
+   "offset": 3436,
+   "ptr": [
+    2444
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000d98",
+   "offset": 3480,
+   "ptr": [
+    2472
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000dc6",
+   "offset": 3526,
+   "ptr": [
+    2500
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000dec",
+   "offset": 3564,
+   "ptr": [
+    2528
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000e1a",
+   "offset": 3610,
+   "ptr": [
+    2558
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000e48",
+   "offset": 3656,
+   "ptr": [
+    2588
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000e6e",
+   "offset": 3694,
+   "ptr": [
+    2618
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000e9c",
+   "offset": 3740,
+   "ptr": [
+    2714
+   ],
+   "jp": "パニーニャ‥‥‥って、留守か",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000ec8",
+   "offset": 3784,
+   "ptr": [
+    2742
+   ],
+   "jp": "また外で稽古でもしてるのかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000ef6",
+   "offset": 3830,
+   "ptr": [
+    2808
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000f0a",
+   "offset": 3850,
+   "ptr": [
+    2822
+   ],
+   "jp": "（いたいた‥‥‥ちゃんと声をかけ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000f48",
+   "offset": 3912,
+   "ptr": [
+    2864
+   ],
+   "jp": "こぉんにゃろぉーっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000f6a",
+   "offset": 3946,
+   "ptr": [
+    2878
+   ],
+   "jp": "！？！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000f7e",
+   "offset": 3966,
+   "ptr": [
+    2910
+   ],
+   "jp": "ふぅ‥‥‥って、あら、レイン？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000fac",
+   "offset": 4012,
+   "ptr": [
+    2924
+   ],
+   "jp": "ななっ、なんなんだ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_000fce",
+   "offset": 4046,
+   "ptr": [
+    2932
+   ],
+   "jp": "いったい、なにがどうしたんだよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_001002",
+   "offset": 4098,
+   "ptr": [
+    2954
+   ],
+   "jp": "落ち着いてってば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_00101c",
+   "offset": 4124,
+   "ptr": [
+    2962
+   ],
+   "jp": "別に、おかしくなってないから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_001048",
+   "offset": 4168,
+   "ptr": [
+    2986
+   ],
+   "jp": "ちょっとね、ストレス解消してただけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_00107c",
+   "offset": 4220,
+   "ptr": [
+    2994
+   ],
+   "jp": "見られたのは、恥ずかしいけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_0010b0",
+   "offset": 4272,
+   "ptr": [
+    3008
+   ],
+   "jp": "ま、レインならいいや",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_0010d0",
+   "offset": 4304,
+   "ptr": [
+    3058
+   ],
+   "jp": "昔っからの習慣なのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_0010f0",
+   "offset": 4336,
+   "ptr": [
+    3066
+   ],
+   "jp": "イライラムカムカしちゃった時は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_00111e",
+   "offset": 4382,
+   "ptr": [
+    3080
+   ],
+   "jp": "大声をあげて、発散してたの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_001146",
+   "offset": 4422,
+   "ptr": [
+    3104
+   ],
+   "jp": "イヤなことは全部、空に向かって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_001174",
+   "offset": 4468,
+   "ptr": [
+    3112
+   ],
+   "jp": "ぶん投げちゃえ～っ！　‥‥‥ってね♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_0011ac",
+   "offset": 4524,
+   "ptr": [
+    3126
+   ],
+   "jp": "ははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_0011c0",
+   "offset": 4544,
+   "ptr": [
+    3140
+   ],
+   "jp": "森の奥とかならともかく、さすがに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_0011f2",
+   "offset": 4594,
+   "ptr": [
+    3148
+   ],
+   "jp": "ここじゃ無理もあったみたいね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_00121e",
+   "offset": 4638,
+   "ptr": [
+    3162
+   ],
+   "jp": "そんなにもストレスを感じてたのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_001252",
+   "offset": 4690,
+   "ptr": [
+    3184
+   ],
+   "jp": "ううん、みんなのことじゃないから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_001284",
+   "offset": 4740,
+   "ptr": [
+    3192
+   ],
+   "jp": "余計な心配はしなくていいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_0012ac",
+   "offset": 4780,
+   "ptr": [
+    3206
+   ],
+   "jp": "自分が不甲斐ないなあって、悔しくてね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_0012e4",
+   "offset": 4836,
+   "ptr": [
+    3238
+   ],
+   "jp": "あーあ‥‥‥ほんと、恥ずかしいトコ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_001318",
+   "offset": 4888,
+   "ptr": [
+    3246
+   ],
+   "jp": "ばかり、レインには見られてるなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_00134a",
+   "offset": 4938,
+   "ptr": [
+    3260
+   ],
+   "jp": "いいさ、別に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_00135e",
+   "offset": 4958,
+   "ptr": [
+    3268
+   ],
+   "jp": "誰にも言ったりしないし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_001380",
+   "offset": 4992,
+   "ptr": [
+    3290
+   ],
+   "jp": "それに俺は、パニーニャの完璧な部分",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_0013b4",
+   "offset": 5044,
+   "ptr": [
+    3298
+   ],
+   "jp": "だけしか、興味がないわけじゃないしさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_0013ec",
+   "offset": 5100,
+   "ptr": [
+    3312
+   ],
+   "jp": "レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_001400",
+   "offset": 5120,
+   "ptr": [
+    3326
+   ],
+   "jp": "大声あげるのもいいけど、きつい時は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_001434",
+   "offset": 5172,
+   "ptr": [
+    3334
+   ],
+   "jp": "俺に愚痴をこぼしたっていいんだぜ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_001466",
+   "offset": 5222,
+   "ptr": [
+    3348
+   ],
+   "jp": "「勇者」だって「乙女」を助けたいん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_00149a",
+   "offset": 5274,
+   "ptr": [
+    3356
+   ],
+   "jp": "だから‥‥‥な？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm223_0014b4",
+   "offset": 5300,
+   "ptr": [
+    3378
+   ],
+   "jp": "うん‥‥‥ありがと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

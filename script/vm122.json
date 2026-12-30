@@ -1,0 +1,1449 @@
+{
+ "sources": [
+  "00.DAT[122]"
+ ],
+ "pool": 6200,
+ "entries": [
+  {
+   "id": "vm122_00183a",
+   "offset": 6202,
+   "ptr": [
+    280
+   ],
+   "jp": "クエストを達成しました！",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001860",
+   "offset": 6240,
+   "ptr": [
+    338
+   ],
+   "jp": "「材料調達依頼２」",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00187c",
+   "offset": 6268,
+   "ptr": [
+    368
+   ],
+   "jp": "「身体の部品を探せ！」",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00189e",
+   "offset": 6302,
+   "ptr": [
+    396
+   ],
+   "jp": "「氷結の祈石作成１」",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0018be",
+   "offset": 6334,
+   "ptr": [
+    1414
+   ],
+   "jp": "ほら、パーツは全部見つけてきたぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0018f0",
+   "offset": 6384,
+   "ptr": [
+    1448
+   ],
+   "jp": "おお、でかした勇者よ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001912",
+   "offset": 6418,
+   "ptr": [
+    1456
+   ],
+   "jp": "ほめてつかわすぞよ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001932",
+   "offset": 6450,
+   "ptr": [
+    1592
+   ],
+   "jp": "この日が来るのを、どれだけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00195a",
+   "offset": 6490,
+   "ptr": [
+    1600
+   ],
+   "jp": "待ちわびたことか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00197c",
+   "offset": 6524,
+   "ptr": [
+    1664
+   ],
+   "jp": "現地時間で、およそ１０００万",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0019a8",
+   "offset": 6568,
+   "ptr": [
+    1672
+   ],
+   "jp": "とんで‥‥‥２０００時間ですな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0019d6",
+   "offset": 6614,
+   "ptr": [
+    1738
+   ],
+   "jp": "ひいふうみい‥‥‥って、１０００年以上！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001a16",
+   "offset": 6678,
+   "ptr": [
+    1772
+   ],
+   "jp": "８０００日を過ぎたあたりからは、完全に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001a50",
+   "offset": 6736,
+   "ptr": [
+    1780
+   ],
+   "jp": "投げやりになっておりました‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001a82",
+   "offset": 6786,
+   "ptr": [
+    1852
+   ],
+   "jp": "あきらかに、常軌を逸してるわよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001ab4",
+   "offset": 6836,
+   "ptr": [
+    1860
+   ],
+   "jp": "やっぱ、これって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001ad6",
+   "offset": 6870,
+   "ptr": [
+    1882
+   ],
+   "jp": "ええ、パニーニャ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001af0",
+   "offset": 6896,
+   "ptr": [
+    1890
+   ],
+   "jp": "くれぐれも、気を抜かないで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001b18",
+   "offset": 6936,
+   "ptr": [
+    1944
+   ],
+   "jp": "さあ、震えて瞳をこらすがよい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001b44",
+   "offset": 6980,
+   "ptr": [
+    1952
+   ],
+   "jp": "今こそ‥‥‥復活の時じゃ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001b6c",
+   "offset": 7020,
+   "ptr": [
+    1988
+   ],
+   "jp": "Ａ－ＫＵＭＡよ、サポートせよ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001b9e",
+   "offset": 7070,
+   "ptr": [
+    2034
+   ],
+   "jp": "了解‥‥‥連結プログラムＯＫ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001bca",
+   "offset": 7114,
+   "ptr": [
+    2042
+   ],
+   "jp": "‥‥‥再起動！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001be4",
+   "offset": 7140,
+   "ptr": [
+    2146
+   ],
+   "jp": "御主人様、全ての制御をそちらへ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001c16",
+   "offset": 7190,
+   "ptr": [
+    2300
+   ],
+   "jp": "‥‥‥頭部着装ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001c36",
+   "offset": 7222,
+   "ptr": [
+    2346
+   ],
+   "jp": "システム‥‥‥復帰‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001c5c",
+   "offset": 7260,
+   "ptr": [
+    2354
+   ],
+   "jp": "うふっ、ふふっ、ふふふふ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001c8e",
+   "offset": 7310,
+   "ptr": [
+    2402
+   ],
+   "jp": "大・復・活・ぞよっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001cae",
+   "offset": 7342,
+   "ptr": [
+    2444
+   ],
+   "jp": "おーっ、パチパチパチーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001cd6",
+   "offset": 7382,
+   "ptr": [
+    2504
+   ],
+   "jp": "よ、よかったですねぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001cfe",
+   "offset": 7422,
+   "ptr": [
+    2562
+   ],
+   "jp": "さて、それじゃ今度は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001d1e",
+   "offset": 7454,
+   "ptr": [
+    2570
+   ],
+   "jp": "俺たちに協力を‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001d3e",
+   "offset": 7486,
+   "ptr": [
+    2608
+   ],
+   "jp": "だが断るぞよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001d54",
+   "offset": 7508,
+   "ptr": [
+    2642
+   ],
+   "jp": "はぁ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001d62",
+   "offset": 7522,
+   "ptr": [
+    2696
+   ],
+   "jp": "マヌケな勇者め、そなたは気づいて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001d94",
+   "offset": 7572,
+   "ptr": [
+    2704
+   ],
+   "jp": "おらぬようだなぁ？　自分が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001dc6",
+   "offset": 7622,
+   "ptr": [
+    2728
+   ],
+   "jp": "この世界を終わらせる、大いなる災厄を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001dfe",
+   "offset": 7678,
+   "ptr": [
+    2736
+   ],
+   "jp": "目覚めさせてしまったということを！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001e32",
+   "offset": 7730,
+   "ptr": [
+    2760
+   ],
+   "jp": "な‥‥‥んだって‥‥‥！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001e5a",
+   "offset": 7770,
+   "ptr": [
+    2830
+   ],
+   "jp": "‥‥‥パニーニャっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001e7c",
+   "offset": 7804,
+   "ptr": [
+    2864
+   ],
+   "jp": "やっぱ、腹黒いこと考えてたワケねっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001eb6",
+   "offset": 7862,
+   "ptr": [
+    2934
+   ],
+   "jp": "おっぱい共め‥‥‥だが、手遅れぞよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001eee",
+   "offset": 7918,
+   "ptr": [
+    2982
+   ],
+   "jp": "「魔填式根源的破滅招来爆弾」‥‥‥起動！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001f2c",
+   "offset": 7980,
+   "ptr": [
+    3176
+   ],
+   "jp": "にゃ、にゃんなのだぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001f58",
+   "offset": 8024,
+   "ptr": [
+    3210
+   ],
+   "jp": "わらわは、この世界を破滅に導くために",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001f90",
+   "offset": 8080,
+   "ptr": [
+    3218
+   ],
+   "jp": "創造されし「自律式爆弾人形」‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001fc4",
+   "offset": 8132,
+   "ptr": [
+    3254
+   ],
+   "jp": "魔力を蓄積し続けてきた年月に比例して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_001ffc",
+   "offset": 8188,
+   "ptr": [
+    3262
+   ],
+   "jp": "比類なき大爆発を引き起こすモノぞ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002034",
+   "offset": 8244,
+   "ptr": [
+    3324
+   ],
+   "jp": "な、なんですって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002054",
+   "offset": 8276,
+   "ptr": [
+    3346
+   ],
+   "jp": "突入時の事故のせいで、随分と遅れてしまった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002094",
+   "offset": 8340,
+   "ptr": [
+    3354
+   ],
+   "jp": "が‥‥‥これで、ようやく任務完了できる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0020ce",
+   "offset": 8398,
+   "ptr": [
+    3402
+   ],
+   "jp": "ふはははっ！　感謝するぞ、バカ勇者ども！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00210e",
+   "offset": 8462,
+   "ptr": [
+    3464
+   ],
+   "jp": "そんなこと、させるものかッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00213c",
+   "offset": 8508,
+   "ptr": [
+    3486
+   ],
+   "jp": "無駄じゃ無駄じゃ！　ものの数分で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00216e",
+   "offset": 8558,
+   "ptr": [
+    3494
+   ],
+   "jp": "世界は、まとめて消しと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00219a",
+   "offset": 8602,
+   "ptr": [
+    3658
+   ],
+   "jp": "まことに残念なお知らせでございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0021ce",
+   "offset": 8654,
+   "ptr": [
+    3682
+   ],
+   "jp": "先程の再起動により、本機体の残留エナジーは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00220e",
+   "offset": 8718,
+   "ptr": [
+    3690
+   ],
+   "jp": "著しく消耗し、もはや枯渇寸前でございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00224c",
+   "offset": 8780,
+   "ptr": [
+    3714
+   ],
+   "jp": "ゆえに起爆不能‥‥‥おじゃんでございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00228a",
+   "offset": 8842,
+   "ptr": [
+    3738
+   ],
+   "jp": "な‥‥‥なんじゃとぉ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0022b0",
+   "offset": 8880,
+   "ptr": [
+    3812
+   ],
+   "jp": "今よ、みんな！　こいつをとっ捕まえて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0022e8",
+   "offset": 8936,
+   "ptr": [
+    3820
+   ],
+   "jp": "ふん縛っちゃいなさいっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002310",
+   "offset": 8976,
+   "ptr": [
+    3862
+   ],
+   "jp": "了解なのだぁーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00232c",
+   "offset": 9004,
+   "ptr": [
+    3932
+   ],
+   "jp": "ちょ‥‥‥やめ‥‥‥きゃああああああ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00236a",
+   "offset": 9066,
+   "ptr": [
+    4036
+   ],
+   "jp": "さて、当座の危機は去ったわけだが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0023a4",
+   "offset": 9124,
+   "ptr": [
+    4044
+   ],
+   "jp": "こいつの処遇を、どうしたものやら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0023d6",
+   "offset": 9174,
+   "ptr": [
+    4066
+   ],
+   "jp": "む、無体な‥‥‥とっとと縄をほどいて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00240e",
+   "offset": 9230,
+   "ptr": [
+    4074
+   ],
+   "jp": "わらわを解放するぞよぉーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00243c",
+   "offset": 9276,
+   "ptr": [
+    4116
+   ],
+   "jp": "またバラバラにして、捨てちゃえば？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002470",
+   "offset": 9328,
+   "ptr": [
+    4138
+   ],
+   "jp": "二度と復活できないよう、ずーっと遠くに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0024aa",
+   "offset": 9386,
+   "ptr": [
+    4146
+   ],
+   "jp": "ほっぽってきてもいいんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0024d2",
+   "offset": 9426,
+   "ptr": [
+    4178
+   ],
+   "jp": "この鬼っ！　卑劣女っ！　おっぱいバカっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002512",
+   "offset": 9490,
+   "ptr": [
+    4186
+   ],
+   "jp": "‥‥‥げふっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00252c",
+   "offset": 9516,
+   "ptr": [
+    4376
+   ],
+   "jp": "それはわかるけど、復活させちゃった手前",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002566",
+   "offset": 9574,
+   "ptr": [
+    4384
+   ],
+   "jp": "なんというか、そのぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00258e",
+   "offset": 9614,
+   "ptr": [
+    4408
+   ],
+   "jp": "どうも解体しにくい、というか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0025c2",
+   "offset": 9666,
+   "ptr": [
+    4432
+   ],
+   "jp": "呪ってやるぞよ～～～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0025e2",
+   "offset": 9698,
+   "ptr": [
+    4440
+   ],
+   "jp": "ほの暗い水の底から、祟ってやるぞよ～～～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002620",
+   "offset": 9760,
+   "ptr": [
+    4516
+   ],
+   "jp": "あわわわわ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00263c",
+   "offset": 9788,
+   "ptr": [
+    4548
+   ],
+   "jp": "しかし、魔力を蓄えたら、こいつはまた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002674",
+   "offset": 9844,
+   "ptr": [
+    4556
+   ],
+   "jp": "世界を滅ぼそうとするだろうし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0026a8",
+   "offset": 9896,
+   "ptr": [
+    4578
+   ],
+   "jp": "うーむ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0026bc",
+   "offset": 9916,
+   "ptr": [
+    4636
+   ],
+   "jp": "なら‥‥‥改心させたらどうですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0026f0",
+   "offset": 9968,
+   "ptr": [
+    4668
+   ],
+   "jp": "は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0026f8",
+   "offset": 9976,
+   "ptr": [
+    4698
+   ],
+   "jp": "教会で習いました　どんな悪人にも更正の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002732",
+   "offset": 10034,
+   "ptr": [
+    4706
+   ],
+   "jp": "機会は与えられるべきで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00275e",
+   "offset": 10078,
+   "ptr": [
+    4728
+   ],
+   "jp": "私たち尼僧は、それを助けるのが仕事だと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002798",
+   "offset": 10136,
+   "ptr": [
+    4788
+   ],
+   "jp": "いや、まあ‥‥‥それはそうなんだろうけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0027d6",
+   "offset": 10198,
+   "ptr": [
+    4840
+   ],
+   "jp": "アクマさん、アクマさん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0027f8",
+   "offset": 10232,
+   "ptr": [
+    4848
+   ],
+   "jp": "ひとつ質問よろしいですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002820",
+   "offset": 10272,
+   "ptr": [
+    4870
+   ],
+   "jp": "なんでございましょう、お嬢さま？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002852",
+   "offset": 10322,
+   "ptr": [
+    4894
+   ],
+   "jp": "魔力の充填にはどれくらいかかりますか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00288c",
+   "offset": 10380,
+   "ptr": [
+    4916
+   ],
+   "jp": "現地時間でおよそ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0028ae",
+   "offset": 10414,
+   "ptr": [
+    4924
+   ],
+   "jp": "１億とんで２０００時間はかかりますな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0028e6",
+   "offset": 10470,
+   "ptr": [
+    4986
+   ],
+   "jp": "‥‥‥‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002902",
+   "offset": 10498,
+   "ptr": [
+    5046
+   ],
+   "jp": "あらあらまあ、つまり当面の危険はないのね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002940",
+   "offset": 10560,
+   "ptr": [
+    5054
+   ],
+   "jp": "よかったわぁ～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_00295a",
+   "offset": 10586,
+   "ptr": [
+    5078
+   ],
+   "jp": "ぐぬぬぬ‥‥‥っ、なんたる恥辱‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002994",
+   "offset": 10644,
+   "ptr": [
+    5134
+   ],
+   "jp": "同行してもらいましょう　その間に、私が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_0029ce",
+   "offset": 10702,
+   "ptr": [
+    5142
+   ],
+   "jp": "なんとしてでも、改心させますから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002a02",
+   "offset": 10754,
+   "ptr": [
+    5164
+   ],
+   "jp": "慈神アルマナさまと、その代行者たる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002a36",
+   "offset": 10806,
+   "ptr": [
+    5172
+   ],
+   "jp": "姫①イーリスさまの名に誓って！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002a68",
+   "offset": 10856,
+   "ptr": [
+    5212
+   ],
+   "jp": "まあ、ファルシアがそう言うなら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002a96",
+   "offset": 10902,
+   "ptr": [
+    5220
+   ],
+   "jp": "私としては、反対はしないわよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002ac2",
+   "offset": 10946,
+   "ptr": [
+    5242
+   ],
+   "jp": "めんどくさいし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002ad8",
+   "offset": 10968,
+   "ptr": [
+    5302
+   ],
+   "jp": "こらこら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002aee",
+   "offset": 10990,
+   "ptr": [
+    5396
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002b02",
+   "offset": 11010,
+   "ptr": [
+    5420
+   ],
+   "jp": "というわけだ、ドーズ　君には俺たちの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002b3a",
+   "offset": 11066,
+   "ptr": [
+    5428
+   ],
+   "jp": "旅に同行してもらうことになった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002b68",
+   "offset": 11112,
+   "ptr": [
+    5450
+   ],
+   "jp": "一日も早く、更正してくれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002b8e",
+   "offset": 11150,
+   "ptr": [
+    5484
+   ],
+   "jp": "フン、わらわが素直に貴様らの言うことを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002bc8",
+   "offset": 11208,
+   "ptr": [
+    5492
+   ],
+   "jp": "聞くと思うておるのか‥‥‥バカめが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002bfc",
+   "offset": 11260,
+   "ptr": [
+    5516
+   ],
+   "jp": "他に次善の手がないからだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002c24",
+   "offset": 11300,
+   "ptr": [
+    5524
+   ],
+   "jp": "俺としては、何かあったその時には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002c56",
+   "offset": 11350,
+   "ptr": [
+    5556
+   ],
+   "jp": "あえて、この手を汚すつもりでいる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002c88",
+   "offset": 11400,
+   "ptr": [
+    5564
+   ],
+   "jp": "できれば、そうはさせないでくれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002cb6",
+   "offset": 11446,
+   "ptr": [
+    5598
+   ],
+   "jp": "‥‥‥‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002ccc",
+   "offset": 11468,
+   "ptr": [
+    5622
+   ],
+   "jp": "ま、まあ‥‥‥致し方あるまいな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002cfa",
+   "offset": 11514,
+   "ptr": [
+    5630
+   ],
+   "jp": "これもまた、任務のための行動戦略じゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002d32",
+   "offset": 11570,
+   "ptr": [
+    5666
+   ],
+   "jp": "わらわが滅ぼすこの世界が、どれだけの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002d6a",
+   "offset": 11626,
+   "ptr": [
+    5674
+   ],
+   "jp": "ものであるか、見聞するのもまた一興",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002d9e",
+   "offset": 11678,
+   "ptr": [
+    5698
+   ],
+   "jp": "データ収集に励ませてもらうぞよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002dcc",
+   "offset": 11724,
+   "ptr": [
+    5706
+   ],
+   "jp": "あーっはっはっは！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002de8",
+   "offset": 11752,
+   "ptr": [
+    5766
+   ],
+   "jp": "それはいいけどさ、働かざるものは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002e1a",
+   "offset": 11802,
+   "ptr": [
+    5774
+   ],
+   "jp": "食うべからず‥‥‥なのだぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002e46",
+   "offset": 11846,
+   "ptr": [
+    5808
+   ],
+   "jp": "フンっ！　バカ猫に説教されずとも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002e78",
+   "offset": 11896,
+   "ptr": [
+    5816
+   ],
+   "jp": "そこは、ちゃんと心得ておるわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002ea4",
+   "offset": 11940,
+   "ptr": [
+    5876
+   ],
+   "jp": "最低限の協力はする　当座は、そなたらが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002ede",
+   "offset": 11998,
+   "ptr": [
+    5884
+   ],
+   "jp": "探しておるという品の探索を手伝おうぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002f16",
+   "offset": 12054,
+   "ptr": [
+    5920
+   ],
+   "jp": "‥‥‥それでよいな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm122_002f36",
+   "offset": 12086,
+   "ptr": [
+    5952
+   ],
+   "jp": "ああ、よろしく頼む",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

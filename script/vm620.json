@@ -1,0 +1,745 @@
+{
+ "sources": [
+  "00.DAT[620]"
+ ],
+ "pool": 3012,
+ "entries": [
+  {
+   "id": "vm620_000bc6",
+   "offset": 3014,
+   "ptr": [
+    214
+   ],
+   "jp": "レインのGPが25上昇した！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000bea",
+   "offset": 3050,
+   "ptr": [
+    242
+   ],
+   "jp": "ファルシアのGPが25上昇した！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000c14",
+   "offset": 3092,
+   "ptr": [
+    270
+   ],
+   "jp": "薫華のGPが25上昇した！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000c34",
+   "offset": 3124,
+   "ptr": [
+    298
+   ],
+   "jp": "パニーニャのGPが25上昇した！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000c5e",
+   "offset": 3166,
+   "ptr": [
+    354
+   ],
+   "jp": "ラルクのGPが20上昇した！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000c82",
+   "offset": 3202,
+   "ptr": [
+    412
+   ],
+   "jp": "シエラのGPが20上昇した！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000ca6",
+   "offset": 3238,
+   "ptr": [
+    442
+   ],
+   "jp": "ジオレットのGPが20上昇した！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000cd0",
+   "offset": 3280,
+   "ptr": [
+    472
+   ],
+   "jp": "彩華のGPが20上昇した！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000cf0",
+   "offset": 3312,
+   "ptr": [
+    502
+   ],
+   "jp": "ピアディナのGPが20上昇した！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000d1a",
+   "offset": 3354,
+   "ptr": [
+    1678
+   ],
+   "jp": "きて‥‥‥ください‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000d40",
+   "offset": 3392,
+   "ptr": [
+    1706
+   ],
+   "jp": "え‥‥‥ウソ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000d5c",
+   "offset": 3420,
+   "ptr": [
+    1764
+   ],
+   "jp": "あ‥‥‥っ、そこは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000d82",
+   "offset": 3458,
+   "ptr": [
+    1792
+   ],
+   "jp": "両想いだった‥‥‥じゃなくって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000db6",
+   "offset": 3510,
+   "ptr": [
+    1850
+   ],
+   "jp": "んん‥‥‥っ、ふわあぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000de4",
+   "offset": 3556,
+   "ptr": [
+    1878
+   ],
+   "jp": "ダメよ‥‥‥っ！　いけませんわっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000e1c",
+   "offset": 3612,
+   "ptr": [
+    1886
+   ],
+   "jp": "その‥‥‥女の子同士なんて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000e4e",
+   "offset": 3662,
+   "ptr": [
+    1944
+   ],
+   "jp": "いいの‥‥‥あなたの‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000e76",
+   "offset": 3702,
+   "ptr": [
+    1952
+   ],
+   "jp": "好きにして‥‥‥ください‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000ea4",
+   "offset": 3748,
+   "ptr": [
+    1980
+   ],
+   "jp": "そうなんですのっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000ec4",
+   "offset": 3780,
+   "ptr": [
+    2038
+   ],
+   "jp": "ああっ、はずかしい‥‥‥けど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000ef8",
+   "offset": 3832,
+   "ptr": [
+    2046
+   ],
+   "jp": "もっと‥‥‥ほしいの‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000f24",
+   "offset": 3876,
+   "ptr": [
+    2074
+   ],
+   "jp": "その場合、どっちがどっちを‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000f56",
+   "offset": 3926,
+   "ptr": [
+    2082
+   ],
+   "jp": "って、わわわっ！？　いつの間に！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000f8a",
+   "offset": 3978,
+   "ptr": [
+    2140
+   ],
+   "jp": "ああっ、うれしいです‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000fb6",
+   "offset": 4022,
+   "ptr": [
+    2148
+   ],
+   "jp": "夢なら‥‥‥醒めないでぇ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_000fe8",
+   "offset": 4072,
+   "ptr": [
+    2176
+   ],
+   "jp": "ダメぇ‥‥‥っ、せめて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001014",
+   "offset": 4116,
+   "ptr": [
+    2184
+   ],
+   "jp": "優しく、してぇ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001036",
+   "offset": 4150,
+   "ptr": [
+    2230
+   ],
+   "jp": "ああっ、あっ！？　ダメぇ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001068",
+   "offset": 4200,
+   "ptr": [
+    2238
+   ],
+   "jp": "ダメええぇぇ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_00108e",
+   "offset": 4238,
+   "ptr": [
+    2296
+   ],
+   "jp": "お願い‥‥‥夢でも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0010b4",
+   "offset": 4276,
+   "ptr": [
+    2304
+   ],
+   "jp": "忘れないで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0010ce",
+   "offset": 4302,
+   "ptr": [
+    2332
+   ],
+   "jp": "ああ‥‥‥堕ちていく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0010f6",
+   "offset": 4342,
+   "ptr": [
+    2340
+   ],
+   "jp": "わたくし‥‥‥わたくし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001122",
+   "offset": 4386,
+   "ptr": [
+    2368
+   ],
+   "jp": "エラー",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_00112c",
+   "offset": 4396,
+   "ptr": [
+    2426
+   ],
+   "jp": "できないくせして、必死に悪ぶっていた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001164",
+   "offset": 4452,
+   "ptr": [
+    2434
+   ],
+   "jp": "いけないコの私ですけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001190",
+   "offset": 4496,
+   "ptr": [
+    2458
+   ],
+   "jp": "貴方の言葉がね、重い過去の呪縛から",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0011c4",
+   "offset": 4548,
+   "ptr": [
+    2466
+   ],
+   "jp": "私のことを解放してくれたんですのよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0011fc",
+   "offset": 4604,
+   "ptr": [
+    2490
+   ],
+   "jp": "やっと、素直になれます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_00121e",
+   "offset": 4638,
+   "ptr": [
+    2514
+   ],
+   "jp": "貴方のことが好き‥‥‥大好き‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001252",
+   "offset": 4690,
+   "ptr": [
+    2522
+   ],
+   "jp": "ずっと、すぐ側においてほしい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001286",
+   "offset": 4742,
+   "ptr": [
+    2546
+   ],
+   "jp": "イーリスさまは、きっとお見通しだった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0012be",
+   "offset": 4798,
+   "ptr": [
+    2554
+   ],
+   "jp": "だから、私の願いをかなえてくれたのね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0012f6",
+   "offset": 4854,
+   "ptr": [
+    2578
+   ],
+   "jp": "うれしいです‥‥‥本当に‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001328",
+   "offset": 4904,
+   "ptr": [
+    2586
+   ],
+   "jp": "涙が‥‥‥止まらないの‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001356",
+   "offset": 4950,
+   "ptr": [
+    2610
+   ],
+   "jp": "私の‥‥‥愛しい‥‥‥あなた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_00138a",
+   "offset": 5002,
+   "ptr": [
+    2634
+   ],
+   "jp": "強く、強く、抱きしめていて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0013bc",
+   "offset": 5052,
+   "ptr": [
+    2642
+   ],
+   "jp": "いっぱい、いっぱい、キスして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0013f0",
+   "offset": 5104,
+   "ptr": [
+    2666
+   ],
+   "jp": "幸せでとろけて、夢心地になってる私を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001428",
+   "offset": 5160,
+   "ptr": [
+    2674
+   ],
+   "jp": "つかまえていてくださいね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001456",
+   "offset": 5206,
+   "ptr": [
+    2698
+   ],
+   "jp": "愛しています‥‥‥永遠に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001484",
+   "offset": 5252,
+   "ptr": [
+    2726
+   ],
+   "jp": "あたしね、ずっとティタニアのこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0014b6",
+   "offset": 5302,
+   "ptr": [
+    2734
+   ],
+   "jp": "好きだったんだよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0014d8",
+   "offset": 5336,
+   "ptr": [
+    2758
+   ],
+   "jp": "ずっと‥‥‥見てたんだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001500",
+   "offset": 5376,
+   "ptr": [
+    2782
+   ],
+   "jp": "お互いに立場があるから、隠してたけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001538",
+   "offset": 5432,
+   "ptr": [
+    2790
+   ],
+   "jp": "もう‥‥‥ガマンできないよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_00156a",
+   "offset": 5482,
+   "ptr": [
+    2814
+   ],
+   "jp": "平気だよ？　女の子同士でも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_00159c",
+   "offset": 5532,
+   "ptr": [
+    2822
+   ],
+   "jp": "イーリスさまも‥‥‥言ってたし③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0015ce",
+   "offset": 5582,
+   "ptr": [
+    2846
+   ],
+   "jp": "もっと、抱き締めていい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0015f4",
+   "offset": 5620,
+   "ptr": [
+    2854
+   ],
+   "jp": "ティタニア、あったかいね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001622",
+   "offset": 5666,
+   "ptr": [
+    2878
+   ],
+   "jp": "すごく‥‥‥ドキドキしてる‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_001654",
+   "offset": 5716,
+   "ptr": [
+    2886
+   ],
+   "jp": "あたしも‥‥‥ほら‥‥‥③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_00167c",
+   "offset": 5756,
+   "ptr": [
+    2910
+   ],
+   "jp": "大好きだよ　ティタニア‥‥‥愛してる③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0016b6",
+   "offset": 5814,
+   "ptr": [
+    2934
+   ],
+   "jp": "本当に夢みたい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0016d6",
+   "offset": 5846,
+   "ptr": [
+    2942
+   ],
+   "jp": "とろけちゃいそう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_0016f8",
+   "offset": 5880,
+   "ptr": [
+    2966
+   ],
+   "jp": "ひとつになろ？　ティタニア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm620_00172a",
+   "offset": 5930,
+   "ptr": [
+    2974
+   ],
+   "jp": "あたしの可愛い‥‥‥花嫁さん‥‥‥③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

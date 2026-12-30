@@ -1,0 +1,41 @@
+{
+ "sources": [
+  "00.DAT[547]"
+ ],
+ "pool": 348,
+ "entries": [
+  {
+   "id": "vm547_00015e",
+   "offset": 350,
+   "ptr": [
+    272
+   ],
+   "jp": "いくら呼びかけても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm547_00017a",
+   "offset": 378,
+   "ptr": [
+    280
+   ],
+   "jp": "管理者は何も応えてはくれなかった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm547_0001ac",
+   "offset": 428,
+   "ptr": [
+    296
+   ],
+   "jp": "何がおこったのだろう‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

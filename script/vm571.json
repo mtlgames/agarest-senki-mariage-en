@@ -1,0 +1,965 @@
+{
+ "sources": [
+  "00.DAT[571]"
+ ],
+ "pool": 2204,
+ "entries": [
+  {
+   "id": "vm571_00089e",
+   "offset": 2206,
+   "ptr": [
+    440
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0008ca",
+   "offset": 2250,
+   "ptr": [
+    468
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0008f8",
+   "offset": 2296,
+   "ptr": [
+    496
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00091e",
+   "offset": 2334,
+   "ptr": [
+    524
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00094c",
+   "offset": 2380,
+   "ptr": [
+    554
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00097a",
+   "offset": 2426,
+   "ptr": [
+    584
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0009a0",
+   "offset": 2464,
+   "ptr": [
+    614
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0009ce",
+   "offset": 2510,
+   "ptr": [
+    738
+   ],
+   "jp": "ピアって、オネルテス族と人間の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0009fc",
+   "offset": 2556,
+   "ptr": [
+    746
+   ],
+   "jp": "混血なんだよな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000a16",
+   "offset": 2582,
+   "ptr": [
+    774
+   ],
+   "jp": "ピアって、オネルテス族と人間の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000a44",
+   "offset": 2628,
+   "ptr": [
+    782
+   ],
+   "jp": "混血なんだよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000a5e",
+   "offset": 2654,
+   "ptr": [
+    806
+   ],
+   "jp": "そうだけど‥‥‥なにか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000a84",
+   "offset": 2692,
+   "ptr": [
+    848
+   ],
+   "jp": "ほら、彩華は自分が、ネオコロムと人間の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000abe",
+   "offset": 2750,
+   "ptr": [
+    856
+   ],
+   "jp": "混血だってことを気にしていたただろ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000af2",
+   "offset": 2802,
+   "ptr": [
+    876
+   ],
+   "jp": "ほら、彩華は自分が、ネオコロムと人間の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000b2c",
+   "offset": 2860,
+   "ptr": [
+    884
+   ],
+   "jp": "混血だってことを気にしてたでしょ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000b5e",
+   "offset": 2910,
+   "ptr": [
+    900
+   ],
+   "jp": "ピアも、一番最初にそのことについて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000b92",
+   "offset": 2962,
+   "ptr": [
+    908
+   ],
+   "jp": "話してくれてたからさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000bb2",
+   "offset": 2994,
+   "ptr": [
+    940
+   ],
+   "jp": "ピア、一番最初にそのことについて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000be4",
+   "offset": 3044,
+   "ptr": [
+    948
+   ],
+   "jp": "話してくれただろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000c00",
+   "offset": 3072,
+   "ptr": [
+    968
+   ],
+   "jp": "ピア、一番最初にそのことについて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000c32",
+   "offset": 3122,
+   "ptr": [
+    976
+   ],
+   "jp": "話してくれたでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000c52",
+   "offset": 3154,
+   "ptr": [
+    992
+   ],
+   "jp": "やっぱ、色々とあるのかなって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000c7e",
+   "offset": 3198,
+   "ptr": [
+    1000
+   ],
+   "jp": "心配になって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000c9a",
+   "offset": 3226,
+   "ptr": [
+    1016
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000cae",
+   "offset": 3246,
+   "ptr": [
+    1044
+   ],
+   "jp": "‥‥‥不愉快だったならゴメンっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000ce2",
+   "offset": 3298,
+   "ptr": [
+    1064
+   ],
+   "jp": "‥‥‥不愉快だったならゴメンねっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000d1a",
+   "offset": 3354,
+   "ptr": [
+    1098
+   ],
+   "jp": "ん‥‥‥いいよ　悪気がないのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000d48",
+   "offset": 3400,
+   "ptr": [
+    1106
+   ],
+   "jp": "ピア、ちゃんとわかってるし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000d7a",
+   "offset": 3450,
+   "ptr": [
+    1122
+   ],
+   "jp": "それに、オネルテスはそのあたり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000da8",
+   "offset": 3496,
+   "ptr": [
+    1130
+   ],
+   "jp": "割と‥‥‥寛容？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000dc2",
+   "offset": 3522,
+   "ptr": [
+    1158
+   ],
+   "jp": "そうなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000dd6",
+   "offset": 3542,
+   "ptr": [
+    1178
+   ],
+   "jp": "そうなの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000de6",
+   "offset": 3558,
+   "ptr": [
+    1208
+   ],
+   "jp": "ん、サイにゃんみたいに同族で差別されたり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000e24",
+   "offset": 3620,
+   "ptr": [
+    1216
+   ],
+   "jp": "とか、ピアはされなかったし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000e56",
+   "offset": 3670,
+   "ptr": [
+    1236
+   ],
+   "jp": "ん、同族で差別されたりとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000e7e",
+   "offset": 3710,
+   "ptr": [
+    1244
+   ],
+   "jp": "ピアはなかったし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000ea0",
+   "offset": 3744,
+   "ptr": [
+    1260
+   ],
+   "jp": "人間のほうには‥‥‥こわがられたけど、ね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000ede",
+   "offset": 3806,
+   "ptr": [
+    1276
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000eec",
+   "offset": 3820,
+   "ptr": [
+    1300
+   ],
+   "jp": "でも、追い出されたわけじゃないんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000f24",
+   "offset": 3876,
+   "ptr": [
+    1308
+   ],
+   "jp": "ピアは、自分の意志で「旅団」に来たの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000f5c",
+   "offset": 3932,
+   "ptr": [
+    1324
+   ],
+   "jp": "魔力の源である「第三の目」の封印は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000f90",
+   "offset": 3984,
+   "ptr": [
+    1332
+   ],
+   "jp": "その時、かけてもらったの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000fb6",
+   "offset": 4022,
+   "ptr": [
+    1348
+   ],
+   "jp": "どうして？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000fc6",
+   "offset": 4038,
+   "ptr": [
+    1364
+   ],
+   "jp": "暴走しちゃうと、大変だから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_000fee",
+   "offset": 4078,
+   "ptr": [
+    1380
+   ],
+   "jp": "ピアは、ちっちゃな頃から魔力が強くて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001026",
+   "offset": 4134,
+   "ptr": [
+    1388
+   ],
+   "jp": "なかなか制御しきれなかったの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001052",
+   "offset": 4178,
+   "ptr": [
+    1404
+   ],
+   "jp": "オネルテスの仲間と一緒の時は、助けて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00108a",
+   "offset": 4234,
+   "ptr": [
+    1412
+   ],
+   "jp": "もらうこともできたけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0010ac",
+   "offset": 4268,
+   "ptr": [
+    1428
+   ],
+   "jp": "独り立ちするって決めた以上、自分で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0010e0",
+   "offset": 4320,
+   "ptr": [
+    1436
+   ],
+   "jp": "なんとかしないとダメだったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00110e",
+   "offset": 4366,
+   "ptr": [
+    1464
+   ],
+   "jp": "そうだったのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001124",
+   "offset": 4388,
+   "ptr": [
+    1484
+   ],
+   "jp": "そうだったんだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001144",
+   "offset": 4420,
+   "ptr": [
+    1508
+   ],
+   "jp": "もう‥‥‥そんな暗い顔、しないで？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001178",
+   "offset": 4472,
+   "ptr": [
+    1524
+   ],
+   "jp": "成人したオネルテス族は、みんな普通に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0011b0",
+   "offset": 4528,
+   "ptr": [
+    1532
+   ],
+   "jp": "「第三の目」を隠すもの、なの‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0011e4",
+   "offset": 4580,
+   "ptr": [
+    1548
+   ],
+   "jp": "ピアは、ちょっぴり早熟だっただけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001216",
+   "offset": 4630,
+   "ptr": [
+    1556
+   ],
+   "jp": "‥‥‥おませさん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001232",
+   "offset": 4658,
+   "ptr": [
+    1592
+   ],
+   "jp": "は、ははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00124c",
+   "offset": 4684,
+   "ptr": [
+    1620
+   ],
+   "jp": "あ、あはは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001266",
+   "offset": 4710,
+   "ptr": [
+    1636
+   ],
+   "jp": "その証拠に、今はその気になれば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001294",
+   "offset": 4756,
+   "ptr": [
+    1644
+   ],
+   "jp": "いつでも封印を解くこともできるよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0012c8",
+   "offset": 4808,
+   "ptr": [
+    1660
+   ],
+   "jp": "危ないから、滅多にしないけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0012f4",
+   "offset": 4852,
+   "ptr": [
+    1688
+   ],
+   "jp": "へえ、つまり封印を解いた時こそが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001326",
+   "offset": 4902,
+   "ptr": [
+    1696
+   ],
+   "jp": "ピアの本気ってわけか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00134e",
+   "offset": 4942,
+   "ptr": [
+    1712
+   ],
+   "jp": "（封印しててもあの魔力なんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001380",
+   "offset": 4992,
+   "ptr": [
+    1720
+   ],
+   "jp": "　たしかに危険なんだろうなあ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0013ae",
+   "offset": 5038,
+   "ptr": [
+    1740
+   ],
+   "jp": "ふうん、つまり封印を解いた時こそが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0013e2",
+   "offset": 5090,
+   "ptr": [
+    1748
+   ],
+   "jp": "ピアの本気ってことなんだね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001414",
+   "offset": 5140,
+   "ptr": [
+    1764
+   ],
+   "jp": "（封印しててもあの魔力なんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001446",
+   "offset": 5190,
+   "ptr": [
+    1772
+   ],
+   "jp": "　たしかに危険かも）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001466",
+   "offset": 5222,
+   "ptr": [
+    1820
+   ],
+   "jp": "そんなことより！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001480",
+   "offset": 5248,
+   "ptr": [
+    1836
+   ],
+   "jp": "今の会話で重要なのは、ピアが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0014ac",
+   "offset": 5292,
+   "ptr": [
+    1844
+   ],
+   "jp": "立派な大人ってこと‥‥‥ＯＫ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0014da",
+   "offset": 5338,
+   "ptr": [
+    1872
+   ],
+   "jp": "あ、ああ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0014e8",
+   "offset": 5352,
+   "ptr": [
+    1892
+   ],
+   "jp": "う、うん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0014f6",
+   "offset": 5366,
+   "ptr": [
+    1928
+   ],
+   "jp": "つまり‥‥‥いつだって‥‥‥ＯＫ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00152a",
+   "offset": 5418,
+   "ptr": [
+    1944
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00153e",
+   "offset": 5438,
+   "ptr": [
+    1972
+   ],
+   "jp": "俺、そろそろ部屋に戻るわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001564",
+   "offset": 5476,
+   "ptr": [
+    1980
+   ],
+   "jp": "‥‥‥またなっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00157e",
+   "offset": 5502,
+   "ptr": [
+    2008
+   ],
+   "jp": "あたし、そろそろ寝るからっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0015aa",
+   "offset": 5546,
+   "ptr": [
+    2016
+   ],
+   "jp": "‥‥‥さいなら～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0015cc",
+   "offset": 5580,
+   "ptr": [
+    2068
+   ],
+   "jp": "‥‥‥‥‥‥むぅ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_0015e6",
+   "offset": 5606,
+   "ptr": [
+    2108
+   ],
+   "jp": "お子ちゃまの勇者くんには、ちょっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00161a",
+   "offset": 5658,
+   "ptr": [
+    2116
+   ],
+   "jp": "刺激が‥‥‥強すぎた？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_00163c",
+   "offset": 5692,
+   "ptr": [
+    2136
+   ],
+   "jp": "お子ちゃまの勇者ちゃんには、ちょっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm571_001674",
+   "offset": 5748,
+   "ptr": [
+    2144
+   ],
+   "jp": "刺激が‥‥‥強すぎた？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

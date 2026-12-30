@@ -1,0 +1,756 @@
+{
+ "sources": [
+  "00.DAT[459]"
+ ],
+ "pool": 4220,
+ "entries": [
+  {
+   "id": "vm459_00107e",
+   "offset": 4222,
+   "ptr": [
+    2422
+   ],
+   "jp": "ねえ、ちょっと寄っていきたいところが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0010b6",
+   "offset": 4278,
+   "ptr": [
+    2430
+   ],
+   "jp": "あるんだけど‥‥‥いいかしら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0010e4",
+   "offset": 4324,
+   "ptr": [
+    2466
+   ],
+   "jp": "ああ、いいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0010f8",
+   "offset": 4344,
+   "ptr": [
+    2494
+   ],
+   "jp": "うん、いいけど？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001112",
+   "offset": 4370,
+   "ptr": [
+    2592
+   ],
+   "jp": "懐かしいわねぇ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_00112c",
+   "offset": 4396,
+   "ptr": [
+    2600
+   ],
+   "jp": "私、この街で工房を開いていたのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_00115e",
+   "offset": 4446,
+   "ptr": [
+    2636
+   ],
+   "jp": "そうだったの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001178",
+   "offset": 4472,
+   "ptr": [
+    2694
+   ],
+   "jp": "衣装を扱うお仕事に就いていたことだけは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0011b2",
+   "offset": 4530,
+   "ptr": [
+    2702
+   ],
+   "jp": "聞かせてもらっていましたが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0011e4",
+   "offset": 4580,
+   "ptr": [
+    2730
+   ],
+   "jp": "ええ‥‥‥「魔装士」なんて名乗ってて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_00121c",
+   "offset": 4636,
+   "ptr": [
+    2738
+   ],
+   "jp": "簡単な魔法をかけた服とか、作っていたわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001256",
+   "offset": 4694,
+   "ptr": [
+    2754
+   ],
+   "jp": "材料集めの依頼主として、先代のみんなと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001290",
+   "offset": 4752,
+   "ptr": [
+    2762
+   ],
+   "jp": "知り合って‥‥‥心配でほっとけなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0012c8",
+   "offset": 4808,
+   "ptr": [
+    2778
+   ],
+   "jp": "自分から、連れて行ってほしい！って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0012fc",
+   "offset": 4860,
+   "ptr": [
+    2786
+   ],
+   "jp": "押しかけて仲間になっちゃったのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_00132e",
+   "offset": 4910,
+   "ptr": [
+    2846
+   ],
+   "jp": "私と‥‥‥そっくり‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001354",
+   "offset": 4948,
+   "ptr": [
+    2904
+   ],
+   "jp": "積極的‥‥‥ちょっと、意外？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001380",
+   "offset": 4992,
+   "ptr": [
+    2930
+   ],
+   "jp": "うん、自分でもそう思うわ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0013a8",
+   "offset": 5032,
+   "ptr": [
+    2938
+   ],
+   "jp": "若気のいたり‥‥‥恥ずかしいわね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0013da",
+   "offset": 5082,
+   "ptr": [
+    3016
+   ],
+   "jp": "‥‥‥ん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0013ea",
+   "offset": 5098,
+   "ptr": [
+    3036
+   ],
+   "jp": "‥‥‥ありゃ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001400",
+   "offset": 5120,
+   "ptr": [
+    3060
+   ],
+   "jp": "おい！　あれは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001420",
+   "offset": 5152,
+   "ptr": [
+    3068
+   ],
+   "jp": "キュプラさんじゃないか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001448",
+   "offset": 5192,
+   "ptr": [
+    3092
+   ],
+   "jp": "キュプラさんですって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_00146e",
+   "offset": 5230,
+   "ptr": [
+    3116
+   ],
+   "jp": "巨乳のハルピュイアの美女‥‥‥うぉっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0014a6",
+   "offset": 5286,
+   "ptr": [
+    3124
+   ],
+   "jp": "オヤジに聞いたのと同じじゃないか！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0014da",
+   "offset": 5338,
+   "ptr": [
+    3140
+   ],
+   "jp": "我がドゥーベ出身の伝説の名工！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001508",
+   "offset": 5384,
+   "ptr": [
+    3148
+   ],
+   "jp": "数々の魔法の品を作って、勇者を支えた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001548",
+   "offset": 5448,
+   "ptr": [
+    3164
+   ],
+   "jp": "「魔装士」キュプラが、帰ってきたぞ～！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001586",
+   "offset": 5510,
+   "ptr": [
+    3200
+   ],
+   "jp": "あらあらまあまあ‥‥‥って、えぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0015c4",
+   "offset": 5572,
+   "ptr": [
+    3260
+   ],
+   "jp": "是非、娘の婚礼衣装を作ってちょうだい！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0015fe",
+   "offset": 5630,
+   "ptr": [
+    3268
+   ],
+   "jp": "お金なら、いくらでも出しますから！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001636",
+   "offset": 5686,
+   "ptr": [
+    3292
+   ],
+   "jp": "「乙女」の皆さんもご愛用している",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001668",
+   "offset": 5736,
+   "ptr": [
+    3300
+   ],
+   "jp": "特製ランジェリー、作ってぇ～っ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_00169a",
+   "offset": 5786,
+   "ptr": [
+    3324
+   ],
+   "jp": "どんな殿方もイチコロだっていう、噂の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0016d2",
+   "offset": 5842,
+   "ptr": [
+    3332
+   ],
+   "jp": "セクシー下着なんですよね？　ねっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001706",
+   "offset": 5894,
+   "ptr": [
+    3400
+   ],
+   "jp": "な！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001710",
+   "offset": 5904,
+   "ptr": [
+    3426
+   ],
+   "jp": "ごめんなさいね　今はまだ旅の途中で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001744",
+   "offset": 5956,
+   "ptr": [
+    3434
+   ],
+   "jp": "依頼は受けることができないのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001772",
+   "offset": 6002,
+   "ptr": [
+    3450
+   ],
+   "jp": "そこを何とか！　三倍出すわよっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0017a6",
+   "offset": 6054,
+   "ptr": [
+    3474
+   ],
+   "jp": "あ～んっ、セクシー下着ぃ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0017d4",
+   "offset": 6100,
+   "ptr": [
+    3546
+   ],
+   "jp": "ヤバい‥‥‥みんな、逃げろ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001808",
+   "offset": 6152,
+   "ptr": [
+    3574
+   ],
+   "jp": "あわわ‥‥‥みんなっ、逃げるよ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001842",
+   "offset": 6210,
+   "ptr": [
+    3668
+   ],
+   "jp": "ごめんなさいねぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001864",
+   "offset": 6244,
+   "ptr": [
+    3676
+   ],
+   "jp": "あんな大騒ぎになっちゃって～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001890",
+   "offset": 6288,
+   "ptr": [
+    3712
+   ],
+   "jp": "突発事故‥‥‥気にしてないから、ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0018c8",
+   "offset": 6344,
+   "ptr": [
+    3770
+   ],
+   "jp": "でも、ちょっともったいないよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0018f6",
+   "offset": 6390,
+   "ptr": [
+    3778
+   ],
+   "jp": "ものすごい額を払うって人もいたのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_00192a",
+   "offset": 6442,
+   "ptr": [
+    3814
+   ],
+   "jp": "それだけ、職人として認められている",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_00195e",
+   "offset": 6494,
+   "ptr": [
+    3822
+   ],
+   "jp": "なかなかたいしたものですわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001986",
+   "offset": 6534,
+   "ptr": [
+    3874
+   ],
+   "jp": "でもそれは、レインくん‥‥‥先代勇者と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0019c0",
+   "offset": 6592,
+   "ptr": [
+    3882
+   ],
+   "jp": "一緒に旅をして、身につけたものだもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_0019f8",
+   "offset": 6648,
+   "ptr": [
+    3898
+   ],
+   "jp": "目先のお金儲けよりも、まずは貴方たち",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001a30",
+   "offset": 6704,
+   "ptr": [
+    3906
+   ],
+   "jp": "次代の勇者一行に還元してあげなくちゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001a68",
+   "offset": 6760,
+   "ptr": [
+    3922
+   ],
+   "jp": "それが、みんなとの約束だし‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001aa0",
+   "offset": 6816,
+   "ptr": [
+    3958
+   ],
+   "jp": "キュプラさん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001abc",
+   "offset": 6844,
+   "ptr": [
+    4028
+   ],
+   "jp": "じゃあ、とっとと魔①を退治して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001aea",
+   "offset": 6890,
+   "ptr": [
+    4036
+   ],
+   "jp": "依頼が受けられるようにしないとな！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001b1e",
+   "offset": 6942,
+   "ptr": [
+    4052
+   ],
+   "jp": "待ってる人たちが、あんなにいたんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001b56",
+   "offset": 6998,
+   "ptr": [
+    4060
+   ],
+   "jp": "それに、それがキュプラにとっての",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001b88",
+   "offset": 7048,
+   "ptr": [
+    4076
+   ],
+   "jp": "本当の役目でもあるんだしさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001bb0",
+   "offset": 7088,
+   "ptr": [
+    4096
+   ],
+   "jp": "じゃあ、とっとと魔①を退治して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001bde",
+   "offset": 7134,
+   "ptr": [
+    4104
+   ],
+   "jp": "依頼が受けられるようにしなくちゃね！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001c16",
+   "offset": 7190,
+   "ptr": [
+    4120
+   ],
+   "jp": "待ってる人たち、あんなにいたんだもん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001c4e",
+   "offset": 7246,
+   "ptr": [
+    4128
+   ],
+   "jp": "それに、それがキュプラにとっての",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001c80",
+   "offset": 7296,
+   "ptr": [
+    4144
+   ],
+   "jp": "本来のお仕事なんだもんね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001ca8",
+   "offset": 7336,
+   "ptr": [
+    4160
+   ],
+   "jp": "ええ、そうね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm459_001cc4",
+   "offset": 7364,
+   "ptr": [
+    4168
+   ],
+   "jp": "早くそうなれたら、いいわね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

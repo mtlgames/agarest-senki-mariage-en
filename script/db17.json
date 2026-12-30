@@ -1,0 +1,1336 @@
+{
+ "sources": [
+  "10.DAT[13][17]"
+ ],
+ "pool": 9604,
+ "entries": [
+  {
+   "id": "db17_002584",
+   "offset": 9604,
+   "ptr": [
+    84,
+    4724
+   ],
+   "jp": "ブレイズボム",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002597",
+   "offset": 9623,
+   "ptr": [
+    88,
+    4728
+   ],
+   "jp": "魔法攻撃／単体／火　異常：バーサーク　威力：300+RLv×8",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0025e5",
+   "offset": 9701,
+   "ptr": [
+    164,
+    4804
+   ],
+   "jp": "ブレイズバースト",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0025fe",
+   "offset": 9726,
+   "ptr": [
+    168,
+    4808
+   ],
+   "jp": "魔法攻撃／単体／火　異常：バーサーク　威力：900+RLv×8",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00264c",
+   "offset": 9804,
+   "ptr": [
+    244,
+    4884
+   ],
+   "jp": "ブレイズフレア",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002662",
+   "offset": 9826,
+   "ptr": [
+    248,
+    4888
+   ],
+   "jp": "魔法攻撃／単体／火　異常：バーサーク　威力：1500+RLv×8",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0026b1",
+   "offset": 9905,
+   "ptr": [
+    324,
+    4964
+   ],
+   "jp": "イラプション",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0026c4",
+   "offset": 9924,
+   "ptr": [
+    328,
+    4968
+   ],
+   "jp": "魔法攻撃／全体／火　威力：200+RLv×5",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0026f7",
+   "offset": 9975,
+   "ptr": [
+    404,
+    5044
+   ],
+   "jp": "ヴォルケーノ",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00270a",
+   "offset": 9994,
+   "ptr": [
+    408,
+    5048
+   ],
+   "jp": "魔法攻撃／全体／火　威力：700+RLv×5",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00273d",
+   "offset": 10045,
+   "ptr": [
+    484,
+    5124
+   ],
+   "jp": "プロミネンス",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002750",
+   "offset": 10064,
+   "ptr": [
+    488,
+    5128
+   ],
+   "jp": "魔法攻撃／全体／火　威力：1500+RLv×5",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002784",
+   "offset": 10116,
+   "ptr": [
+    564,
+    1044,
+    2884,
+    3284,
+    5204,
+    5684,
+    7444,
+    8484
+   ],
+   "jp": "ヒール",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00278e",
+   "offset": 10126,
+   "ptr": [
+    568,
+    5208
+   ],
+   "jp": "味方1体のHPを30％回復、炎傷を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0027c5",
+   "offset": 10181,
+   "ptr": [
+    644,
+    1524,
+    3684,
+    5284,
+    6164,
+    8964
+   ],
+   "jp": "リフレッシュ",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0027d8",
+   "offset": 10200,
+   "ptr": [
+    648,
+    1528,
+    3688,
+    5288,
+    6168,
+    8968
+   ],
+   "jp": "味方1体のバーサーク・眠り・封印・スローの状態異常を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002832",
+   "offset": 10290,
+   "ptr": [
+    724,
+    1684,
+    3844,
+    5364,
+    7604,
+    9124
+   ],
+   "jp": "レイズ",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00283c",
+   "offset": 10300,
+   "ptr": [
+    728,
+    1688,
+    3848,
+    5368,
+    7608,
+    9128
+   ],
+   "jp": "味方1体をHP25％の状態で戦闘不能から復帰する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00287c",
+   "offset": 10364,
+   "ptr": [
+    804,
+    5444
+   ],
+   "jp": "ファイアフィールド",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002898",
+   "offset": 10392,
+   "ptr": [
+    808,
+    5448
+   ],
+   "jp": "バトルフィールドの火属性を強化し、水属性を弱化する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0028e5",
+   "offset": 10469,
+   "ptr": [
+    884,
+    2244,
+    3124,
+    4564,
+    5524,
+    6804,
+    7764,
+    9444
+   ],
+   "jp": "サイレントワールド",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002901",
+   "offset": 10497,
+   "ptr": [
+    888,
+    2248,
+    3128,
+    4568,
+    5528,
+    6808,
+    7768,
+    9448
+   ],
+   "jp": "バトルフィールドの全属性の属性を無効化する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002942",
+   "offset": 10562,
+   "ptr": [
+    964,
+    5604
+   ],
+   "jp": "ファイアチェック",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00295b",
+   "offset": 10587,
+   "ptr": [
+    968,
+    5608
+   ],
+   "jp": "敵全体の火属性を増幅し、水属性を縮小する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002999",
+   "offset": 10649,
+   "ptr": [
+    1048,
+    5688
+   ],
+   "jp": "味方1体のHPを30％回復、泥固を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0029d0",
+   "offset": 10704,
+   "ptr": [
+    1124,
+    3364,
+    5764,
+    8564
+   ],
+   "jp": "ハイ・ヒール",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0029e3",
+   "offset": 10723,
+   "ptr": [
+    1128,
+    5768
+   ],
+   "jp": "味方1体のHPを60％回復、泥固を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002a1a",
+   "offset": 10778,
+   "ptr": [
+    1204,
+    3444,
+    5844,
+    8644
+   ],
+   "jp": "エクス・ヒール",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002a30",
+   "offset": 10800,
+   "ptr": [
+    1208,
+    5848
+   ],
+   "jp": "味方1体のHPを100％回復、泥固を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002a68",
+   "offset": 10856,
+   "ptr": [
+    1284,
+    3524,
+    5924,
+    8724
+   ],
+   "jp": "ハーベスト",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002a78",
+   "offset": 10872,
+   "ptr": [
+    1288,
+    5928
+   ],
+   "jp": "味方全体のHPを20％回復、泥固を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002ab1",
+   "offset": 10929,
+   "ptr": [
+    1364,
+    3604,
+    6004,
+    8804
+   ],
+   "jp": "ハイ・ハーベスト",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002aca",
+   "offset": 10954,
+   "ptr": [
+    1368,
+    6008
+   ],
+   "jp": "味方全体のHPを50％回復、泥固を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002b03",
+   "offset": 11011,
+   "ptr": [
+    1444,
+    6084,
+    8884
+   ],
+   "jp": "エクス・ハーベスト",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002b1f",
+   "offset": 11039,
+   "ptr": [
+    1448,
+    6088
+   ],
+   "jp": "味方全体のHPを80％回復、泥固を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002b58",
+   "offset": 11096,
+   "ptr": [
+    1604,
+    2964,
+    3764,
+    6244,
+    7524,
+    9044
+   ],
+   "jp": "キュア",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002b62",
+   "offset": 11106,
+   "ptr": [
+    1608,
+    2968,
+    3768,
+    6248,
+    7528,
+    9048
+   ],
+   "jp": "味方1体の毒・泥固・凍結・炎傷・電痺の状態異常を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002bb6",
+   "offset": 11190,
+   "ptr": [
+    1764,
+    6324,
+    9284
+   ],
+   "jp": "リザレクション",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002bcc",
+   "offset": 11212,
+   "ptr": [
+    1768,
+    6328,
+    9288
+   ],
+   "jp": "味方全体のHPを100％回復し、戦闘不能を含む全ての状態異常を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002c2d",
+   "offset": 11309,
+   "ptr": [
+    1844
+   ],
+   "jp": "アースニードル",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002c43",
+   "offset": 11331,
+   "ptr": [
+    1848
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　威力：250+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002c88",
+   "offset": 11400,
+   "ptr": [
+    1924
+   ],
+   "jp": "アースランス",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002c9b",
+   "offset": 11419,
+   "ptr": [
+    1928
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　威力：800+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002ce0",
+   "offset": 11488,
+   "ptr": [
+    2004
+   ],
+   "jp": "アースジャベリン",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002cf9",
+   "offset": 11513,
+   "ptr": [
+    2008
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　威力：1400+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002d3f",
+   "offset": 11583,
+   "ptr": [
+    2084
+   ],
+   "jp": "ムスペルヘイム",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002d55",
+   "offset": 11605,
+   "ptr": [
+    2088
+   ],
+   "jp": "魔法攻撃／全体／地　威力：650+RLv×3",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002d88",
+   "offset": 11656,
+   "ptr": [
+    2164,
+    6724
+   ],
+   "jp": "ガイアフィールド",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002da1",
+   "offset": 11681,
+   "ptr": [
+    2168,
+    6728
+   ],
+   "jp": "バトルフィールドの地属性を強化し、風属性を弱化する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002dee",
+   "offset": 11758,
+   "ptr": [
+    2324,
+    6884
+   ],
+   "jp": "ガイアチェック",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002e04",
+   "offset": 11780,
+   "ptr": [
+    2328,
+    6888
+   ],
+   "jp": "敵全体の地属性を増幅し、風属性を縮小する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002e42",
+   "offset": 11842,
+   "ptr": [
+    2404,
+    6964
+   ],
+   "jp": "ブルームブリーズ",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002e5b",
+   "offset": 11867,
+   "ptr": [
+    2408,
+    6968
+   ],
+   "jp": "魔法攻撃／単体／風　異常：封印　威力：300+RLv×8",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002ea0",
+   "offset": 11936,
+   "ptr": [
+    2484,
+    7044
+   ],
+   "jp": "ブルームウィンド",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002eb9",
+   "offset": 11961,
+   "ptr": [
+    2488,
+    7048
+   ],
+   "jp": "魔法攻撃／単体／風　異常：封印　威力：900+RLv×8",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002efe",
+   "offset": 12030,
+   "ptr": [
+    2564,
+    7124
+   ],
+   "jp": "ブルームハリケーン",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002f1a",
+   "offset": 12058,
+   "ptr": [
+    2568,
+    7128
+   ],
+   "jp": "魔法攻撃／単体／風　異常：封印　威力：1500+RLv×8",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002f60",
+   "offset": 12128,
+   "ptr": [
+    2644,
+    7204
+   ],
+   "jp": "サンダーミスト",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002f76",
+   "offset": 12150,
+   "ptr": [
+    2648,
+    7208
+   ],
+   "jp": "魔法攻撃／全体／風　威力：200+RLv×5",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002fa9",
+   "offset": 12201,
+   "ptr": [
+    2724,
+    7284
+   ],
+   "jp": "サンダーレイン",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002fbf",
+   "offset": 12223,
+   "ptr": [
+    2728,
+    7288
+   ],
+   "jp": "魔法攻撃／全体／風　威力：700+RLv×5",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_002ff2",
+   "offset": 12274,
+   "ptr": [
+    2804,
+    7364
+   ],
+   "jp": "サンダーストーム",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00300b",
+   "offset": 12299,
+   "ptr": [
+    2808,
+    7368
+   ],
+   "jp": "魔法攻撃／全体／風　威力：1500+RLv×5",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00303f",
+   "offset": 12351,
+   "ptr": [
+    2888,
+    7448
+   ],
+   "jp": "味方1体のHPを30％回復、電痺を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003076",
+   "offset": 12406,
+   "ptr": [
+    3044,
+    7684
+   ],
+   "jp": "ウィンドフィールド",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003092",
+   "offset": 12434,
+   "ptr": [
+    3048,
+    7688
+   ],
+   "jp": "バトルフィールドの風属性を強化し、地属性を弱化する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0030df",
+   "offset": 12511,
+   "ptr": [
+    3204,
+    7844
+   ],
+   "jp": "ウィンドチェック",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0030f8",
+   "offset": 12536,
+   "ptr": [
+    3208,
+    7848
+   ],
+   "jp": "敵全体の風属性を増幅し、地属性を縮小する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003136",
+   "offset": 12598,
+   "ptr": [
+    3288,
+    8488
+   ],
+   "jp": "味方1体のHPを30％回復、凍結を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00316d",
+   "offset": 12653,
+   "ptr": [
+    3368,
+    8568
+   ],
+   "jp": "味方1体のHPを60％回復、凍結を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0031a4",
+   "offset": 12708,
+   "ptr": [
+    3448,
+    8648
+   ],
+   "jp": "味方1体のHPを100％回復、凍結を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0031dc",
+   "offset": 12764,
+   "ptr": [
+    3528,
+    8728
+   ],
+   "jp": "味方全体のHPを20％回復、凍結を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003215",
+   "offset": 12821,
+   "ptr": [
+    3608,
+    8808
+   ],
+   "jp": "味方全体のHPを50％回復、凍結を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00324e",
+   "offset": 12878,
+   "ptr": [
+    3924,
+    6404,
+    9204
+   ],
+   "jp": "エンゼルレイズ",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003264",
+   "offset": 12900,
+   "ptr": [
+    3928,
+    6408,
+    9208
+   ],
+   "jp": "味方1体をHP50％の状態で戦闘不能から復帰する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0032a4",
+   "offset": 12964,
+   "ptr": [
+    4004,
+    8164
+   ],
+   "jp": "コールドエッジ",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0032ba",
+   "offset": 12986,
+   "ptr": [
+    4008
+   ],
+   "jp": "魔法攻撃／単体／水　異常：凍結　威力：200+RLv×7",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0032ff",
+   "offset": 13055,
+   "ptr": [
+    4084,
+    8244
+   ],
+   "jp": "コールドスパイク",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003318",
+   "offset": 13080,
+   "ptr": [
+    4088
+   ],
+   "jp": "魔法攻撃／単体／水　異常：凍結　威力：700+RLv×7",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00335d",
+   "offset": 13149,
+   "ptr": [
+    4164,
+    8324
+   ],
+   "jp": "コールドブレイド",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003376",
+   "offset": 13174,
+   "ptr": [
+    4168
+   ],
+   "jp": "魔法攻撃／単体／水　異常：凍結　威力：1700+RLv×7",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0033bc",
+   "offset": 13244,
+   "ptr": [
+    4244
+   ],
+   "jp": "ワールドオブアイス",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0033d8",
+   "offset": 13272,
+   "ptr": [
+    4248
+   ],
+   "jp": "魔法攻撃／全体／水　異常：眠り　威力：200+RLv×4",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00341d",
+   "offset": 13341,
+   "ptr": [
+    4324
+   ],
+   "jp": "ワールドオブブルー",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003439",
+   "offset": 13369,
+   "ptr": [
+    4328
+   ],
+   "jp": "魔法攻撃／全体／水　異常：眠り　威力：700+RLv×4",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00347e",
+   "offset": 13438,
+   "ptr": [
+    4404
+   ],
+   "jp": "ワールドオブゼロ",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003497",
+   "offset": 13463,
+   "ptr": [
+    4408
+   ],
+   "jp": "魔法攻撃／全体／水　異常：眠り　威力：1600+RLv×4",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0034dd",
+   "offset": 13533,
+   "ptr": [
+    4484,
+    9364
+   ],
+   "jp": "アイスフィールド",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0034f6",
+   "offset": 13558,
+   "ptr": [
+    4488,
+    9368
+   ],
+   "jp": "バトルフィールドの水属性を強化し、火属性を弱化する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003543",
+   "offset": 13635,
+   "ptr": [
+    4644,
+    9524
+   ],
+   "jp": "アイスチェック",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003559",
+   "offset": 13657,
+   "ptr": [
+    4648,
+    9528
+   ],
+   "jp": "敵全体の水属性を増幅し、火属性を縮小する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003597",
+   "offset": 13719,
+   "ptr": [
+    6484
+   ],
+   "jp": "ペトロブレス",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0035aa",
+   "offset": 13738,
+   "ptr": [
+    6488
+   ],
+   "jp": "魔法攻撃／全体／地　異常：封印　威力：150+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0035ef",
+   "offset": 13807,
+   "ptr": [
+    6564
+   ],
+   "jp": "ペトロシュトーム",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003608",
+   "offset": 13832,
+   "ptr": [
+    6568
+   ],
+   "jp": "魔法攻撃／全体／地　異常：封印　威力：650+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00364d",
+   "offset": 13901,
+   "ptr": [
+    6644
+   ],
+   "jp": "ペトロサイクロン",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003666",
+   "offset": 13926,
+   "ptr": [
+    6648
+   ],
+   "jp": "魔法攻撃／全体／地　異常：封印　威力：1600+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0036ac",
+   "offset": 13996,
+   "ptr": [
+    7924
+   ],
+   "jp": "アイススピアー",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0036c2",
+   "offset": 14018,
+   "ptr": [
+    7928
+   ],
+   "jp": "魔法攻撃／単体／水　異常：眠り　威力：100+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003707",
+   "offset": 14087,
+   "ptr": [
+    8004
+   ],
+   "jp": "アイスランサー",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00371d",
+   "offset": 14109,
+   "ptr": [
+    8008
+   ],
+   "jp": "魔法攻撃／単体／水　異常：眠り　威力：900+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003762",
+   "offset": 14178,
+   "ptr": [
+    8084
+   ],
+   "jp": "アイスジャベリナー",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00377e",
+   "offset": 14206,
+   "ptr": [
+    8088
+   ],
+   "jp": "魔法攻撃／単体／水　異常：眠り　威力：1500+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0037c4",
+   "offset": 14276,
+   "ptr": [
+    8168
+   ],
+   "jp": "魔法攻撃／単体／水　異常：凍結　威力：200+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003809",
+   "offset": 14345,
+   "ptr": [
+    8248
+   ],
+   "jp": "魔法攻撃／単体／水　異常：凍結　威力：700+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_00384e",
+   "offset": 14414,
+   "ptr": [
+    8328
+   ],
+   "jp": "魔法攻撃／単体／水　異常：凍結　威力：1300+RLv×6",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_003894",
+   "offset": 14484,
+   "ptr": [
+    8404
+   ],
+   "jp": "フローズン・レイ",
+   "en": "",
+   "box": "db17_name",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0038ad",
+   "offset": 14509,
+   "ptr": [
+    8408
+   ],
+   "jp": "魔法攻撃／全体／水　異常：スロー　威力：650+RLv×3",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  },
+  {
+   "id": "db17_0038f5",
+   "offset": 14581,
+   "ptr": [
+    8888
+   ],
+   "jp": "味方全体のHPを80％回復、凍結を治療する",
+   "en": "",
+   "box": "db17_description",
+   "status": "todo"
+  }
+ ]
+}

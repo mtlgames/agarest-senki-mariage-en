@@ -1,0 +1,624 @@
+{
+ "sources": [
+  "00.DAT[231]"
+ ],
+ "pool": 1862,
+ "entries": [
+  {
+   "id": "vm231_000748",
+   "offset": 1864,
+   "ptr": [
+    562
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000774",
+   "offset": 1908,
+   "ptr": [
+    590
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_0007a2",
+   "offset": 1954,
+   "ptr": [
+    618
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_0007c8",
+   "offset": 1992,
+   "ptr": [
+    646
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_0007f6",
+   "offset": 2038,
+   "ptr": [
+    676
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000824",
+   "offset": 2084,
+   "ptr": [
+    706
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_00084a",
+   "offset": 2122,
+   "ptr": [
+    736
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000878",
+   "offset": 2168,
+   "ptr": [
+    846
+   ],
+   "jp": "ねえ、レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000894",
+   "offset": 2196,
+   "ptr": [
+    854
+   ],
+   "jp": "もしかして、疲れてるのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_0008bc",
+   "offset": 2236,
+   "ptr": [
+    876
+   ],
+   "jp": "あ、うん‥‥‥ちょっとだけどな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_0008ea",
+   "offset": 2282,
+   "ptr": [
+    908
+   ],
+   "jp": "ふむ‥‥‥じゃあ‥‥‥えいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000918",
+   "offset": 2328,
+   "ptr": [
+    954
+   ],
+   "jp": "耳なんか触らせて、どうしたんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_00094a",
+   "offset": 2378,
+   "ptr": [
+    984
+   ],
+   "jp": "もふもふでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000964",
+   "offset": 2404,
+   "ptr": [
+    1006
+   ],
+   "jp": "ああ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000974",
+   "offset": 2420,
+   "ptr": [
+    1028
+   ],
+   "jp": "ファルシアが言ってたのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_00099a",
+   "offset": 2458,
+   "ptr": [
+    1036
+   ],
+   "jp": "薫華の耳や尻尾は、もふもふしてて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_0009cc",
+   "offset": 2508,
+   "ptr": [
+    1058
+   ],
+   "jp": "触ってると、癒されるって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_0009f2",
+   "offset": 2546,
+   "ptr": [
+    1072
+   ],
+   "jp": "（ああ、そういうことか‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000a20",
+   "offset": 2592,
+   "ptr": [
+    1094
+   ],
+   "jp": "レインは癒されない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000a40",
+   "offset": 2624,
+   "ptr": [
+    1116
+   ],
+   "jp": "いや、そんなことはないよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000a66",
+   "offset": 2662,
+   "ptr": [
+    1124
+   ],
+   "jp": "だけど、触ったりしていいのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000a94",
+   "offset": 2708,
+   "ptr": [
+    1154
+   ],
+   "jp": "ホントはあんまりダメなんだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000ac2",
+   "offset": 2754,
+   "ptr": [
+    1162
+   ],
+   "jp": "でも、レインに元気になってほしいし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000af6",
+   "offset": 2806,
+   "ptr": [
+    1184
+   ],
+   "jp": "痛くしないんだったら‥‥‥いいよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000b2a",
+   "offset": 2858,
+   "ptr": [
+    1224
+   ],
+   "jp": "（これは‥‥‥たしかに、クセになる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000b5e",
+   "offset": 2910,
+   "ptr": [
+    1232
+   ],
+   "jp": "　触り心地かもしれない‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000b8c",
+   "offset": 2956,
+   "ptr": [
+    1246
+   ],
+   "jp": "（ふにふにしてて、あったかくって）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000bc0",
+   "offset": 3008,
+   "ptr": [
+    1272
+   ],
+   "jp": "うにゃ、にゃあ‥‥‥ごろごろ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000bf8",
+   "offset": 3064,
+   "ptr": [
+    1294
+   ],
+   "jp": "痛かったか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000c0c",
+   "offset": 3084,
+   "ptr": [
+    1316
+   ],
+   "jp": "ち、違うのだっ！　ただ、その‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000c40",
+   "offset": 3136,
+   "ptr": [
+    1324
+   ],
+   "jp": "にゃんというかぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000c62",
+   "offset": 3170,
+   "ptr": [
+    1346
+   ],
+   "jp": "触られてると‥‥‥ふわぁってなって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000c96",
+   "offset": 3222,
+   "ptr": [
+    1354
+   ],
+   "jp": "ポカポカ、気持ちいいのだぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000cc8",
+   "offset": 3272,
+   "ptr": [
+    1376
+   ],
+   "jp": "そ、そうなのか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000ce8",
+   "offset": 3304,
+   "ptr": [
+    1390
+   ],
+   "jp": "（目を細めて、ホントの猫みたいに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000d1a",
+   "offset": 3354,
+   "ptr": [
+    1398
+   ],
+   "jp": "　気持ちよさそうだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000d42",
+   "offset": 3394,
+   "ptr": [
+    1420
+   ],
+   "jp": "んにゃあ‥‥‥♪　ふみゅみゅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000d76",
+   "offset": 3446,
+   "ptr": [
+    1428
+   ],
+   "jp": "尻尾も‥‥‥触ってほしいのだぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000dae",
+   "offset": 3502,
+   "ptr": [
+    1450
+   ],
+   "jp": "こうか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000dbc",
+   "offset": 3516,
+   "ptr": [
+    1486
+   ],
+   "jp": "にゃう‥‥‥っ、はう‥‥‥っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000dea",
+   "offset": 3562,
+   "ptr": [
+    1494
+   ],
+   "jp": "びりびりって、こそばゆいのだぁ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000e1c",
+   "offset": 3612,
+   "ptr": [
+    1508
+   ],
+   "jp": "（なんか、段々とんでもないことを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000e4e",
+   "offset": 3662,
+   "ptr": [
+    1516
+   ],
+   "jp": "　してる気分になってきたぞ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000e82",
+   "offset": 3714,
+   "ptr": [
+    1560
+   ],
+   "jp": "んにゃ‥‥‥元気、出た？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000ea8",
+   "offset": 3752,
+   "ptr": [
+    1582
+   ],
+   "jp": "ああ、元気になったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000ec8",
+   "offset": 3784,
+   "ptr": [
+    1596
+   ],
+   "jp": "（もう、充分すぎるくらいに‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000efc",
+   "offset": 3836,
+   "ptr": [
+    1628
+   ],
+   "jp": "薫華も、とっても気持ちよかったのだ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000f34",
+   "offset": 3892,
+   "ptr": [
+    1650
+   ],
+   "jp": "レインの手にも、もしかしたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000f60",
+   "offset": 3936,
+   "ptr": [
+    1658
+   ],
+   "jp": "癒しのパワーがあるのかもね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000f8c",
+   "offset": 3980,
+   "ptr": [
+    1680
+   ],
+   "jp": "ははっ、そうなのかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000fae",
+   "offset": 4014,
+   "ptr": [
+    1710
+   ],
+   "jp": "癒してほしくなったら、いつでも言ってね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_000fe8",
+   "offset": 4072,
+   "ptr": [
+    1718
+   ],
+   "jp": "じゃあ、おやすみなさいなのだーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_00101c",
+   "offset": 4124,
+   "ptr": [
+    1740
+   ],
+   "jp": "ああ、おやすみ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_001032",
+   "offset": 4146,
+   "ptr": [
+    1784
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_001046",
+   "offset": 4166,
+   "ptr": [
+    1798
+   ],
+   "jp": "（こっちは、しばらく眠れそうにないな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm231_00107e",
+   "offset": 4222,
+   "ptr": [
+    1806
+   ],
+   "jp": "　たははは‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

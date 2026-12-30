@@ -1,0 +1,1240 @@
+{
+ "sources": [
+  "00.DAT[369]"
+ ],
+ "pool": 5678,
+ "entries": [
+  {
+   "id": "vm369_001630",
+   "offset": 5680,
+   "ptr": [
+    2596
+   ],
+   "jp": "‥‥‥‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00164c",
+   "offset": 5708,
+   "ptr": [
+    2618
+   ],
+   "jp": "‥‥‥こえ‥‥‥ますか‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00167a",
+   "offset": 5754,
+   "ptr": [
+    2642
+   ],
+   "jp": "（‥‥‥ん‥‥‥この感覚は‥‥‥？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0016b2",
+   "offset": 5810,
+   "ptr": [
+    2664
+   ],
+   "jp": "きこえ‥‥‥ますか‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0016da",
+   "offset": 5850,
+   "ptr": [
+    2672
+   ],
+   "jp": "当代の「勇者」よ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0016fc",
+   "offset": 5884,
+   "ptr": [
+    2696
+   ],
+   "jp": "私の声は‥‥‥届いて‥‥‥いますか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001734",
+   "offset": 5940,
+   "ptr": [
+    2720
+   ],
+   "jp": "あ‥‥‥あぁ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00175a",
+   "offset": 5978,
+   "ptr": [
+    2858
+   ],
+   "jp": "姫①‥‥‥イーリス、さま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001788",
+   "offset": 6024,
+   "ptr": [
+    2880
+   ],
+   "jp": "「継承」の時、以来ですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0017ae",
+   "offset": 6062,
+   "ptr": [
+    2888
+   ],
+   "jp": "当代の「勇者」よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0017c8",
+   "offset": 6088,
+   "ptr": [
+    2896
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0017dc",
+   "offset": 6108,
+   "ptr": [
+    2916
+   ],
+   "jp": "今宵は、そなたにどうしても伝えねば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001810",
+   "offset": 6160,
+   "ptr": [
+    2924
+   ],
+   "jp": "ならぬことがあり、夢と現の狭間より",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001844",
+   "offset": 6212,
+   "ptr": [
+    2932
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001858",
+   "offset": 6232,
+   "ptr": [
+    2952
+   ],
+   "jp": "「虹の剣」を介して、かそけき声を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00188a",
+   "offset": 6282,
+   "ptr": [
+    2960
+   ],
+   "jp": "こうして送っております",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0018ac",
+   "offset": 6316,
+   "ptr": [
+    2968
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0018c0",
+   "offset": 6336,
+   "ptr": [
+    2988
+   ],
+   "jp": "そうまでして、伝えねばならぬこととは？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0018fa",
+   "offset": 6394,
+   "ptr": [
+    3010
+   ],
+   "jp": "魔①は‥‥‥未だ、健在です‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00192c",
+   "offset": 6444,
+   "ptr": [
+    3018
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001940",
+   "offset": 6464,
+   "ptr": [
+    3048
+   ],
+   "jp": "やはり‥‥‥でしたか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001968",
+   "offset": 6504,
+   "ptr": [
+    3056
+   ],
+   "jp": "薄々と、予感はしておりました‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00199c",
+   "offset": 6556,
+   "ptr": [
+    3078
+   ],
+   "jp": "力及ばず、申し訳ありません",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0019c4",
+   "offset": 6596,
+   "ptr": [
+    3100
+   ],
+   "jp": "いいえ、そなたに非はありませぬ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0019f2",
+   "offset": 6642,
+   "ptr": [
+    3108
+   ],
+   "jp": "元を正せば、全て私の弱さ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001a20",
+   "offset": 6688,
+   "ptr": [
+    3116
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001a34",
+   "offset": 6708,
+   "ptr": [
+    3146
+   ],
+   "jp": "あの者を、あのように歪めてしまった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001a68",
+   "offset": 6760,
+   "ptr": [
+    3154
+   ],
+   "jp": "私のいたらなさが招いたことなのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001a9c",
+   "offset": 6812,
+   "ptr": [
+    3162
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001ab0",
+   "offset": 6832,
+   "ptr": [
+    3182
+   ],
+   "jp": "イーリスさま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001acc",
+   "offset": 6860,
+   "ptr": [
+    3204
+   ],
+   "jp": "魔①エクリプスの憎悪は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001aee",
+   "offset": 6894,
+   "ptr": [
+    3212
+   ],
+   "jp": "再びこの世界を席巻するでしょう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001b1c",
+   "offset": 6940,
+   "ptr": [
+    3220
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001b30",
+   "offset": 6960,
+   "ptr": [
+    3240
+   ],
+   "jp": "ですが‥‥‥「希望」は残されています",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001b68",
+   "offset": 7016,
+   "ptr": [
+    3248
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001b7c",
+   "offset": 7036,
+   "ptr": [
+    3278
+   ],
+   "jp": "‥‥‥希望？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001b90",
+   "offset": 7056,
+   "ptr": [
+    3300
+   ],
+   "jp": "その者‥‥‥暗き「絶望」の只中から",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001bc4",
+   "offset": 7108,
+   "ptr": [
+    3308
+   ],
+   "jp": "己が「魂」の輝きを標に、立ちあがる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001bf8",
+   "offset": 7160,
+   "ptr": [
+    3316
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001c0c",
+   "offset": 7180,
+   "ptr": [
+    3336
+   ],
+   "jp": "指し示す、まばゆき、その「光」は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001c3e",
+   "offset": 7230,
+   "ptr": [
+    3344
+   ],
+   "jp": "数多の「想い」を束ね、紡ぎ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001c70",
+   "offset": 7280,
+   "ptr": [
+    3352
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001c84",
+   "offset": 7300,
+   "ptr": [
+    3372
+   ],
+   "jp": "「希望」に至る「道」を彩なす‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001cb8",
+   "offset": 7352,
+   "ptr": [
+    3380
+   ],
+   "jp": "その者‥‥‥「虹を架ける者」なり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001cea",
+   "offset": 7402,
+   "ptr": [
+    3388
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001cfe",
+   "offset": 7422,
+   "ptr": [
+    3408
+   ],
+   "jp": "「希望」の「虹」を‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001d24",
+   "offset": 7460,
+   "ptr": [
+    3416
+   ],
+   "jp": "「架ける」者‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001d40",
+   "offset": 7488,
+   "ptr": [
+    3438
+   ],
+   "jp": "そなたたちの育む、新たな「生命」は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001d74",
+   "offset": 7540,
+   "ptr": [
+    3446
+   ],
+   "jp": "「希望」をもたらす架け橋となって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001da6",
+   "offset": 7590,
+   "ptr": [
+    3454
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001dba",
+   "offset": 7610,
+   "ptr": [
+    3474
+   ],
+   "jp": "延々と続いてしまった歪みを終わらせる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001df2",
+   "offset": 7666,
+   "ptr": [
+    3482
+   ],
+   "jp": "その可能性を秘めた「勇者」なのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001e26",
+   "offset": 7718,
+   "ptr": [
+    3490
+   ],
+   "jp": "姫①イーリス",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001e3a",
+   "offset": 7738,
+   "ptr": [
+    3520
+   ],
+   "jp": "俺たちの子が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001e56",
+   "offset": 7766,
+   "ptr": [
+    3542
+   ],
+   "jp": "‥‥‥ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001e6a",
+   "offset": 7786,
+   "ptr": [
+    3710
+   ],
+   "jp": "（これは‥‥‥、この声は‥‥‥！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001ea2",
+   "offset": 7842,
+   "ptr": [
+    3732
+   ],
+   "jp": "男の子だ！",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001eb2",
+   "offset": 7858,
+   "ptr": [
+    3742
+   ],
+   "jp": "女の子なのか？",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001ec8",
+   "offset": 7880,
+   "ptr": [
+    4092
+   ],
+   "jp": "（この子が‥‥‥次代の「勇者」‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001f00",
+   "offset": 7936,
+   "ptr": [
+    4100
+   ],
+   "jp": "　「虹を架ける者」‥‥‥そして‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001f3a",
+   "offset": 7994,
+   "ptr": [
+    4122
+   ],
+   "jp": "（俺たちの‥‥‥息子‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001f66",
+   "offset": 8038,
+   "ptr": [
+    4148
+   ],
+   "jp": "（この子が‥‥‥次代の「勇者」‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001f9e",
+   "offset": 8094,
+   "ptr": [
+    4156
+   ],
+   "jp": "　「虹を架ける者」‥‥‥でも‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_001fd6",
+   "offset": 8150,
+   "ptr": [
+    4178
+   ],
+   "jp": "（まさか‥‥‥女の子‥‥‥なのか！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002010",
+   "offset": 8208,
+   "ptr": [
+    4518
+   ],
+   "jp": "イーリスさまが、夢でお告げを‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002044",
+   "offset": 8260,
+   "ptr": [
+    4560
+   ],
+   "jp": "イーリスさまが、夢でお告げを‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002078",
+   "offset": 8312,
+   "ptr": [
+    4602
+   ],
+   "jp": "イーリスさまが、夢でお告げを‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0020ac",
+   "offset": 8364,
+   "ptr": [
+    4632
+   ],
+   "jp": "ああ‥‥‥俺は「視た」よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0020d2",
+   "offset": 8402,
+   "ptr": [
+    4654
+   ],
+   "jp": "赤い髪を振り乱して、歯を食いしばって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00210a",
+   "offset": 8458,
+   "ptr": [
+    4662
+   ],
+   "jp": "それでも、あきらめようとはしないで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00213e",
+   "offset": 8510,
+   "ptr": [
+    4684
+   ],
+   "jp": "真っ暗な闇へと向かって、まっすぐに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002172",
+   "offset": 8562,
+   "ptr": [
+    4692
+   ],
+   "jp": "突き進んでいく、あの子の姿を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00219e",
+   "offset": 8606,
+   "ptr": [
+    4714
+   ],
+   "jp": "泣きたくなる位に、勇ましくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0021ca",
+   "offset": 8650,
+   "ptr": [
+    4722
+   ],
+   "jp": "いじらしくて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0021e6",
+   "offset": 8678,
+   "ptr": [
+    4752
+   ],
+   "jp": "誇らしかった、よ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002208",
+   "offset": 8712,
+   "ptr": [
+    4864
+   ],
+   "jp": "レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00221c",
+   "offset": 8732,
+   "ptr": [
+    4896
+   ],
+   "jp": "産まれてくる子が、どれだけ過酷な運命に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002256",
+   "offset": 8790,
+   "ptr": [
+    4904
+   ],
+   "jp": "立ち向かわなくてはならないかは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002284",
+   "offset": 8836,
+   "ptr": [
+    4926
+   ],
+   "jp": "俺には予想もつかないし、側にいて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0022b6",
+   "offset": 8886,
+   "ptr": [
+    4934
+   ],
+   "jp": "助けてやることも、できやしない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0022e4",
+   "offset": 8932,
+   "ptr": [
+    4956
+   ],
+   "jp": "だけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0022f8",
+   "offset": 8952,
+   "ptr": [
+    5006
+   ],
+   "jp": "うん‥‥‥わかってる、つもりだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00232a",
+   "offset": 9002,
+   "ptr": [
+    5028
+   ],
+   "jp": "いっぱい、いっぱい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002346",
+   "offset": 9030,
+   "ptr": [
+    5036
+   ],
+   "jp": "この子を愛してあげようね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00236c",
+   "offset": 9068,
+   "ptr": [
+    5058
+   ],
+   "jp": "私たちに許された時間の全てを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002398",
+   "offset": 9112,
+   "ptr": [
+    5066
+   ],
+   "jp": "この子のために、使ってあげよう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0023ca",
+   "offset": 9162,
+   "ptr": [
+    5096
+   ],
+   "jp": "いつか、大きな苦難にぶつかった時",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0023fc",
+   "offset": 9212,
+   "ptr": [
+    5104
+   ],
+   "jp": "迷ってしまった、その時に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002422",
+   "offset": 9250,
+   "ptr": [
+    5126
+   ],
+   "jp": "それでも、生まれてきてよかったって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002456",
+   "offset": 9302,
+   "ptr": [
+    5134
+   ],
+   "jp": "ちゃんと笑顔で言えるように‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002488",
+   "offset": 9352,
+   "ptr": [
+    5156
+   ],
+   "jp": "私たちの「想い」が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0024ae",
+   "offset": 9390,
+   "ptr": [
+    5164
+   ],
+   "jp": "少しでも「支え」になるように‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0024e2",
+   "offset": 9442,
+   "ptr": [
+    5216
+   ],
+   "jp": "うん‥‥‥わかってるのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00250a",
+   "offset": 9482,
+   "ptr": [
+    5238
+   ],
+   "jp": "生まれてくる赤ちゃんのこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002532",
+   "offset": 9522,
+   "ptr": [
+    5246
+   ],
+   "jp": "薫華、大事に大事にするのだっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002560",
+   "offset": 9568,
+   "ptr": [
+    5276
+   ],
+   "jp": "さみしい気持ちになった時、心の中まで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002598",
+   "offset": 9624,
+   "ptr": [
+    5284
+   ],
+   "jp": "凍えてしまわなくてすむように‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0025cc",
+   "offset": 9676,
+   "ptr": [
+    5306
+   ],
+   "jp": "ぽかぽかした「想い」を、いっぱい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0025fe",
+   "offset": 9726,
+   "ptr": [
+    5314
+   ],
+   "jp": "い～っぱい、あげちゃうぞっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00262a",
+   "offset": 9770,
+   "ptr": [
+    5346
+   ],
+   "jp": "レインが、いつも薫華にそうして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002658",
+   "offset": 9816,
+   "ptr": [
+    5354
+   ],
+   "jp": "くれているみたいに‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002684",
+   "offset": 9860,
+   "ptr": [
+    5404
+   ],
+   "jp": "うん‥‥‥私も、貴方と同じ気持ちよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0026b8",
+   "offset": 9912,
+   "ptr": [
+    5426
+   ],
+   "jp": "せめて、一緒にいられる間だけでも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0026ea",
+   "offset": 9962,
+   "ptr": [
+    5434
+   ],
+   "jp": "この子を大切にしてあげようね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002716",
+   "offset": 10006,
+   "ptr": [
+    5464
+   ],
+   "jp": "つらいことが待ち受けていたとしても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00274a",
+   "offset": 10058,
+   "ptr": [
+    5472
+   ],
+   "jp": "へっちゃらだよ、って笑いとばせる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00277c",
+   "offset": 10108,
+   "ptr": [
+    5494
+   ],
+   "jp": "強くて、優しい子に‥‥‥育てようね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0027b4",
+   "offset": 10164,
+   "ptr": [
+    5524
+   ],
+   "jp": "ほんのちょっぴりでもいいから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_0027e0",
+   "offset": 10208,
+   "ptr": [
+    5532
+   ],
+   "jp": "私たちの「想い」が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_002806",
+   "offset": 10246,
+   "ptr": [
+    5554
+   ],
+   "jp": "「思い出」として、この子の「魂」の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00283a",
+   "offset": 10298,
+   "ptr": [
+    5562
+   ],
+   "jp": "糧になってくれたら、いいな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm369_00286c",
+   "offset": 10348,
+   "ptr": [
+    5592
+   ],
+   "jp": "ああ、そうだな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

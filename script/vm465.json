@@ -1,0 +1,635 @@
+{
+ "sources": [
+  "00.DAT[465]"
+ ],
+ "pool": 3528,
+ "entries": [
+  {
+   "id": "vm465_000dca",
+   "offset": 3530,
+   "ptr": [
+    2494
+   ],
+   "jp": "ようこそ、フェクダへ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000dea",
+   "offset": 3562,
+   "ptr": [
+    2502
+   ],
+   "jp": "当代の「勇者」と「乙女」たちよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000e18",
+   "offset": 3608,
+   "ptr": [
+    2510
+   ],
+   "jp": "若き領主",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000e26",
+   "offset": 3622,
+   "ptr": [
+    2530
+   ],
+   "jp": "領主として、街をあげて貴方たちを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000e58",
+   "offset": 3672,
+   "ptr": [
+    2538
+   ],
+   "jp": "歓迎させていただきます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000e7a",
+   "offset": 3706,
+   "ptr": [
+    2546
+   ],
+   "jp": "若き領主",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000e88",
+   "offset": 3720,
+   "ptr": [
+    2558
+   ],
+   "jp": "はい、ありがとうございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000eb0",
+   "offset": 3760,
+   "ptr": [
+    2594
+   ],
+   "jp": "ええと‥‥‥失礼ですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000ed6",
+   "offset": 3798,
+   "ptr": [
+    2602
+   ],
+   "jp": "もしかして、貴方は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000efc",
+   "offset": 3836,
+   "ptr": [
+    2618
+   ],
+   "jp": "昔、この街の警備隊長さんを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000f24",
+   "offset": 3876,
+   "ptr": [
+    2626
+   ],
+   "jp": "してた方じゃありませんか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000f4c",
+   "offset": 3916,
+   "ptr": [
+    2684
+   ],
+   "jp": "おお、そういえば！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000f68",
+   "offset": 3944,
+   "ptr": [
+    2708
+   ],
+   "jp": "はい、そのとおりです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000f88",
+   "offset": 3976,
+   "ptr": [
+    2716
+   ],
+   "jp": "キュプラさん、ドーズさん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000fae",
+   "offset": 4014,
+   "ptr": [
+    2724
+   ],
+   "jp": "若き領主",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000fbc",
+   "offset": 4028,
+   "ptr": [
+    2736
+   ],
+   "jp": "「怪盗シャッフル」事件や、火山騒動の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_000ff4",
+   "offset": 4084,
+   "ptr": [
+    2744
+   ],
+   "jp": "　時には、本当にお世話になりました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001028",
+   "offset": 4136,
+   "ptr": [
+    2752
+   ],
+   "jp": "若き領主",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001036",
+   "offset": 4150,
+   "ptr": [
+    2776
+   ],
+   "jp": "ずいぶんと出世したものよのう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001062",
+   "offset": 4194,
+   "ptr": [
+    2792
+   ],
+   "jp": "先代領主が隠居される時、指名されて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001096",
+   "offset": 4246,
+   "ptr": [
+    2800
+   ],
+   "jp": "この地位に就かせていただきました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0010c8",
+   "offset": 4296,
+   "ptr": [
+    2808
+   ],
+   "jp": "若き領主",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0010d6",
+   "offset": 4310,
+   "ptr": [
+    2820
+   ],
+   "jp": "若輩者でお恥ずかしいですが、支えられ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00110e",
+   "offset": 4366,
+   "ptr": [
+    2828
+   ],
+   "jp": "なんとか責務をこなしております",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00113c",
+   "offset": 4412,
+   "ptr": [
+    2836
+   ],
+   "jp": "若き領主",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00114a",
+   "offset": 4426,
+   "ptr": [
+    2882
+   ],
+   "jp": "（この人も、先代の意思を継いで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001178",
+   "offset": 4472,
+   "ptr": [
+    2890
+   ],
+   "jp": "　がんばっている人なんだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0011aa",
+   "offset": 4522,
+   "ptr": [
+    2918
+   ],
+   "jp": "ラルクさん、貴方のご両親たちのおかげで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0011e4",
+   "offset": 4580,
+   "ptr": [
+    2926
+   ],
+   "jp": "このフェクダは何度も救われました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001216",
+   "offset": 4630,
+   "ptr": [
+    2934
+   ],
+   "jp": "若き領主",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001224",
+   "offset": 4644,
+   "ptr": [
+    2950
+   ],
+   "jp": "シエラさん、貴方のご両親たちのおかげで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00125e",
+   "offset": 4702,
+   "ptr": [
+    2958
+   ],
+   "jp": "このフェクダは何度も救われました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001290",
+   "offset": 4752,
+   "ptr": [
+    2966
+   ],
+   "jp": "若き領主",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00129e",
+   "offset": 4766,
+   "ptr": [
+    2978
+   ],
+   "jp": "街の者たちはみな、それを知っています",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0012d6",
+   "offset": 4822,
+   "ptr": [
+    2986
+   ],
+   "jp": "貴方たちに協力を惜しまないでしょう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00130a",
+   "offset": 4874,
+   "ptr": [
+    2994
+   ],
+   "jp": "若き領主",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001318",
+   "offset": 4888,
+   "ptr": [
+    3014
+   ],
+   "jp": "困った時は、いつでも頼ってください",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00134c",
+   "offset": 4940,
+   "ptr": [
+    3022
+   ],
+   "jp": "私たちは‥‥‥「勇者」の味方です！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001380",
+   "offset": 4992,
+   "ptr": [
+    3030
+   ],
+   "jp": "若き領主",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00138e",
+   "offset": 5006,
+   "ptr": [
+    3052
+   ],
+   "jp": "はい、ありがとうございます！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0013ba",
+   "offset": 5050,
+   "ptr": [
+    3134
+   ],
+   "jp": "フェクダの前領主さまはね、誰よりも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0013ee",
+   "offset": 5102,
+   "ptr": [
+    3142
+   ],
+   "jp": "先代たちのことを信じてくださったの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001422",
+   "offset": 5154,
+   "ptr": [
+    3158
+   ],
+   "jp": "「堕ちたる聖域」へと続く道の封印を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001456",
+   "offset": 5206,
+   "ptr": [
+    3166
+   ],
+   "jp": "　解く「蜃気楼の鏡」を貸し与えたり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00148a",
+   "offset": 5258,
+   "ptr": [
+    3194
+   ],
+   "jp": "ラルクちゃんのご両親の結婚式にも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0014bc",
+   "offset": 5308,
+   "ptr": [
+    3202
+   ],
+   "jp": "わざわざ足を運んでくれたのよ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0014ea",
+   "offset": 5354,
+   "ptr": [
+    3222
+   ],
+   "jp": "シエラちゃんのご両親の結婚式にも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00151c",
+   "offset": 5404,
+   "ptr": [
+    3230
+   ],
+   "jp": "わざわざ足を運んでくれたのよ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00154a",
+   "offset": 5450,
+   "ptr": [
+    3276
+   ],
+   "jp": "わぁ、なんだか家族ぐるみのつきあい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00157e",
+   "offset": 5502,
+   "ptr": [
+    3284
+   ],
+   "jp": "みたいで、ちょっといいなぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0015a6",
+   "offset": 5542,
+   "ptr": [
+    3354
+   ],
+   "jp": "機会があれば、挨拶して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0015c8",
+   "offset": 5576,
+   "ptr": [
+    3362
+   ],
+   "jp": "お礼を言っておかないとな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_0015ee",
+   "offset": 5614,
+   "ptr": [
+    3382
+   ],
+   "jp": "機会があれば、挨拶して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001610",
+   "offset": 5648,
+   "ptr": [
+    3390
+   ],
+   "jp": "お礼を言っておかなくちゃね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_001638",
+   "offset": 5688,
+   "ptr": [
+    3448
+   ],
+   "jp": "なに、慌てずともすぐに機会はあろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00166c",
+   "offset": 5740,
+   "ptr": [
+    3464
+   ],
+   "jp": "再び「蜃気楼の鏡」を借り受けねば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm465_00169e",
+   "offset": 5790,
+   "ptr": [
+    3472
+   ],
+   "jp": "「堕ちたる聖域」には進めぬのだからな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

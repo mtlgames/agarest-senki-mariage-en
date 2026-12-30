@@ -1,0 +1,1493 @@
+{
+ "sources": [
+  "00.DAT[566]"
+ ],
+ "pool": 6662,
+ "entries": [
+  {
+   "id": "vm566_001a08",
+   "offset": 6664,
+   "ptr": [
+    2912
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001a34",
+   "offset": 6708,
+   "ptr": [
+    2940
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001a62",
+   "offset": 6754,
+   "ptr": [
+    2968
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001a88",
+   "offset": 6792,
+   "ptr": [
+    2996
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001ab6",
+   "offset": 6838,
+   "ptr": [
+    3026
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001ae4",
+   "offset": 6884,
+   "ptr": [
+    3056
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001b0a",
+   "offset": 6922,
+   "ptr": [
+    3086
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001b38",
+   "offset": 6968,
+   "ptr": [
+    3238
+   ],
+   "jp": "あれ、勇者さま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001b4e",
+   "offset": 6990,
+   "ptr": [
+    3246
+   ],
+   "jp": "もしかして、ボクに用事でした？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001b7c",
+   "offset": 7036,
+   "ptr": [
+    3282
+   ],
+   "jp": "いや、遊びにきただけなんだけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001bae",
+   "offset": 7086,
+   "ptr": [
+    3290
+   ],
+   "jp": "ジオレット、今から出かけるのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001bdc",
+   "offset": 7132,
+   "ptr": [
+    3318
+   ],
+   "jp": "ううん、遊びにきただけだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001c04",
+   "offset": 7172,
+   "ptr": [
+    3326
+   ],
+   "jp": "ジオレット、今から出かけるとこだった？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001c3e",
+   "offset": 7230,
+   "ptr": [
+    3362
+   ],
+   "jp": "はい、ちょっとお買い物に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001c64",
+   "offset": 7268,
+   "ptr": [
+    3370
+   ],
+   "jp": "よかったら、勇者さまもどうですか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001c96",
+   "offset": 7318,
+   "ptr": [
+    3394
+   ],
+   "jp": "へへへっ、とっても素敵な場所を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001cc4",
+   "offset": 7364,
+   "ptr": [
+    3402
+   ],
+   "jp": "見つけちゃったんですよー♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001cec",
+   "offset": 7404,
+   "ptr": [
+    3448
+   ],
+   "jp": "どうせ暇だったしな　面白そうだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001d1e",
+   "offset": 7454,
+   "ptr": [
+    3456
+   ],
+   "jp": "うん、つきあわせてもらおうか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001d4a",
+   "offset": 7498,
+   "ptr": [
+    3484
+   ],
+   "jp": "うん、どうせ暇だったし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001d76",
+   "offset": 7542,
+   "ptr": [
+    3492
+   ],
+   "jp": "面白そうだから一緒に行くね！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001da2",
+   "offset": 7586,
+   "ptr": [
+    3618
+   ],
+   "jp": "ぜい、ぜい、ぜい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001dc4",
+   "offset": 7620,
+   "ptr": [
+    3666
+   ],
+   "jp": "‥‥‥って、なんで買い物するのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001df6",
+   "offset": 7670,
+   "ptr": [
+    3674
+   ],
+   "jp": "本格的な登山をするハメに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001e24",
+   "offset": 7716,
+   "ptr": [
+    3710
+   ],
+   "jp": "ほら、つきました！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001e40",
+   "offset": 7744,
+   "ptr": [
+    3718
+   ],
+   "jp": "ここですよ、こーこっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001e62",
+   "offset": 7778,
+   "ptr": [
+    3776
+   ],
+   "jp": "‥‥‥「ハニカミ養蜂場」？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001e8a",
+   "offset": 7818,
+   "ptr": [
+    3800
+   ],
+   "jp": "ですですっ、街の人から聞いたんですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001ec4",
+   "offset": 7876,
+   "ptr": [
+    3808
+   ],
+   "jp": "ここのハチミツが、もう絶品だそうで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001ef8",
+   "offset": 7928,
+   "ptr": [
+    3832
+   ],
+   "jp": "ボク、甘いのだぁーい好きだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001f26",
+   "offset": 7974,
+   "ptr": [
+    3840
+   ],
+   "jp": "どーしても食べてみたかったんですよっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001f5e",
+   "offset": 8030,
+   "ptr": [
+    3876
+   ],
+   "jp": "なるほどな、山の中にあるってのも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001f90",
+   "offset": 8080,
+   "ptr": [
+    3884
+   ],
+   "jp": "こういうことなら納得できる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001fb8",
+   "offset": 8120,
+   "ptr": [
+    3912
+   ],
+   "jp": "なるほどね、山の中にあるってのも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_001fea",
+   "offset": 8170,
+   "ptr": [
+    3920
+   ],
+   "jp": "こういうことなら納得‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002012",
+   "offset": 8210,
+   "ptr": [
+    3944
+   ],
+   "jp": "さ、入りましょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00202c",
+   "offset": 8236,
+   "ptr": [
+    4026
+   ],
+   "jp": "ハチミツたっぷりのミルクとマドレーヌ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002064",
+   "offset": 8292,
+   "ptr": [
+    4034
+   ],
+   "jp": "とっても美味しかったですよねっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002096",
+   "offset": 8342,
+   "ptr": [
+    4070
+   ],
+   "jp": "ああ、たしかに絶品だったよな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0020c2",
+   "offset": 8386,
+   "ptr": [
+    4078
+   ],
+   "jp": "それは満足なんだけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0020ea",
+   "offset": 8426,
+   "ptr": [
+    4106
+   ],
+   "jp": "うん、たしかに絶品だったよね！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002118",
+   "offset": 8472,
+   "ptr": [
+    4114
+   ],
+   "jp": "それは満足なんだけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002140",
+   "offset": 8512,
+   "ptr": [
+    4148
+   ],
+   "jp": "なんですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002154",
+   "offset": 8532,
+   "ptr": [
+    4196
+   ],
+   "jp": "そんなでっかいハチミツの壺を担いで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002188",
+   "offset": 8584,
+   "ptr": [
+    4204
+   ],
+   "jp": "よく平気だな、ジオレット‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0021b6",
+   "offset": 8630,
+   "ptr": [
+    4232
+   ],
+   "jp": "そんなでっかいハチミツの壺を担いで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0021ea",
+   "offset": 8682,
+   "ptr": [
+    4240
+   ],
+   "jp": "重たくないの？　ジオレット‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00221c",
+   "offset": 8732,
+   "ptr": [
+    4276
+   ],
+   "jp": "だぁってぇ～、あんまり美味しくって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002250",
+   "offset": 8784,
+   "ptr": [
+    4284
+   ],
+   "jp": "気に入っちゃったんですもん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002278",
+   "offset": 8824,
+   "ptr": [
+    4308
+   ],
+   "jp": "持って帰って、大事に大事に舐めるんです♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0022b6",
+   "offset": 8886,
+   "ptr": [
+    4356
+   ],
+   "jp": "そんなの背負って旅するつもりかよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0022ee",
+   "offset": 8942,
+   "ptr": [
+    4384
+   ],
+   "jp": "そんなの背負って旅するつもり！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002320",
+   "offset": 8992,
+   "ptr": [
+    4418
+   ],
+   "jp": "大丈夫ですよっ♪　ボク、体力には自信あるし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002360",
+   "offset": 9056,
+   "ptr": [
+    4426
+   ],
+   "jp": "これぐらいで動きが鈍ったりもしませんから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00239e",
+   "offset": 9118,
+   "ptr": [
+    4462
+   ],
+   "jp": "‥‥‥ほらっ！　えいっ！　えいっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0023d6",
+   "offset": 9174,
+   "ptr": [
+    4526
+   ],
+   "jp": "お、おいっ！？　こんな下り坂で、バタバタ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002414",
+   "offset": 9236,
+   "ptr": [
+    4534
+   ],
+   "jp": "暴れたりなんかしたら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00243c",
+   "offset": 9276,
+   "ptr": [
+    4562
+   ],
+   "jp": "あ、うわっ！？　こんな下り坂で、バタバタ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00247a",
+   "offset": 9338,
+   "ptr": [
+    4570
+   ],
+   "jp": "暴れたりなんかしたら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0024a2",
+   "offset": 9378,
+   "ptr": [
+    4606
+   ],
+   "jp": "‥‥‥きゃっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0024bc",
+   "offset": 9404,
+   "ptr": [
+    4722
+   ],
+   "jp": "ああ、いわんこっちゃない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0024ea",
+   "offset": 9450,
+   "ptr": [
+    4750
+   ],
+   "jp": "ああ、やっぱり‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00250a",
+   "offset": 9482,
+   "ptr": [
+    4880
+   ],
+   "jp": "あううう‥‥‥っ、ハチミツがぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002544",
+   "offset": 9540,
+   "ptr": [
+    4916
+   ],
+   "jp": "そんなことより、ケガとかしてないか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00257e",
+   "offset": 9598,
+   "ptr": [
+    4944
+   ],
+   "jp": "そんなことより、ケガとかしてない！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0025b6",
+   "offset": 9654,
+   "ptr": [
+    4968
+   ],
+   "jp": "平気ですぅ‥‥‥でも、グスン‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0025ee",
+   "offset": 9710,
+   "ptr": [
+    4976
+   ],
+   "jp": "ハチミツぅ‥‥‥こぼれちゃったよぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00262c",
+   "offset": 9772,
+   "ptr": [
+    5004
+   ],
+   "jp": "（まともに頭からかぶったからな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002664",
+   "offset": 9828,
+   "ptr": [
+    5012
+   ],
+   "jp": "　すっかり、ベトベトでドロドロだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0026a2",
+   "offset": 9890,
+   "ptr": [
+    5032
+   ],
+   "jp": "（まともに頭からかぶったもんね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0026da",
+   "offset": 9946,
+   "ptr": [
+    5040
+   ],
+   "jp": "　すっかり、ベトベトでドロドロ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002714",
+   "offset": 10004,
+   "ptr": [
+    5056
+   ],
+   "jp": "（日に当たってキラキラしてて、甘い匂いが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002752",
+   "offset": 10066,
+   "ptr": [
+    5064
+   ],
+   "jp": "　ぷぅんと漂ってきて‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00277e",
+   "offset": 10110,
+   "ptr": [
+    5112
+   ],
+   "jp": "‥‥‥じゃなくって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0027a0",
+   "offset": 10144,
+   "ptr": [
+    5160
+   ],
+   "jp": "ほら、ともかく拭かないと‥‥‥って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0027d4",
+   "offset": 10196,
+   "ptr": [
+    5168
+   ],
+   "jp": "ジオレットっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0027ee",
+   "offset": 10222,
+   "ptr": [
+    5192
+   ],
+   "jp": "あむっ‥‥‥んちゅ、ちゅるるる‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002828",
+   "offset": 10280,
+   "ptr": [
+    5200
+   ],
+   "jp": "‥‥‥っはぁ♪　うん、やっぱり美味しっ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002866",
+   "offset": 10342,
+   "ptr": [
+    5236
+   ],
+   "jp": "呑気に舐めてる場合じゃないだろっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00289a",
+   "offset": 10394,
+   "ptr": [
+    5264
+   ],
+   "jp": "呑気に舐めてる場合じゃないでしょっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0028d2",
+   "offset": 10450,
+   "ptr": [
+    5288
+   ],
+   "jp": "むぅーっ、だって、勿体ないじゃないですか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002910",
+   "offset": 10512,
+   "ptr": [
+    5296
+   ],
+   "jp": "せっかくの美味しいハチミツ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002942",
+   "offset": 10562,
+   "ptr": [
+    5320
+   ],
+   "jp": "地面にこぼれちゃった分はダメでも、手とかに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002982",
+   "offset": 10626,
+   "ptr": [
+    5328
+   ],
+   "jp": "ついたのなら、ぎりぎりセーフ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0029b6",
+   "offset": 10678,
+   "ptr": [
+    5364
+   ],
+   "jp": "んなワケないだろっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0029d8",
+   "offset": 10712,
+   "ptr": [
+    5372
+   ],
+   "jp": "ほら早く、下の川で洗い流してくるんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002a10",
+   "offset": 10768,
+   "ptr": [
+    5400
+   ],
+   "jp": "んなワケな～いっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002a30",
+   "offset": 10800,
+   "ptr": [
+    5408
+   ],
+   "jp": "ほら早く、下の川で洗い流してきて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002a62",
+   "offset": 10850,
+   "ptr": [
+    5432
+   ],
+   "jp": "えぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002a76",
+   "offset": 10870,
+   "ptr": [
+    5480
+   ],
+   "jp": "そ、そんな哀しい仔犬のような目で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002aa8",
+   "offset": 10920,
+   "ptr": [
+    5488
+   ],
+   "jp": "見たって、ダメなものはダメっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002ad6",
+   "offset": 10966,
+   "ptr": [
+    5512
+   ],
+   "jp": "やぁ～んっ、せめてあとひと口ぃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002b0e",
+   "offset": 11022,
+   "ptr": [
+    5552
+   ],
+   "jp": "ふぇ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002b1c",
+   "offset": 11036,
+   "ptr": [
+    5588
+   ],
+   "jp": "養蜂場のハチが、ニオイにつられて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002b4e",
+   "offset": 11086,
+   "ptr": [
+    5596
+   ],
+   "jp": "集まってきたんだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002b70",
+   "offset": 11120,
+   "ptr": [
+    5620
+   ],
+   "jp": "急げ、ジオレット！　そのままだと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002ba2",
+   "offset": 11170,
+   "ptr": [
+    5628
+   ],
+   "jp": "ハチミツ泥棒として刺されちまうぞ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002bda",
+   "offset": 11226,
+   "ptr": [
+    5656
+   ],
+   "jp": "養蜂場のハチが、ニオイにつられて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002c0c",
+   "offset": 11276,
+   "ptr": [
+    5664
+   ],
+   "jp": "集まってきたみたい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002c32",
+   "offset": 11314,
+   "ptr": [
+    5688
+   ],
+   "jp": "急いで、ジオレット！　そのままだと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002c66",
+   "offset": 11366,
+   "ptr": [
+    5696
+   ],
+   "jp": "ハチミツ泥棒だ、って刺されちゃうよ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002ca0",
+   "offset": 11424,
+   "ptr": [
+    5720
+   ],
+   "jp": "ひゃああああぁぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002cc6",
+   "offset": 11462,
+   "ptr": [
+    5810
+   ],
+   "jp": "ぐすっ‥‥‥ぼくのハチミツぅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002cfa",
+   "offset": 11514,
+   "ptr": [
+    5818
+   ],
+   "jp": "まだ、ちょっぴりしか舐めてないのにぃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002d32",
+   "offset": 11570,
+   "ptr": [
+    5842
+   ],
+   "jp": "ううぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002d48",
+   "offset": 11592,
+   "ptr": [
+    5898
+   ],
+   "jp": "‥‥‥よし、ハチミツのほうはすっかり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002d80",
+   "offset": 11648,
+   "ptr": [
+    5906
+   ],
+   "jp": "綺麗に洗い流し終わったみたいだな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002db4",
+   "offset": 11700,
+   "ptr": [
+    5934
+   ],
+   "jp": "‥‥‥あ、ハチミツのほうはすっかり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002de8",
+   "offset": 11752,
+   "ptr": [
+    5942
+   ],
+   "jp": "綺麗に洗い流し終わったみたいね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002e1a",
+   "offset": 11802,
+   "ptr": [
+    5978
+   ],
+   "jp": "うん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002e2a",
+   "offset": 11818,
+   "ptr": [
+    6024
+   ],
+   "jp": "ほれ、さっきの小屋でタオル買ってきた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002e62",
+   "offset": 11874,
+   "ptr": [
+    6032
+   ],
+   "jp": "これで、身体を拭くんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002e84",
+   "offset": 11908,
+   "ptr": [
+    6056
+   ],
+   "jp": "びしょ濡れのまんまじゃ、カゼひくぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002ebc",
+   "offset": 11964,
+   "ptr": [
+    6084
+   ],
+   "jp": "ほら、さっきの小屋でタオル買ってきたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002ef6",
+   "offset": 12022,
+   "ptr": [
+    6092
+   ],
+   "jp": "これで、身体を拭いて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002f16",
+   "offset": 12054,
+   "ptr": [
+    6116
+   ],
+   "jp": "びしょ濡れのまんまじゃ、カゼひくでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002f54",
+   "offset": 12116,
+   "ptr": [
+    6140
+   ],
+   "jp": "‥‥‥ぐすっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002f68",
+   "offset": 12136,
+   "ptr": [
+    6186
+   ],
+   "jp": "それとついでに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002f88",
+   "offset": 12168,
+   "ptr": [
+    6194
+   ],
+   "jp": "サイズは大幅ダウンだけど‥‥‥ほら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002fbc",
+   "offset": 12220,
+   "ptr": [
+    6222
+   ],
+   "jp": "それとついでに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_002fdc",
+   "offset": 12252,
+   "ptr": [
+    6230
+   ],
+   "jp": "サイズは大幅ダウンだけど‥‥‥はい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_003010",
+   "offset": 12304,
+   "ptr": [
+    6266
+   ],
+   "jp": "これって‥‥‥あのお店のハチミツ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_003044",
+   "offset": 12356,
+   "ptr": [
+    6302
+   ],
+   "jp": "今の手持ちじゃ、それが限界だったんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00307c",
+   "offset": 12412,
+   "ptr": [
+    6310
+   ],
+   "jp": "全然、物足りないかもしれないけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0030b0",
+   "offset": 12464,
+   "ptr": [
+    6334
+   ],
+   "jp": "だから、もう泣くなよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0030d0",
+   "offset": 12496,
+   "ptr": [
+    6362
+   ],
+   "jp": "今の手持ちじゃ、それが限界だったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_003108",
+   "offset": 12552,
+   "ptr": [
+    6370
+   ],
+   "jp": "全然、物足りないかもしれないけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_00313a",
+   "offset": 12602,
+   "ptr": [
+    6394
+   ],
+   "jp": "だから、もう泣いちゃダメだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_003166",
+   "offset": 12646,
+   "ptr": [
+    6430
+   ],
+   "jp": "うわあぁぁ～んっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_003182",
+   "offset": 12674,
+   "ptr": [
+    6438
+   ],
+   "jp": "ありがとうっ、勇者さまぁ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0031b0",
+   "offset": 12720,
+   "ptr": [
+    6538
+   ],
+   "jp": "ちょ‥‥‥ジオ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_0031d8",
+   "offset": 12760,
+   "ptr": [
+    6546
+   ],
+   "jp": "うぎゅ、く、くるし‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_003206",
+   "offset": 12806,
+   "ptr": [
+    6570
+   ],
+   "jp": "ボクっ、ボクっ、大事に舐めますからっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_003240",
+   "offset": 12864,
+   "ptr": [
+    6578
+   ],
+   "jp": "ああ、勇者さまのくれたハチミツ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm566_003278",
+   "offset": 12920,
+   "ptr": [
+    6602
+   ],
+   "jp": "えへへっ、すっごく‥‥‥嬉しい‥‥‥っ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

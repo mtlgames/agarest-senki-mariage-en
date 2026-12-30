@@ -1,0 +1,778 @@
+{
+ "sources": [
+  "00.DAT[597]"
+ ],
+ "pool": 2512,
+ "entries": [
+  {
+   "id": "vm597_0009d2",
+   "offset": 2514,
+   "ptr": [
+    872
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_0009fe",
+   "offset": 2558,
+   "ptr": [
+    900
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000a2c",
+   "offset": 2604,
+   "ptr": [
+    928
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000a52",
+   "offset": 2642,
+   "ptr": [
+    956
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000a80",
+   "offset": 2688,
+   "ptr": [
+    986
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000aae",
+   "offset": 2734,
+   "ptr": [
+    1016
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000ad4",
+   "offset": 2772,
+   "ptr": [
+    1046
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000b02",
+   "offset": 2818,
+   "ptr": [
+    1170
+   ],
+   "jp": "うーん、ヒマだなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000b1e",
+   "offset": 2846,
+   "ptr": [
+    1178
+   ],
+   "jp": "カードでもして遊ぶか、ピア？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000b4a",
+   "offset": 2890,
+   "ptr": [
+    1206
+   ],
+   "jp": "うーん、ヒマだなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000b66",
+   "offset": 2918,
+   "ptr": [
+    1214
+   ],
+   "jp": "カードでもして遊ぶ、ピア？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000b8e",
+   "offset": 2958,
+   "ptr": [
+    1248
+   ],
+   "jp": "あ‥‥‥だったら「占い」してみる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000bc2",
+   "offset": 3010,
+   "ptr": [
+    1256
+   ],
+   "jp": "お姉さま直伝の‥‥‥面白いヤツ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000bf4",
+   "offset": 3060,
+   "ptr": [
+    1284
+   ],
+   "jp": "へえ、面白そうだな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000c14",
+   "offset": 3092,
+   "ptr": [
+    1304
+   ],
+   "jp": "へえ、面白そうね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000c30",
+   "offset": 3120,
+   "ptr": [
+    1374
+   ],
+   "jp": "あなたは‥‥‥渡し守‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000c58",
+   "offset": 3160,
+   "ptr": [
+    1382
+   ],
+   "jp": "小さな船を持っている‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000c80",
+   "offset": 3200,
+   "ptr": [
+    1398
+   ],
+   "jp": "そんな時、何者かが川縁までふらふらと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000cb8",
+   "offset": 3256,
+   "ptr": [
+    1406
+   ],
+   "jp": "辿り着いた‥‥‥そこに現れたのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000cea",
+   "offset": 3306,
+   "ptr": [
+    1422
+   ],
+   "jp": "その１．血まみれの首をもった戦士",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000d1c",
+   "offset": 3356,
+   "ptr": [
+    1438
+   ],
+   "jp": "その２．口元がなぜか血まみれのウサギ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000d54",
+   "offset": 3412,
+   "ptr": [
+    1454
+   ],
+   "jp": "その３．血まみれの書を携えた魔法少女",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000d8c",
+   "offset": 3468,
+   "ptr": [
+    1488
+   ],
+   "jp": "さあ‥‥‥どーれだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000dac",
+   "offset": 3500,
+   "ptr": [
+    1516
+   ],
+   "jp": "ほんとにそこから選択するのか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000dde",
+   "offset": 3550,
+   "ptr": [
+    1524
+   ],
+   "jp": "どんな占いだよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000dfe",
+   "offset": 3582,
+   "ptr": [
+    1544
+   ],
+   "jp": "ほんとにそこから選択するの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000e2c",
+   "offset": 3628,
+   "ptr": [
+    1552
+   ],
+   "jp": "全部、血まみれ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000e4c",
+   "offset": 3660,
+   "ptr": [
+    1568
+   ],
+   "jp": "え～っと‥‥‥選ばなかったら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000e7a",
+   "offset": 3706,
+   "ptr": [
+    1584
+   ],
+   "jp": "相手の怒りに触れて、首をはねられる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000eb2",
+   "offset": 3762,
+   "ptr": [
+    1632
+   ],
+   "jp": "ざんねん、ゆうしゃくんのぼうけんは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000ee6",
+   "offset": 3814,
+   "ptr": [
+    1640
+   ],
+   "jp": "ここでおわってしまった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000f12",
+   "offset": 3858,
+   "ptr": [
+    1660
+   ],
+   "jp": "ざんねん、ゆうしゃちゃんのぼうけんは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000f4a",
+   "offset": 3914,
+   "ptr": [
+    1668
+   ],
+   "jp": "ここでおわってしまった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000f76",
+   "offset": 3958,
+   "ptr": [
+    1696
+   ],
+   "jp": "終わらせるな！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000f90",
+   "offset": 3984,
+   "ptr": [
+    1704
+   ],
+   "jp": "ったく‥‥‥しょうがないな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000fb8",
+   "offset": 4024,
+   "ptr": [
+    1724
+   ],
+   "jp": "終わらせないでよ～！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_000fda",
+   "offset": 4058,
+   "ptr": [
+    1732
+   ],
+   "jp": "もう‥‥‥しょうがないなぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001002",
+   "offset": 4098,
+   "ptr": [
+    1748
+   ],
+   "jp": "じゃ、戦士で‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_00101e",
+   "offset": 4126,
+   "ptr": [
+    1782
+   ],
+   "jp": "ん‥‥‥あなたは戦士を船に乗せました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001056",
+   "offset": 4182,
+   "ptr": [
+    1790
+   ],
+   "jp": "ところで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_00106c",
+   "offset": 4204,
+   "ptr": [
+    1806
+   ],
+   "jp": "今夜は、血のように赤い満月です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_00109a",
+   "offset": 4250,
+   "ptr": [
+    1822
+   ],
+   "jp": "それを見た戦士は、血の呪いで暴走し",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_0010ce",
+   "offset": 4302,
+   "ptr": [
+    1830
+   ],
+   "jp": "貴方の首を‥‥‥はねてしまいました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001102",
+   "offset": 4354,
+   "ptr": [
+    1878
+   ],
+   "jp": "なにその超展開！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_00111e",
+   "offset": 4382,
+   "ptr": [
+    1926
+   ],
+   "jp": "ざんねん、ゆうしゃくんのぼうけんは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001152",
+   "offset": 4434,
+   "ptr": [
+    1934
+   ],
+   "jp": "ここで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001166",
+   "offset": 4454,
+   "ptr": [
+    1954
+   ],
+   "jp": "ざんねん、ゆうしゃちゃんのぼうけんは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_00119e",
+   "offset": 4510,
+   "ptr": [
+    1962
+   ],
+   "jp": "ここで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_0011b2",
+   "offset": 4530,
+   "ptr": [
+    1978
+   ],
+   "jp": "じゃあ、ウサギっ！　ウサギだったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_0011e6",
+   "offset": 4582,
+   "ptr": [
+    1986
+   ],
+   "jp": "首をはねられたりは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_00120c",
+   "offset": 4620,
+   "ptr": [
+    2012
+   ],
+   "jp": "そのウサギは、伝説の首切りウサギでした",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001246",
+   "offset": 4678,
+   "ptr": [
+    2028
+   ],
+   "jp": "赤い満月で興奮した、首切りウサギの攻撃",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001280",
+   "offset": 4736,
+   "ptr": [
+    2036
+   ],
+   "jp": "３回命中‥‥‥首をはねられた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_0012b4",
+   "offset": 4788,
+   "ptr": [
+    2072
+   ],
+   "jp": "ざんねん、ゆうしゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_0012da",
+   "offset": 4826,
+   "ptr": [
+    2088
+   ],
+   "jp": "魔法少女でいいです‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001300",
+   "offset": 4864,
+   "ptr": [
+    2114
+   ],
+   "jp": "貴方は、血まみれの書の呪いで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001334",
+   "offset": 4916,
+   "ptr": [
+    2142
+   ],
+   "jp": "はいはい、どうせ首をはねられるんだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_00136e",
+   "offset": 4974,
+   "ptr": [
+    2162
+   ],
+   "jp": "はいはい、どうせ首をはねられるんでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_0013ac",
+   "offset": 5036,
+   "ptr": [
+    2188
+   ],
+   "jp": "首輪をつけられ、魔法少女のしもべとして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_0013e6",
+   "offset": 5094,
+   "ptr": [
+    2196
+   ],
+   "jp": "末永く可愛がられました‥‥‥おしまい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_00141e",
+   "offset": 5150,
+   "ptr": [
+    2212
+   ],
+   "jp": "ワケがわからないよっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001444",
+   "offset": 5188,
+   "ptr": [
+    2240
+   ],
+   "jp": "さんくす　ふぉー　おーるぷれいやーず",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_00147c",
+   "offset": 5244,
+   "ptr": [
+    2248
+   ],
+   "jp": "あんど‥‥‥ゆう③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001498",
+   "offset": 5272,
+   "ptr": [
+    2276
+   ],
+   "jp": "なんか、どっと疲れた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_0014c0",
+   "offset": 5312,
+   "ptr": [
+    2284
+   ],
+   "jp": "帰って、寝るわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_0014e0",
+   "offset": 5344,
+   "ptr": [
+    2304
+   ],
+   "jp": "なんか、どっと疲れたわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_00150c",
+   "offset": 5388,
+   "ptr": [
+    2312
+   ],
+   "jp": "帰って、寝る‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001528",
+   "offset": 5416,
+   "ptr": [
+    2396
+   ],
+   "jp": "むう‥‥‥おかしい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001548",
+   "offset": 5448,
+   "ptr": [
+    2404
+   ],
+   "jp": "お姉さま直伝、口説きテクなのに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm597_001580",
+   "offset": 5504,
+   "ptr": [
+    2452
+   ],
+   "jp": "どこで‥‥‥間違った？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

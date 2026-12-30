@@ -1,0 +1,426 @@
+{
+ "sources": [
+  "00.DAT[540]"
+ ],
+ "pool": 3078,
+ "entries": [
+  {
+   "id": "vm540_000c08",
+   "offset": 3080,
+   "ptr": [
+    2312
+   ],
+   "jp": "おかえりなさい‥‥‥あ・な・た③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000c3a",
+   "offset": 3130,
+   "ptr": [
+    2320
+   ],
+   "jp": "乙女たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000c48",
+   "offset": 3144,
+   "ptr": [
+    2340
+   ],
+   "jp": "ゴハンにしちゃう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000c64",
+   "offset": 3172,
+   "ptr": [
+    2364
+   ],
+   "jp": "お風呂にしますか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000c80",
+   "offset": 3200,
+   "ptr": [
+    2388
+   ],
+   "jp": "それとも‥‥‥ム・フ・フ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000ca8",
+   "offset": 3240,
+   "ptr": [
+    2404
+   ],
+   "jp": "‥‥‥‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000cc4",
+   "offset": 3268,
+   "ptr": [
+    2428
+   ],
+   "jp": "どうして‥‥‥こうなった‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000cf6",
+   "offset": 3318,
+   "ptr": [
+    2452
+   ],
+   "jp": "それは、私たちのセリフですっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000d28",
+   "offset": 3368,
+   "ptr": [
+    2460
+   ],
+   "jp": "この優柔不断の‥‥‥「変態勇者」っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000d60",
+   "offset": 3424,
+   "ptr": [
+    2484
+   ],
+   "jp": "結局、ひとりに決めきれないだなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000d94",
+   "offset": 3476,
+   "ptr": [
+    2492
+   ],
+   "jp": "さすがに、欲張りだって思うなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000dc2",
+   "offset": 3522,
+   "ptr": [
+    2516
+   ],
+   "jp": "ん‥‥‥まさに、変態という名の勇者？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000dfa",
+   "offset": 3578,
+   "ptr": [
+    2540
+   ],
+   "jp": "とかいって！？　まとめてお嫁にしろって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000e34",
+   "offset": 3636,
+   "ptr": [
+    2548
+   ],
+   "jp": "言ってきたのは、みんなじゃないか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000e6c",
+   "offset": 3692,
+   "ptr": [
+    2572
+   ],
+   "jp": "だって‥‥‥ゆずれなかったんだもん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000ea0",
+   "offset": 3744,
+   "ptr": [
+    2596
+   ],
+   "jp": "私たちの気持ち‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000ec0",
+   "offset": 3776,
+   "ptr": [
+    2604
+   ],
+   "jp": "知ってたくせに、ずるいです‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000ef2",
+   "offset": 3826,
+   "ptr": [
+    2628
+   ],
+   "jp": "自業自得‥‥‥当然の帰結？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000f1a",
+   "offset": 3866,
+   "ptr": [
+    2652
+   ],
+   "jp": "う‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000f2a",
+   "offset": 3882,
+   "ptr": [
+    2676
+   ],
+   "jp": "心配しなくても、ＯＫ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000f4c",
+   "offset": 3916,
+   "ptr": [
+    2684
+   ],
+   "jp": "ピアたち、ケンカとかしないから♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000f7e",
+   "offset": 3966,
+   "ptr": [
+    2708
+   ],
+   "jp": "公平に、みんなを愛してくれるのなら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000fb2",
+   "offset": 4018,
+   "ptr": [
+    2716
+   ],
+   "jp": "ボクたちは、それで満足ですから♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_000fe4",
+   "offset": 4068,
+   "ptr": [
+    2740
+   ],
+   "jp": "不本意ですが‥‥‥妥協してあげます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_001018",
+   "offset": 4120,
+   "ptr": [
+    2764
+   ],
+   "jp": "はは、ははは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_001038",
+   "offset": 4152,
+   "ptr": [
+    2772
+   ],
+   "jp": "わかった！　わかったからっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_001064",
+   "offset": 4196,
+   "ptr": [
+    2796
+   ],
+   "jp": "みんなまとめて、どんとこいっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_001096",
+   "offset": 4246,
+   "ptr": [
+    2820
+   ],
+   "jp": "はいっ③　勇者さまっ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_0010b8",
+   "offset": 4280,
+   "ptr": [
+    2828
+   ],
+   "jp": "乙女たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_0010c6",
+   "offset": 4294,
+   "ptr": [
+    2868
+   ],
+   "jp": "かくて‥‥‥物語は終わる‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_0010f8",
+   "offset": 4344,
+   "ptr": [
+    2892
+   ],
+   "jp": "空前絶後、あるいは言語道断な形で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_00112a",
+   "offset": 4394,
+   "ptr": [
+    2900
+   ],
+   "jp": "全ての乙女たちを娶った「勇者」の名は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_001162",
+   "offset": 4450,
+   "ptr": [
+    2924
+   ],
+   "jp": "色々な意味で、世に語り継がれることとなる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_0011a0",
+   "offset": 4512,
+   "ptr": [
+    2948
+   ],
+   "jp": "そして、それぞれの「乙女」たちとの間に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_0011da",
+   "offset": 4570,
+   "ptr": [
+    2956
+   ],
+   "jp": "授かることとなった、３人の「勇者」たちが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_001218",
+   "offset": 4632,
+   "ptr": [
+    2980
+   ],
+   "jp": "懲りもせず、復活してしまった魔①を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_00124c",
+   "offset": 4684,
+   "ptr": [
+    2988
+   ],
+   "jp": "今度こそ、完膚無きまでに叩きのめしたのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm540_00128a",
+   "offset": 4746,
+   "ptr": [
+    3012
+   ],
+   "jp": "また、別のお話である‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

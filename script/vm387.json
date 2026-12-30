@@ -1,0 +1,668 @@
+{
+ "sources": [
+  "00.DAT[387]"
+ ],
+ "pool": 3286,
+ "entries": [
+  {
+   "id": "vm387_000cd8",
+   "offset": 3288,
+   "ptr": [
+    1134
+   ],
+   "jp": "これは‥‥‥！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000cf2",
+   "offset": 3314,
+   "ptr": [
+    1178
+   ],
+   "jp": "間違いないわ、ここが私の言っていた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000d26",
+   "offset": 3366,
+   "ptr": [
+    1186
+   ],
+   "jp": "「イーリスの機織り場」だわ～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000d54",
+   "offset": 3412,
+   "ptr": [
+    1236
+   ],
+   "jp": "花壇と水路で飾られた、機織り場",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000d82",
+   "offset": 3458,
+   "ptr": [
+    1244
+   ],
+   "jp": "ここだけ‥‥‥なんか別世界？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000dae",
+   "offset": 3502,
+   "ptr": [
+    1280
+   ],
+   "jp": "いわゆる聖域なのでしょうね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000dd6",
+   "offset": 3542,
+   "ptr": [
+    1288
+   ],
+   "jp": "水も澄んでいて、花も枯れていない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000e08",
+   "offset": 3592,
+   "ptr": [
+    1346
+   ],
+   "jp": "うん‥‥‥すっごく綺麗だぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000e3a",
+   "offset": 3642,
+   "ptr": [
+    1396
+   ],
+   "jp": "見とれるのもいいが、肝心の儀式とやらを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000e74",
+   "offset": 3700,
+   "ptr": [
+    1404
+   ],
+   "jp": "済ませるのが先決であろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000e9c",
+   "offset": 3740,
+   "ptr": [
+    1448
+   ],
+   "jp": "ええ、ちょっとだけ待っていて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000ec8",
+   "offset": 3784,
+   "ptr": [
+    1456
+   ],
+   "jp": "儀式の準備、済ませちゃうから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000ef4",
+   "offset": 3828,
+   "ptr": [
+    1540
+   ],
+   "jp": "この機織り機に、触れていればいいの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000f2c",
+   "offset": 3884,
+   "ptr": [
+    1556
+   ],
+   "jp": "ええ、そしたら目を瞑って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000f52",
+   "offset": 3922,
+   "ptr": [
+    1564
+   ],
+   "jp": "心を澄ませてちょうだい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000f74",
+   "offset": 3956,
+   "ptr": [
+    1652
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000f88",
+   "offset": 3976,
+   "ptr": [
+    1660
+   ],
+   "jp": "ピアディナたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000f9e",
+   "offset": 3998,
+   "ptr": [
+    1716
+   ],
+   "jp": "我は願う‥‥‥新たなる乙女たちへと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_000fdc",
+   "offset": 4060,
+   "ptr": [
+    1724
+   ],
+   "jp": "新たなる魂の絆‥‥‥織り為すことを‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00101a",
+   "offset": 4122,
+   "ptr": [
+    1748
+   ],
+   "jp": "紡ぎ手はここにあり！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00103a",
+   "offset": 4154,
+   "ptr": [
+    2052
+   ],
+   "jp": "羽衣がほどけて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00105a",
+   "offset": 4186,
+   "ptr": [
+    2060
+   ],
+   "jp": "光の糸に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001070",
+   "offset": 4208,
+   "ptr": [
+    2100
+   ],
+   "jp": "つーか、みんなハダ‥‥‥わぷっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0010a4",
+   "offset": 4260,
+   "ptr": [
+    2140
+   ],
+   "jp": "デリカシー的によろしくないと判断し",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0010d8",
+   "offset": 4312,
+   "ptr": [
+    2148
+   ],
+   "jp": "目隠しさせていただきました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001100",
+   "offset": 4352,
+   "ptr": [
+    2164
+   ],
+   "jp": "うむ、目の毒じゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00111a",
+   "offset": 4378,
+   "ptr": [
+    2188
+   ],
+   "jp": "ふご、ふごごぉ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00113c",
+   "offset": 4412,
+   "ptr": [
+    2212
+   ],
+   "jp": "それをキュプラが、編みあげて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001170",
+   "offset": 4464,
+   "ptr": [
+    2220
+   ],
+   "jp": "きれい‥‥‥虹が溢れてるみたい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0011a8",
+   "offset": 4520,
+   "ptr": [
+    2302
+   ],
+   "jp": "すごいよ、キュプラ！　あっという間に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0011e0",
+   "offset": 4576,
+   "ptr": [
+    2310
+   ],
+   "jp": "ボクたちの「羽衣」を織り直すなんて！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001218",
+   "offset": 4632,
+   "ptr": [
+    2368
+   ],
+   "jp": "匠の技‥‥‥劇的‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00123a",
+   "offset": 4666,
+   "ptr": [
+    2384
+   ],
+   "jp": "全部、イーリスさまのお力添えよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001268",
+   "offset": 4712,
+   "ptr": [
+    2392
+   ],
+   "jp": "私はただ、それに従っただけだもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00129a",
+   "offset": 4762,
+   "ptr": [
+    2450
+   ],
+   "jp": "いいえ、キュプラ殿の修練の賜物ですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0012d2",
+   "offset": 4818,
+   "ptr": [
+    2458
+   ],
+   "jp": "さすがは、先代勇者のお仲間です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001300",
+   "offset": 4864,
+   "ptr": [
+    2486
+   ],
+   "jp": "やだわぁ、照れちゃうわぁ～③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00132c",
+   "offset": 4908,
+   "ptr": [
+    2536
+   ],
+   "jp": "‥‥‥で、どうじゃ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00134c",
+   "offset": 4940,
+   "ptr": [
+    2544
+   ],
+   "jp": "新生となった「羽衣」の具合は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001378",
+   "offset": 4984,
+   "ptr": [
+    2588
+   ],
+   "jp": "ん‥‥‥イイ感じ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001394",
+   "offset": 5012,
+   "ptr": [
+    2646
+   ],
+   "jp": "前よりずっと、身体にフィットして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0013c6",
+   "offset": 5062,
+   "ptr": [
+    2654
+   ],
+   "jp": "しっくりきてるってカンジです！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0013f4",
+   "offset": 5108,
+   "ptr": [
+    2712
+   ],
+   "jp": "これならば、強敵と渡り合っても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001422",
+   "offset": 5154,
+   "ptr": [
+    2720
+   ],
+   "jp": "遅れをとることはないでしょう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00144e",
+   "offset": 5198,
+   "ptr": [
+    2780
+   ],
+   "jp": "うむ、色々と調べた甲斐があったな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001480",
+   "offset": 5248,
+   "ptr": [
+    2788
+   ],
+   "jp": "キュプラよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001490",
+   "offset": 5264,
+   "ptr": [
+    2824
+   ],
+   "jp": "ええ、そうね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0014a4",
+   "offset": 5284,
+   "ptr": [
+    2896
+   ],
+   "jp": "ところで‥‥‥今の一部始終は、その",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0014d8",
+   "offset": 5336,
+   "ptr": [
+    2904
+   ],
+   "jp": "彼に見られたり‥‥‥しては‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00150a",
+   "offset": 5386,
+   "ptr": [
+    2930
+   ],
+   "jp": "心配無用じゃ‥‥‥ほれ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001530",
+   "offset": 5424,
+   "ptr": [
+    2954
+   ],
+   "jp": "ふご、ぬごぉ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001550",
+   "offset": 5456,
+   "ptr": [
+    3022
+   ],
+   "jp": "あははっ、クマさんの目隠しだ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00157e",
+   "offset": 5502,
+   "ptr": [
+    3048
+   ],
+   "jp": "ほっとしました‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00159e",
+   "offset": 5534,
+   "ptr": [
+    3106
+   ],
+   "jp": "ピア的には‥‥‥残念かも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0015c6",
+   "offset": 5574,
+   "ptr": [
+    3130
+   ],
+   "jp": "ふんぬぐぐぐぬぉ～～っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0015f4",
+   "offset": 5620,
+   "ptr": [
+    3166
+   ],
+   "jp": "いいな、いいな‥‥‥みんなだけカッコよく",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001632",
+   "offset": 5682,
+   "ptr": [
+    3174
+   ],
+   "jp": "変身しちゃったりとかしてさぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_001666",
+   "offset": 5734,
+   "ptr": [
+    3190
+   ],
+   "jp": "あたしも、パーッと強くなりたいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_00169a",
+   "offset": 5786,
+   "ptr": [
+    3206
+   ],
+   "jp": "ま、せっせと宝珠を集めることじゃな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm387_0016ce",
+   "offset": 5838,
+   "ptr": [
+    3234
+   ],
+   "jp": "う～っ、つまんなぁ～い！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

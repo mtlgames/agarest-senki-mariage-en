@@ -1,0 +1,1383 @@
+{
+ "sources": [
+  "00.DAT[219]"
+ ],
+ "pool": 6268,
+ "entries": [
+  {
+   "id": "vm219_00187e",
+   "offset": 6270,
+   "ptr": [
+    2950
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0018aa",
+   "offset": 6314,
+   "ptr": [
+    2978
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0018d8",
+   "offset": 6360,
+   "ptr": [
+    3006
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0018fe",
+   "offset": 6398,
+   "ptr": [
+    3034
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00192c",
+   "offset": 6444,
+   "ptr": [
+    3064
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00195a",
+   "offset": 6490,
+   "ptr": [
+    3094
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001980",
+   "offset": 6528,
+   "ptr": [
+    3124
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0019ae",
+   "offset": 6574,
+   "ptr": [
+    3244
+   ],
+   "jp": "くんくんくん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0019ca",
+   "offset": 6602,
+   "ptr": [
+    3274
+   ],
+   "jp": "うわぁ‥‥‥とてつもなくイイにおいが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001a02",
+   "offset": 6658,
+   "ptr": [
+    3282
+   ],
+   "jp": "あの屋台からしてくるのだぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001a34",
+   "offset": 6708,
+   "ptr": [
+    3306
+   ],
+   "jp": "（な、なんなんだ‥‥‥この抗いがたき",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001a6c",
+   "offset": 6764,
+   "ptr": [
+    3314
+   ],
+   "jp": "　心くすぐる、かぐわしき芳香は？？？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001aa6",
+   "offset": 6822,
+   "ptr": [
+    3344
+   ],
+   "jp": "おじさん、これは一体なんなんですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001ade",
+   "offset": 6878,
+   "ptr": [
+    3366
+   ],
+   "jp": "おう、メラク名物の「ウナギ」だよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001b10",
+   "offset": 6928,
+   "ptr": [
+    3398
+   ],
+   "jp": "うにゃぎ？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001b26",
+   "offset": 6950,
+   "ptr": [
+    3428
+   ],
+   "jp": "聞いたことない食べ物だな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001b54",
+   "offset": 6996,
+   "ptr": [
+    3450
+   ],
+   "jp": "こうやって串に刺して、秘伝のタレを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001b88",
+   "offset": 7048,
+   "ptr": [
+    3458
+   ],
+   "jp": "つけて炙ってやるとな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001bb0",
+   "offset": 7088,
+   "ptr": [
+    3518
+   ],
+   "jp": "うにゃああぁぁぁ‥‥‥っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001bd8",
+   "offset": 7128,
+   "ptr": [
+    3526
+   ],
+   "jp": "つ、罪深いニオイなのだぁ‥‥‥っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001c0c",
+   "offset": 7180,
+   "ptr": [
+    3548
+   ],
+   "jp": "ほれ、ネコのお嬢ちゃん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001c2e",
+   "offset": 7214,
+   "ptr": [
+    3556
+   ],
+   "jp": "特別に味見のサービスだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001c50",
+   "offset": 7248,
+   "ptr": [
+    3580
+   ],
+   "jp": "食べてみな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001c64",
+   "offset": 7268,
+   "ptr": [
+    3614
+   ],
+   "jp": "かたじけないのだっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001c84",
+   "offset": 7300,
+   "ptr": [
+    3622
+   ],
+   "jp": "いっただきまぁーす♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001ca4",
+   "offset": 7332,
+   "ptr": [
+    3644
+   ],
+   "jp": "はむはむ‥‥‥っ、ほわあぁぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001cd8",
+   "offset": 7384,
+   "ptr": [
+    3652
+   ],
+   "jp": "ほくほくしてて、ジューシーでぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001d10",
+   "offset": 7440,
+   "ptr": [
+    3674
+   ],
+   "jp": "チョコバナナに匹敵する美味なのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001d44",
+   "offset": 7492,
+   "ptr": [
+    3706
+   ],
+   "jp": "ははっ、えらく気に入ったみたいだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001d78",
+   "offset": 7544,
+   "ptr": [
+    3738
+   ],
+   "jp": "うんっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001d86",
+   "offset": 7558,
+   "ptr": [
+    3768
+   ],
+   "jp": "うれしいねぇ　最近の若い子は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001db2",
+   "offset": 7602,
+   "ptr": [
+    3776
+   ],
+   "jp": "この味をわかってくれなくてさあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001de0",
+   "offset": 7648,
+   "ptr": [
+    3800
+   ],
+   "jp": "見た目が気持ち悪いとか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001e0c",
+   "offset": 7692,
+   "ptr": [
+    3808
+   ],
+   "jp": "まったく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001e22",
+   "offset": 7714,
+   "ptr": [
+    3832
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001e2a",
+   "offset": 7722,
+   "ptr": [
+    3854
+   ],
+   "jp": "よかったら、ウチで育ててるヤツを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001e5c",
+   "offset": 7772,
+   "ptr": [
+    3862
+   ],
+   "jp": "見に来るかい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001e72",
+   "offset": 7794,
+   "ptr": [
+    3956
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001e7a",
+   "offset": 7802,
+   "ptr": [
+    3978
+   ],
+   "jp": "（な、なんなんだ‥‥‥！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001ea2",
+   "offset": 7842,
+   "ptr": [
+    3986
+   ],
+   "jp": "　池の中に黒いヌメヌメの塊が‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001eda",
+   "offset": 7898,
+   "ptr": [
+    4012
+   ],
+   "jp": "おお‥‥‥ヘビさんだったのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001f08",
+   "offset": 7944,
+   "ptr": [
+    4034
+   ],
+   "jp": "あっはは、みんな間違えるけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001f34",
+   "offset": 7988,
+   "ptr": [
+    4042
+   ],
+   "jp": "ヘビなんかじゃないって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001f56",
+   "offset": 8022,
+   "ptr": [
+    4066
+   ],
+   "jp": "ウナギはれっきとした魚だよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001f7e",
+   "offset": 8062,
+   "ptr": [
+    4100
+   ],
+   "jp": "さ、さかにゃ‥‥‥？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001fa4",
+   "offset": 8100,
+   "ptr": [
+    4132
+   ],
+   "jp": "おい、薫華っ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001fba",
+   "offset": 8122,
+   "ptr": [
+    4174
+   ],
+   "jp": "ふにゃああああ～～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_001fe0",
+   "offset": 8160,
+   "ptr": [
+    4182
+   ],
+   "jp": "さかなっ、食べちゃった～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00200e",
+   "offset": 8206,
+   "ptr": [
+    4226
+   ],
+   "jp": "はて？　ネコは魚好きのはずだが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002046",
+   "offset": 8262,
+   "ptr": [
+    4250
+   ],
+   "jp": "薫華は違うんですっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002066",
+   "offset": 8294,
+   "ptr": [
+    4258
+   ],
+   "jp": "魚が死ぬほど大嫌いなんですよっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00209a",
+   "offset": 8346,
+   "ptr": [
+    4280
+   ],
+   "jp": "なっ、なんとぉ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0020bc",
+   "offset": 8380,
+   "ptr": [
+    4304
+   ],
+   "jp": "うにゃにゃにゃにゃ‥‥‥っあ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0020ee",
+   "offset": 8430,
+   "ptr": [
+    4440
+   ],
+   "jp": "助けてぇっ！？　おぼれ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002122",
+   "offset": 8482,
+   "ptr": [
+    4448
+   ],
+   "jp": "おぼれちゃうよぉ～っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00214e",
+   "offset": 8526,
+   "ptr": [
+    4480
+   ],
+   "jp": "薫華っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00215e",
+   "offset": 8542,
+   "ptr": [
+    4502
+   ],
+   "jp": "あのネコちゃん、水も苦手なのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002190",
+   "offset": 8592,
+   "ptr": [
+    4526
+   ],
+   "jp": "泳げないんです！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0021aa",
+   "offset": 8618,
+   "ptr": [
+    4534
+   ],
+   "jp": "早く、助けてやらないと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0021d6",
+   "offset": 8662,
+   "ptr": [
+    4556
+   ],
+   "jp": "心配せんでもだいじょうぶじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002202",
+   "offset": 8706,
+   "ptr": [
+    4564
+   ],
+   "jp": "ほれ、池の中には網が張ってある！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002234",
+   "offset": 8756,
+   "ptr": [
+    4588
+   ],
+   "jp": "ネコちゃんや、暴れたらいかん！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002262",
+   "offset": 8802,
+   "ptr": [
+    4596
+   ],
+   "jp": "落ち着いて、ゆっくりあがってこい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002296",
+   "offset": 8854,
+   "ptr": [
+    4630
+   ],
+   "jp": "にゃあ‥‥‥っ、そ、そんなこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0022c4",
+   "offset": 8900,
+   "ptr": [
+    4638
+   ],
+   "jp": "言われてもぉ‥‥‥尻尾が‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0022f6",
+   "offset": 8950,
+   "ptr": [
+    4660
+   ],
+   "jp": "絡まっちゃって、動けないよぉ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002328",
+   "offset": 9000,
+   "ptr": [
+    4682
+   ],
+   "jp": "なら、俺が今すぐ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00234a",
+   "offset": 9034,
+   "ptr": [
+    4704
+   ],
+   "jp": "待つんじゃ！　男のお前さんまで乗ったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002384",
+   "offset": 9092,
+   "ptr": [
+    4712
+   ],
+   "jp": "網が切れて、あの子はおぼれてしまうぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0023bc",
+   "offset": 9148,
+   "ptr": [
+    4736
+   ],
+   "jp": "自力であがってもらう以外にない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0023ea",
+   "offset": 9194,
+   "ptr": [
+    4744
+   ],
+   "jp": "ネコちゃん、慌てずに‥‥‥な？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002418",
+   "offset": 9240,
+   "ptr": [
+    4778
+   ],
+   "jp": "がんばるんだ、薫華！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002438",
+   "offset": 9272,
+   "ptr": [
+    4800
+   ],
+   "jp": "う、うん‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002452",
+   "offset": 9298,
+   "ptr": [
+    4808
+   ],
+   "jp": "っくくく‥‥‥ひゃんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00247a",
+   "offset": 9338,
+   "ptr": [
+    4840
+   ],
+   "jp": "どうした！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00248e",
+   "offset": 9358,
+   "ptr": [
+    4862
+   ],
+   "jp": "な、なんでもにゃ‥‥‥ひゃあぁんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0024c8",
+   "offset": 9416,
+   "ptr": [
+    4884
+   ],
+   "jp": "な！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0024d2",
+   "offset": 9426,
+   "ptr": [
+    5024
+   ],
+   "jp": "うにゃにゃああぁ～～っ！？　うな、うなぎっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002512",
+   "offset": 9490,
+   "ptr": [
+    5032
+   ],
+   "jp": "うなななっ、い、いっぱいいぃぃぃ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002550",
+   "offset": 9552,
+   "ptr": [
+    5086
+   ],
+   "jp": "やはぁんっ！？　つ、つっついちゃあ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002590",
+   "offset": 9616,
+   "ptr": [
+    5094
+   ],
+   "jp": "だ、ダメなのにゃああぁぁ～～っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0025ca",
+   "offset": 9674,
+   "ptr": [
+    5116
+   ],
+   "jp": "薫華ぁ‥‥‥エサじゃないのにぃぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002608",
+   "offset": 9736,
+   "ptr": [
+    5124
+   ],
+   "jp": "あくっ！　うにゃっ、ふにゃああぁんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002646",
+   "offset": 9798,
+   "ptr": [
+    5162
+   ],
+   "jp": "ひゃあああっ！？　ふっ、服ぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00267e",
+   "offset": 9854,
+   "ptr": [
+    5170
+   ],
+   "jp": "もぞもぞってぇ、もぐりこんでぇ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0026b8",
+   "offset": 9912,
+   "ptr": [
+    5192
+   ],
+   "jp": "きゃはははっ！？　やめっ、だめぇんっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0026f2",
+   "offset": 9970,
+   "ptr": [
+    5200
+   ],
+   "jp": "そんなトコっ、はむはむしちゃあ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00272c",
+   "offset": 10028,
+   "ptr": [
+    5222
+   ],
+   "jp": "ああっ、にゅるにゅるぅ‥‥‥ぬるぬるがぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00276a",
+   "offset": 10090,
+   "ptr": [
+    5230
+   ],
+   "jp": "むにゅむにゅしてぇ‥‥‥っ、ふあぁっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0027a8",
+   "offset": 10152,
+   "ptr": [
+    5284
+   ],
+   "jp": "しっ、シッポはぁ、らめえぇ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0027e2",
+   "offset": 10210,
+   "ptr": [
+    5292
+   ],
+   "jp": "ち、力ぁ、抜けひゃうううぅぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00281a",
+   "offset": 10266,
+   "ptr": [
+    5314
+   ],
+   "jp": "へ、変になっちゃうぅぅっ！？　薫華ぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002852",
+   "offset": 10322,
+   "ptr": [
+    5322
+   ],
+   "jp": "おかひく‥‥‥なっちゅうよおぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_00288c",
+   "offset": 10380,
+   "ptr": [
+    5344
+   ],
+   "jp": "くぁんっ！？　ふあぁんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0028b8",
+   "offset": 10424,
+   "ptr": [
+    5352
+   ],
+   "jp": "ふわっ、あっ、ああああぁぁぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0028f0",
+   "offset": 10480,
+   "ptr": [
+    5390
+   ],
+   "jp": "ふにゃあああぁあああぁぁ～っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002928",
+   "offset": 10536,
+   "ptr": [
+    5404
+   ],
+   "jp": "（くっ、もうこれ以上は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002954",
+   "offset": 10580,
+   "ptr": [
+    5412
+   ],
+   "jp": "　ガマンなんて、できないっ！！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002986",
+   "offset": 10630,
+   "ptr": [
+    5524
+   ],
+   "jp": "薫華！　しっかりしろっ、薫華っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0029ba",
+   "offset": 10682,
+   "ptr": [
+    5532
+   ],
+   "jp": "今、助けにいってやるからなっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_0029ec",
+   "offset": 10732,
+   "ptr": [
+    5554
+   ],
+   "jp": "はぁっ、はっ、はああぁ‥‥‥んっ、れ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002a24",
+   "offset": 10788,
+   "ptr": [
+    5562
+   ],
+   "jp": "レイン‥‥‥っく、ひっぐぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002a58",
+   "offset": 10840,
+   "ptr": [
+    5584
+   ],
+   "jp": "うにぇええぇぇ～～ん！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002a7e",
+   "offset": 10878,
+   "ptr": [
+    5622
+   ],
+   "jp": "ちょっ！？　そんなに、しがみついたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002ab6",
+   "offset": 10934,
+   "ptr": [
+    5630
+   ],
+   "jp": "のわっ！？　わわわわわわ～っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002aee",
+   "offset": 10990,
+   "ptr": [
+    5676
+   ],
+   "jp": "あ‥‥‥破れちまった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002b16",
+   "offset": 11030,
+   "ptr": [
+    5700
+   ],
+   "jp": "ごぼげぼごぼがぼげぼごぼ～～っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002b50",
+   "offset": 11088,
+   "ptr": [
+    5722
+   ],
+   "jp": "うにゃううううううぅぅぅぅぅぅ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002b8a",
+   "offset": 11146,
+   "ptr": [
+    5748
+   ],
+   "jp": "このあと、俺は絶息寸前の状態から",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002bbc",
+   "offset": 11196,
+   "ptr": [
+    5756
+   ],
+   "jp": "なんとかギリギリで復活し‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002bea",
+   "offset": 11242,
+   "ptr": [
+    5770
+   ],
+   "jp": "気絶した薫華を背負って、無事に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002c18",
+   "offset": 11288,
+   "ptr": [
+    5778
+   ],
+   "jp": "陸の上へと生還することができた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002c46",
+   "offset": 11334,
+   "ptr": [
+    5792
+   ],
+   "jp": "しかし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002c5a",
+   "offset": 11354,
+   "ptr": [
+    5874
+   ],
+   "jp": "さあ、今日のゴハンはちょっと珍しい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002c8e",
+   "offset": 11406,
+   "ptr": [
+    5882
+   ],
+   "jp": "オカズを買ってきちゃったわよ～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002cc0",
+   "offset": 11456,
+   "ptr": [
+    5906
+   ],
+   "jp": "メラクの隠れた名物　滋養強壮の効果が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002cf8",
+   "offset": 11512,
+   "ptr": [
+    5914
+   ],
+   "jp": "あって、お肌にもすご～く効果的な逸品",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002d30",
+   "offset": 11568,
+   "ptr": [
+    5948
+   ],
+   "jp": "ウナ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002d40",
+   "offset": 11584,
+   "ptr": [
+    5988
+   ],
+   "jp": "ウナギはもうこりごりなのだぁ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002d78",
+   "offset": 11640,
+   "ptr": [
+    6048
+   ],
+   "jp": "あ‥‥‥あらぁ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002d92",
+   "offset": 11666,
+   "ptr": [
+    6116
+   ],
+   "jp": "ねえ、レイン",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002da6",
+   "offset": 11686,
+   "ptr": [
+    6124
+   ],
+   "jp": "アレってば、どうしちゃったの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002dd4",
+   "offset": 11732,
+   "ptr": [
+    6146
+   ],
+   "jp": "また、いつもの魚ギライだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002e00",
+   "offset": 11776,
+   "ptr": [
+    6154
+   ],
+   "jp": "ははっ、はははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm219_002e22",
+   "offset": 11810,
+   "ptr": [
+    6212
+   ],
+   "jp": "？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

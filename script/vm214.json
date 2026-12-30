@@ -1,0 +1,1339 @@
+{
+ "sources": [
+  "00.DAT[214]"
+ ],
+ "pool": 6194,
+ "entries": [
+  {
+   "id": "vm214_001834",
+   "offset": 6196,
+   "ptr": [
+    2976
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001860",
+   "offset": 6240,
+   "ptr": [
+    3004
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00188e",
+   "offset": 6286,
+   "ptr": [
+    3032
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0018b4",
+   "offset": 6324,
+   "ptr": [
+    3060
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0018e2",
+   "offset": 6370,
+   "ptr": [
+    3090
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001910",
+   "offset": 6416,
+   "ptr": [
+    3120
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001936",
+   "offset": 6454,
+   "ptr": [
+    3150
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001964",
+   "offset": 6500,
+   "ptr": [
+    3270
+   ],
+   "jp": "‥‥‥てらこや？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001984",
+   "offset": 6532,
+   "ptr": [
+    3300
+   ],
+   "jp": "そーなのだ　寺子屋なのでござるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0019b6",
+   "offset": 6582,
+   "ptr": [
+    3322
+   ],
+   "jp": "薫華はそこで、他のみんなと一緒に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0019e8",
+   "offset": 6632,
+   "ptr": [
+    3330
+   ],
+   "jp": "読み書きとか、いちたすに、とか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001a16",
+   "offset": 6678,
+   "ptr": [
+    3362
+   ],
+   "jp": "と‥‥‥とにかく、色々と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001a3c",
+   "offset": 6716,
+   "ptr": [
+    3370
+   ],
+   "jp": "お勉強したのでござるよっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001a64",
+   "offset": 6756,
+   "ptr": [
+    3428
+   ],
+   "jp": "あら、イーリス島でもそうなんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001a96",
+   "offset": 6806,
+   "ptr": [
+    3458
+   ],
+   "jp": "お、パニーニャもなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001abc",
+   "offset": 6844,
+   "ptr": [
+    3488
+   ],
+   "jp": "ええ、私たちの場合は長老さまたちが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001af0",
+   "offset": 6896,
+   "ptr": [
+    3496
+   ],
+   "jp": "子供たちを集めて、教えていたわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001b1e",
+   "offset": 6942,
+   "ptr": [
+    3518
+   ],
+   "jp": "必要最低限の知識がないと、身を立てる芸を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001b5c",
+   "offset": 7004,
+   "ptr": [
+    3526
+   ],
+   "jp": "学ぶどころか、生きていけないからね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001b90",
+   "offset": 7056,
+   "ptr": [
+    3580
+   ],
+   "jp": "なるほどなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001ba4",
+   "offset": 7076,
+   "ptr": [
+    3620
+   ],
+   "jp": "私の場合は、教会にある「学園」で色々と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001bde",
+   "offset": 7134,
+   "ptr": [
+    3628
+   ],
+   "jp": "教えていただきました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001bfe",
+   "offset": 7166,
+   "ptr": [
+    3650
+   ],
+   "jp": "色んな「授業」があって、試験とかも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001c32",
+   "offset": 7218,
+   "ptr": [
+    3658
+   ],
+   "jp": "あって、大変でしたけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001c5e",
+   "offset": 7262,
+   "ptr": [
+    3690
+   ],
+   "jp": "たくさんの友達と一緒に学ぶことが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001c90",
+   "offset": 7312,
+   "ptr": [
+    3698
+   ],
+   "jp": "できて、とっても楽しかったです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001cbe",
+   "offset": 7358,
+   "ptr": [
+    3756
+   ],
+   "jp": "そうそう、みんな一緒だからこそ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001cec",
+   "offset": 7404,
+   "ptr": [
+    3764
+   ],
+   "jp": "楽しい部分ってあるわよねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001d14",
+   "offset": 7444,
+   "ptr": [
+    3786
+   ],
+   "jp": "勝ち負け競ったりとかさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001d36",
+   "offset": 7478,
+   "ptr": [
+    3846
+   ],
+   "jp": "薫華は、帰り道にみんなと食べた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001d64",
+   "offset": 7524,
+   "ptr": [
+    3854
+   ],
+   "jp": "オヤツが一番の思い出なのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001d8c",
+   "offset": 7564,
+   "ptr": [
+    3886
+   ],
+   "jp": "どうせ、バナナでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001dae",
+   "offset": 7598,
+   "ptr": [
+    3908
+   ],
+   "jp": "にゃははははっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001dc8",
+   "offset": 7624,
+   "ptr": [
+    3962
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001ddc",
+   "offset": 7644,
+   "ptr": [
+    4048
+   ],
+   "jp": "みんなと勉強、か‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001dfe",
+   "offset": 7678,
+   "ptr": [
+    4062
+   ],
+   "jp": "（ちっちゃな頃は、ファルシアたちと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001e32",
+   "offset": 7730,
+   "ptr": [
+    4070
+   ],
+   "jp": "　一緒に、教会のシスターに習ったけど）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001e6c",
+   "offset": 7788,
+   "ptr": [
+    4084
+   ],
+   "jp": "（途中からは、俺ひとりだけ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001e9e",
+   "offset": 7838,
+   "ptr": [
+    4092
+   ],
+   "jp": "　専門の先生たちについたんだよな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001ed2",
+   "offset": 7890,
+   "ptr": [
+    4106
+   ],
+   "jp": "（「勇者」としての特別な授業ばかり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001f06",
+   "offset": 7942,
+   "ptr": [
+    4114
+   ],
+   "jp": "　だったから、仕方がないんだけど）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001f3a",
+   "offset": 7994,
+   "ptr": [
+    4136
+   ],
+   "jp": "（学校、かぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001f56",
+   "offset": 8022,
+   "ptr": [
+    4144
+   ],
+   "jp": "　行ってみたかった気も、するなあ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001f8a",
+   "offset": 8074,
+   "ptr": [
+    4196
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001f9e",
+   "offset": 8094,
+   "ptr": [
+    4210
+   ],
+   "jp": "‥‥‥‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001fba",
+   "offset": 8122,
+   "ptr": [
+    4232
+   ],
+   "jp": "‥‥‥レイン先輩っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001fda",
+   "offset": 8154,
+   "ptr": [
+    4254
+   ],
+   "jp": "‥‥‥え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_001fea",
+   "offset": 8170,
+   "ptr": [
+    4340
+   ],
+   "jp": "もぉ‥‥‥っ、レイン先輩ったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002018",
+   "offset": 8216,
+   "ptr": [
+    4348
+   ],
+   "jp": "ぼぉっとしすぎですよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00203a",
+   "offset": 8250,
+   "ptr": [
+    4370
+   ],
+   "jp": "ファルシア‥‥‥って、その格好は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00206e",
+   "offset": 8302,
+   "ptr": [
+    4392
+   ],
+   "jp": "え？　学園指定の普通の制服ですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0020a2",
+   "offset": 8354,
+   "ptr": [
+    4414
+   ],
+   "jp": "「学園」指定‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0020be",
+   "offset": 8382,
+   "ptr": [
+    4436
+   ],
+   "jp": "やだなあ、忘れないでくださいよぉ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0020f0",
+   "offset": 8432,
+   "ptr": [
+    4458
+   ],
+   "jp": "ここは「超立アガレスト学園」",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00211c",
+   "offset": 8476,
+   "ptr": [
+    4466
+   ],
+   "jp": "夢とかロマンとか色んなものにあふれてて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002156",
+   "offset": 8534,
+   "ptr": [
+    4488
+   ],
+   "jp": "レイン先輩はそこの生徒でありまして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00218a",
+   "offset": 8586,
+   "ptr": [
+    4496
+   ],
+   "jp": "でもって、私はその後輩なんですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0021bc",
+   "offset": 8636,
+   "ptr": [
+    4518
+   ],
+   "jp": "後輩って‥‥‥たしか、ファルシアは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0021f0",
+   "offset": 8688,
+   "ptr": [
+    4526
+   ],
+   "jp": "俺よりも、早生まれだった気が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002224",
+   "offset": 8740,
+   "ptr": [
+    4562
+   ],
+   "jp": "あいたっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002238",
+   "offset": 8760,
+   "ptr": [
+    4584
+   ],
+   "jp": "細かなコトはどーでもいいんですっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00226c",
+   "offset": 8812,
+   "ptr": [
+    4592
+   ],
+   "jp": "ロマンの前に全てはキャンセルされるの！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0022a6",
+   "offset": 8870,
+   "ptr": [
+    4614
+   ],
+   "jp": "そんなことより、私、お弁当を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0022d2",
+   "offset": 8914,
+   "ptr": [
+    4622
+   ],
+   "jp": "こっそりと作ってきたんですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0022fe",
+   "offset": 8958,
+   "ptr": [
+    4644
+   ],
+   "jp": "ね、一緒に食べましょう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002324",
+   "offset": 8996,
+   "ptr": [
+    4652
+   ],
+   "jp": "あーんしてください、あーんって♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002356",
+   "offset": 9046,
+   "ptr": [
+    4674
+   ],
+   "jp": "い、いや‥‥‥自分で食べるからっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00238e",
+   "offset": 9102,
+   "ptr": [
+    4696
+   ],
+   "jp": "あーっ、レインにーちゃんったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0023bc",
+   "offset": 9148,
+   "ptr": [
+    4704
+   ],
+   "jp": "ラブラブなのだぁーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0023de",
+   "offset": 9182,
+   "ptr": [
+    4816
+   ],
+   "jp": "く‥‥‥薫華‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0023fe",
+   "offset": 9214,
+   "ptr": [
+    4824
+   ],
+   "jp": "ななっ、なんだよっ、その格好は！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002432",
+   "offset": 9266,
+   "ptr": [
+    4846
+   ],
+   "jp": "薫華は、しょーとーぶの生徒だから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002464",
+   "offset": 9316,
+   "ptr": [
+    4854
+   ],
+   "jp": "これがテンプラなのでござるよっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002496",
+   "offset": 9366,
+   "ptr": [
+    4876
+   ],
+   "jp": "テンプラ？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0024ac",
+   "offset": 9388,
+   "ptr": [
+    4898
+   ],
+   "jp": "そんなことより、こいつを見てほしいのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0024e6",
+   "offset": 9446,
+   "ptr": [
+    4906
+   ],
+   "jp": "学園生活のお約束、第６条の９項目‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002520",
+   "offset": 9504,
+   "ptr": [
+    4928
+   ],
+   "jp": "なになに‥‥‥学園でイチャついたら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00255e",
+   "offset": 9566,
+   "ptr": [
+    4936
+   ],
+   "jp": "即、担当教諭による「更正指導」ぉっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002598",
+   "offset": 9624,
+   "ptr": [
+    4958
+   ],
+   "jp": "そのとおりっ！　私抜きでのイチャイチャは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0025d6",
+   "offset": 9686,
+   "ptr": [
+    4966
+   ],
+   "jp": "言語道断っ、全面的に禁止ぃーっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00260a",
+   "offset": 9738,
+   "ptr": [
+    5054
+   ],
+   "jp": "ぱ‥‥‥パニーニャまで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002636",
+   "offset": 9782,
+   "ptr": [
+    5158
+   ],
+   "jp": "あだぁっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00264a",
+   "offset": 9802,
+   "ptr": [
+    5180
+   ],
+   "jp": "先生とお呼びなさいっ、レイン君っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00267e",
+   "offset": 9854,
+   "ptr": [
+    5202
+   ],
+   "jp": "うぅ、すみません‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0026a0",
+   "offset": 9888,
+   "ptr": [
+    5224
+   ],
+   "jp": "まったく、キミという生徒は本当に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0026d2",
+   "offset": 9938,
+   "ptr": [
+    5232
+   ],
+   "jp": "天然の女ったらしなんだから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002704",
+   "offset": 9988,
+   "ptr": [
+    5254
+   ],
+   "jp": "いや、そんなことは‥‥‥いだぁっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00273c",
+   "offset": 10044,
+   "ptr": [
+    5348
+   ],
+   "jp": "いいわけしないのっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00275c",
+   "offset": 10076,
+   "ptr": [
+    5370
+   ],
+   "jp": "だいたい、その初々しい学生服姿が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002796",
+   "offset": 10134,
+   "ptr": [
+    5378
+   ],
+   "jp": "ハレンチ‥‥‥極まりないのよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0027ca",
+   "offset": 10186,
+   "ptr": [
+    5400
+   ],
+   "jp": "ち、近いです‥‥‥先生‥‥‥っ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0027fc",
+   "offset": 10236,
+   "ptr": [
+    5408
+   ],
+   "jp": "吐息が‥‥‥む、胸元‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00282e",
+   "offset": 10286,
+   "ptr": [
+    5430
+   ],
+   "jp": "先生、なんだか‥‥‥ドキドキして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002868",
+   "offset": 10344,
+   "ptr": [
+    5438
+   ],
+   "jp": "おかしくなっちゃいそう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002894",
+   "offset": 10388,
+   "ptr": [
+    5460
+   ],
+   "jp": "わーっ！？　わーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0028b6",
+   "offset": 10422,
+   "ptr": [
+    5482
+   ],
+   "jp": "レイン先輩は、私のステディなんですっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0028f0",
+   "offset": 10480,
+   "ptr": [
+    5490
+   ],
+   "jp": "伝説の電信柱の下でぶつかった時からっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00292a",
+   "offset": 10538,
+   "ptr": [
+    5512
+   ],
+   "jp": "レインおにーちゃんは、薫華といつも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_00295e",
+   "offset": 10590,
+   "ptr": [
+    5520
+   ],
+   "jp": "お医者さんゴッコする仲なんだぞーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002996",
+   "offset": 10646,
+   "ptr": [
+    5542
+   ],
+   "jp": "な、何ひとつとしておぼえがないぞっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_0029d0",
+   "offset": 10704,
+   "ptr": [
+    5550
+   ],
+   "jp": "濡れ衣だぁっ！？　冤罪だぁ～！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002a02",
+   "offset": 10754,
+   "ptr": [
+    5592
+   ],
+   "jp": "先生が生徒に手を出すなんて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002a34",
+   "offset": 10804,
+   "ptr": [
+    5600
+   ],
+   "jp": "しまいには、空のお鍋ぶつけますよっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002a6e",
+   "offset": 10862,
+   "ptr": [
+    5622
+   ],
+   "jp": "幼馴染み補正なんて、都市伝説なのよっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002aa8",
+   "offset": 10920,
+   "ptr": [
+    5630
+   ],
+   "jp": "パニーニャ、知ってるんだからねっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002ae0",
+   "offset": 10976,
+   "ptr": [
+    5652
+   ],
+   "jp": "にゃっふる、にゃっふる～っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002b0c",
+   "offset": 11020,
+   "ptr": [
+    5740
+   ],
+   "jp": "‥‥‥ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002b20",
+   "offset": 11040,
+   "ptr": [
+    5754
+   ],
+   "jp": "（ゆ‥‥‥夢‥‥‥？？？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002b48",
+   "offset": 11080,
+   "ptr": [
+    5778
+   ],
+   "jp": "（うう‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002b5e",
+   "offset": 11102,
+   "ptr": [
+    5786
+   ],
+   "jp": "　わけがわからない‥‥‥っ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002b8a",
+   "offset": 11146,
+   "ptr": [
+    5894
+   ],
+   "jp": "おはよう、レインくん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002baa",
+   "offset": 11178,
+   "ptr": [
+    5902
+   ],
+   "jp": "朝っぱらからで、悪いんだけど～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002bd8",
+   "offset": 11224,
+   "ptr": [
+    5926
+   ],
+   "jp": "昨日、描いてみた服のデザインなの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002c0a",
+   "offset": 11274,
+   "ptr": [
+    5934
+   ],
+   "jp": "感想を聞かせてちょうだいな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002c36",
+   "offset": 11318,
+   "ptr": [
+    5968
+   ],
+   "jp": "！？　こ、これは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002c58",
+   "offset": 11352,
+   "ptr": [
+    6000
+   ],
+   "jp": "船乗りさんの服をアレンジして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002c8c",
+   "offset": 11404,
+   "ptr": [
+    6042
+   ],
+   "jp": "「学園」指定は、もうカンベンして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002cbe",
+   "offset": 11454,
+   "ptr": [
+    6050
+   ],
+   "jp": "くれえぇ～～っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002ce0",
+   "offset": 11488,
+   "ptr": [
+    6104
+   ],
+   "jp": "あららら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002cf6",
+   "offset": 11510,
+   "ptr": [
+    6128
+   ],
+   "jp": "でも、どうしてわかったのかしら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm214_002d28",
+   "offset": 11560,
+   "ptr": [
+    6136
+   ],
+   "jp": "これが「制服」だってこと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

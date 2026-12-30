@@ -1,0 +1,998 @@
+{
+ "sources": [
+  "00.DAT[163]"
+ ],
+ "pool": 2978,
+ "entries": [
+  {
+   "id": "vm163_000ba4",
+   "offset": 2980,
+   "ptr": [
+    402
+   ],
+   "jp": "ペルチェ～っ、お土産もってきたぞ～っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000bde",
+   "offset": 3038,
+   "ptr": [
+    436
+   ],
+   "jp": "わぁ、ホント！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000bf8",
+   "offset": 3064,
+   "ptr": [
+    444
+   ],
+   "jp": "薫華お姉ちゃん、ありがとう♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000c24",
+   "offset": 3108,
+   "ptr": [
+    502
+   ],
+   "jp": "まさかとは思うが、薫華‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000c50",
+   "offset": 3152,
+   "ptr": [
+    526
+   ],
+   "jp": "にゃはははっ、病気の人へのお見舞いと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000c88",
+   "offset": 3208,
+   "ptr": [
+    534
+   ],
+   "jp": "いったら、当然のごとくバナナなのだっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000cc2",
+   "offset": 3266,
+   "ptr": [
+    586
+   ],
+   "jp": "しかも「くるクル☆あいアイ」の限定",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000cf6",
+   "offset": 3318,
+   "ptr": [
+    594
+   ],
+   "jp": "ゴールデンチョコバナナだぞっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000d24",
+   "offset": 3364,
+   "ptr": [
+    628
+   ],
+   "jp": "うわぁ‥‥‥キラキラしてて、綺麗‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000d5e",
+   "offset": 3422,
+   "ptr": [
+    686
+   ],
+   "jp": "（チョコの上に金色の砂糖菓子のトッピング",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000d9c",
+   "offset": 3484,
+   "ptr": [
+    694
+   ],
+   "jp": "　見るからに、激甘スイーツだな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000dd6",
+   "offset": 3542,
+   "ptr": [
+    756
+   ],
+   "jp": "いいのか、リフル？　ペルチェの健康的に？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000e14",
+   "offset": 3604,
+   "ptr": [
+    770
+   ],
+   "jp": "んー、ホントはダメかもだけド‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000e48",
+   "offset": 3656,
+   "ptr": [
+    778
+   ],
+   "jp": "リフルには、あんなお菓子は作れないし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000e80",
+   "offset": 3712,
+   "ptr": [
+    850
+   ],
+   "jp": "特別に目をつむるヨ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000e9c",
+   "offset": 3740,
+   "ptr": [
+    858
+   ],
+   "jp": "ほら、ペルチェ　食べていいからネ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000ece",
+   "offset": 3790,
+   "ptr": [
+    914
+   ],
+   "jp": "あーん、するのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000ee8",
+   "offset": 3816,
+   "ptr": [
+    922
+   ],
+   "jp": "薫華が食べさせてあげるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000f10",
+   "offset": 3856,
+   "ptr": [
+    966
+   ],
+   "jp": "あーん‥‥‥ぱくっ、もぐもぐ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000f48",
+   "offset": 3912,
+   "ptr": [
+    990
+   ],
+   "jp": "ど、どうなのだっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000f64",
+   "offset": 3940,
+   "ptr": [
+    1024
+   ],
+   "jp": "うんっ、とっても甘くて美味しいよっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000f9c",
+   "offset": 3996,
+   "ptr": [
+    1050
+   ],
+   "jp": "よかったのだぁ‥‥‥んじゅるる‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000fd6",
+   "offset": 4054,
+   "ptr": [
+    1106
+   ],
+   "jp": "おいおい、薫華",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_000fec",
+   "offset": 4076,
+   "ptr": [
+    1114
+   ],
+   "jp": "ヨダレが垂れてるぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00100c",
+   "offset": 4108,
+   "ptr": [
+    1146
+   ],
+   "jp": "にゃっ、ち、違うのだっ！　薫華は別に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001044",
+   "offset": 4164,
+   "ptr": [
+    1154
+   ],
+   "jp": "ガマンとか、エンエンしてないからねっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00107e",
+   "offset": 4222,
+   "ptr": [
+    1168
+   ],
+   "jp": "（さては、自分の食べる分を我慢して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0010b2",
+   "offset": 4274,
+   "ptr": [
+    1176
+   ],
+   "jp": "　持ってきたんだな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0010d2",
+   "offset": 4306,
+   "ptr": [
+    1238
+   ],
+   "jp": "ほ、ほらっ？　ペルチェ、もうひと口",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001106",
+   "offset": 4358,
+   "ptr": [
+    1246
+   ],
+   "jp": "あーんってするのだっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001128",
+   "offset": 4392,
+   "ptr": [
+    1268
+   ],
+   "jp": "ちょ～っと待ったぁ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00114e",
+   "offset": 4430,
+   "ptr": [
+    1318
+   ],
+   "jp": "順番的に、デザートは後でしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00117c",
+   "offset": 4476,
+   "ptr": [
+    1326
+   ],
+   "jp": "まずは、この私めが作った‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0011aa",
+   "offset": 4522,
+   "ptr": [
+    1340
+   ],
+   "jp": "熱々の特製シチューをご賞味あれ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0011dc",
+   "offset": 4572,
+   "ptr": [
+    1374
+   ],
+   "jp": "わぁ‥‥‥すっごくいいニオイだぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00120e",
+   "offset": 4622,
+   "ptr": [
+    1382
+   ],
+   "jp": "ありがとう、パニーニャお姉ちゃん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001240",
+   "offset": 4672,
+   "ptr": [
+    1398
+   ],
+   "jp": "みんなの分もあるけど、それは後で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001272",
+   "offset": 4722,
+   "ptr": [
+    1422
+   ],
+   "jp": "はい、熱いから　ふーふーして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00129e",
+   "offset": 4766,
+   "ptr": [
+    1430
+   ],
+   "jp": "食べさせてあげるわね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0012be",
+   "offset": 4798,
+   "ptr": [
+    1452
+   ],
+   "jp": "ふーっ、ふーっ‥‥‥はい、あーん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0012f2",
+   "offset": 4850,
+   "ptr": [
+    1496
+   ],
+   "jp": "あむっ‥‥‥んくっ、んん‥‥‥っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001326",
+   "offset": 4902,
+   "ptr": [
+    1512
+   ],
+   "jp": "温かくて、ミルクの味が優しくって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001358",
+   "offset": 4952,
+   "ptr": [
+    1520
+   ],
+   "jp": "すごく美味しいよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00137a",
+   "offset": 4986,
+   "ptr": [
+    1536
+   ],
+   "jp": "お気に召したなら、なによりだわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0013a8",
+   "offset": 5032,
+   "ptr": [
+    1544
+   ],
+   "jp": "ささ、もうひと口‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0013ca",
+   "offset": 5066,
+   "ptr": [
+    1604
+   ],
+   "jp": "シチューのお供に、焼きたての",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0013f6",
+   "offset": 5110,
+   "ptr": [
+    1612
+   ],
+   "jp": "パンはいかがですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001416",
+   "offset": 5142,
+   "ptr": [
+    1626
+   ],
+   "jp": "ファルシアお姉ちゃんも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00143c",
+   "offset": 5180,
+   "ptr": [
+    1660
+   ],
+   "jp": "そうだよー？　はいっ、じゃーんっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001470",
+   "offset": 5232,
+   "ptr": [
+    1712
+   ],
+   "jp": "あらあらまあ、これってアクマちゃんの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0014a8",
+   "offset": 5288,
+   "ptr": [
+    1720
+   ],
+   "jp": "顔の形をしたパンじゃない♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0014d0",
+   "offset": 5328,
+   "ptr": [
+    1754
+   ],
+   "jp": "わぁ、可愛い‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0014ec",
+   "offset": 5356,
+   "ptr": [
+    1806
+   ],
+   "jp": "型取りから粉の配合まで、全面的に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00151e",
+   "offset": 5406,
+   "ptr": [
+    1814
+   ],
+   "jp": "開発協力させていただきました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00154a",
+   "offset": 5450,
+   "ptr": [
+    1852
+   ],
+   "jp": "ぬう　姿が見えぬと思っておったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00157c",
+   "offset": 5500,
+   "ptr": [
+    1860
+   ],
+   "jp": "そういうことであったか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0015a8",
+   "offset": 5544,
+   "ptr": [
+    1920
+   ],
+   "jp": "でも、可愛すぎて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0015ca",
+   "offset": 5578,
+   "ptr": [
+    1928
+   ],
+   "jp": "食べるの、ちょっとかわいそうかも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0015fc",
+   "offset": 5628,
+   "ptr": [
+    1944
+   ],
+   "jp": "じゃあ、私が千切って食べさせてあげる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001634",
+   "offset": 5684,
+   "ptr": [
+    1952
+   ],
+   "jp": "はい‥‥‥あーんして？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001656",
+   "offset": 5718,
+   "ptr": [
+    1996
+   ],
+   "jp": "あーん‥‥‥はむっ、むぐむぐ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00168e",
+   "offset": 5774,
+   "ptr": [
+    2020
+   ],
+   "jp": "ふわふわで美味しいっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0016b0",
+   "offset": 5808,
+   "ptr": [
+    2036
+   ],
+   "jp": "きっとお姉ちゃんと、クマちゃんの優しさが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0016ee",
+   "offset": 5870,
+   "ptr": [
+    2044
+   ],
+   "jp": "つまってるからだね‥‥‥ありがとう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001726",
+   "offset": 5926,
+   "ptr": [
+    2100
+   ],
+   "jp": "お褒めいただき、感謝の極みでございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001760",
+   "offset": 5984,
+   "ptr": [
+    2158
+   ],
+   "jp": "うんうん♪　ほら、もうひと口‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001794",
+   "offset": 6036,
+   "ptr": [
+    2208
+   ],
+   "jp": "いやいや、次はシチューでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0017c2",
+   "offset": 6082,
+   "ptr": [
+    2260
+   ],
+   "jp": "バナナも食べるのだぁ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0017e8",
+   "offset": 6120,
+   "ptr": [
+    2292
+   ],
+   "jp": "どうしよう‥‥‥ごちそうばっかりで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00181c",
+   "offset": 6172,
+   "ptr": [
+    2300
+   ],
+   "jp": "ペルチェ、困っちゃうよぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00184a",
+   "offset": 6218,
+   "ptr": [
+    2356
+   ],
+   "jp": "やれやれ‥‥‥みんな、ペルチェに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00187c",
+   "offset": 6268,
+   "ptr": [
+    2364
+   ],
+   "jp": "食べさせてやりたいばっかりだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0018aa",
+   "offset": 6314,
+   "ptr": [
+    2406
+   ],
+   "jp": "うふふっ、まるで小鳥に餌を運んでくる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0018e2",
+   "offset": 6370,
+   "ptr": [
+    2414
+   ],
+   "jp": "親鳥さんたちみたいねぇ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001908",
+   "offset": 6408,
+   "ptr": [
+    2474
+   ],
+   "jp": "‥‥‥うらやましいのか、レインよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_00193c",
+   "offset": 6460,
+   "ptr": [
+    2500
+   ],
+   "jp": "べ、別にっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001950",
+   "offset": 6480,
+   "ptr": [
+    2574
+   ],
+   "jp": "でも、ペルチェ‥‥‥すごく嬉しそウ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001984",
+   "offset": 6532,
+   "ptr": [
+    2602
+   ],
+   "jp": "やっぱり、人間には人間の作った",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0019b2",
+   "offset": 6578,
+   "ptr": [
+    2610
+   ],
+   "jp": "ゴハンが一番なのかナ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0019da",
+   "offset": 6618,
+   "ptr": [
+    2666
+   ],
+   "jp": "リフルちゃん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_0019f6",
+   "offset": 6646,
+   "ptr": [
+    2730
+   ],
+   "jp": "そんなことないさ、物珍しさとかはあっても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001a34",
+   "offset": 6708,
+   "ptr": [
+    2738
+   ],
+   "jp": "ずっと食べてきたものの味は、特別なんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001a6e",
+   "offset": 6766,
+   "ptr": [
+    2752
+   ],
+   "jp": "俺やファルシアなら、教会のシスターの作る",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001aac",
+   "offset": 6828,
+   "ptr": [
+    2760
+   ],
+   "jp": "クッキーの味が、忘れられないようにね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001ae4",
+   "offset": 6884,
+   "ptr": [
+    2782
+   ],
+   "jp": "‥‥‥ほら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001af8",
+   "offset": 6904,
+   "ptr": [
+    2844
+   ],
+   "jp": "リフルーっ、ペルチェがねっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001b20",
+   "offset": 6944,
+   "ptr": [
+    2852
+   ],
+   "jp": "いつもの飲み物を、作って欲しいって！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001b58",
+   "offset": 7000,
+   "ptr": [
+    2876
+   ],
+   "jp": "泉の水に、ハーブとレモンを入れたのかナ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001b96",
+   "offset": 7062,
+   "ptr": [
+    2892
+   ],
+   "jp": "うむ、ハチミツも忘れないでね‥‥‥って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm163_001bd0",
+   "offset": 7120,
+   "ptr": [
+    2926
+   ],
+   "jp": "わかっタ、すぐに作って持っていくヨ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

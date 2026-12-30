@@ -1,0 +1,558 @@
+{
+ "sources": [
+  "00.DAT[380]"
+ ],
+ "pool": 2012,
+ "entries": [
+  {
+   "id": "vm380_0007de",
+   "offset": 2014,
+   "ptr": [
+    558
+   ],
+   "jp": "戻って、魔①へと伝えろ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000804",
+   "offset": 2052,
+   "ptr": [
+    566
+   ],
+   "jp": "俺たちは必ず、お前を倒してみせると",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000838",
+   "offset": 2104,
+   "ptr": [
+    590
+   ],
+   "jp": "覚悟しておけ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_00084e",
+   "offset": 2126,
+   "ptr": [
+    618
+   ],
+   "jp": "戻って、魔①へと伝えなさい！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_00087a",
+   "offset": 2170,
+   "ptr": [
+    626
+   ],
+   "jp": "あたしたちは必ず、お前を倒してみせると",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_0008b4",
+   "offset": 2228,
+   "ptr": [
+    650
+   ],
+   "jp": "絶対にね！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_0008c4",
+   "offset": 2244,
+   "ptr": [
+    708
+   ],
+   "jp": "ふぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_0008d8",
+   "offset": 2264,
+   "ptr": [
+    764
+   ],
+   "jp": "‥‥‥カッコよかったよ、勇者くん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_00090c",
+   "offset": 2316,
+   "ptr": [
+    792
+   ],
+   "jp": "‥‥‥カッコよかったよ、勇者ちゃん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000944",
+   "offset": 2372,
+   "ptr": [
+    840
+   ],
+   "jp": "な‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000954",
+   "offset": 2388,
+   "ptr": [
+    880
+   ],
+   "jp": "いや、その‥‥‥あはははっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_00097c",
+   "offset": 2428,
+   "ptr": [
+    948
+   ],
+   "jp": "うんうんっ、最高に決まってました！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_0009b0",
+   "offset": 2480,
+   "ptr": [
+    956
+   ],
+   "jp": "ボク、ますます尊敬しちゃいそう♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_0009e2",
+   "offset": 2530,
+   "ptr": [
+    992
+   ],
+   "jp": "からかうなって！？　俺は別に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000a0e",
+   "offset": 2574,
+   "ptr": [
+    1000
+   ],
+   "jp": "そんなつもりじゃあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000a34",
+   "offset": 2612,
+   "ptr": [
+    1038
+   ],
+   "jp": "からかわないでって！？　あたしは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000a66",
+   "offset": 2662,
+   "ptr": [
+    1046
+   ],
+   "jp": "別に、そんなつもりじゃあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000a94",
+   "offset": 2708,
+   "ptr": [
+    1098
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000aa8",
+   "offset": 2728,
+   "ptr": [
+    1166
+   ],
+   "jp": "おぬしはそうでも、助けられた者たちはみな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000ae6",
+   "offset": 2790,
+   "ptr": [
+    1174
+   ],
+   "jp": "それだけで終わらせてはくれぬようだぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000b20",
+   "offset": 2848,
+   "ptr": [
+    1218
+   ],
+   "jp": "うふふふ‥‥‥そうみたいね♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000b4c",
+   "offset": 2892,
+   "ptr": [
+    1278
+   ],
+   "jp": "勇者さま、ばんざーいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000b72",
+   "offset": 2930,
+   "ptr": [
+    1302
+   ],
+   "jp": "街は救われた！　勇者と乙女たちによって！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000bb0",
+   "offset": 2992,
+   "ptr": [
+    1326
+   ],
+   "jp": "ありがとうっ！　ありがとぉーっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000be4",
+   "offset": 3044,
+   "ptr": [
+    1350
+   ],
+   "jp": "おお‥‥‥イーリスの伝説は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000c16",
+   "offset": 3094,
+   "ptr": [
+    1358
+   ],
+   "jp": "今ここに、よみがえったのじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000c4a",
+   "offset": 3146,
+   "ptr": [
+    1382
+   ],
+   "jp": "虹の剣の勇者さま、ばんざぁーいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000c7e",
+   "offset": 3198,
+   "ptr": [
+    1390
+   ],
+   "jp": "姫①の羽衣の乙女たち、超サイコーっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000cb8",
+   "offset": 3256,
+   "ptr": [
+    1458
+   ],
+   "jp": "な、なんか‥‥‥照れちゃうね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000ce6",
+   "offset": 3302,
+   "ptr": [
+    1502
+   ],
+   "jp": "分不相応‥‥‥恐縮？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000d06",
+   "offset": 3334,
+   "ptr": [
+    1560
+   ],
+   "jp": "フンっ　感謝されたからといって、また",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000d3e",
+   "offset": 3390,
+   "ptr": [
+    1568
+   ],
+   "jp": "調子に乗ったりしたら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000d66",
+   "offset": 3430,
+   "ptr": [
+    1604
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000d74",
+   "offset": 3444,
+   "ptr": [
+    1654
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000d88",
+   "offset": 3464,
+   "ptr": [
+    1670
+   ],
+   "jp": "（父さん、母さん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000daa",
+   "offset": 3498,
+   "ptr": [
+    1678
+   ],
+   "jp": "　ようやく、ここから始まるよ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000dd8",
+   "offset": 3544,
+   "ptr": [
+    1706
+   ],
+   "jp": "（ヒヨッコで、猪突猛進で、まだまだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000e0c",
+   "offset": 3596,
+   "ptr": [
+    1714
+   ],
+   "jp": "　未熟な勇者の、俺だけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000e3e",
+   "offset": 3646,
+   "ptr": [
+    1730
+   ],
+   "jp": "（乙女のみんなと一緒に、がんばるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000e76",
+   "offset": 3702,
+   "ptr": [
+    1738
+   ],
+   "jp": "　だからさ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000e92",
+   "offset": 3730,
+   "ptr": [
+    1772
+   ],
+   "jp": "見守ってて‥‥‥くれよな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000eba",
+   "offset": 3770,
+   "ptr": [
+    1810
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000ece",
+   "offset": 3790,
+   "ptr": [
+    1826
+   ],
+   "jp": "（パパ、ママ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000eea",
+   "offset": 3818,
+   "ptr": [
+    1834
+   ],
+   "jp": "　ようやく、ここから始まるよ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000f18",
+   "offset": 3864,
+   "ptr": [
+    1860
+   ],
+   "jp": "（ヒヨッコで、猪突猛進で、まだまだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000f4c",
+   "offset": 3916,
+   "ptr": [
+    1868
+   ],
+   "jp": "　未熟な勇者の、あたしだけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000f84",
+   "offset": 3972,
+   "ptr": [
+    1884
+   ],
+   "jp": "（乙女のみんなと一緒に、がんばるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000fbc",
+   "offset": 4028,
+   "ptr": [
+    1892
+   ],
+   "jp": "　だから、ね‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000fdc",
+   "offset": 4060,
+   "ptr": [
+    1926
+   ],
+   "jp": "‥‥‥見守っていてね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm380_000ffe",
+   "offset": 4094,
+   "ptr": [
+    1960
+   ],
+   "jp": "‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

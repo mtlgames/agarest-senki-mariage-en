@@ -1,0 +1,954 @@
+{
+ "sources": [
+  "00.DAT[446]"
+ ],
+ "pool": 3450,
+ "entries": [
+  {
+   "id": "vm446_000d7c",
+   "offset": 3452,
+   "ptr": [
+    910
+   ],
+   "jp": "槍氷連峰からの異常寒波は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000da2",
+   "offset": 3490,
+   "ptr": [
+    918
+   ],
+   "jp": "おさまったけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000dc2",
+   "offset": 3522,
+   "ptr": [
+    934
+   ],
+   "jp": "結局、山越えはできませんでしたね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000df4",
+   "offset": 3572,
+   "ptr": [
+    970
+   ],
+   "jp": "路面最悪‥‥‥仕方ない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000e1a",
+   "offset": 3610,
+   "ptr": [
+    978
+   ],
+   "jp": "つるっと滑れば、谷底まで一気に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000e48",
+   "offset": 3656,
+   "ptr": [
+    1002
+   ],
+   "jp": "鮮やかな滑落‥‥‥地獄逝き‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000e7a",
+   "offset": 3706,
+   "ptr": [
+    1060
+   ],
+   "jp": "ベルデ岩洞の時と比べても、リスクが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000eae",
+   "offset": 3758,
+   "ptr": [
+    1068
+   ],
+   "jp": "大きすぎるものね～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000eca",
+   "offset": 3786,
+   "ptr": [
+    1084
+   ],
+   "jp": "氷が溶けるまで、待てばいいって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000ef8",
+   "offset": 3832,
+   "ptr": [
+    1092
+   ],
+   "jp": "街の人たちは言うけれど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000f24",
+   "offset": 3876,
+   "ptr": [
+    1150
+   ],
+   "jp": "夏になるまで足止めだなんて、魔①の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000f58",
+   "offset": 3928,
+   "ptr": [
+    1158
+   ],
+   "jp": "思うツボじゃありませんか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000f84",
+   "offset": 3972,
+   "ptr": [
+    1218
+   ],
+   "jp": "しかし、現実問題として代案もない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000fb6",
+   "offset": 4022,
+   "ptr": [
+    1226
+   ],
+   "jp": "困ったものよのう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_000fd8",
+   "offset": 4056,
+   "ptr": [
+    1288
+   ],
+   "jp": "裏道とか、どこかにあればいいのにな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00100c",
+   "offset": 4108,
+   "ptr": [
+    1308
+   ],
+   "jp": "裏道とか、どこかにあればいいのにね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001040",
+   "offset": 4160,
+   "ptr": [
+    1344
+   ],
+   "jp": "ないこともないかも‥‥‥ですわよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001074",
+   "offset": 4212,
+   "ptr": [
+    1402
+   ],
+   "jp": "本当ですか、ティタニア！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00109c",
+   "offset": 4252,
+   "ptr": [
+    1436
+   ],
+   "jp": "ええ、まあ‥‥‥ただし、確証のない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0010d0",
+   "offset": 4304,
+   "ptr": [
+    1444
+   ],
+   "jp": "ちょっとあやふやなものですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0010fe",
+   "offset": 4350,
+   "ptr": [
+    1516
+   ],
+   "jp": "この際、なんでもいいよ！　可能性が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001132",
+   "offset": 4402,
+   "ptr": [
+    1524
+   ],
+   "jp": "あるなら、頼むから教えてくれ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001160",
+   "offset": 4448,
+   "ptr": [
+    1544
+   ],
+   "jp": "この際、なんでもいいよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001186",
+   "offset": 4486,
+   "ptr": [
+    1552
+   ],
+   "jp": "可能性があるなら、お願いだから教えて！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0011c0",
+   "offset": 4544,
+   "ptr": [
+    1588
+   ],
+   "jp": "ふふふっ、まあ、そういうことでしたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0011f8",
+   "offset": 4600,
+   "ptr": [
+    1596
+   ],
+   "jp": "特別に教えてさしあげちゃいますわ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00122c",
+   "offset": 4652,
+   "ptr": [
+    1708
+   ],
+   "jp": "「星の岩棚」‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001248",
+   "offset": 4680,
+   "ptr": [
+    1724
+   ],
+   "jp": "ええ　小さな頃に、お父さまから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001276",
+   "offset": 4726,
+   "ptr": [
+    1732
+   ],
+   "jp": "聞かせてもらったことがありますの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0012a8",
+   "offset": 4776,
+   "ptr": [
+    1748
+   ],
+   "jp": "アリオト北部に広がる山岳地帯の奥地に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0012e0",
+   "offset": 4832,
+   "ptr": [
+    1756
+   ],
+   "jp": "そういう名前の巨大風穴群があって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001312",
+   "offset": 4882,
+   "ptr": [
+    1772
+   ],
+   "jp": "トンネルみたいに、向こう側まで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001340",
+   "offset": 4928,
+   "ptr": [
+    1780
+   ],
+   "jp": "つながっているらしい、と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001366",
+   "offset": 4966,
+   "ptr": [
+    1840
+   ],
+   "jp": "じゃあ、そこを通っていけば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00138e",
+   "offset": 5006,
+   "ptr": [
+    1848
+   ],
+   "jp": "万事ＯＫってことだねっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0013b4",
+   "offset": 5044,
+   "ptr": [
+    1898
+   ],
+   "jp": "ちょっと待って、ティタちん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0013dc",
+   "offset": 5084,
+   "ptr": [
+    1906
+   ],
+   "jp": "それって、もしかして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001404",
+   "offset": 5124,
+   "ptr": [
+    1922
+   ],
+   "jp": "「神々の聖地」のひとつでは？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001430",
+   "offset": 5168,
+   "ptr": [
+    1966
+   ],
+   "jp": "え！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00143a",
+   "offset": 5178,
+   "ptr": [
+    2026
+   ],
+   "jp": "ええ、そのとおりですわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001466",
+   "offset": 5222,
+   "ptr": [
+    2034
+   ],
+   "jp": "「星の岩棚」は様々な伝承に記された",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00149a",
+   "offset": 5274,
+   "ptr": [
+    2050
+   ],
+   "jp": "無闇に近づいてはならないという",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0014c8",
+   "offset": 5320,
+   "ptr": [
+    2058
+   ],
+   "jp": "いわくつきの場所でもありますの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0014f6",
+   "offset": 5366,
+   "ptr": [
+    2126
+   ],
+   "jp": "だったら、通っちゃダメじゃないか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00152e",
+   "offset": 5422,
+   "ptr": [
+    2152
+   ],
+   "jp": "こっそり通り抜けるくらいだったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001560",
+   "offset": 5472,
+   "ptr": [
+    2160
+   ],
+   "jp": "多分、へっちゃらなはずですわよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00158e",
+   "offset": 5518,
+   "ptr": [
+    2176
+   ],
+   "jp": "お父さまも、途中まで入ってから気づいて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0015c8",
+   "offset": 5576,
+   "ptr": [
+    2184
+   ],
+   "jp": "慌てて出てきて、事なきを得たそうですし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001602",
+   "offset": 5634,
+   "ptr": [
+    2244
+   ],
+   "jp": "引き返してるじゃないですか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001630",
+   "offset": 5680,
+   "ptr": [
+    2272
+   ],
+   "jp": "だから、あやふやだって最初から",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00165e",
+   "offset": 5726,
+   "ptr": [
+    2280
+   ],
+   "jp": "言っているじゃありませんの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00168c",
+   "offset": 5772,
+   "ptr": [
+    2338
+   ],
+   "jp": "はいはい、みんな、落ち着いて～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0016ba",
+   "offset": 5818,
+   "ptr": [
+    2382
+   ],
+   "jp": "ふむ、どうしたものかのう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0016e8",
+   "offset": 5864,
+   "ptr": [
+    2444
+   ],
+   "jp": "‥‥‥行くだけ、行ってみないか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00171a",
+   "offset": 5914,
+   "ptr": [
+    2464
+   ],
+   "jp": "‥‥‥行くだけ、行ってみない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001748",
+   "offset": 5960,
+   "ptr": [
+    2512
+   ],
+   "jp": "勇者くん‥‥‥マジ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001768",
+   "offset": 5992,
+   "ptr": [
+    2532
+   ],
+   "jp": "勇者ちゃん‥‥‥マジ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00178a",
+   "offset": 6026,
+   "ptr": [
+    2560
+   ],
+   "jp": "ああ、足止めなんて論外だし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0017b2",
+   "offset": 6066,
+   "ptr": [
+    2568
+   ],
+   "jp": "それに、俺たちにはさ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0017da",
+   "offset": 6106,
+   "ptr": [
+    2584
+   ],
+   "jp": "「①器」があるだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0017fa",
+   "offset": 6138,
+   "ptr": [
+    2604
+   ],
+   "jp": "うん、足止めなんて論外だし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001822",
+   "offset": 6178,
+   "ptr": [
+    2612
+   ],
+   "jp": "それに、あたしたちにはさ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001850",
+   "offset": 6224,
+   "ptr": [
+    2628
+   ],
+   "jp": "「①器」があるでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001872",
+   "offset": 6258,
+   "ptr": [
+    2696
+   ],
+   "jp": "あ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_00187a",
+   "offset": 6266,
+   "ptr": [
+    2754
+   ],
+   "jp": "そっか！　もし、神さまたちの怒りに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0018ae",
+   "offset": 6318,
+   "ptr": [
+    2762
+   ],
+   "jp": "触れちゃいそうな時には、きっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0018dc",
+   "offset": 6364,
+   "ptr": [
+    2778
+   ],
+   "jp": "イーリスさまが警告してくれますよね♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001914",
+   "offset": 6420,
+   "ptr": [
+    2804
+   ],
+   "jp": "そう上手くいくものでしょうか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001942",
+   "offset": 6466,
+   "ptr": [
+    2864
+   ],
+   "jp": "甚だ‥‥‥不安‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001962",
+   "offset": 6498,
+   "ptr": [
+    2934
+   ],
+   "jp": "だいじょうぶさ、きっと！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001988",
+   "offset": 6536,
+   "ptr": [
+    2942
+   ],
+   "jp": "根拠は無いけど、そんな気がするんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0019bc",
+   "offset": 6588,
+   "ptr": [
+    2962
+   ],
+   "jp": "だいじょうぶだよ、きっと！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_0019e4",
+   "offset": 6628,
+   "ptr": [
+    2970
+   ],
+   "jp": "根拠は無いけど、そんな気がするもん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001a18",
+   "offset": 6680,
+   "ptr": [
+    3040
+   ],
+   "jp": "‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001a26",
+   "offset": 6694,
+   "ptr": [
+    3098
+   ],
+   "jp": "ならば、我らが先行して、そこまでの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001a5a",
+   "offset": 6746,
+   "ptr": [
+    3106
+   ],
+   "jp": "道に当たりをつけておいてやろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001a88",
+   "offset": 6792,
+   "ptr": [
+    3122
+   ],
+   "jp": "それで、いくらかは危険も減るだろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001ac0",
+   "offset": 6848,
+   "ptr": [
+    3162
+   ],
+   "jp": "うん‥‥‥じゃあ、頼むよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001ae6",
+   "offset": 6886,
+   "ptr": [
+    3182
+   ],
+   "jp": "うん‥‥‥じゃあ、お願いね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001b0e",
+   "offset": 6926,
+   "ptr": [
+    3240
+   ],
+   "jp": "支援役として同行させていただきます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001b42",
+   "offset": 6978,
+   "ptr": [
+    3248
+   ],
+   "jp": "索敵と経路記録は、お任せあれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001b6e",
+   "offset": 7022,
+   "ptr": [
+    3272
+   ],
+   "jp": "うむ、クマ殿　よろしく頼むぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001b9a",
+   "offset": 7066,
+   "ptr": [
+    3330
+   ],
+   "jp": "パストラムさん、戦闘員の皆さん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001bc8",
+   "offset": 7112,
+   "ptr": [
+    3338
+   ],
+   "jp": "くれぐれも無茶はダメですからね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001bfa",
+   "offset": 7162,
+   "ptr": [
+    3374
+   ],
+   "jp": "心配ご無用！　行くぞ、野郎共ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm446_001c2e",
+   "offset": 7214,
+   "ptr": [
+    3398
+   ],
+   "jp": "ブヒイイィィ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

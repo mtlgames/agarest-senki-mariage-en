@@ -1,0 +1,75 @@
+{
+ "sources": [
+  "02.DAT[735][0]"
+ ],
+ "pool": 5812,
+ "entries": [
+  {
+   "id": "map735_0016b4",
+   "offset": 5812,
+   "ptr": [
+    180
+   ],
+   "jp": "ベルデ岩洞・東",
+   "en": "",
+   "box": "map735_area",
+   "status": "todo"
+  },
+  {
+   "id": "map735_0016ca",
+   "offset": 5834,
+   "ptr": [
+    1940,
+    4052
+   ],
+   "jp": "エリア2へ",
+   "en": "",
+   "box": "map735_area",
+   "status": "todo"
+  },
+  {
+   "id": "map735_0016d8",
+   "offset": 5848,
+   "ptr": [
+    2116
+   ],
+   "jp": "エリア1へ",
+   "en": "",
+   "box": "map735_area",
+   "status": "todo"
+  },
+  {
+   "id": "map735_0016e6",
+   "offset": 5862,
+   "ptr": [
+    2996
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map735_area",
+   "status": "todo"
+  },
+  {
+   "id": "map735_0016f3",
+   "offset": 5875,
+   "ptr": [
+    3348
+   ],
+   "jp": "エリア3へ",
+   "en": "",
+   "box": "map735_area",
+   "status": "todo"
+  },
+  {
+   "id": "map735_001701",
+   "offset": 5889,
+   "ptr": [
+    3876
+   ],
+   "jp": "ベルデ岩洞・西",
+   "en": "",
+   "box": "map735_area",
+   "status": "todo"
+  }
+ ]
+}

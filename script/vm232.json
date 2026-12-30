@@ -1,0 +1,492 @@
+{
+ "sources": [
+  "00.DAT[232]"
+ ],
+ "pool": 3518,
+ "entries": [
+  {
+   "id": "vm232_000dc0",
+   "offset": 3520,
+   "ptr": [
+    2408
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000dec",
+   "offset": 3564,
+   "ptr": [
+    2436
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000e1a",
+   "offset": 3610,
+   "ptr": [
+    2464
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000e40",
+   "offset": 3648,
+   "ptr": [
+    2492
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000e6e",
+   "offset": 3694,
+   "ptr": [
+    2522
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000e9c",
+   "offset": 3740,
+   "ptr": [
+    2552
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000ec2",
+   "offset": 3778,
+   "ptr": [
+    2582
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000ef0",
+   "offset": 3824,
+   "ptr": [
+    2692
+   ],
+   "jp": "薫華、いるか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000f06",
+   "offset": 3846,
+   "ptr": [
+    2714
+   ],
+   "jp": "ごめん、今は編み物中なのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000f2e",
+   "offset": 3886,
+   "ptr": [
+    2728
+   ],
+   "jp": "へえ、薫華って編み物なんかするのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000f62",
+   "offset": 3938,
+   "ptr": [
+    2742
+   ],
+   "jp": "薫華だって女の子なんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000f8a",
+   "offset": 3978,
+   "ptr": [
+    2750
+   ],
+   "jp": "編み物くらいはするのだぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000fb0",
+   "offset": 4016,
+   "ptr": [
+    2764
+   ],
+   "jp": "キュプラに毛糸をわけてもらったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_000fe4",
+   "offset": 4068,
+   "ptr": [
+    2772
+   ],
+   "jp": "防寒用のベストを編んじゃうのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_001016",
+   "offset": 4118,
+   "ptr": [
+    2786
+   ],
+   "jp": "へえ‥‥‥ちょっと見ててもいいか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_00104a",
+   "offset": 4170,
+   "ptr": [
+    2810
+   ],
+   "jp": "うん、邪魔しないならいいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_001072",
+   "offset": 4210,
+   "ptr": [
+    2824
+   ],
+   "jp": "（にしても、薫華に編み物か‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_0010a4",
+   "offset": 4260,
+   "ptr": [
+    2832
+   ],
+   "jp": "　ちょっと意外な組み合わせだな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_0010d6",
+   "offset": 4310,
+   "ptr": [
+    2854
+   ],
+   "jp": "よいしょ‥‥‥ここで糸を換えて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_00110e",
+   "offset": 4366,
+   "ptr": [
+    2912
+   ],
+   "jp": "うにゃんっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_001122",
+   "offset": 4386,
+   "ptr": [
+    2942
+   ],
+   "jp": "うおっ、ネコパンチっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_001148",
+   "offset": 4424,
+   "ptr": [
+    2974
+   ],
+   "jp": "うにゃ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_00115c",
+   "offset": 4444,
+   "ptr": [
+    2982
+   ],
+   "jp": "毛玉～っ、まてえぇ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_001184",
+   "offset": 4484,
+   "ptr": [
+    3018
+   ],
+   "jp": "（これは‥‥‥本能ってやつなのか？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_0011bc",
+   "offset": 4540,
+   "ptr": [
+    3032
+   ],
+   "jp": "（どう見ても、じゃれてるようにしか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_0011f0",
+   "offset": 4592,
+   "ptr": [
+    3040
+   ],
+   "jp": "　みえないんだが‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_001216",
+   "offset": 4630,
+   "ptr": [
+    3074
+   ],
+   "jp": "はぁ、はぁ、はぁ‥‥‥確保したのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_00124a",
+   "offset": 4682,
+   "ptr": [
+    3088
+   ],
+   "jp": "‥‥‥‥‥‥ほら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_001264",
+   "offset": 4708,
+   "ptr": [
+    3142
+   ],
+   "jp": "うにゃにゃにゃぁ～っ、毛玉～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_001298",
+   "offset": 4760,
+   "ptr": [
+    3166
+   ],
+   "jp": "（間違いないな、うん‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_0012c4",
+   "offset": 4804,
+   "ptr": [
+    3218
+   ],
+   "jp": "にゃあ～っ！？　どこまで編んでたのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_0012fc",
+   "offset": 4860,
+   "ptr": [
+    3226
+   ],
+   "jp": "わかんなくなっちゃったよぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_00132e",
+   "offset": 4910,
+   "ptr": [
+    3250
+   ],
+   "jp": "レインのせいなのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_00134e",
+   "offset": 4942,
+   "ptr": [
+    3264
+   ],
+   "jp": "いや、つい、ゴメン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_001374",
+   "offset": 4980,
+   "ptr": [
+    3288
+   ],
+   "jp": "せっかくレインのために編んでたのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_0013a8",
+   "offset": 5032,
+   "ptr": [
+    3296
+   ],
+   "jp": "恩を仇で返されたのだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_0013d0",
+   "offset": 5072,
+   "ptr": [
+    3310
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_0013d8",
+   "offset": 5080,
+   "ptr": [
+    3342
+   ],
+   "jp": "にゃ、にゃんでもないでござるっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_00140a",
+   "offset": 5130,
+   "ptr": [
+    3350
+   ],
+   "jp": "いいから、もう出ていくのだーっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_00143e",
+   "offset": 5182,
+   "ptr": [
+    3418
+   ],
+   "jp": "（俺のため‥‥‥だったのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_001466",
+   "offset": 5222,
+   "ptr": [
+    3426
+   ],
+   "jp": "　悪いことしちまったな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_00148c",
+   "offset": 5260,
+   "ptr": [
+    3440
+   ],
+   "jp": "（日を改めて、差し入れをもって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_0014ba",
+   "offset": 5306,
+   "ptr": [
+    3448
+   ],
+   "jp": "　ちゃんと謝っとこう‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm232_0014e6",
+   "offset": 5350,
+   "ptr": [
+    3462
+   ],
+   "jp": "（ゴメンな、薫華‥‥‥ありがとな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

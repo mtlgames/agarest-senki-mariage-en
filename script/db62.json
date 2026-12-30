@@ -1,0 +1,1048 @@
+{
+ "sources": [
+  "10.DAT[13][62]"
+ ],
+ "pool": 7000,
+ "entries": [
+  {
+   "id": "db62_001b58",
+   "offset": 7000,
+   "ptr": [
+    48
+   ],
+   "jp": "武器形態進化",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001b6b",
+   "offset": 7019,
+   "ptr": [
+    92,
+    312,
+    532,
+    752
+   ],
+   "jp": "攻撃強化",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001b78",
+   "offset": 7032,
+   "ptr": [
+    136,
+    356,
+    576,
+    796
+   ],
+   "jp": "攻撃強化+",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001b86",
+   "offset": 7046,
+   "ptr": [
+    180,
+    400,
+    620,
+    840
+   ],
+   "jp": "攻撃強化++",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001b95",
+   "offset": 7061,
+   "ptr": [
+    224,
+    444,
+    664,
+    884
+   ],
+   "jp": "攻撃強化+++",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001ba5",
+   "offset": 7077,
+   "ptr": [
+    268,
+    488,
+    708,
+    928
+   ],
+   "jp": "攻撃強化++++",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001bb6",
+   "offset": 7094,
+   "ptr": [
+    972,
+    1192,
+    1412,
+    1632
+   ],
+   "jp": "防御強化",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001bc3",
+   "offset": 7107,
+   "ptr": [
+    1016,
+    1236,
+    1456,
+    1676
+   ],
+   "jp": "防御強化+",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001bd1",
+   "offset": 7121,
+   "ptr": [
+    1060,
+    1280,
+    1500,
+    1720
+   ],
+   "jp": "防御強化++",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001be0",
+   "offset": 7136,
+   "ptr": [
+    1104,
+    1324,
+    1544,
+    1764
+   ],
+   "jp": "防御強化+++",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001bf0",
+   "offset": 7152,
+   "ptr": [
+    1148,
+    1368,
+    1588,
+    1808
+   ],
+   "jp": "防御強化++++",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001c01",
+   "offset": 7169,
+   "ptr": [
+    1852
+   ],
+   "jp": "属耐性変化：地",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001c17",
+   "offset": 7191,
+   "ptr": [
+    1896
+   ],
+   "jp": "属耐性変化：水",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001c2d",
+   "offset": 7213,
+   "ptr": [
+    1940
+   ],
+   "jp": "属耐性変化：火",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001c43",
+   "offset": 7235,
+   "ptr": [
+    1984
+   ],
+   "jp": "属耐性変化：風",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001c59",
+   "offset": 7257,
+   "ptr": [
+    2028
+   ],
+   "jp": "属耐性変化：光",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001c6f",
+   "offset": 7279,
+   "ptr": [
+    2072
+   ],
+   "jp": "属耐性変化：闇",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001c85",
+   "offset": 7301,
+   "ptr": [
+    2116
+   ],
+   "jp": "HP強化",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001c8e",
+   "offset": 7310,
+   "ptr": [
+    2160
+   ],
+   "jp": "MP強化",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001c97",
+   "offset": 7319,
+   "ptr": [
+    2204
+   ],
+   "jp": "STR強化",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001ca1",
+   "offset": 7329,
+   "ptr": [
+    2248
+   ],
+   "jp": "VIT強化",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001cab",
+   "offset": 7339,
+   "ptr": [
+    2292
+   ],
+   "jp": "INT強化",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001cb5",
+   "offset": 7349,
+   "ptr": [
+    2336
+   ],
+   "jp": "MND強化",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001cbf",
+   "offset": 7359,
+   "ptr": [
+    2380
+   ],
+   "jp": "AGI強化",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001cc9",
+   "offset": 7369,
+   "ptr": [
+    2424
+   ],
+   "jp": "LUC強化",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001cd3",
+   "offset": 7379,
+   "ptr": [
+    2468
+   ],
+   "jp": "ウルフブレイズ",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001ce9",
+   "offset": 7401,
+   "ptr": [
+    2512
+   ],
+   "jp": "終焉誘う黄昏の剣",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001d02",
+   "offset": 7426,
+   "ptr": [
+    2556
+   ],
+   "jp": "ハーベストスパイク",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001d1e",
+   "offset": 7454,
+   "ptr": [
+    2600
+   ],
+   "jp": "天抱く悠久の杖",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001d34",
+   "offset": 7476,
+   "ptr": [
+    2644
+   ],
+   "jp": "奥義-絶の刃-風仙華",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001d4f",
+   "offset": 7503,
+   "ptr": [
+    2688
+   ],
+   "jp": "無限裂く送葬の刃",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001d68",
+   "offset": 7528,
+   "ptr": [
+    2732
+   ],
+   "jp": "精霊舞・水王龍破",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001d81",
+   "offset": 7553,
+   "ptr": [
+    2776
+   ],
+   "jp": "七罪裁く断罪の鎌",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001d9a",
+   "offset": 7578,
+   "ptr": [
+    2820
+   ],
+   "jp": "フィル・ソレイユ",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001db3",
+   "offset": 7603,
+   "ptr": [
+    2864
+   ],
+   "jp": "絶望喰らう星光の剣",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001dcf",
+   "offset": 7631,
+   "ptr": [
+    2908
+   ],
+   "jp": "乙女の鉄拳制裁",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001de5",
+   "offset": 7653,
+   "ptr": [
+    2952
+   ],
+   "jp": "極天示す真理の杖",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001dfe",
+   "offset": 7678,
+   "ptr": [
+    2996
+   ],
+   "jp": "奥義-終の刃-雷閃華",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001e19",
+   "offset": 7705,
+   "ptr": [
+    3040
+   ],
+   "jp": "理破る因果の刃",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001e2f",
+   "offset": 7727,
+   "ptr": [
+    3084
+   ],
+   "jp": "占精舞・月華氷刃",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001e48",
+   "offset": 7752,
+   "ptr": [
+    3128
+   ],
+   "jp": "偽り狩る真実の鎌",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001e61",
+   "offset": 7777,
+   "ptr": [
+    3172
+   ],
+   "jp": "シャインスピア",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001e77",
+   "offset": 7799,
+   "ptr": [
+    3216
+   ],
+   "jp": "シャインスター",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001e8d",
+   "offset": 7821,
+   "ptr": [
+    3260
+   ],
+   "jp": "シャインスレイ",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001ea3",
+   "offset": 7843,
+   "ptr": [
+    3304
+   ],
+   "jp": "アルカンシェル",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001eb9",
+   "offset": 7865,
+   "ptr": [
+    3348
+   ],
+   "jp": "火の守護紋章",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001ecc",
+   "offset": 7884,
+   "ptr": [
+    3392,
+    4272,
+    5152,
+    6032
+   ],
+   "jp": "祝福",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001ed3",
+   "offset": 7891,
+   "ptr": [
+    3612
+   ],
+   "jp": "シャインシールド",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001eec",
+   "offset": 7916,
+   "ptr": [
+    3656
+   ],
+   "jp": "シャインアーマー",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001f05",
+   "offset": 7941,
+   "ptr": [
+    3700
+   ],
+   "jp": "シャインウォール",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001f1e",
+   "offset": 7966,
+   "ptr": [
+    3744
+   ],
+   "jp": "サンクテュエール",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001f37",
+   "offset": 7991,
+   "ptr": [
+    3788,
+    4668,
+    5548,
+    6428
+   ],
+   "jp": "イーリスの加護",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001f4d",
+   "offset": 8013,
+   "ptr": [
+    3832,
+    4712,
+    5592,
+    6472
+   ],
+   "jp": "値切り",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001f57",
+   "offset": 8023,
+   "ptr": [
+    3876
+   ],
+   "jp": "炎道歩行術",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001f67",
+   "offset": 8039,
+   "ptr": [
+    4052
+   ],
+   "jp": "セイントスピア",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001f7d",
+   "offset": 8061,
+   "ptr": [
+    4096
+   ],
+   "jp": "セイントスター",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001f93",
+   "offset": 8083,
+   "ptr": [
+    4140
+   ],
+   "jp": "セイントスレイ",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001fa9",
+   "offset": 8105,
+   "ptr": [
+    4184
+   ],
+   "jp": "アフェクシオン",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001fbf",
+   "offset": 8127,
+   "ptr": [
+    4228
+   ],
+   "jp": "地の守護紋章",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001fd2",
+   "offset": 8146,
+   "ptr": [
+    4492
+   ],
+   "jp": "セイントクローク",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_001feb",
+   "offset": 8171,
+   "ptr": [
+    4536
+   ],
+   "jp": "セイントカーテン",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002004",
+   "offset": 8196,
+   "ptr": [
+    4580
+   ],
+   "jp": "セイントバリア",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_00201a",
+   "offset": 8218,
+   "ptr": [
+    4624
+   ],
+   "jp": "ヴィエルジュ",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_00202d",
+   "offset": 8237,
+   "ptr": [
+    4756
+   ],
+   "jp": "沼地歩行術",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_00203d",
+   "offset": 8253,
+   "ptr": [
+    4932
+   ],
+   "jp": "ティンクルスピア",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002056",
+   "offset": 8278,
+   "ptr": [
+    4976
+   ],
+   "jp": "ティンクルスター",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_00206f",
+   "offset": 8303,
+   "ptr": [
+    5020
+   ],
+   "jp": "ティンクルスレイ",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002088",
+   "offset": 8328,
+   "ptr": [
+    5064
+   ],
+   "jp": "グラン・シャリオ",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_0020a1",
+   "offset": 8353,
+   "ptr": [
+    5108
+   ],
+   "jp": "風の守護紋章",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_0020b4",
+   "offset": 8372,
+   "ptr": [
+    5372
+   ],
+   "jp": "ティンクルシールド",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_0020d0",
+   "offset": 8400,
+   "ptr": [
+    5416
+   ],
+   "jp": "ティンクルアーマー",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_0020ec",
+   "offset": 8428,
+   "ptr": [
+    5460
+   ],
+   "jp": "ティンクルウォール",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002108",
+   "offset": 8456,
+   "ptr": [
+    5504
+   ],
+   "jp": "リュミエール",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_00211b",
+   "offset": 8475,
+   "ptr": [
+    5636
+   ],
+   "jp": "電磁道歩行術",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_00212e",
+   "offset": 8494,
+   "ptr": [
+    5812
+   ],
+   "jp": "オラトリオスピア",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002147",
+   "offset": 8519,
+   "ptr": [
+    5856
+   ],
+   "jp": "オラトリオスター",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002160",
+   "offset": 8544,
+   "ptr": [
+    5900
+   ],
+   "jp": "オラトリオスレイ",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002179",
+   "offset": 8569,
+   "ptr": [
+    5944
+   ],
+   "jp": "プルミエ・ラムール",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002195",
+   "offset": 8597,
+   "ptr": [
+    5988
+   ],
+   "jp": "水の守護紋章",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_0021a8",
+   "offset": 8616,
+   "ptr": [
+    6252
+   ],
+   "jp": "オラトリオクローク",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_0021c4",
+   "offset": 8644,
+   "ptr": [
+    6296
+   ],
+   "jp": "オラトリオカーテン",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_0021e0",
+   "offset": 8672,
+   "ptr": [
+    6340
+   ],
+   "jp": "オラトリオバリア",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_0021f9",
+   "offset": 8697,
+   "ptr": [
+    6384
+   ],
+   "jp": "オルタンシア",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_00220c",
+   "offset": 8716,
+   "ptr": [
+    6516
+   ],
+   "jp": "凍結道歩行術",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_00221f",
+   "offset": 8735,
+   "ptr": [
+    6692
+   ],
+   "jp": "虹の宝珠：橙",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002232",
+   "offset": 8754,
+   "ptr": [
+    6736
+   ],
+   "jp": "虹の宝珠：緑",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002245",
+   "offset": 8773,
+   "ptr": [
+    6780
+   ],
+   "jp": "虹の宝珠：紫",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002258",
+   "offset": 8792,
+   "ptr": [
+    6824
+   ],
+   "jp": "虹の宝珠：黄",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_00226b",
+   "offset": 8811,
+   "ptr": [
+    6868
+   ],
+   "jp": "虹の宝珠：青",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_00227e",
+   "offset": 8830,
+   "ptr": [
+    6912
+   ],
+   "jp": "虹の宝珠：赤",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  },
+  {
+   "id": "db62_002291",
+   "offset": 8849,
+   "ptr": [
+    6956
+   ],
+   "jp": "虹の宝珠：無",
+   "en": "",
+   "box": "db62_name",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,1937 @@
+{
+ "sources": [
+  "10.DAT[13][1]"
+ ],
+ "pool": 28396,
+ "entries": [
+  {
+   "id": "db01_006eec",
+   "offset": 28396,
+   "ptr": [
+    160
+   ],
+   "jp": "ネコリス",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006ef9",
+   "offset": 28409,
+   "ptr": [
+    316
+   ],
+   "jp": "ナキ草",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006f03",
+   "offset": 28419,
+   "ptr": [
+    472
+   ],
+   "jp": "スライム",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006f10",
+   "offset": 28432,
+   "ptr": [
+    628
+   ],
+   "jp": "フェアリー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006f20",
+   "offset": 28448,
+   "ptr": [
+    784
+   ],
+   "jp": "吸血コウモリ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006f33",
+   "offset": 28467,
+   "ptr": [
+    940,
+    27616
+   ],
+   "jp": "オーク",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006f3d",
+   "offset": 28477,
+   "ptr": [
+    1096
+   ],
+   "jp": "ロックスネーク",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006f53",
+   "offset": 28499,
+   "ptr": [
+    1252
+   ],
+   "jp": "アースエレメント",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006f6c",
+   "offset": 28524,
+   "ptr": [
+    1408
+   ],
+   "jp": "ピクシー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006f79",
+   "offset": 28537,
+   "ptr": [
+    1564
+   ],
+   "jp": "スケルトン",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006f89",
+   "offset": 28553,
+   "ptr": [
+    1720
+   ],
+   "jp": "ウィンドウルフ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006f9f",
+   "offset": 28575,
+   "ptr": [
+    1876
+   ],
+   "jp": "スペクター",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006faf",
+   "offset": 28591,
+   "ptr": [
+    2032
+   ],
+   "jp": "ミズネコ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006fbc",
+   "offset": 28604,
+   "ptr": [
+    2188
+   ],
+   "jp": "ヴェパル",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006fc9",
+   "offset": 28617,
+   "ptr": [
+    2344
+   ],
+   "jp": "クラブ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006fd3",
+   "offset": 28627,
+   "ptr": [
+    2500
+   ],
+   "jp": "水妖花",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006fdd",
+   "offset": 28637,
+   "ptr": [
+    2656
+   ],
+   "jp": "マンドレイク",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006ff0",
+   "offset": 28656,
+   "ptr": [
+    2812
+   ],
+   "jp": "砂蛇",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_006ff7",
+   "offset": 28663,
+   "ptr": [
+    2968
+   ],
+   "jp": "大王サソリ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007007",
+   "offset": 28679,
+   "ptr": [
+    3124
+   ],
+   "jp": "ボーンソルジャー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007020",
+   "offset": 28704,
+   "ptr": [
+    3280
+   ],
+   "jp": "サラマンダー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007033",
+   "offset": 28723,
+   "ptr": [
+    3436
+   ],
+   "jp": "レッドヴェパル",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007049",
+   "offset": 28745,
+   "ptr": [
+    3592
+   ],
+   "jp": "スライムルビー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00705f",
+   "offset": 28767,
+   "ptr": [
+    3748
+   ],
+   "jp": "フレイムウルフ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007075",
+   "offset": 28789,
+   "ptr": [
+    3904
+   ],
+   "jp": "ヒカリネコ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007085",
+   "offset": 28805,
+   "ptr": [
+    4060
+   ],
+   "jp": "ライトエレメント",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00709e",
+   "offset": 28830,
+   "ptr": [
+    4216
+   ],
+   "jp": "ヒドラ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0070a8",
+   "offset": 28840,
+   "ptr": [
+    4372
+   ],
+   "jp": "アークナイト",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0070bb",
+   "offset": 28859,
+   "ptr": [
+    4528
+   ],
+   "jp": "レッサーバット",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0070d1",
+   "offset": 28881,
+   "ptr": [
+    4684
+   ],
+   "jp": "オークファイター",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0070ea",
+   "offset": 28906,
+   "ptr": [
+    4840
+   ],
+   "jp": "ボーンウォーリア",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007103",
+   "offset": 28931,
+   "ptr": [
+    4996
+   ],
+   "jp": "ファントム",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007113",
+   "offset": 28947,
+   "ptr": [
+    5152
+   ],
+   "jp": "ファイアキャット",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00712c",
+   "offset": 28972,
+   "ptr": [
+    5308
+   ],
+   "jp": "熱血オーク",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00713c",
+   "offset": 28988,
+   "ptr": [
+    5464
+   ],
+   "jp": "エビン",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007146",
+   "offset": 28998,
+   "ptr": [
+    5620
+   ],
+   "jp": "フレイムナイト",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00715c",
+   "offset": 29020,
+   "ptr": [
+    5776
+   ],
+   "jp": "サンドスライム",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007172",
+   "offset": 29042,
+   "ptr": [
+    5932
+   ],
+   "jp": "ベラドンナ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007182",
+   "offset": 29058,
+   "ptr": [
+    6088
+   ],
+   "jp": "デスストーカー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007198",
+   "offset": 29080,
+   "ptr": [
+    6244
+   ],
+   "jp": "アラクネ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0071a5",
+   "offset": 29093,
+   "ptr": [
+    6400
+   ],
+   "jp": "ブルーエレメント",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0071be",
+   "offset": 29118,
+   "ptr": [
+    6556
+   ],
+   "jp": "ボーンナイト",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0071d1",
+   "offset": 29137,
+   "ptr": [
+    6712
+   ],
+   "jp": "レイス",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0071db",
+   "offset": 29147,
+   "ptr": [
+    6868
+   ],
+   "jp": "ブリザードドラゴン",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0071f7",
+   "offset": 29175,
+   "ptr": [
+    7024
+   ],
+   "jp": "風鳴き草",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007204",
+   "offset": 29188,
+   "ptr": [
+    7180
+   ],
+   "jp": "テトロドン",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007214",
+   "offset": 29204,
+   "ptr": [
+    7336
+   ],
+   "jp": "風殻蟲",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00721e",
+   "offset": 29214,
+   "ptr": [
+    7492
+   ],
+   "jp": "フリューギル",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007231",
+   "offset": 29233,
+   "ptr": [
+    7648
+   ],
+   "jp": "マブ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007238",
+   "offset": 29240,
+   "ptr": [
+    7804
+   ],
+   "jp": "ナーガ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007242",
+   "offset": 29250,
+   "ptr": [
+    7960
+   ],
+   "jp": "シャイニングドッグ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00725e",
+   "offset": 29278,
+   "ptr": [
+    8116
+   ],
+   "jp": "トール",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007268",
+   "offset": 29288,
+   "ptr": [
+    8272
+   ],
+   "jp": "ダークキャット",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00727e",
+   "offset": 29310,
+   "ptr": [
+    8428
+   ],
+   "jp": "ダークオーク",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007291",
+   "offset": 29329,
+   "ptr": [
+    8584
+   ],
+   "jp": "ダークナイト",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0072a4",
+   "offset": 29348,
+   "ptr": [
+    8740
+   ],
+   "jp": "カイザースライム",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0072bd",
+   "offset": 29373,
+   "ptr": [
+    8896
+   ],
+   "jp": "グローブフィッシュ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0072d9",
+   "offset": 29401,
+   "ptr": [
+    9052
+   ],
+   "jp": "シャインエレメント",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0072f5",
+   "offset": 29429,
+   "ptr": [
+    9208
+   ],
+   "jp": "タイラント",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007305",
+   "offset": 29445,
+   "ptr": [
+    9364
+   ],
+   "jp": "アークドラゴン",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00731b",
+   "offset": 29467,
+   "ptr": [
+    9520
+   ],
+   "jp": "ベールカ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007328",
+   "offset": 29480,
+   "ptr": [
+    9676
+   ],
+   "jp": "デーモン",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007335",
+   "offset": 29493,
+   "ptr": [
+    9832
+   ],
+   "jp": "デスサイズ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007345",
+   "offset": 29509,
+   "ptr": [
+    9988
+   ],
+   "jp": "タランチュラ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007358",
+   "offset": 29528,
+   "ptr": [
+    10144
+   ],
+   "jp": "フューリー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007368",
+   "offset": 29544,
+   "ptr": [
+    10300
+   ],
+   "jp": "グロボー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007375",
+   "offset": 29557,
+   "ptr": [
+    10456
+   ],
+   "jp": "ゴールドスライム",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00738e",
+   "offset": 29582,
+   "ptr": [
+    10612
+   ],
+   "jp": "アークフェンリル",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0073a7",
+   "offset": 29607,
+   "ptr": [
+    10768
+   ],
+   "jp": "ヘルキャット",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0073ba",
+   "offset": 29626,
+   "ptr": [
+    10924
+   ],
+   "jp": "ダークエレメント",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0073d3",
+   "offset": 29651,
+   "ptr": [
+    11080
+   ],
+   "jp": "ラフレシア",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0073e3",
+   "offset": 29667,
+   "ptr": [
+    11236
+   ],
+   "jp": "漆黒の騎士",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0073f3",
+   "offset": 29683,
+   "ptr": [
+    11392
+   ],
+   "jp": "ファイアバット",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007409",
+   "offset": 29705,
+   "ptr": [
+    11548
+   ],
+   "jp": "オークナイト",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00741c",
+   "offset": 29724,
+   "ptr": [
+    11704
+   ],
+   "jp": "マスタースケルトン",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007438",
+   "offset": 29752,
+   "ptr": [
+    11860
+   ],
+   "jp": "悪魔の瞳",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007445",
+   "offset": 29765,
+   "ptr": [
+    12016
+   ],
+   "jp": "エスキーロ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007455",
+   "offset": 29781,
+   "ptr": [
+    12172
+   ],
+   "jp": "アルラウネ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007465",
+   "offset": 29797,
+   "ptr": [
+    12328
+   ],
+   "jp": "ロックシェル",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007478",
+   "offset": 29816,
+   "ptr": [
+    12484
+   ],
+   "jp": "ストーンナイト",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00748e",
+   "offset": 29838,
+   "ptr": [
+    12640
+   ],
+   "jp": "スライムジェル",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0074a4",
+   "offset": 29860,
+   "ptr": [
+    12796
+   ],
+   "jp": "ブルーイーター",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0074ba",
+   "offset": 29882,
+   "ptr": [
+    12952
+   ],
+   "jp": "アクアシェイド",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0074d0",
+   "offset": 29904,
+   "ptr": [
+    13108
+   ],
+   "jp": "アイスエレメント",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0074e9",
+   "offset": 29929,
+   "ptr": [
+    13264
+   ],
+   "jp": "スケルトンキング",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007502",
+   "offset": 29954,
+   "ptr": [
+    13420
+   ],
+   "jp": "ガーゴイル",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007512",
+   "offset": 29970,
+   "ptr": [
+    13576
+   ],
+   "jp": "オークロード",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007525",
+   "offset": 29989,
+   "ptr": [
+    13732
+   ],
+   "jp": "クーゲルフィッシュ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007541",
+   "offset": 30017,
+   "ptr": [
+    13888
+   ],
+   "jp": "光殻蟲",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00754b",
+   "offset": 30027,
+   "ptr": [
+    14044
+   ],
+   "jp": "神霊草",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007555",
+   "offset": 30037,
+   "ptr": [
+    14200
+   ],
+   "jp": "ステンノ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007562",
+   "offset": 30050,
+   "ptr": [
+    14356
+   ],
+   "jp": "神狼",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007569",
+   "offset": 30057,
+   "ptr": [
+    14512
+   ],
+   "jp": "キリングバット",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00757f",
+   "offset": 30079,
+   "ptr": [
+    14668
+   ],
+   "jp": "ダークミスティカ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007598",
+   "offset": 30104,
+   "ptr": [
+    14824
+   ],
+   "jp": "深淵の鎧",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0075a5",
+   "offset": 30117,
+   "ptr": [
+    14980
+   ],
+   "jp": "ヘドロスライム",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0075bb",
+   "offset": 30139,
+   "ptr": [
+    15136
+   ],
+   "jp": "ファイアエレメント",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0075d7",
+   "offset": 30167,
+   "ptr": [
+    15292
+   ],
+   "jp": "ギガース",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0075e4",
+   "offset": 30180,
+   "ptr": [
+    15448
+   ],
+   "jp": "レッドキラー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0075f7",
+   "offset": 30199,
+   "ptr": [
+    15604
+   ],
+   "jp": "パピヨンルージュ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007610",
+   "offset": 30224,
+   "ptr": [
+    15760
+   ],
+   "jp": "地の上級悪魔",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007623",
+   "offset": 30243,
+   "ptr": [
+    15916
+   ],
+   "jp": "シルフィード",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007636",
+   "offset": 30262,
+   "ptr": [
+    16072
+   ],
+   "jp": "ヨトゥン",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007643",
+   "offset": 30275,
+   "ptr": [
+    16228
+   ],
+   "jp": "マンイーター",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007656",
+   "offset": 30294,
+   "ptr": [
+    16384
+   ],
+   "jp": "風の下級悪魔",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007669",
+   "offset": 30313,
+   "ptr": [
+    16540
+   ],
+   "jp": "地を這う顎",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007679",
+   "offset": 30329,
+   "ptr": [
+    16696
+   ],
+   "jp": "燃える鎧",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007686",
+   "offset": 30342,
+   "ptr": [
+    16852
+   ],
+   "jp": "風の使者",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007693",
+   "offset": 30355,
+   "ptr": [
+    17008
+   ],
+   "jp": "キングスライム",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0076a9",
+   "offset": 30377,
+   "ptr": [
+    17164
+   ],
+   "jp": "闇夜の捕食者",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0076bc",
+   "offset": 30396,
+   "ptr": [
+    17320
+   ],
+   "jp": "天蠍",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0076c3",
+   "offset": 30403,
+   "ptr": [
+    17476
+   ],
+   "jp": "嘆きの主",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0076d0",
+   "offset": 30416,
+   "ptr": [
+    17632
+   ],
+   "jp": "ワーム",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0076da",
+   "offset": 30426,
+   "ptr": [
+    17788
+   ],
+   "jp": "怒りの獣王",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0076ea",
+   "offset": 30442,
+   "ptr": [
+    17944
+   ],
+   "jp": "牛鬼",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0076f1",
+   "offset": 30449,
+   "ptr": [
+    18100
+   ],
+   "jp": "デススティンガー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00770a",
+   "offset": 30474,
+   "ptr": [
+    18256
+   ],
+   "jp": "メルクリウス",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00771d",
+   "offset": 30493,
+   "ptr": [
+    18412
+   ],
+   "jp": "ボーンルーク",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007730",
+   "offset": 30512,
+   "ptr": [
+    18568
+   ],
+   "jp": "シャドーフェンリル",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00774c",
+   "offset": 30540,
+   "ptr": [
+    18724
+   ],
+   "jp": "レッサーデーモン",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007765",
+   "offset": 30565,
+   "ptr": [
+    18880
+   ],
+   "jp": "奈落の主",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007772",
+   "offset": 30578,
+   "ptr": [
+    19036
+   ],
+   "jp": "恨みのルグレ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007785",
+   "offset": 30597,
+   "ptr": [
+    19192
+   ],
+   "jp": "マスタースライム",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00779e",
+   "offset": 30622,
+   "ptr": [
+    19348
+   ],
+   "jp": "怒りの巨人ノーヴァ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0077ba",
+   "offset": 30650,
+   "ptr": [
+    19504
+   ],
+   "jp": "アグリオス",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0077ca",
+   "offset": 30666,
+   "ptr": [
+    19660
+   ],
+   "jp": "嘆きのエギーユ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0077e0",
+   "offset": 30688,
+   "ptr": [
+    19816,
+    21220,
+    21376
+   ],
+   "jp": "魔①エクリプス",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0077f6",
+   "offset": 30710,
+   "ptr": [
+    19972
+   ],
+   "jp": "フォレストイーター",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007812",
+   "offset": 30738,
+   "ptr": [
+    20128
+   ],
+   "jp": "憤怒のノーヴァ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007828",
+   "offset": 30760,
+   "ptr": [
+    20440
+   ],
+   "jp": "メガロスラングラー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007844",
+   "offset": 30788,
+   "ptr": [
+    20596
+   ],
+   "jp": "ムネーモシュネー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00785d",
+   "offset": 30813,
+   "ptr": [
+    20752
+   ],
+   "jp": "怨嗟のルグレ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007870",
+   "offset": 30832,
+   "ptr": [
+    20908
+   ],
+   "jp": "慨嘆のエギーユ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007886",
+   "offset": 30854,
+   "ptr": [
+    21064
+   ],
+   "jp": "終のヴァラファール",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0078a2",
+   "offset": 30882,
+   "ptr": [
+    21532
+   ],
+   "jp": "闇の絶叫",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0078af",
+   "offset": 30895,
+   "ptr": [
+    21688
+   ],
+   "jp": "変貌リフル",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0078bf",
+   "offset": 30911,
+   "ptr": [
+    21844
+   ],
+   "jp": "マーダービット",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0078d5",
+   "offset": 30933,
+   "ptr": [
+    22000
+   ],
+   "jp": "フリッグ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0078e2",
+   "offset": 30946,
+   "ptr": [
+    22156
+   ],
+   "jp": "ダークロード",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0078f5",
+   "offset": 30965,
+   "ptr": [
+    22312
+   ],
+   "jp": "パラスアテネ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007908",
+   "offset": 30984,
+   "ptr": [
+    22468
+   ],
+   "jp": "ドラゴンロード",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00791e",
+   "offset": 31006,
+   "ptr": [
+    22624
+   ],
+   "jp": "暴れる巨人",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00792e",
+   "offset": 31022,
+   "ptr": [
+    22780
+   ],
+   "jp": "先遣隊リーダー",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007944",
+   "offset": 31044,
+   "ptr": [
+    22936
+   ],
+   "jp": "メイガス",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007951",
+   "offset": 31057,
+   "ptr": [
+    23092,
+    25744
+   ],
+   "jp": "行動隊長パストラム",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00796d",
+   "offset": 31085,
+   "ptr": [
+    23248
+   ],
+   "jp": "岩狼",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007974",
+   "offset": 31092,
+   "ptr": [
+    23404
+   ],
+   "jp": "アイスナイト",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007987",
+   "offset": 31111,
+   "ptr": [
+    23716
+   ],
+   "jp": "唱える者",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007994",
+   "offset": 31124,
+   "ptr": [
+    23872
+   ],
+   "jp": "溶岩獣",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_00799e",
+   "offset": 31134,
+   "ptr": [
+    24028
+   ],
+   "jp": "氷の女王",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0079ab",
+   "offset": 31147,
+   "ptr": [
+    24184
+   ],
+   "jp": "深淵の狩人",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0079bb",
+   "offset": 31163,
+   "ptr": [
+    24340
+   ],
+   "jp": "ブッチャー1号",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0079cf",
+   "offset": 31183,
+   "ptr": [
+    24496
+   ],
+   "jp": "ブッチャー4号",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0079e3",
+   "offset": 31203,
+   "ptr": [
+    24652
+   ],
+   "jp": "ブッチャー5号",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_0079f7",
+   "offset": 31223,
+   "ptr": [
+    24808
+   ],
+   "jp": "ブッチャー6号",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007a0b",
+   "offset": 31243,
+   "ptr": [
+    24964
+   ],
+   "jp": "ブッチャー7号",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007a1f",
+   "offset": 31263,
+   "ptr": [
+    25120
+   ],
+   "jp": "ブッチャー8号",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007a33",
+   "offset": 31283,
+   "ptr": [
+    25276
+   ],
+   "jp": "ブッチャー9号",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007a47",
+   "offset": 31303,
+   "ptr": [
+    25432
+   ],
+   "jp": "ブッチャー10号",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007a5c",
+   "offset": 31324,
+   "ptr": [
+    25588
+   ],
+   "jp": "ブッチャー11号",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007a71",
+   "offset": 31345,
+   "ptr": [
+    25900
+   ],
+   "jp": "グリーンクック",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007a87",
+   "offset": 31367,
+   "ptr": [
+    26056
+   ],
+   "jp": "アースクック",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007a9a",
+   "offset": 31386,
+   "ptr": [
+    26212
+   ],
+   "jp": "ダーククック",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007aad",
+   "offset": 31405,
+   "ptr": [
+    26368
+   ],
+   "jp": "ブルークック",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007ac0",
+   "offset": 31424,
+   "ptr": [
+    26524
+   ],
+   "jp": "イエロークック",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007ad6",
+   "offset": 31446,
+   "ptr": [
+    26680
+   ],
+   "jp": "レッドクック",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007ae9",
+   "offset": 31465,
+   "ptr": [
+    26836
+   ],
+   "jp": "ジャンボクック",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007aff",
+   "offset": 31487,
+   "ptr": [
+    26992
+   ],
+   "jp": "サイクロンクック",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007b18",
+   "offset": 31512,
+   "ptr": [
+    27148
+   ],
+   "jp": "フレイムクック",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007b2e",
+   "offset": 31534,
+   "ptr": [
+    27304
+   ],
+   "jp": "ブッチャー2号",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007b42",
+   "offset": 31554,
+   "ptr": [
+    27460
+   ],
+   "jp": "ブッチャー3号",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007b56",
+   "offset": 31574,
+   "ptr": [
+    27772
+   ],
+   "jp": "ダークゴーレム",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007b6c",
+   "offset": 31596,
+   "ptr": [
+    27928
+   ],
+   "jp": "ルカ",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007b73",
+   "offset": 31603,
+   "ptr": [
+    28084
+   ],
+   "jp": "マルバス",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  },
+  {
+   "id": "db01_007b80",
+   "offset": 31616,
+   "ptr": [
+    28240
+   ],
+   "jp": "グロウハウンド",
+   "en": "",
+   "box": "db01_name",
+   "status": "todo"
+  }
+ ]
+}

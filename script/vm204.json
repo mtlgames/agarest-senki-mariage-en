@@ -1,0 +1,756 @@
+{
+ "sources": [
+  "00.DAT[204]"
+ ],
+ "pool": 2102,
+ "entries": [
+  {
+   "id": "vm204_000838",
+   "offset": 2104,
+   "ptr": [
+    564
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000864",
+   "offset": 2148,
+   "ptr": [
+    592
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000892",
+   "offset": 2194,
+   "ptr": [
+    620
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0008b8",
+   "offset": 2232,
+   "ptr": [
+    648
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0008e6",
+   "offset": 2278,
+   "ptr": [
+    678
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000914",
+   "offset": 2324,
+   "ptr": [
+    708
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_00093a",
+   "offset": 2362,
+   "ptr": [
+    738
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000968",
+   "offset": 2408,
+   "ptr": [
+    848
+   ],
+   "jp": "ねーえ、レイン",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_00097e",
+   "offset": 2430,
+   "ptr": [
+    856
+   ],
+   "jp": "せっかく遊びにきてくれたんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0009ac",
+   "offset": 2476,
+   "ptr": [
+    878
+   ],
+   "jp": "こいつで、ひと勝負しない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0009d4",
+   "offset": 2516,
+   "ptr": [
+    900
+   ],
+   "jp": "カードか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0009ea",
+   "offset": 2538,
+   "ptr": [
+    908
+   ],
+   "jp": "だったら、みんなも呼んで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000a18",
+   "offset": 2584,
+   "ptr": [
+    940
+   ],
+   "jp": "ダメダメ、それじゃあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000a38",
+   "offset": 2616,
+   "ptr": [
+    948
+   ],
+   "jp": "お遊びにしかならないじゃない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000a64",
+   "offset": 2660,
+   "ptr": [
+    970
+   ],
+   "jp": "私がしたいのは、ゲームじゃなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000a96",
+   "offset": 2710,
+   "ptr": [
+    978
+   ],
+   "jp": "し・ょ・う・ぶ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000ab0",
+   "offset": 2736,
+   "ptr": [
+    1008
+   ],
+   "jp": "ひりつくようなスリルと駆け引きを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000ae2",
+   "offset": 2786,
+   "ptr": [
+    1016
+   ],
+   "jp": "存分に楽しみたいってことよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000b0a",
+   "offset": 2826,
+   "ptr": [
+    1038
+   ],
+   "jp": "まあ、たしかに大勢だと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000b2c",
+   "offset": 2860,
+   "ptr": [
+    1046
+   ],
+   "jp": "そうなっちゃうかもな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000b4c",
+   "offset": 2892,
+   "ptr": [
+    1068
+   ],
+   "jp": "でも一対一だからって、それだけで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000b7e",
+   "offset": 2942,
+   "ptr": [
+    1076
+   ],
+   "jp": "望みどおりになるかは保証できないぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000bb2",
+   "offset": 2994,
+   "ptr": [
+    1098
+   ],
+   "jp": "なにしろ、相手が俺なんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000bda",
+   "offset": 3034,
+   "ptr": [
+    1128
+   ],
+   "jp": "んっふっふーん♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000bf4",
+   "offset": 3060,
+   "ptr": [
+    1136
+   ],
+   "jp": "そこは勿論、考えてるわよぉ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000c20",
+   "offset": 3104,
+   "ptr": [
+    1168
+   ],
+   "jp": "「敗者は勝者の命令にひとつ従う」",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000c52",
+   "offset": 3154,
+   "ptr": [
+    1176
+   ],
+   "jp": "こういうペナルティはどうかしら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000c84",
+   "offset": 3204,
+   "ptr": [
+    1198
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000c8c",
+   "offset": 3212,
+   "ptr": [
+    1228
+   ],
+   "jp": "あ　勿論、常識の範囲内でね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000cb4",
+   "offset": 3252,
+   "ptr": [
+    1250
+   ],
+   "jp": "お金かかるのとか、実現不可能なのはダメ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000cee",
+   "offset": 3310,
+   "ptr": [
+    1258
+   ],
+   "jp": "逆に、それ以外は絶対に実行ってことで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000d26",
+   "offset": 3366,
+   "ptr": [
+    1280
+   ],
+   "jp": "そんな曖昧で、その‥‥‥だいじょうぶか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000d64",
+   "offset": 3428,
+   "ptr": [
+    1302
+   ],
+   "jp": "とと‥‥‥っ、とんでもないこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000d92",
+   "offset": 3474,
+   "ptr": [
+    1310
+   ],
+   "jp": "要求されちゃうかもしれないぞっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000dc4",
+   "offset": 3524,
+   "ptr": [
+    1332
+   ],
+   "jp": "リスクは、貴方だって同じでしょう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000df8",
+   "offset": 3576,
+   "ptr": [
+    1340
+   ],
+   "jp": "それに曖昧にしといたほうが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000e2a",
+   "offset": 3626,
+   "ptr": [
+    1372
+   ],
+   "jp": "色々と‥‥‥ねぇ、楽しいじゃない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000e5e",
+   "offset": 3678,
+   "ptr": [
+    1386
+   ],
+   "jp": "‥‥‥‥‥‥（ごくり）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000e80",
+   "offset": 3712,
+   "ptr": [
+    1418
+   ],
+   "jp": "それじゃあ、始めるわよ～っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000eac",
+   "offset": 3756,
+   "ptr": [
+    1440
+   ],
+   "jp": "よ、よーっし！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000ec2",
+   "offset": 3778,
+   "ptr": [
+    1492
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000ed6",
+   "offset": 3798,
+   "ptr": [
+    1506
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000eea",
+   "offset": 3818,
+   "ptr": [
+    1538
+   ],
+   "jp": "勇者さま、カード弱すぎ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000f16",
+   "offset": 3862,
+   "ptr": [
+    1546
+   ],
+   "jp": "っていうか、顔に色々と出すぎっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000f48",
+   "offset": 3912,
+   "ptr": [
+    1568
+   ],
+   "jp": "め、面目ない‥‥‥とほほ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000f76",
+   "offset": 3958,
+   "ptr": [
+    1590
+   ],
+   "jp": "ポーカーフェイスくらい覚えとかないと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000fae",
+   "offset": 4014,
+   "ptr": [
+    1598
+   ],
+   "jp": "いざって時に困っちゃうわよぉ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_000fdc",
+   "offset": 4060,
+   "ptr": [
+    1630
+   ],
+   "jp": "強敵に挑む時しかり、女の子に挑む時しかり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_00101a",
+   "offset": 4122,
+   "ptr": [
+    1638
+   ],
+   "jp": "見え見えじゃあ‥‥‥ねえ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_001042",
+   "offset": 4162,
+   "ptr": [
+    1660
+   ],
+   "jp": "ううううう‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_00105e",
+   "offset": 4190,
+   "ptr": [
+    1692
+   ],
+   "jp": "まあ、それはそれとして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_00108a",
+   "offset": 4234,
+   "ptr": [
+    1700
+   ],
+   "jp": "勝負の世界は、非情なんですのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0010b8",
+   "offset": 4280,
+   "ptr": [
+    1722
+   ],
+   "jp": "覚悟は‥‥‥できてるかしらぁ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0010e6",
+   "offset": 4326,
+   "ptr": [
+    1744
+   ],
+   "jp": "‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0010fa",
+   "offset": 4346,
+   "ptr": [
+    1786
+   ],
+   "jp": "んん‥‥‥っ　そうそう、上手‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_001132",
+   "offset": 4402,
+   "ptr": [
+    1794
+   ],
+   "jp": "ん、あああぁぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_001154",
+   "offset": 4436,
+   "ptr": [
+    1816
+   ],
+   "jp": "そ、そこぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_001170",
+   "offset": 4464,
+   "ptr": [
+    1824
+   ],
+   "jp": "もっと、強く‥‥‥んあぁぁっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_00119e",
+   "offset": 4510,
+   "ptr": [
+    1846
+   ],
+   "jp": "んふぅ‥‥‥す、すごいぃ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0011d0",
+   "offset": 4560,
+   "ptr": [
+    1854
+   ],
+   "jp": "こえ、出ちゃ‥‥‥ああぁんっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0011fe",
+   "offset": 4606,
+   "ptr": [
+    1904
+   ],
+   "jp": "なぁ‥‥‥そろそろ勘弁してくれよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_001238",
+   "offset": 4664,
+   "ptr": [
+    1934
+   ],
+   "jp": "ダ～メっ！　リスクは承知で、貴方も",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_00126c",
+   "offset": 4716,
+   "ptr": [
+    1942
+   ],
+   "jp": "勝負にのってきたんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_001292",
+   "offset": 4754,
+   "ptr": [
+    1964
+   ],
+   "jp": "命令したとおり、私が満足するまで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0012c4",
+   "offset": 4804,
+   "ptr": [
+    1972
+   ],
+   "jp": "きっちりと肩を揉みなさいよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_0012f2",
+   "offset": 4850,
+   "ptr": [
+    1994
+   ],
+   "jp": "はい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_001302",
+   "offset": 4866,
+   "ptr": [
+    2036
+   ],
+   "jp": "はぁ‥‥‥んっ、気持ちイイ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm204_001336",
+   "offset": 4918,
+   "ptr": [
+    2044
+   ],
+   "jp": "し・あ・わ・せぇ‥‥‥っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "sources": [
+  "00.DAT[103]"
+ ],
+ "pool": 2808,
+ "entries": [
+  {
+   "id": "vm103_000afa",
+   "offset": 2810,
+   "ptr": [
+    946
+   ],
+   "jp": "うーん‥‥‥まだ橋は壊れたままですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000b32",
+   "offset": 2866,
+   "ptr": [
+    960
+   ],
+   "jp": "これじゃあ、メラクには行けないねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000b66",
+   "offset": 2918,
+   "ptr": [
+    1010
+   ],
+   "jp": "せめて手がかりのロープがあれば、強引に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000ba0",
+   "offset": 2976,
+   "ptr": [
+    1018
+   ],
+   "jp": "渡れなくもないんだろうけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000bd2",
+   "offset": 3026,
+   "ptr": [
+    1086
+   ],
+   "jp": "ほらほら、キュプラ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000bee",
+   "offset": 3054,
+   "ptr": [
+    1094
+   ],
+   "jp": "早くも貴方の出番が来たわよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000c1a",
+   "offset": 3098,
+   "ptr": [
+    1116
+   ],
+   "jp": "は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000c22",
+   "offset": 3106,
+   "ptr": [
+    1140
+   ],
+   "jp": "ねえ、みんな　ロープを持ってさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000c50",
+   "offset": 3152,
+   "ptr": [
+    1148
+   ],
+   "jp": "キュプラに向こう側まで飛んでもらえば？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000c8a",
+   "offset": 3210,
+   "ptr": [
+    1194
+   ],
+   "jp": "い‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000c9e",
+   "offset": 3230,
+   "ptr": [
+    1246
+   ],
+   "jp": "あ、キュプラさんはハルピュイアだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000cd6",
+   "offset": 3286,
+   "ptr": [
+    1254
+   ],
+   "jp": "空を飛べたんでしたっけ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000cfc",
+   "offset": 3324,
+   "ptr": [
+    1304
+   ],
+   "jp": "すごいのだ、キュプラ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000d1e",
+   "offset": 3358,
+   "ptr": [
+    1338
+   ],
+   "jp": "あの、そのぉ‥‥‥え～っと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000d50",
+   "offset": 3408,
+   "ptr": [
+    1390
+   ],
+   "jp": "向こうまでゆっくり飛んで、支柱に結んで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000d8a",
+   "offset": 3466,
+   "ptr": [
+    1398
+   ],
+   "jp": "くれるだけでいいんだが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000db6",
+   "offset": 3510,
+   "ptr": [
+    1412
+   ],
+   "jp": "なんとか頼めないか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000dd6",
+   "offset": 3542,
+   "ptr": [
+    1446
+   ],
+   "jp": "‥‥‥わ、わかりましたっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000dfc",
+   "offset": 3580,
+   "ptr": [
+    1482
+   ],
+   "jp": "がんばりますっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000e16",
+   "offset": 3606,
+   "ptr": [
+    1580
+   ],
+   "jp": "キュプラさん、がんばって～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000e44",
+   "offset": 3652,
+   "ptr": [
+    1602
+   ],
+   "jp": "は‥‥‥ひゃっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000e60",
+   "offset": 3680,
+   "ptr": [
+    1656
+   ],
+   "jp": "わ～っ！　落っこちるのだぁ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000e8e",
+   "offset": 3726,
+   "ptr": [
+    1692
+   ],
+   "jp": "ふんぬ‥‥‥っ、むむむむぅ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000ec0",
+   "offset": 3776,
+   "ptr": [
+    1716
+   ],
+   "jp": "あ、持ち直した‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000ee0",
+   "offset": 3808,
+   "ptr": [
+    1740
+   ],
+   "jp": "もしかして、私が変な時に声をかけちゃった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000f1e",
+   "offset": 3870,
+   "ptr": [
+    1748
+   ],
+   "jp": "せいでしょうか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000f3e",
+   "offset": 3902,
+   "ptr": [
+    1770
+   ],
+   "jp": "うう‥‥‥はぁ‥‥‥あら？　あららっ？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000f7e",
+   "offset": 3966,
+   "ptr": [
+    1832
+   ],
+   "jp": "違うわね　あれは、間違いなく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000fb2",
+   "offset": 4018,
+   "ptr": [
+    1846
+   ],
+   "jp": "キュプラって‥‥‥飛ぶのが苦手？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_000fea",
+   "offset": 4074,
+   "ptr": [
+    1868
+   ],
+   "jp": "ひゃわわわわぁ～～っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_001016",
+   "offset": 4118,
+   "ptr": [
+    1964
+   ],
+   "jp": "ふぅ‥‥‥はぁ‥‥‥っ　あ、あんまり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_00104e",
+   "offset": 4174,
+   "ptr": [
+    1972
+   ],
+   "jp": "ご期待に添えなくて、ごめんなさいねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_001086",
+   "offset": 4230,
+   "ptr": [
+    2016
+   ],
+   "jp": "だ、大丈夫ですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_0010a2",
+   "offset": 4258,
+   "ptr": [
+    2030
+   ],
+   "jp": "大丈夫だけど‥‥‥怖かったわ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_0010d0",
+   "offset": 4304,
+   "ptr": [
+    2084
+   ],
+   "jp": "見てる俺たちも怖かったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_0010f6",
+   "offset": 4342,
+   "ptr": [
+    2136
+   ],
+   "jp": "ヒヤヒヤで、ドキがムネムネだったのだぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_001130",
+   "offset": 4400,
+   "ptr": [
+    2162
+   ],
+   "jp": "ごめんなさいね～　私、胸が大きすぎて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_001168",
+   "offset": 4456,
+   "ptr": [
+    2170
+   ],
+   "jp": "バランスを崩すから、うまく飛べないの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_0011a0",
+   "offset": 4512,
+   "ptr": [
+    2194
+   ],
+   "jp": "「ハルピュイア」なのに飛ぶのが下手なんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_0011de",
+   "offset": 4574,
+   "ptr": [
+    2202
+   ],
+   "jp": "　ああっ、本当に恥ずかしいわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_001212",
+   "offset": 4626,
+   "ptr": [
+    2256
+   ],
+   "jp": "は、ははは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_00122e",
+   "offset": 4654,
+   "ptr": [
+    2312
+   ],
+   "jp": "顔が赤いわよぉ、レイン？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_001254",
+   "offset": 4692,
+   "ptr": [
+    2334
+   ],
+   "jp": "あー、コホン！　苦手なのに無理して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_001288",
+   "offset": 4744,
+   "ptr": [
+    2342
+   ],
+   "jp": "飛んでくれて、本当にありがとう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_0012b6",
+   "offset": 4790,
+   "ptr": [
+    2410
+   ],
+   "jp": "お手柄ね、キュプラ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_0012d6",
+   "offset": 4822,
+   "ptr": [
+    2436
+   ],
+   "jp": "あらあら‥‥‥照れちゃいますよぉ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_001308",
+   "offset": 4872,
+   "ptr": [
+    2496
+   ],
+   "jp": "ふーん、おっぱいって飛ぶのにジャマなのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_001346",
+   "offset": 4934,
+   "ptr": [
+    2556
+   ],
+   "jp": "やぁんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_00135a",
+   "offset": 4954,
+   "ptr": [
+    2614
+   ],
+   "jp": "ちょっと、薫華さんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_001380",
+   "offset": 4992,
+   "ptr": [
+    2678
+   ],
+   "jp": "うむ、たしかに重たいのだ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_0013a8",
+   "offset": 5032,
+   "ptr": [
+    2700
+   ],
+   "jp": "ううっ、重たいって言わないでぇ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_0013da",
+   "offset": 5082,
+   "ptr": [
+    2750
+   ],
+   "jp": "と、とりあえず、ロープがゆるんで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm103_00140c",
+   "offset": 5132,
+   "ptr": [
+    2758
+   ],
+   "jp": "しまわないうちに渡ろう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

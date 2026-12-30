@@ -1,0 +1,877 @@
+{
+ "sources": [
+  "00.DAT[442]"
+ ],
+ "pool": 4744,
+ "entries": [
+  {
+   "id": "vm442_00128a",
+   "offset": 4746,
+   "ptr": [
+    2534
+   ],
+   "jp": "も、もうすぐだから待ってねっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0012b6",
+   "offset": 4790,
+   "ptr": [
+    2542
+   ],
+   "jp": "今　おいもすりつぶしてるから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0012ea",
+   "offset": 4842,
+   "ptr": [
+    2564
+   ],
+   "jp": "おい、ファルシア‥‥‥お皿っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001318",
+   "offset": 4888,
+   "ptr": [
+    2606
+   ],
+   "jp": "え‥‥‥って、あぁっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_00133e",
+   "offset": 4926,
+   "ptr": [
+    2670
+   ],
+   "jp": "もうっ、どうしてこんなタイミングで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001372",
+   "offset": 4978,
+   "ptr": [
+    2678
+   ],
+   "jp": "声かけてくるの！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_00138c",
+   "offset": 5004,
+   "ptr": [
+    2700
+   ],
+   "jp": "だから　皿が落ちそうだって教えて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0013be",
+   "offset": 5054,
+   "ptr": [
+    2708
+   ],
+   "jp": "あげたんじゃないか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0013da",
+   "offset": 5082,
+   "ptr": [
+    2730
+   ],
+   "jp": "いきなり声をかけるから、お皿",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001406",
+   "offset": 5126,
+   "ptr": [
+    2738
+   ],
+   "jp": "落としちゃったんじゃない！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001432",
+   "offset": 5170,
+   "ptr": [
+    2770
+   ],
+   "jp": "な‥‥‥それは言いがかりだろっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001466",
+   "offset": 5222,
+   "ptr": [
+    2826
+   ],
+   "jp": "あ‥‥‥ごめんねっ！　怖がらせちゃった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0014a0",
+   "offset": 5280,
+   "ptr": [
+    2834
+   ],
+   "jp": "ママ達うるさかったよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0014c6",
+   "offset": 5318,
+   "ptr": [
+    2856
+   ],
+   "jp": "ど‥‥‥どうしたんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0014e8",
+   "offset": 5352,
+   "ptr": [
+    2878
+   ],
+   "jp": "‥‥‥おむつみたい　今すぐに替えるわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001520",
+   "offset": 5408,
+   "ptr": [
+    2910
+   ],
+   "jp": "ほーら　もうすぐ　さらさらおむつに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001554",
+   "offset": 5460,
+   "ptr": [
+    2918
+   ],
+   "jp": "替えますからね～？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001570",
+   "offset": 5488,
+   "ptr": [
+    2948
+   ],
+   "jp": "なんか、手伝えることあるか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_00159c",
+   "offset": 5532,
+   "ptr": [
+    2978
+   ],
+   "jp": "替えのおむつ取ってきてくれる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0015ca",
+   "offset": 5578,
+   "ptr": [
+    2986
+   ],
+   "jp": "洗濯物を畳んだところにあるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0015f8",
+   "offset": 5624,
+   "ptr": [
+    3008
+   ],
+   "jp": "わかった！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001608",
+   "offset": 5640,
+   "ptr": [
+    3068
+   ],
+   "jp": "おむつ替えたら‥‥‥すぐに寝ちゃった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001640",
+   "offset": 5696,
+   "ptr": [
+    3090
+   ],
+   "jp": "ああ、幸せそうな笑顔だな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001666",
+   "offset": 5734,
+   "ptr": [
+    3122
+   ],
+   "jp": "あのね‥‥‥レイン",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001682",
+   "offset": 5762,
+   "ptr": [
+    3130
+   ],
+   "jp": "さっきは、当たっちゃってゴメンね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0016b4",
+   "offset": 5812,
+   "ptr": [
+    3162
+   ],
+   "jp": "いや、俺のほうこそ！　忙しそうにして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0016ec",
+   "offset": 5868,
+   "ptr": [
+    3170
+   ],
+   "jp": "たんだから、すぐ手伝うべきだった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_00171e",
+   "offset": 5918,
+   "ptr": [
+    3200
+   ],
+   "jp": "任せってきりにして悪かったよ、ゴメンな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001758",
+   "offset": 5976,
+   "ptr": [
+    3232
+   ],
+   "jp": "ふふふふ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_00176e",
+   "offset": 5998,
+   "ptr": [
+    3264
+   ],
+   "jp": "あははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001784",
+   "offset": 6020,
+   "ptr": [
+    3294
+   ],
+   "jp": "ね‥‥‥もしかしたら　この子って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0017b6",
+   "offset": 6070,
+   "ptr": [
+    3302
+   ],
+   "jp": "私たちがケンカしそうになったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0017e8",
+   "offset": 6120,
+   "ptr": [
+    3324
+   ],
+   "jp": "泣いて、止めてくれたのかもしれないね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001822",
+   "offset": 6178,
+   "ptr": [
+    3354
+   ],
+   "jp": "かもな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001836",
+   "offset": 6198,
+   "ptr": [
+    3376
+   ],
+   "jp": "パパとママが仲良くしてないと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001862",
+   "offset": 6242,
+   "ptr": [
+    3384
+   ],
+   "jp": "子供だって、イヤだろうしさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_00188a",
+   "offset": 6282,
+   "ptr": [
+    3416
+   ],
+   "jp": "じゃあ‥‥‥仲直りの‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0018b8",
+   "offset": 6328,
+   "ptr": [
+    3438
+   ],
+   "jp": "ん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0018c6",
+   "offset": 6342,
+   "ptr": [
+    3592
+   ],
+   "jp": "今のが‥‥‥勇者さまの言っていた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0018f8",
+   "offset": 6392,
+   "ptr": [
+    3600
+   ],
+   "jp": "宝珠に秘められた、ご両親の記憶？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_00192a",
+   "offset": 6442,
+   "ptr": [
+    3648
+   ],
+   "jp": "ジオレットも見たんだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001952",
+   "offset": 6482,
+   "ptr": [
+    3684
+   ],
+   "jp": "ご、ごめんなさいっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001974",
+   "offset": 6516,
+   "ptr": [
+    3732
+   ],
+   "jp": "いいさ‥‥‥ちょっと恥ずかしいけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0019a8",
+   "offset": 6568,
+   "ptr": [
+    3740
+   ],
+   "jp": "見られて困るものでもないし、さ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_0019d6",
+   "offset": 6614,
+   "ptr": [
+    3768
+   ],
+   "jp": "いいよ‥‥‥ちょっと恥ずかしいけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001a0a",
+   "offset": 6666,
+   "ptr": [
+    3776
+   ],
+   "jp": "見られて困るものでもないし、さ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001a38",
+   "offset": 6712,
+   "ptr": [
+    3810
+   ],
+   "jp": "あの優しげに笑ってたお母さんが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001a66",
+   "offset": 6758,
+   "ptr": [
+    3818
+   ],
+   "jp": "ファルシアさま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001a86",
+   "offset": 6790,
+   "ptr": [
+    3854
+   ],
+   "jp": "ははっ、最初は怒鳴ってたけどな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001ab4",
+   "offset": 6836,
+   "ptr": [
+    3888
+   ],
+   "jp": "イメージ壊れちゃったんじゃないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001aec",
+   "offset": 6892,
+   "ptr": [
+    3916
+   ],
+   "jp": "あはは、最初は怒鳴ってたけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001b1a",
+   "offset": 6938,
+   "ptr": [
+    3950
+   ],
+   "jp": "イメージ壊れちゃったんじゃない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001b4c",
+   "offset": 6988,
+   "ptr": [
+    3986
+   ],
+   "jp": "そんなことないですっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001b6e",
+   "offset": 7022,
+   "ptr": [
+    3994
+   ],
+   "jp": "むしろ‥‥‥ホッとしちゃいました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001ba0",
+   "offset": 7072,
+   "ptr": [
+    4042
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001ba8",
+   "offset": 7080,
+   "ptr": [
+    4076
+   ],
+   "jp": "お母さん、いつも心配してたんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001bda",
+   "offset": 7130,
+   "ptr": [
+    4084
+   ],
+   "jp": "ファルシアさまは、ためこむタイプだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001c14",
+   "offset": 7188,
+   "ptr": [
+    4108
+   ],
+   "jp": "無理してなければいいのに、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001c42",
+   "offset": 7234,
+   "ptr": [
+    4156
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001c50",
+   "offset": 7248,
+   "ptr": [
+    4180
+   ],
+   "jp": "あんなにも素直に怒ったり笑ったり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001c82",
+   "offset": 7298,
+   "ptr": [
+    4188
+   ],
+   "jp": "できるのって、きっとファルシアさまが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001cba",
+   "offset": 7354,
+   "ptr": [
+    4212
+   ],
+   "jp": "心から、勇者さまのお父さんのこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001cec",
+   "offset": 7404,
+   "ptr": [
+    4220
+   ],
+   "jp": "愛してたからだって思うし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001d12",
+   "offset": 7442,
+   "ptr": [
+    4256
+   ],
+   "jp": "えへへ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001d1c",
+   "offset": 7452,
+   "ptr": [
+    4264
+   ],
+   "jp": "ちょっと、うらやましいかも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001d44",
+   "offset": 7492,
+   "ptr": [
+    4304
+   ],
+   "jp": "（なんか、照れるな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001d6c",
+   "offset": 7532,
+   "ptr": [
+    4348
+   ],
+   "jp": "にしても、勇者さまって、子供の頃から",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001da4",
+   "offset": 7588,
+   "ptr": [
+    4356
+   ],
+   "jp": "すごかったんですね～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001dc4",
+   "offset": 7620,
+   "ptr": [
+    4380
+   ],
+   "jp": "ちっちゃな頃から、おうちでも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001df0",
+   "offset": 7664,
+   "ptr": [
+    4388
+   ],
+   "jp": "立派に平和を守ってたんだもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001e1c",
+   "offset": 7708,
+   "ptr": [
+    4436
+   ],
+   "jp": "あ、あははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001e38",
+   "offset": 7736,
+   "ptr": [
+    4476
+   ],
+   "jp": "あ、あははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001e54",
+   "offset": 7764,
+   "ptr": [
+    4510
+   ],
+   "jp": "いいな～　あんな夫婦って憧れます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001e86",
+   "offset": 7814,
+   "ptr": [
+    4518
+   ],
+   "jp": "ボクもあんな家庭を作りたいですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001eb8",
+   "offset": 7864,
+   "ptr": [
+    4542
+   ],
+   "jp": "‥‥‥がんばりますからっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001ee0",
+   "offset": 7904,
+   "ptr": [
+    4588
+   ],
+   "jp": "あ、うん‥‥‥がんばってくれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001f0c",
+   "offset": 7948,
+   "ptr": [
+    4616
+   ],
+   "jp": "あ、うん‥‥‥がんばって！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001f34",
+   "offset": 7988,
+   "ptr": [
+    4652
+   ],
+   "jp": "はいっ、よろしくお願いします♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm442_001f62",
+   "offset": 8034,
+   "ptr": [
+    4680
+   ],
+   "jp": "（‥‥‥あれ？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

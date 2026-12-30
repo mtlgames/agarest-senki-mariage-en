@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "00.DAT[532]"
+ ],
+ "pool": 124,
+ "entries": [
+  {
+   "id": "vm532_00007e",
+   "offset": 126,
+   "ptr": [
+    50
+   ],
+   "jp": "No2158",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm532_000086",
+   "offset": 134,
+   "ptr": [
+    58
+   ],
+   "jp": "S3_25_9A",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm532_000090",
+   "offset": 144,
+   "ptr": [
+    66
+   ],
+   "jp": "（真エンドルート）",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm532_0000ac",
+   "offset": 172,
+   "ptr": [
+    74
+   ],
+   "jp": "　ファルシア",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,1680 @@
+{
+ "sources": [
+  "00.DAT[600]"
+ ],
+ "pool": 5168,
+ "entries": [
+  {
+   "id": "vm600_001432",
+   "offset": 5170,
+   "ptr": [
+    1030
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00145e",
+   "offset": 5214,
+   "ptr": [
+    1058
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00148c",
+   "offset": 5260,
+   "ptr": [
+    1086
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0014b2",
+   "offset": 5298,
+   "ptr": [
+    1114
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0014e0",
+   "offset": 5344,
+   "ptr": [
+    1144
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00150e",
+   "offset": 5390,
+   "ptr": [
+    1174
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001534",
+   "offset": 5428,
+   "ptr": [
+    1204
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001562",
+   "offset": 5474,
+   "ptr": [
+    1354
+   ],
+   "jp": "催眠術？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001576",
+   "offset": 5494,
+   "ptr": [
+    1378
+   ],
+   "jp": "そう、催眠術‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001592",
+   "offset": 5522,
+   "ptr": [
+    1386
+   ],
+   "jp": "ピアのおぼえた、珍しい芸のひとつ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0015c6",
+   "offset": 5574,
+   "ptr": [
+    1444
+   ],
+   "jp": "「魔法」とは違うのかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0015ec",
+   "offset": 5612,
+   "ptr": [
+    1468
+   ],
+   "jp": "ん、ちがう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001606",
+   "offset": 5638,
+   "ptr": [
+    1476
+   ],
+   "jp": "魔力がなくても、全然オッケー",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001632",
+   "offset": 5682,
+   "ptr": [
+    1492
+   ],
+   "jp": "このペンデュラムが‥‥‥タネ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001660",
+   "offset": 5728,
+   "ptr": [
+    1550
+   ],
+   "jp": "別に、なんの変哲もない振り子に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00168e",
+   "offset": 5774,
+   "ptr": [
+    1558
+   ],
+   "jp": "見えますけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0016aa",
+   "offset": 5802,
+   "ptr": [
+    1574
+   ],
+   "jp": "ところがどっこい‥‥‥大間違い",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0016d8",
+   "offset": 5848,
+   "ptr": [
+    1582
+   ],
+   "jp": "かかってしまったら最後",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0016fa",
+   "offset": 5882,
+   "ptr": [
+    1598
+   ],
+   "jp": "相手は言いなりのお人形さん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001722",
+   "offset": 5922,
+   "ptr": [
+    1606
+   ],
+   "jp": "恥ずかしい秘密も‥‥‥バレバレ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001754",
+   "offset": 5972,
+   "ptr": [
+    1640
+   ],
+   "jp": "くふふふふ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001770",
+   "offset": 6000,
+   "ptr": [
+    1708
+   ],
+   "jp": "ピアってば、なんかこわいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001798",
+   "offset": 6040,
+   "ptr": [
+    1774
+   ],
+   "jp": "フン　どうせ、はったりに決まってます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0017d0",
+   "offset": 6096,
+   "ptr": [
+    1782
+   ],
+   "jp": "そんな都合のいい話なんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0017f6",
+   "offset": 6134,
+   "ptr": [
+    1816
+   ],
+   "jp": "む‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001804",
+   "offset": 6148,
+   "ptr": [
+    1894
+   ],
+   "jp": "まあまあ、もめるなって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001826",
+   "offset": 6182,
+   "ptr": [
+    1910
+   ],
+   "jp": "だけど、本当にそんなことができるん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00185a",
+   "offset": 6234,
+   "ptr": [
+    1918
+   ],
+   "jp": "だったら、すごい芸だよなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001882",
+   "offset": 6274,
+   "ptr": [
+    1946
+   ],
+   "jp": "まあまあ、いいじゃない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0018a4",
+   "offset": 6308,
+   "ptr": [
+    1962
+   ],
+   "jp": "だけど、本当にそんなことができるん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0018d8",
+   "offset": 6360,
+   "ptr": [
+    1970
+   ],
+   "jp": "だったら、すごい芸だよねえ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001900",
+   "offset": 6400,
+   "ptr": [
+    1998
+   ],
+   "jp": "だったら、じゃなくて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001928",
+   "offset": 6440,
+   "ptr": [
+    2006
+   ],
+   "jp": "ちゃんとできる‥‥‥証明する！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001956",
+   "offset": 6486,
+   "ptr": [
+    2022
+   ],
+   "jp": "教えてくれた「旅団」のおっちゃんの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00198a",
+   "offset": 6538,
+   "ptr": [
+    2030
+   ],
+   "jp": "名にかけて‥‥‥サイにゃん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0019b6",
+   "offset": 6582,
+   "ptr": [
+    2088
+   ],
+   "jp": "いいですよ　その挑戦、受けてあげます！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0019f0",
+   "offset": 6640,
+   "ptr": [
+    2176
+   ],
+   "jp": "ほぉら、見つめて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001a12",
+   "offset": 6674,
+   "ptr": [
+    2184
+   ],
+   "jp": "この振り子は‥‥‥貴方の心‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001a44",
+   "offset": 6724,
+   "ptr": [
+    2200
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001a58",
+   "offset": 6744,
+   "ptr": [
+    2216
+   ],
+   "jp": "ゆらゆら‥‥‥ゆぅらり‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001a84",
+   "offset": 6788,
+   "ptr": [
+    2224
+   ],
+   "jp": "ゆら、ゆらりぃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001aa4",
+   "offset": 6820,
+   "ptr": [
+    2240
+   ],
+   "jp": "右へ、左へ、揺らめいて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001ad0",
+   "offset": 6864,
+   "ptr": [
+    2248
+   ],
+   "jp": "ふわふわ浮かんで‥‥‥溶けてゆく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001b0a",
+   "offset": 6922,
+   "ptr": [
+    2264
+   ],
+   "jp": "‥‥‥‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001b26",
+   "offset": 6950,
+   "ptr": [
+    2358
+   ],
+   "jp": "ねえ、勇者さま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001b3c",
+   "offset": 6972,
+   "ptr": [
+    2366
+   ],
+   "jp": "ホントにだいじょうぶかなあ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001b68",
+   "offset": 7016,
+   "ptr": [
+    2394
+   ],
+   "jp": "ピアが、あれだけムキになるってことは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001ba0",
+   "offset": 7072,
+   "ptr": [
+    2402
+   ],
+   "jp": "相当に自信のある芸ってことなんだろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001bd8",
+   "offset": 7128,
+   "ptr": [
+    2418
+   ],
+   "jp": "心配しなくても、おかしなことには",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001c0a",
+   "offset": 7178,
+   "ptr": [
+    2426
+   ],
+   "jp": "ならないって思うぜ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001c26",
+   "offset": 7206,
+   "ptr": [
+    2446
+   ],
+   "jp": "ピアが、あれだけムキになるってことは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001c5e",
+   "offset": 7262,
+   "ptr": [
+    2454
+   ],
+   "jp": "相当に自信のある芸ってことなんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001c92",
+   "offset": 7314,
+   "ptr": [
+    2470
+   ],
+   "jp": "心配しなくても、おかしなことには",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001cc4",
+   "offset": 7364,
+   "ptr": [
+    2478
+   ],
+   "jp": "ならないって思うよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001ce0",
+   "offset": 7392,
+   "ptr": [
+    2494
+   ],
+   "jp": "だと、よいけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001d00",
+   "offset": 7424,
+   "ptr": [
+    2586
+   ],
+   "jp": "サイにゃん、サイにゃん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001d2c",
+   "offset": 7468,
+   "ptr": [
+    2594
+   ],
+   "jp": "よぉく、お聞き‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001d4e",
+   "offset": 7502,
+   "ptr": [
+    2610
+   ],
+   "jp": "サイにゃんは自由‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001d70",
+   "offset": 7536,
+   "ptr": [
+    2618
+   ],
+   "jp": "見栄も意地も、ぜーんぶポイしてぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001daa",
+   "offset": 7594,
+   "ptr": [
+    2634
+   ],
+   "jp": "あるがままの姿に‥‥‥野生へ還れっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001de2",
+   "offset": 7650,
+   "ptr": [
+    2682
+   ],
+   "jp": "‥‥‥ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001df6",
+   "offset": 7670,
+   "ptr": [
+    2746
+   ],
+   "jp": "ちょ、ちょっと彩華っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001e1c",
+   "offset": 7708,
+   "ptr": [
+    2754
+   ],
+   "jp": "だいじょうぶなのっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001e3e",
+   "offset": 7742,
+   "ptr": [
+    2778
+   ],
+   "jp": "うきゅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001e52",
+   "offset": 7762,
+   "ptr": [
+    2812
+   ],
+   "jp": "うきゅ？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001e66",
+   "offset": 7782,
+   "ptr": [
+    2860
+   ],
+   "jp": "もきゅきゅ～っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001e80",
+   "offset": 7808,
+   "ptr": [
+    2868
+   ],
+   "jp": "うきゅっ、きゅっきゅきゅぅ～ん♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001eb2",
+   "offset": 7858,
+   "ptr": [
+    2896
+   ],
+   "jp": "わぁーっ！？　彩華が、おかしく",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001ee0",
+   "offset": 7904,
+   "ptr": [
+    2904
+   ],
+   "jp": "なっちゃったぁーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001f02",
+   "offset": 7938,
+   "ptr": [
+    2954
+   ],
+   "jp": "心配御無用‥‥‥抑えつけてたモノを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001f36",
+   "offset": 7990,
+   "ptr": [
+    2962
+   ],
+   "jp": "解放してあげた‥‥‥だけ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001f5e",
+   "offset": 8030,
+   "ptr": [
+    3000
+   ],
+   "jp": "抑えつけてたモノ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001f7a",
+   "offset": 8058,
+   "ptr": [
+    3024
+   ],
+   "jp": "サイにゃんの場合は、獣人としての本能",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001fb2",
+   "offset": 8114,
+   "ptr": [
+    3032
+   ],
+   "jp": "普段から、色々と気にしてたから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_001fe0",
+   "offset": 8160,
+   "ptr": [
+    3048
+   ],
+   "jp": "ストレス解消がてら、全解放してあげた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002018",
+   "offset": 8216,
+   "ptr": [
+    3056
+   ],
+   "jp": "目覚めたら‥‥‥すっきり気分爽快？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00204c",
+   "offset": 8268,
+   "ptr": [
+    3096
+   ],
+   "jp": "そりゃいいけど、ジオレットが大変な",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002080",
+   "offset": 8320,
+   "ptr": [
+    3104
+   ],
+   "jp": "ことになってるぞ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0020a2",
+   "offset": 8354,
+   "ptr": [
+    3124
+   ],
+   "jp": "それはいいけど‥‥‥ジオレットが大変な",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0020dc",
+   "offset": 8412,
+   "ptr": [
+    3132
+   ],
+   "jp": "ことになっちゃってますが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00210a",
+   "offset": 8458,
+   "ptr": [
+    3156
+   ],
+   "jp": "や、やめてってば　彩華ぁ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002136",
+   "offset": 8502,
+   "ptr": [
+    3164
+   ],
+   "jp": "舐め回したら、ダメだよぉ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002168",
+   "offset": 8552,
+   "ptr": [
+    3188
+   ],
+   "jp": "きゅい、きゅいっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002184",
+   "offset": 8580,
+   "ptr": [
+    3216
+   ],
+   "jp": "やれやれ‥‥‥勇者くん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0021a6",
+   "offset": 8614,
+   "ptr": [
+    3224
+   ],
+   "jp": "サイにゃんを、うまく引きつけて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0021d4",
+   "offset": 8660,
+   "ptr": [
+    3244
+   ],
+   "jp": "やれやれ‥‥‥勇者ちゃん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0021fa",
+   "offset": 8698,
+   "ptr": [
+    3252
+   ],
+   "jp": "サイにゃんを、うまく引きつけて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002228",
+   "offset": 8744,
+   "ptr": [
+    3268
+   ],
+   "jp": "ジオたんは、ピアが助けるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002254",
+   "offset": 8788,
+   "ptr": [
+    3332
+   ],
+   "jp": "わ、わかった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002270",
+   "offset": 8816,
+   "ptr": [
+    3340
+   ],
+   "jp": "彩華っ！　ほらっ、こっちおいで？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0022a2",
+   "offset": 8866,
+   "ptr": [
+    3360
+   ],
+   "jp": "わ、わかった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0022be",
+   "offset": 8894,
+   "ptr": [
+    3368
+   ],
+   "jp": "彩華っ！　ほらっ、こっちおいで？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0022f0",
+   "offset": 8944,
+   "ptr": [
+    3430
+   ],
+   "jp": "かけっこで、俺と勝負だっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002318",
+   "offset": 8984,
+   "ptr": [
+    3450
+   ],
+   "jp": "かけっこで、あたしと勝負よっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002346",
+   "offset": 9030,
+   "ptr": [
+    3498
+   ],
+   "jp": "もきゅ～っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00235a",
+   "offset": 9050,
+   "ptr": [
+    3586
+   ],
+   "jp": "お、重たいよ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00237a",
+   "offset": 9082,
+   "ptr": [
+    3594
+   ],
+   "jp": "彩華ぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002390",
+   "offset": 9104,
+   "ptr": [
+    3610
+   ],
+   "jp": "そろそろ、おんぶは勘弁してくれぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0023ca",
+   "offset": 9162,
+   "ptr": [
+    3638
+   ],
+   "jp": "お、重たいよ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0023ea",
+   "offset": 9194,
+   "ptr": [
+    3646
+   ],
+   "jp": "彩華ぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002400",
+   "offset": 9216,
+   "ptr": [
+    3662
+   ],
+   "jp": "そろそろ、おんぶは勘弁してぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002434",
+   "offset": 9268,
+   "ptr": [
+    3698
+   ],
+   "jp": "きゅいきゅい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00244a",
+   "offset": 9290,
+   "ptr": [
+    3722
+   ],
+   "jp": "あーっ、ゆーしゃさまだぁーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002478",
+   "offset": 9336,
+   "ptr": [
+    3820
+   ],
+   "jp": "ばぼらぁッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00248e",
+   "offset": 9358,
+   "ptr": [
+    3848
+   ],
+   "jp": "きゃあッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0024a2",
+   "offset": 9378,
+   "ptr": [
+    3894
+   ],
+   "jp": "ねーねー、じおも、おんぶっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0024ce",
+   "offset": 9422,
+   "ptr": [
+    3902
+   ],
+   "jp": "おんぶしてぇーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0024ea",
+   "offset": 9450,
+   "ptr": [
+    3930
+   ],
+   "jp": "じ、ジオレットぉ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00250a",
+   "offset": 9482,
+   "ptr": [
+    3998
+   ],
+   "jp": "うふふっ、ジオたんにもかけちゃった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00253e",
+   "offset": 9534,
+   "ptr": [
+    4006
+   ],
+   "jp": "‥‥‥てへぺろ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002558",
+   "offset": 9560,
+   "ptr": [
+    4034
+   ],
+   "jp": "ピぃ～アぁ～っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00257a",
+   "offset": 9594,
+   "ptr": [
+    4060
+   ],
+   "jp": "ジオたんは、赤ちゃん返りしたみたい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0025ae",
+   "offset": 9646,
+   "ptr": [
+    4068
+   ],
+   "jp": "ある意味‥‥‥似合ってるかも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0025dc",
+   "offset": 9692,
+   "ptr": [
+    4096
+   ],
+   "jp": "納得してないで、さっさと２人を元に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002610",
+   "offset": 9744,
+   "ptr": [
+    4104
+   ],
+   "jp": "もどしてくれってば！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002632",
+   "offset": 9778,
+   "ptr": [
+    4124
+   ],
+   "jp": "納得してないで、さっさと２人を元に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002666",
+   "offset": 9830,
+   "ptr": [
+    4132
+   ],
+   "jp": "もどしなさ～い！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002680",
+   "offset": 9856,
+   "ptr": [
+    4158
+   ],
+   "jp": "そうはいかない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0026a0",
+   "offset": 9888,
+   "ptr": [
+    4166
+   ],
+   "jp": "メインディッシュが‥‥‥まだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0026ce",
+   "offset": 9934,
+   "ptr": [
+    4250
+   ],
+   "jp": "ま、まさか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0026e8",
+   "offset": 9960,
+   "ptr": [
+    4290
+   ],
+   "jp": "勇者くんは、どうなっちゃうのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002716",
+   "offset": 10006,
+   "ptr": [
+    4298
+   ],
+   "jp": "個人的に‥‥‥興味津々？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00273c",
+   "offset": 10044,
+   "ptr": [
+    4318
+   ],
+   "jp": "勇者ちゃんは、どうなっちゃうのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00276e",
+   "offset": 10094,
+   "ptr": [
+    4326
+   ],
+   "jp": "個人的に‥‥‥興味津々？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002794",
+   "offset": 10132,
+   "ptr": [
+    4386
+   ],
+   "jp": "や、やめろぉ～～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0027b6",
+   "offset": 10166,
+   "ptr": [
+    4414
+   ],
+   "jp": "や、やめてぇ～～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0027d8",
+   "offset": 10200,
+   "ptr": [
+    4450
+   ],
+   "jp": "や～め～ま～せ～ん～っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0027fe",
+   "offset": 10238,
+   "ptr": [
+    4458
+   ],
+   "jp": "そぉれ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002812",
+   "offset": 10258,
+   "ptr": [
+    4522
+   ],
+   "jp": "（ううっ、意識が遠くなる‥‥‥っ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002846",
+   "offset": 10310,
+   "ptr": [
+    4538
+   ],
+   "jp": "‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002850",
+   "offset": 10320,
+   "ptr": [
+    4554
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002864",
+   "offset": 10340,
+   "ptr": [
+    4570
+   ],
+   "jp": "‥‥‥‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002880",
+   "offset": 10368,
+   "ptr": [
+    4668
+   ],
+   "jp": "は‥‥‥ッ！？　お、俺はどうして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0028b2",
+   "offset": 10418,
+   "ptr": [
+    4676
+   ],
+   "jp": "ベッドなんかに寝て‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0028d8",
+   "offset": 10456,
+   "ptr": [
+    4704
+   ],
+   "jp": "は‥‥‥ッ！？　あれ、あたし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00290c",
+   "offset": 10508,
+   "ptr": [
+    4712
+   ],
+   "jp": "なんで、ベッドに寝かされてたの？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002944",
+   "offset": 10564,
+   "ptr": [
+    4740
+   ],
+   "jp": "ん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00294c",
+   "offset": 10572,
+   "ptr": [
+    4756
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002960",
+   "offset": 10592,
+   "ptr": [
+    4764
+   ],
+   "jp": "乙女たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00296e",
+   "offset": 10606,
+   "ptr": [
+    4800
+   ],
+   "jp": "ど、どうしたんだよ　みんな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_00299a",
+   "offset": 10650,
+   "ptr": [
+    4808
+   ],
+   "jp": "そんな隅っこに固まったりして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0029c6",
+   "offset": 10694,
+   "ptr": [
+    4828
+   ],
+   "jp": "ど、どうしたのよ、みんな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_0029ee",
+   "offset": 10734,
+   "ptr": [
+    4836
+   ],
+   "jp": "そんな隅っこに固まったりして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002a1a",
+   "offset": 10778,
+   "ptr": [
+    4882
+   ],
+   "jp": "ななな、なんでもないよっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002a46",
+   "offset": 10822,
+   "ptr": [
+    4890
+   ],
+   "jp": "本当になにもなかったんだからっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002a7a",
+   "offset": 10874,
+   "ptr": [
+    4958
+   ],
+   "jp": "気にしないで！　わ、私たちも務めて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002aae",
+   "offset": 10926,
+   "ptr": [
+    4966
+   ],
+   "jp": "なかったことにしたいですからっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002ae2",
+   "offset": 10978,
+   "ptr": [
+    5026
+   ],
+   "jp": "ごめんなさいごめんなさいごめんなさいごめん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002b22",
+   "offset": 11042,
+   "ptr": [
+    5034
+   ],
+   "jp": "なさいごめんなさいごめんなさいごめ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002b60",
+   "offset": 11104,
+   "ptr": [
+    5062
+   ],
+   "jp": "あ、ああ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002b76",
+   "offset": 11126,
+   "ptr": [
+    5102
+   ],
+   "jp": "えっと‥‥‥うん、聞かないから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm600_002bae",
+   "offset": 11182,
+   "ptr": [
+    5110
+   ],
+   "jp": "歴代勇者の魂が、そう囁いてる気がするし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

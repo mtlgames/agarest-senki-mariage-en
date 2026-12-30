@@ -1,0 +1,899 @@
+{
+ "sources": [
+  "00.DAT[568]"
+ ],
+ "pool": 4308,
+ "entries": [
+  {
+   "id": "vm568_0010d6",
+   "offset": 4310,
+   "ptr": [
+    2472
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001102",
+   "offset": 4354,
+   "ptr": [
+    2500
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001130",
+   "offset": 4400,
+   "ptr": [
+    2528
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001156",
+   "offset": 4438,
+   "ptr": [
+    2556
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001184",
+   "offset": 4484,
+   "ptr": [
+    2586
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0011b2",
+   "offset": 4530,
+   "ptr": [
+    2616
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0011d8",
+   "offset": 4568,
+   "ptr": [
+    2646
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001206",
+   "offset": 4614,
+   "ptr": [
+    2770
+   ],
+   "jp": "おっす、彩華‥‥‥って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001228",
+   "offset": 4648,
+   "ptr": [
+    2798
+   ],
+   "jp": "やっほー、彩華‥‥‥って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_00124e",
+   "offset": 4686,
+   "ptr": [
+    2834
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_00125c",
+   "offset": 4700,
+   "ptr": [
+    2862
+   ],
+   "jp": "お風呂上がり、だったのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001282",
+   "offset": 4738,
+   "ptr": [
+    2870
+   ],
+   "jp": "邪魔しちゃったかな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_00129e",
+   "offset": 4766,
+   "ptr": [
+    2890
+   ],
+   "jp": "お風呂上がり、だったんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0012c4",
+   "offset": 4804,
+   "ptr": [
+    2898
+   ],
+   "jp": "邪魔しちゃったかな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0012e0",
+   "offset": 4832,
+   "ptr": [
+    2914
+   ],
+   "jp": "一応、ノックはしたんだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001308",
+   "offset": 4872,
+   "ptr": [
+    2940
+   ],
+   "jp": "いえ、鍵をかけてなかったのは私ですし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001340",
+   "offset": 4928,
+   "ptr": [
+    2948
+   ],
+   "jp": "それに、ノックに気づけなかったのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001374",
+   "offset": 4980,
+   "ptr": [
+    2964
+   ],
+   "jp": "耳の手入れを、していたので‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0013a6",
+   "offset": 5030,
+   "ptr": [
+    2992
+   ],
+   "jp": "ああ、それで聞こえなかったのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0013d4",
+   "offset": 5076,
+   "ptr": [
+    3012
+   ],
+   "jp": "ああ、それで聞こえなかったのね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001402",
+   "offset": 5122,
+   "ptr": [
+    3040
+   ],
+   "jp": "‥‥‥本当はあまり触りたくないんですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001440",
+   "offset": 5184,
+   "ptr": [
+    3056
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001448",
+   "offset": 5192,
+   "ptr": [
+    3092
+   ],
+   "jp": "自分の耳‥‥‥嫌いなんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001470",
+   "offset": 5232,
+   "ptr": [
+    3100
+   ],
+   "jp": "それに尻尾も‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_00148c",
+   "offset": 5260,
+   "ptr": [
+    3140
+   ],
+   "jp": "何で？　すごくいいと思うけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0014b8",
+   "offset": 5304,
+   "ptr": [
+    3168
+   ],
+   "jp": "どこがですか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0014d2",
+   "offset": 5330,
+   "ptr": [
+    3196
+   ],
+   "jp": "獣人としての、優れた聴覚があるからこそ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_00150c",
+   "offset": 5388,
+   "ptr": [
+    3204
+   ],
+   "jp": "彩華は、敵の攻撃を察知できてるんだろ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001544",
+   "offset": 5444,
+   "ptr": [
+    3220
+   ],
+   "jp": "尻尾のほうも、なんかあるんじゃないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001582",
+   "offset": 5506,
+   "ptr": [
+    3228
+   ],
+   "jp": "体幹のバランスとか、角度とか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0015b6",
+   "offset": 5558,
+   "ptr": [
+    3248
+   ],
+   "jp": "獣人としての、優れた聴覚があるからこそ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0015f0",
+   "offset": 5616,
+   "ptr": [
+    3256
+   ],
+   "jp": "彩華は、敵の攻撃を察知できてるんでしょ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_00162a",
+   "offset": 5674,
+   "ptr": [
+    3272
+   ],
+   "jp": "尻尾のほうも、なんかあるんじゃない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001662",
+   "offset": 5730,
+   "ptr": [
+    3280
+   ],
+   "jp": "体幹のバランスとか、角度とか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001696",
+   "offset": 5782,
+   "ptr": [
+    3308
+   ],
+   "jp": "まあ、それは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0016b2",
+   "offset": 5810,
+   "ptr": [
+    3344
+   ],
+   "jp": "でもっ！　だとしたら、こっちの‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0016ea",
+   "offset": 5866,
+   "ptr": [
+    3360
+   ],
+   "jp": "人間としての耳は役立たずってことに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_00171e",
+   "offset": 5918,
+   "ptr": [
+    3368
+   ],
+   "jp": "なっちゃいませんか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001740",
+   "offset": 5952,
+   "ptr": [
+    3384
+   ],
+   "jp": "へえ‥‥‥こうなってたんだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001772",
+   "offset": 6002,
+   "ptr": [
+    3420
+   ],
+   "jp": "あ‥‥‥つい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_00178e",
+   "offset": 6030,
+   "ptr": [
+    3428
+   ],
+   "jp": "やだ‥‥‥恥ずかしい‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0017ba",
+   "offset": 6074,
+   "ptr": [
+    3456
+   ],
+   "jp": "隠さなくったっていいじゃないか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0017ec",
+   "offset": 6124,
+   "ptr": [
+    3464
+   ],
+   "jp": "ピンク色してて、ちっちゃくって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_00181a",
+   "offset": 6170,
+   "ptr": [
+    3480
+   ],
+   "jp": "赤ちゃんみたいでカワイイって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001846",
+   "offset": 6214,
+   "ptr": [
+    3500
+   ],
+   "jp": "隠さなくったっていいじゃない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001874",
+   "offset": 6260,
+   "ptr": [
+    3508
+   ],
+   "jp": "ピンク色してて、ちっちゃくって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0018a2",
+   "offset": 6306,
+   "ptr": [
+    3524
+   ],
+   "jp": "赤ちゃんみたいで、カワイイよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0018ce",
+   "offset": 6350,
+   "ptr": [
+    3532
+   ],
+   "jp": "ちょっと、うらやましいかも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0018f6",
+   "offset": 6390,
+   "ptr": [
+    3560
+   ],
+   "jp": "だ、だからぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001912",
+   "offset": 6418,
+   "ptr": [
+    3568
+   ],
+   "jp": "そういうこと、言わないでぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001944",
+   "offset": 6468,
+   "ptr": [
+    3584
+   ],
+   "jp": "‥‥‥つんつん♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_00195e",
+   "offset": 6494,
+   "ptr": [
+    3632
+   ],
+   "jp": "ひゃあうっ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001972",
+   "offset": 6514,
+   "ptr": [
+    3672
+   ],
+   "jp": "わわ！？　ご、ゴメンっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001998",
+   "offset": 6552,
+   "ptr": [
+    3680
+   ],
+   "jp": "そ、そんなつもりじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0019c0",
+   "offset": 6592,
+   "ptr": [
+    3696
+   ],
+   "jp": "び、敏感なんですぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_0019e8",
+   "offset": 6632,
+   "ptr": [
+    3704
+   ],
+   "jp": "耳は、弱いのぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001a0a",
+   "offset": 6666,
+   "ptr": [
+    3728
+   ],
+   "jp": "だから‥‥‥キライなのにぃ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001a3e",
+   "offset": 6718,
+   "ptr": [
+    3756
+   ],
+   "jp": "悪かったよ、彩華！　もう面白半分で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001a72",
+   "offset": 6770,
+   "ptr": [
+    3764
+   ],
+   "jp": "絶対、耳に触ったりなんかしないから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001aa6",
+   "offset": 6822,
+   "ptr": [
+    3780
+   ],
+   "jp": "かんべんしてくれ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001ac2",
+   "offset": 6850,
+   "ptr": [
+    3800
+   ],
+   "jp": "ゴメン、彩華！　もう面白半分で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001af0",
+   "offset": 6896,
+   "ptr": [
+    3808
+   ],
+   "jp": "絶対、耳に触ったりなんかしないから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001b24",
+   "offset": 6948,
+   "ptr": [
+    3824
+   ],
+   "jp": "ホントにゴメンっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001b40",
+   "offset": 6976,
+   "ptr": [
+    3860
+   ],
+   "jp": "‥‥‥本当に？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001b56",
+   "offset": 6998,
+   "ptr": [
+    3876
+   ],
+   "jp": "ウソだったら‥‥‥切腹ですよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001b84",
+   "offset": 7044,
+   "ptr": [
+    3904
+   ],
+   "jp": "ああ、ハラキリだろうとテンプラだろうと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001bbe",
+   "offset": 7102,
+   "ptr": [
+    3912
+   ],
+   "jp": "なんだってしてやるからっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001be6",
+   "offset": 7142,
+   "ptr": [
+    3932
+   ],
+   "jp": "うんうん、ハラキリでもテンプラでも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001c1a",
+   "offset": 7194,
+   "ptr": [
+    3940
+   ],
+   "jp": "なんだってしちゃうからっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001c42",
+   "offset": 7234,
+   "ptr": [
+    4034
+   ],
+   "jp": "ふぅ‥‥‥なんとか、許してもらえたか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001c7a",
+   "offset": 7290,
+   "ptr": [
+    4050
+   ],
+   "jp": "（にしても、耳とは‥‥‥意外な弱点だな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001cb8",
+   "offset": 7352,
+   "ptr": [
+    4078
+   ],
+   "jp": "ふぅ‥‥‥なんとか、許してもらえた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001cec",
+   "offset": 7404,
+   "ptr": [
+    4094
+   ],
+   "jp": "（にしても、耳ね‥‥‥意外な弱点かも）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001d26",
+   "offset": 7462,
+   "ptr": [
+    4120
+   ],
+   "jp": "よっぽどコンプレックスで敏感なんだろうな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001d64",
+   "offset": 7524,
+   "ptr": [
+    4128
+   ],
+   "jp": "見られて、あんなに真っ赤になってたし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001d9c",
+   "offset": 7580,
+   "ptr": [
+    4144
+   ],
+   "jp": "つついただけで、あんな声を‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001dce",
+   "offset": 7630,
+   "ptr": [
+    4160
+   ],
+   "jp": "‥‥‥‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001dea",
+   "offset": 7658,
+   "ptr": [
+    4200
+   ],
+   "jp": "（いかん、忘れよう‥‥‥下手に思い出すと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001e28",
+   "offset": 7720,
+   "ptr": [
+    4208
+   ],
+   "jp": "　また、つい触りたくなりかねない‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001e66",
+   "offset": 7782,
+   "ptr": [
+    4240
+   ],
+   "jp": "（やだ‥‥‥あたしまで、なんか急に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm568_001e9a",
+   "offset": 7834,
+   "ptr": [
+    4248
+   ],
+   "jp": "　恥ずかしくなってきちゃった‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

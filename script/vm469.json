@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "00.DAT[469]"
+ ],
+ "pool": 124,
+ "entries": [
+  {
+   "id": "vm469_00007e",
+   "offset": 126,
+   "ptr": [
+    50
+   ],
+   "jp": "No2095",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm469_000086",
+   "offset": 134,
+   "ptr": [
+    58
+   ],
+   "jp": "S3_49_2",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm469_00008e",
+   "offset": 142,
+   "ptr": [
+    66
+   ],
+   "jp": "ポイント会話",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm469_0000a2",
+   "offset": 162,
+   "ptr": [
+    74
+   ],
+   "jp": "聖域への道はまだ進めない ２回目以降",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  }
+ ]
+}

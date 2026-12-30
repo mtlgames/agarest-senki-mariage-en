@@ -1,0 +1,602 @@
+{
+ "sources": [
+  "00.DAT[589]"
+ ],
+ "pool": 1920,
+ "entries": [
+  {
+   "id": "vm589_000782",
+   "offset": 1922,
+   "ptr": [
+    662
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_0007ae",
+   "offset": 1966,
+   "ptr": [
+    690
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_0007dc",
+   "offset": 2012,
+   "ptr": [
+    718
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000802",
+   "offset": 2050,
+   "ptr": [
+    746
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000830",
+   "offset": 2096,
+   "ptr": [
+    776
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_00085e",
+   "offset": 2142,
+   "ptr": [
+    806
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000884",
+   "offset": 2180,
+   "ptr": [
+    836
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_0008b2",
+   "offset": 2226,
+   "ptr": [
+    932
+   ],
+   "jp": "ピア、いるかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_0008cc",
+   "offset": 2252,
+   "ptr": [
+    956
+   ],
+   "jp": "いるけ‥‥‥ど‥‥‥ッ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_0008ee",
+   "offset": 2286,
+   "ptr": [
+    972
+   ],
+   "jp": "もしかして、具合とか悪いの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_00091a",
+   "offset": 2330,
+   "ptr": [
+    1028
+   ],
+   "jp": "む‥‥‥むむ‥‥‥む‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000946",
+   "offset": 2374,
+   "ptr": [
+    1068
+   ],
+   "jp": "うわ～っ、ピアっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000966",
+   "offset": 2406,
+   "ptr": [
+    1076
+   ],
+   "jp": "なんなのよ、そのおかしなポーズは！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_00099e",
+   "offset": 2462,
+   "ptr": [
+    1092
+   ],
+   "jp": "暗黒舞踏の儀式か、なにか‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_0009d0",
+   "offset": 2512,
+   "ptr": [
+    1108
+   ],
+   "jp": "ぐ、ぎぎぎぎ‥‥‥っ、勇者ちゃんを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000a04",
+   "offset": 2564,
+   "ptr": [
+    1116
+   ],
+   "jp": "誘惑する‥‥‥セクシーな、ポーズ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000a38",
+   "offset": 2616,
+   "ptr": [
+    1132
+   ],
+   "jp": "その前に、ドン引きしちゃうよ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000a70",
+   "offset": 2672,
+   "ptr": [
+    1160
+   ],
+   "jp": "（というか、曲がっちゃいけない方向に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000aa8",
+   "offset": 2728,
+   "ptr": [
+    1168
+   ],
+   "jp": "　手足が曲がってない‥‥‥これ？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000adc",
+   "offset": 2780,
+   "ptr": [
+    1192
+   ],
+   "jp": "ぶっちゃけ‥‥‥戻れない‥‥‥ッ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000b10",
+   "offset": 2832,
+   "ptr": [
+    1200
+   ],
+   "jp": "できたら、救助‥‥‥プリーズ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000b44",
+   "offset": 2884,
+   "ptr": [
+    1236
+   ],
+   "jp": "わーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000b54",
+   "offset": 2900,
+   "ptr": [
+    1320
+   ],
+   "jp": "ふう‥‥‥死ぬかと思った‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000b82",
+   "offset": 2946,
+   "ptr": [
+    1336
+   ],
+   "jp": "無茶にも程があるでしょ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000bae",
+   "offset": 2990,
+   "ptr": [
+    1344
+   ],
+   "jp": "いったいなんなのよ、今のは？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000bda",
+   "offset": 3034,
+   "ptr": [
+    1370
+   ],
+   "jp": "胸が豊かになる‥‥‥儀式？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000c02",
+   "offset": 3074,
+   "ptr": [
+    1394
+   ],
+   "jp": "え！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000c0c",
+   "offset": 3084,
+   "ptr": [
+    1422
+   ],
+   "jp": "パニーニャ姉さまが、言っていた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000c3a",
+   "offset": 3130,
+   "ptr": [
+    1430
+   ],
+   "jp": "私は、あれで‥‥‥バストを育てた、と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000c72",
+   "offset": 3186,
+   "ptr": [
+    1454
+   ],
+   "jp": "一日に五分ずつ‥‥‥まったく、簡単だ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000cac",
+   "offset": 3244,
+   "ptr": [
+    1480
+   ],
+   "jp": "（マジでっ！？　いや、落ち着きなさいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000ce6",
+   "offset": 3302,
+   "ptr": [
+    1488
+   ],
+   "jp": "　シエラ‥‥‥クールにならなきゃ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000d24",
+   "offset": 3364,
+   "ptr": [
+    1504
+   ],
+   "jp": "（ピアの説が正しい＝ピアはとっくに巨乳）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000d62",
+   "offset": 3426,
+   "ptr": [
+    1520
+   ],
+   "jp": "（あぁ、一瞬で論破できちゃったしぃ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000da2",
+   "offset": 3490,
+   "ptr": [
+    1544
+   ],
+   "jp": "え～っと、それは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000dc4",
+   "offset": 3524,
+   "ptr": [
+    1552
+   ],
+   "jp": "非常に申し上げにくいんですが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000df0",
+   "offset": 3568,
+   "ptr": [
+    1568
+   ],
+   "jp": "どう考えても、デマではないかと？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000e22",
+   "offset": 3618,
+   "ptr": [
+    1584
+   ],
+   "jp": "‥‥‥‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000e3e",
+   "offset": 3646,
+   "ptr": [
+    1620
+   ],
+   "jp": "あり得る！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000e52",
+   "offset": 3666,
+   "ptr": [
+    1648
+   ],
+   "jp": "（キュプラも、よく言ってたもんなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000e86",
+   "offset": 3718,
+   "ptr": [
+    1656
+   ],
+   "jp": "　パニーニャさんってイタズラ好きで）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000ebe",
+   "offset": 3774,
+   "ptr": [
+    1676
+   ],
+   "jp": "（キュプラも、よく言ってたもんなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000ef2",
+   "offset": 3826,
+   "ptr": [
+    1684
+   ],
+   "jp": "　あたしのママって、超イタズラ好きで）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000f2c",
+   "offset": 3884,
+   "ptr": [
+    1700
+   ],
+   "jp": "（デマを飛ばして、騒動を引き起こしては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000f66",
+   "offset": 3942,
+   "ptr": [
+    1708
+   ],
+   "jp": "　それ見て、くすくす笑ってたって‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000fa4",
+   "offset": 4004,
+   "ptr": [
+    1744
+   ],
+   "jp": "おお、ピアよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000fc0",
+   "offset": 4032,
+   "ptr": [
+    1752
+   ],
+   "jp": "しんじてしまうとは、なさけない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_000ff8",
+   "offset": 4088,
+   "ptr": [
+    1768
+   ],
+   "jp": "ま、気づけてよかったじゃない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_001024",
+   "offset": 4132,
+   "ptr": [
+    1776
+   ],
+   "jp": "ケガとかする前に、さ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_001044",
+   "offset": 4164,
+   "ptr": [
+    1792
+   ],
+   "jp": "（あたしも、危うく罠にかかる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_001070",
+   "offset": 4208,
+   "ptr": [
+    1800
+   ],
+   "jp": "　ところだったし‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_001096",
+   "offset": 4246,
+   "ptr": [
+    1836
+   ],
+   "jp": "ぺったんこ‥‥‥ぺったんこ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_0010c8",
+   "offset": 4296,
+   "ptr": [
+    1844
+   ],
+   "jp": "ピアは‥‥‥呪われてしまった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm589_0010fc",
+   "offset": 4348,
+   "ptr": [
+    1860
+   ],
+   "jp": "（あはは、笑えない‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

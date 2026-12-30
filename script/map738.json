@@ -1,0 +1,92 @@
+{
+ "sources": [
+  "02.DAT[738][0]"
+ ],
+ "pool": 8276,
+ "entries": [
+  {
+   "id": "map738_002054",
+   "offset": 8276,
+   "ptr": [
+    180
+   ],
+   "jp": "ゲルシア樹海・南",
+   "en": "",
+   "box": "map738_area",
+   "status": "todo"
+  },
+  {
+   "id": "map738_00206d",
+   "offset": 8301,
+   "ptr": [
+    1940,
+    4228,
+    4404
+   ],
+   "jp": "エリア2へ",
+   "en": "",
+   "box": "map738_area",
+   "status": "todo"
+  },
+  {
+   "id": "map738_00207b",
+   "offset": 8315,
+   "ptr": [
+    2116
+   ],
+   "jp": "エリア1へ",
+   "en": "",
+   "box": "map738_area",
+   "status": "todo"
+  },
+  {
+   "id": "map738_002089",
+   "offset": 8329,
+   "ptr": [
+    2996,
+    7396
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map738_area",
+   "status": "todo"
+  },
+  {
+   "id": "map738_002096",
+   "offset": 8342,
+   "ptr": [
+    3876,
+    4052,
+    6340,
+    6516
+   ],
+   "jp": "エリア3へ",
+   "en": "",
+   "box": "map738_area",
+   "status": "todo"
+  },
+  {
+   "id": "map738_0020a4",
+   "offset": 8356,
+   "ptr": [
+    5988,
+    6164
+   ],
+   "jp": "エリア4へ",
+   "en": "",
+   "box": "map738_area",
+   "status": "todo"
+  },
+  {
+   "id": "map738_0020b2",
+   "offset": 8370,
+   "ptr": [
+    8100
+   ],
+   "jp": "ゲルシア樹海・北",
+   "en": "",
+   "box": "map738_area",
+   "status": "todo"
+  }
+ ]
+}

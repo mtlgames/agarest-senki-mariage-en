@@ -1,0 +1,1009 @@
+{
+ "sources": [
+  "00.DAT[212]"
+ ],
+ "pool": 4886,
+ "entries": [
+  {
+   "id": "vm212_001318",
+   "offset": 4888,
+   "ptr": [
+    2902
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001344",
+   "offset": 4932,
+   "ptr": [
+    2930
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001372",
+   "offset": 4978,
+   "ptr": [
+    2958
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001398",
+   "offset": 5016,
+   "ptr": [
+    2986
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0013c6",
+   "offset": 5062,
+   "ptr": [
+    3016
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0013f4",
+   "offset": 5108,
+   "ptr": [
+    3046
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00141a",
+   "offset": 5146,
+   "ptr": [
+    3076
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001448",
+   "offset": 5192,
+   "ptr": [
+    3198
+   ],
+   "jp": "はふぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00145e",
+   "offset": 5214,
+   "ptr": [
+    3230
+   ],
+   "jp": "やだ、私としたことが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00147e",
+   "offset": 5246,
+   "ptr": [
+    3238
+   ],
+   "jp": "殿方の前で大アクビしちゃうなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0014b0",
+   "offset": 5296,
+   "ptr": [
+    3260
+   ],
+   "jp": "きっと疲れてるんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0014d0",
+   "offset": 5328,
+   "ptr": [
+    3268
+   ],
+   "jp": "早く休んだほうがいいって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0014f6",
+   "offset": 5366,
+   "ptr": [
+    3298
+   ],
+   "jp": "そうさせてもらうわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00151c",
+   "offset": 5404,
+   "ptr": [
+    3306
+   ],
+   "jp": "せっかく来てくれたのにごめんね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00154e",
+   "offset": 5454,
+   "ptr": [
+    3328
+   ],
+   "jp": "気にしなくていいさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00156a",
+   "offset": 5482,
+   "ptr": [
+    3336
+   ],
+   "jp": "それじゃ、おやすみ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001586",
+   "offset": 5510,
+   "ptr": [
+    3408
+   ],
+   "jp": "ふわぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00159a",
+   "offset": 5530,
+   "ptr": [
+    3422
+   ],
+   "jp": "（って、パニーニャの眠気がうつっちまった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0015d8",
+   "offset": 5592,
+   "ptr": [
+    3430
+   ],
+   "jp": "　のか？　俺も、今日は早めに寝よう‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001618",
+   "offset": 5656,
+   "ptr": [
+    3464
+   ],
+   "jp": "（ん‥‥‥む‥‥‥？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00163a",
+   "offset": 5690,
+   "ptr": [
+    3478
+   ],
+   "jp": "（なんだ‥‥‥身体が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001662",
+   "offset": 5730,
+   "ptr": [
+    3486
+   ],
+   "jp": "　しめつけ‥‥‥られて‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001690",
+   "offset": 5776,
+   "ptr": [
+    3500
+   ],
+   "jp": "（金縛り‥‥‥いや、にしては‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0016c8",
+   "offset": 5832,
+   "ptr": [
+    3514
+   ],
+   "jp": "（むぎゅっというか、ふにゅっというか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001700",
+   "offset": 5888,
+   "ptr": [
+    3522
+   ],
+   "jp": "　あったかくて‥‥‥くすぐった‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00173a",
+   "offset": 5946,
+   "ptr": [
+    3544
+   ],
+   "jp": "ふにゃ‥‥‥むにゃむにゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001768",
+   "offset": 5992,
+   "ptr": [
+    3568
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001770",
+   "offset": 6000,
+   "ptr": [
+    3678
+   ],
+   "jp": "ぱぱぱっ、パニーニャっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001798",
+   "offset": 6040,
+   "ptr": [
+    3700
+   ],
+   "jp": "うみゃ‥‥‥うるしゃあーぃ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0017c4",
+   "offset": 6084,
+   "ptr": [
+    3714
+   ],
+   "jp": "（なんで、俺のベッドにいるんだよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0017fc",
+   "offset": 6140,
+   "ptr": [
+    3722
+   ],
+   "jp": "　しかも、この感触は‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001828",
+   "offset": 6184,
+   "ptr": [
+    3736
+   ],
+   "jp": "（なにも‥‥‥着てない‥‥‥ッ！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00185c",
+   "offset": 6236,
+   "ptr": [
+    3758
+   ],
+   "jp": "あわわ‥‥‥お、起きろっ、パニーニャ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00189a",
+   "offset": 6298,
+   "ptr": [
+    3766
+   ],
+   "jp": "起きてくれっ！　説明してくれぇーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0018d4",
+   "offset": 6356,
+   "ptr": [
+    3788
+   ],
+   "jp": "はふあぁ‥‥‥んん？‥‥‥勇者さまぁ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00190e",
+   "offset": 6414,
+   "ptr": [
+    3796
+   ],
+   "jp": "やだ‥‥‥夜這いだなんて、意外と大胆③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001948",
+   "offset": 6472,
+   "ptr": [
+    3818
+   ],
+   "jp": "違うから！　ここ、俺の部屋だからっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001982",
+   "offset": 6530,
+   "ptr": [
+    3840
+   ],
+   "jp": "ありゃま‥‥‥ホント‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0019aa",
+   "offset": 6570,
+   "ptr": [
+    3848
+   ],
+   "jp": "じゃあ、もしかして‥‥‥お持ち帰り？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0019e2",
+   "offset": 6626,
+   "ptr": [
+    3870
+   ],
+   "jp": "ちーがーうーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0019fe",
+   "offset": 6654,
+   "ptr": [
+    3920
+   ],
+   "jp": "それじゃあ‥‥‥やっぱり、パニーニャが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001a38",
+   "offset": 6712,
+   "ptr": [
+    3928
+   ],
+   "jp": "自分でもぐりこんできたんだな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001a66",
+   "offset": 6758,
+   "ptr": [
+    3950
+   ],
+   "jp": "あははは、そーみたいねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001a8c",
+   "offset": 6796,
+   "ptr": [
+    3972
+   ],
+   "jp": "夜中にお水を飲みにいって、ねぼけ半分で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001ac6",
+   "offset": 6854,
+   "ptr": [
+    3980
+   ],
+   "jp": "部屋を間違っちゃったみたい、てへ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001afa",
+   "offset": 6906,
+   "ptr": [
+    4002
+   ],
+   "jp": "てへ♪　って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001b16",
+   "offset": 6934,
+   "ptr": [
+    4010
+   ],
+   "jp": "ベッドに入った時点で気づくだろ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001b4a",
+   "offset": 6986,
+   "ptr": [
+    4032
+   ],
+   "jp": "だってぇ‥‥‥私、昔っからぬいぐるみとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001b88",
+   "offset": 7048,
+   "ptr": [
+    4040
+   ],
+   "jp": "抱っこして寝るのが好きなんだもーん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001bbc",
+   "offset": 7100,
+   "ptr": [
+    4062
+   ],
+   "jp": "そ、そうなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001bd6",
+   "offset": 7126,
+   "ptr": [
+    4084
+   ],
+   "jp": "そうそう、ほら「旅団」って野宿が基本だし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001c14",
+   "offset": 7188,
+   "ptr": [
+    4092
+   ],
+   "jp": "寒さをしのぐためには、こうやって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001c4e",
+   "offset": 7246,
+   "ptr": [
+    4128
+   ],
+   "jp": "あわわわっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001c64",
+   "offset": 7268,
+   "ptr": [
+    4150
+   ],
+   "jp": "くっつくと、ほら？　あったかいでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001c9e",
+   "offset": 7326,
+   "ptr": [
+    4172
+   ],
+   "jp": "わかったけど、自重してくれってば！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001cd6",
+   "offset": 7382,
+   "ptr": [
+    4180
+   ],
+   "jp": "あたっ、あたっ、当たって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001d04",
+   "offset": 7428,
+   "ptr": [
+    4202
+   ],
+   "jp": "うふふっ、あててるんだもーん③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001d32",
+   "offset": 7474,
+   "ptr": [
+    4224
+   ],
+   "jp": "んもぉ、そんなに騒がないの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001d5a",
+   "offset": 7514,
+   "ptr": [
+    4232
+   ],
+   "jp": "みんなに見つかっても知らないわよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001d8e",
+   "offset": 7566,
+   "ptr": [
+    4254
+   ],
+   "jp": "‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001d9e",
+   "offset": 7582,
+   "ptr": [
+    4276
+   ],
+   "jp": "レインってば、抱き心地がいいんだもん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001dd6",
+   "offset": 7638,
+   "ptr": [
+    4284
+   ],
+   "jp": "故郷のあの子のこと、思い出しちゃったな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001e10",
+   "offset": 7696,
+   "ptr": [
+    4306
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001e18",
+   "offset": 7704,
+   "ptr": [
+    4328
+   ],
+   "jp": "妹分みたいな子よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001e32",
+   "offset": 7730,
+   "ptr": [
+    4336
+   ],
+   "jp": "ずっと一緒に寝ていたの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001e54",
+   "offset": 7764,
+   "ptr": [
+    4358
+   ],
+   "jp": "ひんやりしてて、夏場に抱っこしてても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001e8c",
+   "offset": 7820,
+   "ptr": [
+    4366
+   ],
+   "jp": "気持ちよく眠れたのよねぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001eba",
+   "offset": 7866,
+   "ptr": [
+    4388
+   ],
+   "jp": "俺も‥‥‥そうなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001edc",
+   "offset": 7900,
+   "ptr": [
+    4410
+   ],
+   "jp": "レインはぬくぬく系かな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001efe",
+   "offset": 7934,
+   "ptr": [
+    4418
+   ],
+   "jp": "くっついてると、ほんわかあったかいの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001f36",
+   "offset": 7990,
+   "ptr": [
+    4440
+   ],
+   "jp": "目がさめた今は‥‥‥どーゆーワケだか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001f6e",
+   "offset": 8046,
+   "ptr": [
+    4448
+   ],
+   "jp": "どんどん熱くなっちゃってますけどぉ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001fa6",
+   "offset": 8102,
+   "ptr": [
+    4470
+   ],
+   "jp": "そ、それは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001fc2",
+   "offset": 8130,
+   "ptr": [
+    4492
+   ],
+   "jp": "はいはい、そろそろ解放してあげるわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_001ff6",
+   "offset": 8182,
+   "ptr": [
+    4500
+   ],
+   "jp": "目をつむって、着替えるまで待ってて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00202a",
+   "offset": 8234,
+   "ptr": [
+    4522
+   ],
+   "jp": "のぞいたら‥‥‥悲鳴あげちゃうわよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_002062",
+   "offset": 8290,
+   "ptr": [
+    4544
+   ],
+   "jp": "しないって！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_002076",
+   "offset": 8310,
+   "ptr": [
+    4566
+   ],
+   "jp": "うふふ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00208a",
+   "offset": 8330,
+   "ptr": [
+    4574
+   ],
+   "jp": "ホントに真面目クンなんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0020b6",
+   "offset": 8374,
+   "ptr": [
+    4648
+   ],
+   "jp": "お邪魔しちゃってゴメンね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0020dc",
+   "offset": 8412,
+   "ptr": [
+    4656
+   ],
+   "jp": "おかげで、ぐっすり眠れちゃいました♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_002114",
+   "offset": 8468,
+   "ptr": [
+    4678
+   ],
+   "jp": "次からは、気をつけてくれよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_002140",
+   "offset": 8512,
+   "ptr": [
+    4700
+   ],
+   "jp": "うん、わかった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_002156",
+   "offset": 8534,
+   "ptr": [
+    4708
+   ],
+   "jp": "次からは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00216c",
+   "offset": 8556,
+   "ptr": [
+    4738
+   ],
+   "jp": "ちゃんと抱っこさせてね、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_002198",
+   "offset": 8600,
+   "ptr": [
+    4746
+   ],
+   "jp": "ことわってからにするからね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0021c4",
+   "offset": 8644,
+   "ptr": [
+    4768
+   ],
+   "jp": "なぁ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_0021de",
+   "offset": 8670,
+   "ptr": [
+    4800
+   ],
+   "jp": "あはははっ、それじゃ後でね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_002206",
+   "offset": 8710,
+   "ptr": [
+    4808
+   ],
+   "jp": "勇者さまっ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_00221a",
+   "offset": 8730,
+   "ptr": [
+    4822
+   ],
+   "jp": "（まったく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm212_002234",
+   "offset": 8756,
+   "ptr": [
+    4830
+   ],
+   "jp": "　からかって遊ぶなよ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

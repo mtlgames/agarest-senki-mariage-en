@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "00.DAT[535]"
+ ],
+ "pool": 128,
+ "entries": [
+  {
+   "id": "vm535_000082",
+   "offset": 130,
+   "ptr": [
+    54
+   ],
+   "jp": "No2161",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm535_00008a",
+   "offset": 138,
+   "ptr": [
+    62
+   ],
+   "jp": "S3_25_10",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm535_000094",
+   "offset": 148,
+   "ptr": [
+    70
+   ],
+   "jp": "（真エンドルート）",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm535_0000b0",
+   "offset": 176,
+   "ptr": [
+    78
+   ],
+   "jp": "天に還るエクリプス",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "00.DAT[396]"
+ ],
+ "pool": 124,
+ "entries": [
+  {
+   "id": "vm396_00007e",
+   "offset": 126,
+   "ptr": [
+    50
+   ],
+   "jp": "No2022",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm396_000086",
+   "offset": 134,
+   "ptr": [
+    58
+   ],
+   "jp": "S3_13_3",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm396_00008e",
+   "offset": 142,
+   "ptr": [
+    66
+   ],
+   "jp": "メグレスの街",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm396_0000a2",
+   "offset": 162,
+   "ptr": [
+    74
+   ],
+   "jp": "街会話　強盗団の噂を耳にする",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  }
+ ]
+}

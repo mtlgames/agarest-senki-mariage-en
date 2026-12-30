@@ -1,0 +1,2417 @@
+{
+ "sources": [
+  "00.DAT[115]"
+ ],
+ "pool": 7716,
+ "entries": [
+  {
+   "id": "vm115_001e26",
+   "offset": 7718,
+   "ptr": [
+    376
+   ],
+   "jp": "クエストを受注しました！",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_001e4c",
+   "offset": 7756,
+   "ptr": [
+    434
+   ],
+   "jp": "「材料調達依頼２」",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_001e68",
+   "offset": 7784,
+   "ptr": [
+    464
+   ],
+   "jp": "「身体の部品を探せ！」",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_001e8a",
+   "offset": 7818,
+   "ptr": [
+    492
+   ],
+   "jp": "「氷結の祈石作成１」",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_001eaa",
+   "offset": 7850,
+   "ptr": [
+    1500
+   ],
+   "jp": "ふぅ‥‥‥、にしても、ここって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_001ed8",
+   "offset": 7896,
+   "ptr": [
+    1508
+   ],
+   "jp": "ホントに最悪の環境よね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_001efa",
+   "offset": 7930,
+   "ptr": [
+    1522
+   ],
+   "jp": "歩きにくいし、変なニオイはするし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_001f2c",
+   "offset": 7980,
+   "ptr": [
+    1556
+   ],
+   "jp": "毒の沼地って言われてるそうですものね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_001f64",
+   "offset": 8036,
+   "ptr": [
+    1564
+   ],
+   "jp": "旅人が近づかないのも、納得かも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_001f92",
+   "offset": 8082,
+   "ptr": [
+    1614
+   ],
+   "jp": "そーか？　薫華は別に平気だぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_001fc0",
+   "offset": 8128,
+   "ptr": [
+    1622
+   ],
+   "jp": "たしかに、きちゃないトコだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_001fee",
+   "offset": 8174,
+   "ptr": [
+    1636
+   ],
+   "jp": "これぐらいのジメジメは、島の森にも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002022",
+   "offset": 8226,
+   "ptr": [
+    1644
+   ],
+   "jp": "あったりするもんね　えっへん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00204e",
+   "offset": 8270,
+   "ptr": [
+    1666
+   ],
+   "jp": "そういえば、薫華さんは南国育ち",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00207c",
+   "offset": 8316,
+   "ptr": [
+    1674
+   ],
+   "jp": "でしたっけ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002096",
+   "offset": 8342,
+   "ptr": [
+    1744
+   ],
+   "jp": "私はこーゆーのは苦手っ！　胸元に汗が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0020ce",
+   "offset": 8398,
+   "ptr": [
+    1752
+   ],
+   "jp": "たまって気持ち悪いし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0020f6",
+   "offset": 8438,
+   "ptr": [
+    1774
+   ],
+   "jp": "同感かも～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002106",
+   "offset": 8454,
+   "ptr": [
+    1824
+   ],
+   "jp": "（うわっ、はだけた胸元が‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002138",
+   "offset": 8504,
+   "ptr": [
+    1838
+   ],
+   "jp": "（‥‥‥ハッ！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002154",
+   "offset": 8532,
+   "ptr": [
+    1872
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002168",
+   "offset": 8552,
+   "ptr": [
+    1914
+   ],
+   "jp": "ご、ゴホンっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00217e",
+   "offset": 8574,
+   "ptr": [
+    1974
+   ],
+   "jp": "ねえ、レイン　ちょっとだけ休憩しよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0021b6",
+   "offset": 8630,
+   "ptr": [
+    1982
+   ],
+   "jp": "お・ね・が・い③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0021d0",
+   "offset": 8656,
+   "ptr": [
+    2012
+   ],
+   "jp": "そうだな　確かにこの環境だと、無理して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00220a",
+   "offset": 8714,
+   "ptr": [
+    2020
+   ],
+   "jp": "体力を消耗するのは得策じゃない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002238",
+   "offset": 8760,
+   "ptr": [
+    2034
+   ],
+   "jp": "休息しつつ慎重にいこう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00225a",
+   "offset": 8794,
+   "ptr": [
+    2042
+   ],
+   "jp": "ただし、周りには注意してくれよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002288",
+   "offset": 8840,
+   "ptr": [
+    2074
+   ],
+   "jp": "りょーかーいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0022a2",
+   "offset": 8866,
+   "ptr": [
+    2082
+   ],
+   "jp": "うわっ、こんなとこに虫刺され！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0022d4",
+   "offset": 8916,
+   "ptr": [
+    2132
+   ],
+   "jp": "お薬塗りますから、まずは汗を‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002308",
+   "offset": 8968,
+   "ptr": [
+    2184
+   ],
+   "jp": "タオルはこっちよ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002324",
+   "offset": 8996,
+   "ptr": [
+    2232
+   ],
+   "jp": "やれやれ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00233a",
+   "offset": 9018,
+   "ptr": [
+    2240
+   ],
+   "jp": "まあ、騒ぐ元気があるうちは安心かな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00236e",
+   "offset": 9070,
+   "ptr": [
+    2272
+   ],
+   "jp": "薫華はまだまだ、現金マンタンだぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0023a2",
+   "offset": 9122,
+   "ptr": [
+    2286
+   ],
+   "jp": "うん、それだけはいつも感心するよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0023d4",
+   "offset": 9172,
+   "ptr": [
+    2294
+   ],
+   "jp": "薫華は俺たちの中で一番タフかもな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002406",
+   "offset": 9222,
+   "ptr": [
+    2326
+   ],
+   "jp": "えっへへへ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00241a",
+   "offset": 9242,
+   "ptr": [
+    2348
+   ],
+   "jp": "よーし　せっかくだから、この先の道",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00244e",
+   "offset": 9294,
+   "ptr": [
+    2356
+   ],
+   "jp": "薫華が偵察してきたげるよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002476",
+   "offset": 9334,
+   "ptr": [
+    2380
+   ],
+   "jp": "おいおい、ひとりで無茶するなよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0024aa",
+   "offset": 9386,
+   "ptr": [
+    2402
+   ],
+   "jp": "だーいじょーぶっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0024c6",
+   "offset": 9414,
+   "ptr": [
+    2410
+   ],
+   "jp": "おっまかせなのだーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0024e8",
+   "offset": 9448,
+   "ptr": [
+    2470
+   ],
+   "jp": "まったく、しょうがないな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002516",
+   "offset": 9494,
+   "ptr": [
+    2510
+   ],
+   "jp": "だいじょうぶでしょうか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00253c",
+   "offset": 9532,
+   "ptr": [
+    2524
+   ],
+   "jp": "仮にも獣人族だしな　野山歩きは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00256a",
+   "offset": 9578,
+   "ptr": [
+    2532
+   ],
+   "jp": "俺たちよりもずっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002590",
+   "offset": 9616,
+   "ptr": [
+    2586
+   ],
+   "jp": "ふんぎゃああ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0025b0",
+   "offset": 9648,
+   "ptr": [
+    2608
+   ],
+   "jp": "‥‥‥だいじょうぶじゃなかった！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0025e4",
+   "offset": 9700,
+   "ptr": [
+    2630
+   ],
+   "jp": "急ぎましょう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0025fa",
+   "offset": 9722,
+   "ptr": [
+    2686
+   ],
+   "jp": "わわっ！？　ちょっと、みんなぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002628",
+   "offset": 9768,
+   "ptr": [
+    2694
+   ],
+   "jp": "待ってえぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002644",
+   "offset": 9796,
+   "ptr": [
+    2792
+   ],
+   "jp": "にゃわわわわわわわ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00266c",
+   "offset": 9836,
+   "ptr": [
+    2834
+   ],
+   "jp": "だいじょうぶか、薫華！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002692",
+   "offset": 9874,
+   "ptr": [
+    2894
+   ],
+   "jp": "何があったんですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0026b2",
+   "offset": 9906,
+   "ptr": [
+    2916
+   ],
+   "jp": "ニャ、にゃま、ニャま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0026da",
+   "offset": 9946,
+   "ptr": [
+    2948
+   ],
+   "jp": "にゃま？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0026ee",
+   "offset": 9966,
+   "ptr": [
+    3008
+   ],
+   "jp": "落ち着いて、ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002708",
+   "offset": 9992,
+   "ptr": [
+    3032
+   ],
+   "jp": "なまっ、生首オバケぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002734",
+   "offset": 10036,
+   "ptr": [
+    3096
+   ],
+   "jp": "えぇっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002744",
+   "offset": 10052,
+   "ptr": [
+    3118
+   ],
+   "jp": "そこの池から、ぷかぁ‥‥‥って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002772",
+   "offset": 10098,
+   "ptr": [
+    3126
+   ],
+   "jp": "光る目して、睨んできたぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0027a4",
+   "offset": 10148,
+   "ptr": [
+    3158
+   ],
+   "jp": "ゆ、ゆ、勇者さまぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0027cc",
+   "offset": 10188,
+   "ptr": [
+    3218
+   ],
+   "jp": "二人とも落ち着いて！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0027ec",
+   "offset": 10220,
+   "ptr": [
+    3240
+   ],
+   "jp": "そこの沼地にいたんだな、薫華？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00281a",
+   "offset": 10266,
+   "ptr": [
+    3272
+   ],
+   "jp": "うにゃ、うにゃっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002836",
+   "offset": 10294,
+   "ptr": [
+    3294
+   ],
+   "jp": "よし、俺が確かめてくるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00285e",
+   "offset": 10334,
+   "ptr": [
+    3302
+   ],
+   "jp": "みんなは、ここで待ってるんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00288a",
+   "offset": 10378,
+   "ptr": [
+    3364
+   ],
+   "jp": "気をつけてね、レインくんっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0028b6",
+   "offset": 10422,
+   "ptr": [
+    3406
+   ],
+   "jp": "（相手が普通の魔物なら、薫華はとっくに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0028f0",
+   "offset": 10480,
+   "ptr": [
+    3414
+   ],
+   "jp": "　スキをつかれて、襲われてるはず‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00292e",
+   "offset": 10542,
+   "ptr": [
+    3428
+   ],
+   "jp": "（だとしたら、いったい？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002956",
+   "offset": 10582,
+   "ptr": [
+    3450
+   ],
+   "jp": "‥‥‥ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00296a",
+   "offset": 10602,
+   "ptr": [
+    3500
+   ],
+   "jp": "わらわの眠りを‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00298a",
+   "offset": 10634,
+   "ptr": [
+    3508
+   ],
+   "jp": "妨げるのは‥‥‥何者ぞよ‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0029bc",
+   "offset": 10684,
+   "ptr": [
+    3554
+   ],
+   "jp": "ほ、本当に出てきちゃったぁ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0029ea",
+   "offset": 10730,
+   "ptr": [
+    3614
+   ],
+   "jp": "あ、アイツだよっ　アイツが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002a12",
+   "offset": 10770,
+   "ptr": [
+    3622
+   ],
+   "jp": "薫華を睨んだんだ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002a34",
+   "offset": 10804,
+   "ptr": [
+    3654
+   ],
+   "jp": "たわけものめ　苦情を申したいのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002a66",
+   "offset": 10854,
+   "ptr": [
+    3662
+   ],
+   "jp": "むしろ、わらわのほうじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002a94",
+   "offset": 10900,
+   "ptr": [
+    3726
+   ],
+   "jp": "どういうことだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002aae",
+   "offset": 10926,
+   "ptr": [
+    3760
+   ],
+   "jp": "そのバカネコ娘が、沼に埋もれていた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002ae2",
+   "offset": 10978,
+   "ptr": [
+    3768
+   ],
+   "jp": "わらわの頭部を、飛び石にしたせいで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002b16",
+   "offset": 11030,
+   "ptr": [
+    3794
+   ],
+   "jp": "休眠状態から強制的に目覚めさせられて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002b4e",
+   "offset": 11086,
+   "ptr": [
+    3802
+   ],
+   "jp": "しまったということじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002b7a",
+   "offset": 11130,
+   "ptr": [
+    3874
+   ],
+   "jp": "薫華さんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002b90",
+   "offset": 11152,
+   "ptr": [
+    3896
+   ],
+   "jp": "うにゃあぁっ、ご、ゴメンなさいっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002bc8",
+   "offset": 11208,
+   "ptr": [
+    3904
+   ],
+   "jp": "で、でもぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002be4",
+   "offset": 11236,
+   "ptr": [
+    3958
+   ],
+   "jp": "まさか沼の真ん中に、キミみたいなヒトが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002c1e",
+   "offset": 11294,
+   "ptr": [
+    3966
+   ],
+   "jp": "沈んでるなんて思ってなくって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002c52",
+   "offset": 11346,
+   "ptr": [
+    3988
+   ],
+   "jp": "‥‥‥ヒトではないぞよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002c78",
+   "offset": 11384,
+   "ptr": [
+    4024
+   ],
+   "jp": "わらわは、そなたたち有機生命体とは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002cac",
+   "offset": 11436,
+   "ptr": [
+    4032
+   ],
+   "jp": "根本からして異なる存在なのじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002cda",
+   "offset": 11482,
+   "ptr": [
+    4096
+   ],
+   "jp": "は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002ce2",
+   "offset": 11490,
+   "ptr": [
+    4118
+   ],
+   "jp": "Ｄｏｏｍｅｄ　ｔｏ　Ｄｅｓｔｒｕｃｔｉｏｎ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002d22",
+   "offset": 11554,
+   "ptr": [
+    4126
+   ],
+   "jp": "Ｄｏｌｌ‥‥‥略して、Ｄ．Ｄ．Ｄ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002d5c",
+   "offset": 11612,
+   "ptr": [
+    4162
+   ],
+   "jp": "通称・ドーズ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002d78",
+   "offset": 11640,
+   "ptr": [
+    4170
+   ],
+   "jp": "それが、わらわの呼び名じゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002da0",
+   "offset": 11680,
+   "ptr": [
+    4196
+   ],
+   "jp": "（まるで聞いたことない名前だ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002dd8",
+   "offset": 11736,
+   "ptr": [
+    4218
+   ],
+   "jp": "古い魔道書の記述の中に出てくるような",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002e10",
+   "offset": 11792,
+   "ptr": [
+    4226
+   ],
+   "jp": "古めかしくて難しい文法の名前だわね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002e44",
+   "offset": 11844,
+   "ptr": [
+    4296
+   ],
+   "jp": "パニーニャ、なにか知ってるのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002e76",
+   "offset": 11894,
+   "ptr": [
+    4328
+   ],
+   "jp": "ごめん　さほど詳しくは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002e98",
+   "offset": 11928,
+   "ptr": [
+    4336
+   ],
+   "jp": "だけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002eac",
+   "offset": 11948,
+   "ptr": [
+    4358
+   ],
+   "jp": "「旅団」の長老から聞いたことがあるの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002ee4",
+   "offset": 12004,
+   "ptr": [
+    4366
+   ],
+   "jp": "はるか昔の魔術師たちの技の中には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002f16",
+   "offset": 12054,
+   "ptr": [
+    4388
+   ],
+   "jp": "石塊や土塊で作った人形に、魔力で生命を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002f50",
+   "offset": 12112,
+   "ptr": [
+    4396
+   ],
+   "jp": "吹きこんで、使役するものがあったって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002f88",
+   "offset": 12168,
+   "ptr": [
+    4456
+   ],
+   "jp": "「魔導人形」のことね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002fa8",
+   "offset": 12200,
+   "ptr": [
+    4464
+   ],
+   "jp": "私も、文献でなら見たことがあるわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_002fda",
+   "offset": 12250,
+   "ptr": [
+    4520
+   ],
+   "jp": "‥‥‥まあ、概念としては間違っておらぬな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003018",
+   "offset": 12312,
+   "ptr": [
+    4554
+   ],
+   "jp": "そこの胸デカ女１号＆２号の言うとおりじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003056",
+   "offset": 12374,
+   "ptr": [
+    4562
+   ],
+   "jp": "わらわは、ヒトの技術で作られた存在",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00308a",
+   "offset": 12426,
+   "ptr": [
+    4616
+   ],
+   "jp": "む、むねぇ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0030ac",
+   "offset": 12460,
+   "ptr": [
+    4690
+   ],
+   "jp": "で、デカぁ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0030ce",
+   "offset": 12494,
+   "ptr": [
+    4756
+   ],
+   "jp": "あ、ありえないですっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0030f4",
+   "offset": 12532,
+   "ptr": [
+    4764
+   ],
+   "jp": "だって、生命は授かるものであって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003126",
+   "offset": 12582,
+   "ptr": [
+    4786
+   ],
+   "jp": "人間がその手で、どうこうできない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003158",
+   "offset": 12632,
+   "ptr": [
+    4794
+   ],
+   "jp": "だからこそ、尊くって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003180",
+   "offset": 12672,
+   "ptr": [
+    4826
+   ],
+   "jp": "道徳的な理想論では、確たる現実を否定は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0031ba",
+   "offset": 12730,
+   "ptr": [
+    4834
+   ],
+   "jp": "できぬぞ‥‥‥夢見がちな小娘よ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0031ec",
+   "offset": 12780,
+   "ptr": [
+    4868
+   ],
+   "jp": "‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0031fc",
+   "offset": 12796,
+   "ptr": [
+    4902
+   ],
+   "jp": "もっとも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003212",
+   "offset": 12818,
+   "ptr": [
+    4910
+   ],
+   "jp": "今は壊れて、ご覧のありさまじゃがな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003246",
+   "offset": 12870,
+   "ptr": [
+    4972
+   ],
+   "jp": "く、薫華が壊しちゃったのか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003274",
+   "offset": 12916,
+   "ptr": [
+    5004
+   ],
+   "jp": "そうではない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003288",
+   "offset": 12936,
+   "ptr": [
+    5012
+   ],
+   "jp": "壊れたのは、はるか遠き昔じゃよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0032b6",
+   "offset": 12982,
+   "ptr": [
+    5036
+   ],
+   "jp": "予想外の事故によって、わらわの身体は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0032ee",
+   "offset": 13038,
+   "ptr": [
+    5044
+   ],
+   "jp": "吹き飛んで、バラバラになってしもうた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003326",
+   "offset": 13094,
+   "ptr": [
+    5068
+   ],
+   "jp": "以来、わらわは最低限の機能のみに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003358",
+   "offset": 13144,
+   "ptr": [
+    5076
+   ],
+   "jp": "エネルギー‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003372",
+   "offset": 13170,
+   "ptr": [
+    5100
+   ],
+   "jp": "‥‥‥魔力を用いて、休眠状態となって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0033aa",
+   "offset": 13226,
+   "ptr": [
+    5108
+   ],
+   "jp": "この沼地に眠っておったというわけじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0033e2",
+   "offset": 13282,
+   "ptr": [
+    5168
+   ],
+   "jp": "それを、薫華が蹴っ飛ばして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00340a",
+   "offset": 13322,
+   "ptr": [
+    5176
+   ],
+   "jp": "起こしてしまったってことか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003432",
+   "offset": 13362,
+   "ptr": [
+    5236
+   ],
+   "jp": "本当にごめんなさい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00344e",
+   "offset": 13390,
+   "ptr": [
+    5244
+   ],
+   "jp": "謝るから、どうか気を取り直して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00347c",
+   "offset": 13436,
+   "ptr": [
+    5266
+   ],
+   "jp": "安らかに眠ってください",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00349e",
+   "offset": 13470,
+   "ptr": [
+    5274
+   ],
+   "jp": "にゃむにゃむ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0034ba",
+   "offset": 13498,
+   "ptr": [
+    5308
+   ],
+   "jp": "そういうワケにはいかぬぞよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0034e6",
+   "offset": 13542,
+   "ptr": [
+    5342
+   ],
+   "jp": "ふぇ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0034f4",
+   "offset": 13556,
+   "ptr": [
+    5376
+   ],
+   "jp": "そなたらと対話するために、わらわは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003528",
+   "offset": 13608,
+   "ptr": [
+    5384
+   ],
+   "jp": "乏しい魔力をたくさん使うてしまった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00355c",
+   "offset": 13660,
+   "ptr": [
+    5408
+   ],
+   "jp": "このままでは、ほどなく機能停止",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00358a",
+   "offset": 13706,
+   "ptr": [
+    5416
+   ],
+   "jp": "大往生となってしまうぞよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0035b0",
+   "offset": 13744,
+   "ptr": [
+    5452
+   ],
+   "jp": "そこでじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0035ca",
+   "offset": 13770,
+   "ptr": [
+    5528
+   ],
+   "jp": "散らばった君の身体の部品を探して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0035fc",
+   "offset": 13820,
+   "ptr": [
+    5536
+   ],
+   "jp": "ここに持ってくればいいんだな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00362a",
+   "offset": 13866,
+   "ptr": [
+    5558
+   ],
+   "jp": "左様　パーツさえ揃えば、わらわは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00365c",
+   "offset": 13916,
+   "ptr": [
+    5566
+   ],
+   "jp": "完全無欠に大復活することができる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00368e",
+   "offset": 13966,
+   "ptr": [
+    5614
+   ],
+   "jp": "これほど嬉しいことはないぞよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0036ba",
+   "offset": 14010,
+   "ptr": [
+    5622
+   ],
+   "jp": "あ～っはっはっは！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0036d6",
+   "offset": 14038,
+   "ptr": [
+    5714
+   ],
+   "jp": "どう思う、ファルシア？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0036f8",
+   "offset": 14072,
+   "ptr": [
+    5728
+   ],
+   "jp": "どうって言われても‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00371e",
+   "offset": 14110,
+   "ptr": [
+    5742
+   ],
+   "jp": "関わり合いにならないほうがいいって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003752",
+   "offset": 14162,
+   "ptr": [
+    5750
+   ],
+   "jp": "私は思うわ　だって、あいつ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003784",
+   "offset": 14212,
+   "ptr": [
+    5764
+   ],
+   "jp": "どこからどう見てもうさんくさいし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0037b6",
+   "offset": 14262,
+   "ptr": [
+    5772
+   ],
+   "jp": "なにより、なんかムカつくし！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0037e2",
+   "offset": 14306,
+   "ptr": [
+    5786
+   ],
+   "jp": "それは私も大いに同感です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003808",
+   "offset": 14344,
+   "ptr": [
+    5794
+   ],
+   "jp": "ですけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00381e",
+   "offset": 14366,
+   "ptr": [
+    5808
+   ],
+   "jp": "ほったらかしにしちゃうのも、なんか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003852",
+   "offset": 14418,
+   "ptr": [
+    5816
+   ],
+   "jp": "後味が悪いじゃないですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00387a",
+   "offset": 14458,
+   "ptr": [
+    5848
+   ],
+   "jp": "う～ん、それを言われちゃうと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0038a6",
+   "offset": 14502,
+   "ptr": [
+    5856
+   ],
+   "jp": "弱いわよねぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0038c2",
+   "offset": 14530,
+   "ptr": [
+    5880
+   ],
+   "jp": "加害者はこっちなんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0038e4",
+   "offset": 14564,
+   "ptr": [
+    5940
+   ],
+   "jp": "うにゃ‥‥‥面目ない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00390c",
+   "offset": 14604,
+   "ptr": [
+    6024
+   ],
+   "jp": "わかった、その依頼を引き受けよう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00393e",
+   "offset": 14654,
+   "ptr": [
+    6092
+   ],
+   "jp": "えぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003952",
+   "offset": 14674,
+   "ptr": [
+    6100
+   ],
+   "jp": "ファルシアたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003968",
+   "offset": 14696,
+   "ptr": [
+    6150
+   ],
+   "jp": "ただし、俺たちにも優先すべき目的がある",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0039a2",
+   "offset": 14754,
+   "ptr": [
+    6158
+   ],
+   "jp": "そこは理解しておいてくれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0039c8",
+   "offset": 14792,
+   "ptr": [
+    6180
+   ],
+   "jp": "その目的とは？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0039de",
+   "offset": 14814,
+   "ptr": [
+    6196
+   ],
+   "jp": "「雨祈の雫」という品を探している",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003a10",
+   "offset": 14864,
+   "ptr": [
+    6204
+   ],
+   "jp": "この沼地のどこかにあるはずなんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003a42",
+   "offset": 14914,
+   "ptr": [
+    6218
+   ],
+   "jp": "それは魔力のある品なのじゃな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003a70",
+   "offset": 14960,
+   "ptr": [
+    6226
+   ],
+   "jp": "ならば‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003a84",
+   "offset": 14980,
+   "ptr": [
+    6260
+   ],
+   "jp": "こいつで、ついでに探すがよいぞ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003ab6",
+   "offset": 15030,
+   "ptr": [
+    6472
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003aca",
+   "offset": 15050,
+   "ptr": [
+    6498
+   ],
+   "jp": "く‥‥‥クマ？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003ae6",
+   "offset": 15078,
+   "ptr": [
+    6558
+   ],
+   "jp": "あら可愛いっ♪　ぬいぐるみさん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003b18",
+   "offset": 15128,
+   "ptr": [
+    6590
+   ],
+   "jp": "ぬいぐるみでは‥‥‥ございません‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003b52",
+   "offset": 15186,
+   "ptr": [
+    6636
+   ],
+   "jp": "な‥‥‥！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003b66",
+   "offset": 15206,
+   "ptr": [
+    6694
+   ],
+   "jp": "わっ、しゃべったのだぁ～っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003b92",
+   "offset": 15250,
+   "ptr": [
+    6728
+   ],
+   "jp": "当機は、Ｄ．Ｄ．Ｄ‥‥‥御主人様の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003bc6",
+   "offset": 15302,
+   "ptr": [
+    6736
+   ],
+   "jp": "作戦行動を補佐する、自律型支援機体",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003bfa",
+   "offset": 15354,
+   "ptr": [
+    6762
+   ],
+   "jp": "Ａｕｔｏｍａｔｏｎ－'Ｋ'ｔｙｐｅ　Ｕｎｉｔ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003c3a",
+   "offset": 15418,
+   "ptr": [
+    6770
+   ],
+   "jp": "'ＭＡＮＡ'　Ａｓｓｅｍｂｌｅｒ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003c70",
+   "offset": 15472,
+   "ptr": [
+    6796
+   ],
+   "jp": "個体通称は　”Ａ－ＫＵＭＡ”‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003ca4",
+   "offset": 15524,
+   "ptr": [
+    6804
+   ],
+   "jp": "アクマ、とお呼びくださいませ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003cd0",
+   "offset": 15568,
+   "ptr": [
+    6866
+   ],
+   "jp": "クマの‥‥‥アクマさん‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003cfe",
+   "offset": 15614,
+   "ptr": [
+    6874
+   ],
+   "jp": "あは、ははははは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003d24",
+   "offset": 15652,
+   "ptr": [
+    6936
+   ],
+   "jp": "それはわかったけど、一体こいつで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003d56",
+   "offset": 15702,
+   "ptr": [
+    6944
+   ],
+   "jp": "どうしろと？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003d70",
+   "offset": 15728,
+   "ptr": [
+    6976
+   ],
+   "jp": "そやつには、魔力のエナジーを感知する",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003da8",
+   "offset": 15784,
+   "ptr": [
+    6984
+   ],
+   "jp": "能力が備わっておるのじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003dce",
+   "offset": 15822,
+   "ptr": [
+    7008
+   ],
+   "jp": "我が下僕‥‥‥いや、分身と思ってもよいぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003e0c",
+   "offset": 15884,
+   "ptr": [
+    7078
+   ],
+   "jp": "このクマさんに、そんな能力が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003e40",
+   "offset": 15936,
+   "ptr": [
+    7102
+   ],
+   "jp": "恐縮ながら、左様でございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003e6c",
+   "offset": 15980,
+   "ptr": [
+    7160
+   ],
+   "jp": "（主人とは真逆で、礼儀正しいクマだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003eac",
+   "offset": 16044,
+   "ptr": [
+    7218
+   ],
+   "jp": "わらわはここから動けぬが、そやつを介せば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003eea",
+   "offset": 16106,
+   "ptr": [
+    7226
+   ],
+   "jp": "そなたたちの見聞きしたもの全てを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003f1c",
+   "offset": 16156,
+   "ptr": [
+    7250
+   ],
+   "jp": "共有することができるし、質問にも答えて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003f56",
+   "offset": 16214,
+   "ptr": [
+    7258
+   ],
+   "jp": "やれるというワケじゃな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003f78",
+   "offset": 16248,
+   "ptr": [
+    7320
+   ],
+   "jp": "おぉ、スゴイぞっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003f98",
+   "offset": 16280,
+   "ptr": [
+    7352
+   ],
+   "jp": "では、吉報を寝て待つぞよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003fc6",
+   "offset": 16326,
+   "ptr": [
+    7360
+   ],
+   "jp": "ひとまず、さらばじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_003fee",
+   "offset": 16366,
+   "ptr": [
+    7436
+   ],
+   "jp": "いいんですか、引き受けちゃって？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_004020",
+   "offset": 16416,
+   "ptr": [
+    7450
+   ],
+   "jp": "どのみち、探し物のために来ているんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_004058",
+   "offset": 16472,
+   "ptr": [
+    7458
+   ],
+   "jp": "ついでと思えば苦じゃないさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_004080",
+   "offset": 16512,
+   "ptr": [
+    7480
+   ],
+   "jp": "それはそうですけど、でも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0040ae",
+   "offset": 16558,
+   "ptr": [
+    7504
+   ],
+   "jp": "それに、あのドーズってのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0040d6",
+   "offset": 16598,
+   "ptr": [
+    7512
+   ],
+   "jp": "放っておいていい存在じゃないと思う",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_00410a",
+   "offset": 16650,
+   "ptr": [
+    7526
+   ],
+   "jp": "得体が知れない以上、誰かが見極めないと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_004144",
+   "offset": 16708,
+   "ptr": [
+    7534
+   ],
+   "jp": "危険かもしれないし‥‥‥な？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_004170",
+   "offset": 16752,
+   "ptr": [
+    7594
+   ],
+   "jp": "そっか‥‥‥そこまで考えてたのね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0041a2",
+   "offset": 16802,
+   "ptr": [
+    7602
+   ],
+   "jp": "さっすが、勇者さまっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0041c4",
+   "offset": 16836,
+   "ptr": [
+    7624
+   ],
+   "jp": "とりあえず、結論はパーツとやらが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_0041f6",
+   "offset": 16886,
+   "ptr": [
+    7632
+   ],
+   "jp": "見つかってから出すことにしよう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm115_004224",
+   "offset": 16932,
+   "ptr": [
+    7654
+   ],
+   "jp": "さあ、先を急ごう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

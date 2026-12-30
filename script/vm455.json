@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "00.DAT[455]"
+ ],
+ "pool": 124,
+ "entries": [
+  {
+   "id": "vm455_00007e",
+   "offset": 126,
+   "ptr": [
+    50
+   ],
+   "jp": "No2081",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm455_000086",
+   "offset": 134,
+   "ptr": [
+    58
+   ],
+   "jp": "S3_06_2",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm455_00008e",
+   "offset": 142,
+   "ptr": [
+    66
+   ],
+   "jp": "メラクの街",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm455_00009e",
+   "offset": 158,
+   "ptr": [
+    74
+   ],
+   "jp": "クエスト完了報告会話",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  }
+ ]
+}

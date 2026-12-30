@@ -1,0 +1,503 @@
+{
+ "sources": [
+  "00.DAT[80]"
+ ],
+ "pool": 1796,
+ "entries": [
+  {
+   "id": "vm080_000706",
+   "offset": 1798,
+   "ptr": [
+    422
+   ],
+   "jp": "ギャオオォ‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000726",
+   "offset": 1830,
+   "ptr": [
+    446
+   ],
+   "jp": "（倒せた‥‥‥こんなデカイ魔物を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000758",
+   "offset": 1880,
+   "ptr": [
+    454
+   ],
+   "jp": "　俺たちが‥‥‥倒したんだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_00078c",
+   "offset": 1932,
+   "ptr": [
+    486
+   ],
+   "jp": "すごい‥‥‥すごいぞっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_0007b4",
+   "offset": 1972,
+   "ptr": [
+    494
+   ],
+   "jp": "みんな、俺たちが勝ったんだ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_0007e2",
+   "offset": 2018,
+   "ptr": [
+    526
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_0007f0",
+   "offset": 2032,
+   "ptr": [
+    596
+   ],
+   "jp": "はぁ、はぁ、はぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000816",
+   "offset": 2070,
+   "ptr": [
+    638
+   ],
+   "jp": "つ‥‥‥っ、疲れたのだぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000848",
+   "offset": 2120,
+   "ptr": [
+    698
+   ],
+   "jp": "だいじょうぶか、みんな！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000870",
+   "offset": 2160,
+   "ptr": [
+    758
+   ],
+   "jp": "へ、平気‥‥‥っ、心配しなくても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_0008a2",
+   "offset": 2210,
+   "ptr": [
+    766
+   ],
+   "jp": "多分、原因はわかってるし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_0008d0",
+   "offset": 2256,
+   "ptr": [
+    788
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_0008d8",
+   "offset": 2264,
+   "ptr": [
+    848
+   ],
+   "jp": "羽衣の制御がうまくできなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000904",
+   "offset": 2308,
+   "ptr": [
+    856
+   ],
+   "jp": "過剰に消耗しちゃったみたいで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000938",
+   "offset": 2360,
+   "ptr": [
+    878
+   ],
+   "jp": "その反動が、一気に‥‥‥あはははっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_00096c",
+   "offset": 2412,
+   "ptr": [
+    938
+   ],
+   "jp": "気持ちだけで、突っ走っちゃったで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_00099e",
+   "offset": 2462,
+   "ptr": [
+    946
+   ],
+   "jp": "ござるのだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_0009b8",
+   "offset": 2488,
+   "ptr": [
+    968
+   ],
+   "jp": "笑い事じゃないだろっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_0009da",
+   "offset": 2522,
+   "ptr": [
+    976
+   ],
+   "jp": "みんな、本当にだいじょうぶなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000a0e",
+   "offset": 2574,
+   "ptr": [
+    1034
+   ],
+   "jp": "慣れの問題だから、本当に平気よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000a3c",
+   "offset": 2620,
+   "ptr": [
+    1042
+   ],
+   "jp": "ちょっと休めば、回復するわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000a64",
+   "offset": 2660,
+   "ptr": [
+    1072
+   ],
+   "jp": "よかった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000a7a",
+   "offset": 2682,
+   "ptr": [
+    1104
+   ],
+   "jp": "だけど、無茶をしたことは事実ね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000aa8",
+   "offset": 2728,
+   "ptr": [
+    1112
+   ],
+   "jp": "以後、気をつけていかないと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000ad0",
+   "offset": 2768,
+   "ptr": [
+    1170
+   ],
+   "jp": "魔①のところへ辿りつくまでに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000afc",
+   "offset": 2812,
+   "ptr": [
+    1178
+   ],
+   "jp": "バテちゃったら、笑えないのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000b28",
+   "offset": 2856,
+   "ptr": [
+    1238
+   ],
+   "jp": "まだまだ、修行が必要ですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000b50",
+   "offset": 2896,
+   "ptr": [
+    1246
+   ],
+   "jp": "心身を鍛えて、魂の力を高めて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000b7c",
+   "offset": 2940,
+   "ptr": [
+    1268
+   ],
+   "jp": "「衣心念身の儀」を行うことで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000ba8",
+   "offset": 2984,
+   "ptr": [
+    1276
+   ],
+   "jp": "より高い同調ができるようにしないと！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000be0",
+   "offset": 3040,
+   "ptr": [
+    1334
+   ],
+   "jp": "前途多難ね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000bfa",
+   "offset": 3066,
+   "ptr": [
+    1394
+   ],
+   "jp": "しんどいにゃあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000c1a",
+   "offset": 3098,
+   "ptr": [
+    1450
+   ],
+   "jp": "みんなだけに苦労はさせないさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000c46",
+   "offset": 3142,
+   "ptr": [
+    1472
+   ],
+   "jp": "もっと「虹の剣」を使いこなせるように",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000c7e",
+   "offset": 3198,
+   "ptr": [
+    1480
+   ],
+   "jp": "一から鍛え直すつもりで、俺も励むよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000cb2",
+   "offset": 3250,
+   "ptr": [
+    1502
+   ],
+   "jp": "「虹の剣」と「姫①の羽衣」は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000cde",
+   "offset": 3294,
+   "ptr": [
+    1510
+   ],
+   "jp": "互いに高めあって、力を発揮するんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000d12",
+   "offset": 3346,
+   "ptr": [
+    1540
+   ],
+   "jp": "「乙女」のみんなが「勇者」の俺を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000d44",
+   "offset": 3396,
+   "ptr": [
+    1548
+   ],
+   "jp": "支えてくれているように‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000d70",
+   "offset": 3440,
+   "ptr": [
+    1570
+   ],
+   "jp": "俺も、みんなの支えになってみせるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000da4",
+   "offset": 3492,
+   "ptr": [
+    1578
+   ],
+   "jp": "だから、一緒にがんばろう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000dcc",
+   "offset": 3532,
+   "ptr": [
+    1618
+   ],
+   "jp": "勇者さま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000de2",
+   "offset": 3554,
+   "ptr": [
+    1678
+   ],
+   "jp": "レインっ、エライっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000e02",
+   "offset": 3586,
+   "ptr": [
+    1738
+   ],
+   "jp": "ふふっ、期待しちゃうわよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm080_000e2a",
+   "offset": 3626,
+   "ptr": [
+    1746
+   ],
+   "jp": "勇者さま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

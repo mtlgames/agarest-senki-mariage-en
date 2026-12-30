@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "00.DAT[117]"
+ ],
+ "pool": 480,
+ "entries": [
+  {
+   "id": "vm117_0001e2",
+   "offset": 482,
+   "ptr": [
+    388
+   ],
+   "jp": "お帰りなさいませ、お坊ちゃま、お嬢様",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm117_00021a",
+   "offset": 538,
+   "ptr": [
+    396
+   ],
+   "jp": "ずっとお待ちいたしておりました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm117_000248",
+   "offset": 584,
+   "ptr": [
+    420
+   ],
+   "jp": "では、御主人様のパーツを探すために",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm117_00027c",
+   "offset": 636,
+   "ptr": [
+    428
+   ],
+   "jp": "共に参りましょうか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

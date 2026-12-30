@@ -1,0 +1,41 @@
+{
+ "sources": [
+  "02.DAT[724][0]"
+ ],
+ "pool": 1940,
+ "entries": [
+  {
+   "id": "map724_000794",
+   "offset": 1940,
+   "ptr": [
+    180
+   ],
+   "jp": "うたたねの森・西",
+   "en": "",
+   "box": "map724_area",
+   "status": "todo"
+  },
+  {
+   "id": "map724_0007ad",
+   "offset": 1965,
+   "ptr": [
+    1412
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map724_area",
+   "status": "todo"
+  },
+  {
+   "id": "map724_0007ba",
+   "offset": 1978,
+   "ptr": [
+    1764
+   ],
+   "jp": "うたたねの森・東",
+   "en": "",
+   "box": "map724_area",
+   "status": "todo"
+  }
+ ]
+}

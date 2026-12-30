@@ -1,0 +1,41 @@
+{
+ "sources": [
+  "00.DAT[93]"
+ ],
+ "pool": 430,
+ "entries": [
+  {
+   "id": "vm093_0001b0",
+   "offset": 432,
+   "ptr": [
+    358
+   ],
+   "jp": "ただでさえ古くなってた吊り橋が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm093_0001de",
+   "offset": 478,
+   "ptr": [
+    366
+   ],
+   "jp": "魔物にやられて落ちたのね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm093_00020c",
+   "offset": 524,
+   "ptr": [
+    380
+   ],
+   "jp": "戻ろうか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

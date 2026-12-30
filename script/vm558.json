@@ -1,0 +1,679 @@
+{
+ "sources": [
+  "00.DAT[558]"
+ ],
+ "pool": 1734,
+ "entries": [
+  {
+   "id": "vm558_0006c8",
+   "offset": 1736,
+   "ptr": [
+    440
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_0006f4",
+   "offset": 1780,
+   "ptr": [
+    468
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000722",
+   "offset": 1826,
+   "ptr": [
+    496
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000748",
+   "offset": 1864,
+   "ptr": [
+    524
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000776",
+   "offset": 1910,
+   "ptr": [
+    554
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_0007a4",
+   "offset": 1956,
+   "ptr": [
+    584
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_0007ca",
+   "offset": 1994,
+   "ptr": [
+    614
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_0007f8",
+   "offset": 2040,
+   "ptr": [
+    726
+   ],
+   "jp": "そういえば‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000812",
+   "offset": 2066,
+   "ptr": [
+    774
+   ],
+   "jp": "ん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_00081a",
+   "offset": 2074,
+   "ptr": [
+    802
+   ],
+   "jp": "ボクの名前‥‥‥ジオレットって名前",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_00084e",
+   "offset": 2126,
+   "ptr": [
+    810
+   ],
+   "jp": "ファルシアさまが名付け親なんですよ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000886",
+   "offset": 2182,
+   "ptr": [
+    826
+   ],
+   "jp": "え！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000890",
+   "offset": 2192,
+   "ptr": [
+    842
+   ],
+   "jp": "母とふたりで、昔、考えたんだそうです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_0008c8",
+   "offset": 2248,
+   "ptr": [
+    868
+   ],
+   "jp": "男の子だったら、絶対にラルク",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_0008f4",
+   "offset": 2292,
+   "ptr": [
+    876
+   ],
+   "jp": "女の子だったら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000914",
+   "offset": 2324,
+   "ptr": [
+    900
+   ],
+   "jp": "シエラか、ジオレット‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_00093c",
+   "offset": 2364,
+   "ptr": [
+    908
+   ],
+   "jp": "それを、母がおぼえていたんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_00096a",
+   "offset": 2410,
+   "ptr": [
+    936
+   ],
+   "jp": "（そうだったのか‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000990",
+   "offset": 2448,
+   "ptr": [
+    956
+   ],
+   "jp": "（そうだったんだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_0009b6",
+   "offset": 2486,
+   "ptr": [
+    996
+   ],
+   "jp": "ファルシアさまが、男の子を産んだって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_0009ee",
+   "offset": 2542,
+   "ptr": [
+    1004
+   ],
+   "jp": "知った時に、母はお祝いの手紙の中で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000a22",
+   "offset": 2594,
+   "ptr": [
+    1020
+   ],
+   "jp": "女の子の名前をもらってもいいか、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000a5a",
+   "offset": 2650,
+   "ptr": [
+    1028
+   ],
+   "jp": "許可をとって、譲り受けたんだそうです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000a92",
+   "offset": 2706,
+   "ptr": [
+    1044
+   ],
+   "jp": "じゃあ‥‥‥名付けの親的には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000abe",
+   "offset": 2750,
+   "ptr": [
+    1052
+   ],
+   "jp": "俺たち、兄妹みたいなもんなんだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000af0",
+   "offset": 2800,
+   "ptr": [
+    1088
+   ],
+   "jp": "あ、もしかして、ボクが「勇者」さまに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000b28",
+   "offset": 2856,
+   "ptr": [
+    1096
+   ],
+   "jp": "撫でられるのが好きなのって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000b5a",
+   "offset": 2906,
+   "ptr": [
+    1112
+   ],
+   "jp": "お兄ちゃんみたいに感じてるからかも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000b92",
+   "offset": 2962,
+   "ptr": [
+    1136
+   ],
+   "jp": "ははっ、なんか‥‥‥照れるな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000bbe",
+   "offset": 3006,
+   "ptr": [
+    1156
+   ],
+   "jp": "ファルシアさまが、赤ちゃんを産んだって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000bf8",
+   "offset": 3064,
+   "ptr": [
+    1164
+   ],
+   "jp": "知った時に、母はお祝いの手紙の中で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000c2c",
+   "offset": 3116,
+   "ptr": [
+    1180
+   ],
+   "jp": "もうひとつの名前をもらっていいか、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000c66",
+   "offset": 3174,
+   "ptr": [
+    1188
+   ],
+   "jp": "許可をとって、譲り受けたんだそうです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000c9e",
+   "offset": 3230,
+   "ptr": [
+    1204
+   ],
+   "jp": "じゃあ‥‥‥名付けの親的には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000cca",
+   "offset": 3274,
+   "ptr": [
+    1212
+   ],
+   "jp": "あたしたち、姉妹みたいなものなんだね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000d02",
+   "offset": 3330,
+   "ptr": [
+    1228
+   ],
+   "jp": "とすると‥‥‥ジオレットが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000d2a",
+   "offset": 3370,
+   "ptr": [
+    1236
+   ],
+   "jp": "お姉ちゃんなのかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000d4a",
+   "offset": 3402,
+   "ptr": [
+    1264
+   ],
+   "jp": "でも、ボクはいつも「勇者」さまに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000d7c",
+   "offset": 3452,
+   "ptr": [
+    1272
+   ],
+   "jp": "撫で撫でされちゃってますし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000dae",
+   "offset": 3502,
+   "ptr": [
+    1296
+   ],
+   "jp": "逆なのかもしれないですよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000dd6",
+   "offset": 3542,
+   "ptr": [
+    1320
+   ],
+   "jp": "うん、どっちにしても‥‥‥照れるね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000e0e",
+   "offset": 3598,
+   "ptr": [
+    1336
+   ],
+   "jp": "そんなわけでして、ボクは余計に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000e3c",
+   "offset": 3644,
+   "ptr": [
+    1344
+   ],
+   "jp": "ファルシアさまに憧れたんですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000e6a",
+   "offset": 3690,
+   "ptr": [
+    1372
+   ],
+   "jp": "逢ったこともない「乙女」からもらった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000ea2",
+   "offset": 3746,
+   "ptr": [
+    1380
+   ],
+   "jp": "すっごい誕生日のプレゼント‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000ed4",
+   "offset": 3796,
+   "ptr": [
+    1396
+   ],
+   "jp": "名前負けしないように、って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000efc",
+   "offset": 3836,
+   "ptr": [
+    1404
+   ],
+   "jp": "おかげで、がんばれたんですから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000f2e",
+   "offset": 3886,
+   "ptr": [
+    1450
+   ],
+   "jp": "うん‥‥‥俺は、あんまり運命とか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000f60",
+   "offset": 3936,
+   "ptr": [
+    1458
+   ],
+   "jp": "信じるのは、好きじゃないんだけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000f94",
+   "offset": 3988,
+   "ptr": [
+    1474
+   ],
+   "jp": "俺とジオレットが、こんなふうに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000fc2",
+   "offset": 4034,
+   "ptr": [
+    1482
+   ],
+   "jp": "「勇者」と「乙女」として出会ったのが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_000ffa",
+   "offset": 4090,
+   "ptr": [
+    1510
+   ],
+   "jp": "うん‥‥‥あたし、あんまり運命とか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_00102e",
+   "offset": 4142,
+   "ptr": [
+    1518
+   ],
+   "jp": "信じるのは、好きじゃないんだけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_001062",
+   "offset": 4194,
+   "ptr": [
+    1534
+   ],
+   "jp": "あたしとジオレットが、こんなふうに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_001096",
+   "offset": 4246,
+   "ptr": [
+    1542
+   ],
+   "jp": "「勇者」と「乙女」として出会ったのが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_0010ce",
+   "offset": 4302,
+   "ptr": [
+    1558
+   ],
+   "jp": "運命だっていうんなら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_0010f6",
+   "offset": 4342,
+   "ptr": [
+    1566
+   ],
+   "jp": "それはそれで、すごいなって思うよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_001128",
+   "offset": 4392,
+   "ptr": [
+    1590
+   ],
+   "jp": "勇者さま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_00113e",
+   "offset": 4414,
+   "ptr": [
+    1618
+   ],
+   "jp": "感謝しないとな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_001158",
+   "offset": 4440,
+   "ptr": [
+    1638
+   ],
+   "jp": "感謝しなくちゃね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm558_001174",
+   "offset": 4468,
+   "ptr": [
+    1674
+   ],
+   "jp": "うんっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

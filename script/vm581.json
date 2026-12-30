@@ -1,0 +1,679 @@
+{
+ "sources": [
+  "00.DAT[581]"
+ ],
+ "pool": 3780,
+ "entries": [
+  {
+   "id": "vm581_000ec6",
+   "offset": 3782,
+   "ptr": [
+    2374
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_000ef2",
+   "offset": 3826,
+   "ptr": [
+    2402
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_000f20",
+   "offset": 3872,
+   "ptr": [
+    2430
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_000f46",
+   "offset": 3910,
+   "ptr": [
+    2458
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_000f74",
+   "offset": 3956,
+   "ptr": [
+    2488
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_000fa2",
+   "offset": 4002,
+   "ptr": [
+    2518
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_000fc8",
+   "offset": 4040,
+   "ptr": [
+    2548
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_000ff6",
+   "offset": 4086,
+   "ptr": [
+    2672
+   ],
+   "jp": "ジオレットってさ、なんかいつも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001024",
+   "offset": 4132,
+   "ptr": [
+    2680
+   ],
+   "jp": "いい匂いさせてるよな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001046",
+   "offset": 4166,
+   "ptr": [
+    2708
+   ],
+   "jp": "ジオレットってさ、なんかいつも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001074",
+   "offset": 4212,
+   "ptr": [
+    2716
+   ],
+   "jp": "いい匂いさせてるよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001096",
+   "offset": 4246,
+   "ptr": [
+    2752
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_00109e",
+   "offset": 4254,
+   "ptr": [
+    2780
+   ],
+   "jp": "落ち着く香りが、ふわぁってさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0010ca",
+   "offset": 4298,
+   "ptr": [
+    2788
+   ],
+   "jp": "もしかして、香水か？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0010ea",
+   "offset": 4330,
+   "ptr": [
+    2808
+   ],
+   "jp": "落ち着く香りが、ふわぁってさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001116",
+   "offset": 4374,
+   "ptr": [
+    2816
+   ],
+   "jp": "もしかして、香水つけてるの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001142",
+   "offset": 4418,
+   "ptr": [
+    2842
+   ],
+   "jp": "‥‥‥あ、ポプリの匂いかも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_00116e",
+   "offset": 4462,
+   "ptr": [
+    2850
+   ],
+   "jp": "自分で作って、身につけてるんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0011a0",
+   "offset": 4512,
+   "ptr": [
+    2866
+   ],
+   "jp": "汗臭かったりすると、恥ずかしいから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0011d4",
+   "offset": 4564,
+   "ptr": [
+    2894
+   ],
+   "jp": "ポプリ？　ああ、あの花を乾かして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001206",
+   "offset": 4614,
+   "ptr": [
+    2902
+   ],
+   "jp": "袋に詰めて作るやつのことか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001238",
+   "offset": 4664,
+   "ptr": [
+    2918
+   ],
+   "jp": "へえ、あれって自分で作れるんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001266",
+   "offset": 4710,
+   "ptr": [
+    2926
+   ],
+   "jp": "知らなかった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001282",
+   "offset": 4738,
+   "ptr": [
+    2946
+   ],
+   "jp": "ポプリ？　ああ、あの花を乾かして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0012b4",
+   "offset": 4788,
+   "ptr": [
+    2954
+   ],
+   "jp": "袋に詰めて作るやつかぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0012e0",
+   "offset": 4832,
+   "ptr": [
+    2970
+   ],
+   "jp": "へえ、あれって自分で作れるんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_00130e",
+   "offset": 4878,
+   "ptr": [
+    2978
+   ],
+   "jp": "知らなかったよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_00132e",
+   "offset": 4910,
+   "ptr": [
+    3006
+   ],
+   "jp": "ちょうどブレンドしようと思ってた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001360",
+   "offset": 4960,
+   "ptr": [
+    3014
+   ],
+   "jp": "ところだし、作るところ見てみます？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001394",
+   "offset": 5012,
+   "ptr": [
+    3050
+   ],
+   "jp": "おお、見たい見たい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0013b4",
+   "offset": 5044,
+   "ptr": [
+    3078
+   ],
+   "jp": "うん、見たい見たい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0013d4",
+   "offset": 5076,
+   "ptr": [
+    3148
+   ],
+   "jp": "こうやって乾かした花を混ぜていって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001408",
+   "offset": 5128,
+   "ptr": [
+    3156
+   ],
+   "jp": "好みの匂いに整えてゆくんですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001436",
+   "offset": 5174,
+   "ptr": [
+    3184
+   ],
+   "jp": "細かいな‥‥‥失敗とかしないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_00146a",
+   "offset": 5226,
+   "ptr": [
+    3204
+   ],
+   "jp": "繊細だなあ‥‥‥失敗とかしないの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_00149e",
+   "offset": 5278,
+   "ptr": [
+    3232
+   ],
+   "jp": "あはは、最初はヘンな匂いのも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0014ca",
+   "offset": 5322,
+   "ptr": [
+    3240
+   ],
+   "jp": "できちゃったりしたんですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0014f6",
+   "offset": 5366,
+   "ptr": [
+    3256
+   ],
+   "jp": "でも、ハーブは昔から身近だったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_00152a",
+   "offset": 5418,
+   "ptr": [
+    3264
+   ],
+   "jp": "お茶にしたり、お風呂に入れたりして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_00155e",
+   "offset": 5470,
+   "ptr": [
+    3280
+   ],
+   "jp": "ちょこちょこ使っちゃってるうちに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001590",
+   "offset": 5520,
+   "ptr": [
+    3288
+   ],
+   "jp": "上手になっていったんですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0015b8",
+   "offset": 5560,
+   "ptr": [
+    3336
+   ],
+   "jp": "さすがは牧場育ち、すごいなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0015e4",
+   "offset": 5604,
+   "ptr": [
+    3362
+   ],
+   "jp": "「教会」のバザーなんかでも、結構",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001616",
+   "offset": 5654,
+   "ptr": [
+    3370
+   ],
+   "jp": "喜んでもらえたりしたんですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001642",
+   "offset": 5698,
+   "ptr": [
+    3386
+   ],
+   "jp": "病気の人の慰めにもなるんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_00166e",
+   "offset": 5742,
+   "ptr": [
+    3394
+   ],
+   "jp": "なにより、気持ちが癒されますから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0016a0",
+   "offset": 5792,
+   "ptr": [
+    3422
+   ],
+   "jp": "治癒の魔法だけじゃないってことか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0016d2",
+   "offset": 5842,
+   "ptr": [
+    3430
+   ],
+   "jp": "うん、ジオレットはたいした聖女だよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001706",
+   "offset": 5894,
+   "ptr": [
+    3450
+   ],
+   "jp": "治癒の魔法だけじゃないってことね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001738",
+   "offset": 5944,
+   "ptr": [
+    3458
+   ],
+   "jp": "うん、ジオレットはたいした聖女だよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_00176c",
+   "offset": 5996,
+   "ptr": [
+    3494
+   ],
+   "jp": "お、おだてないでくださいってばぁ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0017a0",
+   "offset": 6048,
+   "ptr": [
+    3522
+   ],
+   "jp": "うーん、俺も欲しいかも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0017c6",
+   "offset": 6086,
+   "ptr": [
+    3542
+   ],
+   "jp": "うーん、あたしも欲しいなぁ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0017f2",
+   "offset": 6130,
+   "ptr": [
+    3570
+   ],
+   "jp": "じゃあ、今作ってるこれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001814",
+   "offset": 6164,
+   "ptr": [
+    3578
+   ],
+   "jp": "勇者さまにあげますよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001834",
+   "offset": 6196,
+   "ptr": [
+    3594
+   ],
+   "jp": "香りが馴染むまで時間がかかるんで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_001866",
+   "offset": 6246,
+   "ptr": [
+    3602
+   ],
+   "jp": "できたら、お渡ししますね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_00188e",
+   "offset": 6286,
+   "ptr": [
+    3638
+   ],
+   "jp": "ああ、楽しみにしてるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0018b0",
+   "offset": 6320,
+   "ptr": [
+    3666
+   ],
+   "jp": "わぁーい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0018c0",
+   "offset": 6336,
+   "ptr": [
+    3710
+   ],
+   "jp": "あ‥‥‥そーだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm581_0018da",
+   "offset": 6362,
+   "ptr": [
+    3718
+   ],
+   "jp": "うんっ、いいこと思いついちゃった③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

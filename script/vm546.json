@@ -1,0 +1,41 @@
+{
+ "sources": [
+  "00.DAT[546]"
+ ],
+ "pool": 350,
+ "entries": [
+  {
+   "id": "vm546_000160",
+   "offset": 352,
+   "ptr": [
+    274
+   ],
+   "jp": "ほこらはひっそりと静まり返っている",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm546_000194",
+   "offset": 404,
+   "ptr": [
+    290
+   ],
+   "jp": "いくら待っても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm546_0001aa",
+   "offset": 426,
+   "ptr": [
+    298
+   ],
+   "jp": "姫①の声が聞こえることはなかった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

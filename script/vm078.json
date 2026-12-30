@@ -1,0 +1,580 @@
+{
+ "sources": [
+  "00.DAT[78]"
+ ],
+ "pool": 2220,
+ "entries": [
+  {
+   "id": "vm078_0008ae",
+   "offset": 2222,
+   "ptr": [
+    782
+   ],
+   "jp": "とりあえずは‥‥‥片づいた、か",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_0008dc",
+   "offset": 2268,
+   "ptr": [
+    822
+   ],
+   "jp": "お疲れさまです、勇者さま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000902",
+   "offset": 2306,
+   "ptr": [
+    852
+   ],
+   "jp": "ファルシアのほうこそ、ケガはないか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_00093a",
+   "offset": 2362,
+   "ptr": [
+    884
+   ],
+   "jp": "へっちゃらです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000950",
+   "offset": 2384,
+   "ptr": [
+    892
+   ],
+   "jp": "だって、勇者さまが守ってくれたから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000984",
+   "offset": 2436,
+   "ptr": [
+    914
+   ],
+   "jp": "その「勇者さま」って呼び方だけど、できたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_0009c4",
+   "offset": 2500,
+   "ptr": [
+    922
+   ],
+   "jp": "ひかえてくれないかな？　なんていうか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000a04",
+   "offset": 2564,
+   "ptr": [
+    944
+   ],
+   "jp": "まだ、名前負けしてる気がしてるんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000a38",
+   "offset": 2616,
+   "ptr": [
+    952
+   ],
+   "jp": "らしいこと、まだひとつもできちゃいないし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000a76",
+   "offset": 2678,
+   "ptr": [
+    982
+   ],
+   "jp": "そんなことはないです！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000a98",
+   "offset": 2712,
+   "ptr": [
+    990
+   ],
+   "jp": "レインは、立派な勇者さまですよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000aca",
+   "offset": 2762,
+   "ptr": [
+    1012
+   ],
+   "jp": "「姫①の羽衣」を纏う「乙女」の一人である",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000b08",
+   "offset": 2824,
+   "ptr": [
+    1020
+   ],
+   "jp": "私にはわかります　貴方は、間違いなく勇者",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000b46",
+   "offset": 2886,
+   "ptr": [
+    1042
+   ],
+   "jp": "その「虹の剣」で、この世界に平穏をもたらす",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000b86",
+   "offset": 2950,
+   "ptr": [
+    1050
+   ],
+   "jp": "それを助けるのが私たち「乙女」なんですから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000bc6",
+   "offset": 3014,
+   "ptr": [
+    1072
+   ],
+   "jp": "ファルシア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000be0",
+   "offset": 3040,
+   "ptr": [
+    1104
+   ],
+   "jp": "他のお二人だってきっと同じように思ってます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000c20",
+   "offset": 3104,
+   "ptr": [
+    1112
+   ],
+   "jp": "だから、胸を張っていてください‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000c5e",
+   "offset": 3166,
+   "ptr": [
+    1134
+   ],
+   "jp": "そうだな‥‥‥。",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000c78",
+   "offset": 3192,
+   "ptr": [
+    1142
+   ],
+   "jp": "わかったよ、ファルシア。ありがとう。",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000cb0",
+   "offset": 3248,
+   "ptr": [
+    1164
+   ],
+   "jp": "そんな、お礼なんて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000cd6",
+   "offset": 3286,
+   "ptr": [
+    1204
+   ],
+   "jp": "それはそれとして、だ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000cf6",
+   "offset": 3318,
+   "ptr": [
+    1226
+   ],
+   "jp": "薫華は、いったいどこを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000d18",
+   "offset": 3352,
+   "ptr": [
+    1234
+   ],
+   "jp": "ほっつき歩いてるんだ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000d3e",
+   "offset": 3390,
+   "ptr": [
+    1266
+   ],
+   "jp": "あいつがいきなり飛び出していったりするから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000d7e",
+   "offset": 3454,
+   "ptr": [
+    1274
+   ],
+   "jp": "こんな騒動になっているのに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000db0",
+   "offset": 3504,
+   "ptr": [
+    1296
+   ],
+   "jp": "なにやら「気になるニオイがする」って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000de8",
+   "offset": 3560,
+   "ptr": [
+    1304
+   ],
+   "jp": "鼻をひくつかせていたみたいですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000e1c",
+   "offset": 3612,
+   "ptr": [
+    1336
+   ],
+   "jp": "まったく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000e32",
+   "offset": 3634,
+   "ptr": [
+    1402
+   ],
+   "jp": "‥‥‥ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000e46",
+   "offset": 3654,
+   "ptr": [
+    1476
+   ],
+   "jp": "にゃっははははーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000e66",
+   "offset": 3686,
+   "ptr": [
+    1506
+   ],
+   "jp": "大漁、大漁っと♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000e80",
+   "offset": 3712,
+   "ptr": [
+    1514
+   ],
+   "jp": "‥‥‥おりょ？　どしたの？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000eae",
+   "offset": 3758,
+   "ptr": [
+    1556
+   ],
+   "jp": "く、薫華さんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000eca",
+   "offset": 3786,
+   "ptr": [
+    1616
+   ],
+   "jp": "おどかすんじゃない！　まったく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000f02",
+   "offset": 3842,
+   "ptr": [
+    1624
+   ],
+   "jp": "いったい、どこへ行ってたんだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000f34",
+   "offset": 3892,
+   "ptr": [
+    1646
+   ],
+   "jp": "んー、フルーツとりにいってただけだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000f6c",
+   "offset": 3948,
+   "ptr": [
+    1654
+   ],
+   "jp": "いいニオイがぷんぷんしてたから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000f9a",
+   "offset": 3994,
+   "ptr": [
+    1676
+   ],
+   "jp": "ほい、これはおみやげね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000fbc",
+   "offset": 4028,
+   "ptr": [
+    1736
+   ],
+   "jp": "あ、あはははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000fdc",
+   "offset": 4060,
+   "ptr": [
+    1788
+   ],
+   "jp": "（呆れたもんだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_000ffe",
+   "offset": 4094,
+   "ptr": [
+    1852
+   ],
+   "jp": "グギャアアァァッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_00101e",
+   "offset": 4126,
+   "ptr": [
+    1876
+   ],
+   "jp": "ちっ、しつこい連中だ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_00103e",
+   "offset": 4158,
+   "ptr": [
+    1906
+   ],
+   "jp": "レイン、ここは薫華にお任せなのだっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_001076",
+   "offset": 4214,
+   "ptr": [
+    1928
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_00107e",
+   "offset": 4222,
+   "ptr": [
+    1950
+   ],
+   "jp": "薫華のせいで、みんなに迷惑かけちゃった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_0010b8",
+   "offset": 4280,
+   "ptr": [
+    1958
+   ],
+   "jp": "みたいだし‥‥‥そのぶん、がんばるよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_0010f2",
+   "offset": 4338,
+   "ptr": [
+    1990
+   ],
+   "jp": "おめーばんばんじー！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_001112",
+   "offset": 4370,
+   "ptr": [
+    1998
+   ],
+   "jp": "そーゆーことなのだっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_001134",
+   "offset": 4404,
+   "ptr": [
+    2058
+   ],
+   "jp": "なんか、色々と間違ってますけどーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_00116e",
+   "offset": 4462,
+   "ptr": [
+    2128
+   ],
+   "jp": "無茶だけはするなよ、薫華！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm078_001196",
+   "offset": 4502,
+   "ptr": [
+    2170
+   ],
+   "jp": "御意ッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

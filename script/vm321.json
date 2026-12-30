@@ -1,0 +1,459 @@
+{
+ "sources": [
+  "00.DAT[321]"
+ ],
+ "pool": 4758,
+ "entries": [
+  {
+   "id": "vm321_001298",
+   "offset": 4760,
+   "ptr": [
+    3918
+   ],
+   "jp": "よいしょ、よいしょ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0012b8",
+   "offset": 4792,
+   "ptr": [
+    3926
+   ],
+   "jp": "ふぅ‥‥‥もうちょっとで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0012e6",
+   "offset": 4838,
+   "ptr": [
+    3940
+   ],
+   "jp": "お掃除終わり‥‥‥って、あれれ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001318",
+   "offset": 4888,
+   "ptr": [
+    3972
+   ],
+   "jp": "ん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001320",
+   "offset": 4896,
+   "ptr": [
+    4004
+   ],
+   "jp": "なんか、変‥‥‥うにゃにゃにゃ？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001358",
+   "offset": 4952,
+   "ptr": [
+    4088
+   ],
+   "jp": "‥‥‥薫華っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_00136e",
+   "offset": 4974,
+   "ptr": [
+    4148
+   ],
+   "jp": "‥‥‥うにゃ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001384",
+   "offset": 4996,
+   "ptr": [
+    4162
+   ],
+   "jp": "ああ、目がさめたみたいだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0013ac",
+   "offset": 5036,
+   "ptr": [
+    4184
+   ],
+   "jp": "あれ？　夢？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0013c6",
+   "offset": 5062,
+   "ptr": [
+    4198
+   ],
+   "jp": "倒れたのは、夢じゃないよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0013ec",
+   "offset": 5100,
+   "ptr": [
+    4206
+   ],
+   "jp": "自分で気づいてなかったのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001418",
+   "offset": 5144,
+   "ptr": [
+    4220
+   ],
+   "jp": "すごい熱だったんだから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001444",
+   "offset": 5188,
+   "ptr": [
+    4244
+   ],
+   "jp": "そ、そうだったのか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_00146a",
+   "offset": 5226,
+   "ptr": [
+    4252
+   ],
+   "jp": "なんか、もやっとはしてたんだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_00149c",
+   "offset": 5276,
+   "ptr": [
+    4266
+   ],
+   "jp": "あ‥‥‥ご飯の支度しなきゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0014ce",
+   "offset": 5326,
+   "ptr": [
+    4280
+   ],
+   "jp": "いいから、寝てろ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0014e8",
+   "offset": 5352,
+   "ptr": [
+    4288
+   ],
+   "jp": "今日は、俺が作るから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001508",
+   "offset": 5384,
+   "ptr": [
+    4312
+   ],
+   "jp": "うぅ、でも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001522",
+   "offset": 5410,
+   "ptr": [
+    4326
+   ],
+   "jp": "きちんと治さないと、今から",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_00154a",
+   "offset": 5450,
+   "ptr": [
+    4334
+   ],
+   "jp": "お医者さまを呼んできて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_00156c",
+   "offset": 5484,
+   "ptr": [
+    4348
+   ],
+   "jp": "ぶっとい注射、お尻にうってもらうぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0015a4",
+   "offset": 5540,
+   "ptr": [
+    4380
+   ],
+   "jp": "にゃ～っ！？　注射はヤなのだぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0015de",
+   "offset": 5598,
+   "ptr": [
+    4394
+   ],
+   "jp": "なら、おとなしくしてるんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001606",
+   "offset": 5638,
+   "ptr": [
+    4402
+   ],
+   "jp": "早く元気になれるように、な？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001632",
+   "offset": 5682,
+   "ptr": [
+    4426
+   ],
+   "jp": "うにゃ‥‥‥そーするのだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001660",
+   "offset": 5728,
+   "ptr": [
+    4476
+   ],
+   "jp": "いいニオイ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_00167a",
+   "offset": 5754,
+   "ptr": [
+    4490
+   ],
+   "jp": "シスター直伝のぽかぽかミルクスープだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0016b4",
+   "offset": 5812,
+   "ptr": [
+    4498
+   ],
+   "jp": "病気の時、俺もよく食べてたんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0016e2",
+   "offset": 5858,
+   "ptr": [
+    4522
+   ],
+   "jp": "でも‥‥‥熱そう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001704",
+   "offset": 5892,
+   "ptr": [
+    4536
+   ],
+   "jp": "ああ、薫華は猫舌だったっけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_00172c",
+   "offset": 5932,
+   "ptr": [
+    4544
+   ],
+   "jp": "それじゃあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001746",
+   "offset": 5958,
+   "ptr": [
+    4558
+   ],
+   "jp": "ふーふー‥‥‥ほら、あーん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001772",
+   "offset": 6002,
+   "ptr": [
+    4582
+   ],
+   "jp": "‥‥‥あーん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001786",
+   "offset": 6022,
+   "ptr": [
+    4596
+   ],
+   "jp": "どうだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001794",
+   "offset": 6036,
+   "ptr": [
+    4620
+   ],
+   "jp": "しょっぱ甘くって、美味しいのだ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0017c6",
+   "offset": 6086,
+   "ptr": [
+    4628
+   ],
+   "jp": "それに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_0017da",
+   "offset": 6106,
+   "ptr": [
+    4642
+   ],
+   "jp": "レインが食べさせてくれるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001806",
+   "offset": 6150,
+   "ptr": [
+    4650
+   ],
+   "jp": "ふーふーしても、ポカポカなのだ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001838",
+   "offset": 6200,
+   "ptr": [
+    4664
+   ],
+   "jp": "コホン‥‥‥なるだけ食べて、よく寝て",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001870",
+   "offset": 6256,
+   "ptr": [
+    4672
+   ],
+   "jp": "早くよくなるんだぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm321_001890",
+   "offset": 6288,
+   "ptr": [
+    4704
+   ],
+   "jp": "うん‥‥‥あーん③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

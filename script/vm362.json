@@ -1,0 +1,404 @@
+{
+ "sources": [
+  "00.DAT[362]"
+ ],
+ "pool": 4736,
+ "entries": [
+  {
+   "id": "vm362_001282",
+   "offset": 4738,
+   "ptr": [
+    3796
+   ],
+   "jp": "（許されるなら、すこしでも長く‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0012bc",
+   "offset": 4796,
+   "ptr": [
+    3810
+   ],
+   "jp": "（この幸せな日々が、続きますように）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0012f4",
+   "offset": 4852,
+   "ptr": [
+    3888
+   ],
+   "jp": "雨、全然止まないわね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_00131c",
+   "offset": 4892,
+   "ptr": [
+    3910
+   ],
+   "jp": "そうだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_00132a",
+   "offset": 4906,
+   "ptr": [
+    3952
+   ],
+   "jp": "もう、つまんなーい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001346",
+   "offset": 4934,
+   "ptr": [
+    3960
+   ],
+   "jp": "せっかくのデートだったのに～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001372",
+   "offset": 4978,
+   "ptr": [
+    3982
+   ],
+   "jp": "毎日一緒にいても、物足りないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0013a6",
+   "offset": 5030,
+   "ptr": [
+    4004
+   ],
+   "jp": "それとこれとは別なのっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0013cc",
+   "offset": 5068,
+   "ptr": [
+    4012
+   ],
+   "jp": "デートはデートで、別腹なんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0013fe",
+   "offset": 5118,
+   "ptr": [
+    4034
+   ],
+   "jp": "やれやれ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001414",
+   "offset": 5140,
+   "ptr": [
+    4056
+   ],
+   "jp": "じゃあ気晴らしに、部屋で遊ぼうか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001448",
+   "offset": 5192,
+   "ptr": [
+    4088
+   ],
+   "jp": "んじゃ、久しぶりにカードで勝負！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_00147a",
+   "offset": 5242,
+   "ptr": [
+    4096
+   ],
+   "jp": "よく遊んだでしょう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_00149a",
+   "offset": 5274,
+   "ptr": [
+    4118
+   ],
+   "jp": "そういえば、そうだっけか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0014c0",
+   "offset": 5312,
+   "ptr": [
+    4140
+   ],
+   "jp": "（何度もひどい目にあったよな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0014f8",
+   "offset": 5368,
+   "ptr": [
+    4162
+   ],
+   "jp": "何を賭けよっか？　うふふっ、楽しみ～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001532",
+   "offset": 5426,
+   "ptr": [
+    4184
+   ],
+   "jp": "無茶ぶりはカンベンしてくれよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001560",
+   "offset": 5472,
+   "ptr": [
+    4214
+   ],
+   "jp": "じゃあ‥‥‥晩ご飯に、レインの好きな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001598",
+   "offset": 5528,
+   "ptr": [
+    4222
+   ],
+   "jp": "ハンバーグを作るかどうかってことで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0015cc",
+   "offset": 5580,
+   "ptr": [
+    4244
+   ],
+   "jp": "パニーニャが勝った時は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0015f2",
+   "offset": 5618,
+   "ptr": [
+    4276
+   ],
+   "jp": "レインがね、私にずっとお酌してくれるの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_00162c",
+   "offset": 5676,
+   "ptr": [
+    4298
+   ],
+   "jp": "はいはい、どっちにしても飲むんだろ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001660",
+   "offset": 5728,
+   "ptr": [
+    4320
+   ],
+   "jp": "そういうことは言いっこなし！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_00168c",
+   "offset": 5772,
+   "ptr": [
+    4328
+   ],
+   "jp": "それじゃ、始めましょうか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0016b2",
+   "offset": 5810,
+   "ptr": [
+    4386
+   ],
+   "jp": "ここまでは五分か‥‥‥腕をあげたわねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0016ec",
+   "offset": 5868,
+   "ptr": [
+    4408
+   ],
+   "jp": "さんざん鍛えられたからな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001712",
+   "offset": 5906,
+   "ptr": [
+    4416
+   ],
+   "jp": "さ、決着を‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_00172c",
+   "offset": 5932,
+   "ptr": [
+    4448
+   ],
+   "jp": "あ‥‥‥ちょっと待った！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001752",
+   "offset": 5970,
+   "ptr": [
+    4470
+   ],
+   "jp": "どうした？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001762",
+   "offset": 5986,
+   "ptr": [
+    4500
+   ],
+   "jp": "雨、あがったみたい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_00177e",
+   "offset": 6014,
+   "ptr": [
+    4522
+   ],
+   "jp": "あ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001788",
+   "offset": 6024,
+   "ptr": [
+    4588
+   ],
+   "jp": "虹だわ‥‥‥すごくおっきい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0017ba",
+   "offset": 6074,
+   "ptr": [
+    4610
+   ],
+   "jp": "ああ、すごいな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0017da",
+   "offset": 6106,
+   "ptr": [
+    4642
+   ],
+   "jp": "願いごとしましょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_0017f6",
+   "offset": 6134,
+   "ptr": [
+    4650
+   ],
+   "jp": "ほら、レインも！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm362_001810",
+   "offset": 6160,
+   "ptr": [
+    4672
+   ],
+   "jp": "あ、ああ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,569 @@
+{
+ "sources": [
+  "00.DAT[203]"
+ ],
+ "pool": 1372,
+ "entries": [
+  {
+   "id": "vm203_00055e",
+   "offset": 1374,
+   "ptr": [
+    440
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_00058a",
+   "offset": 1418,
+   "ptr": [
+    468
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_0005b8",
+   "offset": 1464,
+   "ptr": [
+    496
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_0005de",
+   "offset": 1502,
+   "ptr": [
+    524
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_00060c",
+   "offset": 1548,
+   "ptr": [
+    554
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_00063a",
+   "offset": 1594,
+   "ptr": [
+    584
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000660",
+   "offset": 1632,
+   "ptr": [
+    614
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_00068e",
+   "offset": 1678,
+   "ptr": [
+    716
+   ],
+   "jp": "パニーニャってさ、「乙女」に選ばれる前から",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_0006ce",
+   "offset": 1742,
+   "ptr": [
+    724
+   ],
+   "jp": "もう魔物たちと戦っていたんだよな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000700",
+   "offset": 1792,
+   "ptr": [
+    738
+   ],
+   "jp": "戦い方とか魔法とか、どこで習ったんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_00073a",
+   "offset": 1850,
+   "ptr": [
+    752
+   ],
+   "jp": "ファルシアは教会で修行してたけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_00076c",
+   "offset": 1900,
+   "ptr": [
+    760
+   ],
+   "jp": "もしかして、君もそうなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000798",
+   "offset": 1944,
+   "ptr": [
+    792
+   ],
+   "jp": "まっさかぁ　規則でがんじがらめの教会",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_0007d0",
+   "offset": 2000,
+   "ptr": [
+    800
+   ],
+   "jp": "なんかに、私がいられるはずないってば♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_00080a",
+   "offset": 2058,
+   "ptr": [
+    814
+   ],
+   "jp": "ああ、それはそうだよな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_00082c",
+   "offset": 2092,
+   "ptr": [
+    838
+   ],
+   "jp": "あ、なんかムカつく",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000848",
+   "offset": 2120,
+   "ptr": [
+    846
+   ],
+   "jp": "かわいくない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000864",
+   "offset": 2148,
+   "ptr": [
+    860
+   ],
+   "jp": "いやいやいや、そんなつもりじゃないって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_00089e",
+   "offset": 2206,
+   "ptr": [
+    874
+   ],
+   "jp": "まあ、事実だからいいですケド‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_0008d2",
+   "offset": 2258,
+   "ptr": [
+    896
+   ],
+   "jp": "戦い方はね、踊りの芸から工夫したのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_00090a",
+   "offset": 2314,
+   "ptr": [
+    904
+   ],
+   "jp": "剣舞とか、道具を使うものだってあるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000944",
+   "offset": 2372,
+   "ptr": [
+    918
+   ],
+   "jp": "我流ってことか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000960",
+   "offset": 2400,
+   "ptr": [
+    932
+   ],
+   "jp": "うーん、そうなるのかしら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000988",
+   "offset": 2440,
+   "ptr": [
+    946
+   ],
+   "jp": "武器の扱い方とか、わからないことは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_0009bc",
+   "offset": 2492,
+   "ptr": [
+    954
+   ],
+   "jp": "さすがに「旅団」の仲間に教わったけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_0009f6",
+   "offset": 2550,
+   "ptr": [
+    968
+   ],
+   "jp": "いや、むしろ、そのほうがすごいって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000a2a",
+   "offset": 2602,
+   "ptr": [
+    976
+   ],
+   "jp": "俺も修行してきたから、よくわかるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000a5e",
+   "offset": 2654,
+   "ptr": [
+    1008
+   ],
+   "jp": "ふふっ、ありがと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000a78",
+   "offset": 2680,
+   "ptr": [
+    1022
+   ],
+   "jp": "「魔法」のほうはねぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000aa0",
+   "offset": 2720,
+   "ptr": [
+    1030
+   ],
+   "jp": "さすがに、独学とはいかなかったなぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000ad4",
+   "offset": 2772,
+   "ptr": [
+    1044
+   ],
+   "jp": "やっぱり、「旅団」の誰かに教わったのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000b12",
+   "offset": 2834,
+   "ptr": [
+    1066
+   ],
+   "jp": "ううん、違うわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000b28",
+   "offset": 2856,
+   "ptr": [
+    1074
+   ],
+   "jp": "私に「魔法」を教えてくれたのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000b56",
+   "offset": 2902,
+   "ptr": [
+    1088
+   ],
+   "jp": "「精霊」たちよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000b6c",
+   "offset": 2924,
+   "ptr": [
+    1102
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000b74",
+   "offset": 2932,
+   "ptr": [
+    1116
+   ],
+   "jp": "信じられないかもしれないけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000ba2",
+   "offset": 2978,
+   "ptr": [
+    1124
+   ],
+   "jp": "私、ちっちゃな頃から",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000bc2",
+   "offset": 3010,
+   "ptr": [
+    1138
+   ],
+   "jp": "目に見えないモノたちを見たり、その声を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000bfc",
+   "offset": 3068,
+   "ptr": [
+    1146
+   ],
+   "jp": "聞くことができたりしちゃったのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000c2e",
+   "offset": 3118,
+   "ptr": [
+    1160
+   ],
+   "jp": "話しても、誰も信じてくれなかったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000c66",
+   "offset": 3174,
+   "ptr": [
+    1168
+   ],
+   "jp": "ずーっと黙っていたんだけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000c92",
+   "offset": 3218,
+   "ptr": [
+    1182
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000ca6",
+   "offset": 3238,
+   "ptr": [
+    1206
+   ],
+   "jp": "気味が悪いとか、おかしな子って思われて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000ce0",
+   "offset": 3296,
+   "ptr": [
+    1214
+   ],
+   "jp": "友達とかも作れなくってさぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000d08",
+   "offset": 3336,
+   "ptr": [
+    1228
+   ],
+   "jp": "さみしくてね‥‥‥だから、余計に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000d3a",
+   "offset": 3386,
+   "ptr": [
+    1236
+   ],
+   "jp": "そっち側の相手と仲良くなっていったの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000d72",
+   "offset": 3442,
+   "ptr": [
+    1258
+   ],
+   "jp": "「魔法」を覚えたのは、その結果よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000da4",
+   "offset": 3492,
+   "ptr": [
+    1272
+   ],
+   "jp": "「精霊」たちは、仲良くなった相手には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000ddc",
+   "offset": 3548,
+   "ptr": [
+    1280
+   ],
+   "jp": "すごく誠実で、骨惜しみをしないから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000e10",
+   "offset": 3600,
+   "ptr": [
+    1302
+   ],
+   "jp": "こうやって、今も助けてもらってるってワケ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm203_000e50",
+   "offset": 3664,
+   "ptr": [
+    1316
+   ],
+   "jp": "なるほどなあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,679 @@
+{
+ "sources": [
+  "00.DAT[590]"
+ ],
+ "pool": 4814,
+ "entries": [
+  {
+   "id": "vm590_0012d0",
+   "offset": 4816,
+   "ptr": [
+    2894
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0012fc",
+   "offset": 4860,
+   "ptr": [
+    2922
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_00132a",
+   "offset": 4906,
+   "ptr": [
+    2950
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001350",
+   "offset": 4944,
+   "ptr": [
+    2978
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_00137e",
+   "offset": 4990,
+   "ptr": [
+    3008
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0013ac",
+   "offset": 5036,
+   "ptr": [
+    3038
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0013d2",
+   "offset": 5074,
+   "ptr": [
+    3068
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001400",
+   "offset": 5120,
+   "ptr": [
+    3180
+   ],
+   "jp": "勇者ちゃん、ちょっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001428",
+   "offset": 5160,
+   "ptr": [
+    3188
+   ],
+   "jp": "脱いでみよっか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001442",
+   "offset": 5186,
+   "ptr": [
+    3212
+   ],
+   "jp": "な、なんでそーなるのっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_00146a",
+   "offset": 5226,
+   "ptr": [
+    3236
+   ],
+   "jp": "戦闘で、背中ケガしてる‥‥‥よね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_00149e",
+   "offset": 5278,
+   "ptr": [
+    3260
+   ],
+   "jp": "あ‥‥‥気づいてたんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0014c4",
+   "offset": 5316,
+   "ptr": [
+    3284
+   ],
+   "jp": "ありがとう、ピア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0014de",
+   "offset": 5342,
+   "ptr": [
+    3292
+   ],
+   "jp": "でも大したことないから、平気だよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001510",
+   "offset": 5392,
+   "ptr": [
+    3316
+   ],
+   "jp": "素人判断は、危険？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_00152c",
+   "offset": 5420,
+   "ptr": [
+    3324
+   ],
+   "jp": "見えないところだし、それに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_00155e",
+   "offset": 5470,
+   "ptr": [
+    3360
+   ],
+   "jp": "キズ跡が残ったら、ピア的にも困る？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001592",
+   "offset": 5522,
+   "ptr": [
+    3376
+   ],
+   "jp": "（なにが、どう困るのかはさておきとして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0015cc",
+   "offset": 5580,
+   "ptr": [
+    3384
+   ],
+   "jp": "　心配かけるのは‥‥‥よくないよね？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001606",
+   "offset": 5638,
+   "ptr": [
+    3408
+   ],
+   "jp": "わかった　それじゃ、診てくれる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001638",
+   "offset": 5688,
+   "ptr": [
+    3442
+   ],
+   "jp": "ん‥‥‥任された？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001654",
+   "offset": 5716,
+   "ptr": [
+    3516
+   ],
+   "jp": "（ピアの手当て、すごく手際よかったな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_00168c",
+   "offset": 5772,
+   "ptr": [
+    3524
+   ],
+   "jp": "　「旅団」で覚えた、って言ってたけど）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0016c6",
+   "offset": 5830,
+   "ptr": [
+    3540
+   ],
+   "jp": "（痛みもとれたし、ぐっすり眠って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0016f8",
+   "offset": 5880,
+   "ptr": [
+    3548
+   ],
+   "jp": "　早く治さなくっちゃ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001724",
+   "offset": 5924,
+   "ptr": [
+    3572
+   ],
+   "jp": "おやすみなさーい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001740",
+   "offset": 5952,
+   "ptr": [
+    3664
+   ],
+   "jp": "では‥‥‥精密検査を開始します？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001772",
+   "offset": 6002,
+   "ptr": [
+    3688
+   ],
+   "jp": "へ？　‥‥‥って、なにコレ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0017a0",
+   "offset": 6048,
+   "ptr": [
+    3696
+   ],
+   "jp": "なんで、あたし拘束されてんのっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0017d4",
+   "offset": 6100,
+   "ptr": [
+    3720
+   ],
+   "jp": "患者が暴れないよう‥‥‥固定は基本？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_00180c",
+   "offset": 6156,
+   "ptr": [
+    3744
+   ],
+   "jp": "患者って‥‥‥ピア、冗談はやめてよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001840",
+   "offset": 6208,
+   "ptr": [
+    3752
+   ],
+   "jp": "ホントに怒るよっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001860",
+   "offset": 6240,
+   "ptr": [
+    3788
+   ],
+   "jp": "ピアではない‥‥‥ピア先生である？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001894",
+   "offset": 6292,
+   "ptr": [
+    3812
+   ],
+   "jp": "は？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0018a2",
+   "offset": 6306,
+   "ptr": [
+    3846
+   ],
+   "jp": "今日の患者は‥‥‥勇者ちゃん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0018d0",
+   "offset": 6352,
+   "ptr": [
+    3854
+   ],
+   "jp": "では、さっそく触診から‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0018fc",
+   "offset": 6396,
+   "ptr": [
+    3890
+   ],
+   "jp": "ちょ！？　や、あははははっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_00192a",
+   "offset": 6442,
+   "ptr": [
+    3898
+   ],
+   "jp": "く、くすぐったいってばぁ‥‥‥！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_00195e",
+   "offset": 6494,
+   "ptr": [
+    3934
+   ],
+   "jp": "‥‥‥こちょこちょ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_00197e",
+   "offset": 6526,
+   "ptr": [
+    3958
+   ],
+   "jp": "や、やめっ、は‥‥‥あ、あぁっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0019b2",
+   "offset": 6578,
+   "ptr": [
+    3992
+   ],
+   "jp": "感度良好‥‥‥より複雑な術式へ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_0019ea",
+   "offset": 6634,
+   "ptr": [
+    4016
+   ],
+   "jp": "ちょっ、ダメぇ‥‥‥や、やだぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001a24",
+   "offset": 6692,
+   "ptr": [
+    4052
+   ],
+   "jp": "ふむ‥‥‥これは「解剖」の必要あり？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001a5c",
+   "offset": 6748,
+   "ptr": [
+    4076
+   ],
+   "jp": "え～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001a6c",
+   "offset": 6764,
+   "ptr": [
+    4112
+   ],
+   "jp": "ひん剥いて、すっぽんぽんにして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001a9a",
+   "offset": 6810,
+   "ptr": [
+    4120
+   ],
+   "jp": "それから‥‥‥うふふふふふ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001ac6",
+   "offset": 6854,
+   "ptr": [
+    4206
+   ],
+   "jp": "ちょ、ちょっと待ってえぇ～っ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001afe",
+   "offset": 6910,
+   "ptr": [
+    4324
+   ],
+   "jp": "はぁっ、はぁっ、はぁっ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001b2a",
+   "offset": 6954,
+   "ptr": [
+    4352
+   ],
+   "jp": "（よかった‥‥‥夢で‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001b52",
+   "offset": 6994,
+   "ptr": [
+    4360
+   ],
+   "jp": "　帰って、これなくなるトコだったよぉ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001b8c",
+   "offset": 7052,
+   "ptr": [
+    4384
+   ],
+   "jp": "ううっ、はずかしい‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001bb4",
+   "offset": 7092,
+   "ptr": [
+    4484
+   ],
+   "jp": "勇者ちゃん‥‥‥おはよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001bda",
+   "offset": 7130,
+   "ptr": [
+    4520
+   ],
+   "jp": "ぴ‥‥‥ピア先生っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001bfc",
+   "offset": 7164,
+   "ptr": [
+    4546
+   ],
+   "jp": "？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001c06",
+   "offset": 7174,
+   "ptr": [
+    4582
+   ],
+   "jp": "ど、どこも悪くないですからっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001c38",
+   "offset": 7224,
+   "ptr": [
+    4590
+   ],
+   "jp": "精密検査は、結構ですから‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001c6a",
+   "offset": 7274,
+   "ptr": [
+    4626
+   ],
+   "jp": "じゃあ、そういうことでっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001c92",
+   "offset": 7314,
+   "ptr": [
+    4676
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001ca6",
+   "offset": 7334,
+   "ptr": [
+    4710
+   ],
+   "jp": "ふむ‥‥‥成功で、失敗？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001ccc",
+   "offset": 7372,
+   "ptr": [
+    4718
+   ],
+   "jp": "あとは‥‥‥記憶の消去だけ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm590_001cf8",
+   "offset": 7416,
+   "ptr": [
+    4754
+   ],
+   "jp": "うふふふふふふ‥‥‥③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

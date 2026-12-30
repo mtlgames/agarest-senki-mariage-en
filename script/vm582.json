@@ -1,0 +1,734 @@
+{
+ "sources": [
+  "00.DAT[582]"
+ ],
+ "pool": 2238,
+ "entries": [
+  {
+   "id": "vm582_0008c0",
+   "offset": 2240,
+   "ptr": [
+    562
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_0008ec",
+   "offset": 2284,
+   "ptr": [
+    590
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_00091a",
+   "offset": 2330,
+   "ptr": [
+    618
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000940",
+   "offset": 2368,
+   "ptr": [
+    646
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_00096e",
+   "offset": 2414,
+   "ptr": [
+    676
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_00099c",
+   "offset": 2460,
+   "ptr": [
+    706
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_0009c2",
+   "offset": 2498,
+   "ptr": [
+    736
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_0009f0",
+   "offset": 2544,
+   "ptr": [
+    850
+   ],
+   "jp": "あ、勇者さま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000a0c",
+   "offset": 2572,
+   "ptr": [
+    858
+   ],
+   "jp": "目の下、クマさんできてますよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000a3a",
+   "offset": 2618,
+   "ptr": [
+    886
+   ],
+   "jp": "げ！？　最近、疲れがとれないとは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000a6c",
+   "offset": 2668,
+   "ptr": [
+    894
+   ],
+   "jp": "思ってたけど、そこまでとは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000a9e",
+   "offset": 2718,
+   "ptr": [
+    914
+   ],
+   "jp": "やだっ！？　最近、疲れがとれないとは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000ad6",
+   "offset": 2774,
+   "ptr": [
+    922
+   ],
+   "jp": "思ってたけど、そこまでとは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000b08",
+   "offset": 2824,
+   "ptr": [
+    948
+   ],
+   "jp": "んー、マッサージとかどうでしょう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000b3c",
+   "offset": 2876,
+   "ptr": [
+    956
+   ],
+   "jp": "足つぼマッサージ、ボク上手なんですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000b74",
+   "offset": 2932,
+   "ptr": [
+    984
+   ],
+   "jp": "へえ‥‥‥じゃあ、頼めるか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000ba0",
+   "offset": 2976,
+   "ptr": [
+    1004
+   ],
+   "jp": "へえ‥‥‥じゃあ、頼もうかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000bce",
+   "offset": 3022,
+   "ptr": [
+    1028
+   ],
+   "jp": "お任せくださいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000bea",
+   "offset": 3050,
+   "ptr": [
+    1092
+   ],
+   "jp": "まずは、ここ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000c06",
+   "offset": 3078,
+   "ptr": [
+    1128
+   ],
+   "jp": "うっ！？　いたたたたっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000c2e",
+   "offset": 3118,
+   "ptr": [
+    1148
+   ],
+   "jp": "あー、胃が弱ってますねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000c54",
+   "offset": 3156,
+   "ptr": [
+    1156
+   ],
+   "jp": "勇者さま、心当たりは？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000c76",
+   "offset": 3190,
+   "ptr": [
+    1184
+   ],
+   "jp": "ぴ、ピア特製‥‥‥栄養ドリンク‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000cb0",
+   "offset": 3248,
+   "ptr": [
+    1204
+   ],
+   "jp": "け、ケーキをこっそり‥‥‥１ホール‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000cf0",
+   "offset": 3312,
+   "ptr": [
+    1232
+   ],
+   "jp": "効きますけど、アレは劇薬ですから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000d22",
+   "offset": 3362,
+   "ptr": [
+    1240
+   ],
+   "jp": "あんまり、オススメしません",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000d4a",
+   "offset": 3402,
+   "ptr": [
+    1266
+   ],
+   "jp": "あとで、ボクが消化がよくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000d72",
+   "offset": 3442,
+   "ptr": [
+    1274
+   ],
+   "jp": "栄養あるものを作ってあげますね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000da0",
+   "offset": 3488,
+   "ptr": [
+    1294
+   ],
+   "jp": "気持ちはわかりますけど、女子にとっては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000dda",
+   "offset": 3546,
+   "ptr": [
+    1302
+   ],
+   "jp": "劇薬ですから、ほどほどにしてください",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000e12",
+   "offset": 3602,
+   "ptr": [
+    1328
+   ],
+   "jp": "あとで、体重計見て‥‥‥泣きますよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000e4a",
+   "offset": 3658,
+   "ptr": [
+    1364
+   ],
+   "jp": "あ、ありが‥‥‥ッがああァっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000e7c",
+   "offset": 3708,
+   "ptr": [
+    1392
+   ],
+   "jp": "ひぐ‥‥‥い、今っ‥‥‥泣きそう‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000eba",
+   "offset": 3770,
+   "ptr": [
+    1428
+   ],
+   "jp": "目も疲れてますねえ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000ee0",
+   "offset": 3808,
+   "ptr": [
+    1436
+   ],
+   "jp": "夜更かしはダメなんだけどなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000f0c",
+   "offset": 3852,
+   "ptr": [
+    1452
+   ],
+   "jp": "そ、そんなことまで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000f32",
+   "offset": 3890,
+   "ptr": [
+    1480
+   ],
+   "jp": "ばっちり、お見通しです‥‥‥てりゃ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000f6a",
+   "offset": 3946,
+   "ptr": [
+    1528
+   ],
+   "jp": "がぎぐぐげごおぉ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000f90",
+   "offset": 3984,
+   "ptr": [
+    1548
+   ],
+   "jp": "ひゃあぁっ！？　かんにんしてぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000fca",
+   "offset": 4042,
+   "ptr": [
+    1588
+   ],
+   "jp": "姿勢がよくないです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_000fe6",
+   "offset": 4070,
+   "ptr": [
+    1596
+   ],
+   "jp": "背骨、悲鳴をあげてますよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_00100e",
+   "offset": 4110,
+   "ptr": [
+    1644
+   ],
+   "jp": "うごるがぁッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_001028",
+   "offset": 4136,
+   "ptr": [
+    1672
+   ],
+   "jp": "は、はひ‥‥‥っ、あぐぅ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_001060",
+   "offset": 4192,
+   "ptr": [
+    1708
+   ],
+   "jp": "ここもダメ！　ああもう、ほら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_00108c",
+   "offset": 4236,
+   "ptr": [
+    1716
+   ],
+   "jp": "ここも‥‥‥ここも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_0010b2",
+   "offset": 4274,
+   "ptr": [
+    1764
+   ],
+   "jp": "ひぎぃっ！？　ひぎいいぃ～ッ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_0010ea",
+   "offset": 4330,
+   "ptr": [
+    1792
+   ],
+   "jp": "いたい！？　いたい！？　いたい～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_001124",
+   "offset": 4388,
+   "ptr": [
+    1800
+   ],
+   "jp": "もぉ‥‥‥死んじゃうぅ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_001152",
+   "offset": 4434,
+   "ptr": [
+    1866
+   ],
+   "jp": "ジオレット‥‥‥容赦ねぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_001180",
+   "offset": 4480,
+   "ptr": [
+    1894
+   ],
+   "jp": "ううっ、すごく痛かったぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_0011ae",
+   "offset": 4526,
+   "ptr": [
+    1902
+   ],
+   "jp": "ジオレットの‥‥‥イジワルぅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_0011e2",
+   "offset": 4578,
+   "ptr": [
+    1918
+   ],
+   "jp": "意地悪でやったんじゃないんですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_001214",
+   "offset": 4628,
+   "ptr": [
+    1926
+   ],
+   "jp": "ほら、起きてみてください？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_00123c",
+   "offset": 4668,
+   "ptr": [
+    1962
+   ],
+   "jp": "お‥‥‥おおっ、身体が軽いっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_00126a",
+   "offset": 4714,
+   "ptr": [
+    1978
+   ],
+   "jp": "ありがとな、ジオレット",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_00128c",
+   "offset": 4748,
+   "ptr": [
+    1986
+   ],
+   "jp": "本当にラクになったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_0012ac",
+   "offset": 4780,
+   "ptr": [
+    2014
+   ],
+   "jp": "あ‥‥‥あれれっ、身体が軽いっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_0012de",
+   "offset": 4830,
+   "ptr": [
+    2030
+   ],
+   "jp": "ありがとね、ジオレット",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_001300",
+   "offset": 4864,
+   "ptr": [
+    2038
+   ],
+   "jp": "本当にラクになったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_001320",
+   "offset": 4896,
+   "ptr": [
+    2074
+   ],
+   "jp": "えへへ、疲れがたまってきたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_00134c",
+   "offset": 4940,
+   "ptr": [
+    2082
+   ],
+   "jp": "すぐ、ボクに言ってくださいね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_00137a",
+   "offset": 4986,
+   "ptr": [
+    2098
+   ],
+   "jp": "愛情こめて、ぎゅ～って治しますから③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_0013b2",
+   "offset": 5042,
+   "ptr": [
+    2134
+   ],
+   "jp": "あはは‥‥‥勇気が要るけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_0013e4",
+   "offset": 5092,
+   "ptr": [
+    2142
+   ],
+   "jp": "その時にはよろしくな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_001404",
+   "offset": 5124,
+   "ptr": [
+    2170
+   ],
+   "jp": "あはは‥‥‥勇気が要るけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm582_00142c",
+   "offset": 5164,
+   "ptr": [
+    2178
+   ],
+   "jp": "その時には、お手柔らかにね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

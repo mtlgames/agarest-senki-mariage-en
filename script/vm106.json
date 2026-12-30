@@ -1,0 +1,756 @@
+{
+ "sources": [
+  "00.DAT[106]"
+ ],
+ "pool": 3850,
+ "entries": [
+  {
+   "id": "vm106_000f0c",
+   "offset": 3852,
+   "ptr": [
+    1486
+   ],
+   "jp": "（ほう？　貴様らがそうなのか‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_000f44",
+   "offset": 3908,
+   "ptr": [
+    1532
+   ],
+   "jp": "‥‥‥ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_000f58",
+   "offset": 3928,
+   "ptr": [
+    1574
+   ],
+   "jp": "な、なんなのだっ　今の声！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_000f84",
+   "offset": 3972,
+   "ptr": [
+    1634
+   ],
+   "jp": "気をつけてください　今までの魔物とは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_000fbc",
+   "offset": 4028,
+   "ptr": [
+    1642
+   ],
+   "jp": "比べものにならない邪悪な気配が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_000ff4",
+   "offset": 4084,
+   "ptr": [
+    1664
+   ],
+   "jp": "近づいてきます！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_00100e",
+   "offset": 4110,
+   "ptr": [
+    1712
+   ],
+   "jp": "お初にお目にかかる　当代の「勇者」よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001046",
+   "offset": 4166,
+   "ptr": [
+    1720
+   ],
+   "jp": "そして、「乙女」たちよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001072",
+   "offset": 4210,
+   "ptr": [
+    1766
+   ],
+   "jp": "この威圧感‥‥‥まさか‥‥‥！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0010a4",
+   "offset": 4260,
+   "ptr": [
+    1788
+   ],
+   "jp": "クフフフ、そうとも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0010ca",
+   "offset": 4298,
+   "ptr": [
+    1814
+   ],
+   "jp": "我こそが「魔①エクリプス」",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0010f2",
+   "offset": 4338,
+   "ptr": [
+    1822
+   ],
+   "jp": "貴様らにとっての‥‥‥怨敵よ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001120",
+   "offset": 4384,
+   "ptr": [
+    1884
+   ],
+   "jp": "（こいつが、魔①‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001142",
+   "offset": 4418,
+   "ptr": [
+    1892
+   ],
+   "jp": "　エクリプス‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001162",
+   "offset": 4450,
+   "ptr": [
+    1952
+   ],
+   "jp": "な、なんなのだっ、いきなり出てきて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001196",
+   "offset": 4502,
+   "ptr": [
+    1960
+   ],
+   "jp": "エラそーにっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0011b0",
+   "offset": 4528,
+   "ptr": [
+    1982
+   ],
+   "jp": "お前なんか‥‥‥こうだぁーっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0011e2",
+   "offset": 4578,
+   "ptr": [
+    2146
+   ],
+   "jp": "うにゃああぁっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0011fe",
+   "offset": 4606,
+   "ptr": [
+    2220
+   ],
+   "jp": "く、薫華さんっ　だいじょうぶですか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001238",
+   "offset": 4664,
+   "ptr": [
+    2272
+   ],
+   "jp": "うーん、て‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001254",
+   "offset": 4692,
+   "ptr": [
+    2280
+   ],
+   "jp": "手応えがにゃい？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001274",
+   "offset": 4724,
+   "ptr": [
+    2332
+   ],
+   "jp": "バカめが　虚像と実体の区別もつかぬか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0012ac",
+   "offset": 4780,
+   "ptr": [
+    2356
+   ],
+   "jp": "その程度では、我がじかに手をくださずとも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0012ea",
+   "offset": 4842,
+   "ptr": [
+    2392
+   ],
+   "jp": "‥‥‥こやつで充分よッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001312",
+   "offset": 4882,
+   "ptr": [
+    2612
+   ],
+   "jp": "キャおオおオおオぉォぉォ‥‥‥ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_00134a",
+   "offset": 4938,
+   "ptr": [
+    2678
+   ],
+   "jp": "なんなのよ、コイツ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001370",
+   "offset": 4976,
+   "ptr": [
+    2686
+   ],
+   "jp": "今までの魔物たちとは、明らかに違う‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0013ae",
+   "offset": 5038,
+   "ptr": [
+    2718
+   ],
+   "jp": "悪意の波動が‥‥‥すごすぎる‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0013e6",
+   "offset": 5094,
+   "ptr": [
+    2726
+   ],
+   "jp": "ううう‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0013fc",
+   "offset": 5116,
+   "ptr": [
+    2770
+   ],
+   "jp": "しっかりして、パニーニャ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001428",
+   "offset": 5160,
+   "ptr": [
+    2828
+   ],
+   "jp": "あの魔物は、それ自体が怨念の塊です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_00145c",
+   "offset": 5212,
+   "ptr": [
+    2870
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001464",
+   "offset": 5220,
+   "ptr": [
+    2892
+   ],
+   "jp": "私にはわかるの‥‥‥わかってしまったの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_00149e",
+   "offset": 5278,
+   "ptr": [
+    2914
+   ],
+   "jp": "魔①やその手先たちによって殺された",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0014d2",
+   "offset": 5330,
+   "ptr": [
+    2922
+   ],
+   "jp": "人々の無念や、怒り、恨み‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001500",
+   "offset": 5376,
+   "ptr": [
+    2944
+   ],
+   "jp": "あれは、そういったものを寄せ集めて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001534",
+   "offset": 5428,
+   "ptr": [
+    2952
+   ],
+   "jp": "産み出された、邪悪で哀しい存在なんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_00156e",
+   "offset": 5486,
+   "ptr": [
+    2984
+   ],
+   "jp": "なんだって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001584",
+   "offset": 5508,
+   "ptr": [
+    3034
+   ],
+   "jp": "クククッ、そのとおりよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0015a6",
+   "offset": 5542,
+   "ptr": [
+    3042
+   ],
+   "jp": "こやつは、並の魔物ではないぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0015d2",
+   "offset": 5586,
+   "ptr": [
+    3066
+   ],
+   "jp": "身の程知らずにも、我に楯突いた者共の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_00160a",
+   "offset": 5642,
+   "ptr": [
+    3074
+   ],
+   "jp": "魂から、我が創りあげた「尖兵」よ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_00163e",
+   "offset": 5694,
+   "ptr": [
+    3110
+   ],
+   "jp": "ふははははっ！　死してなお、こうして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001676",
+   "offset": 5750,
+   "ptr": [
+    3118
+   ],
+   "jp": "我が下僕として働き続けているのさァ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0016b0",
+   "offset": 5808,
+   "ptr": [
+    3186
+   ],
+   "jp": "なんて、ひどいことを‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0016dc",
+   "offset": 5852,
+   "ptr": [
+    3230
+   ],
+   "jp": "なるほどね‥‥‥道理で精神的に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_00170a",
+   "offset": 5898,
+   "ptr": [
+    3238
+   ],
+   "jp": "きっついワケだわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001724",
+   "offset": 5924,
+   "ptr": [
+    3302
+   ],
+   "jp": "だいじょうぶなのか、パニーニャ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001756",
+   "offset": 5974,
+   "ptr": [
+    3332
+   ],
+   "jp": "ちょっと毒気に当てられただけよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001784",
+   "offset": 6020,
+   "ptr": [
+    3340
+   ],
+   "jp": "わかっていれば、対抗はできるわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0017b2",
+   "offset": 6066,
+   "ptr": [
+    3372
+   ],
+   "jp": "それに、こんなヤツを前にして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0017de",
+   "offset": 6110,
+   "ptr": [
+    3380
+   ],
+   "jp": "黙って寝てるなんて、生理的に無理！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001812",
+   "offset": 6162,
+   "ptr": [
+    3440
+   ],
+   "jp": "そうなのだ！　薫華たちがなんとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001844",
+   "offset": 6212,
+   "ptr": [
+    3448
+   ],
+   "jp": "してあげなかったら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_00186a",
+   "offset": 6250,
+   "ptr": [
+    3470
+   ],
+   "jp": "うおオおオぉんっ！　オぉオぉオ‥‥‥ッ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0018a4",
+   "offset": 6308,
+   "ptr": [
+    3478
+   ],
+   "jp": "ギャオオオぉぉぅオォォォ‥‥‥っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0018dc",
+   "offset": 6364,
+   "ptr": [
+    3512
+   ],
+   "jp": "魔物にされちゃったあの人たちは、ずっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001916",
+   "offset": 6422,
+   "ptr": [
+    3520
+   ],
+   "jp": "泣き続けてなくちゃならないのだっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_00194a",
+   "offset": 6474,
+   "ptr": [
+    3550
+   ],
+   "jp": "そうだな　うん、薫華の言うとおりだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_00197e",
+   "offset": 6526,
+   "ptr": [
+    3582
+   ],
+   "jp": "あいつを倒そう！　倒して‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0019ac",
+   "offset": 6572,
+   "ptr": [
+    3590
+   ],
+   "jp": "せめて、魂だけでも解放してやるんだ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_0019e6",
+   "offset": 6630,
+   "ptr": [
+    3622
+   ],
+   "jp": "はいっ、勇者さま！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001a02",
+   "offset": 6658,
+   "ptr": [
+    3630
+   ],
+   "jp": "乙女たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001a10",
+   "offset": 6672,
+   "ptr": [
+    3722
+   ],
+   "jp": "見せてみろ？　貴様らが真に、我の脅威と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001a4a",
+   "offset": 6730,
+   "ptr": [
+    3730
+   ],
+   "jp": "なり得るだけの存在なのかを‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001a7c",
+   "offset": 6780,
+   "ptr": [
+    3754
+   ],
+   "jp": "我が創りし「尖兵」が一柱",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001aa2",
+   "offset": 6818,
+   "ptr": [
+    3762
+   ],
+   "jp": "「恨みのルグレ」を相手どり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm106_001aca",
+   "offset": 6858,
+   "ptr": [
+    3798
+   ],
+   "jp": "証明してみせよッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

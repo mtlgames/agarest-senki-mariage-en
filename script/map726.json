@@ -1,0 +1,74 @@
+{
+ "sources": [
+  "02.DAT[726][0]"
+ ],
+ "pool": 4228,
+ "entries": [
+  {
+   "id": "map726_001084",
+   "offset": 4228,
+   "ptr": [
+    180
+   ],
+   "jp": "ラスタ・バレー・南",
+   "en": "",
+   "box": "map726_area",
+   "status": "todo"
+  },
+  {
+   "id": "map726_0010a0",
+   "offset": 4256,
+   "ptr": [
+    2116
+   ],
+   "jp": "エリア2へ",
+   "en": "",
+   "box": "map726_area",
+   "status": "todo"
+  },
+  {
+   "id": "map726_0010ae",
+   "offset": 4270,
+   "ptr": [
+    2292
+   ],
+   "jp": "エリア1へ",
+   "en": "",
+   "box": "map726_area",
+   "status": "todo"
+  },
+  {
+   "id": "map726_0010bc",
+   "offset": 4284,
+   "ptr": [
+    2644
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map726_area",
+   "status": "todo"
+  },
+  {
+   "id": "map726_0010c9",
+   "offset": 4297,
+   "ptr": [
+    3876
+   ],
+   "jp": "ラスタ・バレー・北",
+   "en": "",
+   "box": "map726_area",
+   "status": "todo"
+  },
+  {
+   "id": "map726_0010e5",
+   "offset": 4325,
+   "ptr": [
+    4052
+   ],
+   "jp": "ラスタ・バレー・西",
+   "en": "",
+   "box": "map726_area",
+   "status": "todo"
+  }
+ ]
+}

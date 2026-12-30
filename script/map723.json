@@ -1,0 +1,690 @@
+{
+ "sources": [
+  "02.DAT[723][0]"
+ ],
+ "pool": 14436,
+ "entries": [
+  {
+   "id": "map723_003864",
+   "offset": 14436,
+   "ptr": [
+    180
+   ],
+   "jp": "アルコル",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003871",
+   "offset": 14449,
+   "ptr": [
+    356
+   ],
+   "jp": "うたたねの森",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003884",
+   "offset": 14468,
+   "ptr": [
+    400
+   ],
+   "jp": "うたたねの森・西",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_00389d",
+   "offset": 14493,
+   "ptr": [
+    412
+   ],
+   "jp": "うたたねの森・東",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_0038b6",
+   "offset": 14518,
+   "ptr": [
+    532
+   ],
+   "jp": "ドゥーベ",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_0038c3",
+   "offset": 14531,
+   "ptr": [
+    708
+   ],
+   "jp": "奈落の顎",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_0038d0",
+   "offset": 14544,
+   "ptr": [
+    752
+   ],
+   "jp": "アギトの入り口",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_0038e6",
+   "offset": 14566,
+   "ptr": [
+    884
+   ],
+   "jp": "ラスタ・バレー",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_0038fc",
+   "offset": 14588,
+   "ptr": [
+    928
+   ],
+   "jp": "ラスタ・バレー・南",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003918",
+   "offset": 14616,
+   "ptr": [
+    940
+   ],
+   "jp": "ラスタ・バレー・北",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003934",
+   "offset": 14644,
+   "ptr": [
+    952
+   ],
+   "jp": "ラスタ・バレー・西",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003950",
+   "offset": 14672,
+   "ptr": [
+    1060
+   ],
+   "jp": "メラク",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_00395a",
+   "offset": 14682,
+   "ptr": [
+    1236
+   ],
+   "jp": "メルネ湖沼",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_00396a",
+   "offset": 14698,
+   "ptr": [
+    1280
+   ],
+   "jp": "メルネ湖沼・西",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003980",
+   "offset": 14720,
+   "ptr": [
+    1292
+   ],
+   "jp": "メルネ湖沼・東",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003996",
+   "offset": 14742,
+   "ptr": [
+    1412
+   ],
+   "jp": "ズーラ砂漠",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_0039a6",
+   "offset": 14758,
+   "ptr": [
+    1456
+   ],
+   "jp": "ズーラ砂漠・南",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_0039bc",
+   "offset": 14780,
+   "ptr": [
+    1468
+   ],
+   "jp": "ズーラ砂漠・北",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_0039d2",
+   "offset": 14802,
+   "ptr": [
+    1588
+   ],
+   "jp": "フェクダ",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_0039df",
+   "offset": 14815,
+   "ptr": [
+    1764
+   ],
+   "jp": "ラウエア山",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_0039ef",
+   "offset": 14831,
+   "ptr": [
+    1808
+   ],
+   "jp": "ラウエア山麓",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003a02",
+   "offset": 14850,
+   "ptr": [
+    1940
+   ],
+   "jp": "堕ちたる聖域",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003a15",
+   "offset": 14869,
+   "ptr": [
+    1984
+   ],
+   "jp": "聖域の入り口",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003a28",
+   "offset": 14888,
+   "ptr": [
+    1996
+   ],
+   "jp": "玉座への扉",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003a38",
+   "offset": 14904,
+   "ptr": [
+    2008
+   ],
+   "jp": "ゆりかごに続く扉",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003a51",
+   "offset": 14929,
+   "ptr": [
+    2116
+   ],
+   "jp": "怨望の玉座",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003a61",
+   "offset": 14945,
+   "ptr": [
+    2160
+   ],
+   "jp": "怨望の扉",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003a6e",
+   "offset": 14958,
+   "ptr": [
+    2292
+   ],
+   "jp": "メグレス",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003a7b",
+   "offset": 14971,
+   "ptr": [
+    2468
+   ],
+   "jp": "虹織の神殿",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003a8b",
+   "offset": 14987,
+   "ptr": [
+    2512
+   ],
+   "jp": "神殿入り口",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003a9b",
+   "offset": 15003,
+   "ptr": [
+    2644
+   ],
+   "jp": "クリーユの森",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003aae",
+   "offset": 15022,
+   "ptr": [
+    2688
+   ],
+   "jp": "クリーユの森・南",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003ac7",
+   "offset": 15047,
+   "ptr": [
+    2700
+   ],
+   "jp": "クリーユの森・北",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003ae0",
+   "offset": 15072,
+   "ptr": [
+    2820
+   ],
+   "jp": "アリオト",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003aed",
+   "offset": 15085,
+   "ptr": [
+    2996
+   ],
+   "jp": "ゲデヒト台地",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003b00",
+   "offset": 15104,
+   "ptr": [
+    3040
+   ],
+   "jp": "ゲデヒト台地入り口",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003b1c",
+   "offset": 15132,
+   "ptr": [
+    3172
+   ],
+   "jp": "ベルデ岩洞",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003b2c",
+   "offset": 15148,
+   "ptr": [
+    3216
+   ],
+   "jp": "ベルデ岩洞・東",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003b42",
+   "offset": 15170,
+   "ptr": [
+    3228
+   ],
+   "jp": "ベルデ岩洞・西",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003b58",
+   "offset": 15192,
+   "ptr": [
+    3348
+   ],
+   "jp": "ミザール",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003b65",
+   "offset": 15205,
+   "ptr": [
+    3524
+   ],
+   "jp": "槍氷連峰",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003b72",
+   "offset": 15218,
+   "ptr": [
+    3568
+   ],
+   "jp": "槍氷連峰麓",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003b82",
+   "offset": 15234,
+   "ptr": [
+    3700
+   ],
+   "jp": "星の岩棚",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003b8f",
+   "offset": 15247,
+   "ptr": [
+    3744
+   ],
+   "jp": "星の岩棚・南",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003ba2",
+   "offset": 15266,
+   "ptr": [
+    3756
+   ],
+   "jp": "星の岩棚・北",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003bb5",
+   "offset": 15285,
+   "ptr": [
+    3876
+   ],
+   "jp": "ゲルシア樹海",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003bc8",
+   "offset": 15304,
+   "ptr": [
+    3920
+   ],
+   "jp": "ゲルシア樹海・南",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003be1",
+   "offset": 15329,
+   "ptr": [
+    3932
+   ],
+   "jp": "ゲルシア樹海・北",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003bfa",
+   "offset": 15354,
+   "ptr": [
+    4052
+   ],
+   "jp": "ベルトナーシェ",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003c10",
+   "offset": 15376,
+   "ptr": [
+    4228
+   ],
+   "jp": "賢しき愚者の塔",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003c26",
+   "offset": 15398,
+   "ptr": [
+    4272
+   ],
+   "jp": "愚者への扉",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003c36",
+   "offset": 15414,
+   "ptr": [
+    4404
+   ],
+   "jp": "嘆きのゆりかご",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003c4c",
+   "offset": 15436,
+   "ptr": [
+    4448
+   ],
+   "jp": "嘆きへの扉",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003c5c",
+   "offset": 15452,
+   "ptr": [
+    4580
+   ],
+   "jp": "虹の尖塔",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003c69",
+   "offset": 15465,
+   "ptr": [
+    4624
+   ],
+   "jp": "虹の扉：エリア1",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003c80",
+   "offset": 15488,
+   "ptr": [
+    4636
+   ],
+   "jp": "虹の扉：エリア3",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003c97",
+   "offset": 15511,
+   "ptr": [
+    4648
+   ],
+   "jp": "虹の扉：エリア6",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003cae",
+   "offset": 15534,
+   "ptr": [
+    4660
+   ],
+   "jp": "虹の扉：エリア8",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003cc5",
+   "offset": 15557,
+   "ptr": [
+    4672
+   ],
+   "jp": "虹の扉：エリア11",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003cdd",
+   "offset": 15581,
+   "ptr": [
+    4684
+   ],
+   "jp": "虹の扉：エリア13",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003cf5",
+   "offset": 15605,
+   "ptr": [
+    4696
+   ],
+   "jp": "虹の扉：エリア15",
+   "en": "",
+   "box": "map723_portal",
+   "status": "todo"
+  },
+  {
+   "id": "map723_003d0d",
+   "offset": 15629,
+   "ptr": [
+    8276
+   ],
+   "jp": "隠れ家",
+   "en": "",
+   "box": "map723_area",
+   "status": "todo"
+  }
+ ]
+}

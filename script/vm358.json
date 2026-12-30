@@ -1,0 +1,272 @@
+{
+ "sources": [
+  "00.DAT[358]"
+ ],
+ "pool": 1768,
+ "entries": [
+  {
+   "id": "vm358_0006ea",
+   "offset": 1770,
+   "ptr": [
+    340
+   ],
+   "jp": "いよいよ、俺たちの新生活の始まりだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_000722",
+   "offset": 1826,
+   "ptr": [
+    384
+   ],
+   "jp": "ほんの些細な出来事でも、二人一緒だと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_00075a",
+   "offset": 1882,
+   "ptr": [
+    392
+   ],
+   "jp": "何倍も楽しく感じるものなんだなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_00078c",
+   "offset": 1932,
+   "ptr": [
+    436
+   ],
+   "jp": "んーっ、空気が美味しい！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_0007b2",
+   "offset": 1970,
+   "ptr": [
+    444
+   ],
+   "jp": "ここに新居を構えたのは大正解だったな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_0007ea",
+   "offset": 2026,
+   "ptr": [
+    486
+   ],
+   "jp": "こんな穏やかな時を過ごすことができる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_000822",
+   "offset": 2082,
+   "ptr": [
+    494
+   ],
+   "jp": "なんて‥‥‥なんか、夢みたいだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_00085a",
+   "offset": 2138,
+   "ptr": [
+    538
+   ],
+   "jp": "いい天気だ‥‥‥どこかへ出かけるのも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_000892",
+   "offset": 2194,
+   "ptr": [
+    546
+   ],
+   "jp": "まったり過ごすのも、どっちもいいなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_0008ca",
+   "offset": 2250,
+   "ptr": [
+    588
+   ],
+   "jp": "当たり前に続く毎日が、すごく愛おしい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_000902",
+   "offset": 2306,
+   "ptr": [
+    596
+   ],
+   "jp": "ああ‥‥‥俺、幸せなんだな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_000934",
+   "offset": 2356,
+   "ptr": [
+    624
+   ],
+   "jp": "さて、何をして過ごそうか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_00095c",
+   "offset": 2396,
+   "ptr": [
+    882
+   ],
+   "jp": "たまには朝食でも作るか",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_00097e",
+   "offset": 2430,
+   "ptr": [
+    904
+   ],
+   "jp": "今日は掃除をしよう",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_00099a",
+   "offset": 2458,
+   "ptr": [
+    926
+   ],
+   "jp": "街へ買い出しに行こう",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_0009ba",
+   "offset": 2490,
+   "ptr": [
+    948
+   ],
+   "jp": "ん、贈り物がとどいたぞ？",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_0009e0",
+   "offset": 2528,
+   "ptr": [
+    998
+   ],
+   "jp": "まだ、眠いな‥‥‥",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_0009fc",
+   "offset": 2556,
+   "ptr": [
+    1020
+   ],
+   "jp": "気になってた本を読むぞ",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_000a1e",
+   "offset": 2590,
+   "ptr": [
+    1042
+   ],
+   "jp": "おっ、いい匂い‥‥‥",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_000a3e",
+   "offset": 2622,
+   "ptr": [
+    1064
+   ],
+   "jp": "肩もんであげたら喜ぶかな",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_000a64",
+   "offset": 2660,
+   "ptr": [
+    1102
+   ],
+   "jp": "ううん‥‥‥むにゃむにゃ‥‥‥",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_000a92",
+   "offset": 2706,
+   "ptr": [
+    1124
+   ],
+   "jp": "今日はふたりで飲むか",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_000ab2",
+   "offset": 2738,
+   "ptr": [
+    1146
+   ],
+   "jp": "ちょっと用事を済ませて来よう",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm358_000ade",
+   "offset": 2782,
+   "ptr": [
+    1168
+   ],
+   "jp": "雨だし、部屋で遊ぶかな",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  }
+ ]
+}

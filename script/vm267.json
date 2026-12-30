@@ -1,0 +1,338 @@
+{
+ "sources": [
+  "00.DAT[267]"
+ ],
+ "pool": 2554,
+ "entries": [
+  {
+   "id": "vm267_0009fc",
+   "offset": 2556,
+   "ptr": [
+    2024
+   ],
+   "jp": "じゃ、出かけてくるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000a1c",
+   "offset": 2588,
+   "ptr": [
+    2032
+   ],
+   "jp": "夕方には戻るからさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000a38",
+   "offset": 2616,
+   "ptr": [
+    2054
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000a46",
+   "offset": 2630,
+   "ptr": [
+    2068
+   ],
+   "jp": "ん、どうした？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000a5c",
+   "offset": 2652,
+   "ptr": [
+    2092
+   ],
+   "jp": "あ、あのね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000a70",
+   "offset": 2672,
+   "ptr": [
+    2100
+   ],
+   "jp": "その、えぇっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000a90",
+   "offset": 2704,
+   "ptr": [
+    2114
+   ],
+   "jp": "？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000a9a",
+   "offset": 2714,
+   "ptr": [
+    2128
+   ],
+   "jp": "忘れ物っていうか、その‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000ac6",
+   "offset": 2758,
+   "ptr": [
+    2142
+   ],
+   "jp": "お弁当ならカバンにつめたし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000aee",
+   "offset": 2798,
+   "ptr": [
+    2150
+   ],
+   "jp": "ハンカチもちゃんと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000b14",
+   "offset": 2836,
+   "ptr": [
+    2174
+   ],
+   "jp": "そういうことじゃなくって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000b40",
+   "offset": 2880,
+   "ptr": [
+    2182
+   ],
+   "jp": "んもぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000b56",
+   "offset": 2902,
+   "ptr": [
+    2204
+   ],
+   "jp": "目つぶって！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000b6a",
+   "offset": 2922,
+   "ptr": [
+    2218
+   ],
+   "jp": "は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000b72",
+   "offset": 2930,
+   "ptr": [
+    2232
+   ],
+   "jp": "いいからっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000b86",
+   "offset": 2950,
+   "ptr": [
+    2246
+   ],
+   "jp": "う、うん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000b9c",
+   "offset": 2972,
+   "ptr": [
+    2312
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000baa",
+   "offset": 2986,
+   "ptr": [
+    2334
+   ],
+   "jp": "い、いってらっしゃいのキスだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000bd8",
+   "offset": 3032,
+   "ptr": [
+    2342
+   ],
+   "jp": "えへ、えへへへ‥‥‥③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000bfa",
+   "offset": 3066,
+   "ptr": [
+    2356
+   ],
+   "jp": "そっか‥‥‥うん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000c14",
+   "offset": 3092,
+   "ptr": [
+    2364
+   ],
+   "jp": "たしかに、忘れ物だったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000c3a",
+   "offset": 3130,
+   "ptr": [
+    2378
+   ],
+   "jp": "次からは、ちゃんと催促するから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000c68",
+   "offset": 3176,
+   "ptr": [
+    2386
+   ],
+   "jp": "そのつもりでいてくれよな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000c90",
+   "offset": 3216,
+   "ptr": [
+    2410
+   ],
+   "jp": "え～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000ca0",
+   "offset": 3232,
+   "ptr": [
+    2424
+   ],
+   "jp": "ダメか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000cae",
+   "offset": 3246,
+   "ptr": [
+    2448
+   ],
+   "jp": "えと‥‥‥ダメじゃ、ないけど‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000ce6",
+   "offset": 3302,
+   "ptr": [
+    2456
+   ],
+   "jp": "うううううぅぅぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000d0c",
+   "offset": 3340,
+   "ptr": [
+    2470
+   ],
+   "jp": "はははっ、とりあえず",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000d2c",
+   "offset": 3372,
+   "ptr": [
+    2478
+   ],
+   "jp": "「おかえり」のほうにも期待しとくよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm267_000d60",
+   "offset": 3424,
+   "ptr": [
+    2500
+   ],
+   "jp": "レインってば‥‥‥んもぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

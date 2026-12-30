@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "00.DAT[462]"
+ ],
+ "pool": 124,
+ "entries": [
+  {
+   "id": "vm462_00007e",
+   "offset": 126,
+   "ptr": [
+    50
+   ],
+   "jp": "No2088",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm462_000086",
+   "offset": 134,
+   "ptr": [
+    58
+   ],
+   "jp": "S3_01_2",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm462_00008e",
+   "offset": 142,
+   "ptr": [
+    66
+   ],
+   "jp": "アルコルの街",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm462_0000a2",
+   "offset": 162,
+   "ptr": [
+    74
+   ],
+   "jp": "ジオレット「森の恵みをご馳走に」",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  }
+ ]
+}

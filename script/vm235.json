@@ -1,0 +1,943 @@
+{
+ "sources": [
+  "00.DAT[235]"
+ ],
+ "pool": 3920,
+ "entries": [
+  {
+   "id": "vm235_000f52",
+   "offset": 3922,
+   "ptr": [
+    2444
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_000f7e",
+   "offset": 3966,
+   "ptr": [
+    2472
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_000fac",
+   "offset": 4012,
+   "ptr": [
+    2500
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_000fd2",
+   "offset": 4050,
+   "ptr": [
+    2528
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001000",
+   "offset": 4096,
+   "ptr": [
+    2558
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00102e",
+   "offset": 4142,
+   "ptr": [
+    2588
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001054",
+   "offset": 4180,
+   "ptr": [
+    2618
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001082",
+   "offset": 4226,
+   "ptr": [
+    2720
+   ],
+   "jp": "‥‥‥理想の異性のタイプ占い？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0010b0",
+   "offset": 4272,
+   "ptr": [
+    2750
+   ],
+   "jp": "そうそう、ちょっとしたお遊びだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0010e4",
+   "offset": 4324,
+   "ptr": [
+    2758
+   ],
+   "jp": "これが意外と当たっちゃうのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001110",
+   "offset": 4368,
+   "ptr": [
+    2772
+   ],
+   "jp": "うさんくさいなぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001132",
+   "offset": 4402,
+   "ptr": [
+    2796
+   ],
+   "jp": "いいから、いいから、黙って座って？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001166",
+   "offset": 4454,
+   "ptr": [
+    2804
+   ],
+   "jp": "ピタリと当てちゃいますから♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001192",
+   "offset": 4498,
+   "ptr": [
+    2862
+   ],
+   "jp": "では、第一の問いです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0011b2",
+   "offset": 4530,
+   "ptr": [
+    2876
+   ],
+   "jp": "あなたは小さな船を持っていて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0011de",
+   "offset": 4574,
+   "ptr": [
+    2884
+   ],
+   "jp": "川で渡し守をしています",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001200",
+   "offset": 4608,
+   "ptr": [
+    2898
+   ],
+   "jp": "そんな時、何者かが川縁までふらふらと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001238",
+   "offset": 4664,
+   "ptr": [
+    2906
+   ],
+   "jp": "辿り着きました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00124e",
+   "offset": 4686,
+   "ptr": [
+    2920
+   ],
+   "jp": "その人はだーれだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00126a",
+   "offset": 4714,
+   "ptr": [
+    2928
+   ],
+   "jp": "さあ、次の３つから選んでね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001296",
+   "offset": 4758,
+   "ptr": [
+    2942
+   ],
+   "jp": "ふむ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0012a6",
+   "offset": 4774,
+   "ptr": [
+    2956
+   ],
+   "jp": "その１．隣町の市場へと出かける知り合い",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0012e0",
+   "offset": 4832,
+   "ptr": [
+    2964
+   ],
+   "jp": "その２．向こう岸にいる鳥を捕りたい猫",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001318",
+   "offset": 4888,
+   "ptr": [
+    2978
+   ],
+   "jp": "で‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001326",
+   "offset": 4902,
+   "ptr": [
+    2986
+   ],
+   "jp": "その３．恋人に逢いに行く途中の踊り子",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00135e",
+   "offset": 4958,
+   "ptr": [
+    3000
+   ],
+   "jp": "うーん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001372",
+   "offset": 4978,
+   "ptr": [
+    3014
+   ],
+   "jp": "その猫ってさ、ものすごく腹を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00139e",
+   "offset": 5022,
+   "ptr": [
+    3022
+   ],
+   "jp": "減らしていたりするのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0013c4",
+   "offset": 5060,
+   "ptr": [
+    3044
+   ],
+   "jp": "お腹は空かしてるかも知れないけど、",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0013f8",
+   "offset": 5112,
+   "ptr": [
+    3052
+   ],
+   "jp": "こっちの岸でも魚は捕れるかもねぇ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00142c",
+   "offset": 5164,
+   "ptr": [
+    3066
+   ],
+   "jp": "だったら‥‥‥３つめかなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001454",
+   "offset": 5204,
+   "ptr": [
+    3088
+   ],
+   "jp": "ふむふむ、踊り子ね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001470",
+   "offset": 5232,
+   "ptr": [
+    3096
+   ],
+   "jp": "じゃあ、次の質問‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001492",
+   "offset": 5266,
+   "ptr": [
+    3110
+   ],
+   "jp": "踊り子にはすでに想い人がいますが、なんと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0014d0",
+   "offset": 5328,
+   "ptr": [
+    3118
+   ],
+   "jp": "貴方も、彼女にひと目惚れしてしまいました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00150e",
+   "offset": 5390,
+   "ptr": [
+    3132
+   ],
+   "jp": "いきなりドラマティックだな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001540",
+   "offset": 5440,
+   "ptr": [
+    3156
+   ],
+   "jp": "他に想い人のいる相手に恋した貴方ですが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00157a",
+   "offset": 5498,
+   "ptr": [
+    3164
+   ],
+   "jp": "さらにもうひとつ、難問があったのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0015b2",
+   "offset": 5554,
+   "ptr": [
+    3178
+   ],
+   "jp": "貴方は気づいていませんが、実は貴方にも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0015ec",
+   "offset": 5612,
+   "ptr": [
+    3186
+   ],
+   "jp": "想いを寄せている女性がいたのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00161e",
+   "offset": 5662,
+   "ptr": [
+    3200
+   ],
+   "jp": "お～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00162e",
+   "offset": 5678,
+   "ptr": [
+    3222
+   ],
+   "jp": "それは、貴方のよく知る幼馴染みでした",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001666",
+   "offset": 5734,
+   "ptr": [
+    3230
+   ],
+   "jp": "さて‥‥‥どうしましょうか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001692",
+   "offset": 5778,
+   "ptr": [
+    3244
+   ],
+   "jp": "難しいぞ、それは‥‥‥うむむ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0016c6",
+   "offset": 5830,
+   "ptr": [
+    3258
+   ],
+   "jp": "占いだから、あんまり時間をかけないでね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001700",
+   "offset": 5888,
+   "ptr": [
+    3266
+   ],
+   "jp": "直感を大事にしたいから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001722",
+   "offset": 5922,
+   "ptr": [
+    3280
+   ],
+   "jp": "うーん、踊り子とは初対面なんだろ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001754",
+   "offset": 5972,
+   "ptr": [
+    3288
+   ],
+   "jp": "だったら、幼馴染みの‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00177c",
+   "offset": 6012,
+   "ptr": [
+    3320
+   ],
+   "jp": "う、うーん？　でも、あなたはその舞姫に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0017b6",
+   "offset": 6070,
+   "ptr": [
+    3328
+   ],
+   "jp": "ひと目惚れしちゃってるワケよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0017e4",
+   "offset": 6116,
+   "ptr": [
+    3342
+   ],
+   "jp": "しかも、幼馴染みに想われてるってことは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00181e",
+   "offset": 6174,
+   "ptr": [
+    3350
+   ],
+   "jp": "今はまだ気づいてないし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00184a",
+   "offset": 6218,
+   "ptr": [
+    3364
+   ],
+   "jp": "ああ、そうか‥‥‥だとしたら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00187e",
+   "offset": 6270,
+   "ptr": [
+    3372
+   ],
+   "jp": "その友達には、後からちゃんと謝るとして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0018b8",
+   "offset": 6328,
+   "ptr": [
+    3386
+   ],
+   "jp": "その踊り子に、好きだって言っちゃうかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0018f6",
+   "offset": 6390,
+   "ptr": [
+    3400
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_00190a",
+   "offset": 6410,
+   "ptr": [
+    3414
+   ],
+   "jp": "い‥‥‥いきなり、告白しちゃうんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001942",
+   "offset": 6466,
+   "ptr": [
+    3428
+   ],
+   "jp": "だって、ひと目惚れなんだろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001970",
+   "offset": 6512,
+   "ptr": [
+    3436
+   ],
+   "jp": "次に会えるのかも、わかんないんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0019a4",
+   "offset": 6564,
+   "ptr": [
+    3450
+   ],
+   "jp": "俺なら、当たって砕けろで告白するよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0019d8",
+   "offset": 6616,
+   "ptr": [
+    3458
+   ],
+   "jp": "悔いは残したくないもんな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_0019fe",
+   "offset": 6654,
+   "ptr": [
+    3482
+   ],
+   "jp": "そ、そうなんだ‥‥‥うわぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001a30",
+   "offset": 6704,
+   "ptr": [
+    3496
+   ],
+   "jp": "そんなことより、結果はどうなんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001a64",
+   "offset": 6756,
+   "ptr": [
+    3528
+   ],
+   "jp": "あ、結果ね！　え、えーっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001a96",
+   "offset": 6806,
+   "ptr": [
+    3536
+   ],
+   "jp": "この占いは‥‥‥そ、そうっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001ac2",
+   "offset": 6850,
+   "ptr": [
+    3550
+   ],
+   "jp": "あ、あなたが初めて出逢う何かに対する",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001afa",
+   "offset": 6906,
+   "ptr": [
+    3558
+   ],
+   "jp": "姿勢を表しています",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001b16",
+   "offset": 6934,
+   "ptr": [
+    3572
+   ],
+   "jp": "ほう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001b26",
+   "offset": 6950,
+   "ptr": [
+    3594
+   ],
+   "jp": "レインは、固定観念にとらわれないで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001b5a",
+   "offset": 7002,
+   "ptr": [
+    3602
+   ],
+   "jp": "冒険できる勇気をもってるってことね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001b8e",
+   "offset": 7054,
+   "ptr": [
+    3626
+   ],
+   "jp": "そんな貴方好みの‥‥‥異性は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001bc2",
+   "offset": 7106,
+   "ptr": [
+    3634
+   ],
+   "jp": "え、えーっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001bde",
+   "offset": 7134,
+   "ptr": [
+    3648
+   ],
+   "jp": "やんちゃをしても、受け止めてくれる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001c12",
+   "offset": 7186,
+   "ptr": [
+    3656
+   ],
+   "jp": "年上の女性‥‥‥ど、どうかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001c40",
+   "offset": 7232,
+   "ptr": [
+    3670
+   ],
+   "jp": "いや、どうかなって言われても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001c6c",
+   "offset": 7276,
+   "ptr": [
+    3678
+   ],
+   "jp": "改めて、考えてみないと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001c98",
+   "offset": 7320,
+   "ptr": [
+    3702
+   ],
+   "jp": "じゃあ、部屋でよ～く考えてみるといいわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001cd2",
+   "offset": 7378,
+   "ptr": [
+    3710
+   ],
+   "jp": "私、そろそろお風呂とか済ませときたいし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001d0c",
+   "offset": 7436,
+   "ptr": [
+    3732
+   ],
+   "jp": "またねっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001d1c",
+   "offset": 7452,
+   "ptr": [
+    3800
+   ],
+   "jp": "（年上で‥‥‥踊り子‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001d48",
+   "offset": 7496,
+   "ptr": [
+    3814
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001d5c",
+   "offset": 7516,
+   "ptr": [
+    3828
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001d64",
+   "offset": 7524,
+   "ptr": [
+    3842
+   ],
+   "jp": "（いや、まさかな‥‥‥いくらなんでも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001d9c",
+   "offset": 7580,
+   "ptr": [
+    3850
+   ],
+   "jp": "　それは自意識過剰ってもんだろ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm235_001dd6",
+   "offset": 7638,
+   "ptr": [
+    3864
+   ],
+   "jp": "はは、はははは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

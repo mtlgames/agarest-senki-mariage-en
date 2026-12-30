@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "00.DAT[411]"
+ ],
+ "pool": 124,
+ "entries": [
+  {
+   "id": "vm411_00007e",
+   "offset": 126,
+   "ptr": [
+    50
+   ],
+   "jp": "No2037",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm411_000086",
+   "offset": 134,
+   "ptr": [
+    58
+   ],
+   "jp": "S3_62_2",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm411_00008e",
+   "offset": 142,
+   "ptr": [
+    66
+   ],
+   "jp": "ポイント会話",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm411_0000a2",
+   "offset": 162,
+   "ptr": [
+    74
+   ],
+   "jp": "通行止め　２回目以降",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  }
+ ]
+}

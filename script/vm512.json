@@ -1,0 +1,877 @@
+{
+ "sources": [
+  "00.DAT[512]"
+ ],
+ "pool": 4594,
+ "entries": [
+  {
+   "id": "vm512_0011f4",
+   "offset": 4596,
+   "ptr": [
+    2370
+   ],
+   "jp": "「結界」が‥‥‥消えてゆく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001226",
+   "offset": 4646,
+   "ptr": [
+    2588
+   ],
+   "jp": "さあ、行くぞ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_00123c",
+   "offset": 4668,
+   "ptr": [
+    2608
+   ],
+   "jp": "さあ、行こう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001252",
+   "offset": 4690,
+   "ptr": [
+    2686
+   ],
+   "jp": "みんな、待ってたヨ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001272",
+   "offset": 4722,
+   "ptr": [
+    2744
+   ],
+   "jp": "リフルさん！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001288",
+   "offset": 4744,
+   "ptr": [
+    2752
+   ],
+   "jp": "どうして、ここに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0012aa",
+   "offset": 4778,
+   "ptr": [
+    2780
+   ],
+   "jp": "リフルさん！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0012c0",
+   "offset": 4800,
+   "ptr": [
+    2788
+   ],
+   "jp": "どうして、ここに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0012e2",
+   "offset": 4834,
+   "ptr": [
+    2816
+   ],
+   "jp": "えへへ、ごめんネ　元気になったラ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001314",
+   "offset": 4884,
+   "ptr": [
+    2824
+   ],
+   "jp": "いてもたってもいられなくっテ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001340",
+   "offset": 4928,
+   "ptr": [
+    2840
+   ],
+   "jp": "‥‥‥来ちゃっタ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_00135c",
+   "offset": 4956,
+   "ptr": [
+    2868
+   ],
+   "jp": "来ちゃった、って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_00137e",
+   "offset": 4990,
+   "ptr": [
+    2946
+   ],
+   "jp": "ダメじゃないの、リフルちゃん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0013aa",
+   "offset": 5034,
+   "ptr": [
+    2954
+   ],
+   "jp": "ちゃんと約束したのに！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0013d0",
+   "offset": 5072,
+   "ptr": [
+    3012
+   ],
+   "jp": "回復をしたところで、貴方が魔①に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001402",
+   "offset": 5122,
+   "ptr": [
+    3020
+   ],
+   "jp": "つけ狙われてることは、変わりありません",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_00143c",
+   "offset": 5180,
+   "ptr": [
+    3036
+   ],
+   "jp": "わざわざ相手の懐に飛びこんでゆくなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001476",
+   "offset": 5238,
+   "ptr": [
+    3044
+   ],
+   "jp": "自殺行為みたいなものですよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0014a4",
+   "offset": 5284,
+   "ptr": [
+    3096
+   ],
+   "jp": "そもそも、護衛してたはずの戦闘員たちは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0014de",
+   "offset": 5342,
+   "ptr": [
+    3104
+   ],
+   "jp": "どうして止めてくれなかったのさぁ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001512",
+   "offset": 5394,
+   "ptr": [
+    3150
+   ],
+   "jp": "あーなーたーたーちーっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001538",
+   "offset": 5432,
+   "ptr": [
+    3174
+   ],
+   "jp": "ブ、ブヒイイィィ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_00155a",
+   "offset": 5466,
+   "ptr": [
+    3234
+   ],
+   "jp": "ブタさんたちを、責めないであげテ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001592",
+   "offset": 5522,
+   "ptr": [
+    3242
+   ],
+   "jp": "リフルが、無理に頼み込んだんだヨ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0015c4",
+   "offset": 5572,
+   "ptr": [
+    3270
+   ],
+   "jp": "どうしてモ‥‥‥リフルは、どうしてモ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0015fc",
+   "offset": 5628,
+   "ptr": [
+    3278
+   ],
+   "jp": "一緒に行かなきゃダメだったかラ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001634",
+   "offset": 5684,
+   "ptr": [
+    3344
+   ],
+   "jp": "なにか、理由があるのであろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001662",
+   "offset": 5730,
+   "ptr": [
+    3360
+   ],
+   "jp": "！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001666",
+   "offset": 5734,
+   "ptr": [
+    3376
+   ],
+   "jp": "出会った時から、そうであった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001692",
+   "offset": 5778,
+   "ptr": [
+    3384
+   ],
+   "jp": "こやつが無茶をやらかす時は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0016ba",
+   "offset": 5818,
+   "ptr": [
+    3400
+   ],
+   "jp": "誰かのために決まっておった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0016e2",
+   "offset": 5858,
+   "ptr": [
+    3408
+   ],
+   "jp": "そうであろ‥‥‥キュプラ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_00170a",
+   "offset": 5898,
+   "ptr": [
+    3466
+   ],
+   "jp": "そうね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_00171e",
+   "offset": 5918,
+   "ptr": [
+    3474
+   ],
+   "jp": "そう、だったわね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001738",
+   "offset": 5944,
+   "ptr": [
+    3536
+   ],
+   "jp": "でなきゃ、やせガマンして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001766",
+   "offset": 5990,
+   "ptr": [
+    3544
+   ],
+   "jp": "治ったなんて‥‥‥ウソつかない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001798",
+   "offset": 6040,
+   "ptr": [
+    3580
+   ],
+   "jp": "あはハ‥‥‥そっかァ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0017c0",
+   "offset": 6080,
+   "ptr": [
+    3588
+   ],
+   "jp": "おみとおシ、されちゃってたかァ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0017ee",
+   "offset": 6126,
+   "ptr": [
+    3614
+   ],
+   "jp": "魔力を探ってみれば、まるわかり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_00181c",
+   "offset": 6172,
+   "ptr": [
+    3622
+   ],
+   "jp": "立ってるのも、ツライはず",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001842",
+   "offset": 6210,
+   "ptr": [
+    3638
+   ],
+   "jp": "‥‥‥なのに、どうして？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001868",
+   "offset": 6248,
+   "ptr": [
+    3666
+   ],
+   "jp": "聞こえてきたノ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001888",
+   "offset": 6280,
+   "ptr": [
+    3674
+   ],
+   "jp": "夢の中で、あのコの声ガ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0018b4",
+   "offset": 6324,
+   "ptr": [
+    3690
+   ],
+   "jp": "助けてあげてほしい、っテ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0018da",
+   "offset": 6362,
+   "ptr": [
+    3750
+   ],
+   "jp": "助けて‥‥‥じゃなくて？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001900",
+   "offset": 6400,
+   "ptr": [
+    3766
+   ],
+   "jp": "うン‥‥‥誰のことなのかまでハ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_00192e",
+   "offset": 6446,
+   "ptr": [
+    3774
+   ],
+   "jp": "よくわからなかったけド、でモ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_00195a",
+   "offset": 6490,
+   "ptr": [
+    3790
+   ],
+   "jp": "ペルチェ、泣いてたんダ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001986",
+   "offset": 6534,
+   "ptr": [
+    3798
+   ],
+   "jp": "きっと今も、泣いてるんダ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0019b4",
+   "offset": 6580,
+   "ptr": [
+    3826
+   ],
+   "jp": "そう思ったら‥‥‥もウ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0019e2",
+   "offset": 6626,
+   "ptr": [
+    3842
+   ],
+   "jp": "リフルさん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_0019fc",
+   "offset": 6652,
+   "ptr": [
+    3890
+   ],
+   "jp": "お願いだヨ、ラルクっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001a1e",
+   "offset": 6686,
+   "ptr": [
+    3898
+   ],
+   "jp": "リフルも、一緒に連れて行っテ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001a50",
+   "offset": 6736,
+   "ptr": [
+    3918
+   ],
+   "jp": "お願いだヨ、シエラっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001a72",
+   "offset": 6770,
+   "ptr": [
+    3926
+   ],
+   "jp": "リフルも、一緒に連れて行っテ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001aa4",
+   "offset": 6820,
+   "ptr": [
+    3942
+   ],
+   "jp": "ワガママなのは、わかってル！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001ad0",
+   "offset": 6864,
+   "ptr": [
+    3950
+   ],
+   "jp": "でも、でモ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001aec",
+   "offset": 6892,
+   "ptr": [
+    3976
+   ],
+   "jp": "‥‥‥わかりました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001b08",
+   "offset": 6920,
+   "ptr": [
+    4036
+   ],
+   "jp": "ちょ‥‥‥っ、本気ですの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001b34",
+   "offset": 6964,
+   "ptr": [
+    4044
+   ],
+   "jp": "彼女は、病人なんですのよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001b60",
+   "offset": 7008,
+   "ptr": [
+    4082
+   ],
+   "jp": "わかってるさ　けど、追い返したって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001b94",
+   "offset": 7060,
+   "ptr": [
+    4090
+   ],
+   "jp": "きっと、この人、無茶はやめないと思う",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001bcc",
+   "offset": 7116,
+   "ptr": [
+    4106
+   ],
+   "jp": "それなら最初から、俺たちと一緒に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001bfe",
+   "offset": 7166,
+   "ptr": [
+    4114
+   ],
+   "jp": "行動したほうが、ずっといいはずだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001c32",
+   "offset": 7218,
+   "ptr": [
+    4134
+   ],
+   "jp": "わかってるよ　けど、追い返したって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001c66",
+   "offset": 7270,
+   "ptr": [
+    4142
+   ],
+   "jp": "きっと、この人、無茶はやめないと思う",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001c9e",
+   "offset": 7326,
+   "ptr": [
+    4158
+   ],
+   "jp": "それなら最初から、あたしたちと一緒に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001cd6",
+   "offset": 7382,
+   "ptr": [
+    4166
+   ],
+   "jp": "行動したほうが、ずっといいはずだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001d0a",
+   "offset": 7434,
+   "ptr": [
+    4226
+   ],
+   "jp": "うん、うんッ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001d20",
+   "offset": 7456,
+   "ptr": [
+    4254
+   ],
+   "jp": "その代わり、これ以上の無茶は禁止！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001d54",
+   "offset": 7508,
+   "ptr": [
+    4262
+   ],
+   "jp": "後ろで、おとなしくしていてください",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001d88",
+   "offset": 7560,
+   "ptr": [
+    4290
+   ],
+   "jp": "約束してくれますよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001daa",
+   "offset": 7594,
+   "ptr": [
+    4310
+   ],
+   "jp": "約束ですからね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001dc4",
+   "offset": 7620,
+   "ptr": [
+    4334
+   ],
+   "jp": "はい、「勇者」さまッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001de6",
+   "offset": 7654,
+   "ptr": [
+    4386
+   ],
+   "jp": "戦闘員の皆さんも、今度こそ絶対に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001e18",
+   "offset": 7704,
+   "ptr": [
+    4394
+   ],
+   "jp": "よ・ろ・し・く・お願いしましてよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001e4c",
+   "offset": 7756,
+   "ptr": [
+    4438
+   ],
+   "jp": "お嬢の顔に、泥を塗るようなマネだけは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001e84",
+   "offset": 7812,
+   "ptr": [
+    4446
+   ],
+   "jp": "二度とするではないぞ！　よいな！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm512_001eb8",
+   "offset": 7864,
+   "ptr": [
+    4470
+   ],
+   "jp": "ブヒイィ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

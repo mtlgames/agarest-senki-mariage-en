@@ -1,0 +1,30 @@
+{
+ "sources": [
+  "00.DAT[548]"
+ ],
+ "pool": 334,
+ "entries": [
+  {
+   "id": "vm548_000150",
+   "offset": 336,
+   "ptr": [
+    274
+   ],
+   "jp": "洞窟が激しく崩落した跡がある",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm548_00017c",
+   "offset": 380,
+   "ptr": [
+    282
+   ],
+   "jp": "魔物でも暴れたのだろうか‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

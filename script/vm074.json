@@ -1,0 +1,965 @@
+{
+ "sources": [
+  "00.DAT[74]"
+ ],
+ "pool": 35448,
+ "entries": [
+  {
+   "id": "vm074_008a7a",
+   "offset": 35450,
+   "ptr": [
+    1176
+   ],
+   "jp": "？？？",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008a84",
+   "offset": 35460,
+   "ptr": [
+    1202
+   ],
+   "jp": "キュプラ",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008a92",
+   "offset": 35474,
+   "ptr": [
+    1232
+   ],
+   "jp": "ドーズ",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008a9c",
+   "offset": 35484,
+   "ptr": [
+    1262
+   ],
+   "jp": "リフル",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008aa6",
+   "offset": 35494,
+   "ptr": [
+    1292
+   ],
+   "jp": "ティタニア",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008ab6",
+   "offset": 35510,
+   "ptr": [
+    1322
+   ],
+   "jp": "ペルチェ",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008ac4",
+   "offset": 35524,
+   "ptr": [
+    1346
+   ],
+   "jp": "が仲間になった！",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008ade",
+   "offset": 35550,
+   "ptr": [
+    26030
+   ],
+   "jp": "ゆっくり休む",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008af2",
+   "offset": 35570,
+   "ptr": [
+    26408
+   ],
+   "jp": "ふたりで思い出をつくる",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008b14",
+   "offset": 35604,
+   "ptr": [
+    26844
+   ],
+   "jp": "衣心念身の儀１",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008b2a",
+   "offset": 35626,
+   "ptr": [
+    26878
+   ],
+   "jp": "衣心念身の儀２",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008b40",
+   "offset": 35648,
+   "ptr": [
+    26912
+   ],
+   "jp": "衣心念身の儀３",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008b56",
+   "offset": 35670,
+   "ptr": [
+    26946
+   ],
+   "jp": "衣心念身の儀４",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008b6c",
+   "offset": 35692,
+   "ptr": [
+    26980
+   ],
+   "jp": "衣心念身の儀５",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008b82",
+   "offset": 35714,
+   "ptr": [
+    27140
+   ],
+   "jp": "衣心念身の儀１",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008b98",
+   "offset": 35736,
+   "ptr": [
+    27174
+   ],
+   "jp": "衣心念身の儀２",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008bae",
+   "offset": 35758,
+   "ptr": [
+    27208
+   ],
+   "jp": "衣心念身の儀３",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008bc4",
+   "offset": 35780,
+   "ptr": [
+    27242
+   ],
+   "jp": "衣心念身の儀４",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008bda",
+   "offset": 35802,
+   "ptr": [
+    27276
+   ],
+   "jp": "衣心念身の儀５",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008bf0",
+   "offset": 35824,
+   "ptr": [
+    27436
+   ],
+   "jp": "衣心念身の儀１",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008c06",
+   "offset": 35846,
+   "ptr": [
+    27470
+   ],
+   "jp": "衣心念身の儀２",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008c1c",
+   "offset": 35868,
+   "ptr": [
+    27504
+   ],
+   "jp": "衣心念身の儀３",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008c32",
+   "offset": 35890,
+   "ptr": [
+    27538
+   ],
+   "jp": "衣心念身の儀４",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008c48",
+   "offset": 35912,
+   "ptr": [
+    27572
+   ],
+   "jp": "衣心念身の儀５",
+   "en": "",
+   "box": "choice",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008c5e",
+   "offset": 35934,
+   "ptr": [
+    29888
+   ],
+   "jp": "ウェイトレスの娘",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008c78",
+   "offset": 35960,
+   "ptr": [
+    29918
+   ],
+   "jp": "静かな青年",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008c88",
+   "offset": 35976,
+   "ptr": [
+    29958
+   ],
+   "jp": "考古学者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008c96",
+   "offset": 35990,
+   "ptr": [
+    29998
+   ],
+   "jp": "不機嫌なおばさん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008cb0",
+   "offset": 36016,
+   "ptr": [
+    30050
+   ],
+   "jp": "街役場の若者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008cc4",
+   "offset": 36036,
+   "ptr": [
+    30102
+   ],
+   "jp": "神官",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008ccc",
+   "offset": 36044,
+   "ptr": [
+    30132
+   ],
+   "jp": "屋台の土産商",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008ce0",
+   "offset": 36064,
+   "ptr": [
+    30168
+   ],
+   "jp": "屋台の土産商",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008cf4",
+   "offset": 36084,
+   "ptr": [
+    30204
+   ],
+   "jp": "あやしい占い師",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008d0a",
+   "offset": 36106,
+   "ptr": [
+    30244
+   ],
+   "jp": "魔物の観察家",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008d1e",
+   "offset": 36126,
+   "ptr": [
+    30304
+   ],
+   "jp": "優しい瞳の神官",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008d34",
+   "offset": 36148,
+   "ptr": [
+    30334
+   ],
+   "jp": "街の女教師",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008d44",
+   "offset": 36164,
+   "ptr": [
+    30364
+   ],
+   "jp": "気弱な青年",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008d54",
+   "offset": 36180,
+   "ptr": [
+    30416
+   ],
+   "jp": "寸胴な鍛冶職人",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008d6a",
+   "offset": 36202,
+   "ptr": [
+    30456
+   ],
+   "jp": "ギルドの受付嬢",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008d80",
+   "offset": 36224,
+   "ptr": [
+    30496
+   ],
+   "jp": "ギルドの案内役",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008d96",
+   "offset": 36246,
+   "ptr": [
+    30536
+   ],
+   "jp": "酒場のおばあちゃん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008db2",
+   "offset": 36274,
+   "ptr": [
+    30566
+   ],
+   "jp": "元気な男の子",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008dc6",
+   "offset": 36294,
+   "ptr": [
+    30616
+   ],
+   "jp": "街の代表",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008dd4",
+   "offset": 36308,
+   "ptr": [
+    30656
+   ],
+   "jp": "街の代表",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008de2",
+   "offset": 36322,
+   "ptr": [
+    30694
+   ],
+   "jp": "悲しい目のお爺さん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008dfe",
+   "offset": 36350,
+   "ptr": [
+    30734
+   ],
+   "jp": "大人びた男の子",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008e14",
+   "offset": 36372,
+   "ptr": [
+    30764
+   ],
+   "jp": "キュプラ",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008e22",
+   "offset": 36386,
+   "ptr": [
+    30794
+   ],
+   "jp": "登山家",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008e2c",
+   "offset": 36396,
+   "ptr": [
+    30834
+   ],
+   "jp": "山岳案内人",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008e3c",
+   "offset": 36412,
+   "ptr": [
+    30874
+   ],
+   "jp": "隻眼の剣士",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008e4c",
+   "offset": 36428,
+   "ptr": [
+    30924
+   ],
+   "jp": "たくましい青年",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008e62",
+   "offset": 36450,
+   "ptr": [
+    30954
+   ],
+   "jp": "かわいい女の子",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008e78",
+   "offset": 36472,
+   "ptr": [
+    30984
+   ],
+   "jp": "のんびりお姉さん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008e92",
+   "offset": 36498,
+   "ptr": [
+    31014
+   ],
+   "jp": "街の男たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008ea2",
+   "offset": 36514,
+   "ptr": [
+    31050
+   ],
+   "jp": "街の男たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008eb2",
+   "offset": 36530,
+   "ptr": [
+    31086
+   ],
+   "jp": "笑顔のお婆ちゃん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008ecc",
+   "offset": 36556,
+   "ptr": [
+    31116
+   ],
+   "jp": "冒険者見習い",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008ee0",
+   "offset": 36576,
+   "ptr": [
+    31176
+   ],
+   "jp": "若い娘たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008ef0",
+   "offset": 36592,
+   "ptr": [
+    31212
+   ],
+   "jp": "若い娘たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008f00",
+   "offset": 36608,
+   "ptr": [
+    31248
+   ],
+   "jp": "優しいお姉さん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008f16",
+   "offset": 36630,
+   "ptr": [
+    31278
+   ],
+   "jp": "土産屋のお爺ちゃん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008f32",
+   "offset": 36658,
+   "ptr": [
+    31308
+   ],
+   "jp": "明るい青年",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008f42",
+   "offset": 36674,
+   "ptr": [
+    31344
+   ],
+   "jp": "明るい青年",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008f52",
+   "offset": 36690,
+   "ptr": [
+    31380
+   ],
+   "jp": "高位の尼僧",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008f62",
+   "offset": 36706,
+   "ptr": [
+    31436
+   ],
+   "jp": "穏やかな女性",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008f76",
+   "offset": 36726,
+   "ptr": [
+    31466
+   ],
+   "jp": "子供たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008f84",
+   "offset": 36740,
+   "ptr": [
+    31496
+   ],
+   "jp": "紳士",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008f8c",
+   "offset": 36748,
+   "ptr": [
+    31526
+   ],
+   "jp": "屋台のお兄さん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008fa2",
+   "offset": 36770,
+   "ptr": [
+    31556
+   ],
+   "jp": "元気なおばあちゃん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008fbe",
+   "offset": 36798,
+   "ptr": [
+    31586
+   ],
+   "jp": "神父",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008fc6",
+   "offset": 36806,
+   "ptr": [
+    31616
+   ],
+   "jp": "めがねの少年",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008fda",
+   "offset": 36826,
+   "ptr": [
+    31666
+   ],
+   "jp": "精悍な青年",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008fea",
+   "offset": 36842,
+   "ptr": [
+    31696
+   ],
+   "jp": "広報官の女性",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_008ffe",
+   "offset": 36862,
+   "ptr": [
+    31726
+   ],
+   "jp": "陽気なお嬢さん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_009014",
+   "offset": 36884,
+   "ptr": [
+    31756
+   ],
+   "jp": "神父さん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_009022",
+   "offset": 36898,
+   "ptr": [
+    31786
+   ],
+   "jp": "高名な占術師",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_009036",
+   "offset": 36918,
+   "ptr": [
+    31816
+   ],
+   "jp": "元警備兵のお爺さん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_009052",
+   "offset": 36946,
+   "ptr": [
+    31846
+   ],
+   "jp": "元気なおばさん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_009068",
+   "offset": 36968,
+   "ptr": [
+    31876
+   ],
+   "jp": "占い師の娘",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_009078",
+   "offset": 36984,
+   "ptr": [
+    31944
+   ],
+   "jp": "優しいお姉さん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_00908e",
+   "offset": 37006,
+   "ptr": [
+    31974
+   ],
+   "jp": "穏やかな神父",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_0090a2",
+   "offset": 37026,
+   "ptr": [
+    32004
+   ],
+   "jp": "聡明な少年",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_0090b2",
+   "offset": 37042,
+   "ptr": [
+    32044
+   ],
+   "jp": "祈る尼僧",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_0090c0",
+   "offset": 37056,
+   "ptr": [
+    32084
+   ],
+   "jp": "純朴なお嬢さん",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_0090d6",
+   "offset": 37078,
+   "ptr": [
+    32114
+   ],
+   "jp": "頭の中に響く声",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_0090ec",
+   "offset": 37100,
+   "ptr": [
+    32158
+   ],
+   "jp": "頭の中に響く声",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm074_009102",
+   "offset": 37122,
+   "ptr": [
+    32202
+   ],
+   "jp": "巡礼者たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  }
+ ]
+}

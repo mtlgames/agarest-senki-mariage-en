@@ -1,0 +1,514 @@
+{
+ "sources": [
+  "00.DAT[549]"
+ ],
+ "pool": 1692,
+ "entries": [
+  {
+   "id": "vm549_00069e",
+   "offset": 1694,
+   "ptr": [
+    460
+   ],
+   "jp": "ここが「虹の尖塔」‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_0006c4",
+   "offset": 1732,
+   "ptr": [
+    468
+   ],
+   "jp": "姫①と最初の勇者が出会った場所",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_0006f2",
+   "offset": 1778,
+   "ptr": [
+    514
+   ],
+   "jp": "ロマンチックだなぁ‥‥‥って、ホントは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_00072c",
+   "offset": 1836,
+   "ptr": [
+    522
+   ],
+   "jp": "喜びたいところなんですけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_00075e",
+   "offset": 1886,
+   "ptr": [
+    582
+   ],
+   "jp": "魔物たちの気に充ち満ちていますね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000790",
+   "offset": 1936,
+   "ptr": [
+    590
+   ],
+   "jp": "不愉快な‥‥‥！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_0007aa",
+   "offset": 1962,
+   "ptr": [
+    648
+   ],
+   "jp": "多分‥‥‥魔①の仕業？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_0007cc",
+   "offset": 1996,
+   "ptr": [
+    716
+   ],
+   "jp": "うむ、そのようじゃな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_0007ec",
+   "offset": 2028,
+   "ptr": [
+    724
+   ],
+   "jp": "ろくでもないエナジーがぷんぷん匂うぞよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000826",
+   "offset": 2086,
+   "ptr": [
+    740
+   ],
+   "jp": "まるで何かにフタをしようとでもするかの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000860",
+   "offset": 2144,
+   "ptr": [
+    748
+   ],
+   "jp": "ようにな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000876",
+   "offset": 2166,
+   "ptr": [
+    816
+   ],
+   "jp": "先代の勇者と乙女たちも、この地を訪れて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_0008b0",
+   "offset": 2224,
+   "ptr": [
+    824
+   ],
+   "jp": "塔に巣食う魔物たちを殲滅しようとしたわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_0008ea",
+   "offset": 2282,
+   "ptr": [
+    848
+   ],
+   "jp": "でも、最上階までは到達できなかった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_00091e",
+   "offset": 2334,
+   "ptr": [
+    896
+   ],
+   "jp": "なら、俺たちがやってやろうぜ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_00094c",
+   "offset": 2380,
+   "ptr": [
+    916
+   ],
+   "jp": "なら、あたしたちでやっちゃおっか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000980",
+   "offset": 2432,
+   "ptr": [
+    984
+   ],
+   "jp": "阿呆ですか、貴方は！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_0009a2",
+   "offset": 2466,
+   "ptr": [
+    992
+   ],
+   "jp": "先代たちでも無理だったというのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_0009d4",
+   "offset": 2516,
+   "ptr": [
+    1008
+   ],
+   "jp": "それより未熟な私たちが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000a00",
+   "offset": 2560,
+   "ptr": [
+    1068
+   ],
+   "jp": "でも、だからって放っておけないよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000a34",
+   "offset": 2612,
+   "ptr": [
+    1076
+   ],
+   "jp": "彩華だって、ホントは感じてるでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000a6c",
+   "offset": 2668,
+   "ptr": [
+    1092
+   ],
+   "jp": "このままじゃいけないって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000a9a",
+   "offset": 2714,
+   "ptr": [
+    1128
+   ],
+   "jp": "そ、それは‥‥‥そうだけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000acc",
+   "offset": 2764,
+   "ptr": [
+    1194
+   ],
+   "jp": "ピアたちの最終目的は、魔①の完全打倒",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000b04",
+   "offset": 2820,
+   "ptr": [
+    1202
+   ],
+   "jp": "ここで、つまずいてたら‥‥‥多分、無理",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000b3e",
+   "offset": 2878,
+   "ptr": [
+    1218
+   ],
+   "jp": "だから‥‥‥あえて！　せっかくだから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000b78",
+   "offset": 2936,
+   "ptr": [
+    1226
+   ],
+   "jp": "挑戦するべきと、ピアは思う？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000ba4",
+   "offset": 2980,
+   "ptr": [
+    1252
+   ],
+   "jp": "むむむ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000bb8",
+   "offset": 3000,
+   "ptr": [
+    1334
+   ],
+   "jp": "心配するなって、彩華",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000bd8",
+   "offset": 3032,
+   "ptr": [
+    1342
+   ],
+   "jp": "無謀な突撃なんてこと、もうしないよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000c0c",
+   "offset": 3084,
+   "ptr": [
+    1368
+   ],
+   "jp": "じっくり腰をすえて、立ち向かっていこう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000c46",
+   "offset": 3142,
+   "ptr": [
+    1376
+   ],
+   "jp": "俺たちの力試しもかねて‥‥‥な？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000c78",
+   "offset": 3192,
+   "ptr": [
+    1396
+   ],
+   "jp": "心配しなくてもいいよ、彩華",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000ca0",
+   "offset": 3232,
+   "ptr": [
+    1404
+   ],
+   "jp": "無謀な突撃なんてこと、もうしないもん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000cd8",
+   "offset": 3288,
+   "ptr": [
+    1430
+   ],
+   "jp": "じっくり腰をすえて、立ち向かってこうよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000d12",
+   "offset": 3346,
+   "ptr": [
+    1438
+   ],
+   "jp": "あたしたちの力試しもかねて‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000d4a",
+   "offset": 3402,
+   "ptr": [
+    1466
+   ],
+   "jp": "そ、そういうことなら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000d72",
+   "offset": 3442,
+   "ptr": [
+    1474
+   ],
+   "jp": "まあ、納得してあげます‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000d9e",
+   "offset": 3486,
+   "ptr": [
+    1502
+   ],
+   "jp": "そ、それと！　別に貴方のことを心配した",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000dd8",
+   "offset": 3544,
+   "ptr": [
+    1510
+   ],
+   "jp": "とか、そんなんじゃないですからっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000e10",
+   "offset": 3600,
+   "ptr": [
+    1558
+   ],
+   "jp": "ははははっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000e20",
+   "offset": 3616,
+   "ptr": [
+    1566
+   ],
+   "jp": "よーし、そんじゃ行こうぜ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000e48",
+   "offset": 3656,
+   "ptr": [
+    1594
+   ],
+   "jp": "あははははっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000e5c",
+   "offset": 3676,
+   "ptr": [
+    1602
+   ],
+   "jp": "よーし、そんじゃ行くよーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000e88",
+   "offset": 3720,
+   "ptr": [
+    1636
+   ],
+   "jp": "はい、勇者さま！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm549_000ea2",
+   "offset": 3746,
+   "ptr": [
+    1644
+   ],
+   "jp": "乙女たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  }
+ ]
+}

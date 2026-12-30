@@ -1,0 +1,580 @@
+{
+ "sources": [
+  "00.DAT[221]"
+ ],
+ "pool": 1630,
+ "entries": [
+  {
+   "id": "vm221_000660",
+   "offset": 1632,
+   "ptr": [
+    562
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_00068c",
+   "offset": 1676,
+   "ptr": [
+    590
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_0006ba",
+   "offset": 1722,
+   "ptr": [
+    618
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_0006e0",
+   "offset": 1760,
+   "ptr": [
+    646
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_00070e",
+   "offset": 1806,
+   "ptr": [
+    676
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_00073c",
+   "offset": 1852,
+   "ptr": [
+    706
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000762",
+   "offset": 1890,
+   "ptr": [
+    736
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000790",
+   "offset": 1936,
+   "ptr": [
+    848
+   ],
+   "jp": "あ、レイン‥‥‥ちょうどよかった♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_0007c4",
+   "offset": 1988,
+   "ptr": [
+    856
+   ],
+   "jp": "それっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_0007d2",
+   "offset": 2002,
+   "ptr": [
+    892
+   ],
+   "jp": "ふぎゅっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_0007e6",
+   "offset": 2022,
+   "ptr": [
+    926
+   ],
+   "jp": "う～ん、いい抱き心地‥‥‥癒されるわぁ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000824",
+   "offset": 2084,
+   "ptr": [
+    940
+   ],
+   "jp": "（あ、圧迫感で‥‥‥息が‥‥‥っ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000858",
+   "offset": 2136,
+   "ptr": [
+    990
+   ],
+   "jp": "いきなり抱きつくなんて、びっくりするだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000898",
+   "offset": 2200,
+   "ptr": [
+    998
+   ],
+   "jp": "あまつさえ、窒息しかけたし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_0008ca",
+   "offset": 2250,
+   "ptr": [
+    1030
+   ],
+   "jp": "あはは、ごめんね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_0008ec",
+   "offset": 2284,
+   "ptr": [
+    1038
+   ],
+   "jp": "つい欲望に任せて、やらかしちゃった♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000924",
+   "offset": 2340,
+   "ptr": [
+    1052
+   ],
+   "jp": "まったく‥‥‥抱き癖、っていうのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000958",
+   "offset": 2392,
+   "ptr": [
+    1060
+   ],
+   "jp": "それって、昔からなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_00097e",
+   "offset": 2430,
+   "ptr": [
+    1082
+   ],
+   "jp": "うーん、子供の頃からかな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_0009a4",
+   "offset": 2468,
+   "ptr": [
+    1096
+   ],
+   "jp": "ただし、相手は人間じゃなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_0009d0",
+   "offset": 2512,
+   "ptr": [
+    1104
+   ],
+   "jp": "ぬいぐるみさんだったけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_0009f8",
+   "offset": 2552,
+   "ptr": [
+    1118
+   ],
+   "jp": "ぬいぐるみ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000a0c",
+   "offset": 2572,
+   "ptr": [
+    1132
+   ],
+   "jp": "旅団に流れ着いた時から持ってた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000a3a",
+   "offset": 2618,
+   "ptr": [
+    1140
+   ],
+   "jp": "ぬいぐるみで、お気に入りだったの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000a6c",
+   "offset": 2668,
+   "ptr": [
+    1164
+   ],
+   "jp": "寂しかったり、泣きたくなるたびに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000a9e",
+   "offset": 2718,
+   "ptr": [
+    1172
+   ],
+   "jp": "抱きしめてたし、いつも一緒に寝てたわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000ad6",
+   "offset": 2774,
+   "ptr": [
+    1186
+   ],
+   "jp": "きっと、その時のクセなんだろうなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000b0a",
+   "offset": 2826,
+   "ptr": [
+    1194
+   ],
+   "jp": "ついつい抱きついちゃうのは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000b3c",
+   "offset": 2876,
+   "ptr": [
+    1208
+   ],
+   "jp": "そうか‥‥‥で、そのぬいぐるみって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000b70",
+   "offset": 2928,
+   "ptr": [
+    1216
+   ],
+   "jp": "まだ持ってるのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000b8c",
+   "offset": 2956,
+   "ptr": [
+    1240
+   ],
+   "jp": "私の胸に抱かれて、昇天なされました♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000bc4",
+   "offset": 3012,
+   "ptr": [
+    1262
+   ],
+   "jp": "なんせ、ずっと一緒に寝ていたから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000bf6",
+   "offset": 3062,
+   "ptr": [
+    1270
+   ],
+   "jp": "ぼろぼろになっちゃってね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000c1c",
+   "offset": 3100,
+   "ptr": [
+    1284
+   ],
+   "jp": "何度も縫って直してたんだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000c48",
+   "offset": 3144,
+   "ptr": [
+    1292
+   ],
+   "jp": "限界がきちゃったの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000c64",
+   "offset": 3172,
+   "ptr": [
+    1306
+   ],
+   "jp": "そっか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000c78",
+   "offset": 3192,
+   "ptr": [
+    1320
+   ],
+   "jp": "だけど、そこまで大切にしてもらえたん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000cb0",
+   "offset": 3248,
+   "ptr": [
+    1328
+   ],
+   "jp": "なら、そいつもきっと本望だろうな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000ce2",
+   "offset": 3298,
+   "ptr": [
+    1350
+   ],
+   "jp": "うん、本当にお世話になったもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000d10",
+   "offset": 3344,
+   "ptr": [
+    1364
+   ],
+   "jp": "今はもう、あのぬいぐるみがなくても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000d44",
+   "offset": 3396,
+   "ptr": [
+    1372
+   ],
+   "jp": "大丈夫なんだけど、つい時々‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000d76",
+   "offset": 3446,
+   "ptr": [
+    1396
+   ],
+   "jp": "ぎゅって抱きついて、くっついてる感触が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000db0",
+   "offset": 3504,
+   "ptr": [
+    1404
+   ],
+   "jp": "欲しくなったりするのよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000dd6",
+   "offset": 3542,
+   "ptr": [
+    1418
+   ],
+   "jp": "まあ、わからないでもないな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000dfe",
+   "offset": 3582,
+   "ptr": [
+    1432
+   ],
+   "jp": "じゃあ‥‥‥そういう時にはまた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000e2c",
+   "offset": 3628,
+   "ptr": [
+    1440
+   ],
+   "jp": "レインを抱っこしてもいい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000e54",
+   "offset": 3668,
+   "ptr": [
+    1454
+   ],
+   "jp": "は‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000e64",
+   "offset": 3684,
+   "ptr": [
+    1486
+   ],
+   "jp": "こんな風に‥‥‥えいっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000e8a",
+   "offset": 3722,
+   "ptr": [
+    1518
+   ],
+   "jp": "もがががか～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000ea6",
+   "offset": 3750,
+   "ptr": [
+    1552
+   ],
+   "jp": "うん、やっぱり抱き心地が格別だわねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000ede",
+   "offset": 3806,
+   "ptr": [
+    1560
+   ],
+   "jp": "ふわぁ‥‥‥眠くなってきちゃった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm221_000f18",
+   "offset": 3864,
+   "ptr": [
+    1574
+   ],
+   "jp": "ん～っ！　んん～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "sources": [
+  "02.DAT[733][0]"
+ ],
+ "pool": 2116,
+ "entries": [
+  {
+   "id": "map733_000844",
+   "offset": 2116,
+   "ptr": [
+    180
+   ],
+   "jp": "クリーユの森・南",
+   "en": "",
+   "box": "map733_area",
+   "status": "todo"
+  },
+  {
+   "id": "map733_00085d",
+   "offset": 2141,
+   "ptr": [
+    1412
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map733_area",
+   "status": "todo"
+  },
+  {
+   "id": "map733_00086a",
+   "offset": 2154,
+   "ptr": [
+    1940
+   ],
+   "jp": "クリーユの森・北",
+   "en": "",
+   "box": "map733_area",
+   "status": "todo"
+  }
+ ]
+}

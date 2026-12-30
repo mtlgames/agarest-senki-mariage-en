@@ -1,0 +1,525 @@
+{
+ "sources": [
+  "00.DAT[228]"
+ ],
+ "pool": 3960,
+ "entries": [
+  {
+   "id": "vm228_000f7a",
+   "offset": 3962,
+   "ptr": [
+    2572
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_000fa6",
+   "offset": 4006,
+   "ptr": [
+    2600
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_000fd4",
+   "offset": 4052,
+   "ptr": [
+    2628
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_000ffa",
+   "offset": 4090,
+   "ptr": [
+    2656
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001028",
+   "offset": 4136,
+   "ptr": [
+    2686
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001056",
+   "offset": 4182,
+   "ptr": [
+    2716
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_00107c",
+   "offset": 4220,
+   "ptr": [
+    2746
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0010aa",
+   "offset": 4266,
+   "ptr": [
+    2856
+   ],
+   "jp": "こーら、ファルシア！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0010ca",
+   "offset": 4298,
+   "ptr": [
+    2864
+   ],
+   "jp": "早く起きないといけないんだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0010f8",
+   "offset": 4344,
+   "ptr": [
+    2886
+   ],
+   "jp": "んん‥‥‥っ、まだ眠いよぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_00112a",
+   "offset": 4394,
+   "ptr": [
+    2908
+   ],
+   "jp": "絶対に早起きしないとダメだからって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_00115e",
+   "offset": 4446,
+   "ptr": [
+    2916
+   ],
+   "jp": "夕べ頼みにきたのは、ファルシアだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001196",
+   "offset": 4502,
+   "ptr": [
+    2938
+   ],
+   "jp": "すぅ‥‥‥すぅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0011b6",
+   "offset": 4534,
+   "ptr": [
+    2960
+   ],
+   "jp": "ほう‥‥‥二度寝をしますか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0011e2",
+   "offset": 4578,
+   "ptr": [
+    2968
+   ],
+   "jp": "よーし、そういうつもりなら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001214",
+   "offset": 4628,
+   "ptr": [
+    2990
+   ],
+   "jp": "こうだっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001224",
+   "offset": 4644,
+   "ptr": [
+    3032
+   ],
+   "jp": "ふぇ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_00123e",
+   "offset": 4670,
+   "ptr": [
+    3054
+   ],
+   "jp": "こちょこちょこちょこちょ‥‥‥♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001270",
+   "offset": 4720,
+   "ptr": [
+    3096
+   ],
+   "jp": "ひゃ‥‥‥っ？　や‥‥‥あ、あははっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0012ae",
+   "offset": 4782,
+   "ptr": [
+    3138
+   ],
+   "jp": "レインっ？　ひゃっ、め‥‥‥ひゃはははっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0012ee",
+   "offset": 4846,
+   "ptr": [
+    3160
+   ],
+   "jp": "ほーら、俺に起こしてくれって頼んだこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001328",
+   "offset": 4904,
+   "ptr": [
+    3168
+   ],
+   "jp": "ちゃんと思い出せたか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_00134a",
+   "offset": 4938,
+   "ptr": [
+    3200
+   ],
+   "jp": "お‥‥‥思い出した‥‥‥からっ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001382",
+   "offset": 4994,
+   "ptr": [
+    3208
+   ],
+   "jp": "く、苦しい‥‥‥あははははっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0013b4",
+   "offset": 5044,
+   "ptr": [
+    3250
+   ],
+   "jp": "や‥‥‥あっ、あはっ、ひ、ひあぁっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0013ec",
+   "offset": 5100,
+   "ptr": [
+    3258
+   ],
+   "jp": "あぁんっ、もぉ‥‥‥ダメえぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001424",
+   "offset": 5156,
+   "ptr": [
+    3290
+   ],
+   "jp": "起きるからぁ‥‥‥許してえぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_00145c",
+   "offset": 5212,
+   "ptr": [
+    3322
+   ],
+   "jp": "よし‥‥‥任務完了！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_00147c",
+   "offset": 5244,
+   "ptr": [
+    3354
+   ],
+   "jp": "むうぅぅぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001498",
+   "offset": 5272,
+   "ptr": [
+    3402
+   ],
+   "jp": "私のターンですっ！　そぉーれ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0014cc",
+   "offset": 5324,
+   "ptr": [
+    3410
+   ],
+   "jp": "こちょこちょこちょこちょ‥‥‥♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0014fe",
+   "offset": 5374,
+   "ptr": [
+    3442
+   ],
+   "jp": "ちょっ、ま‥‥‥うははっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_00152a",
+   "offset": 5418,
+   "ptr": [
+    3450
+   ],
+   "jp": "やめ、やめ‥‥‥っ、ファルシアぁ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001562",
+   "offset": 5474,
+   "ptr": [
+    3482
+   ],
+   "jp": "眠れる乙女にやりたい放題しておいて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001596",
+   "offset": 5526,
+   "ptr": [
+    3490
+   ],
+   "jp": "無事にすむはずがないですよねえ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0015c8",
+   "offset": 5576,
+   "ptr": [
+    3522
+   ],
+   "jp": "天罰ですっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0015dc",
+   "offset": 5596,
+   "ptr": [
+    3554
+   ],
+   "jp": "うひゃははははははははっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001608",
+   "offset": 5640,
+   "ptr": [
+    3562
+   ],
+   "jp": "やめっ、やめれえぇ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001636",
+   "offset": 5686,
+   "ptr": [
+    3650
+   ],
+   "jp": "あらまあ‥‥‥朝から仲良しさんねぇ～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001670",
+   "offset": 5744,
+   "ptr": [
+    3686
+   ],
+   "jp": "朝食のお買い物は、私ひとりですまして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0016a8",
+   "offset": 5800,
+   "ptr": [
+    3694
+   ],
+   "jp": "おくとしますか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0016c8",
+   "offset": 5832,
+   "ptr": [
+    3718
+   ],
+   "jp": "‥‥‥ご・ゆ・っ・く・り③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_0016f0",
+   "offset": 5872,
+   "ptr": [
+    3808
+   ],
+   "jp": "はぁ、はぁ、はぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001716",
+   "offset": 5910,
+   "ptr": [
+    3830
+   ],
+   "jp": "なんか‥‥‥疲れきった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001742",
+   "offset": 5954,
+   "ptr": [
+    3860
+   ],
+   "jp": "すぅ‥‥‥すぅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001762",
+   "offset": 5986,
+   "ptr": [
+    3882
+   ],
+   "jp": "やれやれ‥‥‥ま、いっか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm228_001790",
+   "offset": 6032,
+   "ptr": [
+    3904
+   ],
+   "jp": "ふわああぁ‥‥‥むにゃむにゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

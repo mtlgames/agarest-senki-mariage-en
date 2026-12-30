@@ -1,0 +1,910 @@
+{
+ "sources": [
+  "00.DAT[595]"
+ ],
+ "pool": 4614,
+ "entries": [
+  {
+   "id": "vm595_001208",
+   "offset": 4616,
+   "ptr": [
+    2368
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001234",
+   "offset": 4660,
+   "ptr": [
+    2396
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001262",
+   "offset": 4706,
+   "ptr": [
+    2424
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001288",
+   "offset": 4744,
+   "ptr": [
+    2452
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0012b6",
+   "offset": 4790,
+   "ptr": [
+    2482
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0012e4",
+   "offset": 4836,
+   "ptr": [
+    2512
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_00130a",
+   "offset": 4874,
+   "ptr": [
+    2542
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001338",
+   "offset": 4920,
+   "ptr": [
+    2694
+   ],
+   "jp": "やばい、雨降ってきた！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_00135a",
+   "offset": 4954,
+   "ptr": [
+    2702
+   ],
+   "jp": "先に洗濯物とりこまないと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001388",
+   "offset": 5000,
+   "ptr": [
+    2718
+   ],
+   "jp": "（あれ、彩華のも乾かしてある‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0013bc",
+   "offset": 5052,
+   "ptr": [
+    2726
+   ],
+   "jp": "　ついでに、持ってってやるか）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0013ea",
+   "offset": 5098,
+   "ptr": [
+    2754
+   ],
+   "jp": "やばい、雨降ってきた！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001410",
+   "offset": 5136,
+   "ptr": [
+    2762
+   ],
+   "jp": "先に洗濯物とりこまないと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_00143e",
+   "offset": 5182,
+   "ptr": [
+    2778
+   ],
+   "jp": "（あれ、彩華のも乾かしてある‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001472",
+   "offset": 5234,
+   "ptr": [
+    2786
+   ],
+   "jp": "　ついでに、持ってってあげちゃお♪）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0014aa",
+   "offset": 5290,
+   "ptr": [
+    2874
+   ],
+   "jp": "おーい、彩華？　雨が降ってきたから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0014de",
+   "offset": 5342,
+   "ptr": [
+    2882
+   ],
+   "jp": "洗濯物、ついでにとりこんできたぞ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001512",
+   "offset": 5394,
+   "ptr": [
+    2910
+   ],
+   "jp": "はーい、彩華！　雨が降ってきたから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001546",
+   "offset": 5446,
+   "ptr": [
+    2918
+   ],
+   "jp": "洗濯物、ついでにとりこんできたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001578",
+   "offset": 5496,
+   "ptr": [
+    2966
+   ],
+   "jp": "なっ！？　何を勝手に、私の分まで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0015aa",
+   "offset": 5546,
+   "ptr": [
+    2974
+   ],
+   "jp": "取り込んでるんですか～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0015d6",
+   "offset": 5590,
+   "ptr": [
+    3002
+   ],
+   "jp": "え！？　いつの間に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0015fc",
+   "offset": 5628,
+   "ptr": [
+    3010
+   ],
+   "jp": "すみません、シエラ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001618",
+   "offset": 5656,
+   "ptr": [
+    3046
+   ],
+   "jp": "だって、ほっといたらズブ濡れだったぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001650",
+   "offset": 5712,
+   "ptr": [
+    3054
+   ],
+   "jp": "親切でやったんだから、怒るなって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001682",
+   "offset": 5762,
+   "ptr": [
+    3082
+   ],
+   "jp": "いいって、いいって♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0016a2",
+   "offset": 5794,
+   "ptr": [
+    3090
+   ],
+   "jp": "ズブ濡れになったら大変だもんね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0016d0",
+   "offset": 5840,
+   "ptr": [
+    3138
+   ],
+   "jp": "うぅ‥‥‥正論です‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0016f6",
+   "offset": 5878,
+   "ptr": [
+    3146
+   ],
+   "jp": "ですけど‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001710",
+   "offset": 5904,
+   "ptr": [
+    3174
+   ],
+   "jp": "ですが‥‥‥その‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001732",
+   "offset": 5938,
+   "ptr": [
+    3182
+   ],
+   "jp": "言いにくいんですけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_00175a",
+   "offset": 5978,
+   "ptr": [
+    3216
+   ],
+   "jp": "せめて、きちんと分けてくださいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_00178e",
+   "offset": 6030,
+   "ptr": [
+    3224
+   ],
+   "jp": "あなたと私の、混ざってしまってますよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0017c6",
+   "offset": 6086,
+   "ptr": [
+    3260
+   ],
+   "jp": "あ‥‥‥うん‥‥‥ゴメン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0017f4",
+   "offset": 6132,
+   "ptr": [
+    3288
+   ],
+   "jp": "あ‥‥‥うん‥‥‥ゴメン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001822",
+   "offset": 6178,
+   "ptr": [
+    3374
+   ],
+   "jp": "よっし、選別終わりっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001844",
+   "offset": 6212,
+   "ptr": [
+    3382
+   ],
+   "jp": "部屋に戻って片づけてくるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_00186c",
+   "offset": 6252,
+   "ptr": [
+    3406
+   ],
+   "jp": "あ、はい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001882",
+   "offset": 6274,
+   "ptr": [
+    3414
+   ],
+   "jp": "ありがとうございました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0018a4",
+   "offset": 6308,
+   "ptr": [
+    3474
+   ],
+   "jp": "ふぅ‥‥‥なんで、平気なのかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0018d6",
+   "offset": 6358,
+   "ptr": [
+    3498
+   ],
+   "jp": "肌身につけるものが混ざってたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001904",
+   "offset": 6404,
+   "ptr": [
+    3506
+   ],
+   "jp": "普通、は、恥ずかしいのに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001932",
+   "offset": 6450,
+   "ptr": [
+    3552
+   ],
+   "jp": "無神経勇者‥‥‥あら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001954",
+   "offset": 6484,
+   "ptr": [
+    3586
+   ],
+   "jp": "これ、ラルクのシャツ‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001980",
+   "offset": 6528,
+   "ptr": [
+    3594
+   ],
+   "jp": "もう、そそっかしいんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0019a8",
+   "offset": 6568,
+   "ptr": [
+    3622
+   ],
+   "jp": "私が、意識しすぎ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0019c4",
+   "offset": 6596,
+   "ptr": [
+    3630
+   ],
+   "jp": "‥‥‥あ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_0019d4",
+   "offset": 6612,
+   "ptr": [
+    3664
+   ],
+   "jp": "これ、シエラのシャツ‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001a00",
+   "offset": 6656,
+   "ptr": [
+    3672
+   ],
+   "jp": "もう、そそっかしいんだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001a28",
+   "offset": 6696,
+   "ptr": [
+    3688
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001a3c",
+   "offset": 6716,
+   "ptr": [
+    3724
+   ],
+   "jp": "ちょっぴり、残ってる‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001a64",
+   "offset": 6756,
+   "ptr": [
+    3732
+   ],
+   "jp": "ラルクの‥‥‥匂い‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001a8a",
+   "offset": 6794,
+   "ptr": [
+    3760
+   ],
+   "jp": "ちょっぴり、残ってる‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001ab2",
+   "offset": 6834,
+   "ptr": [
+    3768
+   ],
+   "jp": "シエラの‥‥‥匂い‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001ad8",
+   "offset": 6872,
+   "ptr": [
+    3844
+   ],
+   "jp": "悪いっ、彩華！　俺のシャツが一枚",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001b0a",
+   "offset": 6922,
+   "ptr": [
+    3852
+   ],
+   "jp": "まぎれこん‥‥‥で？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001b30",
+   "offset": 6960,
+   "ptr": [
+    3880
+   ],
+   "jp": "ゴメンっ、彩華！　あたしのシャツ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001b62",
+   "offset": 7010,
+   "ptr": [
+    3888
+   ],
+   "jp": "まぎれこん‥‥‥で？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001b88",
+   "offset": 7048,
+   "ptr": [
+    3904
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001b9c",
+   "offset": 7068,
+   "ptr": [
+    3940
+   ],
+   "jp": "え～っと‥‥‥なにやってんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001bca",
+   "offset": 7114,
+   "ptr": [
+    3968
+   ],
+   "jp": "え～っと‥‥‥なにやってんの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001bf8",
+   "offset": 7160,
+   "ptr": [
+    4004
+   ],
+   "jp": "うわああぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001c14",
+   "offset": 7188,
+   "ptr": [
+    4040
+   ],
+   "jp": "こ、これですよねっ？　ニオイ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001c48",
+   "offset": 7240,
+   "ptr": [
+    4048
+   ],
+   "jp": "そう、ニオイで確認してたんですっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001c7c",
+   "offset": 7292,
+   "ptr": [
+    4084
+   ],
+   "jp": "それだけですからっ、ホントですからっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001cb4",
+   "offset": 7348,
+   "ptr": [
+    4092
+   ],
+   "jp": "ネオコロムの習性なんですからぁ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001cec",
+   "offset": 7404,
+   "ptr": [
+    4140
+   ],
+   "jp": "？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001cf6",
+   "offset": 7414,
+   "ptr": [
+    4164
+   ],
+   "jp": "どうぞ、持っていってくださいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001d28",
+   "offset": 7464,
+   "ptr": [
+    4172
+   ],
+   "jp": "というか‥‥‥出ていってぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001d5c",
+   "offset": 7516,
+   "ptr": [
+    4208
+   ],
+   "jp": "え～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001d6c",
+   "offset": 7532,
+   "ptr": [
+    4236
+   ],
+   "jp": "ちょ、ちょっとぉ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001d92",
+   "offset": 7570,
+   "ptr": [
+    4344
+   ],
+   "jp": "（むう‥‥‥俺、悪くないよな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001dc0",
+   "offset": 7616,
+   "ptr": [
+    4352
+   ],
+   "jp": "　ワケわかんないぞ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001de8",
+   "offset": 7656,
+   "ptr": [
+    4378
+   ],
+   "jp": "（しかし、ニオイで区別するなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001e1a",
+   "offset": 7706,
+   "ptr": [
+    4386
+   ],
+   "jp": "　さすがネオコロムだよなあ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001e46",
+   "offset": 7750,
+   "ptr": [
+    4406
+   ],
+   "jp": "（むう‥‥‥あたし、悪くないよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001e7a",
+   "offset": 7802,
+   "ptr": [
+    4414
+   ],
+   "jp": "　ワケわかんないよ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001ea2",
+   "offset": 7842,
+   "ptr": [
+    4440
+   ],
+   "jp": "（しかし、ニオイで区別するなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001ed4",
+   "offset": 7892,
+   "ptr": [
+    4448
+   ],
+   "jp": "　さすがネオコロム‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001efc",
+   "offset": 7932,
+   "ptr": [
+    4474
+   ],
+   "jp": "（くんくんくん‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001f1e",
+   "offset": 7966,
+   "ptr": [
+    4514
+   ],
+   "jp": "（あ‥‥‥彩華の移り香‥‥‥③）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm595_001f50",
+   "offset": 8016,
+   "ptr": [
+    4554
+   ],
+   "jp": "うーん‥‥‥わかんないや♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

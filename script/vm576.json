@@ -1,0 +1,1163 @@
+{
+ "sources": [
+  "00.DAT[576]"
+ ],
+ "pool": 4622,
+ "entries": [
+  {
+   "id": "vm576_001210",
+   "offset": 4624,
+   "ptr": [
+    2444
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00123c",
+   "offset": 4668,
+   "ptr": [
+    2472
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00126a",
+   "offset": 4714,
+   "ptr": [
+    2500
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001290",
+   "offset": 4752,
+   "ptr": [
+    2528
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0012be",
+   "offset": 4798,
+   "ptr": [
+    2558
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0012ec",
+   "offset": 4844,
+   "ptr": [
+    2588
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001312",
+   "offset": 4882,
+   "ptr": [
+    2618
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001340",
+   "offset": 4928,
+   "ptr": [
+    2742
+   ],
+   "jp": "ふわあぁぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00135c",
+   "offset": 4956,
+   "ptr": [
+    2750
+   ],
+   "jp": "こんな朝早くに呼び出して、なんなんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001396",
+   "offset": 5014,
+   "ptr": [
+    2778
+   ],
+   "jp": "ふわあぁぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0013b2",
+   "offset": 5042,
+   "ptr": [
+    2786
+   ],
+   "jp": "こんな朝早くに呼び出して、どしたのぉ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0013ec",
+   "offset": 5100,
+   "ptr": [
+    2802
+   ],
+   "jp": "いいから、顔を洗って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00140c",
+   "offset": 5132,
+   "ptr": [
+    2810
+   ],
+   "jp": "ちゃんと目を覚ましてらっしゃい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00143a",
+   "offset": 5178,
+   "ptr": [
+    2838
+   ],
+   "jp": "食堂で、用意してますから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001468",
+   "offset": 5224,
+   "ptr": [
+    2854
+   ],
+   "jp": "へ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001470",
+   "offset": 5232,
+   "ptr": [
+    2928
+   ],
+   "jp": "（なんだ‥‥‥この胃袋をわしづかみに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0014a8",
+   "offset": 5288,
+   "ptr": [
+    2936
+   ],
+   "jp": "　してくる、いいニオイは‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0014da",
+   "offset": 5338,
+   "ptr": [
+    2956
+   ],
+   "jp": "（なにこれ‥‥‥この胃袋をわしづかみに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001514",
+   "offset": 5396,
+   "ptr": [
+    2964
+   ],
+   "jp": "　してくる、いいニオイは‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001546",
+   "offset": 5446,
+   "ptr": [
+    2988
+   ],
+   "jp": "座っていてくださいね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001566",
+   "offset": 5478,
+   "ptr": [
+    2996
+   ],
+   "jp": "今、お米のご飯をよそいますから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001594",
+   "offset": 5524,
+   "ptr": [
+    3032
+   ],
+   "jp": "おおおお～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0015ae",
+   "offset": 5550,
+   "ptr": [
+    3060
+   ],
+   "jp": "うわあぁ‥‥‥っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0015ca",
+   "offset": 5578,
+   "ptr": [
+    3076
+   ],
+   "jp": "（見たこともない料理が、色々並んでる！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001608",
+   "offset": 5640,
+   "ptr": [
+    3104
+   ],
+   "jp": "これ、全部‥‥‥彩華が作ったのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00163c",
+   "offset": 5692,
+   "ptr": [
+    3124
+   ],
+   "jp": "これ、全部‥‥‥彩華が作ったの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00166e",
+   "offset": 5742,
+   "ptr": [
+    3140
+   ],
+   "jp": "ヤマトの朝ご飯です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00168a",
+   "offset": 5770,
+   "ptr": [
+    3148
+   ],
+   "jp": "簡単なものばかりですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0016b0",
+   "offset": 5808,
+   "ptr": [
+    3188
+   ],
+   "jp": "ほら、ラルク‥‥‥ヤマト料理に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0016de",
+   "offset": 5854,
+   "ptr": [
+    3196
+   ],
+   "jp": "興味をもってたみたいだったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00170c",
+   "offset": 5900,
+   "ptr": [
+    3216
+   ],
+   "jp": "ほら、シエラ‥‥‥ヤマト料理に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00173a",
+   "offset": 5946,
+   "ptr": [
+    3224
+   ],
+   "jp": "興味をもってたみたいだったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001768",
+   "offset": 5992,
+   "ptr": [
+    3248
+   ],
+   "jp": "ついでに、どうかなって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001794",
+   "offset": 6036,
+   "ptr": [
+    3288
+   ],
+   "jp": "ありがとう、彩華！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0017b0",
+   "offset": 6064,
+   "ptr": [
+    3296
+   ],
+   "jp": "うわぁ‥‥‥なんかワクワクしてきた♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0017e8",
+   "offset": 6120,
+   "ptr": [
+    3322
+   ],
+   "jp": "卵焼き、ジャコのおろし和え、浅漬け",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00181c",
+   "offset": 6172,
+   "ptr": [
+    3330
+   ],
+   "jp": "焼き海苔‥‥‥どれもお米にあいますよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001854",
+   "offset": 6228,
+   "ptr": [
+    3346
+   ],
+   "jp": "この黒い液体は？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001874",
+   "offset": 6260,
+   "ptr": [
+    3362
+   ],
+   "jp": "お醤油という、ヤマトのソースです。",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0018a8",
+   "offset": 6312,
+   "ptr": [
+    3370
+   ],
+   "jp": "しょっぱ辛いので、お好みで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0018d0",
+   "offset": 6352,
+   "ptr": [
+    3398
+   ],
+   "jp": "いい香り‥‥‥うん、海苔ってのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001902",
+   "offset": 6402,
+   "ptr": [
+    3406
+   ],
+   "jp": "つけて食べると、風味が際立つな！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001934",
+   "offset": 6452,
+   "ptr": [
+    3434
+   ],
+   "jp": "いい香り‥‥‥うん、海苔ってのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001966",
+   "offset": 6502,
+   "ptr": [
+    3442
+   ],
+   "jp": "つけて食べると、風味が際立つね！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001998",
+   "offset": 6552,
+   "ptr": [
+    3470
+   ],
+   "jp": "おろし和えを載せて、海苔巻きにして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0019cc",
+   "offset": 6604,
+   "ptr": [
+    3478
+   ],
+   "jp": "食べるのが、私は好きですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0019f4",
+   "offset": 6644,
+   "ptr": [
+    3518
+   ],
+   "jp": "‥‥‥というか、ラルクって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001a1c",
+   "offset": 6684,
+   "ptr": [
+    3526
+   ],
+   "jp": "お箸、つかえたんですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001a3e",
+   "offset": 6718,
+   "ptr": [
+    3546
+   ],
+   "jp": "‥‥‥というか、シエラって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001a66",
+   "offset": 6758,
+   "ptr": [
+    3554
+   ],
+   "jp": "お箸、つかえたんですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001a88",
+   "offset": 6792,
+   "ptr": [
+    3578
+   ],
+   "jp": "ちょっと意外です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001aa2",
+   "offset": 6818,
+   "ptr": [
+    3594
+   ],
+   "jp": "一時期、キュプラがソーメンってのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001ad6",
+   "offset": 6870,
+   "ptr": [
+    3602
+   ],
+   "jp": "凝っていた時期があってさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001afc",
+   "offset": 6908,
+   "ptr": [
+    3630
+   ],
+   "jp": "夏場は、アレばっかだったんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001b28",
+   "offset": 6952,
+   "ptr": [
+    3638
+   ],
+   "jp": "おかげで、ハシの持ち方はおぼえたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001b5c",
+   "offset": 7004,
+   "ptr": [
+    3658
+   ],
+   "jp": "夏場は、アレばっかりだったのよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001b8e",
+   "offset": 7054,
+   "ptr": [
+    3666
+   ],
+   "jp": "おかげで、ハシの持ち方おぼえちゃった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001bc6",
+   "offset": 7110,
+   "ptr": [
+    3692
+   ],
+   "jp": "お素麺は、ヤマトの夏の定番ですからね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001bfe",
+   "offset": 7166,
+   "ptr": [
+    3700
+   ],
+   "jp": "さっぱりでカロリーも控えめですし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001c30",
+   "offset": 7216,
+   "ptr": [
+    3716
+   ],
+   "jp": "そっか、あのタレってのも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001c56",
+   "offset": 7254,
+   "ptr": [
+    3724
+   ],
+   "jp": "ショウユが入ってたんだなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001c7e",
+   "offset": 7294,
+   "ptr": [
+    3764
+   ],
+   "jp": "今思うと、ハシを使えるようにしたのも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001cb6",
+   "offset": 7350,
+   "ptr": [
+    3772
+   ],
+   "jp": "母さんがイーリス島の出身だったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001cea",
+   "offset": 7402,
+   "ptr": [
+    3792
+   ],
+   "jp": "今思うと、ハシを使えるようにしたのも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001d22",
+   "offset": 7458,
+   "ptr": [
+    3800
+   ],
+   "jp": "ママがイーリス島の出身だったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001d54",
+   "offset": 7508,
+   "ptr": [
+    3816
+   ],
+   "jp": "それぐらいは‥‥‥っていう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001d7c",
+   "offset": 7548,
+   "ptr": [
+    3824
+   ],
+   "jp": "キュプラの親心だったのかもしれないな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001db4",
+   "offset": 7604,
+   "ptr": [
+    3848
+   ],
+   "jp": "ですね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001dc8",
+   "offset": 7624,
+   "ptr": [
+    3876
+   ],
+   "jp": "‥‥‥っと、いけない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001dea",
+   "offset": 7658,
+   "ptr": [
+    3884
+   ],
+   "jp": "お味噌汁がふいちゃいます！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001e16",
+   "offset": 7702,
+   "ptr": [
+    3900
+   ],
+   "jp": "オミソシル？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001e30",
+   "offset": 7728,
+   "ptr": [
+    3926
+   ],
+   "jp": "ヤマトのスープです‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001e56",
+   "offset": 7766,
+   "ptr": [
+    3934
+   ],
+   "jp": "見た目は、こんなのですけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001e88",
+   "offset": 7816,
+   "ptr": [
+    3950
+   ],
+   "jp": "濁った泥水‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001ea2",
+   "offset": 7842,
+   "ptr": [
+    3966
+   ],
+   "jp": "で、でも‥‥‥このニオイ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001ed0",
+   "offset": 7888,
+   "ptr": [
+    3974
+   ],
+   "jp": "たまらなくおいしそうで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001efc",
+   "offset": 7932,
+   "ptr": [
+    3990
+   ],
+   "jp": "もうガマンできないっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001f1e",
+   "offset": 7966,
+   "ptr": [
+    4006
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001f32",
+   "offset": 7986,
+   "ptr": [
+    4034
+   ],
+   "jp": "ウマイっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001f42",
+   "offset": 8002,
+   "ptr": [
+    4062
+   ],
+   "jp": "おいしい～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001f56",
+   "offset": 8022,
+   "ptr": [
+    4098
+   ],
+   "jp": "よ、よかったぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001f76",
+   "offset": 8054,
+   "ptr": [
+    4126
+   ],
+   "jp": "この独特の香りとコク‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001f9e",
+   "offset": 8094,
+   "ptr": [
+    4134
+   ],
+   "jp": "ため息が出ちまうよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001fc4",
+   "offset": 8132,
+   "ptr": [
+    4154
+   ],
+   "jp": "この独特の香りとコク‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_001fec",
+   "offset": 8172,
+   "ptr": [
+    4162
+   ],
+   "jp": "ああ、ため息が出ちゃう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_002018",
+   "offset": 8216,
+   "ptr": [
+    4188
+   ],
+   "jp": "ヤマトの料理は、ダシが命ですからね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00204c",
+   "offset": 8268,
+   "ptr": [
+    4204
+   ],
+   "jp": "干した魚とか、海草を煮た汁から",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00207a",
+   "offset": 8314,
+   "ptr": [
+    4212
+   ],
+   "jp": "うまみのエキスを引き出すんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0020a8",
+   "offset": 8360,
+   "ptr": [
+    4240
+   ],
+   "jp": "なるほどなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0020bc",
+   "offset": 8380,
+   "ptr": [
+    4260
+   ],
+   "jp": "なるほどねえ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0020d0",
+   "offset": 8400,
+   "ptr": [
+    4304
+   ],
+   "jp": "ふう‥‥‥ごちそうさまでした♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0020fe",
+   "offset": 8446,
+   "ptr": [
+    4320
+   ],
+   "jp": "お粗末様でした‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00211e",
+   "offset": 8478,
+   "ptr": [
+    4348
+   ],
+   "jp": "いや、ホントにうまかったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_002146",
+   "offset": 8518,
+   "ptr": [
+    4356
+   ],
+   "jp": "彩華は、いいお嫁さんになれるな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_002178",
+   "offset": 8568,
+   "ptr": [
+    4376
+   ],
+   "jp": "もう、ホントに最高だったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0021a0",
+   "offset": 8608,
+   "ptr": [
+    4384
+   ],
+   "jp": "彩華は、いいお嫁さんになれるね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0021d2",
+   "offset": 8658,
+   "ptr": [
+    4420
+   ],
+   "jp": "お‥‥‥お世辞は、いらないです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_002200",
+   "offset": 8704,
+   "ptr": [
+    4448
+   ],
+   "jp": "ただ、その‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00221a",
+   "offset": 8730,
+   "ptr": [
+    4456
+   ],
+   "jp": "アレだけは、なあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_00223c",
+   "offset": 8764,
+   "ptr": [
+    4476
+   ],
+   "jp": "ただ、その‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_002256",
+   "offset": 8790,
+   "ptr": [
+    4484
+   ],
+   "jp": "アレだけは、ねえ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_002278",
+   "offset": 8824,
+   "ptr": [
+    4510
+   ],
+   "jp": "？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_002282",
+   "offset": 8834,
+   "ptr": [
+    4526
+   ],
+   "jp": "腐って糸を引いた豆を、食卓に出すのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0022ba",
+   "offset": 8890,
+   "ptr": [
+    4534
+   ],
+   "jp": "さすがに、どうかと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm576_0022e0",
+   "offset": 8928,
+   "ptr": [
+    4562
+   ],
+   "jp": "な、納豆をバカにしないでください～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

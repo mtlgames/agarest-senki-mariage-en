@@ -1,0 +1,426 @@
+{
+ "sources": [
+  "00.DAT[389]"
+ ],
+ "pool": 2462,
+ "entries": [
+  {
+   "id": "vm389_0009a0",
+   "offset": 2464,
+   "ptr": [
+    1374
+   ],
+   "jp": "勇者くん‥‥‥あれ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_0009c0",
+   "offset": 2496,
+   "ptr": [
+    1394
+   ],
+   "jp": "勇者ちゃん‥‥‥あれ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_0009e2",
+   "offset": 2530,
+   "ptr": [
+    1442
+   ],
+   "jp": "うん、あれは「宝珠」だ！　間違いない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000a1c",
+   "offset": 2588,
+   "ptr": [
+    1462
+   ],
+   "jp": "うん、あれは「宝珠」だよ！　間違いない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000a5a",
+   "offset": 2650,
+   "ptr": [
+    1522
+   ],
+   "jp": "やったねっ♪　幸先いいなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000a82",
+   "offset": 2690,
+   "ptr": [
+    1582
+   ],
+   "jp": "いや、そうそうウマイ話でもないようです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000abc",
+   "offset": 2748,
+   "ptr": [
+    1590
+   ],
+   "jp": "‥‥‥みんな、気を引きしめて！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000aea",
+   "offset": 2794,
+   "ptr": [
+    1750
+   ],
+   "jp": "ウオオオオォォォ‥‥‥ッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000b12",
+   "offset": 2834,
+   "ptr": [
+    1804
+   ],
+   "jp": "なんだよ、こいつ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000b34",
+   "offset": 2868,
+   "ptr": [
+    1812
+   ],
+   "jp": "まるで宝珠の見張り番みたいに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000b60",
+   "offset": 2912,
+   "ptr": [
+    1828
+   ],
+   "jp": "魔物がどうこうできるような",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000b88",
+   "offset": 2952,
+   "ptr": [
+    1836
+   ],
+   "jp": "シロモノじゃないだろうに！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000bb4",
+   "offset": 2996,
+   "ptr": [
+    1856
+   ],
+   "jp": "なんなの、こいつ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000bd6",
+   "offset": 3030,
+   "ptr": [
+    1864
+   ],
+   "jp": "まるで宝珠の見張り番みたいに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000c02",
+   "offset": 3074,
+   "ptr": [
+    1880
+   ],
+   "jp": "魔物がどうこうできるような",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000c2a",
+   "offset": 3114,
+   "ptr": [
+    1888
+   ],
+   "jp": "シロモノじゃないでしょ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000c52",
+   "offset": 3154,
+   "ptr": [
+    1966
+   ],
+   "jp": "うん‥‥‥だからこそ‥‥‥見張ってた？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000c8c",
+   "offset": 3212,
+   "ptr": [
+    1974
+   ],
+   "jp": "壊したりできなかったから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000cba",
+   "offset": 3258,
+   "ptr": [
+    2002
+   ],
+   "jp": "勇者くんが手に入れるの‥‥‥邪魔する？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000cf4",
+   "offset": 3316,
+   "ptr": [
+    2010
+   ],
+   "jp": "こいつは‥‥‥そのための番人！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000d22",
+   "offset": 3362,
+   "ptr": [
+    2030
+   ],
+   "jp": "勇者ちゃんが手に入れるの‥‥‥邪魔する？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000d60",
+   "offset": 3424,
+   "ptr": [
+    2038
+   ],
+   "jp": "こいつは‥‥‥そのための番人！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000d8e",
+   "offset": 3470,
+   "ptr": [
+    2106
+   ],
+   "jp": "魔①の嫌がらせってことだね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000db6",
+   "offset": 3510,
+   "ptr": [
+    2114
+   ],
+   "jp": "まったく、根性悪すぎだよっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000dde",
+   "offset": 3550,
+   "ptr": [
+    2174
+   ],
+   "jp": "嘆いていても始まりません",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000e04",
+   "offset": 3588,
+   "ptr": [
+    2182
+   ],
+   "jp": "それに、どのみち魔物は倒すべき敵",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000e36",
+   "offset": 3638,
+   "ptr": [
+    2198
+   ],
+   "jp": "邪魔だてするなら、切り捨て御免で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000e68",
+   "offset": 3688,
+   "ptr": [
+    2206
+   ],
+   "jp": "推して参るのみですッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000e8e",
+   "offset": 3726,
+   "ptr": [
+    2242
+   ],
+   "jp": "ああ、そうだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000ea4",
+   "offset": 3748,
+   "ptr": [
+    2250
+   ],
+   "jp": "彩華の言うとおりだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000ec0",
+   "offset": 3776,
+   "ptr": [
+    2278
+   ],
+   "jp": "こいつを倒して、宝珠を手に入れる！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000ef4",
+   "offset": 3828,
+   "ptr": [
+    2286
+   ],
+   "jp": "みんな、力を貸してくれ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000f1c",
+   "offset": 3868,
+   "ptr": [
+    2314
+   ],
+   "jp": "うん、そうだね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000f32",
+   "offset": 3890,
+   "ptr": [
+    2322
+   ],
+   "jp": "彩華の言うとおりかも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000f52",
+   "offset": 3922,
+   "ptr": [
+    2350
+   ],
+   "jp": "こいつを倒して、宝珠を手に入れる！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000f86",
+   "offset": 3974,
+   "ptr": [
+    2358
+   ],
+   "jp": "みんな、力を貸してちょうだい！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000fb8",
+   "offset": 4024,
+   "ptr": [
+    2406
+   ],
+   "jp": "はいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm389_000fc6",
+   "offset": 4038,
+   "ptr": [
+    2414
+   ],
+   "jp": "乙女たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  }
+ ]
+}

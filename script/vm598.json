@@ -1,0 +1,800 @@
+{
+ "sources": [
+  "00.DAT[598]"
+ ],
+ "pool": 4348,
+ "entries": [
+  {
+   "id": "vm598_0010fe",
+   "offset": 4350,
+   "ptr": [
+    2438
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00112a",
+   "offset": 4394,
+   "ptr": [
+    2466
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001158",
+   "offset": 4440,
+   "ptr": [
+    2494
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00117e",
+   "offset": 4478,
+   "ptr": [
+    2522
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0011ac",
+   "offset": 4524,
+   "ptr": [
+    2552
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0011da",
+   "offset": 4570,
+   "ptr": [
+    2582
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001200",
+   "offset": 4608,
+   "ptr": [
+    2612
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00122e",
+   "offset": 4654,
+   "ptr": [
+    2736
+   ],
+   "jp": "勇者くん、今‥‥‥暇だよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00125a",
+   "offset": 4698,
+   "ptr": [
+    2764
+   ],
+   "jp": "勇者ちゃん、今‥‥‥暇だよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001288",
+   "offset": 4744,
+   "ptr": [
+    2800
+   ],
+   "jp": "まあ、遊びに来てる時点で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0012ae",
+   "offset": 4782,
+   "ptr": [
+    2808
+   ],
+   "jp": "忙しいワケはないよな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0012ce",
+   "offset": 4814,
+   "ptr": [
+    2836
+   ],
+   "jp": "あははっ、遊びに来てる時点で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0012fa",
+   "offset": 4858,
+   "ptr": [
+    2844
+   ],
+   "jp": "忙しいワケはないよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00131a",
+   "offset": 4890,
+   "ptr": [
+    2868
+   ],
+   "jp": "もうすぐ、流れ星‥‥‥見られるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00134e",
+   "offset": 4942,
+   "ptr": [
+    2876
+   ],
+   "jp": "一緒に‥‥‥行こ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00136a",
+   "offset": 4970,
+   "ptr": [
+    2904
+   ],
+   "jp": "ピアって、そんなこともわかるのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00139c",
+   "offset": 5020,
+   "ptr": [
+    2924
+   ],
+   "jp": "ピアって、そんなこともわかるんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0013ce",
+   "offset": 5070,
+   "ptr": [
+    2940
+   ],
+   "jp": "ん‥‥‥精霊が教えてくれた？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0013fa",
+   "offset": 5114,
+   "ptr": [
+    2948
+   ],
+   "jp": "今夜は流星群が来る、って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001428",
+   "offset": 5160,
+   "ptr": [
+    2976
+   ],
+   "jp": "流星群かあ‥‥‥だったら、願いごと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00145c",
+   "offset": 5212,
+   "ptr": [
+    2984
+   ],
+   "jp": "めちゃくちゃ、いっぱいできるな♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00148e",
+   "offset": 5262,
+   "ptr": [
+    3004
+   ],
+   "jp": "流星群かあ‥‥‥だったら、願いごと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0014c2",
+   "offset": 5314,
+   "ptr": [
+    3012
+   ],
+   "jp": "いーっぱい、できちゃうね♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0014ea",
+   "offset": 5354,
+   "ptr": [
+    3060
+   ],
+   "jp": "くすくす‥‥‥勇者くん、カワイイ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00151e",
+   "offset": 5406,
+   "ptr": [
+    3080
+   ],
+   "jp": "くすくす‥‥‥勇者ちゃん、カワイイ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001556",
+   "offset": 5462,
+   "ptr": [
+    3108
+   ],
+   "jp": "い、いいだろっ？　別に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001582",
+   "offset": 5506,
+   "ptr": [
+    3136
+   ],
+   "jp": "い、いいでしょっ？　別に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0015b0",
+   "offset": 5552,
+   "ptr": [
+    3302
+   ],
+   "jp": "おおっ、ホントにいっぱい流れてきた！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0015ea",
+   "offset": 5610,
+   "ptr": [
+    3322
+   ],
+   "jp": "わぁ、ホントにいっぱい流れてきた！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001622",
+   "offset": 5666,
+   "ptr": [
+    3346
+   ],
+   "jp": "綺麗‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001632",
+   "offset": 5682,
+   "ptr": [
+    3362
+   ],
+   "jp": "そうだ、願いごとしなきゃ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00165a",
+   "offset": 5722,
+   "ptr": [
+    3390
+   ],
+   "jp": "（ヒヨッコで未熟な「勇者」の俺ですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001694",
+   "offset": 5780,
+   "ptr": [
+    3398
+   ],
+   "jp": "　どうか、最後までがんばれますように）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0016ce",
+   "offset": 5838,
+   "ptr": [
+    3418
+   ],
+   "jp": "（ヒヨッコで未熟な「勇者」のあたしですが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00170c",
+   "offset": 5900,
+   "ptr": [
+    3426
+   ],
+   "jp": "　どうか、最後までがんばれますように）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001746",
+   "offset": 5958,
+   "ptr": [
+    3442
+   ],
+   "jp": "（あと‥‥‥もうちょっとだけでいいから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001780",
+   "offset": 6016,
+   "ptr": [
+    3450
+   ],
+   "jp": "　バスト、おっきくなりますように‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0017be",
+   "offset": 6078,
+   "ptr": [
+    3466
+   ],
+   "jp": "願いごとは三回、繰り返す？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0017e6",
+   "offset": 6118,
+   "ptr": [
+    3494
+   ],
+   "jp": "わかってるって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0017fc",
+   "offset": 6140,
+   "ptr": [
+    3502
+   ],
+   "jp": "それより、ピアも願っとけよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001828",
+   "offset": 6184,
+   "ptr": [
+    3522
+   ],
+   "jp": "わっ、わかってるってば‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001854",
+   "offset": 6228,
+   "ptr": [
+    3530
+   ],
+   "jp": "それより、ピアはお願いしたの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001882",
+   "offset": 6274,
+   "ptr": [
+    3558
+   ],
+   "jp": "ん‥‥‥祈願済み？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00189e",
+   "offset": 6302,
+   "ptr": [
+    3574
+   ],
+   "jp": "いつの間に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0018b8",
+   "offset": 6328,
+   "ptr": [
+    3640
+   ],
+   "jp": "そろそろ終わりか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0018da",
+   "offset": 6362,
+   "ptr": [
+    3648
+   ],
+   "jp": "うん、ピアのおかげでいいもの見れたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001912",
+   "offset": 6418,
+   "ptr": [
+    3664
+   ],
+   "jp": "さ、帰ろうぜ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001928",
+   "offset": 6440,
+   "ptr": [
+    3684
+   ],
+   "jp": "そろそろ終わりかな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_00194e",
+   "offset": 6478,
+   "ptr": [
+    3692
+   ],
+   "jp": "うん、ピアのおかげでいいもの見れたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001986",
+   "offset": 6534,
+   "ptr": [
+    3708
+   ],
+   "jp": "さ、帰りましょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0019a0",
+   "offset": 6560,
+   "ptr": [
+    3732
+   ],
+   "jp": "ん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0019ae",
+   "offset": 6574,
+   "ptr": [
+    3780
+   ],
+   "jp": "きゃ‥‥‥！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0019c4",
+   "offset": 6596,
+   "ptr": [
+    3912
+   ],
+   "jp": "‥‥‥ピア、足は大丈夫か？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_0019ec",
+   "offset": 6636,
+   "ptr": [
+    3940
+   ],
+   "jp": "‥‥‥ピア、足は大丈夫？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001a12",
+   "offset": 6674,
+   "ptr": [
+    3956
+   ],
+   "jp": "ん‥‥‥痛いけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001a34",
+   "offset": 6708,
+   "ptr": [
+    3964
+   ],
+   "jp": "おんぶしてもらってるから、平気？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001a66",
+   "offset": 6758,
+   "ptr": [
+    3992
+   ],
+   "jp": "宿に戻ったら、手当てしてやるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001a98",
+   "offset": 6808,
+   "ptr": [
+    4000
+   ],
+   "jp": "それまでガマンしてくれよな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001ac0",
+   "offset": 6848,
+   "ptr": [
+    4016
+   ],
+   "jp": "しかし、流れ星にお願いしたっていうのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001afa",
+   "offset": 6906,
+   "ptr": [
+    4024
+   ],
+   "jp": "これはあんまりだよなあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001b26",
+   "offset": 6950,
+   "ptr": [
+    4044
+   ],
+   "jp": "宿に戻ったら、手当てしてあげるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001b5a",
+   "offset": 7002,
+   "ptr": [
+    4052
+   ],
+   "jp": "それまでガマンしててね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001b7c",
+   "offset": 7036,
+   "ptr": [
+    4068
+   ],
+   "jp": "でもさ、流れ星にお願いしたっていうのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001bb6",
+   "offset": 7094,
+   "ptr": [
+    4076
+   ],
+   "jp": "これはちょっとひどいよねぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001be8",
+   "offset": 7144,
+   "ptr": [
+    4100
+   ],
+   "jp": "否‥‥‥むしろ、大感謝？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001c0e",
+   "offset": 7182,
+   "ptr": [
+    4148
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001c16",
+   "offset": 7190,
+   "ptr": [
+    4164
+   ],
+   "jp": "ピアのお願い‥‥‥今、かなってるし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001c4a",
+   "offset": 7242,
+   "ptr": [
+    4180
+   ],
+   "jp": "それって、どういう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001c70",
+   "offset": 7280,
+   "ptr": [
+    4250
+   ],
+   "jp": "勇者くんと、いっぱい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001c98",
+   "offset": 7320,
+   "ptr": [
+    4258
+   ],
+   "jp": "スキンシップできますように③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001cc4",
+   "offset": 7364,
+   "ptr": [
+    4278
+   ],
+   "jp": "勇者ちゃんと、いっぱい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm598_001cf0",
+   "offset": 7408,
+   "ptr": [
+    4286
+   ],
+   "jp": "スキンシップできますように③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

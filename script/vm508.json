@@ -1,0 +1,2923 @@
+{
+ "sources": [
+  "00.DAT[508]"
+ ],
+ "pool": 10036,
+ "entries": [
+  {
+   "id": "vm508_002736",
+   "offset": 10038,
+   "ptr": [
+    3060
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00273e",
+   "offset": 10046,
+   "ptr": [
+    3118
+   ],
+   "jp": "‥‥‥ど、どうぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00275a",
+   "offset": 10074,
+   "ptr": [
+    3406
+   ],
+   "jp": "雨、あがったな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00277a",
+   "offset": 10106,
+   "ptr": [
+    3434
+   ],
+   "jp": "う～ん、綺麗に晴れたねぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0027a8",
+   "offset": 10152,
+   "ptr": [
+    3478
+   ],
+   "jp": "うん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0027b8",
+   "offset": 10168,
+   "ptr": [
+    3514
+   ],
+   "jp": "あ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0027c0",
+   "offset": 10176,
+   "ptr": [
+    3564
+   ],
+   "jp": "うん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0027d0",
+   "offset": 10192,
+   "ptr": [
+    3600
+   ],
+   "jp": "あ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0027d8",
+   "offset": 10200,
+   "ptr": [
+    3636
+   ],
+   "jp": "ん‥‥‥雨、止んだ‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002800",
+   "offset": 10240,
+   "ptr": [
+    3672
+   ],
+   "jp": "ああ、すっかり夜も明けちまったけどな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002838",
+   "offset": 10296,
+   "ptr": [
+    3700
+   ],
+   "jp": "ふわぁ‥‥‥徹夜しちゃったよぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002870",
+   "offset": 10352,
+   "ptr": [
+    3736
+   ],
+   "jp": "あ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00287a",
+   "offset": 10362,
+   "ptr": [
+    3856
+   ],
+   "jp": "虹だ！　虹ですよ、勇者さまっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0028a8",
+   "offset": 10408,
+   "ptr": [
+    3884
+   ],
+   "jp": "虹だ！　虹だよ、シエラっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0028d0",
+   "offset": 10448,
+   "ptr": [
+    3908
+   ],
+   "jp": "とっても綺麗‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0028ec",
+   "offset": 10476,
+   "ptr": [
+    3966
+   ],
+   "jp": "虹‥‥‥すごい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00290c",
+   "offset": 10508,
+   "ptr": [
+    3990
+   ],
+   "jp": "きらきら光ってる‥‥‥綺麗‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00293e",
+   "offset": 10558,
+   "ptr": [
+    4034
+   ],
+   "jp": "ああ、イーリスさまの贈り物だな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00296c",
+   "offset": 10604,
+   "ptr": [
+    4062
+   ],
+   "jp": "うわぁ、イーリスさまの贈り物だね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00299e",
+   "offset": 10654,
+   "ptr": [
+    4170
+   ],
+   "jp": "（イーリスさま‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0029c0",
+   "offset": 10688,
+   "ptr": [
+    4186
+   ],
+   "jp": "（きっと俺は、まだ「勇者」としては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0029f4",
+   "offset": 10740,
+   "ptr": [
+    4194
+   ],
+   "jp": "　力不足かもしれないけれど、でも）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002a28",
+   "offset": 10792,
+   "ptr": [
+    4210
+   ],
+   "jp": "（こうして隣で、微笑んでくれている",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002a5c",
+   "offset": 10844,
+   "ptr": [
+    4218
+   ],
+   "jp": "　俺を「想って」くれる彼女のためにも）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002a96",
+   "offset": 10902,
+   "ptr": [
+    4234
+   ],
+   "jp": "（全力を尽くしてみせるって誓います",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002aca",
+   "offset": 10954,
+   "ptr": [
+    4242
+   ],
+   "jp": "　それが、俺の‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002aec",
+   "offset": 10988,
+   "ptr": [
+    4258
+   ],
+   "jp": "（揺るがぬ「想い」です！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002b14",
+   "offset": 11028,
+   "ptr": [
+    4278
+   ],
+   "jp": "（ねえ、イーリスさま‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002b40",
+   "offset": 11072,
+   "ptr": [
+    4294
+   ],
+   "jp": "（あたしは、まだまだ「勇者」としては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002b78",
+   "offset": 11128,
+   "ptr": [
+    4302
+   ],
+   "jp": "　力不足かもしれないけれど、でもね）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002bb0",
+   "offset": 11184,
+   "ptr": [
+    4318
+   ],
+   "jp": "（こうして隣で、一緒に戦ってくれる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002be4",
+   "offset": 11236,
+   "ptr": [
+    4326
+   ],
+   "jp": "　大切な人の「想い」を、噛みしめて）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002c1c",
+   "offset": 11292,
+   "ptr": [
+    4342
+   ],
+   "jp": "（全力を尽くしてみせるって誓います",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002c50",
+   "offset": 11344,
+   "ptr": [
+    4350
+   ],
+   "jp": "　それが、あたしの‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002c78",
+   "offset": 11384,
+   "ptr": [
+    4366
+   ],
+   "jp": "（揺るがぬ「想い」だから！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002ca4",
+   "offset": 11428,
+   "ptr": [
+    4466
+   ],
+   "jp": "（ピア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002cb8",
+   "offset": 11448,
+   "ptr": [
+    4474
+   ],
+   "jp": "　つかみどころのない、不思議な女の子）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002cf2",
+   "offset": 11506,
+   "ptr": [
+    4502
+   ],
+   "jp": "（予想のナナメ上をいく言動には、びっくり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002d30",
+   "offset": 11568,
+   "ptr": [
+    4510
+   ],
+   "jp": "　させられることも、多々あったけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002d70",
+   "offset": 11632,
+   "ptr": [
+    4536
+   ],
+   "jp": "（頭の回転が速いうえに、思慮深すぎるせいか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002db0",
+   "offset": 11696,
+   "ptr": [
+    4544
+   ],
+   "jp": "　ちぐはぐになって、誤解されがちなだけで）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002df0",
+   "offset": 11760,
+   "ptr": [
+    4570
+   ],
+   "jp": "（いつでも他人を思いやることを忘れない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002e2a",
+   "offset": 11818,
+   "ptr": [
+    4578
+   ],
+   "jp": "　真面目な、頑張り屋さんだったんだ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002e62",
+   "offset": 11874,
+   "ptr": [
+    4606
+   ],
+   "jp": "（過剰なスキンシップを求められたりして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002e9c",
+   "offset": 11932,
+   "ptr": [
+    4614
+   ],
+   "jp": "　身の危険を感じたこともあるけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002eda",
+   "offset": 11994,
+   "ptr": [
+    4630
+   ],
+   "jp": "（お姉さまとの話を聞いた今は、寂しかったん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002f1a",
+   "offset": 12058,
+   "ptr": [
+    4638
+   ],
+   "jp": "　だってわかったし受け入れてあげられるよ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002f5a",
+   "offset": 12122,
+   "ptr": [
+    4654
+   ],
+   "jp": "（側にいると安心できて‥‥‥同じくらいに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002f98",
+   "offset": 12184,
+   "ptr": [
+    4662
+   ],
+   "jp": "　守ってあげたくなる、そんな女の子‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002fd8",
+   "offset": 12248,
+   "ptr": [
+    4690
+   ],
+   "jp": "（うん‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_002fee",
+   "offset": 12270,
+   "ptr": [
+    4706
+   ],
+   "jp": "（俺が一番、好きなのは‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00301c",
+   "offset": 12316,
+   "ptr": [
+    4726
+   ],
+   "jp": "（うん‥‥‥きっと彼女は‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00304e",
+   "offset": 12366,
+   "ptr": [
+    4742
+   ],
+   "jp": "（私にとって、かけがえのない親友‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00308c",
+   "offset": 12428,
+   "ptr": [
+    4782
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0030a0",
+   "offset": 12448,
+   "ptr": [
+    4818
+   ],
+   "jp": "ピア‥‥‥！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0030b6",
+   "offset": 12470,
+   "ptr": [
+    4826
+   ],
+   "jp": "ど、どうかしたのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0030d6",
+   "offset": 12502,
+   "ptr": [
+    4854
+   ],
+   "jp": "ピア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0030e6",
+   "offset": 12518,
+   "ptr": [
+    4862
+   ],
+   "jp": "いきなり、どうしたの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003108",
+   "offset": 12552,
+   "ptr": [
+    4908
+   ],
+   "jp": "ん‥‥‥勇者くんに、大事なお話？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00313a",
+   "offset": 12602,
+   "ptr": [
+    4916
+   ],
+   "jp": "今晩、ちょっと‥‥‥つきあって？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00316c",
+   "offset": 12652,
+   "ptr": [
+    4944
+   ],
+   "jp": "ん‥‥‥勇者ちゃんに、大事なお話？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0031a0",
+   "offset": 12704,
+   "ptr": [
+    4952
+   ],
+   "jp": "今晩、ちょっと‥‥‥つきあって？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0031d2",
+   "offset": 12754,
+   "ptr": [
+    4988
+   ],
+   "jp": "ああ、いいけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0031f2",
+   "offset": 12786,
+   "ptr": [
+    5016
+   ],
+   "jp": "うん、いいけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003212",
+   "offset": 12818,
+   "ptr": [
+    5150
+   ],
+   "jp": "深夜のお散歩‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00322e",
+   "offset": 12846,
+   "ptr": [
+    5158
+   ],
+   "jp": "すっかり、勇者くんも常連？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003256",
+   "offset": 12886,
+   "ptr": [
+    5186
+   ],
+   "jp": "深夜のお散歩‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003272",
+   "offset": 12914,
+   "ptr": [
+    5194
+   ],
+   "jp": "すっかり、勇者ちゃんも常連？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00329e",
+   "offset": 12958,
+   "ptr": [
+    5230
+   ],
+   "jp": "ああ、慣れてみるとなかなか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0032c6",
+   "offset": 12998,
+   "ptr": [
+    5238
+   ],
+   "jp": "いいもんだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0032da",
+   "offset": 13018,
+   "ptr": [
+    5262
+   ],
+   "jp": "しんとした空気の感触とか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003300",
+   "offset": 13056,
+   "ptr": [
+    5270
+   ],
+   "jp": "月明かりならではの優しさとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00332c",
+   "offset": 13100,
+   "ptr": [
+    5294
+   ],
+   "jp": "それに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003340",
+   "offset": 13120,
+   "ptr": [
+    5322
+   ],
+   "jp": "うん、これはこれでいいよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003368",
+   "offset": 13160,
+   "ptr": [
+    5346
+   ],
+   "jp": "しんとした空気の感触とか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00338e",
+   "offset": 13198,
+   "ptr": [
+    5354
+   ],
+   "jp": "月明かりならではの優しさとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0033ba",
+   "offset": 13242,
+   "ptr": [
+    5378
+   ],
+   "jp": "それに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0033ce",
+   "offset": 13262,
+   "ptr": [
+    5414
+   ],
+   "jp": "ん‥‥‥了解♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0033e4",
+   "offset": 13284,
+   "ptr": [
+    5622
+   ],
+   "jp": "精霊たちも、すっかり勇者くんに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003412",
+   "offset": 13330,
+   "ptr": [
+    5630
+   ],
+   "jp": "なついてる？　ほら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003438",
+   "offset": 13368,
+   "ptr": [
+    5658
+   ],
+   "jp": "精霊たちも、すっかり勇者ちゃんに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00346a",
+   "offset": 13418,
+   "ptr": [
+    5666
+   ],
+   "jp": "なついてる？　ほら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003490",
+   "offset": 13456,
+   "ptr": [
+    5702
+   ],
+   "jp": "ははっ、まとついてくる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0034b2",
+   "offset": 13490,
+   "ptr": [
+    5710
+   ],
+   "jp": "声が聴こえないのは、残念だけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0034e0",
+   "offset": 13536,
+   "ptr": [
+    5734
+   ],
+   "jp": "歓迎してくれてるのはわかるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00350c",
+   "offset": 13580,
+   "ptr": [
+    5762
+   ],
+   "jp": "あははっ、まといついてくるよ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00353a",
+   "offset": 13626,
+   "ptr": [
+    5770
+   ],
+   "jp": "声も聴こえたら、いいんだけどなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00356c",
+   "offset": 13676,
+   "ptr": [
+    5806
+   ],
+   "jp": "そのうち、聴こえるようになるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00359a",
+   "offset": 13722,
+   "ptr": [
+    5814
+   ],
+   "jp": "勇者くんなら、きっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0035c2",
+   "offset": 13762,
+   "ptr": [
+    5842
+   ],
+   "jp": "そのうち、聴こえるようになるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0035f0",
+   "offset": 13808,
+   "ptr": [
+    5850
+   ],
+   "jp": "勇者ちゃんなら、きっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00361c",
+   "offset": 13852,
+   "ptr": [
+    5886
+   ],
+   "jp": "ピアが言うなら間違いなしだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003648",
+   "offset": 13896,
+   "ptr": [
+    5894
+   ],
+   "jp": "うん、楽しみだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00365e",
+   "offset": 13918,
+   "ptr": [
+    5918
+   ],
+   "jp": "けど‥‥‥どこまで行くんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00368a",
+   "offset": 13962,
+   "ptr": [
+    5926
+   ],
+   "jp": "街を出て、随分と経ってるけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0036b6",
+   "offset": 14006,
+   "ptr": [
+    5954
+   ],
+   "jp": "ホントに？　期待しちゃうぞぉ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0036e4",
+   "offset": 14052,
+   "ptr": [
+    5978
+   ],
+   "jp": "けど‥‥‥どこまで行くの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00370c",
+   "offset": 14092,
+   "ptr": [
+    5986
+   ],
+   "jp": "街を出て、随分と経ってるけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003738",
+   "offset": 14136,
+   "ptr": [
+    6020
+   ],
+   "jp": "‥‥‥いけるとこまで？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00375a",
+   "offset": 14170,
+   "ptr": [
+    6068
+   ],
+   "jp": "は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003762",
+   "offset": 14178,
+   "ptr": [
+    6092
+   ],
+   "jp": "ピアにとっても未体験の領域？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00378e",
+   "offset": 14222,
+   "ptr": [
+    6100
+   ],
+   "jp": "だから、距離だけは稼いで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0037bc",
+   "offset": 14268,
+   "ptr": [
+    6124
+   ],
+   "jp": "あ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0037c4",
+   "offset": 14276,
+   "ptr": [
+    6214
+   ],
+   "jp": "雨か‥‥‥今なら、まだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0037e6",
+   "offset": 14310,
+   "ptr": [
+    6222
+   ],
+   "jp": "そんな濡れずには‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003808",
+   "offset": 14344,
+   "ptr": [
+    6250
+   ],
+   "jp": "雨だ‥‥‥今なら、まだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00382a",
+   "offset": 14378,
+   "ptr": [
+    6258
+   ],
+   "jp": "そんな濡れずには‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00384c",
+   "offset": 14412,
+   "ptr": [
+    6294
+   ],
+   "jp": "ダメ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003856",
+   "offset": 14422,
+   "ptr": [
+    6342
+   ],
+   "jp": "ピア？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003860",
+   "offset": 14432,
+   "ptr": [
+    6378
+   ],
+   "jp": "予測より早かったけど、降ってくるのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003898",
+   "offset": 14488,
+   "ptr": [
+    6386
+   ],
+   "jp": "織りこみ済み‥‥‥だから、待って？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0038cc",
+   "offset": 14540,
+   "ptr": [
+    6422
+   ],
+   "jp": "けど、このままじゃ、俺はともかく",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0038fe",
+   "offset": 14590,
+   "ptr": [
+    6430
+   ],
+   "jp": "ピアもずぶ濡れに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003920",
+   "offset": 14624,
+   "ptr": [
+    6458
+   ],
+   "jp": "けど、このままじゃ濡れネズミだよぉ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00395a",
+   "offset": 14682,
+   "ptr": [
+    6492
+   ],
+   "jp": "向こうに、おっきな木がある",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003982",
+   "offset": 14722,
+   "ptr": [
+    6500
+   ],
+   "jp": "あの下で雨宿り‥‥‥ＯＫ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0039aa",
+   "offset": 14762,
+   "ptr": [
+    6536
+   ],
+   "jp": "あ、ああ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0039c0",
+   "offset": 14784,
+   "ptr": [
+    6564
+   ],
+   "jp": "おっけー！　急いでゴー！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0039e8",
+   "offset": 14824,
+   "ptr": [
+    6658
+   ],
+   "jp": "勇者くん‥‥‥寒く、ない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003a10",
+   "offset": 14864,
+   "ptr": [
+    6686
+   ],
+   "jp": "勇者ちゃん‥‥‥寒く、ない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003a3c",
+   "offset": 14908,
+   "ptr": [
+    6722
+   ],
+   "jp": "たき火のおかげで平気だよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003a62",
+   "offset": 14946,
+   "ptr": [
+    6730
+   ],
+   "jp": "ピアこそ、平気か？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003a7e",
+   "offset": 14974,
+   "ptr": [
+    6758
+   ],
+   "jp": "うん、たき火のおかげで平気かな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003aac",
+   "offset": 15020,
+   "ptr": [
+    6794
+   ],
+   "jp": "なんなら‥‥‥ピアが暖める？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003ad8",
+   "offset": 15064,
+   "ptr": [
+    6802
+   ],
+   "jp": "素肌と素肌で‥‥‥スキンシップ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003b0a",
+   "offset": 15114,
+   "ptr": [
+    6826
+   ],
+   "jp": "そ、それはちょっと‥‥‥って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003b36",
+   "offset": 15158,
+   "ptr": [
+    6834
+   ],
+   "jp": "ピアのほうこそ、すっごく冷たいよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003b6e",
+   "offset": 15214,
+   "ptr": [
+    6868
+   ],
+   "jp": "ん‥‥‥平気？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003b84",
+   "offset": 15236,
+   "ptr": [
+    6876
+   ],
+   "jp": "もともと、体温低いし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003ba4",
+   "offset": 15268,
+   "ptr": [
+    6912
+   ],
+   "jp": "いや、その理屈はおかしいだろ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003bd6",
+   "offset": 15318,
+   "ptr": [
+    6920
+   ],
+   "jp": "まったく‥‥‥ほら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003bf6",
+   "offset": 15350,
+   "ptr": [
+    6948
+   ],
+   "jp": "いや、その理屈はおかしいでしょ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003c2a",
+   "offset": 15402,
+   "ptr": [
+    6956
+   ],
+   "jp": "まったく‥‥‥ほら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003c4a",
+   "offset": 15434,
+   "ptr": [
+    7018
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003c58",
+   "offset": 15448,
+   "ptr": [
+    7054
+   ],
+   "jp": "こうやってれば、俺の身体が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003c80",
+   "offset": 15488,
+   "ptr": [
+    7062
+   ],
+   "jp": "少しは風よけになるだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003ca6",
+   "offset": 15526,
+   "ptr": [
+    7090
+   ],
+   "jp": "スキンシップはアレだけど、くっついて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003cde",
+   "offset": 15582,
+   "ptr": [
+    7098
+   ],
+   "jp": "いたら、少しは風よけになるでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003d12",
+   "offset": 15634,
+   "ptr": [
+    7132
+   ],
+   "jp": "ん‥‥‥寒くない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003d34",
+   "offset": 15668,
+   "ptr": [
+    7168
+   ],
+   "jp": "そういや、大事な話があったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003d62",
+   "offset": 15714,
+   "ptr": [
+    7176
+   ],
+   "jp": "俺のことを誘ったんだよな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003d8a",
+   "offset": 15754,
+   "ptr": [
+    7200
+   ],
+   "jp": "いったい、なんなんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003dac",
+   "offset": 15788,
+   "ptr": [
+    7208
+   ],
+   "jp": "その‥‥‥言いにくいことなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003dde",
+   "offset": 15838,
+   "ptr": [
+    7236
+   ],
+   "jp": "そういえば、大事な話があったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003e10",
+   "offset": 15888,
+   "ptr": [
+    7244
+   ],
+   "jp": "あたしを誘ったんだよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003e36",
+   "offset": 15926,
+   "ptr": [
+    7268
+   ],
+   "jp": "いったい、なんなのかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003e5c",
+   "offset": 15964,
+   "ptr": [
+    7276
+   ],
+   "jp": "その‥‥‥言いにくいことなのかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003e90",
+   "offset": 16016,
+   "ptr": [
+    7312
+   ],
+   "jp": "ん‥‥‥でも、ちゃんと言いたいの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003ec2",
+   "offset": 16066,
+   "ptr": [
+    7320
+   ],
+   "jp": "ただ、それを言うためには‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003ef0",
+   "offset": 16112,
+   "ptr": [
+    7344
+   ],
+   "jp": "ピア的に、絶対に譲れない条件がある？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003f28",
+   "offset": 16168,
+   "ptr": [
+    7352
+   ],
+   "jp": "だから、ここまで連れてきた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003f5a",
+   "offset": 16218,
+   "ptr": [
+    7388
+   ],
+   "jp": "ゴメンね？　面倒かけて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003f86",
+   "offset": 16262,
+   "ptr": [
+    7424
+   ],
+   "jp": "まあ、いいさ　あとで、ちゃんと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003fb4",
+   "offset": 16308,
+   "ptr": [
+    7432
+   ],
+   "jp": "説明してくれるんだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_003fd6",
+   "offset": 16342,
+   "ptr": [
+    7456
+   ],
+   "jp": "だったら、ピアのしたいようにしなよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00400a",
+   "offset": 16394,
+   "ptr": [
+    7464
+   ],
+   "jp": "俺は、別に怒っちゃいないからさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004038",
+   "offset": 16440,
+   "ptr": [
+    7492
+   ],
+   "jp": "いいよあとで、ちゃんと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00405a",
+   "offset": 16474,
+   "ptr": [
+    7500
+   ],
+   "jp": "説明してくれるんでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004080",
+   "offset": 16512,
+   "ptr": [
+    7524
+   ],
+   "jp": "だったら、ピアのしたいようにして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0040b2",
+   "offset": 16562,
+   "ptr": [
+    7532
+   ],
+   "jp": "あたし、別に怒ってないから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0040da",
+   "offset": 16602,
+   "ptr": [
+    7568
+   ],
+   "jp": "ん‥‥‥ありがと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0040fc",
+   "offset": 16636,
+   "ptr": [
+    7634
+   ],
+   "jp": "ね‥‥‥ピアの本当の名前、知りたい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004134",
+   "offset": 16692,
+   "ptr": [
+    7658
+   ],
+   "jp": "額の瞳と一緒に、使わないように封印して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00416e",
+   "offset": 16750,
+   "ptr": [
+    7666
+   ],
+   "jp": "それっきりの、オネルテスとしての名前",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0041a6",
+   "offset": 16806,
+   "ptr": [
+    7690
+   ],
+   "jp": "両親と、パニーニャお姉さま‥‥‥今はもう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0041e4",
+   "offset": 16868,
+   "ptr": [
+    7698
+   ],
+   "jp": "呼んでくれる人のない、秘密の名前‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00421e",
+   "offset": 16926,
+   "ptr": [
+    7734
+   ],
+   "jp": "勇者くんには‥‥‥知ってて欲しいの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004252",
+   "offset": 16978,
+   "ptr": [
+    7762
+   ],
+   "jp": "勇者ちゃんには‥‥‥知ってて欲しいの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00428a",
+   "offset": 17034,
+   "ptr": [
+    7786
+   ],
+   "jp": "ピア・ディ＝アーナ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0042b0",
+   "offset": 17072,
+   "ptr": [
+    7810
+   ],
+   "jp": "それが、ピアの「真名」‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0042dc",
+   "offset": 17116,
+   "ptr": [
+    7818
+   ],
+   "jp": "魂につけられた、本当の名前‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00430e",
+   "offset": 17166,
+   "ptr": [
+    7842
+   ],
+   "jp": "「真名」は、魔術士にとっての急所だから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004348",
+   "offset": 17224,
+   "ptr": [
+    7850
+   ],
+   "jp": "　悪用されたら、大変なことになるけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004380",
+   "offset": 17280,
+   "ptr": [
+    7874
+   ],
+   "jp": "それを明かすってことは、ね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0043b2",
+   "offset": 17330,
+   "ptr": [
+    7882
+   ],
+   "jp": "このうえない信頼と、親愛の証なんだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0043ec",
+   "offset": 17388,
+   "ptr": [
+    7918
+   ],
+   "jp": "ピアは‥‥‥勇者くんのこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004414",
+   "offset": 17428,
+   "ptr": [
+    7926
+   ],
+   "jp": "それだけ「想って」いるんだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004442",
+   "offset": 17474,
+   "ptr": [
+    7954
+   ],
+   "jp": "ピアは‥‥‥勇者ちゃんのこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00446e",
+   "offset": 17518,
+   "ptr": [
+    7962
+   ],
+   "jp": "それだけ「想って」いるんだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00449c",
+   "offset": 17564,
+   "ptr": [
+    8016
+   ],
+   "jp": "すごい虹だな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0044b8",
+   "offset": 17592,
+   "ptr": [
+    8024
+   ],
+   "jp": "イーリスさまの贈り物ってヤツか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0044e6",
+   "offset": 17638,
+   "ptr": [
+    8052
+   ],
+   "jp": "すごい虹‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0044fc",
+   "offset": 17660,
+   "ptr": [
+    8060
+   ],
+   "jp": "イーリスさまの贈り物だね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004522",
+   "offset": 17698,
+   "ptr": [
+    8096
+   ],
+   "jp": "勇者くん、走って！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00453e",
+   "offset": 17726,
+   "ptr": [
+    8124
+   ],
+   "jp": "勇者ちゃん、走って！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00455e",
+   "offset": 17758,
+   "ptr": [
+    8160
+   ],
+   "jp": "ど、どうしたんだよ！？　急に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004592",
+   "offset": 17810,
+   "ptr": [
+    8188
+   ],
+   "jp": "え、どうしたの！？　急に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0045c0",
+   "offset": 17856,
+   "ptr": [
+    8224
+   ],
+   "jp": "消えちゃったら、台無しになっちゃう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0045f8",
+   "offset": 17912,
+   "ptr": [
+    8232
+   ],
+   "jp": "お願い‥‥‥ピアについてきてっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00462c",
+   "offset": 17964,
+   "ptr": [
+    8268
+   ],
+   "jp": "わ、わかった‥‥‥！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00464c",
+   "offset": 17996,
+   "ptr": [
+    8296
+   ],
+   "jp": "わ、わかった‥‥‥！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00466c",
+   "offset": 18028,
+   "ptr": [
+    8398
+   ],
+   "jp": "‥‥‥あうっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004686",
+   "offset": 18054,
+   "ptr": [
+    8434
+   ],
+   "jp": "しっかりしろ、ピア！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0046a8",
+   "offset": 18088,
+   "ptr": [
+    8442
+   ],
+   "jp": "ああ、泥だらけじゃないかよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0046d0",
+   "offset": 18128,
+   "ptr": [
+    8470
+   ],
+   "jp": "だいじょうぶ、ピア！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0046f2",
+   "offset": 18162,
+   "ptr": [
+    8478
+   ],
+   "jp": "ああ、泥だらけ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004712",
+   "offset": 18194,
+   "ptr": [
+    8524
+   ],
+   "jp": "いいの‥‥‥まだ、走れ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00473e",
+   "offset": 18238,
+   "ptr": [
+    8560
+   ],
+   "jp": "無茶なこと言うなって！　夜明かしで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004772",
+   "offset": 18290,
+   "ptr": [
+    8568
+   ],
+   "jp": "体力だって使ってるんだぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00479a",
+   "offset": 18330,
+   "ptr": [
+    8592
+   ],
+   "jp": "顔色、真っ青じゃないか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0047c6",
+   "offset": 18374,
+   "ptr": [
+    8620
+   ],
+   "jp": "無茶はダメだよ！　夜明かしで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0047f2",
+   "offset": 18418,
+   "ptr": [
+    8628
+   ],
+   "jp": "体力だって使ってるんだよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00481e",
+   "offset": 18462,
+   "ptr": [
+    8652
+   ],
+   "jp": "顔色、真っ青じゃない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004846",
+   "offset": 18502,
+   "ptr": [
+    8676
+   ],
+   "jp": "でもっ、でも‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004866",
+   "offset": 18534,
+   "ptr": [
+    8684
+   ],
+   "jp": "虹の麓まで‥‥‥行かないと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004898",
+   "offset": 18584,
+   "ptr": [
+    8732
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0048a0",
+   "offset": 18592,
+   "ptr": [
+    8768
+   ],
+   "jp": "プラ姐から、教わったの‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0048cc",
+   "offset": 18636,
+   "ptr": [
+    8776
+   ],
+   "jp": "古い‥‥‥古い伝説‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0048f2",
+   "offset": 18674,
+   "ptr": [
+    8800
+   ],
+   "jp": "イーリスさまと、最初の「勇者」は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004924",
+   "offset": 18724,
+   "ptr": [
+    8808
+   ],
+   "jp": "虹の麓で結ばれた、って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004950",
+   "offset": 18768,
+   "ptr": [
+    8856
+   ],
+   "jp": "だから、ピアも‥‥‥勇者くんと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004988",
+   "offset": 18824,
+   "ptr": [
+    8864
+   ],
+   "jp": "ラルクと‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0049a2",
+   "offset": 18850,
+   "ptr": [
+    8892
+   ],
+   "jp": "虹の麓で約束した２人は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0049c4",
+   "offset": 18884,
+   "ptr": [
+    8900
+   ],
+   "jp": "永遠に離れ離れにはならないって！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0049f6",
+   "offset": 18934,
+   "ptr": [
+    8924
+   ],
+   "jp": "だから、ピアも‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004a18",
+   "offset": 18968,
+   "ptr": [
+    8932
+   ],
+   "jp": "シエラと‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004a32",
+   "offset": 18994,
+   "ptr": [
+    8960
+   ],
+   "jp": "（そういうことだったのか‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004a64",
+   "offset": 19044,
+   "ptr": [
+    8988
+   ],
+   "jp": "ピア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004a74",
+   "offset": 19060,
+   "ptr": [
+    9024
+   ],
+   "jp": "ピア、本当は臆病だから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004aa0",
+   "offset": 19104,
+   "ptr": [
+    9032
+   ],
+   "jp": "こわくて、自信がなくて、だから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004ad8",
+   "offset": 19160,
+   "ptr": [
+    9056
+   ],
+   "jp": "いいよ‥‥‥もう、無理しなくていいんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004b12",
+   "offset": 19218,
+   "ptr": [
+    9064
+   ],
+   "jp": "ピアの本気は、ちゃんと俺に伝わってる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004b4a",
+   "offset": 19274,
+   "ptr": [
+    9088
+   ],
+   "jp": "だから、辿り着けない場所を目指すよりも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004b84",
+   "offset": 19332,
+   "ptr": [
+    9096
+   ],
+   "jp": "今ここで、俺の言葉を聞いてほしい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004bb6",
+   "offset": 19382,
+   "ptr": [
+    9120
+   ],
+   "jp": "俺は‥‥‥ピアのことが、好きだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004be4",
+   "offset": 19428,
+   "ptr": [
+    9128
+   ],
+   "jp": "旅の仲間としてだけじゃなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004c10",
+   "offset": 19472,
+   "ptr": [
+    9152
+   ],
+   "jp": "ひとりの女の子として‥‥‥好きだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004c42",
+   "offset": 19522,
+   "ptr": [
+    9188
+   ],
+   "jp": "うそ‥‥‥そんな、だって‥‥‥？！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004c76",
+   "offset": 19574,
+   "ptr": [
+    9212
+   ],
+   "jp": "あの虹と、勇者の名に誓ったっていい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004caa",
+   "offset": 19626,
+   "ptr": [
+    9236
+   ],
+   "jp": "ピア・ディ＝アーナ‥‥‥君が、好きなんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004ce8",
+   "offset": 19688,
+   "ptr": [
+    9272
+   ],
+   "jp": "あ、ああっ、あ‥‥‥夢、みたい‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004d22",
+   "offset": 19746,
+   "ptr": [
+    9280
+   ],
+   "jp": "ラルクから‥‥‥言ってくれた‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004d5a",
+   "offset": 19802,
+   "ptr": [
+    9316
+   ],
+   "jp": "絶対、届かないって‥‥‥思ってた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004d94",
+   "offset": 19860,
+   "ptr": [
+    9324
+   ],
+   "jp": "あきらめるつもりで、無茶したのに‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004dd2",
+   "offset": 19922,
+   "ptr": [
+    9348
+   ],
+   "jp": "ピアがそのつもりでも、俺はあきらめないぜ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004e12",
+   "offset": 19986,
+   "ptr": [
+    9356
+   ],
+   "jp": "それだけで、ここまで戦ってきたんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004e4a",
+   "offset": 20042,
+   "ptr": [
+    9380
+   ],
+   "jp": "さあ‥‥‥どうする？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004e6a",
+   "offset": 20074,
+   "ptr": [
+    9416
+   ],
+   "jp": "ん‥‥‥っ、やだぁ‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004e96",
+   "offset": 20118,
+   "ptr": [
+    9424
+   ],
+   "jp": "あきらめたく‥‥‥ないよぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004eca",
+   "offset": 20170,
+   "ptr": [
+    9448
+   ],
+   "jp": "ピア‥‥‥ラルクのことが、好きなのっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004f08",
+   "offset": 20232,
+   "ptr": [
+    9456
+   ],
+   "jp": "ありのままの私を、受け止めてくれる‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004f46",
+   "offset": 20294,
+   "ptr": [
+    9492
+   ],
+   "jp": "そんな人は、きっと、キミしかいない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004f84",
+   "offset": 20356,
+   "ptr": [
+    9500
+   ],
+   "jp": "ううん‥‥‥キミじゃなくちゃイヤだよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004fc2",
+   "offset": 20418,
+   "ptr": [
+    9524
+   ],
+   "jp": "ピア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004fd2",
+   "offset": 20434,
+   "ptr": [
+    9548
+   ],
+   "jp": "ラルク‥‥‥っ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_004fec",
+   "offset": 20460,
+   "ptr": [
+    9588
+   ],
+   "jp": "ピア、本当は臆病だから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_005018",
+   "offset": 20504,
+   "ptr": [
+    9596
+   ],
+   "jp": "別れの時が、こわくって、だから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_005050",
+   "offset": 20560,
+   "ptr": [
+    9620
+   ],
+   "jp": "いいよ‥‥‥もう、無理しなくていいの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_005088",
+   "offset": 20616,
+   "ptr": [
+    9628
+   ],
+   "jp": "ピアの気持ち、ちゃんとわかったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0050bc",
+   "offset": 20668,
+   "ptr": [
+    9652
+   ],
+   "jp": "だから、辿り着けない場所を目指すよりも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0050f6",
+   "offset": 20726,
+   "ptr": [
+    9660
+   ],
+   "jp": "今ここで、あたしの言葉を聞いて！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_005128",
+   "offset": 20776,
+   "ptr": [
+    9696
+   ],
+   "jp": "あたしは、ピアをひとりぼっちにしない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_005162",
+   "offset": 20834,
+   "ptr": [
+    9704
+   ],
+   "jp": "急にいなくなったりなんか、しないから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00519c",
+   "offset": 20892,
+   "ptr": [
+    9728
+   ],
+   "jp": "安心して‥‥‥いいんだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0051c4",
+   "offset": 20932,
+   "ptr": [
+    9764
+   ],
+   "jp": "シエラぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0051de",
+   "offset": 20958,
+   "ptr": [
+    9788
+   ],
+   "jp": "ピア・ディ＝アーナは、あたしにとって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_005216",
+   "offset": 21014,
+   "ptr": [
+    9796
+   ],
+   "jp": "かけがえのない親友なんだもん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00524a",
+   "offset": 21066,
+   "ptr": [
+    9820
+   ],
+   "jp": "「勇者」の名と、あの虹に誓ってもいい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_005282",
+   "offset": 21122,
+   "ptr": [
+    9828
+   ],
+   "jp": "大好きだよ‥‥‥ピア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0052aa",
+   "offset": 21162,
+   "ptr": [
+    9864
+   ],
+   "jp": "ピアも‥‥‥大好き‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_0052d0",
+   "offset": 21200,
+   "ptr": [
+    9888
+   ],
+   "jp": "「勇者」と「乙女」とか、女同士だとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_005308",
+   "offset": 21256,
+   "ptr": [
+    9896
+   ],
+   "jp": "　姉とか、妹とか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_00532a",
+   "offset": 21290,
+   "ptr": [
+    9920
+   ],
+   "jp": "そういうの、全部‥‥‥いらないよっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_005362",
+   "offset": 21346,
+   "ptr": [
+    9928
+   ],
+   "jp": "ただ、ただ‥‥‥大好きなの‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm508_005396",
+   "offset": 21398,
+   "ptr": [
+    9952
+   ],
+   "jp": "最後まで、側に‥‥‥いさせてね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

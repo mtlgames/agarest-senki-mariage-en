@@ -1,0 +1,745 @@
+{
+ "sources": [
+  "00.DAT[101]"
+ ],
+ "pool": 2278,
+ "entries": [
+  {
+   "id": "vm101_0008e8",
+   "offset": 2280,
+   "ptr": [
+    358
+   ],
+   "jp": "待って～～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0008fe",
+   "offset": 2302,
+   "ptr": [
+    366
+   ],
+   "jp": "みんな、待ってちょうだ～い！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00092a",
+   "offset": 2346,
+   "ptr": [
+    408
+   ],
+   "jp": "あれれ？　キュプラだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00094a",
+   "offset": 2378,
+   "ptr": [
+    462
+   ],
+   "jp": "何か忘れてたことでもあったのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00097c",
+   "offset": 2428,
+   "ptr": [
+    484
+   ],
+   "jp": "そうじゃなくて‥‥‥その",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0009a2",
+   "offset": 2466,
+   "ptr": [
+    520
+   ],
+   "jp": "私も、一緒に連れて行ってちょうだい！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0009da",
+   "offset": 2522,
+   "ptr": [
+    554
+   ],
+   "jp": "ええっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0009ea",
+   "offset": 2538,
+   "ptr": [
+    612
+   ],
+   "jp": "でも、お仕事があるんじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000a18",
+   "offset": 2584,
+   "ptr": [
+    634
+   ],
+   "jp": "ちゃんと、それは済ませてきたわ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000a4a",
+   "offset": 2634,
+   "ptr": [
+    642
+   ],
+   "jp": "でもね、作業していても心配で仕方ないの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000a84",
+   "offset": 2692,
+   "ptr": [
+    666
+   ],
+   "jp": "あなたたちが‥‥‥どこかで魔物に襲われて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000ac2",
+   "offset": 2754,
+   "ptr": [
+    674
+   ],
+   "jp": "つらいめにあっていないか、って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000afa",
+   "offset": 2810,
+   "ptr": [
+    734
+   ],
+   "jp": "あら、私たち、それなりには強いのよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000b32",
+   "offset": 2866,
+   "ptr": [
+    768
+   ],
+   "jp": "そうなんだろうけど‥‥‥でも、そういう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000b6c",
+   "offset": 2924,
+   "ptr": [
+    776
+   ],
+   "jp": "ことじゃなくて‥‥‥とにかく心配なの！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000ba6",
+   "offset": 2982,
+   "ptr": [
+    836
+   ],
+   "jp": "んー、つまりキュプラは、薫華たちのことが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000be4",
+   "offset": 3044,
+   "ptr": [
+    844
+   ],
+   "jp": "好きで、だから心配してくれてるのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000c1c",
+   "offset": 3100,
+   "ptr": [
+    878
+   ],
+   "jp": "あ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000c24",
+   "offset": 3108,
+   "ptr": [
+    912
+   ],
+   "jp": "うん、そうね‥‥‥きっと、そうなんだわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000c5e",
+   "offset": 3166,
+   "ptr": [
+    972
+   ],
+   "jp": "気持ちは嬉しいですけれど、でも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000c96",
+   "offset": 3222,
+   "ptr": [
+    1030
+   ],
+   "jp": "俺たちと旅するってことは、魔物退治に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000cce",
+   "offset": 3278,
+   "ptr": [
+    1038
+   ],
+   "jp": "明け暮れる日々を過ごすことになるんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000d06",
+   "offset": 3334,
+   "ptr": [
+    1060
+   ],
+   "jp": "俺たちは仕方ないけど、キュプラはそんな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000d40",
+   "offset": 3392,
+   "ptr": [
+    1068
+   ],
+   "jp": "生活をしなくても生きていけるだろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000d78",
+   "offset": 3448,
+   "ptr": [
+    1102
+   ],
+   "jp": "そ、それは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000d92",
+   "offset": 3474,
+   "ptr": [
+    1136
+   ],
+   "jp": "それに‥‥‥貴方には、魔物と戦う術がない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000dd0",
+   "offset": 3536,
+   "ptr": [
+    1144
+   ],
+   "jp": "失礼ですが、それでは足手まといです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000e04",
+   "offset": 3588,
+   "ptr": [
+    1178
+   ],
+   "jp": "あ、足手まといには‥‥‥少しはなるかも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000e3e",
+   "offset": 3646,
+   "ptr": [
+    1186
+   ],
+   "jp": "知れないけど、でも‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000e66",
+   "offset": 3686,
+   "ptr": [
+    1210
+   ],
+   "jp": "魔物と戦えなくても、私にはこれがあります！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000ea6",
+   "offset": 3750,
+   "ptr": [
+    1244
+   ],
+   "jp": "‥‥‥裁縫道具？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000ec0",
+   "offset": 3776,
+   "ptr": [
+    1308
+   ],
+   "jp": "待って、レイン‥‥‥これって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000eec",
+   "offset": 3820,
+   "ptr": [
+    1316
+   ],
+   "jp": "「仕上げ手」が使う魔法の道具よ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000f20",
+   "offset": 3872,
+   "ptr": [
+    1388
+   ],
+   "jp": "ええ、そうよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000f34",
+   "offset": 3892,
+   "ptr": [
+    1396
+   ],
+   "jp": "あくまで自己流で、恥ずかしいけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000f66",
+   "offset": 3942,
+   "ptr": [
+    1420
+   ],
+   "jp": "仕事柄、私は「錬金術」や魔法の品に関する",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000fa4",
+   "offset": 4004,
+   "ptr": [
+    1428
+   ],
+   "jp": "知識を多少は身につけてます　その中には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_000fde",
+   "offset": 4062,
+   "ptr": [
+    1452
+   ],
+   "jp": "貴方たちの旅を手助けすることのできる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_001016",
+   "offset": 4118,
+   "ptr": [
+    1460
+   ],
+   "jp": "ようなものだって、きっとあるはず！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00104a",
+   "offset": 4170,
+   "ptr": [
+    1484
+   ],
+   "jp": "むむ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00105a",
+   "offset": 4186,
+   "ptr": [
+    1518
+   ],
+   "jp": "それに、精神面でのケアだって必要よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00108e",
+   "offset": 4238,
+   "ptr": [
+    1526
+   ],
+   "jp": "貴方たちが、全力で戦えるように",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0010bc",
+   "offset": 4284,
+   "ptr": [
+    1550
+   ],
+   "jp": "裏方として、私にサポートさせてちょうだい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0010fa",
+   "offset": 4346,
+   "ptr": [
+    1558
+   ],
+   "jp": "絶対に、みんなの役に立ってみせるから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_001134",
+   "offset": 4404,
+   "ptr": [
+    1618
+   ],
+   "jp": "本気、なんですね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_001156",
+   "offset": 4438,
+   "ptr": [
+    1684
+   ],
+   "jp": "ねえ、レイン　連れてってあげたら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00118a",
+   "offset": 4490,
+   "ptr": [
+    1706
+   ],
+   "jp": "しかし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00119e",
+   "offset": 4510,
+   "ptr": [
+    1764
+   ],
+   "jp": "キュプラは、衣装の専門家なんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0011d0",
+   "offset": 4560,
+   "ptr": [
+    1772
+   ],
+   "jp": "「羽衣」にも興味をもっていたもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_001202",
+   "offset": 4610,
+   "ptr": [
+    1794
+   ],
+   "jp": "同行してもらえば、きっと色々と研究して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00123c",
+   "offset": 4668,
+   "ptr": [
+    1802
+   ],
+   "jp": "力になってくれる‥‥‥そうなんでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_001276",
+   "offset": 4726,
+   "ptr": [
+    1862
+   ],
+   "jp": "ええ‥‥‥絶対、期待に応えてみせるわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0012ae",
+   "offset": 4782,
+   "ptr": [
+    1886
+   ],
+   "jp": "やるべきことをやるために、私はみんなに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0012e8",
+   "offset": 4840,
+   "ptr": [
+    1894
+   ],
+   "jp": "付いていくって決めたのだもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_001314",
+   "offset": 4884,
+   "ptr": [
+    1918
+   ],
+   "jp": "うん、いい返事　貴方の見せてくれる芸",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00134c",
+   "offset": 4940,
+   "ptr": [
+    1926
+   ],
+   "jp": "私、大いに期待してるからね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_001378",
+   "offset": 4984,
+   "ptr": [
+    1960
+   ],
+   "jp": "パニーニャ‥‥‥ありがとう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0013aa",
+   "offset": 5034,
+   "ptr": [
+    2034
+   ],
+   "jp": "‥‥‥ってことだけど、ダメかしら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0013de",
+   "offset": 5086,
+   "ptr": [
+    2056
+   ],
+   "jp": "やれやれ‥‥‥わかったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_001404",
+   "offset": 5124,
+   "ptr": [
+    2116
+   ],
+   "jp": "ありがとう、レインくん！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00142a",
+   "offset": 5162,
+   "ptr": [
+    2132
+   ],
+   "jp": "（実際、年長者がもう一人くらい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_001458",
+   "offset": 5208,
+   "ptr": [
+    2140
+   ],
+   "jp": "　いてくれたほうが、色々と助かるし）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_001490",
+   "offset": 5264,
+   "ptr": [
+    2162
+   ],
+   "jp": "ただし、無茶だけはしないでくれよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0014c2",
+   "offset": 5314,
+   "ptr": [
+    2170
+   ],
+   "jp": "色々と大変なこともあるだろうけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_0014f4",
+   "offset": 5364,
+   "ptr": [
+    2192
+   ],
+   "jp": "後ろから、俺たちのことを支えてほしい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_00152c",
+   "offset": 5420,
+   "ptr": [
+    2200
+   ],
+   "jp": "それだけでも、充分にありがたいからさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm101_001564",
+   "offset": 5476,
+   "ptr": [
+    2222
+   ],
+   "jp": "ええ、任せてちょうだい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

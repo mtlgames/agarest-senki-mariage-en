@@ -1,0 +1,41 @@
+{
+ "sources": [
+  "00.DAT[511]"
+ ],
+ "pool": 2546,
+ "entries": [
+  {
+   "id": "vm511_0009f4",
+   "offset": 2548,
+   "ptr": [
+    2196
+   ],
+   "jp": "「結界」が‥‥‥消えてゆく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm511_000a26",
+   "offset": 2598,
+   "ptr": [
+    2414
+   ],
+   "jp": "さあ、行くぞ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm511_000a3c",
+   "offset": 2620,
+   "ptr": [
+    2434
+   ],
+   "jp": "さあ、行こう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "sources": [
+  "00.DAT[510]"
+ ],
+ "pool": 1062,
+ "entries": [
+  {
+   "id": "vm510_000428",
+   "offset": 1064,
+   "ptr": [
+    516
+   ],
+   "jp": "借り受けてきたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_000442",
+   "offset": 1090,
+   "ptr": [
+    524
+   ],
+   "jp": "これが‥‥‥「蜃気楼の鏡」だ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_00046e",
+   "offset": 1134,
+   "ptr": [
+    544
+   ],
+   "jp": "「蜃気楼の鏡」‥‥‥借りてきたよっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_0004a6",
+   "offset": 1190,
+   "ptr": [
+    582
+   ],
+   "jp": "やったーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_0004ba",
+   "offset": 1210,
+   "ptr": [
+    640
+   ],
+   "jp": "これで、あの先に行けるんですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_0004e8",
+   "offset": 1256,
+   "ptr": [
+    706
+   ],
+   "jp": "ん‥‥‥けど、魔①も‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_000510",
+   "offset": 1296,
+   "ptr": [
+    714
+   ],
+   "jp": "黙って通しては‥‥‥くれなさげ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_000542",
+   "offset": 1346,
+   "ptr": [
+    792
+   ],
+   "jp": "ああ、全力で阻止しようとしてくるはずだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_00057c",
+   "offset": 1404,
+   "ptr": [
+    800
+   ],
+   "jp": "みんな、くれぐれも気をつけてくれよな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_0005b4",
+   "offset": 1460,
+   "ptr": [
+    828
+   ],
+   "jp": "うん、絶対に邪魔してくると思う",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_0005e2",
+   "offset": 1506,
+   "ptr": [
+    836
+   ],
+   "jp": "みんな、くれぐれも気をつけてね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_000610",
+   "offset": 1552,
+   "ptr": [
+    994
+   ],
+   "jp": "はいっ、勇者さま！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm510_00062c",
+   "offset": 1580,
+   "ptr": [
+    1002
+   ],
+   "jp": "乙女たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  }
+ ]
+}

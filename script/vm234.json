@@ -1,0 +1,426 @@
+{
+ "sources": [
+  "00.DAT[234]"
+ ],
+ "pool": 1546,
+ "entries": [
+  {
+   "id": "vm234_00060c",
+   "offset": 1548,
+   "ptr": [
+    562
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000638",
+   "offset": 1592,
+   "ptr": [
+    590
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000666",
+   "offset": 1638,
+   "ptr": [
+    618
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_00068c",
+   "offset": 1676,
+   "ptr": [
+    646
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_0006ba",
+   "offset": 1722,
+   "ptr": [
+    676
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_0006e8",
+   "offset": 1768,
+   "ptr": [
+    706
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_00070e",
+   "offset": 1806,
+   "ptr": [
+    736
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_00073c",
+   "offset": 1852,
+   "ptr": [
+    848
+   ],
+   "jp": "あ、レインだぁ♪　んふふふ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_00076e",
+   "offset": 1902,
+   "ptr": [
+    856
+   ],
+   "jp": "いらっしゃあ～い♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_00078a",
+   "offset": 1930,
+   "ptr": [
+    878
+   ],
+   "jp": "また‥‥‥飲んでたのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_0007b0",
+   "offset": 1968,
+   "ptr": [
+    900
+   ],
+   "jp": "いいじゃな～い",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_0007c6",
+   "offset": 1990,
+   "ptr": [
+    908
+   ],
+   "jp": "たまには、飲んだってさぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_0007ec",
+   "offset": 2028,
+   "ptr": [
+    930
+   ],
+   "jp": "いや、キュプラに聞いた話だと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000818",
+   "offset": 2072,
+   "ptr": [
+    938
+   ],
+   "jp": "結構ふたりで飲んでるらしいけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000850",
+   "offset": 2128,
+   "ptr": [
+    970
+   ],
+   "jp": "うん、そーなの‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000870",
+   "offset": 2160,
+   "ptr": [
+    978
+   ],
+   "jp": "でも、今日はフラレちゃったんだぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_0008a2",
+   "offset": 2210,
+   "ptr": [
+    1010
+   ],
+   "jp": "だからさ、代わりにつきあってよ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_0008d4",
+   "offset": 2260,
+   "ptr": [
+    1018
+   ],
+   "jp": "無理にすすめたりはしないから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000900",
+   "offset": 2304,
+   "ptr": [
+    1040
+   ],
+   "jp": "おしゃべりしながら、楽しく",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000928",
+   "offset": 2344,
+   "ptr": [
+    1048
+   ],
+   "jp": "飲みたいの‥‥‥お・ね・が・い♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_00095a",
+   "offset": 2394,
+   "ptr": [
+    1070
+   ],
+   "jp": "まあ、いいけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000974",
+   "offset": 2420,
+   "ptr": [
+    1112
+   ],
+   "jp": "わぁーい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000984",
+   "offset": 2436,
+   "ptr": [
+    1172
+   ],
+   "jp": "お気に入りのボトルも手に入ったし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_0009b6",
+   "offset": 2486,
+   "ptr": [
+    1180
+   ],
+   "jp": "楽しい時間‥‥‥過ごしたかったの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_0009e8",
+   "offset": 2536,
+   "ptr": [
+    1202
+   ],
+   "jp": "俺の顔なんか見て飲んでて楽しいか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000a1c",
+   "offset": 2588,
+   "ptr": [
+    1224
+   ],
+   "jp": "うん‥‥‥見てて飽きない③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000a44",
+   "offset": 2628,
+   "ptr": [
+    1246
+   ],
+   "jp": "か、からかうなよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000a66",
+   "offset": 2662,
+   "ptr": [
+    1278
+   ],
+   "jp": "どうかしら‥‥‥意外と、本音かもよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000a9e",
+   "offset": 2718,
+   "ptr": [
+    1300
+   ],
+   "jp": "うわ‥‥‥なんか、ものすごく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000ad2",
+   "offset": 2770,
+   "ptr": [
+    1308
+   ],
+   "jp": "いたたまれなくなってきた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000b00",
+   "offset": 2816,
+   "ptr": [
+    1340
+   ],
+   "jp": "だぁ～め！　逃がさないわよぉ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000b2e",
+   "offset": 2862,
+   "ptr": [
+    1362
+   ],
+   "jp": "わ、わかった！　逃げないから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000b5a",
+   "offset": 2906,
+   "ptr": [
+    1370
+   ],
+   "jp": "そんな、くっつく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000b7c",
+   "offset": 2940,
+   "ptr": [
+    1402
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000b90",
+   "offset": 2960,
+   "ptr": [
+    1424
+   ],
+   "jp": "‥‥‥眠いなら、ベッドまで運ぶけど？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000bc8",
+   "offset": 3016,
+   "ptr": [
+    1446
+   ],
+   "jp": "や‥‥‥もすこし、このまま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000bfa",
+   "offset": 3066,
+   "ptr": [
+    1468
+   ],
+   "jp": "いいけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm234_000c10",
+   "offset": 3088,
+   "ptr": [
+    1490
+   ],
+   "jp": "ん‥‥‥ありがと‥‥‥レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

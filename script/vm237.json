@@ -1,0 +1,998 @@
+{
+ "sources": [
+  "00.DAT[237]"
+ ],
+ "pool": 4504,
+ "entries": [
+  {
+   "id": "vm237_00119a",
+   "offset": 4506,
+   "ptr": [
+    2482
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0011c6",
+   "offset": 4550,
+   "ptr": [
+    2510
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0011f4",
+   "offset": 4596,
+   "ptr": [
+    2538
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00121a",
+   "offset": 4634,
+   "ptr": [
+    2566
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001248",
+   "offset": 4680,
+   "ptr": [
+    2596
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001276",
+   "offset": 4726,
+   "ptr": [
+    2626
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00129c",
+   "offset": 4764,
+   "ptr": [
+    2656
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0012ca",
+   "offset": 4810,
+   "ptr": [
+    2766
+   ],
+   "jp": "ねえねえ、レイン",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0012e4",
+   "offset": 4836,
+   "ptr": [
+    2774
+   ],
+   "jp": "ちょっと買い物につきあってくれない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00131c",
+   "offset": 4892,
+   "ptr": [
+    2796
+   ],
+   "jp": "ああ、いいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001330",
+   "offset": 4912,
+   "ptr": [
+    2854
+   ],
+   "jp": "さっきから、ずいぶんと店を見て",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00135e",
+   "offset": 4958,
+   "ptr": [
+    2862
+   ],
+   "jp": "回ってるけど、なにも買わないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001392",
+   "offset": 5010,
+   "ptr": [
+    2892
+   ],
+   "jp": "賢い女は、よく吟味して選ぶのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0013c0",
+   "offset": 5056,
+   "ptr": [
+    2900
+   ],
+   "jp": "直感勝負は、賭け事だけで充分だわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0013f2",
+   "offset": 5106,
+   "ptr": [
+    2932
+   ],
+   "jp": "それに、こういうのって見てるだけでも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00142a",
+   "offset": 5162,
+   "ptr": [
+    2940
+   ],
+   "jp": "楽しいのよね～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001444",
+   "offset": 5188,
+   "ptr": [
+    2954
+   ],
+   "jp": "（やれやれ、それが本音か‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001476",
+   "offset": 5238,
+   "ptr": [
+    2976
+   ],
+   "jp": "（‥‥‥ん？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00148c",
+   "offset": 5260,
+   "ptr": [
+    3006
+   ],
+   "jp": "赤ちゃんの泣き声？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0014a8",
+   "offset": 5288,
+   "ptr": [
+    3028
+   ],
+   "jp": "あの女の人みたいだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0014c4",
+   "offset": 5316,
+   "ptr": [
+    3036
+   ],
+   "jp": "なんか困って、おろおろしてる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0014f0",
+   "offset": 5360,
+   "ptr": [
+    3058
+   ],
+   "jp": "いってみましょ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00150a",
+   "offset": 5386,
+   "ptr": [
+    3108
+   ],
+   "jp": "どうかされましたか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00152a",
+   "offset": 5418,
+   "ptr": [
+    3130
+   ],
+   "jp": "ああ、その‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001544",
+   "offset": 5444,
+   "ptr": [
+    3138
+   ],
+   "jp": "この子がミルクを欲しがってて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001570",
+   "offset": 5488,
+   "ptr": [
+    3162
+   ],
+   "jp": "母乳じゃないから、お湯とかが必要で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0015a4",
+   "offset": 5540,
+   "ptr": [
+    3170
+   ],
+   "jp": "でも、この子を置いていくわけには",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0015d6",
+   "offset": 5590,
+   "ptr": [
+    3194
+   ],
+   "jp": "事情はわかりました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0015f2",
+   "offset": 5618,
+   "ptr": [
+    3202
+   ],
+   "jp": "なら、私たちがみててあげますよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001620",
+   "offset": 5664,
+   "ptr": [
+    3224
+   ],
+   "jp": "お願いできますか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001640",
+   "offset": 5696,
+   "ptr": [
+    3256
+   ],
+   "jp": "困った時は助け合いですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001666",
+   "offset": 5734,
+   "ptr": [
+    3264
+   ],
+   "jp": "さあ、急いで用意してあげてください",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00169a",
+   "offset": 5786,
+   "ptr": [
+    3286
+   ],
+   "jp": "はいっ、ありがとうございますっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0016cc",
+   "offset": 5836,
+   "ptr": [
+    3302
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0016e0",
+   "offset": 5856,
+   "ptr": [
+    3334
+   ],
+   "jp": "な、なぁに？　その目は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00170c",
+   "offset": 5900,
+   "ptr": [
+    3356
+   ],
+   "jp": "いや、手慣れてるなあって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00173a",
+   "offset": 5946,
+   "ptr": [
+    3364
+   ],
+   "jp": "赤ん坊とか、俺、こわくて抱けないし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00176e",
+   "offset": 5998,
+   "ptr": [
+    3394
+   ],
+   "jp": "「旅団」じゃ、子守りは小さい女の子の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0017a6",
+   "offset": 6054,
+   "ptr": [
+    3402
+   ],
+   "jp": "お仕事みたいなもんでしたからね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0017d4",
+   "offset": 6100,
+   "ptr": [
+    3424
+   ],
+   "jp": "これぐらいは当然よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0017f0",
+   "offset": 6128,
+   "ptr": [
+    3432
+   ],
+   "jp": "自慢することでもないわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001812",
+   "offset": 6162,
+   "ptr": [
+    3454
+   ],
+   "jp": "そうなのか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00182c",
+   "offset": 6188,
+   "ptr": [
+    3486
+   ],
+   "jp": "ほぉーら、泣かないで？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00184e",
+   "offset": 6222,
+   "ptr": [
+    3494
+   ],
+   "jp": "もうすぐ、ママがキミのために",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00187a",
+   "offset": 6266,
+   "ptr": [
+    3516
+   ],
+   "jp": "ミルクを作ってきてくれまちゅからねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0018b2",
+   "offset": 6322,
+   "ptr": [
+    3524
+   ],
+   "jp": "よしよし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0018c8",
+   "offset": 6344,
+   "ptr": [
+    3566
+   ],
+   "jp": "‥‥‥って、きゃあぁっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0018f0",
+   "offset": 6384,
+   "ptr": [
+    3586
+   ],
+   "jp": "（赤ん坊が、パニーニャの胸に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00191c",
+   "offset": 6428,
+   "ptr": [
+    3594
+   ],
+   "jp": "　むしゃぶりついたっ！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001944",
+   "offset": 6468,
+   "ptr": [
+    3626
+   ],
+   "jp": "あぁんっ、ダメよぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00196c",
+   "offset": 6508,
+   "ptr": [
+    3634
+   ],
+   "jp": "私、まだ、おっぱいは出な‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_00199e",
+   "offset": 6558,
+   "ptr": [
+    3680
+   ],
+   "jp": "ひゃあんっ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0019b2",
+   "offset": 6578,
+   "ptr": [
+    3694
+   ],
+   "jp": "（あわわわわ‥‥‥吸ってる‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_0019e4",
+   "offset": 6628,
+   "ptr": [
+    3702
+   ],
+   "jp": "　ものすごい勢いで、強引に‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001a18",
+   "offset": 6680,
+   "ptr": [
+    3734
+   ],
+   "jp": "はうっ！　お腹、すいてるのね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001a4c",
+   "offset": 6732,
+   "ptr": [
+    3742
+   ],
+   "jp": "しょうがにゃい‥‥‥にゃぁんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001a80",
+   "offset": 6784,
+   "ptr": [
+    3774
+   ],
+   "jp": "レイン‥‥‥あっち、向いてて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001ab4",
+   "offset": 6836,
+   "ptr": [
+    3782
+   ],
+   "jp": "お願い‥‥‥恥ずかしいから‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001ae8",
+   "offset": 6888,
+   "ptr": [
+    3814
+   ],
+   "jp": "ああ、わかってる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001b02",
+   "offset": 6914,
+   "ptr": [
+    3828
+   ],
+   "jp": "（できるだけ俺の身体で、目隠しになる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001b3a",
+   "offset": 6970,
+   "ptr": [
+    3836
+   ],
+   "jp": "　ようにしてやらなくちゃな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001b6e",
+   "offset": 7022,
+   "ptr": [
+    3904
+   ],
+   "jp": "ありがとうございました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001b90",
+   "offset": 7056,
+   "ptr": [
+    3912
+   ],
+   "jp": "本当に、助かりました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001bb0",
+   "offset": 7088,
+   "ptr": [
+    3936
+   ],
+   "jp": "いえいえ、可愛い赤ちゃんを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001bd8",
+   "offset": 7128,
+   "ptr": [
+    3944
+   ],
+   "jp": "抱けて、私も楽しかったですから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001c06",
+   "offset": 7174,
+   "ptr": [
+    3976
+   ],
+   "jp": "お腹いっぱい飲んで、丈夫な子に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001c34",
+   "offset": 7220,
+   "ptr": [
+    3984
+   ],
+   "jp": "育つんだぞー？　ばいばーい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001c60",
+   "offset": 7264,
+   "ptr": [
+    4014
+   ],
+   "jp": "ごめんね、レイン",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001c7a",
+   "offset": 7290,
+   "ptr": [
+    4022
+   ],
+   "jp": "いろいろと気を遣わせちゃって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001ca6",
+   "offset": 7334,
+   "ptr": [
+    4044
+   ],
+   "jp": "いや、大変だったのはパニーニャだろ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001cda",
+   "offset": 7386,
+   "ptr": [
+    4052
+   ],
+   "jp": "その‥‥‥ご苦労さま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001cfa",
+   "offset": 7418,
+   "ptr": [
+    4074
+   ],
+   "jp": "うふふっ、ありがとう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001d1a",
+   "offset": 7450,
+   "ptr": [
+    4096
+   ],
+   "jp": "赤ちゃんかぁ‥‥‥久しぶりに抱いたけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001d54",
+   "offset": 7508,
+   "ptr": [
+    4104
+   ],
+   "jp": "やっぱり、可愛くってたまらなかったなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001d8e",
+   "offset": 7566,
+   "ptr": [
+    4136
+   ],
+   "jp": "自分の子供だったら、もっとも～っと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001dc2",
+   "offset": 7618,
+   "ptr": [
+    4144
+   ],
+   "jp": "可愛くてたまらないんだろうなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001df0",
+   "offset": 7664,
+   "ptr": [
+    4166
+   ],
+   "jp": "うん、きっとそうなんだろうなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001e1e",
+   "offset": 7710,
+   "ptr": [
+    4198
+   ],
+   "jp": "じゃあ、私たちも‥‥‥作ってみる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001e52",
+   "offset": 7762,
+   "ptr": [
+    4220
+   ],
+   "jp": "な゛っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001e62",
+   "offset": 7778,
+   "ptr": [
+    4252
+   ],
+   "jp": "あははっ、冗談よ、冗談っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001e8a",
+   "offset": 7818,
+   "ptr": [
+    4260
+   ],
+   "jp": "真に受けすぎですよ、勇者さま？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001eb8",
+   "offset": 7864,
+   "ptr": [
+    4282
+   ],
+   "jp": "ったく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001ecc",
+   "offset": 7884,
+   "ptr": [
+    4304
+   ],
+   "jp": "だけど、いつか平和になったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001ef8",
+   "offset": 7928,
+   "ptr": [
+    4312
+   ],
+   "jp": "私も、あのお母さんのように",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001f20",
+   "offset": 7968,
+   "ptr": [
+    4334
+   ],
+   "jp": "可愛い子供を授かって、一生懸命",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001f4e",
+   "offset": 8014,
+   "ptr": [
+    4342
+   ],
+   "jp": "可愛がることができると、いいなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001f80",
+   "offset": 8064,
+   "ptr": [
+    4364
+   ],
+   "jp": "できるさ、パニーニャなら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001fa6",
+   "offset": 8102,
+   "ptr": [
+    4394
+   ],
+   "jp": "じゃあ、協力してくれる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001fcc",
+   "offset": 8140,
+   "ptr": [
+    4416
+   ],
+   "jp": "だーかーらーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm237_001fe8",
+   "offset": 8168,
+   "ptr": [
+    4448
+   ],
+   "jp": "あははははっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

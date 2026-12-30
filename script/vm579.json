@@ -1,0 +1,1097 @@
+{
+ "sources": [
+  "00.DAT[579]"
+ ],
+ "pool": 3018,
+ "entries": [
+  {
+   "id": "vm579_000bcc",
+   "offset": 3020,
+   "ptr": [
+    488
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000bf8",
+   "offset": 3064,
+   "ptr": [
+    516
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000c26",
+   "offset": 3110,
+   "ptr": [
+    544
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000c4c",
+   "offset": 3148,
+   "ptr": [
+    572
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000c7a",
+   "offset": 3194,
+   "ptr": [
+    602
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000ca8",
+   "offset": 3240,
+   "ptr": [
+    632
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000cce",
+   "offset": 3278,
+   "ptr": [
+    662
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000cfc",
+   "offset": 3324,
+   "ptr": [
+    766
+   ],
+   "jp": "‥‥‥‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000d18",
+   "offset": 3352,
+   "ptr": [
+    810
+   ],
+   "jp": "（ん‥‥‥もしかして、またピアか？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000d50",
+   "offset": 3408,
+   "ptr": [
+    830
+   ],
+   "jp": "（あ‥‥‥もしかして、またピア？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000d84",
+   "offset": 3460,
+   "ptr": [
+    882
+   ],
+   "jp": "こら、ピア‥‥‥また勝手に入ってきて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000dbc",
+   "offset": 3516,
+   "ptr": [
+    890
+   ],
+   "jp": "眠れないなら、ちゃんと声をかけ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000df4",
+   "offset": 3572,
+   "ptr": [
+    926
+   ],
+   "jp": "こ～ら、ピア？　また勝手に入ってきて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000e2c",
+   "offset": 3628,
+   "ptr": [
+    934
+   ],
+   "jp": "眠れないなら、ちゃんと声をかけ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000e64",
+   "offset": 3684,
+   "ptr": [
+    958
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000e6c",
+   "offset": 3692,
+   "ptr": [
+    1012
+   ],
+   "jp": "う‥‥‥っく‥‥‥ひっく‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000e9e",
+   "offset": 3742,
+   "ptr": [
+    1048
+   ],
+   "jp": "ピア‥‥‥お前、泣いて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000eca",
+   "offset": 3786,
+   "ptr": [
+    1076
+   ],
+   "jp": "ピア‥‥‥泣いてるの‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000ef6",
+   "offset": 3830,
+   "ptr": [
+    1124
+   ],
+   "jp": "ごめん‥‥‥ゴメンねぇ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000f24",
+   "offset": 3876,
+   "ptr": [
+    1132
+   ],
+   "jp": "勇者くぅん‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000f40",
+   "offset": 3904,
+   "ptr": [
+    1160
+   ],
+   "jp": "ごめん‥‥‥ゴメンねぇ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000f6e",
+   "offset": 3950,
+   "ptr": [
+    1168
+   ],
+   "jp": "勇者ちゃん‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000f8a",
+   "offset": 3978,
+   "ptr": [
+    1192
+   ],
+   "jp": "約束やぶっちゃって‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000fb2",
+   "offset": 4018,
+   "ptr": [
+    1200
+   ],
+   "jp": "でもっ、でもぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_000fd4",
+   "offset": 4052,
+   "ptr": [
+    1236
+   ],
+   "jp": "怒ってないから、心配すんなよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001000",
+   "offset": 4096,
+   "ptr": [
+    1244
+   ],
+   "jp": "とにかく、落ち着け‥‥‥な？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00102c",
+   "offset": 4140,
+   "ptr": [
+    1272
+   ],
+   "jp": "怒ってないから、心配しないで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001058",
+   "offset": 4184,
+   "ptr": [
+    1280
+   ],
+   "jp": "とにかく、落ち着いて‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001086",
+   "offset": 4230,
+   "ptr": [
+    1316
+   ],
+   "jp": "う‥‥‥っ、うわああぁぁ～んっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0010ba",
+   "offset": 4282,
+   "ptr": [
+    1404
+   ],
+   "jp": "そっか‥‥‥パニーニャさんの夢",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0010e8",
+   "offset": 4328,
+   "ptr": [
+    1412
+   ],
+   "jp": "見ちまったのか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001108",
+   "offset": 4360,
+   "ptr": [
+    1440
+   ],
+   "jp": "そっか‥‥‥パニーニャさんの夢",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001136",
+   "offset": 4406,
+   "ptr": [
+    1448
+   ],
+   "jp": "見ちゃったんだね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001158",
+   "offset": 4440,
+   "ptr": [
+    1488
+   ],
+   "jp": "俺の母さん‥‥‥ピアのお姉さまの夢",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00118c",
+   "offset": 4492,
+   "ptr": [
+    1496
+   ],
+   "jp": "見ちまったのか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0011ac",
+   "offset": 4524,
+   "ptr": [
+    1524
+   ],
+   "jp": "ママの‥‥‥ピアのお姉さまの夢",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0011da",
+   "offset": 4570,
+   "ptr": [
+    1532
+   ],
+   "jp": "見ちゃったんだね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0011fc",
+   "offset": 4604,
+   "ptr": [
+    1556
+   ],
+   "jp": "‥‥‥‥‥‥（こくん）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00121e",
+   "offset": 4638,
+   "ptr": [
+    1592
+   ],
+   "jp": "さみしくて、我慢できなくなって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00124c",
+   "offset": 4684,
+   "ptr": [
+    1600
+   ],
+   "jp": "俺のとこへ‥‥‥来たんだな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001278",
+   "offset": 4728,
+   "ptr": [
+    1628
+   ],
+   "jp": "さみしくて、我慢できなくなって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0012a6",
+   "offset": 4774,
+   "ptr": [
+    1636
+   ],
+   "jp": "あたしのところにきたのね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0012ce",
+   "offset": 4814,
+   "ptr": [
+    1672
+   ],
+   "jp": "ん‥‥‥ごめんな、さい‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0012fc",
+   "offset": 4860,
+   "ptr": [
+    1696
+   ],
+   "jp": "甘えだ、って‥‥‥わかってるんだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001334",
+   "offset": 4916,
+   "ptr": [
+    1704
+   ],
+   "jp": "姉さまは、もう亡くなってて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001366",
+   "offset": 4966,
+   "ptr": [
+    1728
+   ],
+   "jp": "二度と会えないって、わかってるのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00139a",
+   "offset": 5018,
+   "ptr": [
+    1736
+   ],
+   "jp": "なのに‥‥‥っ、目がさめてすぐに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0013cc",
+   "offset": 5068,
+   "ptr": [
+    1772
+   ],
+   "jp": "飛びだして、探しに行こうとしてたの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001406",
+   "offset": 5126,
+   "ptr": [
+    1780
+   ],
+   "jp": "そんな自分が‥‥‥こわくなって‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001440",
+   "offset": 5184,
+   "ptr": [
+    1828
+   ],
+   "jp": "ピア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001450",
+   "offset": 5200,
+   "ptr": [
+    1864
+   ],
+   "jp": "誰かに、止めてほしくって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00147e",
+   "offset": 5246,
+   "ptr": [
+    1872
+   ],
+   "jp": "勇者くんのとこ、やって来たら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0014b2",
+   "offset": 5298,
+   "ptr": [
+    1900
+   ],
+   "jp": "誰かに、止めてほしくって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0014e0",
+   "offset": 5344,
+   "ptr": [
+    1908
+   ],
+   "jp": "勇者ちゃんのとこ、来たの‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00150e",
+   "offset": 5390,
+   "ptr": [
+    1956
+   ],
+   "jp": "鍵‥‥‥開いてた‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001534",
+   "offset": 5428,
+   "ptr": [
+    1980
+   ],
+   "jp": "そりゃ、開けておいたからな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00155c",
+   "offset": 5468,
+   "ptr": [
+    2004
+   ],
+   "jp": "前みたいに、ピアがやってきた時に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00158e",
+   "offset": 5518,
+   "ptr": [
+    2012
+   ],
+   "jp": "おかしなことしなくても、入れるようにさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0015c8",
+   "offset": 5576,
+   "ptr": [
+    2036
+   ],
+   "jp": "大正解ってわけだ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0015e4",
+   "offset": 5604,
+   "ptr": [
+    2064
+   ],
+   "jp": "そっか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0015f8",
+   "offset": 5624,
+   "ptr": [
+    2112
+   ],
+   "jp": "勇者くん‥‥‥ありがとう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001626",
+   "offset": 5670,
+   "ptr": [
+    2140
+   ],
+   "jp": "勇者ちゃん‥‥‥ありがとう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001658",
+   "offset": 5720,
+   "ptr": [
+    2164
+   ],
+   "jp": "おかげで、ピア‥‥‥思いとどまれた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00168c",
+   "offset": 5772,
+   "ptr": [
+    2200
+   ],
+   "jp": "いいさ、これぐらいは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0016ac",
+   "offset": 5804,
+   "ptr": [
+    2228
+   ],
+   "jp": "いいよ、これぐらいは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0016cc",
+   "offset": 5836,
+   "ptr": [
+    2268
+   ],
+   "jp": "（ピアにとって、パニーニャさんは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0016fe",
+   "offset": 5886,
+   "ptr": [
+    2276
+   ],
+   "jp": "　とても大きい存在なんだな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001732",
+   "offset": 5938,
+   "ptr": [
+    2296
+   ],
+   "jp": "（ピアは、パニーニャさんのこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001760",
+   "offset": 5984,
+   "ptr": [
+    2304
+   ],
+   "jp": "　ホントに大好きだったんだね）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00178e",
+   "offset": 6030,
+   "ptr": [
+    2336
+   ],
+   "jp": "（俺の母さんって、ピアにとっては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0017c0",
+   "offset": 6080,
+   "ptr": [
+    2344
+   ],
+   "jp": "　ほんとに大きい存在だったんだな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0017f4",
+   "offset": 6132,
+   "ptr": [
+    2364
+   ],
+   "jp": "（ピアも、あたしのママのことが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001822",
+   "offset": 6178,
+   "ptr": [
+    2372
+   ],
+   "jp": "　ホントに大好きだったんだね）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001850",
+   "offset": 6224,
+   "ptr": [
+    2400
+   ],
+   "jp": "（こんなに震えて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001872",
+   "offset": 6258,
+   "ptr": [
+    2408
+   ],
+   "jp": "　とても、放っておけない‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0018a4",
+   "offset": 6308,
+   "ptr": [
+    2432
+   ],
+   "jp": "‥‥‥ほら、寒いだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0018c6",
+   "offset": 6342,
+   "ptr": [
+    2440
+   ],
+   "jp": "ベッドの中に入っていいぜ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0018ec",
+   "offset": 6380,
+   "ptr": [
+    2460
+   ],
+   "jp": "（気持ち‥‥‥わかるよ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00191a",
+   "offset": 6426,
+   "ptr": [
+    2484
+   ],
+   "jp": "‥‥‥ほら、おいで？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00193a",
+   "offset": 6458,
+   "ptr": [
+    2492
+   ],
+   "jp": "今夜だけは、抱っこして寝てあげる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00196c",
+   "offset": 6508,
+   "ptr": [
+    2528
+   ],
+   "jp": "でも‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001980",
+   "offset": 6528,
+   "ptr": [
+    2564
+   ],
+   "jp": "今夜だけは、特別だ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_00199c",
+   "offset": 6556,
+   "ptr": [
+    2572
+   ],
+   "jp": "朝まで、一緒にいてやるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0019c4",
+   "offset": 6596,
+   "ptr": [
+    2596
+   ],
+   "jp": "そのかわり、他のみんなには",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_0019ec",
+   "offset": 6636,
+   "ptr": [
+    2604
+   ],
+   "jp": "ぜ～ったいに、内緒だぞっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001a14",
+   "offset": 6676,
+   "ptr": [
+    2632
+   ],
+   "jp": "あたしじゃ、お姉さまの代わりには",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001a46",
+   "offset": 6726,
+   "ptr": [
+    2640
+   ],
+   "jp": "なれないのはわかってるけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001a72",
+   "offset": 6770,
+   "ptr": [
+    2664
+   ],
+   "jp": "隙間をうめるくらいはできると思うし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001aa6",
+   "offset": 6822,
+   "ptr": [
+    2672
+   ],
+   "jp": "‥‥‥ダメかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001ac0",
+   "offset": 6848,
+   "ptr": [
+    2720
+   ],
+   "jp": "ん‥‥‥ふたりだけの、ナイショ‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001afe",
+   "offset": 6910,
+   "ptr": [
+    2760
+   ],
+   "jp": "ん‥‥‥ぐすっ、うれしい‥‥‥っ、よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001b36",
+   "offset": 6966,
+   "ptr": [
+    2828
+   ],
+   "jp": "あったかいよ‥‥‥さみしくない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001b6e",
+   "offset": 7022,
+   "ptr": [
+    2836
+   ],
+   "jp": "ありがと‥‥‥ラルク‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001b96",
+   "offset": 7062,
+   "ptr": [
+    2864
+   ],
+   "jp": "あったかいよ‥‥‥さみしくない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001bce",
+   "offset": 7118,
+   "ptr": [
+    2872
+   ],
+   "jp": "ありがと‥‥‥シエラ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001bf6",
+   "offset": 7158,
+   "ptr": [
+    2912
+   ],
+   "jp": "ん‥‥‥あったかいよ‥‥‥ラルク‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001c30",
+   "offset": 7216,
+   "ptr": [
+    2920
+   ],
+   "jp": "お姉さまと‥‥‥おんなじだよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001c64",
+   "offset": 7268,
+   "ptr": [
+    2948
+   ],
+   "jp": "ん‥‥‥あったかいよ‥‥‥シエラ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm579_001c9e",
+   "offset": 7326,
+   "ptr": [
+    2956
+   ],
+   "jp": "お姉さまと‥‥‥おんなじだよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

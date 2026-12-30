@@ -1,0 +1,525 @@
+{
+ "sources": [
+  "00.DAT[201]"
+ ],
+ "pool": 1352,
+ "entries": [
+  {
+   "id": "vm201_00054a",
+   "offset": 1354,
+   "ptr": [
+    440
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000576",
+   "offset": 1398,
+   "ptr": [
+    468
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_0005a4",
+   "offset": 1444,
+   "ptr": [
+    496
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_0005ca",
+   "offset": 1482,
+   "ptr": [
+    524
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_0005f8",
+   "offset": 1528,
+   "ptr": [
+    554
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000626",
+   "offset": 1574,
+   "ptr": [
+    584
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_00064c",
+   "offset": 1612,
+   "ptr": [
+    614
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_00067a",
+   "offset": 1658,
+   "ptr": [
+    716
+   ],
+   "jp": "おーい、薫華？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000690",
+   "offset": 1680,
+   "ptr": [
+    724
+   ],
+   "jp": "今日、夕食を食べにこなかったけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_0006c2",
+   "offset": 1730,
+   "ptr": [
+    738
+   ],
+   "jp": "どっか調子でも悪いのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_0006e8",
+   "offset": 1768,
+   "ptr": [
+    760
+   ],
+   "jp": "んー？　ちゃんと今、食べてるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000716",
+   "offset": 1814,
+   "ptr": [
+    768
+   ],
+   "jp": "チョコバナナが、今日のゴハンなのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_00074a",
+   "offset": 1866,
+   "ptr": [
+    796
+   ],
+   "jp": "あのなあ‥‥‥おやつとご飯は分けろって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000784",
+   "offset": 1924,
+   "ptr": [
+    804
+   ],
+   "jp": "キュプラに何度も怒られてただろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_0007b6",
+   "offset": 1974,
+   "ptr": [
+    822
+   ],
+   "jp": "あのなあ‥‥‥おやつとご飯は分けろって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_0007f0",
+   "offset": 2032,
+   "ptr": [
+    830
+   ],
+   "jp": "いつも言ってるだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000810",
+   "offset": 2064,
+   "ptr": [
+    854
+   ],
+   "jp": "だって‥‥‥お魚、キライなのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_00083e",
+   "offset": 2110,
+   "ptr": [
+    868
+   ],
+   "jp": "（そういや、そうだった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_00086a",
+   "offset": 2154,
+   "ptr": [
+    876
+   ],
+   "jp": "　薫華は、大の魚ギライだったっけ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_00089e",
+   "offset": 2206,
+   "ptr": [
+    890
+   ],
+   "jp": "（見ため的に、理解に苦しむけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_0008d8",
+   "offset": 2264,
+   "ptr": [
+    904
+   ],
+   "jp": "なあ、なんで魚がキライなんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000906",
+   "offset": 2310,
+   "ptr": [
+    912
+   ],
+   "jp": "生臭いとか、そういうのなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000934",
+   "offset": 2356,
+   "ptr": [
+    944
+   ],
+   "jp": "違うのだ！　薫華が嫌ってるんじゃなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_00096e",
+   "offset": 2414,
+   "ptr": [
+    952
+   ],
+   "jp": "お魚のヤツが、薫華を嫌ってるのだっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_0009a6",
+   "offset": 2470,
+   "ptr": [
+    966
+   ],
+   "jp": "はぁ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_0009b0",
+   "offset": 2480,
+   "ptr": [
+    990
+   ],
+   "jp": "薫華だって、昔はお魚さんと仲良くしてたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_0009ee",
+   "offset": 2542,
+   "ptr": [
+    998
+   ],
+   "jp": "パクパクモグモグ、大好きだったのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000a22",
+   "offset": 2594,
+   "ptr": [
+    1012
+   ],
+   "jp": "なのに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000a36",
+   "offset": 2614,
+   "ptr": [
+    1036
+   ],
+   "jp": "いきなり、あいつは薫華の喉元めがけて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000a6e",
+   "offset": 2670,
+   "ptr": [
+    1044
+   ],
+   "jp": "隠していた牙を突き立ててきたんだよ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000aa8",
+   "offset": 2728,
+   "ptr": [
+    1058
+   ],
+   "jp": "‥‥‥もしかして、骨が刺さったのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000ae0",
+   "offset": 2784,
+   "ptr": [
+    1090
+   ],
+   "jp": "そーなのだっ！　すっごく苦しくって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000b14",
+   "offset": 2836,
+   "ptr": [
+    1098
+   ],
+   "jp": "薫華は、ひっくり返ってしまったのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000b48",
+   "offset": 2888,
+   "ptr": [
+    1112
+   ],
+   "jp": "えんえん泣いて、お医者さまに笑われながら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000b86",
+   "offset": 2950,
+   "ptr": [
+    1120
+   ],
+   "jp": "お口の中をまさぐられた、あの屈辱‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000bc0",
+   "offset": 3008,
+   "ptr": [
+    1134
+   ],
+   "jp": "以来‥‥‥ヤツは薫華にとっての",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000bee",
+   "offset": 3054,
+   "ptr": [
+    1142
+   ],
+   "jp": "不倶戴天の敵になったのだ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000c1a",
+   "offset": 3098,
+   "ptr": [
+    1156
+   ],
+   "jp": "ははは、なるほど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000c3c",
+   "offset": 3132,
+   "ptr": [
+    1170
+   ],
+   "jp": "でも、今日のフライは小骨もとってあって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000c76",
+   "offset": 3190,
+   "ptr": [
+    1178
+   ],
+   "jp": "すっごく美味し‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000c96",
+   "offset": 3222,
+   "ptr": [
+    1210
+   ],
+   "jp": "ダレウマがよみがえるのだっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000cc2",
+   "offset": 3266,
+   "ptr": [
+    1218
+   ],
+   "jp": "絶対、絶対、イヤなのだぁ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000cf4",
+   "offset": 3316,
+   "ptr": [
+    1232
+   ],
+   "jp": "わかった、わかったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000d16",
+   "offset": 3350,
+   "ptr": [
+    1240
+   ],
+   "jp": "落ち着けって‥‥‥な？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000d38",
+   "offset": 3384,
+   "ptr": [
+    1274
+   ],
+   "jp": "フーッ、フウゥゥゥ‥‥‥ッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000d64",
+   "offset": 3428,
+   "ptr": [
+    1288
+   ],
+   "jp": "（食わずギライなら直させようかとも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm201_000d98",
+   "offset": 3480,
+   "ptr": [
+    1296
+   ],
+   "jp": "　思ったけど、こりゃダメっぽいな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

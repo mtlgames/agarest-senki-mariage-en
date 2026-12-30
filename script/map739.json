@@ -1,0 +1,83 @@
+{
+ "sources": [
+  "02.DAT[739][0]"
+ ],
+ "pool": 8276,
+ "entries": [
+  {
+   "id": "map739_002054",
+   "offset": 8276,
+   "ptr": [
+    180
+   ],
+   "jp": "愚者への扉",
+   "en": "",
+   "box": "map739_area",
+   "status": "todo"
+  },
+  {
+   "id": "map739_002064",
+   "offset": 8292,
+   "ptr": [
+    1940,
+    4228,
+    4404
+   ],
+   "jp": "エリア2へ",
+   "en": "",
+   "box": "map739_area",
+   "status": "todo"
+  },
+  {
+   "id": "map739_002072",
+   "offset": 8306,
+   "ptr": [
+    2116
+   ],
+   "jp": "エリア1へ",
+   "en": "",
+   "box": "map739_area",
+   "status": "todo"
+  },
+  {
+   "id": "map739_002080",
+   "offset": 8320,
+   "ptr": [
+    2820,
+    3524,
+    7220,
+    7924
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map739_area",
+   "status": "todo"
+  },
+  {
+   "id": "map739_00208d",
+   "offset": 8333,
+   "ptr": [
+    3876,
+    4052,
+    6340,
+    6516
+   ],
+   "jp": "エリア3へ",
+   "en": "",
+   "box": "map739_area",
+   "status": "todo"
+  },
+  {
+   "id": "map739_00209b",
+   "offset": 8347,
+   "ptr": [
+    5988,
+    6164
+   ],
+   "jp": "エリア4へ",
+   "en": "",
+   "box": "map739_area",
+   "status": "todo"
+  }
+ ]
+}

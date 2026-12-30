@@ -1,0 +1,888 @@
+{
+ "sources": [
+  "00.DAT[481]"
+ ],
+ "pool": 4786,
+ "entries": [
+  {
+   "id": "vm481_0012b4",
+   "offset": 4788,
+   "ptr": [
+    2822
+   ],
+   "jp": "すごく大きな街だな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0012d0",
+   "offset": 4816,
+   "ptr": [
+    2830
+   ],
+   "jp": "ここが、ベルトナーシェか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0012f6",
+   "offset": 4854,
+   "ptr": [
+    2858
+   ],
+   "jp": "すごく大きな街だね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001312",
+   "offset": 4882,
+   "ptr": [
+    2866
+   ],
+   "jp": "ここが、ベルトナーシェかあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_00133a",
+   "offset": 4922,
+   "ptr": [
+    2912
+   ],
+   "jp": "うわぁ！　あの聖堂、ものすごく立派だね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001374",
+   "offset": 4980,
+   "ptr": [
+    2920
+   ],
+   "jp": "ボク、あんなのは見たことないよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0013a6",
+   "offset": 5030,
+   "ptr": [
+    2970
+   ],
+   "jp": "ベルトナーシェはメラクと並ぶ交易都市である",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0013e6",
+   "offset": 5094,
+   "ptr": [
+    2978
+   ],
+   "jp": "と同時に、神々の信徒たちの街でもあるの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001420",
+   "offset": 5152,
+   "ptr": [
+    2994
+   ],
+   "jp": "立派な聖堂がいくつもあって、かつては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001458",
+   "offset": 5208,
+   "ptr": [
+    3002
+   ],
+   "jp": "多くの巡礼者たちが、訪れていたと聞くわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001492",
+   "offset": 5266,
+   "ptr": [
+    3038
+   ],
+   "jp": "私としては、周りの城壁が気になります",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0014ca",
+   "offset": 5322,
+   "ptr": [
+    3054
+   ],
+   "jp": "こんなにも高い壁を張り巡らせなければ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001502",
+   "offset": 5378,
+   "ptr": [
+    3062
+   ],
+   "jp": "魔物に対抗できないってことでしょう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_00153a",
+   "offset": 5434,
+   "ptr": [
+    3120
+   ],
+   "jp": "逆に考えて、サイにゃん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001560",
+   "offset": 5472,
+   "ptr": [
+    3128
+   ],
+   "jp": "祀られてる神さまの加護があるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001592",
+   "offset": 5522,
+   "ptr": [
+    3144
+   ],
+   "jp": "この程度で済んでいる‥‥‥かも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0015c4",
+   "offset": 5572,
+   "ptr": [
+    3170
+   ],
+   "jp": "なるほど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0015da",
+   "offset": 5594,
+   "ptr": [
+    3220
+   ],
+   "jp": "ねえ、イーリスさまの聖堂はないの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_00160e",
+   "offset": 5646,
+   "ptr": [
+    3228
+   ],
+   "jp": "あるなら、ボク、お参りしていきたいな♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001648",
+   "offset": 5704,
+   "ptr": [
+    3264
+   ],
+   "jp": "残念だけど、単独で祀られてはいないのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001682",
+   "offset": 5762,
+   "ptr": [
+    3280
+   ],
+   "jp": "イーリスさまや、サマリルさまは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0016b0",
+   "offset": 5808,
+   "ptr": [
+    3288
+   ],
+   "jp": "慈神アルマナさまに仕える輝①だから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0016e4",
+   "offset": 5860,
+   "ptr": [
+    3304
+   ],
+   "jp": "最高神を筆頭とする神々の序列には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001716",
+   "offset": 5910,
+   "ptr": [
+    3312
+   ],
+   "jp": "数えられてはいないの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001736",
+   "offset": 5942,
+   "ptr": [
+    3340
+   ],
+   "jp": "ああ、そっか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001752",
+   "offset": 5970,
+   "ptr": [
+    3348
+   ],
+   "jp": "そういえば、そうだっけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001774",
+   "offset": 6004,
+   "ptr": [
+    3400
+   ],
+   "jp": "同じ神なのに、序列がありますの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0017a6",
+   "offset": 6054,
+   "ptr": [
+    3448
+   ],
+   "jp": "本当のところ、輝①は神々によって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0017d8",
+   "offset": 6104,
+   "ptr": [
+    3456
+   ],
+   "jp": "この世界に遣わされた「代行者」なんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001810",
+   "offset": 6160,
+   "ptr": [
+    3476
+   ],
+   "jp": "本当のところ、輝①は神々によって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001842",
+   "offset": 6210,
+   "ptr": [
+    3484
+   ],
+   "jp": "この世界に遣わされた「代行者」なの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001876",
+   "offset": 6262,
+   "ptr": [
+    3500
+   ],
+   "jp": "でも、人々にとっては直接に加護を与えて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0018b0",
+   "offset": 6320,
+   "ptr": [
+    3508
+   ],
+   "jp": "くれる、より身近な存在だからさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0018de",
+   "offset": 6366,
+   "ptr": [
+    3536
+   ],
+   "jp": "ほこらや神殿を作ることで、願をかけたり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001918",
+   "offset": 6424,
+   "ptr": [
+    3544
+   ],
+   "jp": "祀られたりしているんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_00193e",
+   "offset": 6462,
+   "ptr": [
+    3564
+   ],
+   "jp": "ほこらや神殿を作ることで、願をかけたり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001978",
+   "offset": 6520,
+   "ptr": [
+    3572
+   ],
+   "jp": "祀られたりしているんだよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0019a0",
+   "offset": 6560,
+   "ptr": [
+    3588
+   ],
+   "jp": "現世利益というものですわね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0019c8",
+   "offset": 6600,
+   "ptr": [
+    3596
+   ],
+   "jp": "なるほど、理解できましたわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0019f0",
+   "offset": 6640,
+   "ptr": [
+    3646
+   ],
+   "jp": "天とやらで、偉そうにふんぞり返っている",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001a2a",
+   "offset": 6698,
+   "ptr": [
+    3654
+   ],
+   "jp": "だけで、何もしてくれぬお偉いさんよりも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001a64",
+   "offset": 6756,
+   "ptr": [
+    3670
+   ],
+   "jp": "現場で、親身になってお願いを聞いてくれる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001aa2",
+   "offset": 6818,
+   "ptr": [
+    3678
+   ],
+   "jp": "連中のほうが、好かれて当然じゃろうて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001ada",
+   "offset": 6874,
+   "ptr": [
+    3716
+   ],
+   "jp": "ドー姐、過激すぎ‥‥‥バチ当たるよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001b12",
+   "offset": 6930,
+   "ptr": [
+    3774
+   ],
+   "jp": "バチはともかく、気をつけたほうがいいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001b4c",
+   "offset": 6988,
+   "ptr": [
+    3782
+   ],
+   "jp": "アルマナさまの信徒とかは寛容だけれど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001b84",
+   "offset": 7044,
+   "ptr": [
+    3798
+   ],
+   "jp": "最高神レニオンさまを崇めてる信徒さん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001bbc",
+   "offset": 7100,
+   "ptr": [
+    3806
+   ],
+   "jp": "とかは、輝①信仰を嫌っているから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001bee",
+   "offset": 7150,
+   "ptr": [
+    3822
+   ],
+   "jp": "聞かれたら、お説教されちゃうかも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001c22",
+   "offset": 7202,
+   "ptr": [
+    3850
+   ],
+   "jp": "ぐぬぬ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001c36",
+   "offset": 7222,
+   "ptr": [
+    3902
+   ],
+   "jp": "せっかくだし、アルマナさまの聖堂に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001c6a",
+   "offset": 7274,
+   "ptr": [
+    3910
+   ],
+   "jp": "お参りしていきましょうか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001c92",
+   "offset": 7314,
+   "ptr": [
+    3926
+   ],
+   "jp": "イーリスさまを娘のように可愛がって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001cc6",
+   "offset": 7366,
+   "ptr": [
+    3934
+   ],
+   "jp": "くださっていた、優しい御方ですし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001cf8",
+   "offset": 7416,
+   "ptr": [
+    3950
+   ],
+   "jp": "きっと、私たちの感謝の気持ちを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001d26",
+   "offset": 7462,
+   "ptr": [
+    3958
+   ],
+   "jp": "伝えてくださると思うわ～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001d4e",
+   "offset": 7502,
+   "ptr": [
+    4014
+   ],
+   "jp": "うん、そうだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001d64",
+   "offset": 7524,
+   "ptr": [
+    4042
+   ],
+   "jp": "うん、そうだね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001d7a",
+   "offset": 7546,
+   "ptr": [
+    4156
+   ],
+   "jp": "慈神の加護かどうかはわかりませんが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001dae",
+   "offset": 7598,
+   "ptr": [
+    4164
+   ],
+   "jp": "次につながる情報、手に入りましたね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001de2",
+   "offset": 7650,
+   "ptr": [
+    4212
+   ],
+   "jp": "「賢しき愚者の塔」‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001e08",
+   "offset": 7688,
+   "ptr": [
+    4220
+   ],
+   "jp": "　かつての魔法学院の跡地、か",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001e34",
+   "offset": 7732,
+   "ptr": [
+    4278
+   ],
+   "jp": "魔①の怒りを買って、滅ぼされて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001e62",
+   "offset": 7778,
+   "ptr": [
+    4286
+   ],
+   "jp": "廃墟のままになっているんだよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001e90",
+   "offset": 7824,
+   "ptr": [
+    4352
+   ],
+   "jp": "なまじ利口すぎたから、破滅した",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001ebe",
+   "offset": 7870,
+   "ptr": [
+    4360
+   ],
+   "jp": "ゆえに‥‥‥「賢しき愚者の塔」",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001eec",
+   "offset": 7916,
+   "ptr": [
+    4420
+   ],
+   "jp": "冷笑的すぎて、笑えませんわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001f14",
+   "offset": 7956,
+   "ptr": [
+    4470
+   ],
+   "jp": "先だってのパストラムの指摘をもとにして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001f4e",
+   "offset": 8014,
+   "ptr": [
+    4478
+   ],
+   "jp": "Ａ－ＫＵＭＡに再分析をさせたところ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001f82",
+   "offset": 8066,
+   "ptr": [
+    4494
+   ],
+   "jp": "宝珠は、魔物や魔①に縁ある場所に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001fb4",
+   "offset": 8116,
+   "ptr": [
+    4502
+   ],
+   "jp": "存在するという可能性が高いと出た",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_001fe6",
+   "offset": 8166,
+   "ptr": [
+    4550
+   ],
+   "jp": "最後のひとつだしな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_00200c",
+   "offset": 8204,
+   "ptr": [
+    4558
+   ],
+   "jp": "うん、探しに行く価値はあると思う",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_00203e",
+   "offset": 8254,
+   "ptr": [
+    4578
+   ],
+   "jp": "最後のひとつだもんね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_002066",
+   "offset": 8294,
+   "ptr": [
+    4586
+   ],
+   "jp": "うん、探しに行く価値はあると思う",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_002098",
+   "offset": 8344,
+   "ptr": [
+    4644
+   ],
+   "jp": "それに、もしかすると‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0020c0",
+   "offset": 8384,
+   "ptr": [
+    4652
+   ],
+   "jp": "「星の岩棚」の時のように‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_0020ee",
+   "offset": 8430,
+   "ptr": [
+    4668
+   ],
+   "jp": "魔①について、何か新しい情報",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_00211a",
+   "offset": 8474,
+   "ptr": [
+    4676
+   ],
+   "jp": "手に入るかもしれないよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm481_002140",
+   "offset": 8512,
+   "ptr": [
+    4734
+   ],
+   "jp": "ならば、参りましょう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

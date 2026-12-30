@@ -1,0 +1,734 @@
+{
+ "sources": [
+  "00.DAT[485]"
+ ],
+ "pool": 1962,
+ "entries": [
+  {
+   "id": "vm485_0007ac",
+   "offset": 1964,
+   "ptr": [
+    426
+   ],
+   "jp": "「堕ちたる聖域」を抜けた先にあった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0007e0",
+   "offset": 2016,
+   "ptr": [
+    434
+   ],
+   "jp": "「怨望の玉座」も「塔」だった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000814",
+   "offset": 2068,
+   "ptr": [
+    450
+   ],
+   "jp": "魔①は「塔」が好きなのかしら～？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000846",
+   "offset": 2118,
+   "ptr": [
+    486
+   ],
+   "jp": "今の魔①はバカっぽいし、単に高いところが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000884",
+   "offset": 2180,
+   "ptr": [
+    494
+   ],
+   "jp": "好きなだけではないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0008aa",
+   "offset": 2218,
+   "ptr": [
+    552
+   ],
+   "jp": "そこは否定しませんが、この「塔」を滅ぼした",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0008ea",
+   "offset": 2282,
+   "ptr": [
+    560
+   ],
+   "jp": "のは、当代の魔①ではありませんよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_00091e",
+   "offset": 2334,
+   "ptr": [
+    588
+   ],
+   "jp": "おお、そうであった！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_00093e",
+   "offset": 2366,
+   "ptr": [
+    638
+   ],
+   "jp": "「星の岩棚」で見た記憶‥‥‥あの時、魔①は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_00097e",
+   "offset": 2430,
+   "ptr": [
+    646
+   ],
+   "jp": "　天に向かって泣き叫んでいた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0009b2",
+   "offset": 2482,
+   "ptr": [
+    662
+   ],
+   "jp": "どうして、なぜ、って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0009da",
+   "offset": 2522,
+   "ptr": [
+    670
+   ],
+   "jp": "何度も、何度も‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0009fa",
+   "offset": 2554,
+   "ptr": [
+    708
+   ],
+   "jp": "天‥‥‥神さまたちのいる場所",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000a26",
+   "offset": 2598,
+   "ptr": [
+    732
+   ],
+   "jp": "もしかして、エクリプスはそこを目指して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000a60",
+   "offset": 2656,
+   "ptr": [
+    740
+   ],
+   "jp": "高い「塔」を欲しがったんじゃないかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000a9a",
+   "offset": 2714,
+   "ptr": [
+    798
+   ],
+   "jp": "だとしたら、やっぱりおバカさんですわよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000ad4",
+   "offset": 2772,
+   "ptr": [
+    814
+   ],
+   "jp": "いくら高く「塔」を積み上げたって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000b06",
+   "offset": 2822,
+   "ptr": [
+    822
+   ],
+   "jp": "はるかに向かって飛び続けたって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000b34",
+   "offset": 2868,
+   "ptr": [
+    838
+   ],
+   "jp": "天には‥‥‥神々のいる領域には届かない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000b6e",
+   "offset": 2926,
+   "ptr": [
+    846
+   ],
+   "jp": "子供だって、知ってることでしょうに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000ba2",
+   "offset": 2978,
+   "ptr": [
+    906
+   ],
+   "jp": "もしも‥‥‥知らなかったとしたら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000bd6",
+   "offset": 3030,
+   "ptr": [
+    934
+   ],
+   "jp": "え！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000be0",
+   "offset": 3040,
+   "ptr": [
+    962
+   ],
+   "jp": "俺たちは「継承」の課程で、先代たちや",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000c18",
+   "offset": 3096,
+   "ptr": [
+    970
+   ],
+   "jp": "多くの協力者たちの力を借りたりして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000c4c",
+   "offset": 3148,
+   "ptr": [
+    990
+   ],
+   "jp": "あたしたちは「継承」の課程で、先代とか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000c86",
+   "offset": 3206,
+   "ptr": [
+    998
+   ],
+   "jp": "多くの協力者たちの力を借りたりして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000cba",
+   "offset": 3258,
+   "ptr": [
+    1014
+   ],
+   "jp": "より洗練された知識や、技能を習得してる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000cf4",
+   "offset": 3316,
+   "ptr": [
+    1022
+   ],
+   "jp": "でも、魔①はそうじゃない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000d1a",
+   "offset": 3354,
+   "ptr": [
+    1050
+   ],
+   "jp": "単に「器」を乗り換えているだけだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000d4c",
+   "offset": 3404,
+   "ptr": [
+    1058
+   ],
+   "jp": "新たに、誰かに教えを請うたりはしない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000d84",
+   "offset": 3460,
+   "ptr": [
+    1074
+   ],
+   "jp": "ただ、反復しているだけで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000daa",
+   "offset": 3498,
+   "ptr": [
+    1082
+   ],
+   "jp": "本質は変わっていないんじゃないか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000dde",
+   "offset": 3550,
+   "ptr": [
+    1102
+   ],
+   "jp": "単に「器」を乗り換えているだけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000e0c",
+   "offset": 3596,
+   "ptr": [
+    1110
+   ],
+   "jp": "新たに、誰かに教えを請うたりはしない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000e44",
+   "offset": 3652,
+   "ptr": [
+    1126
+   ],
+   "jp": "ただ、反復しているだけで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000e6a",
+   "offset": 3690,
+   "ptr": [
+    1134
+   ],
+   "jp": "本質は変わっていないんじゃないかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000ea2",
+   "offset": 3746,
+   "ptr": [
+    1162
+   ],
+   "jp": "たしかに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000eb8",
+   "offset": 3768,
+   "ptr": [
+    1214
+   ],
+   "jp": "もし間違えたりしても、そのまんま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000eea",
+   "offset": 3818,
+   "ptr": [
+    1222
+   ],
+   "jp": "ずーっと変わらないってこと？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000f16",
+   "offset": 3862,
+   "ptr": [
+    1258
+   ],
+   "jp": "そう考えると、あの尋常ではない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000f44",
+   "offset": 3908,
+   "ptr": [
+    1266
+   ],
+   "jp": "憎悪と怨念も理解できます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000f6a",
+   "offset": 3946,
+   "ptr": [
+    1282
+   ],
+   "jp": "省みることなく、何度も何度も反復して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000fa2",
+   "offset": 4002,
+   "ptr": [
+    1290
+   ],
+   "jp": "恐るべき妄執となったのでしょうね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_000fd4",
+   "offset": 4052,
+   "ptr": [
+    1318
+   ],
+   "jp": "おぞましくて、哀れでもあります‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_00100c",
+   "offset": 4108,
+   "ptr": [
+    1410
+   ],
+   "jp": "彩華‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_00101c",
+   "offset": 4124,
+   "ptr": [
+    1476
+   ],
+   "jp": "でも、もしそうなら朗報‥‥‥かも？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_001050",
+   "offset": 4176,
+   "ptr": [
+    1524
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_001058",
+   "offset": 4184,
+   "ptr": [
+    1550
+   ],
+   "jp": "魔①は永遠不滅かもしれないけれど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_00108a",
+   "offset": 4234,
+   "ptr": [
+    1558
+   ],
+   "jp": "反復するだけで、変わることはできない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0010c2",
+   "offset": 4290,
+   "ptr": [
+    1574
+   ],
+   "jp": "元の力の差は大きいかもだけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0010f6",
+   "offset": 4342,
+   "ptr": [
+    1590
+   ],
+   "jp": "「想い」を受け継ぎ、成長をしていける",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_00112e",
+   "offset": 4398,
+   "ptr": [
+    1598
+   ],
+   "jp": "　ピアたちなら‥‥‥追い越せるはず！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_001166",
+   "offset": 4454,
+   "ptr": [
+    1670
+   ],
+   "jp": "あ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_00116e",
+   "offset": 4462,
+   "ptr": [
+    1678
+   ],
+   "jp": "彩華たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_00117c",
+   "offset": 4476,
+   "ptr": [
+    1748
+   ],
+   "jp": "そうだな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_001192",
+   "offset": 4498,
+   "ptr": [
+    1756
+   ],
+   "jp": "俺も、ピアの言うとおりだと思うよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0011c4",
+   "offset": 4548,
+   "ptr": [
+    1776
+   ],
+   "jp": "そうだね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0011da",
+   "offset": 4570,
+   "ptr": [
+    1784
+   ],
+   "jp": "ピアの言うとおりかもしれない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_001206",
+   "offset": 4614,
+   "ptr": [
+    1800
+   ],
+   "jp": "この「虹の剣」も、みんなの「羽衣」も",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_00123e",
+   "offset": 4670,
+   "ptr": [
+    1808
+   ],
+   "jp": "そういう先代たちの「想い」と共に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_001270",
+   "offset": 4720,
+   "ptr": [
+    1846
+   ],
+   "jp": "きっと、俺たちに託されたんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_00129c",
+   "offset": 4764,
+   "ptr": [
+    1854
+   ],
+   "jp": "それを信じて、先へと進もう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0012c8",
+   "offset": 4808,
+   "ptr": [
+    1874
+   ],
+   "jp": "きっと、あたしたちに託されたんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_0012fa",
+   "offset": 4858,
+   "ptr": [
+    1882
+   ],
+   "jp": "それを信じて、先へと進もう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_001326",
+   "offset": 4902,
+   "ptr": [
+    1906
+   ],
+   "jp": "はいっ、勇者さま！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm485_001342",
+   "offset": 4930,
+   "ptr": [
+    1914
+   ],
+   "jp": "乙女たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  }
+ ]
+}

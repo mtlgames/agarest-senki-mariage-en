@@ -1,0 +1,536 @@
+{
+ "sources": [
+  "00.DAT[402]"
+ ],
+ "pool": 2746,
+ "entries": [
+  {
+   "id": "vm402_000abc",
+   "offset": 2748,
+   "ptr": [
+    1362
+   ],
+   "jp": "これが「長老の木」ってやつなのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000aee",
+   "offset": 2798,
+   "ptr": [
+    1370
+   ],
+   "jp": "だけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000b02",
+   "offset": 2818,
+   "ptr": [
+    1390
+   ],
+   "jp": "これが「長老の木」ってやつかな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000b30",
+   "offset": 2864,
+   "ptr": [
+    1398
+   ],
+   "jp": "だけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000b44",
+   "offset": 2884,
+   "ptr": [
+    1434
+   ],
+   "jp": "倒壊寸前‥‥‥一目瞭然？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000b6a",
+   "offset": 2922,
+   "ptr": [
+    1494
+   ],
+   "jp": "葉っぱも枯れて、散っちゃってるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000b9c",
+   "offset": 2972,
+   "ptr": [
+    1502
+   ],
+   "jp": "こんなにも立派な木が、どうして？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000bce",
+   "offset": 3022,
+   "ptr": [
+    1560
+   ],
+   "jp": "‥‥‥原因はアレのようです！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000bfa",
+   "offset": 3066,
+   "ptr": [
+    1652
+   ],
+   "jp": "な‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000c10",
+   "offset": 3088,
+   "ptr": [
+    1764
+   ],
+   "jp": "け、毛虫ぃ！？　ヤダあぁぁ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000c44",
+   "offset": 3140,
+   "ptr": [
+    1808
+   ],
+   "jp": "ジオたん、落ち着いて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000c64",
+   "offset": 3172,
+   "ptr": [
+    1816
+   ],
+   "jp": "アレには、毛‥‥‥生えてない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000c92",
+   "offset": 3218,
+   "ptr": [
+    1844
+   ],
+   "jp": "そ、それはそうだけどさあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000cb8",
+   "offset": 3256,
+   "ptr": [
+    1852
+   ],
+   "jp": "でも‥‥‥気持ち悪いよぉ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000cde",
+   "offset": 3294,
+   "ptr": [
+    1912
+   ],
+   "jp": "たしかに不快ですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000cfa",
+   "offset": 3322,
+   "ptr": [
+    1920
+   ],
+   "jp": "見た目といい、行為といい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000d20",
+   "offset": 3360,
+   "ptr": [
+    1944
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000d28",
+   "offset": 3368,
+   "ptr": [
+    2016
+   ],
+   "jp": "この木を食い荒らしているのは、多分",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000d5c",
+   "offset": 3420,
+   "ptr": [
+    2024
+   ],
+   "jp": "この魔物だ　ほら、よく見てみろよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000d8e",
+   "offset": 3470,
+   "ptr": [
+    2040
+   ],
+   "jp": "こいつの這ってきた部分の樹皮が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000dbc",
+   "offset": 3516,
+   "ptr": [
+    2048
+   ],
+   "jp": "ぐちゃぐちゃに溶けちまってる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000de8",
+   "offset": 3560,
+   "ptr": [
+    2068
+   ],
+   "jp": "この木を食い荒らしているのは、多分",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000e1c",
+   "offset": 3612,
+   "ptr": [
+    2076
+   ],
+   "jp": "この魔物だよ　ほら、よく見て",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000e48",
+   "offset": 3656,
+   "ptr": [
+    2092
+   ],
+   "jp": "こいつの這ってきた部分の樹皮が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000e76",
+   "offset": 3702,
+   "ptr": [
+    2100
+   ],
+   "jp": "ぐちゃぐちゃに溶けちゃってる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000ea2",
+   "offset": 3746,
+   "ptr": [
+    2128
+   ],
+   "jp": "それじゃあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000ebc",
+   "offset": 3772,
+   "ptr": [
+    2186
+   ],
+   "jp": "ほっとけば「長老の木」は枯れる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000eee",
+   "offset": 3822,
+   "ptr": [
+    2194
+   ],
+   "jp": "そしたら多分、この森も‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000f1a",
+   "offset": 3866,
+   "ptr": [
+    2218
+   ],
+   "jp": "なくなっちゃうの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000f3a",
+   "offset": 3898,
+   "ptr": [
+    2226
+   ],
+   "jp": "ダメだよ、そんなのは絶対に！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000f68",
+   "offset": 3944,
+   "ptr": [
+    2278
+   ],
+   "jp": "そのとおりぞよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000f7e",
+   "offset": 3966,
+   "ptr": [
+    2286
+   ],
+   "jp": "そして、つけくわえるのならば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000faa",
+   "offset": 4010,
+   "ptr": [
+    2302
+   ],
+   "jp": "こやつを倒さなくては、あそこにある",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_000fde",
+   "offset": 4062,
+   "ptr": [
+    2310
+   ],
+   "jp": "我らの目的の品も手に入らぬ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_001006",
+   "offset": 4102,
+   "ptr": [
+    2354
+   ],
+   "jp": "「長老の木」のてっぺんに「宝珠」が！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_001040",
+   "offset": 4160,
+   "ptr": [
+    2414
+   ],
+   "jp": "成る程、こやつがここに巣食う理由は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_001074",
+   "offset": 4212,
+   "ptr": [
+    2422
+   ],
+   "jp": "そういうことでしたか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_001094",
+   "offset": 4244,
+   "ptr": [
+    2486
+   ],
+   "jp": "勇者さま、こいつをやっつけよう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_0010c6",
+   "offset": 4294,
+   "ptr": [
+    2494
+   ],
+   "jp": "すっごく気持ち悪くて、コワイけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_0010f8",
+   "offset": 4344,
+   "ptr": [
+    2518
+   ],
+   "jp": "ボク‥‥‥がんばるからっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_001124",
+   "offset": 4388,
+   "ptr": [
+    2554
+   ],
+   "jp": "ああ、わかったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_00113e",
+   "offset": 4414,
+   "ptr": [
+    2562
+   ],
+   "jp": "ジオレット",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_00114e",
+   "offset": 4430,
+   "ptr": [
+    2590
+   ],
+   "jp": "害虫退治、やるぞ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_00116a",
+   "offset": 4458,
+   "ptr": [
+    2618
+   ],
+   "jp": "うん、わかったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_001184",
+   "offset": 4484,
+   "ptr": [
+    2626
+   ],
+   "jp": "ジオレット",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_001194",
+   "offset": 4500,
+   "ptr": [
+    2654
+   ],
+   "jp": "害虫退治、やっちゃおう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_0011ba",
+   "offset": 4538,
+   "ptr": [
+    2690
+   ],
+   "jp": "はいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm402_0011c8",
+   "offset": 4552,
+   "ptr": [
+    2698
+   ],
+   "jp": "乙女たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "02.DAT[734][0]"
+ ],
+ "pool": 3876,
+ "entries": [
+  {
+   "id": "map734_000f24",
+   "offset": 3876,
+   "ptr": [
+    180
+   ],
+   "jp": "ゲデヒト台地入り口",
+   "en": "",
+   "box": "map734_area",
+   "status": "todo"
+  },
+  {
+   "id": "map734_000f40",
+   "offset": 3904,
+   "ptr": [
+    1940
+   ],
+   "jp": "エリア2へ",
+   "en": "",
+   "box": "map734_area",
+   "status": "todo"
+  },
+  {
+   "id": "map734_000f4e",
+   "offset": 3918,
+   "ptr": [
+    2116
+   ],
+   "jp": "エリア1へ",
+   "en": "",
+   "box": "map734_area",
+   "status": "todo"
+  },
+  {
+   "id": "map734_000f5c",
+   "offset": 3932,
+   "ptr": [
+    2820
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map734_area",
+   "status": "todo"
+  }
+ ]
+}

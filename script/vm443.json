@@ -1,0 +1,767 @@
+{
+ "sources": [
+  "00.DAT[443]"
+ ],
+ "pool": 4216,
+ "entries": [
+  {
+   "id": "vm443_00107a",
+   "offset": 4218,
+   "ptr": [
+    2522
+   ],
+   "jp": "今日こそは　念願の赤ちゃんにバナナを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0010b2",
+   "offset": 4274,
+   "ptr": [
+    2530
+   ],
+   "jp": "食べさせる計画を実行するのだ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0010e6",
+   "offset": 4326,
+   "ptr": [
+    2562
+   ],
+   "jp": "おいしいバナナが手に入ったんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001118",
+   "offset": 4376,
+   "ptr": [
+    2570
+   ],
+   "jp": "さあ　お食べ～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001132",
+   "offset": 4402,
+   "ptr": [
+    2612
+   ],
+   "jp": "‥‥‥って　おい！　赤ん坊はバナナ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001166",
+   "offset": 4454,
+   "ptr": [
+    2620
+   ],
+   "jp": "まるごと食べられないだろう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001192",
+   "offset": 4498,
+   "ptr": [
+    2650
+   ],
+   "jp": "そーなの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0011a2",
+   "offset": 4514,
+   "ptr": [
+    2682
+   ],
+   "jp": "そもそも離乳食なのに　何でそのまま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0011d6",
+   "offset": 4566,
+   "ptr": [
+    2690
+   ],
+   "jp": "くわえさせようとしてるんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001202",
+   "offset": 4610,
+   "ptr": [
+    2712
+   ],
+   "jp": "つぶして離乳食にするつもりで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00122e",
+   "offset": 4654,
+   "ptr": [
+    2720
+   ],
+   "jp": "すりこぎとか用意してたんだろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001260",
+   "offset": 4704,
+   "ptr": [
+    2742
+   ],
+   "jp": "あ‥‥‥そう言えばそうだった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00128c",
+   "offset": 4748,
+   "ptr": [
+    2772
+   ],
+   "jp": "うーん、でもさぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0012ae",
+   "offset": 4782,
+   "ptr": [
+    2780
+   ],
+   "jp": "バナナは丸かじりが一番おいしいんだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0012e8",
+   "offset": 4840,
+   "ptr": [
+    2802
+   ],
+   "jp": "いや、わかるけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00130a",
+   "offset": 4874,
+   "ptr": [
+    2824
+   ],
+   "jp": "一番美味しい食べ方で、一番大切な家族の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001344",
+   "offset": 4932,
+   "ptr": [
+    2832
+   ],
+   "jp": "みんなと、一番大好きなバナナを食べたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00137e",
+   "offset": 4990,
+   "ptr": [
+    2862
+   ],
+   "jp": "すっごくポカポカできるのになぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0013ac",
+   "offset": 5036,
+   "ptr": [
+    2894
+   ],
+   "jp": "薫華‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0013bc",
+   "offset": 5052,
+   "ptr": [
+    2926
+   ],
+   "jp": "この子が大きくなった時　一緒にバナナを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0013f6",
+   "offset": 5110,
+   "ptr": [
+    2934
+   ],
+   "jp": "食べてあげたかったなぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001422",
+   "offset": 5154,
+   "ptr": [
+    2964
+   ],
+   "jp": "しょげるなよ、薫華",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00143e",
+   "offset": 5182,
+   "ptr": [
+    2972
+   ],
+   "jp": "せっかくの美味しいバナナなんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00146c",
+   "offset": 5228,
+   "ptr": [
+    2994
+   ],
+   "jp": "かぶりつくことはできなくたって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00149a",
+   "offset": 5274,
+   "ptr": [
+    3002
+   ],
+   "jp": "薫華が愛情こめて、食べさせてあげたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0014d2",
+   "offset": 5330,
+   "ptr": [
+    3024
+   ],
+   "jp": "きっと、この子もポカポカできるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001504",
+   "offset": 5380,
+   "ptr": [
+    3032
+   ],
+   "jp": "だからさ、みんなで一緒に食べよう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001536",
+   "offset": 5430,
+   "ptr": [
+    3062
+   ],
+   "jp": "うん‥‥‥そだね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001552",
+   "offset": 5458,
+   "ptr": [
+    3094
+   ],
+   "jp": "よーし、愛情たっぷりこめて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00157a",
+   "offset": 5498,
+   "ptr": [
+    3102
+   ],
+   "jp": "バナナをすり潰すのだぁーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0015a6",
+   "offset": 5542,
+   "ptr": [
+    3228
+   ],
+   "jp": "母さんって‥‥‥マジで聞いてた以上に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0015de",
+   "offset": 5598,
+   "ptr": [
+    3236
+   ],
+   "jp": "破天荒な人だったんだな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00160a",
+   "offset": 5642,
+   "ptr": [
+    3264
+   ],
+   "jp": "ママって‥‥‥本当に聞いてた以上に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00163e",
+   "offset": 5694,
+   "ptr": [
+    3272
+   ],
+   "jp": "破天荒な人だったんだね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00166a",
+   "offset": 5738,
+   "ptr": [
+    3306
+   ],
+   "jp": "まったく‥‥‥赤ちゃんにまで、バナナを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0016a4",
+   "offset": 5796,
+   "ptr": [
+    3314
+   ],
+   "jp": "強引に食べさせようとするなんて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0016dc",
+   "offset": 5852,
+   "ptr": [
+    3362
+   ],
+   "jp": "彩華も、今の記憶を？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0016fc",
+   "offset": 5884,
+   "ptr": [
+    3396
+   ],
+   "jp": "不本意ながらも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00171c",
+   "offset": 5916,
+   "ptr": [
+    3404
+   ],
+   "jp": "どうしてなのかは、不明ですが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001748",
+   "offset": 5960,
+   "ptr": [
+    3428
+   ],
+   "jp": "不可抗力としてご容赦ください",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001774",
+   "offset": 6004,
+   "ptr": [
+    3476
+   ],
+   "jp": "いいさ‥‥‥ちょっと恥ずかしいけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0017a8",
+   "offset": 6056,
+   "ptr": [
+    3484
+   ],
+   "jp": "見られて困るものでもないし、さ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0017d6",
+   "offset": 6102,
+   "ptr": [
+    3512
+   ],
+   "jp": "いいよ‥‥‥ちょっと恥ずかしいけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00180a",
+   "offset": 6154,
+   "ptr": [
+    3520
+   ],
+   "jp": "見られて困るものでもないし、さ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001838",
+   "offset": 6200,
+   "ptr": [
+    3554
+   ],
+   "jp": "にしても、よかったです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00185a",
+   "offset": 6234,
+   "ptr": [
+    3562
+   ],
+   "jp": "貴方が、バナナ嫌いにならなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001888",
+   "offset": 6280,
+   "ptr": [
+    3620
+   ],
+   "jp": "へ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001890",
+   "offset": 6288,
+   "ptr": [
+    3656
+   ],
+   "jp": "恥ずかしい話ですけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0018b8",
+   "offset": 6328,
+   "ptr": [
+    3664
+   ],
+   "jp": "私、あの人に大量にバナナを勧められて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0018f0",
+   "offset": 6384,
+   "ptr": [
+    3688
+   ],
+   "jp": "具合が悪くなってしまって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_00191e",
+   "offset": 6430,
+   "ptr": [
+    3696
+   ],
+   "jp": "以来、バナナが苦手なんです‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001950",
+   "offset": 6480,
+   "ptr": [
+    3744
+   ],
+   "jp": "うわ‥‥‥ご、ごめんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001978",
+   "offset": 6520,
+   "ptr": [
+    3752
+   ],
+   "jp": "母さんのせいで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001998",
+   "offset": 6552,
+   "ptr": [
+    3780
+   ],
+   "jp": "うわ‥‥‥ご、ごめんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0019c0",
+   "offset": 6592,
+   "ptr": [
+    3788
+   ],
+   "jp": "ママのせいで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_0019dc",
+   "offset": 6620,
+   "ptr": [
+    3822
+   ],
+   "jp": "貴方のせいじゃないですよ　それに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001a0e",
+   "offset": 6670,
+   "ptr": [
+    3830
+   ],
+   "jp": "今ので、ちょっぴり恨みも薄れました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001a42",
+   "offset": 6722,
+   "ptr": [
+    3866
+   ],
+   "jp": "大事な人と、大好きなものを一緒に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001a74",
+   "offset": 6772,
+   "ptr": [
+    3874
+   ],
+   "jp": "食べる‥‥‥あの人にとっては",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001aa0",
+   "offset": 6816,
+   "ptr": [
+    3898
+   ],
+   "jp": "それが一番の愛情表現だったんですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001ad4",
+   "offset": 6868,
+   "ptr": [
+    3956
+   ],
+   "jp": "彩華‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001ae4",
+   "offset": 6884,
+   "ptr": [
+    3980
+   ],
+   "jp": "お別れをする前に、もう１本くらい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001b16",
+   "offset": 6934,
+   "ptr": [
+    3988
+   ],
+   "jp": "一緒に食べてあげればよかったです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001b48",
+   "offset": 6984,
+   "ptr": [
+    4024
+   ],
+   "jp": "いや‥‥‥その言葉だけでも、きっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001b7c",
+   "offset": 7036,
+   "ptr": [
+    4032
+   ],
+   "jp": "母さんは喜んでくれると思うよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001ba8",
+   "offset": 7080,
+   "ptr": [
+    4060
+   ],
+   "jp": "いや‥‥‥その言葉だけでも、きっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001bdc",
+   "offset": 7132,
+   "ptr": [
+    4068
+   ],
+   "jp": "ママは喜んでくれると思うな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001c04",
+   "offset": 7172,
+   "ptr": [
+    4128
+   ],
+   "jp": "にゃははは～っ♪　ってね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm443_001c2c",
+   "offset": 7212,
+   "ptr": [
+    4152
+   ],
+   "jp": "だと、よいですね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

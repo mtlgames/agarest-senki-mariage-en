@@ -2,6 +2,9 @@
 
 One line each: the skill reference file it belongs in, then the fact.
 
+- `pipeline.md` §Extract: Mariage stores internal NULs between lines of database descriptions and even between a prompt and its answers. A single NUL scan also missed executable strings at 0x180f60 and 0x182fe8 immediately after binary constants.
+- `platform-psp.md`: Numeric quest rewards and packed skill fields can fall inside valid UTF-8 string pools. Use the pointer columns of each record layout instead of relocating every in-range word.
+
 - `pipeline.md` §Identity: Mariage's LZ decoder accepts a 256-byte distance but its encoder stops at 255. Restricting the search to 255 reproduced all 776 streams.
 - `platform-psp.md`: re-signing an unchanged ELF with pyeboot gave identical decrypted bytes and a different signed EBOOT. Retain the original signed file for identity tests.
 

@@ -1,0 +1,41 @@
+{
+ "sources": [
+  "00.DAT[170]"
+ ],
+ "pool": 428,
+ "entries": [
+  {
+   "id": "vm170_0001ae",
+   "offset": 430,
+   "ptr": [
+    352
+   ],
+   "jp": "気づき、認めあって、確かめなさい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm170_0001e0",
+   "offset": 480,
+   "ptr": [
+    368
+   ],
+   "jp": "それを見いだした時、我らは君たちを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm170_000214",
+   "offset": 532,
+   "ptr": [
+    376
+   ],
+   "jp": "決戦の地へと誘おう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,657 @@
+{
+ "sources": [
+  "00.DAT[471]"
+ ],
+ "pool": 2088,
+ "entries": [
+  {
+   "id": "vm471_00082a",
+   "offset": 2090,
+   "ptr": [
+    414
+   ],
+   "jp": "あれ‥‥‥看板が立ってるぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000856",
+   "offset": 2134,
+   "ptr": [
+    442
+   ],
+   "jp": "あれ‥‥‥看板が立ってる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_00087e",
+   "offset": 2174,
+   "ptr": [
+    478
+   ],
+   "jp": "‥‥‥ここより先「ゲルシア樹海」",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_0008b0",
+   "offset": 2224,
+   "ptr": [
+    486
+   ],
+   "jp": "遭難したくなければ、ただちに帰ること",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_0008e8",
+   "offset": 2280,
+   "ptr": [
+    544
+   ],
+   "jp": "こっちにも、いっぱいあるよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000914",
+   "offset": 2324,
+   "ptr": [
+    552
+   ],
+   "jp": "えーっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_00092a",
+   "offset": 2346,
+   "ptr": [
+    610
+   ],
+   "jp": "「私は、宝探しで人生を棒に振りました」",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000964",
+   "offset": 2404,
+   "ptr": [
+    618
+   ],
+   "jp": "「早まるな、死んだらお金は使えない」",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_00099c",
+   "offset": 2460,
+   "ptr": [
+    646
+   ],
+   "jp": "うわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_0009ac",
+   "offset": 2476,
+   "ptr": [
+    710
+   ],
+   "jp": "なんていうか、入りづらい場所だな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_0009de",
+   "offset": 2526,
+   "ptr": [
+    730
+   ],
+   "jp": "なんていうか、入りづらい場所だね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000a10",
+   "offset": 2576,
+   "ptr": [
+    778
+   ],
+   "jp": "噂で聞いたことがあるわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000a32",
+   "offset": 2610,
+   "ptr": [
+    786
+   ],
+   "jp": "この森には、魔物たちの宝物があって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000a66",
+   "offset": 2662,
+   "ptr": [
+    802
+   ],
+   "jp": "それを狙って、一攫千金を夢見た人たちが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000aa0",
+   "offset": 2720,
+   "ptr": [
+    810
+   ],
+   "jp": "次々と行方不明になっているって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000ace",
+   "offset": 2766,
+   "ptr": [
+    868
+   ],
+   "jp": "成る程‥‥‥それで、ご覧の有り様？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000b02",
+   "offset": 2818,
+   "ptr": [
+    896
+   ],
+   "jp": "宝なんて、そう簡単に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000b22",
+   "offset": 2850,
+   "ptr": [
+    904
+   ],
+   "jp": "見つかるわけないのにな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000b44",
+   "offset": 2884,
+   "ptr": [
+    924
+   ],
+   "jp": "お宝なんて、そう簡単に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000b66",
+   "offset": 2918,
+   "ptr": [
+    932
+   ],
+   "jp": "見つかるわけないのになあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000b8c",
+   "offset": 2956,
+   "ptr": [
+    984
+   ],
+   "jp": "そもそも、魔物がいるとわかっていて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000bc0",
+   "offset": 3008,
+   "ptr": [
+    992
+   ],
+   "jp": "のこのこ入っていく神経がわかりません",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000bf8",
+   "offset": 3064,
+   "ptr": [
+    1028
+   ],
+   "jp": "でも、宝物があるんでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000c20",
+   "offset": 3104,
+   "ptr": [
+    1036
+   ],
+   "jp": "だったら、それも仕方がないような",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000c52",
+   "offset": 3154,
+   "ptr": [
+    1096
+   ],
+   "jp": "そんなものはないぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000c6e",
+   "offset": 3182,
+   "ptr": [
+    1144
+   ],
+   "jp": "え～っ！？　ウソっぱちなのぉ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000ca0",
+   "offset": 3232,
+   "ptr": [
+    1170
+   ],
+   "jp": "その噂とやらは、おそらくエサとなる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000cd4",
+   "offset": 3284,
+   "ptr": [
+    1178
+   ],
+   "jp": "人間を誘い出すための罠じゃろうて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000d06",
+   "offset": 3334,
+   "ptr": [
+    1194
+   ],
+   "jp": "ここは魔物の巣窟であり、魔①が現れる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000d3e",
+   "offset": 3390,
+   "ptr": [
+    1202
+   ],
+   "jp": "こともある、危険な場所なのだからな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000d72",
+   "offset": 3442,
+   "ptr": [
+    1262
+   ],
+   "jp": "魔①が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000d86",
+   "offset": 3462,
+   "ptr": [
+    1320
+   ],
+   "jp": "ハムのおじさん、自信満々だけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000db4",
+   "offset": 3508,
+   "ptr": [
+    1328
+   ],
+   "jp": "その根拠は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000dc8",
+   "offset": 3528,
+   "ptr": [
+    1364
+   ],
+   "jp": "故郷じゃからな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000de8",
+   "offset": 3560,
+   "ptr": [
+    1432
+   ],
+   "jp": "え！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000df2",
+   "offset": 3570,
+   "ptr": [
+    1504
+   ],
+   "jp": "それじゃあ、パストラムが、ティタニアの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000e2c",
+   "offset": 3628,
+   "ptr": [
+    1512
+   ],
+   "jp": "父さんと出会ったのは、ここなのか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000e64",
+   "offset": 3684,
+   "ptr": [
+    1532
+   ],
+   "jp": "じゃあ、パストラムさんが、ティタニアの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000e9e",
+   "offset": 3742,
+   "ptr": [
+    1540
+   ],
+   "jp": "パパと出会ったのは、ここなの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000ed0",
+   "offset": 3792,
+   "ptr": [
+    1574
+   ],
+   "jp": "そのとおり‥‥‥この森の奥深くには",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000f04",
+   "offset": 3844,
+   "ptr": [
+    1582
+   ],
+   "jp": "今もワシらの集落があるのだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000f30",
+   "offset": 3888,
+   "ptr": [
+    1598
+   ],
+   "jp": "女や子供といった、戦うことの不得手な者",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000f6a",
+   "offset": 3946,
+   "ptr": [
+    1606
+   ],
+   "jp": "たちが、ひっそりと暮らしておる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000f98",
+   "offset": 3992,
+   "ptr": [
+    1664
+   ],
+   "jp": "なるほどのう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000fb4",
+   "offset": 4020,
+   "ptr": [
+    1714
+   ],
+   "jp": "たしかに、この樹海には貴重な薬草が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_000fe8",
+   "offset": 4072,
+   "ptr": [
+    1722
+   ],
+   "jp": "繁殖していると聞いたことがあります",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_00101c",
+   "offset": 4124,
+   "ptr": [
+    1750
+   ],
+   "jp": "でもまさか、父がこんな危険な場所まで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_001054",
+   "offset": 4180,
+   "ptr": [
+    1758
+   ],
+   "jp": "単独で踏み入っていたなんて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_001086",
+   "offset": 4230,
+   "ptr": [
+    1796
+   ],
+   "jp": "無謀‥‥‥というよりも、それだけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_0010b8",
+   "offset": 4280,
+   "ptr": [
+    1804
+   ],
+   "jp": "熱心なお医者さまだったんでしょうね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_0010ec",
+   "offset": 4332,
+   "ptr": [
+    1820
+   ],
+   "jp": "同じ技術職として、気持ちはわかるし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_001120",
+   "offset": 4384,
+   "ptr": [
+    1828
+   ],
+   "jp": "むしろ、尊敬もするわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_001140",
+   "offset": 4416,
+   "ptr": [
+    1844
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_001154",
+   "offset": 4436,
+   "ptr": [
+    1894
+   ],
+   "jp": "私たちも同じですね　「宝珠」を探すため",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_00118e",
+   "offset": 4494,
+   "ptr": [
+    1902
+   ],
+   "jp": "あえて踏み込まねばならないのですし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_0011c2",
+   "offset": 4546,
+   "ptr": [
+    1938
+   ],
+   "jp": "心配は無用だ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_0011d6",
+   "offset": 4566,
+   "ptr": [
+    1946
+   ],
+   "jp": "ワシらが水先案内人になってやろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_001208",
+   "offset": 4616,
+   "ptr": [
+    2016
+   ],
+   "jp": "ああ、よろしく頼む",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm471_001224",
+   "offset": 4644,
+   "ptr": [
+    2036
+   ],
+   "jp": "うん、よろしくね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

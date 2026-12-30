@@ -1,0 +1,811 @@
+{
+ "sources": [
+  "00.DAT[215]"
+ ],
+ "pool": 4166,
+ "entries": [
+  {
+   "id": "vm215_001048",
+   "offset": 4168,
+   "ptr": [
+    2444
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001074",
+   "offset": 4212,
+   "ptr": [
+    2472
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0010a2",
+   "offset": 4258,
+   "ptr": [
+    2500
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0010c8",
+   "offset": 4296,
+   "ptr": [
+    2528
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0010f6",
+   "offset": 4342,
+   "ptr": [
+    2558
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001124",
+   "offset": 4388,
+   "ptr": [
+    2588
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_00114a",
+   "offset": 4426,
+   "ptr": [
+    2618
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001178",
+   "offset": 4472,
+   "ptr": [
+    2782
+   ],
+   "jp": "あわわわっ！？　ゆっ、勇者さまっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0011b0",
+   "offset": 4528,
+   "ptr": [
+    2804
+   ],
+   "jp": "‥‥‥なんで、そんなとこに隠れてるんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0011ee",
+   "offset": 4590,
+   "ptr": [
+    2836
+   ],
+   "jp": "の、のぞいちゃダメぇっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001216",
+   "offset": 4630,
+   "ptr": [
+    2858
+   ],
+   "jp": "あ、もしかして着替え中だったのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_00124a",
+   "offset": 4682,
+   "ptr": [
+    2866
+   ],
+   "jp": "ノックはしたんだけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001272",
+   "offset": 4722,
+   "ptr": [
+    2898
+   ],
+   "jp": "そ、そうじゃないんですっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_00129e",
+   "offset": 4766,
+   "ptr": [
+    2906
+   ],
+   "jp": "えっと、えっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0012be",
+   "offset": 4798,
+   "ptr": [
+    2938
+   ],
+   "jp": "ちゃんと出てきますから、その‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0012f2",
+   "offset": 4850,
+   "ptr": [
+    2946
+   ],
+   "jp": "絶対に、笑ったりしないでくださいね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_00132a",
+   "offset": 4906,
+   "ptr": [
+    2968
+   ],
+   "jp": "わ、わかった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001346",
+   "offset": 4934,
+   "ptr": [
+    3022
+   ],
+   "jp": "？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001350",
+   "offset": 4944,
+   "ptr": [
+    3044
+   ],
+   "jp": "ああっ、やっぱり見てるぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001382",
+   "offset": 4994,
+   "ptr": [
+    3052
+   ],
+   "jp": "見られちゃってるぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0013aa",
+   "offset": 5034,
+   "ptr": [
+    3074
+   ],
+   "jp": "いや、別に見られて恥じるような部分",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0013de",
+   "offset": 5086,
+   "ptr": [
+    3082
+   ],
+   "jp": "なんて、皆無に見えるんだが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001410",
+   "offset": 5136,
+   "ptr": [
+    3114
+   ],
+   "jp": "そんなはずがないですっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001438",
+   "offset": 5176,
+   "ptr": [
+    3122
+   ],
+   "jp": "絶対にバレてるはずなんですぅっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_00146c",
+   "offset": 5228,
+   "ptr": [
+    3144
+   ],
+   "jp": "他のみんなと比べて、絶対に私だけが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0014a0",
+   "offset": 5280,
+   "ptr": [
+    3152
+   ],
+   "jp": "ぽっちゃりさんなはずなんですぅ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0014da",
+   "offset": 5338,
+   "ptr": [
+    3174
+   ],
+   "jp": "‥‥‥は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0014ea",
+   "offset": 5354,
+   "ptr": [
+    3234
+   ],
+   "jp": "キュプラさんに服を作ってもらうために",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001522",
+   "offset": 5410,
+   "ptr": [
+    3242
+   ],
+   "jp": "採寸をした時‥‥‥気づいちゃったんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_00155c",
+   "offset": 5468,
+   "ptr": [
+    3264
+   ],
+   "jp": "私、絶対に太ってるんです！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001584",
+   "offset": 5508,
+   "ptr": [
+    3272
+   ],
+   "jp": "特に下半身なんて最悪なんですっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0015b6",
+   "offset": 5558,
+   "ptr": [
+    3294
+   ],
+   "jp": "いや、そんなことないだろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0015de",
+   "offset": 5598,
+   "ptr": [
+    3316
+   ],
+   "jp": "パニーニャあたりと比べても、あんまり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001616",
+   "offset": 5654,
+   "ptr": [
+    3324
+   ],
+   "jp": "変わらないくらいじゃあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001642",
+   "offset": 5698,
+   "ptr": [
+    3356
+   ],
+   "jp": "バランスの問題なんですっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_00166a",
+   "offset": 5738,
+   "ptr": [
+    3378
+   ],
+   "jp": "パニーニャさんは手足も長くって、胸も",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0016a2",
+   "offset": 5794,
+   "ptr": [
+    3386
+   ],
+   "jp": "豊かで、非の打ち所がないもの‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0016d6",
+   "offset": 5846,
+   "ptr": [
+    3408
+   ],
+   "jp": "でも、太ってるってほどじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001708",
+   "offset": 5896,
+   "ptr": [
+    3450
+   ],
+   "jp": "太ってます！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_00171c",
+   "offset": 5916,
+   "ptr": [
+    3482
+   ],
+   "jp": "完璧なスタイルのパニーニャさんも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_00174e",
+   "offset": 5966,
+   "ptr": [
+    3490
+   ],
+   "jp": "スレンダー薫華さんも、いいバランスで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001786",
+   "offset": 6022,
+   "ptr": [
+    3512
+   ],
+   "jp": "私みたいに、お尻だけ大きいなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0017b8",
+   "offset": 6072,
+   "ptr": [
+    3520
+   ],
+   "jp": "みっともない体型じゃないんですっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0017ea",
+   "offset": 6122,
+   "ptr": [
+    3542
+   ],
+   "jp": "おしっ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0017fe",
+   "offset": 6142,
+   "ptr": [
+    3556
+   ],
+   "jp": "（言われてみれば‥‥‥そんな気も‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_00183c",
+   "offset": 6204,
+   "ptr": [
+    3588
+   ],
+   "jp": "ほらぁ！？　やっぱり見てるぅ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001874",
+   "offset": 6260,
+   "ptr": [
+    3610
+   ],
+   "jp": "そりゃ、そんなこと言われたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0018a0",
+   "offset": 6304,
+   "ptr": [
+    3618
+   ],
+   "jp": "ついつい見ちゃうのも当然だって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0018d4",
+   "offset": 6356,
+   "ptr": [
+    3640
+   ],
+   "jp": "うううぅぅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0018ee",
+   "offset": 6382,
+   "ptr": [
+    3654
+   ],
+   "jp": "（これは相当、気にしてるなあ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001926",
+   "offset": 6438,
+   "ptr": [
+    3676
+   ],
+   "jp": "別にさ、お尻が大きめだっていっても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_00195a",
+   "offset": 6490,
+   "ptr": [
+    3684
+   ],
+   "jp": "みっともないってワケじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001988",
+   "offset": 6536,
+   "ptr": [
+    3716
+   ],
+   "jp": "大きめだってことは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0019ae",
+   "offset": 6574,
+   "ptr": [
+    3724
+   ],
+   "jp": "否定して、くれないんですね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_0019e0",
+   "offset": 6624,
+   "ptr": [
+    3738
+   ],
+   "jp": "（しまった！？　ヤブヘビだった！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001a18",
+   "offset": 6680,
+   "ptr": [
+    3760
+   ],
+   "jp": "決めました‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001a32",
+   "offset": 6706,
+   "ptr": [
+    3768
+   ],
+   "jp": "私、断固として決めちゃいましたよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001a64",
+   "offset": 6756,
+   "ptr": [
+    3800
+   ],
+   "jp": "アヒルちゃんみたいに、みっともない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001a98",
+   "offset": 6808,
+   "ptr": [
+    3808
+   ],
+   "jp": "おっきなお尻とはおさらばです‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001acc",
+   "offset": 6860,
+   "ptr": [
+    3830
+   ],
+   "jp": "ダイエット大作戦、始まりですっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001b00",
+   "offset": 6912,
+   "ptr": [
+    3852
+   ],
+   "jp": "お、おいっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001b16",
+   "offset": 6934,
+   "ptr": [
+    3874
+   ],
+   "jp": "見ててね、レイン‥‥‥私、絶対に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001b48",
+   "offset": 6984,
+   "ptr": [
+    3882
+   ],
+   "jp": "見栄えのいいお尻の女の子になるから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001b80",
+   "offset": 7040,
+   "ptr": [
+    3904
+   ],
+   "jp": "さっそく、ヒップアップの運動ですっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001bb8",
+   "offset": 7096,
+   "ptr": [
+    3912
+   ],
+   "jp": "ささ、出て行ってください！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001be0",
+   "offset": 7136,
+   "ptr": [
+    4012
+   ],
+   "jp": "やれやれ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001bf6",
+   "offset": 7158,
+   "ptr": [
+    4026
+   ],
+   "jp": "（言い出したらきかないのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001c1e",
+   "offset": 7198,
+   "ptr": [
+    4034
+   ],
+   "jp": "　昔のまんまだな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001c44",
+   "offset": 7236,
+   "ptr": [
+    4058
+   ],
+   "jp": "（‥‥‥っていうか、昔からファルシアって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001c82",
+   "offset": 7298,
+   "ptr": [
+    4066
+   ],
+   "jp": "　ああいう体型だったような‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001cb6",
+   "offset": 7350,
+   "ptr": [
+    4080
+   ],
+   "jp": "（よそう‥‥‥下手に指摘したら、ますます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001cf4",
+   "offset": 7412,
+   "ptr": [
+    4088
+   ],
+   "jp": "　ムキになるに決まってるしな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm215_001d2c",
+   "offset": 7468,
+   "ptr": [
+    4110
+   ],
+   "jp": "（頃合いを見て‥‥‥フォローしてやろう）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

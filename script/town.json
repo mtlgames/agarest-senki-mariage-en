@@ -1,0 +1,9357 @@
+{
+ "sources": [
+  "02.DAT[64][1]"
+ ],
+ "pool": 30244,
+ "entries": [
+  {
+   "id": "town_007624",
+   "offset": 30244,
+   "ptr": [
+    16
+   ],
+   "jp": "指定番号の会話はありません",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00764c",
+   "offset": 30284,
+   "ptr": [
+    288,
+    316,
+    372
+   ],
+   "jp": "元気な少年",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00765c",
+   "offset": 30300,
+   "ptr": [
+    296
+   ],
+   "jp": "ねえねえ、兄ちゃんたちって「勇者さま」",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007696",
+   "offset": 30358,
+   "ptr": [
+    300
+   ],
+   "jp": "なんでしょ！　すごーい！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0076bb",
+   "offset": 30395,
+   "ptr": [
+    324
+   ],
+   "jp": "勇者さまが魔物をやっつけてくれれば",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0076ef",
+   "offset": 30447,
+   "ptr": [
+    328
+   ],
+   "jp": "みんな安心してくらせるんだよね？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007720",
+   "offset": 30496,
+   "ptr": [
+    352
+   ],
+   "jp": "ああ、魔物なんてみんな俺たちがやっつけて",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00775d",
+   "offset": 30557,
+   "ptr": [
+    356
+   ],
+   "jp": "やるから‥‥‥心配しなくていいよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00778e",
+   "offset": 30606,
+   "ptr": [
+    380
+   ],
+   "jp": "うんっ！　ずっとみんなで応援してるからね！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0077ce",
+   "offset": 30670,
+   "ptr": [
+    384
+   ],
+   "jp": "がんばって！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0077e4",
+   "offset": 30692,
+   "ptr": [
+    568,
+    596,
+    624,
+    652,
+    680
+   ],
+   "jp": "親切な尼僧",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_0077f4",
+   "offset": 30708,
+   "ptr": [
+    576
+   ],
+   "jp": "「ヒールドロップ」はお持ちですか？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007828",
+   "offset": 30760,
+   "ptr": [
+    580
+   ],
+   "jp": "冒険には欠かせないアイテムなんですよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00785f",
+   "offset": 30815,
+   "ptr": [
+    604
+   ],
+   "jp": "ダンジョンでは「癒しの光」がある場所で",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007899",
+   "offset": 30873,
+   "ptr": [
+    608
+   ],
+   "jp": "○ボタンを押して「ヒールドロップ」を使うと",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0078d9",
+   "offset": 30937,
+   "ptr": [
+    632
+   ],
+   "jp": "全員のHPとMP、状態異常が回復いたします",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007911",
+   "offset": 30993,
+   "ptr": [
+    636
+   ],
+   "jp": "残念ながらGPは回復しませんが‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007944",
+   "offset": 31044,
+   "ptr": [
+    660
+   ],
+   "jp": "「ヒールドロップ」は、多少高価ですが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00797b",
+   "offset": 31099,
+   "ptr": [
+    664
+   ],
+   "jp": "どの街のショップでも販売しております",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0079b2",
+   "offset": 31154,
+   "ptr": [
+    688
+   ],
+   "jp": "ダンジョン探索の際には、いくつかお持ちに",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0079ef",
+   "offset": 31215,
+   "ptr": [
+    692
+   ],
+   "jp": "なることをおすすめいたしますわ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007a1d",
+   "offset": 31261,
+   "ptr": [
+    848,
+    876,
+    904,
+    932
+   ],
+   "jp": "農家のおじさん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_007a33",
+   "offset": 31283,
+   "ptr": [
+    856
+   ],
+   "jp": "うたたねの森にいるヌシさまのおかげか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007a6a",
+   "offset": 31338,
+   "ptr": [
+    860
+   ],
+   "jp": "街に魔物が近づくことなんてなかったのに",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007aa4",
+   "offset": 31396,
+   "ptr": [
+    884
+   ],
+   "jp": "最近は物騒になっちまってなぁ‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007ad8",
+   "offset": 31448,
+   "ptr": [
+    912
+   ],
+   "jp": "ウチのかわいいかわいい牛たちに",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007b06",
+   "offset": 31494,
+   "ptr": [
+    916
+   ],
+   "jp": "またもしものことがあったら‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007b37",
+   "offset": 31543,
+   "ptr": [
+    940
+   ],
+   "jp": "ああぁ！　考えるだけでおそろしい！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007b6e",
+   "offset": 31598,
+   "ptr": [
+    1128,
+    1156,
+    1184,
+    1212,
+    6448,
+    6476,
+    6504,
+    13728,
+    13756
+   ],
+   "jp": "神官",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_007b75",
+   "offset": 31605,
+   "ptr": [
+    1136
+   ],
+   "jp": "「①器」‥‥‥つまりあなた方の持つ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007ba9",
+   "offset": 31657,
+   "ptr": [
+    1140
+   ],
+   "jp": "「虹の剣」と「姫①の羽衣」は、",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007bd7",
+   "offset": 31703,
+   "ptr": [
+    1164
+   ],
+   "jp": "「神殿」で「強化」を行うことで、使い手に",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007c14",
+   "offset": 31764,
+   "ptr": [
+    1168
+   ],
+   "jp": "合った力を引き出していくことができます",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007c4e",
+   "offset": 31822,
+   "ptr": [
+    1192
+   ],
+   "jp": "そのためには、少しばかりの「素材」と",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007c85",
+   "offset": 31877,
+   "ptr": [
+    1196
+   ],
+   "jp": "「お布施」をいただくことになりますが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007cbc",
+   "offset": 31932,
+   "ptr": [
+    1220
+   ],
+   "jp": "魔物と戦うには必要不可欠なことです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007cf0",
+   "offset": 31984,
+   "ptr": [
+    1224
+   ],
+   "jp": "どうぞ、いつでも神殿をお訪ねください",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007d27",
+   "offset": 32039,
+   "ptr": [
+    1408,
+    1436,
+    1464,
+    1492
+   ],
+   "jp": "街の衛兵",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_007d34",
+   "offset": 32052,
+   "ptr": [
+    1416
+   ],
+   "jp": "魔物の中には、剣などの武器ではろくに",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007d6b",
+   "offset": 32107,
+   "ptr": [
+    1420
+   ],
+   "jp": "傷を負わせられないものもいるそうです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007da2",
+   "offset": 32162,
+   "ptr": [
+    1444
+   ],
+   "jp": "対抗するには、魔法の力が不可欠だとか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007dd9",
+   "offset": 32217,
+   "ptr": [
+    1448
+   ],
+   "jp": "どうかお忘れなきよう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007df8",
+   "offset": 32248,
+   "ptr": [
+    1472
+   ],
+   "jp": "我々には、魔物をかろうじて退けることは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007e32",
+   "offset": 32306,
+   "ptr": [
+    1476
+   ],
+   "jp": "できても、倒しきるだけの力はありません",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007e6c",
+   "offset": 32364,
+   "ptr": [
+    1500
+   ],
+   "jp": "魔物を滅することができるのは①器を携えた",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007ea9",
+   "offset": 32425,
+   "ptr": [
+    1504
+   ],
+   "jp": "勇者のみ‥‥‥あなた方だけが、頼りです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007ee3",
+   "offset": 32483,
+   "ptr": [
+    1688,
+    1716,
+    1744,
+    1772,
+    1800
+   ],
+   "jp": "考古学者・兄",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_007ef6",
+   "offset": 32502,
+   "ptr": [
+    1696
+   ],
+   "jp": "①器「姫①の羽衣」には、なかなか興味深い",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007f33",
+   "offset": 32563,
+   "ptr": [
+    1700
+   ],
+   "jp": "性質があるそうですね‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007f5b",
+   "offset": 32603,
+   "ptr": [
+    1724
+   ],
+   "jp": "勇者と乙女の心が通じ合うほどに、羽衣はその",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007f9b",
+   "offset": 32667,
+   "ptr": [
+    1728
+   ],
+   "jp": "姿形を神秘の魔力に変換することができる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_007fd5",
+   "offset": 32725,
+   "ptr": [
+    1752
+   ],
+   "jp": "そして、その鍵は「衣心念身の儀」という",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00800f",
+   "offset": 32783,
+   "ptr": [
+    1756
+   ],
+   "jp": "儀式にあるとか‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00802e",
+   "offset": 32814,
+   "ptr": [
+    1780
+   ],
+   "jp": "いったい、どんな儀式なのでしょう？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008062",
+   "offset": 32866,
+   "ptr": [
+    1784,
+    2036
+   ],
+   "jp": "見せては‥‥‥いただけませんよね",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008093",
+   "offset": 32915,
+   "ptr": [
+    1808,
+    2060
+   ],
+   "jp": "ああっ、気になって仕方がない‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0080c7",
+   "offset": 32967,
+   "ptr": [
+    1968,
+    1996,
+    2024,
+    2052
+   ],
+   "jp": "考古学者・弟",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_0080da",
+   "offset": 32986,
+   "ptr": [
+    1976
+   ],
+   "jp": "一度、神秘の魔力を解放して形を失った",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008111",
+   "offset": 33041,
+   "ptr": [
+    1980
+   ],
+   "jp": "「姫①の羽衣」は‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008133",
+   "offset": 33075,
+   "ptr": [
+    2004
+   ],
+   "jp": "心身共に、十分な休息をとらないと",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008164",
+   "offset": 33124,
+   "ptr": [
+    2008
+   ],
+   "jp": "元の姿に戻ることはないとか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00818c",
+   "offset": 33164,
+   "ptr": [
+    2032
+   ],
+   "jp": "いったい、どうなってしまうのでしょう？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0081c6",
+   "offset": 33222,
+   "ptr": [
+    2248,
+    2276,
+    2304,
+    2332
+   ],
+   "jp": "宿屋の女店主",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_0081d9",
+   "offset": 33241,
+   "ptr": [
+    2256
+   ],
+   "jp": "乙女のみなさんとの交流はうまくいって",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008210",
+   "offset": 33296,
+   "ptr": [
+    2260,
+    4500
+   ],
+   "jp": "おられますか？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008226",
+   "offset": 33318,
+   "ptr": [
+    2284
+   ],
+   "jp": "これから長い旅路をご一緒するんですから",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008260",
+   "offset": 33376,
+   "ptr": [
+    2288
+   ],
+   "jp": "じっくりお話しして、理解を深めないと！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00829a",
+   "offset": 33434,
+   "ptr": [
+    2312
+   ],
+   "jp": "乙女のみなさんも、きっと心待ちにして",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0082d1",
+   "offset": 33489,
+   "ptr": [
+    2316
+   ],
+   "jp": "いらっしゃると思いますよ③",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0082f9",
+   "offset": 33529,
+   "ptr": [
+    2340
+   ],
+   "jp": "さてさて、勇者さまのお好みのお嬢さまは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008333",
+   "offset": 33587,
+   "ptr": [
+    2344
+   ],
+   "jp": "どなたですか‥‥‥？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008352",
+   "offset": 33618,
+   "ptr": [
+    2528,
+    2556,
+    2584,
+    2612
+   ],
+   "jp": "元冒険者の老人",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_008368",
+   "offset": 33640,
+   "ptr": [
+    2536
+   ],
+   "jp": "行動順番が繋がっていても、うまく全員で",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0083a2",
+   "offset": 33698,
+   "ptr": [
+    2540
+   ],
+   "jp": "連携攻撃ができないときがありませぬか？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0083dc",
+   "offset": 33756,
+   "ptr": [
+    2564
+   ],
+   "jp": "それは、誰かのMPが足りなかったり、眠りや",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008418",
+   "offset": 33816,
+   "ptr": [
+    2568
+   ],
+   "jp": "封印の状態異常にかかっておるからなんですぞ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008458",
+   "offset": 33880,
+   "ptr": [
+    2592
+   ],
+   "jp": "常日頃から、仲間の状態を把握しておくことが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008498",
+   "offset": 33944,
+   "ptr": [
+    2596
+   ],
+   "jp": "重要、ということですな",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0084ba",
+   "offset": 33978,
+   "ptr": [
+    2620
+   ],
+   "jp": "ほっほっほ‥‥‥老兵の言葉",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0084e2",
+   "offset": 34018,
+   "ptr": [
+    2624
+   ],
+   "jp": "少しでもお役に立てましたかな？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008510",
+   "offset": 34064,
+   "ptr": [
+    2808,
+    2836,
+    2864,
+    8968,
+    8996,
+    9024,
+    9248,
+    9276,
+    9304
+   ],
+   "jp": "街の人々",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00851d",
+   "offset": 34077,
+   "ptr": [
+    2816
+   ],
+   "jp": "ねえねえ、聞いた？　今までずっと霧が深くて",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00855d",
+   "offset": 34141,
+   "ptr": [
+    2820
+   ],
+   "jp": "船も出せなかったっていう西の沖が‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008597",
+   "offset": 34199,
+   "ptr": [
+    2844
+   ],
+   "jp": "おう、最近たまに晴れたりするんだってな！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0085d4",
+   "offset": 34260,
+   "ptr": [
+    2848
+   ],
+   "jp": "しかも、霧の向こうには‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0085ff",
+   "offset": 34303,
+   "ptr": [
+    2872
+   ],
+   "jp": "「謎の島」が見えたとか見えないとか！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008636",
+   "offset": 34358,
+   "ptr": [
+    2876
+   ],
+   "jp": "今度晴れたら、船出してみるってうわさだよ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008676",
+   "offset": 34422,
+   "ptr": [
+    2900
+   ],
+   "jp": "（なぜだろう‥‥‥胸騒ぎがする）",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0086a7",
+   "offset": 34471,
+   "ptr": [
+    2928
+   ],
+   "jp": "（まるで、呼ばれているような‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0086db",
+   "offset": 34523,
+   "ptr": [
+    2932
+   ],
+   "jp": "　行かなければいけない、そんな気がする）",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008718",
+   "offset": 34584,
+   "ptr": [
+    3088,
+    3116,
+    3144,
+    3172,
+    3200
+   ],
+   "jp": "陽気な奥さん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00872b",
+   "offset": 34603,
+   "ptr": [
+    3096
+   ],
+   "jp": "魔装士キュプラさん",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008747",
+   "offset": 34631,
+   "ptr": [
+    3100
+   ],
+   "jp": "この街ではちょっとした有名人よ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008775",
+   "offset": 34677,
+   "ptr": [
+    3124
+   ],
+   "jp": "彼女のつくる衣装やアクセサリーは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0087a6",
+   "offset": 34726,
+   "ptr": [
+    3128
+   ],
+   "jp": "どれもキレイで魅力的でねぇ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0087ce",
+   "offset": 34766,
+   "ptr": [
+    3152
+   ],
+   "jp": "特に、上客相手にしか作らないといわれる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008808",
+   "offset": 34824,
+   "ptr": [
+    3156
+   ],
+   "jp": "高級下着があれば‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00882a",
+   "offset": 34858,
+   "ptr": [
+    3180
+   ],
+   "jp": "どんな男だって‥‥‥ウフフフフ♪",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00885b",
+   "offset": 34907,
+   "ptr": [
+    3184
+   ],
+   "jp": "ワタシも、もうちょっと若ければねぇ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00888f",
+   "offset": 34959,
+   "ptr": [
+    3208
+   ],
+   "jp": "なーんて、やだわぁ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0088ab",
+   "offset": 34987,
+   "ptr": [
+    3212
+   ],
+   "jp": "あははははは！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0088c1",
+   "offset": 35009,
+   "ptr": [
+    3368,
+    3396,
+    3424
+   ],
+   "jp": "収集家",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_0088cb",
+   "offset": 35019,
+   "ptr": [
+    3376
+   ],
+   "jp": "①器の強化やアイテムを作るのに、素材は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008905",
+   "offset": 35077,
+   "ptr": [
+    3380
+   ],
+   "jp": "あってもお金が足りなくて困ってらっしゃる？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008945",
+   "offset": 35141,
+   "ptr": [
+    3404
+   ],
+   "jp": "でしたら、魔物を倒して得た素材をワタクシの",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008985",
+   "offset": 35205,
+   "ptr": [
+    3408
+   ],
+   "jp": "店に持ってくることをオススメいたしますぞ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0089c2",
+   "offset": 35266,
+   "ptr": [
+    3432
+   ],
+   "jp": "厳正なお値段で買い取りいたしますよ～",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0089f9",
+   "offset": 35321,
+   "ptr": [
+    3436
+   ],
+   "jp": "強化や作成の足しになること、間違いなしです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008a39",
+   "offset": 35385,
+   "ptr": [
+    3648,
+    3676,
+    3704,
+    3732,
+    3760,
+    3788
+   ],
+   "jp": "丸顔の青年",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_008a49",
+   "offset": 35401,
+   "ptr": [
+    3656
+   ],
+   "jp": "「ラスタ・バレー」の先にある「メラクの街」",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008a89",
+   "offset": 35465,
+   "ptr": [
+    3660
+   ],
+   "jp": "は、新鮮な果物や珍しい食物が豊富なんです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008ac6",
+   "offset": 35526,
+   "ptr": [
+    3684
+   ],
+   "jp": "どれもこれもおいしいから、メラクの",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008afa",
+   "offset": 35578,
+   "ptr": [
+    3688
+   ],
+   "jp": "行商人が来るたびに買いあさっていたら",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008b31",
+   "offset": 35633,
+   "ptr": [
+    3712
+   ],
+   "jp": "お金と‥‥‥体重が‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008b56",
+   "offset": 35670,
+   "ptr": [
+    3740
+   ],
+   "jp": "橋がおちたり、ラスタ・バレーに魔物が",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008b8d",
+   "offset": 35725,
+   "ptr": [
+    3744
+   ],
+   "jp": "巣くうようになってしまって",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008bb5",
+   "offset": 35765,
+   "ptr": [
+    3768
+   ],
+   "jp": "行商人も困ってるみたいです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008bdd",
+   "offset": 35805,
+   "ptr": [
+    3772
+   ],
+   "jp": "僕の財布と体重には優しくなったんですが‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008c1d",
+   "offset": 35869,
+   "ptr": [
+    3796
+   ],
+   "jp": "やはり安心しておいしいものが食べられる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008c57",
+   "offset": 35927,
+   "ptr": [
+    3800
+   ],
+   "jp": "世の中の方が、幸せですよね",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008c7f",
+   "offset": 35967,
+   "ptr": [
+    3928,
+    3956
+   ],
+   "jp": "測量士",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_008c89",
+   "offset": 35977,
+   "ptr": [
+    3936
+   ],
+   "jp": "この街の南東にある「奈落の顎」は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008cba",
+   "offset": 36026,
+   "ptr": [
+    3940
+   ],
+   "jp": "地の奥深くへと続いているような洞窟で",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008cf1",
+   "offset": 36081,
+   "ptr": [
+    3964
+   ],
+   "jp": "大地の神秘が体験できるような場所ですよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008d2b",
+   "offset": 36139,
+   "ptr": [
+    3968
+   ],
+   "jp": "今では魔物の住処になってしまいましたが‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008d6b",
+   "offset": 36203,
+   "ptr": [
+    4208,
+    4236
+   ],
+   "jp": "物知りな老人",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_008d7e",
+   "offset": 36222,
+   "ptr": [
+    4216
+   ],
+   "jp": "「ラスタ・バレー」は、年中強い風が吹き荒ぶ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008dbe",
+   "offset": 36286,
+   "ptr": [
+    4220
+   ],
+   "jp": "大峡谷ですじゃ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008dd4",
+   "offset": 36308,
+   "ptr": [
+    4244
+   ],
+   "jp": "それ故か、風を操る魔物がたいそうおるそうな",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008e14",
+   "offset": 36372,
+   "ptr": [
+    4248
+   ],
+   "jp": "‥‥‥十分気を付けることですじゃ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008e45",
+   "offset": 36421,
+   "ptr": [
+    4488,
+    4516,
+    4544
+   ],
+   "jp": "宿屋の主人",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_008e55",
+   "offset": 36437,
+   "ptr": [
+    4496
+   ],
+   "jp": "乙女の皆さんとの交流は、うまくいって",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008e8c",
+   "offset": 36492,
+   "ptr": [
+    4524
+   ],
+   "jp": "場所が変われば、気分も変わる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008eb7",
+   "offset": 36535,
+   "ptr": [
+    4528
+   ],
+   "jp": "もし交流不足と感じるなら‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008ee5",
+   "offset": 36581,
+   "ptr": [
+    4552
+   ],
+   "jp": "以前のお宿に、また泊まってみたりするのも",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008f22",
+   "offset": 36642,
+   "ptr": [
+    4556
+   ],
+   "jp": "良いかも知れませんよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008f41",
+   "offset": 36673,
+   "ptr": [
+    4768,
+    4796,
+    4824,
+    4852
+   ],
+   "jp": "魔物博士",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_008f4e",
+   "offset": 36686,
+   "ptr": [
+    4776
+   ],
+   "jp": "ダンジョンに生息している魔物にも、属性の",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008f8b",
+   "offset": 36747,
+   "ptr": [
+    4780
+   ],
+   "jp": "偏向が見られるのはご存じかと思いますが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008fc5",
+   "offset": 36805,
+   "ptr": [
+    4804
+   ],
+   "jp": "時に、ダンジョンの属性とは真逆の属性を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_008fff",
+   "offset": 36863,
+   "ptr": [
+    4808
+   ],
+   "jp": "持つ個体が現れることが確認されています",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009039",
+   "offset": 36921,
+   "ptr": [
+    4832
+   ],
+   "jp": "運悪く出会えば、思わぬ痛手をくう危険が",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009073",
+   "offset": 36979,
+   "ptr": [
+    4836
+   ],
+   "jp": "ありますので、十分に気をつけてください",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0090ad",
+   "offset": 37037,
+   "ptr": [
+    4860
+   ],
+   "jp": "しかし‥‥‥なぜ相反する属性の魔物が現れる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0090ed",
+   "offset": 37101,
+   "ptr": [
+    4864
+   ],
+   "jp": "のか？　研究のしがいがあるテーマです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009124",
+   "offset": 37156,
+   "ptr": [
+    5048,
+    5076
+   ],
+   "jp": "魔物博士の助手",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00913a",
+   "offset": 37178,
+   "ptr": [
+    5056
+   ],
+   "jp": "魔物の中にも、味方をかばって防御するような",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00917a",
+   "offset": 37242,
+   "ptr": [
+    5060
+   ],
+   "jp": "やっかいな奴がいるんだよっ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0091a2",
+   "offset": 37282,
+   "ptr": [
+    5084
+   ],
+   "jp": "もしそんなのが出てきたら、魔法で先に",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0091d9",
+   "offset": 37337,
+   "ptr": [
+    5088
+   ],
+   "jp": "やっつけちゃうのがいいと思いまーす！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009210",
+   "offset": 37392,
+   "ptr": [
+    5328,
+    5356,
+    5384,
+    5412,
+    16248,
+    16276,
+    16304,
+    16332,
+    16360
+   ],
+   "jp": "ギルドの受付嬢",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_009226",
+   "offset": 37414,
+   "ptr": [
+    5336
+   ],
+   "jp": "街の皆様から寄せられた依頼の中には、道なき",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009266",
+   "offset": 37478,
+   "ptr": [
+    5340
+   ],
+   "jp": "道の先を目指さねばならないものもあります",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0092a3",
+   "offset": 37539,
+   "ptr": [
+    5364
+   ],
+   "jp": "そういった場合は、依頼を受けたうえで",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0092da",
+   "offset": 37594,
+   "ptr": [
+    5368
+   ],
+   "jp": "それらしいポイントを捜索してみましょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009314",
+   "offset": 37652,
+   "ptr": [
+    5392
+   ],
+   "jp": "近くのポイントまで行けば、新たな道を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00934b",
+   "offset": 37707,
+   "ptr": [
+    5396
+   ],
+   "jp": "発見できるはずです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009367",
+   "offset": 37735,
+   "ptr": [
+    5420
+   ],
+   "jp": "一度通ったポイントでも、再度訪れてみる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0093a1",
+   "offset": 37793,
+   "ptr": [
+    5424
+   ],
+   "jp": "ことをお勧めしますよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0093c0",
+   "offset": 37824,
+   "ptr": [
+    5608,
+    5636,
+    5664,
+    5692,
+    5720
+   ],
+   "jp": "放浪者",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_0093ca",
+   "offset": 37834,
+   "ptr": [
+    5616
+   ],
+   "jp": "毒の沼地、凍結した道、炎の噴き出した道",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009404",
+   "offset": 37892,
+   "ptr": [
+    5620
+   ],
+   "jp": "雷が流れる道‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009420",
+   "offset": 37920,
+   "ptr": [
+    5644
+   ],
+   "jp": "世の中には、普通の手段ではとうてい踏破",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00945a",
+   "offset": 37978,
+   "ptr": [
+    5648
+   ],
+   "jp": "できない道がある　だが‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009485",
+   "offset": 38021,
+   "ptr": [
+    5672
+   ],
+   "jp": "「①器」と呼ばれる物の中には、それをくぐり",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0094c5",
+   "offset": 38085,
+   "ptr": [
+    5676
+   ],
+   "jp": "抜ける能力を秘めているものもあるそうだ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0094ff",
+   "offset": 38143,
+   "ptr": [
+    5700
+   ],
+   "jp": "ふむ、では「①器」に秘められた能力を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009536",
+   "offset": 38198,
+   "ptr": [
+    5704
+   ],
+   "jp": "引き出すには‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009552",
+   "offset": 38226,
+   "ptr": [
+    5728
+   ],
+   "jp": "いや、「①器」など持たぬ俺には",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009580",
+   "offset": 38272,
+   "ptr": [
+    5732
+   ],
+   "jp": "関係のない話か‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00959f",
+   "offset": 38303,
+   "ptr": [
+    5888,
+    5916,
+    5944,
+    5972
+   ],
+   "jp": "知的な老人",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_0095af",
+   "offset": 38319,
+   "ptr": [
+    5896
+   ],
+   "jp": "あの砂漠の炎は、日々勢いを増すばかり",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0095e6",
+   "offset": 38374,
+   "ptr": [
+    5900
+   ],
+   "jp": "街の皆も不安がっておる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009608",
+   "offset": 38408,
+   "ptr": [
+    5924
+   ],
+   "jp": "‥‥‥「雨祈の雫」があれば、きっと",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00963c",
+   "offset": 38460,
+   "ptr": [
+    5928
+   ],
+   "jp": "あの炎も消せるじゃろうな",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009661",
+   "offset": 38497,
+   "ptr": [
+    5952
+   ],
+   "jp": "「メルネ湖沼」に安置されておったのじゃが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00969e",
+   "offset": 38558,
+   "ptr": [
+    5956
+   ],
+   "jp": "魔物がはびこる泥沼になってからは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0096cf",
+   "offset": 38607,
+   "ptr": [
+    5980
+   ],
+   "jp": "だれも近づけず、行方知れずとなっておる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009709",
+   "offset": 38665,
+   "ptr": [
+    5984
+   ],
+   "jp": "今、あれがあればのう‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009731",
+   "offset": 38705,
+   "ptr": [
+    6168,
+    6196,
+    6224
+   ],
+   "jp": "やつれた若者",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_009744",
+   "offset": 38724,
+   "ptr": [
+    6176
+   ],
+   "jp": "街を出て外を歩いていたら、気味の悪い",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00977b",
+   "offset": 38779,
+   "ptr": [
+    6180
+   ],
+   "jp": "かけ声が、かすかに聞こえてきたんだ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0097af",
+   "offset": 38831,
+   "ptr": [
+    6204
+   ],
+   "jp": "ブヒ～だのブハ～だの、何だかわかんないけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0097ef",
+   "offset": 38895,
+   "ptr": [
+    6208
+   ],
+   "jp": "変に気持ちがこもってるっていうか‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009829",
+   "offset": 38953,
+   "ptr": [
+    6232
+   ],
+   "jp": "幽霊とかだったらどうしよう‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00985a",
+   "offset": 39002,
+   "ptr": [
+    6236
+   ],
+   "jp": "ああ、こわいよ～",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009873",
+   "offset": 39027,
+   "ptr": [
+    6456
+   ],
+   "jp": "「①器」の強化は、順調に進んでおりますか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0098b0",
+   "offset": 39088,
+   "ptr": [
+    6460
+   ],
+   "jp": "勇者さま",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0098bd",
+   "offset": 39101,
+   "ptr": [
+    6484
+   ],
+   "jp": "鍛錬を怠らざれば、やがて壮烈なる「技」を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0098fa",
+   "offset": 39162,
+   "ptr": [
+    6488
+   ],
+   "jp": "生み出すこともございましょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009925",
+   "offset": 39205,
+   "ptr": [
+    6512
+   ],
+   "jp": "先を急がず、腰を据えて強化・鍛錬に精を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00995f",
+   "offset": 39263,
+   "ptr": [
+    6516
+   ],
+   "jp": "だしてみてはいかがですか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009984",
+   "offset": 39300,
+   "ptr": [
+    6728,
+    6756,
+    6784,
+    6812
+   ],
+   "jp": "生物学者",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_009991",
+   "offset": 39313,
+   "ptr": [
+    6736
+   ],
+   "jp": "「メルネ湖沼」は、大小無数の湖や沼",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0099c5",
+   "offset": 39365,
+   "ptr": [
+    6740
+   ],
+   "jp": "河川などが集まる広大な湿地帯です",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0099f6",
+   "offset": 39414,
+   "ptr": [
+    6764
+   ],
+   "jp": "珍しい水棲生物がいっぱい生息していて",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009a2d",
+   "offset": 39469,
+   "ptr": [
+    6768
+   ],
+   "jp": "僕にとっては楽園ですよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009a4f",
+   "offset": 39503,
+   "ptr": [
+    6792
+   ],
+   "jp": "新種の魚かと思ったら、魔物が出てきたときは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009a8f",
+   "offset": 39567,
+   "ptr": [
+    6796
+   ],
+   "jp": "さすがに肝が冷えましたが‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009abd",
+   "offset": 39613,
+   "ptr": [
+    6820
+   ],
+   "jp": "メルネ湖沼を訪れるときは、皆さんも十分に",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009afa",
+   "offset": 39674,
+   "ptr": [
+    6824
+   ],
+   "jp": "気を付けてください",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009b16",
+   "offset": 39702,
+   "ptr": [
+    7008,
+    7036,
+    7064,
+    7092
+   ],
+   "jp": "秘境探検家",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_009b26",
+   "offset": 39718,
+   "ptr": [
+    7016
+   ],
+   "jp": "「ズーラ砂漠」を越えるのは大変です",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009b5a",
+   "offset": 39770,
+   "ptr": [
+    7020
+   ],
+   "jp": "見渡す限りの砂、砂、砂‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009b85",
+   "offset": 39813,
+   "ptr": [
+    7044
+   ],
+   "jp": "炎があってもなくても、苦労することには",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009bbf",
+   "offset": 39871,
+   "ptr": [
+    7048
+   ],
+   "jp": "違いないんです　しかも‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009bea",
+   "offset": 39914,
+   "ptr": [
+    7072
+   ],
+   "jp": "砂中から飛び出してきたり、草に擬態してたり",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009c2a",
+   "offset": 39978,
+   "ptr": [
+    7076
+   ],
+   "jp": "する魔物も出るとあっては、危険きわまりない",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009c6a",
+   "offset": 40042,
+   "ptr": [
+    7100
+   ],
+   "jp": "砂漠に挑むなら、十分な装備を調えてから",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009ca4",
+   "offset": 40100,
+   "ptr": [
+    7104
+   ],
+   "jp": "向かうべきですよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009cbd",
+   "offset": 40125,
+   "ptr": [
+    7288,
+    7316,
+    7344,
+    7372,
+    7400
+   ],
+   "jp": "若い神父",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_009cca",
+   "offset": 40138,
+   "ptr": [
+    7296,
+    24936
+   ],
+   "jp": "イーリスさまが奉られている",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009cf2",
+   "offset": 40178,
+   "ptr": [
+    7300,
+    24940
+   ],
+   "jp": "ほこらをご存じですか？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009d14",
+   "offset": 40212,
+   "ptr": [
+    7324,
+    24964
+   ],
+   "jp": "ほこらは、この大陸のいろんな場所に",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009d48",
+   "offset": 40264,
+   "ptr": [
+    7328,
+    24968
+   ],
+   "jp": "存在しているそうですが‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009d73",
+   "offset": 40307,
+   "ptr": [
+    7352,
+    24992
+   ],
+   "jp": "魔物がはびこる今となっては、人が絶えて",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009dad",
+   "offset": 40365,
+   "ptr": [
+    7356,
+    24996
+   ],
+   "jp": "久しい場所もございましょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009dd5",
+   "offset": 40405,
+   "ptr": [
+    7380,
+    25020
+   ],
+   "jp": "もしもほこらを見かけたら、ぜひとも",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009e09",
+   "offset": 40457,
+   "ptr": [
+    7384,
+    25024
+   ],
+   "jp": "旅の無事をお祈りしてみてください",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009e3a",
+   "offset": 40506,
+   "ptr": [
+    7408,
+    25048
+   ],
+   "jp": "きっと、イーリスさまのご加護がありますよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009e77",
+   "offset": 40567,
+   "ptr": [
+    7568,
+    7596,
+    7624,
+    7652,
+    7680
+   ],
+   "jp": "まん丸なおばさん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_009e90",
+   "offset": 40592,
+   "ptr": [
+    7576
+   ],
+   "jp": "はあ～、朝市で目玉商品を買い逃しちゃった！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009ed0",
+   "offset": 40656,
+   "ptr": [
+    7580
+   ],
+   "jp": "でも、代わりに珍しい豆買っちゃったのよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009f0a",
+   "offset": 40714,
+   "ptr": [
+    7604
+   ],
+   "jp": "何でも、イーリス島から取り寄せた",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009f3b",
+   "offset": 40763,
+   "ptr": [
+    7608
+   ],
+   "jp": "貴重なものらしいんだけど‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009f69",
+   "offset": 40809,
+   "ptr": [
+    7632
+   ],
+   "jp": "どうみても腐ってるのよね",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009f8e",
+   "offset": 40846,
+   "ptr": [
+    7636
+   ],
+   "jp": "店主に文句言ってやったわよ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009fb9",
+   "offset": 40889,
+   "ptr": [
+    7660
+   ],
+   "jp": "でも「ナットウはこういうものなんです」って",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_009ff9",
+   "offset": 40953,
+   "ptr": [
+    7664
+   ],
+   "jp": "いうもんだから、とりあえず買ってみたの",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a033",
+   "offset": 41011,
+   "ptr": [
+    7688
+   ],
+   "jp": "食べてお腹壊したりしたら",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a058",
+   "offset": 41048,
+   "ptr": [
+    7692
+   ],
+   "jp": "また店主に文句言ってやるわ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a083",
+   "offset": 41091,
+   "ptr": [
+    7848,
+    7876,
+    7904,
+    7932,
+    8128,
+    8156,
+    8184,
+    8212,
+    8240
+   ],
+   "jp": "流浪の占い師",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a096",
+   "offset": 41110,
+   "ptr": [
+    7856
+   ],
+   "jp": "ああ、見える、見えます‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a0c1",
+   "offset": 41153,
+   "ptr": [
+    7884
+   ],
+   "jp": "三人の乙女が、清くあたたかな想いを",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a0f5",
+   "offset": 41205,
+   "ptr": [
+    7888
+   ],
+   "jp": "貴方へとそそぐ時‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a117",
+   "offset": 41239,
+   "ptr": [
+    7912
+   ],
+   "jp": "貴方の持つ「剣」は、さらなる輝きをもって",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a154",
+   "offset": 41300,
+   "ptr": [
+    7916
+   ],
+   "jp": "強き魔はらう力をあらわすでしょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a185",
+   "offset": 41349,
+   "ptr": [
+    7940
+   ],
+   "jp": "貴方は「勇者」　人の想いをうけとめてこそ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a1c2",
+   "offset": 41410,
+   "ptr": [
+    7944
+   ],
+   "jp": "強く優しく輝く虹となれるのです‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a1f9",
+   "offset": 41465,
+   "ptr": [
+    8136
+   ],
+   "jp": "「気付き、認め合い、確かめる」その想いは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a236",
+   "offset": 41526,
+   "ptr": [
+    8140
+   ],
+   "jp": "あなたがたの中に育まれていますか？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a26a",
+   "offset": 41578,
+   "ptr": [
+    8164
+   ],
+   "jp": "もしもまだ、その想いにはいたらないと",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a2a1",
+   "offset": 41633,
+   "ptr": [
+    8168
+   ],
+   "jp": "感じるのであれば",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a2ba",
+   "offset": 41658,
+   "ptr": [
+    8192
+   ],
+   "jp": "思い出して‥‥‥今まで歩んできた道を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a2f1",
+   "offset": 41713,
+   "ptr": [
+    8196
+   ],
+   "jp": "大切な人との想い出を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a310",
+   "offset": 41744,
+   "ptr": [
+    8220,
+    27540
+   ],
+   "jp": "これから想い出をつくることだってできるわ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a34d",
+   "offset": 41805,
+   "ptr": [
+    8224,
+    27544
+   ],
+   "jp": "そうして、「想い」が育ったとき",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a37b",
+   "offset": 41851,
+   "ptr": [
+    8248
+   ],
+   "jp": "あなたは一歩前進することができるの",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a3af",
+   "offset": 41903,
+   "ptr": [
+    8252
+   ],
+   "jp": "幸せになってね、勇者さま‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a3dd",
+   "offset": 41949,
+   "ptr": [
+    8408,
+    8436,
+    8464,
+    8492,
+    8520
+   ],
+   "jp": "老人",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a3e4",
+   "offset": 41956,
+   "ptr": [
+    8416
+   ],
+   "jp": "この街は、魔①も手を出せぬほどの",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a415",
+   "offset": 42005,
+   "ptr": [
+    8420
+   ],
+   "jp": "結界で守られておる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a431",
+   "offset": 42033,
+   "ptr": [
+    8444
+   ],
+   "jp": "何代も前の勇者さまが張ってくださった",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a468",
+   "offset": 42088,
+   "ptr": [
+    8448
+   ],
+   "jp": "結界だが、そう簡単に壊れたりはせんさ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a49f",
+   "offset": 42143,
+   "ptr": [
+    8472
+   ],
+   "jp": "しかし‥‥‥街に手出しできぬせいで",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a4d3",
+   "offset": 42195,
+   "ptr": [
+    8476
+   ],
+   "jp": "周辺には、常に魔物がうろついておる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a507",
+   "offset": 42247,
+   "ptr": [
+    8500
+   ],
+   "jp": "もしかしたらこの街の未来も‥‥‥と",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a53b",
+   "offset": 42299,
+   "ptr": [
+    8504
+   ],
+   "jp": "不安に思うこともあるよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a55d",
+   "offset": 42333,
+   "ptr": [
+    8528
+   ],
+   "jp": "孫たちには、安心して街の外にも出られる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a597",
+   "offset": 42391,
+   "ptr": [
+    8532
+   ],
+   "jp": "暮らしをさせてやりたいものだわい",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a5c8",
+   "offset": 42440,
+   "ptr": [
+    8688,
+    8716,
+    8744
+   ],
+   "jp": "不安な青年",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a5d8",
+   "offset": 42456,
+   "ptr": [
+    8696
+   ],
+   "jp": "最近、やたら地震が増えてるんだ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a606",
+   "offset": 42502,
+   "ptr": [
+    8700
+   ],
+   "jp": "しかも段々、揺れがひどくなってやがる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a63d",
+   "offset": 42557,
+   "ptr": [
+    8724
+   ],
+   "jp": "「怪盗シャッフル」とかいう、ふざけた",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a674",
+   "offset": 42612,
+   "ptr": [
+    8728
+   ],
+   "jp": "ヤツも出てくるようになったし",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a69f",
+   "offset": 42655,
+   "ptr": [
+    8752
+   ],
+   "jp": "まったく‥‥‥この街でいったい",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a6cd",
+   "offset": 42701,
+   "ptr": [
+    8756
+   ],
+   "jp": "何が起きてるっていうんだよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a6f5",
+   "offset": 42741,
+   "ptr": [
+    8976
+   ],
+   "jp": "「怪盗シャッフル」‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a71a",
+   "offset": 42778,
+   "ptr": [
+    8980
+   ],
+   "jp": "いったい何者なの‥‥‥？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a73f",
+   "offset": 42815,
+   "ptr": [
+    9004
+   ],
+   "jp": "宝の総額が気になりすぎて夜も眠れん！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a776",
+   "offset": 42870,
+   "ptr": [
+    9008
+   ],
+   "jp": "ええい、怪盗シャッフルめ！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a7a1",
+   "offset": 42913,
+   "ptr": [
+    9032
+   ],
+   "jp": "いや、それ怪盗のせいじゃないだろ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a7d2",
+   "offset": 42962,
+   "ptr": [
+    9256
+   ],
+   "jp": "「怪盗シャッフル」の正体が",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a7fa",
+   "offset": 43002,
+   "ptr": [
+    9260
+   ],
+   "jp": "あんな小さな妖精だったなんてねえ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a82b",
+   "offset": 43051,
+   "ptr": [
+    9284
+   ],
+   "jp": "病気の子供を助けるために健気にがんばってた",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a86b",
+   "offset": 43115,
+   "ptr": [
+    9288
+   ],
+   "jp": "らしいじゃねえか‥‥‥俺ぁ感動したね！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a8a5",
+   "offset": 43173,
+   "ptr": [
+    9312
+   ],
+   "jp": "ちゃんと改心したみたいだし",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a8cd",
+   "offset": 43213,
+   "ptr": [
+    9316
+   ],
+   "jp": "早くゆるしが出るといいわね",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a8f5",
+   "offset": 43253,
+   "ptr": [
+    9528,
+    9556,
+    9584
+   ],
+   "jp": "気象観測者",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a905",
+   "offset": 43269,
+   "ptr": [
+    9536
+   ],
+   "jp": "「ラウエア山」は、ご覧の通り典型的な活火山",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a945",
+   "offset": 43333,
+   "ptr": [
+    9540
+   ],
+   "jp": "ですから、毎日の観測が欠かせません",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a979",
+   "offset": 43385,
+   "ptr": [
+    9564
+   ],
+   "jp": "過酷な環境であることは言わずもがな、さらに",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a9b9",
+   "offset": 43449,
+   "ptr": [
+    9568
+   ],
+   "jp": "そこに適応した魔物も多く出現しますので",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00a9f3",
+   "offset": 43507,
+   "ptr": [
+    9592
+   ],
+   "jp": "近寄るには、それ相応の覚悟が必要ですよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00aa2d",
+   "offset": 43565,
+   "ptr": [
+    9808,
+    9836,
+    9864
+   ],
+   "jp": "警備隊長",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00aa3a",
+   "offset": 43578,
+   "ptr": [
+    9816
+   ],
+   "jp": "我々の街を助けていただいて",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00aa62",
+   "offset": 43618,
+   "ptr": [
+    9820
+   ],
+   "jp": "ありがとうございます",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00aa81",
+   "offset": 43649,
+   "ptr": [
+    9844
+   ],
+   "jp": "小さな地震は続いていますが、それもじきに",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00aabe",
+   "offset": 43710,
+   "ptr": [
+    9848
+   ],
+   "jp": "治まるでしょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00aad4",
+   "offset": 43732,
+   "ptr": [
+    9872
+   ],
+   "jp": "それでは、失礼いたします",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00aaf9",
+   "offset": 43769,
+   "ptr": [
+    9876
+   ],
+   "jp": "街の人たちの不安を静めねばいけませんので",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ab36",
+   "offset": 43830,
+   "ptr": [
+    9900
+   ],
+   "jp": "警備隊長さん",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ab49",
+   "offset": 43849,
+   "ptr": [
+    9904
+   ],
+   "jp": "しばらくは忙しそうだな‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ab74",
+   "offset": 43892,
+   "ptr": [
+    10088,
+    10116
+   ],
+   "jp": "食堂のお姉さん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ab8a",
+   "offset": 43914,
+   "ptr": [
+    10096
+   ],
+   "jp": "最近、砂漠がやけに静かじゃないですか？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00abc4",
+   "offset": 43972,
+   "ptr": [
+    10100
+   ],
+   "jp": "何かよくないことの前ぶれだったりして‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ac04",
+   "offset": 44036,
+   "ptr": [
+    10124
+   ],
+   "jp": "って、心配しすぎですよね",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ac29",
+   "offset": 44073,
+   "ptr": [
+    10128
+   ],
+   "jp": "なんか色々あって、疲れてるのかもです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ac60",
+   "offset": 44128,
+   "ptr": [
+    10368,
+    10396,
+    10424
+   ],
+   "jp": "若き神父",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ac6d",
+   "offset": 44141,
+   "ptr": [
+    10376,
+    26336
+   ],
+   "jp": "「堕ちたる聖域」は、魔物の手におちたとは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00acaa",
+   "offset": 44202,
+   "ptr": [
+    10380,
+    26340
+   ],
+   "jp": "いえ、その聖なる力を未だ失っておりません",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ace7",
+   "offset": 44263,
+   "ptr": [
+    10404,
+    26364
+   ],
+   "jp": "しかし、驚くべきことに、そこに住み着いた",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ad24",
+   "offset": 44324,
+   "ptr": [
+    10408,
+    26368
+   ],
+   "jp": "魔物もその環境に適応しているらしいのです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ad61",
+   "offset": 44385,
+   "ptr": [
+    10432,
+    26392
+   ],
+   "jp": "勇者さまにとって、手強い相手となるやも",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ad9b",
+   "offset": 44443,
+   "ptr": [
+    10436,
+    26396
+   ],
+   "jp": "しれません　どうかお気をつけて‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00add2",
+   "offset": 44498,
+   "ptr": [
+    10648,
+    10676,
+    10704
+   ],
+   "jp": "語り継ぐ老婆",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ade5",
+   "offset": 44517,
+   "ptr": [
+    10656
+   ],
+   "jp": "「怨望の玉座」は魔①の本拠地だけあって",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ae1f",
+   "offset": 44575,
+   "ptr": [
+    10660
+   ],
+   "jp": "「闇」の力に満ちておる‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ae4a",
+   "offset": 44618,
+   "ptr": [
+    10684
+   ],
+   "jp": "勇者どのも、苦戦を強いられるかもしれませぬ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ae8a",
+   "offset": 44682,
+   "ptr": [
+    10688
+   ],
+   "jp": "逆に、あそこに住まう魔物どもにとっても",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00aec4",
+   "offset": 44740,
+   "ptr": [
+    10712
+   ],
+   "jp": "勇者どのらの「光」の力が苦手じゃ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00aef5",
+   "offset": 44789,
+   "ptr": [
+    10716
+   ],
+   "jp": "最後の決戦、決して気を抜かぬように",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00af29",
+   "offset": 44841,
+   "ptr": [
+    10928,
+    10956,
+    10984
+   ],
+   "jp": "教会のシスター",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00af3f",
+   "offset": 44863,
+   "ptr": [
+    10936
+   ],
+   "jp": "ペルチェさんは、この街の教会が責任をもって",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00af7f",
+   "offset": 44927,
+   "ptr": [
+    10940
+   ],
+   "jp": "お世話いたします",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00af98",
+   "offset": 44952,
+   "ptr": [
+    10964
+   ],
+   "jp": "ですから、勇者さまたちは安心して",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00afc9",
+   "offset": 45001,
+   "ptr": [
+    10968
+   ],
+   "jp": "使命をお果たしください",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00afeb",
+   "offset": 45035,
+   "ptr": [
+    10992
+   ],
+   "jp": "貴方たちに、神々のご加護が",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b013",
+   "offset": 45075,
+   "ptr": [
+    10996
+   ],
+   "jp": "あらんことを‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b02f",
+   "offset": 45103,
+   "ptr": [
+    11208,
+    11236
+   ],
+   "jp": "凄腕の女狩人",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b042",
+   "offset": 45122,
+   "ptr": [
+    11216
+   ],
+   "jp": "ねぇ、勇者さまたちはもう出会った？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b076",
+   "offset": 45174,
+   "ptr": [
+    11220
+   ],
+   "jp": "富をもたらすという金色の巨鳥に",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b0a4",
+   "offset": 45220,
+   "ptr": [
+    11244
+   ],
+   "jp": "どんな鳥なのかしら？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b0c3",
+   "offset": 45251,
+   "ptr": [
+    11248
+   ],
+   "jp": "きっと素敵な姿なんでしょうね、ふふっ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b0fa",
+   "offset": 45306,
+   "ptr": [
+    11488,
+    11516,
+    11544,
+    11572
+   ],
+   "jp": "屈強な兵士",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b10a",
+   "offset": 45322,
+   "ptr": [
+    11496
+   ],
+   "jp": "魔物の「属性をまとった大技」は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b138",
+   "offset": 45368,
+   "ptr": [
+    11500
+   ],
+   "jp": "耐性を高めることで対処できるのに対し",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b16f",
+   "offset": 45423,
+   "ptr": [
+    11524
+   ],
+   "jp": "「属性をまとわない大技」は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b197",
+   "offset": 45463,
+   "ptr": [
+    11528
+   ],
+   "jp": "耐性では対処することができませぬ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b1c8",
+   "offset": 45512,
+   "ptr": [
+    11552
+   ],
+   "jp": "そんな時は「ディフェンダースキル」を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b1ff",
+   "offset": 45567,
+   "ptr": [
+    11556
+   ],
+   "jp": "有効に使うべきでしょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b221",
+   "offset": 45601,
+   "ptr": [
+    11580
+   ],
+   "jp": "基本的なことだが‥‥‥ここにきて役に立つ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b25e",
+   "offset": 45662,
+   "ptr": [
+    11584
+   ],
+   "jp": "こともございましょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b27d",
+   "offset": 45693,
+   "ptr": [
+    11768,
+    11796,
+    11824,
+    11852
+   ],
+   "jp": "仲睦まじい夫婦",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b293",
+   "offset": 45715,
+   "ptr": [
+    11776
+   ],
+   "jp": "うふふふっ、パパ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b2ac",
+   "offset": 45740,
+   "ptr": [
+    11780
+   ],
+   "jp": "赤ちゃん、女の子でよかったわね～",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b2dd",
+   "offset": 45789,
+   "ptr": [
+    11804
+   ],
+   "jp": "あははは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b2ea",
+   "offset": 45802,
+   "ptr": [
+    11808
+   ],
+   "jp": "これもお参りとお供えのおかげかな？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b31e",
+   "offset": 45854,
+   "ptr": [
+    11832
+   ],
+   "jp": "そうね～",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b32b",
+   "offset": 45867,
+   "ptr": [
+    11836
+   ],
+   "jp": "ホント御利益があってよかったわ③",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b35c",
+   "offset": 45916,
+   "ptr": [
+    11860
+   ],
+   "jp": "わたしも、５人目まで男の子だったら",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b390",
+   "offset": 45968,
+   "ptr": [
+    11864
+   ],
+   "jp": "どうしようかと思ってたもの",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b3b8",
+   "offset": 46008,
+   "ptr": [
+    12048,
+    12076,
+    12104,
+    12132,
+    12160
+   ],
+   "jp": "元気なお姉さん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b3ce",
+   "offset": 46030,
+   "ptr": [
+    12056
+   ],
+   "jp": "さっき、女の子が「銀色の体につぶらな瞳で",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b40b",
+   "offset": 46091,
+   "ptr": [
+    12060
+   ],
+   "jp": "しゃべるクマのぬいぐるみ」を背負ってたの！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b44b",
+   "offset": 46155,
+   "ptr": [
+    12084
+   ],
+   "jp": "そのクマさん、どこで買ってきたの？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b47f",
+   "offset": 46207,
+   "ptr": [
+    12088
+   ],
+   "jp": "って聞いてみたら",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b498",
+   "offset": 46232,
+   "ptr": [
+    12112,
+    27260
+   ],
+   "jp": "「申し訳ございませんが、当機はご主人様の",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b4d5",
+   "offset": 46293,
+   "ptr": [
+    12116,
+    27264
+   ],
+   "jp": "　ためだけに存在する機体です」",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b503",
+   "offset": 46339,
+   "ptr": [
+    12140
+   ],
+   "jp": "って、見かけによらずナイスミドルな声で",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b53d",
+   "offset": 46397,
+   "ptr": [
+    12144,
+    27292
+   ],
+   "jp": "クマさんが返答してくれたの！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b56b",
+   "offset": 46443,
+   "ptr": [
+    12168
+   ],
+   "jp": "あぁ～ん！！　あのクマさん",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b593",
+   "offset": 46483,
+   "ptr": [
+    12172
+   ],
+   "jp": "ちょー欲し～～～～い！！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b5bb",
+   "offset": 46523,
+   "ptr": [
+    12328,
+    12356,
+    12384,
+    12412
+   ],
+   "jp": "ウェイトレスの娘",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b5d4",
+   "offset": 46548,
+   "ptr": [
+    12336
+   ],
+   "jp": "先代の勇者さまが魔①を倒してから、世界は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b611",
+   "offset": 46609,
+   "ptr": [
+    12340
+   ],
+   "jp": "ずっと平和だったんです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b633",
+   "offset": 46643,
+   "ptr": [
+    12364
+   ],
+   "jp": "強い魔物も現れることなく、街は活気で",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b66a",
+   "offset": 46698,
+   "ptr": [
+    12368
+   ],
+   "jp": "あふれてました　それなのに‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b69b",
+   "offset": 46747,
+   "ptr": [
+    12392
+   ],
+   "jp": "魔①がよみがえったと噂では聞いてましたけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b6db",
+   "offset": 46811,
+   "ptr": [
+    12396
+   ],
+   "jp": "まさか、この街が魔物に襲われるなんて‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b71b",
+   "offset": 46875,
+   "ptr": [
+    12420
+   ],
+   "jp": "これから、どうなっちゃうんでしょう‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b758",
+   "offset": 46936,
+   "ptr": [
+    12608,
+    12636,
+    12664,
+    12692,
+    12720
+   ],
+   "jp": "静かな青年",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b768",
+   "offset": 46952,
+   "ptr": [
+    12616
+   ],
+   "jp": "ここから少し西にある「虹織の神殿」を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b79f",
+   "offset": 47007,
+   "ptr": [
+    12620
+   ],
+   "jp": "ご存じですか？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b7b5",
+   "offset": 47029,
+   "ptr": [
+    12644
+   ],
+   "jp": "かつては、その神殿を詣でに来る人たちが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b7ef",
+   "offset": 47087,
+   "ptr": [
+    12648
+   ],
+   "jp": "いっぱいいて、この街も栄えていたそうですが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b82f",
+   "offset": 47151,
+   "ptr": [
+    12672
+   ],
+   "jp": "魔物のすみかになってしまってからは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b863",
+   "offset": 47203,
+   "ptr": [
+    12676
+   ],
+   "jp": "あまり人も来なくなり‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b88b",
+   "offset": 47243,
+   "ptr": [
+    12700
+   ],
+   "jp": "でも、勇者さまが魔物を退治してくださるなら",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b8cb",
+   "offset": 47307,
+   "ptr": [
+    12704
+   ],
+   "jp": "街に活気が戻る日も近いでしょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b8f9",
+   "offset": 47353,
+   "ptr": [
+    12728
+   ],
+   "jp": "ご武運を、お祈りしております！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b927",
+   "offset": 47399,
+   "ptr": [
+    12888,
+    12916,
+    12944
+   ],
+   "jp": "考古学者",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b934",
+   "offset": 47412,
+   "ptr": [
+    12896
+   ],
+   "jp": "おお、「虹織の神殿」へ向かうのですね！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b96e",
+   "offset": 47470,
+   "ptr": [
+    12900
+   ],
+   "jp": "羽衣を無事、繕い直すことができた暁には",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b9a8",
+   "offset": 47528,
+   "ptr": [
+    12924
+   ],
+   "jp": "羽衣は、現在の使い手である",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b9d0",
+   "offset": 47568,
+   "ptr": [
+    12928
+   ],
+   "jp": "乙女さまたちに最適化され‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00b9fe",
+   "offset": 47614,
+   "ptr": [
+    12952
+   ],
+   "jp": "更なる「強化」への道が示される",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ba2c",
+   "offset": 47660,
+   "ptr": [
+    12956
+   ],
+   "jp": "ことでしょう！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ba42",
+   "offset": 47682,
+   "ptr": [
+    13168,
+    13196,
+    13224,
+    13252
+   ],
+   "jp": "不機嫌なおばさん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ba5b",
+   "offset": 47707,
+   "ptr": [
+    13176
+   ],
+   "jp": "あーあ、世の中なんだか物騒になったねえ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ba95",
+   "offset": 47765,
+   "ptr": [
+    13180
+   ],
+   "jp": "強盗団なんてのまで出るようになっちゃって",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bad2",
+   "offset": 47826,
+   "ptr": [
+    13204
+   ],
+   "jp": "なんとか追い払って、「クリーユの森」に",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bb0c",
+   "offset": 47884,
+   "ptr": [
+    13208
+   ],
+   "jp": "逃げ込むところまでは見てたらしいけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bb43",
+   "offset": 47939,
+   "ptr": [
+    13232
+   ],
+   "jp": "森の中からブヒィ～ッって気持ち悪い声まで",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bb80",
+   "offset": 48000,
+   "ptr": [
+    13236
+   ],
+   "jp": "聞こえてきて、怖くなって逃げてきたってさ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bbbd",
+   "offset": 48061,
+   "ptr": [
+    13260
+   ],
+   "jp": "あーあ、やだやだ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bbd9",
+   "offset": 48089,
+   "ptr": [
+    13264
+   ],
+   "jp": "もとの平和な毎日が恋しいねえ‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bc0d",
+   "offset": 48141,
+   "ptr": [
+    13448,
+    13476
+   ],
+   "jp": "街役場の若者",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bc20",
+   "offset": 48160,
+   "ptr": [
+    13456
+   ],
+   "jp": "え、森が通行止め？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bc3c",
+   "offset": 48188,
+   "ptr": [
+    13460
+   ],
+   "jp": "聞いたことないですね‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bc64",
+   "offset": 48228,
+   "ptr": [
+    13484
+   ],
+   "jp": "まあ、強盗団だの、魔物だので",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bc8f",
+   "offset": 48271,
+   "ptr": [
+    13488
+   ],
+   "jp": "危ないことには変わりないと思いますけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bcc9",
+   "offset": 48329,
+   "ptr": [
+    13736
+   ],
+   "jp": "勇者さまの「虹の剣」は、本来の力を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bcfd",
+   "offset": 48381,
+   "ptr": [
+    13740
+   ],
+   "jp": "失っておられるご様子‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bd25",
+   "offset": 48421,
+   "ptr": [
+    13764
+   ],
+   "jp": "その力を取り戻すことができれば、剣は更なる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bd65",
+   "offset": 48485,
+   "ptr": [
+    13768
+   ],
+   "jp": "「強化」への道を指し示すことでしょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bd9c",
+   "offset": 48540,
+   "ptr": [
+    14008,
+    14036,
+    14064,
+    14092,
+    14288,
+    14316,
+    14344
+   ],
+   "jp": "屋台の土産商",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bdaf",
+   "offset": 48559,
+   "ptr": [
+    14016
+   ],
+   "jp": "おっ、そこで美女に囲まれてるお兄ちゃん！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bdec",
+   "offset": 48620,
+   "ptr": [
+    14020,
+    14300
+   ],
+   "jp": "魔物除けのお守り、いらないかい？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00be1d",
+   "offset": 48669,
+   "ptr": [
+    14044,
+    14324
+   ],
+   "jp": "御利益たーっぷりの、この",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00be42",
+   "offset": 48706,
+   "ptr": [
+    14048,
+    14328
+   ],
+   "jp": "「勇者さま印のお守り」さえあれば",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00be73",
+   "offset": 48755,
+   "ptr": [
+    14072,
+    14352
+   ],
+   "jp": "魔物がよりつかないのはもちろんのこと",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00beaa",
+   "offset": 48810,
+   "ptr": [
+    14076
+   ],
+   "jp": "さらにモテモテ！　家内安全間違いなし！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bee7",
+   "offset": 48871,
+   "ptr": [
+    14100
+   ],
+   "jp": "‥‥‥って、ありゃっ？　すみません",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bf1b",
+   "offset": 48923,
+   "ptr": [
+    14104
+   ],
+   "jp": "勇者さまご本人でしたか‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bf46",
+   "offset": 48966,
+   "ptr": [
+    14296
+   ],
+   "jp": "おっ、そこの美女揃いのお姉ちゃんたち！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bf80",
+   "offset": 49024,
+   "ptr": [
+    14356
+   ],
+   "jp": "恋愛成就に無病息災、安産祈願なんでもＯＫ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bfc0",
+   "offset": 49088,
+   "ptr": [
+    14380
+   ],
+   "jp": "あはは‥‥‥あたしに、そこまでの御利益は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00bffd",
+   "offset": 49149,
+   "ptr": [
+    14384
+   ],
+   "jp": "ないんじゃないかな‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c022",
+   "offset": 49186,
+   "ptr": [
+    14568,
+    14596,
+    14624
+   ],
+   "jp": "あやしい占い師",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c038",
+   "offset": 49208,
+   "ptr": [
+    14576
+   ],
+   "jp": "「虹織の神殿」へ行くのはよしなされ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c06c",
+   "offset": 49260,
+   "ptr": [
+    14580
+   ],
+   "jp": "あそこには、恐ろしい魔物がすみついておる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c0a9",
+   "offset": 49321,
+   "ptr": [
+    14604
+   ],
+   "jp": "聖地のひとつを、あのような様に変えて",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c0e0",
+   "offset": 49376,
+   "ptr": [
+    14608
+   ],
+   "jp": "しまったやつじゃ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c0f9",
+   "offset": 49401,
+   "ptr": [
+    14632
+   ],
+   "jp": "たとえ「虹の剣の勇者」であっても",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c12a",
+   "offset": 49450,
+   "ptr": [
+    14636
+   ],
+   "jp": "かなうかどうか‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c149",
+   "offset": 49481,
+   "ptr": [
+    14848,
+    14876,
+    14904
+   ],
+   "jp": "魔物の観察家",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c15c",
+   "offset": 49500,
+   "ptr": [
+    14856
+   ],
+   "jp": "「虹織の神殿」と「クリーユの森」の魔物たち",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c19c",
+   "offset": 49564,
+   "ptr": [
+    14860
+   ],
+   "jp": "の様子をこっそり観察してきたのだけどね",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c1d6",
+   "offset": 49622,
+   "ptr": [
+    14884
+   ],
+   "jp": "どうやら、他の地域に住み着いていた魔物が",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c213",
+   "offset": 49683,
+   "ptr": [
+    14888
+   ],
+   "jp": "節操なく集まっているようなのです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c244",
+   "offset": 49732,
+   "ptr": [
+    14912
+   ],
+   "jp": "さまざまな属性の魔物が混在しているみたい",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c281",
+   "offset": 49793,
+   "ptr": [
+    14916
+   ],
+   "jp": "だから、十分気を付けるようにね",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c2af",
+   "offset": 49839,
+   "ptr": [
+    15128,
+    15156,
+    15184,
+    15212
+   ],
+   "jp": "優しい瞳の神官",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c2c5",
+   "offset": 49861,
+   "ptr": [
+    15136
+   ],
+   "jp": "先代の勇者と乙女たちの、絆によって",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c2f9",
+   "offset": 49913,
+   "ptr": [
+    15140
+   ],
+   "jp": "生みだされた強力な「技」の数々は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c32a",
+   "offset": 49962,
+   "ptr": [
+    15164
+   ],
+   "jp": "残念ながら、たとえ「①器」を受け継いだ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c364",
+   "offset": 50020,
+   "ptr": [
+    15168
+   ],
+   "jp": "あなた方でも、扱うことはできないのです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c39e",
+   "offset": 50078,
+   "ptr": [
+    15192
+   ],
+   "jp": "その「技」は、先代たちの育んだ絆あっての",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c3db",
+   "offset": 50139,
+   "ptr": [
+    15196
+   ],
+   "jp": "もの‥‥‥先代だけの力なのですから",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c40f",
+   "offset": 50191,
+   "ptr": [
+    15220
+   ],
+   "jp": "ですから、今度はあなたたちが、自らの手で",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c44c",
+   "offset": 50252,
+   "ptr": [
+    15224
+   ],
+   "jp": "絆を育み、新たなる力を生みだすのですよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c486",
+   "offset": 50310,
+   "ptr": [
+    15408,
+    15436,
+    15464,
+    15492
+   ],
+   "jp": "街の女教師",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c496",
+   "offset": 50326,
+   "ptr": [
+    15416
+   ],
+   "jp": "この大陸には、イーリスさまを祀ったほこらが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c4d6",
+   "offset": 50390,
+   "ptr": [
+    15420
+   ],
+   "jp": "いくつもあると言われています",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c501",
+   "offset": 50433,
+   "ptr": [
+    15444
+   ],
+   "jp": "残念ながら、今では伝承が途絶えてしまい",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c53b",
+   "offset": 50491,
+   "ptr": [
+    15448
+   ],
+   "jp": "その正確な場所までは定かではありませんが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c578",
+   "offset": 50552,
+   "ptr": [
+    15472
+   ],
+   "jp": "もし、道中でほこらを見つけたならば",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c5ac",
+   "offset": 50604,
+   "ptr": [
+    15476
+   ],
+   "jp": "どうか祈りをお捧げください",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c5d4",
+   "offset": 50644,
+   "ptr": [
+    15500
+   ],
+   "jp": "きっと、イーリスさまのご加護を得られますよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c614",
+   "offset": 50708,
+   "ptr": [
+    15688,
+    15716,
+    15744,
+    15772
+   ],
+   "jp": "気弱な青年",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c624",
+   "offset": 50724,
+   "ptr": [
+    15696
+   ],
+   "jp": "この前、街の外を眺めていたら",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c64f",
+   "offset": 50767,
+   "ptr": [
+    15700
+   ],
+   "jp": "変な集団を見かけたんだ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c671",
+   "offset": 50801,
+   "ptr": [
+    15724
+   ],
+   "jp": "すっごくかわいい女の子を、変な格好の",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c6a8",
+   "offset": 50856,
+   "ptr": [
+    15728
+   ],
+   "jp": "小太りの男たちが取り囲んでて‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c6dc",
+   "offset": 50908,
+   "ptr": [
+    15752
+   ],
+   "jp": "訳の分からないかけ声で、笑ったり泣いたり",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c719",
+   "offset": 50969,
+   "ptr": [
+    15756
+   ],
+   "jp": "押し合いへし合い‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c73b",
+   "offset": 51003,
+   "ptr": [
+    15780
+   ],
+   "jp": "誰に言っても信じてくれないんだよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c76c",
+   "offset": 51052,
+   "ptr": [
+    15784
+   ],
+   "jp": "もしかして、俺、疲れてんのかな‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c7a3",
+   "offset": 51107,
+   "ptr": [
+    15968,
+    15996,
+    16024
+   ],
+   "jp": "寸胴な鍛冶職人",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c7b9",
+   "offset": 51129,
+   "ptr": [
+    15976
+   ],
+   "jp": "「ゲデヒト台地」は火山帯だけあって、良質な",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c7f9",
+   "offset": 51193,
+   "ptr": [
+    15980
+   ],
+   "jp": "鉱物と猛る炎とが、鍛冶にはうってつけでな",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c836",
+   "offset": 51254,
+   "ptr": [
+    16004
+   ],
+   "jp": "まあ重宝しとったんだが‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c861",
+   "offset": 51297,
+   "ptr": [
+    16008
+   ],
+   "jp": "魔物が現れたんで、商売あがったりだ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c898",
+   "offset": 51352,
+   "ptr": [
+    16032
+   ],
+   "jp": "派手に水でもぶっかけてやったら",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c8c6",
+   "offset": 51398,
+   "ptr": [
+    16036
+   ],
+   "jp": "魔物がいなくなったりせんかの‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c8fa",
+   "offset": 51450,
+   "ptr": [
+    16256
+   ],
+   "jp": "「ベルデ岩洞」は、その名の通り",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c928",
+   "offset": 51496,
+   "ptr": [
+    16260
+   ],
+   "jp": "巨大な岩山にできた洞穴です",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c950",
+   "offset": 51536,
+   "ptr": [
+    16284
+   ],
+   "jp": "昔、落盤事故が頻発したせいで",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c97b",
+   "offset": 51579,
+   "ptr": [
+    16288
+   ],
+   "jp": "現在は、一般の通行が禁止されています",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c9b2",
+   "offset": 51634,
+   "ptr": [
+    16312
+   ],
+   "jp": "資材の収集などのために立ち入ろうとする",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00c9ec",
+   "offset": 51692,
+   "ptr": [
+    16316
+   ],
+   "jp": "恐れ知らずの冒険者もいるそうですが‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ca29",
+   "offset": 51753,
+   "ptr": [
+    16340
+   ],
+   "jp": "地の底にうごめく魔物の群れに",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ca54",
+   "offset": 51796,
+   "ptr": [
+    16344
+   ],
+   "jp": "なすすべも無く逃げ帰ってくるとか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ca85",
+   "offset": 51845,
+   "ptr": [
+    16368
+   ],
+   "jp": "では、帰って来なかった者はどうなったのか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cac2",
+   "offset": 51906,
+   "ptr": [
+    16372
+   ],
+   "jp": "‥‥‥あまり考えたくありませんね",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00caf3",
+   "offset": 51955,
+   "ptr": [
+    16528,
+    16556,
+    16584,
+    16612,
+    16640
+   ],
+   "jp": "ギルドの案内役",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cb09",
+   "offset": 51977,
+   "ptr": [
+    16536
+   ],
+   "jp": "「ベルデ岩洞」のある、西の山の向こうには",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cb46",
+   "offset": 52038,
+   "ptr": [
+    16540
+   ],
+   "jp": "「ミザールの街」があるんですよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cb74",
+   "offset": 52084,
+   "ptr": [
+    16564
+   ],
+   "jp": "以前は、岩洞の南の山道から行くこともできた",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cbb4",
+   "offset": 52148,
+   "ptr": [
+    16568
+   ],
+   "jp": "んですけど、「槍氷連峰」からの寒波のせいで",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cbf4",
+   "offset": 52212,
+   "ptr": [
+    16592
+   ],
+   "jp": "今は、とても人が通れるような状況では",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cc2b",
+   "offset": 52267,
+   "ptr": [
+    16596
+   ],
+   "jp": "ないそうです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cc3e",
+   "offset": 52286,
+   "ptr": [
+    16620
+   ],
+   "jp": "え、北の海沿いのルートですか？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cc6c",
+   "offset": 52332,
+   "ptr": [
+    16624
+   ],
+   "jp": "冗談じゃありません！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cc8b",
+   "offset": 52363,
+   "ptr": [
+    16648
+   ],
+   "jp": "海には、比べものにならない位大きくて凶暴な",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cccb",
+   "offset": 52427,
+   "ptr": [
+    16652
+   ],
+   "jp": "魔物が出るんです！　誰も近づきませんよ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cd08",
+   "offset": 52488,
+   "ptr": [
+    16808,
+    16836,
+    16864,
+    16892
+   ],
+   "jp": "酒場のおばあちゃん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cd24",
+   "offset": 52516,
+   "ptr": [
+    16816
+   ],
+   "jp": "昔は、このあたりにもグリアーズの集落が",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cd5e",
+   "offset": 52574,
+   "ptr": [
+    16820
+   ],
+   "jp": "あってねえ‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cd77",
+   "offset": 52599,
+   "ptr": [
+    16844
+   ],
+   "jp": "気むずかしいところもあるけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cda2",
+   "offset": 52642,
+   "ptr": [
+    16848
+   ],
+   "jp": "気のいい人たちばかりで",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cdc4",
+   "offset": 52676,
+   "ptr": [
+    16872
+   ],
+   "jp": "週末になると、店はおおにぎわい！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cdf5",
+   "offset": 52725,
+   "ptr": [
+    16876
+   ],
+   "jp": "そりゃあ楽しかったわよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ce17",
+   "offset": 52759,
+   "ptr": [
+    16900
+   ],
+   "jp": "なつかしいわねえ‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ce39",
+   "offset": 52793,
+   "ptr": [
+    17088,
+    17116,
+    17144,
+    17172
+   ],
+   "jp": "元気な男の子",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ce4c",
+   "offset": 52812,
+   "ptr": [
+    17096
+   ],
+   "jp": "壊れちゃったオレのおもちゃ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ce74",
+   "offset": 52852,
+   "ptr": [
+    17100
+   ],
+   "jp": "ネルスの兄ちゃんが直してくれたんだ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cea8",
+   "offset": 52904,
+   "ptr": [
+    17124
+   ],
+   "jp": "ネルスってスゲーんだな！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cecd",
+   "offset": 52941,
+   "ptr": [
+    17128
+   ],
+   "jp": "もう直らないってあきらめてたのに",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cefe",
+   "offset": 52990,
+   "ptr": [
+    17152
+   ],
+   "jp": "まったく元通りどころか、前よりずっと",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cf35",
+   "offset": 53045,
+   "ptr": [
+    17156
+   ],
+   "jp": "カッコよくなってんだぜ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cf5a",
+   "offset": 53082,
+   "ptr": [
+    17180
+   ],
+   "jp": "ネルスとかグリアーズに弟子入りしたら",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cf91",
+   "offset": 53137,
+   "ptr": [
+    17184
+   ],
+   "jp": "オレもあんなこと、できるのかな？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cfc2",
+   "offset": 53186,
+   "ptr": [
+    17368,
+    17396,
+    17424,
+    17452,
+    17648,
+    17676
+   ],
+   "jp": "街の代表",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00cfcf",
+   "offset": 53199,
+   "ptr": [
+    17376
+   ],
+   "jp": "ミザールの街はこのところ、槍氷連峰からの",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d00c",
+   "offset": 53260,
+   "ptr": [
+    17380
+   ],
+   "jp": "寒波の被害がひどく、大変困っております",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d046",
+   "offset": 53318,
+   "ptr": [
+    17404
+   ],
+   "jp": "流通も滞り、作物も不作続き‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d077",
+   "offset": 53367,
+   "ptr": [
+    17408
+   ],
+   "jp": "蓄えでどうにかやりくりしていますが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d0ab",
+   "offset": 53419,
+   "ptr": [
+    17432
+   ],
+   "jp": "それも限界寸前‥‥‥街の人々の間では",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d0e2",
+   "offset": 53474,
+   "ptr": [
+    17436
+   ],
+   "jp": "槍氷連峰に魔物でも住み着いたのではと",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d119",
+   "offset": 53529,
+   "ptr": [
+    17460
+   ],
+   "jp": "不安がる声も出てきております",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d144",
+   "offset": 53572,
+   "ptr": [
+    17464
+   ],
+   "jp": "ああ、どうしたものか‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d16c",
+   "offset": 53612,
+   "ptr": [
+    17656
+   ],
+   "jp": "やはり、ただの異常気象ではなかったのですね",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d1ac",
+   "offset": 53676,
+   "ptr": [
+    17660
+   ],
+   "jp": "これで街の皆も不安から解放されるでしょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d1e9",
+   "offset": 53737,
+   "ptr": [
+    17684
+   ],
+   "jp": "ミザールの街を救ってくださって",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d217",
+   "offset": 53783,
+   "ptr": [
+    17688
+   ],
+   "jp": "本当にありがとうございます、勇者さま！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d251",
+   "offset": 53841,
+   "ptr": [
+    17928,
+    17956,
+    17984,
+    18012
+   ],
+   "jp": "悲しい目のお爺さん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d26d",
+   "offset": 53869,
+   "ptr": [
+    17936
+   ],
+   "jp": "この街にあった、アルマナの治療院は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d2a1",
+   "offset": 53921,
+   "ptr": [
+    17940
+   ],
+   "jp": "魔物にめちゃくちゃにされてしまったんじゃ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d2de",
+   "offset": 53982,
+   "ptr": [
+    17964
+   ],
+   "jp": "そいつは、東へ向かって逃げていったきり",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d318",
+   "offset": 54040,
+   "ptr": [
+    17968
+   ],
+   "jp": "今も行方がしれん‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d33a",
+   "offset": 54074,
+   "ptr": [
+    17992
+   ],
+   "jp": "２０年も前の話じゃが、いまだに忘れられん",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d377",
+   "offset": 54135,
+   "ptr": [
+    17996
+   ],
+   "jp": "あの邪悪に光る羽根、大きく紅い瞳‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d3b1",
+   "offset": 54193,
+   "ptr": [
+    18020
+   ],
+   "jp": "誰か、見つけ出して仇をとってくれんかのう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d3ee",
+   "offset": 54254,
+   "ptr": [
+    18208,
+    18236,
+    18264,
+    18292
+   ],
+   "jp": "大人びた男の子",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d404",
+   "offset": 54276,
+   "ptr": [
+    18216
+   ],
+   "jp": "最近ボクたちの間で、はやってるんです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d43b",
+   "offset": 54331,
+   "ptr": [
+    18220
+   ],
+   "jp": "ツボ押し健康法",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d451",
+   "offset": 54353,
+   "ptr": [
+    18244
+   ],
+   "jp": "学校が終わった後って、目や腰が疲れてるから",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d491",
+   "offset": 54417,
+   "ptr": [
+    18248
+   ],
+   "jp": "ここを、こう‥‥‥グッと‥‥‥！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d4c5",
+   "offset": 54469,
+   "ptr": [
+    18272
+   ],
+   "jp": "はあ‥‥‥やっぱり気持ちいい③",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d4f3",
+   "offset": 54515,
+   "ptr": [
+    18300
+   ],
+   "jp": "哀れみの目で見ないでください",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d51e",
+   "offset": 54558,
+   "ptr": [
+    18304
+   ],
+   "jp": "子供だって、いろいろ大変なんですよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d552",
+   "offset": 54610,
+   "ptr": [
+    18496
+   ],
+   "jp": "う～ん！　この街の図書館は大きいわねぇ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d58c",
+   "offset": 54668,
+   "ptr": [
+    18500
+   ],
+   "jp": "いろんな文献をあさりたくなっちゃうわ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d5c6",
+   "offset": 54726,
+   "ptr": [
+    18524
+   ],
+   "jp": "①器に関する書物も豊富だし、いくら時間が",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d603",
+   "offset": 54787,
+   "ptr": [
+    18528
+   ],
+   "jp": "あっても足りないくらいよ～",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d62b",
+   "offset": 54827,
+   "ptr": [
+    18552
+   ],
+   "jp": "もぉ、しばらくこの街に滞在したく",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d65c",
+   "offset": 54876,
+   "ptr": [
+    18556
+   ],
+   "jp": "なっちゃったわ～",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d675",
+   "offset": 54901,
+   "ptr": [
+    18768,
+    18796,
+    18824
+   ],
+   "jp": "登山家",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d67f",
+   "offset": 54911,
+   "ptr": [
+    18776
+   ],
+   "jp": "「槍氷連峰」は、登山家にとっては",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d6b0",
+   "offset": 54960,
+   "ptr": [
+    18780
+   ],
+   "jp": "挑戦しがいのある雪山さ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d6d2",
+   "offset": 54994,
+   "ptr": [
+    18804
+   ],
+   "jp": "だが、ここ最近はあまりにも天候が不安定で",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d70f",
+   "offset": 55055,
+   "ptr": [
+    18808
+   ],
+   "jp": "挑戦するのをためらってた　そのうえ‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d74c",
+   "offset": 55116,
+   "ptr": [
+    18832
+   ],
+   "jp": "魔物まで出るようになったとあっては",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d780",
+   "offset": 55168,
+   "ptr": [
+    18836
+   ],
+   "jp": "当分、実現はできそうにないな‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d7b4",
+   "offset": 55220,
+   "ptr": [
+    19048,
+    19076,
+    19104,
+    19132,
+    19160
+   ],
+   "jp": "山岳案内人",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d7c4",
+   "offset": 55236,
+   "ptr": [
+    19056
+   ],
+   "jp": "ミザールの西にある険しい峡谷は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d7f2",
+   "offset": 55282,
+   "ptr": [
+    19060
+   ],
+   "jp": "「星の岩棚」と呼ばれとります",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d81d",
+   "offset": 55325,
+   "ptr": [
+    19084
+   ],
+   "jp": "時折吹き荒ぶ突風に、昔の旅人や行商人は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d857",
+   "offset": 55383,
+   "ptr": [
+    19088
+   ],
+   "jp": "たいそう苦労したそうで",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d879",
+   "offset": 55417,
+   "ptr": [
+    19112
+   ],
+   "jp": "風を操る魔物がいて、人の入山を拒んどるんだ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d8b9",
+   "offset": 55481,
+   "ptr": [
+    19116
+   ],
+   "jp": "なんて噂もあったらしいです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d8e1",
+   "offset": 55521,
+   "ptr": [
+    19140
+   ],
+   "jp": "今では、わざわざその道を通りたがる者も",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d91b",
+   "offset": 55579,
+   "ptr": [
+    19144
+   ],
+   "jp": "おらんですが‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d937",
+   "offset": 55607,
+   "ptr": [
+    19168
+   ],
+   "jp": "その向こうにあるという「メラクの街」には",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d974",
+   "offset": 55668,
+   "ptr": [
+    19172
+   ],
+   "jp": "一度行ってみたいもんです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d999",
+   "offset": 55705,
+   "ptr": [
+    19328,
+    19356,
+    19384
+   ],
+   "jp": "隻眼の剣士",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d9a9",
+   "offset": 55721,
+   "ptr": [
+    19336
+   ],
+   "jp": "世界のどこかに、選ばれし強者のみが到達",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00d9e3",
+   "offset": 55779,
+   "ptr": [
+    19340
+   ],
+   "jp": "できる塔がある、という伝説を聞いた",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00da17",
+   "offset": 55831,
+   "ptr": [
+    19364
+   ],
+   "jp": "俺もいつか、その塔に辿り着けるくらい",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00da4e",
+   "offset": 55886,
+   "ptr": [
+    19368
+   ],
+   "jp": "強くなってみせるさ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00da6a",
+   "offset": 55914,
+   "ptr": [
+    19392
+   ],
+   "jp": "が、しかし‥‥‥そもそも「勇者」でないと",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00daa7",
+   "offset": 55975,
+   "ptr": [
+    19396
+   ],
+   "jp": "ダメだったりしないだろうか‥‥‥心配だ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dae1",
+   "offset": 56033,
+   "ptr": [
+    19608,
+    19636,
+    19664,
+    19692
+   ],
+   "jp": "たくましい青年",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00daf7",
+   "offset": 56055,
+   "ptr": [
+    19616
+   ],
+   "jp": "「アルコルの街」へようこそ、勇者さま！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00db31",
+   "offset": 56113,
+   "ptr": [
+    19644
+   ],
+   "jp": "先代さまによく似ていらっしゃいますね‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00db71",
+   "offset": 56177,
+   "ptr": [
+    19648
+   ],
+   "jp": "面影も、その勇気に満ちた瞳も",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00db9c",
+   "offset": 56220,
+   "ptr": [
+    19672
+   ],
+   "jp": "魔①がよみがえったと聞いたときでも",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dbd0",
+   "offset": 56272,
+   "ptr": [
+    19676
+   ],
+   "jp": "私たちはみな、信じて疑いませんでした",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dc07",
+   "offset": 56327,
+   "ptr": [
+    19700
+   ],
+   "jp": "またいつか「勇者」が世界を平和に導く日が",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dc44",
+   "offset": 56388,
+   "ptr": [
+    19704
+   ],
+   "jp": "来ることを！　ずっと、応援していますよ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dc81",
+   "offset": 56449,
+   "ptr": [
+    19888,
+    19916,
+    19944,
+    19972
+   ],
+   "jp": "かわいい女の子",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dc97",
+   "offset": 56471,
+   "ptr": [
+    19896
+   ],
+   "jp": "あのねあのね！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dcad",
+   "offset": 56493,
+   "ptr": [
+    19900
+   ],
+   "jp": "森にはね、きれいなお花ばたけがあるんだよ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dced",
+   "offset": 56557,
+   "ptr": [
+    19924
+   ],
+   "jp": "むかしのゆうしゃさまがつくってくれた",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dd24",
+   "offset": 56612,
+   "ptr": [
+    19928
+   ],
+   "jp": "森のくまさんのおはかなの",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dd49",
+   "offset": 56649,
+   "ptr": [
+    19952
+   ],
+   "jp": "おひさまぽかぽかの日にいくと",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dd74",
+   "offset": 56692,
+   "ptr": [
+    19956
+   ],
+   "jp": "すっごいいいにおいがするんだよ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dda5",
+   "offset": 56741,
+   "ptr": [
+    19980
+   ],
+   "jp": "ありがとね、ゆうしゃさま！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ddcd",
+   "offset": 56781,
+   "ptr": [
+    20168,
+    20196,
+    20224
+   ],
+   "jp": "のんびりお姉さん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dde6",
+   "offset": 56806,
+   "ptr": [
+    20176
+   ],
+   "jp": "先代勇者さまのご活躍により、この街は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00de1d",
+   "offset": 56861,
+   "ptr": [
+    20180
+   ],
+   "jp": "あまり魔物の脅威にさらされてはおりません",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00de5a",
+   "offset": 56922,
+   "ptr": [
+    20204
+   ],
+   "jp": "うたたねの森にも、新たなヌシさまが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00de8e",
+   "offset": 56974,
+   "ptr": [
+    20208
+   ],
+   "jp": "誕生したようですので",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dead",
+   "offset": 57005,
+   "ptr": [
+    20232
+   ],
+   "jp": "この街のことは、あまりご心配なさらず",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dee4",
+   "offset": 57060,
+   "ptr": [
+    20236
+   ],
+   "jp": "旅を続けてくださいませ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00df06",
+   "offset": 57094,
+   "ptr": [
+    20448,
+    20476,
+    20504,
+    20532,
+    20728,
+    20756,
+    20784,
+    20812,
+    20840
+   ],
+   "jp": "街の男たち",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00df16",
+   "offset": 57110,
+   "ptr": [
+    20456,
+    20736
+   ],
+   "jp": "うおぉーっ、ホンモノの乙女さまたちだ！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00df53",
+   "offset": 57171,
+   "ptr": [
+    20460,
+    20740
+   ],
+   "jp": "やっぱり美人さんばっかりだなぁ‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00df8a",
+   "offset": 57226,
+   "ptr": [
+    20484,
+    20764
+   ],
+   "jp": "ジオレットさーん！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dfa6",
+   "offset": 57254,
+   "ptr": [
+    20488,
+    20768
+   ],
+   "jp": "ああっ、その胸に抱かれたい！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dfd4",
+   "offset": 57300,
+   "ptr": [
+    20512,
+    20792
+   ],
+   "jp": "彩華さまーっ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00dfea",
+   "offset": 57322,
+   "ptr": [
+    20516,
+    20796
+   ],
+   "jp": "ああ‥‥‥そのクールなまなざしが麗しい！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e02a",
+   "offset": 57386,
+   "ptr": [
+    20540,
+    20820
+   ],
+   "jp": "ピアディナちゃーん！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e049",
+   "offset": 57417,
+   "ptr": [
+    20544
+   ],
+   "jp": "あああっ、そのおみ足で踏まれたい！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e080",
+   "offset": 57472,
+   "ptr": [
+    20560
+   ],
+   "jp": "乙女たち",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e08d",
+   "offset": 57485,
+   "ptr": [
+    20568
+   ],
+   "jp": "‥‥‥‥‥‥っ！？！？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e0af",
+   "offset": 57519,
+   "ptr": [
+    20596
+   ],
+   "jp": "ぷふっ！みんな慣れないもんだから、真っ赤に",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e0ef",
+   "offset": 57583,
+   "ptr": [
+    20600
+   ],
+   "jp": "なって怒ったり照れたりしてるよ‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e126",
+   "offset": 57638,
+   "ptr": [
+    20824
+   ],
+   "jp": "あああっ、素っ気ないそぶりがたまらない！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e166",
+   "offset": 57702,
+   "ptr": [
+    20848
+   ],
+   "jp": "勇者さまーっ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e17c",
+   "offset": 57724,
+   "ptr": [
+    20852
+   ],
+   "jp": "あああっ、そのおみ足で踏んでくださいっ！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e1bc",
+   "offset": 57788,
+   "ptr": [
+    20876
+   ],
+   "jp": "な、なななっ‥‥‥！？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e1de",
+   "offset": 57822,
+   "ptr": [
+    20880
+   ],
+   "jp": "この、ヘンタイどもぉ～っ！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e209",
+   "offset": 57865,
+   "ptr": [
+    21008,
+    21036,
+    21064,
+    21092
+   ],
+   "jp": "笑顔のお婆ちゃん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e222",
+   "offset": 57890,
+   "ptr": [
+    21016
+   ],
+   "jp": "これはどうも勇者さま、これからドゥーベの街",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e262",
+   "offset": 57954,
+   "ptr": [
+    21020
+   ],
+   "jp": "にいる、娘と孫に会いに行くところです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e299",
+   "offset": 58009,
+   "ptr": [
+    21044
+   ],
+   "jp": "こうして、安心して街道を往来できるように",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e2d6",
+   "offset": 58070,
+   "ptr": [
+    21048
+   ],
+   "jp": "なったのもみな、先代勇者さまのおかげと",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e310",
+   "offset": 58128,
+   "ptr": [
+    21072
+   ],
+   "jp": "街の者たちはみな、感謝しておりますよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e347",
+   "offset": 58183,
+   "ptr": [
+    21100
+   ],
+   "jp": "どうか先代様にまけない、立派な勇者さまに",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e384",
+   "offset": 58244,
+   "ptr": [
+    21104
+   ],
+   "jp": "なってくださいまし",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e3a0",
+   "offset": 58272,
+   "ptr": [
+    21288,
+    21316,
+    21344
+   ],
+   "jp": "冒険者見習い",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e3b3",
+   "offset": 58291,
+   "ptr": [
+    21296
+   ],
+   "jp": "ああ～っ、またやっちまった‥‥‥って",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e3ea",
+   "offset": 58346,
+   "ptr": [
+    21300
+   ],
+   "jp": "うわっ、勇者さま！？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e409",
+   "offset": 58377,
+   "ptr": [
+    21324
+   ],
+   "jp": "ああ、いや、気になってたギルドの依頼を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e443",
+   "offset": 58435,
+   "ptr": [
+    21328
+   ],
+   "jp": "受け忘れちゃってまして‥‥‥お恥ずかしい",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e480",
+   "offset": 58496,
+   "ptr": [
+    21352
+   ],
+   "jp": "勇者さまはもちろん、そんな失敗なんか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e4b7",
+   "offset": 58551,
+   "ptr": [
+    21356
+   ],
+   "jp": "したことないですよね？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e4d9",
+   "offset": 58585,
+   "ptr": [
+    21568,
+    21596,
+    21848,
+    21876
+   ],
+   "jp": "若い娘たち",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e4e9",
+   "offset": 58601,
+   "ptr": [
+    21576
+   ],
+   "jp": "キャーッ、勇者さまよ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e50b",
+   "offset": 58635,
+   "ptr": [
+    21580
+   ],
+   "jp": "こっち見てぇ～っ③",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e527",
+   "offset": 58663,
+   "ptr": [
+    21604
+   ],
+   "jp": "わあっ、私に手を振ってくれたわ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e558",
+   "offset": 58712,
+   "ptr": [
+    21608
+   ],
+   "jp": "やぁん、ステキ～っ③",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e577",
+   "offset": 58743,
+   "ptr": [
+    21632
+   ],
+   "jp": "街の人たちが喜んでくれるのは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e5a2",
+   "offset": 58786,
+   "ptr": [
+    21636
+   ],
+   "jp": "うれしいんだけど‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e5c4",
+   "offset": 58820,
+   "ptr": [
+    21660
+   ],
+   "jp": "ううっ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e5ce",
+   "offset": 58830,
+   "ptr": [
+    21664
+   ],
+   "jp": "乙女のみんなの視線が‥‥‥コワイ‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e608",
+   "offset": 58888,
+   "ptr": [
+    21856
+   ],
+   "jp": "キャーッ、勇者さまよ！　かわいーっ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e63f",
+   "offset": 58943,
+   "ptr": [
+    21860
+   ],
+   "jp": "こっち見てーっ③",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e658",
+   "offset": 58968,
+   "ptr": [
+    21884
+   ],
+   "jp": "ああん、乙女のお姉さまたちも",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e683",
+   "offset": 59011,
+   "ptr": [
+    21888
+   ],
+   "jp": "ステキーっ③",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e696",
+   "offset": 59030,
+   "ptr": [
+    21912
+   ],
+   "jp": "はははっ、大人気なのは嬉しいけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e6c7",
+   "offset": 59079,
+   "ptr": [
+    21916
+   ],
+   "jp": "女の子ばっかり‥‥‥なんでかなぁ？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e6fb",
+   "offset": 59131,
+   "ptr": [
+    22128,
+    22156,
+    22184,
+    22212,
+    27728,
+    27756,
+    27784,
+    27812
+   ],
+   "jp": "優しいお姉さん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e711",
+   "offset": 59153,
+   "ptr": [
+    22136
+   ],
+   "jp": "金が採れるようになって、この街は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e742",
+   "offset": 59202,
+   "ptr": [
+    22140
+   ],
+   "jp": "昔よりずっと豊かになったんです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e770",
+   "offset": 59248,
+   "ptr": [
+    22164
+   ],
+   "jp": "それもこれも、先代勇者さまたちのおかげ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e7aa",
+   "offset": 59306,
+   "ptr": [
+    22168
+   ],
+   "jp": "なんですよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e7ba",
+   "offset": 59322,
+   "ptr": [
+    22192
+   ],
+   "jp": "その功績に感謝して、街のみんなで",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e7eb",
+   "offset": 59371,
+   "ptr": [
+    22196
+   ],
+   "jp": "「勇者と乙女基金」を設立し‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e81c",
+   "offset": 59420,
+   "ptr": [
+    22220
+   ],
+   "jp": "魔物に襲われたりして、親を亡くした子供たち",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e85c",
+   "offset": 59484,
+   "ptr": [
+    22224
+   ],
+   "jp": "のための孤児院を運営しているんですよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e893",
+   "offset": 59539,
+   "ptr": [
+    22408,
+    22436,
+    22464
+   ],
+   "jp": "土産屋のお爺ちゃん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e8af",
+   "offset": 59567,
+   "ptr": [
+    22416
+   ],
+   "jp": "メグレスで評判だという勇者のお守りに",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e8e6",
+   "offset": 59622,
+   "ptr": [
+    22420
+   ],
+   "jp": "対抗して‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e8fc",
+   "offset": 59644,
+   "ptr": [
+    22444
+   ],
+   "jp": "わしらも勇者さまのグッズを作ろうと",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e930",
+   "offset": 59696,
+   "ptr": [
+    22448
+   ],
+   "jp": "思うんじゃ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e943",
+   "offset": 59715,
+   "ptr": [
+    22472
+   ],
+   "jp": "「勇者くんまんじゅう」と「羽衣せんべい」",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e980",
+   "offset": 59776,
+   "ptr": [
+    22476
+   ],
+   "jp": "どっちがいいと思いますかの‥‥‥？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e9b4",
+   "offset": 59828,
+   "ptr": [
+    22688,
+    22716,
+    22744,
+    22772,
+    22968,
+    22996,
+    23024,
+    23052
+   ],
+   "jp": "明るい青年",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e9c4",
+   "offset": 59844,
+   "ptr": [
+    22696,
+    22976
+   ],
+   "jp": "親父から話だけは聞いてたけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00e9ef",
+   "offset": 59887,
+   "ptr": [
+    22700
+   ],
+   "jp": "キュプラさんってホントにスゲーんだな！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ea29",
+   "offset": 59945,
+   "ptr": [
+    22724,
+    23004
+   ],
+   "jp": "なんていうか、その‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ea4e",
+   "offset": 59982,
+   "ptr": [
+    22728
+   ],
+   "jp": "こぼれ落ちそうな危うさがなんとも",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ea7f",
+   "offset": 60031,
+   "ptr": [
+    22752
+   ],
+   "jp": "ただでさえ羽衣の乙女は美人揃いだってのに",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00eabc",
+   "offset": 60092,
+   "ptr": [
+    22756
+   ],
+   "jp": "乙女以外の美女とも旅ができるなんて",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00eaf0",
+   "offset": 60144,
+   "ptr": [
+    22780
+   ],
+   "jp": "不謹慎かもしれんが‥‥‥勇者ってのは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00eb27",
+   "offset": 60199,
+   "ptr": [
+    22784
+   ],
+   "jp": "ちょっと羨ましい職業だぜ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00eb4c",
+   "offset": 60236,
+   "ptr": [
+    22980
+   ],
+   "jp": "キュプラさんってホントにスゲーよ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00eb80",
+   "offset": 60288,
+   "ptr": [
+    23008
+   ],
+   "jp": "こぼれ落ちそうだよなぁ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00eba2",
+   "offset": 60322,
+   "ptr": [
+    23032
+   ],
+   "jp": "っ！？　あ、いや、別に勇者さんに対して",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ebdc",
+   "offset": 60380,
+   "ptr": [
+    23036
+   ],
+   "jp": "何か含むところがあるワケでは！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ec0a",
+   "offset": 60426,
+   "ptr": [
+    23060
+   ],
+   "jp": "ああっ、そんなコワイ顔しないで！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ec3b",
+   "offset": 60475,
+   "ptr": [
+    23064
+   ],
+   "jp": "ごめんなさい～っ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ec57",
+   "offset": 60503,
+   "ptr": [
+    23248,
+    23276,
+    23304,
+    23332,
+    23360,
+    23388
+   ],
+   "jp": "高位の尼僧",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ec67",
+   "offset": 60519,
+   "ptr": [
+    23256
+   ],
+   "jp": "西の沖に浮かぶ島に「虹の尖塔」という",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ec9e",
+   "offset": 60574,
+   "ptr": [
+    23260
+   ],
+   "jp": "大きな美しい塔があります",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ecc3",
+   "offset": 60611,
+   "ptr": [
+    23284
+   ],
+   "jp": "そこは、はるかな昔、「姫①イーリス」さまの",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ed03",
+   "offset": 60675,
+   "ptr": [
+    23288
+   ],
+   "jp": "御座所として使われていたのだそうです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ed3a",
+   "offset": 60730,
+   "ptr": [
+    23312
+   ],
+   "jp": "そしてそこは、イーリスさまと最初の「勇者」",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ed7a",
+   "offset": 60794,
+   "ptr": [
+    23316
+   ],
+   "jp": "が出会った場所でもあったとか‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00edae",
+   "offset": 60846,
+   "ptr": [
+    23340
+   ],
+   "jp": "ですが今は、とてつもなく強い魔物がはびこる",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00edee",
+   "offset": 60910,
+   "ptr": [
+    23344
+   ],
+   "jp": "魔城と化しています",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ee0a",
+   "offset": 60938,
+   "ptr": [
+    23368
+   ],
+   "jp": "先代の勇者さまはそこに足を踏み入れ、そして",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ee4a",
+   "offset": 61002,
+   "ptr": [
+    23372
+   ],
+   "jp": "何かを掴んだご様子でした",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ee6f",
+   "offset": 61039,
+   "ptr": [
+    23396
+   ],
+   "jp": "先代様の足跡を辿っておられるのであれば",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00eea9",
+   "offset": 61097,
+   "ptr": [
+    23400
+   ],
+   "jp": "一度、赴いてみてはいかがでしょうか？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00eee0",
+   "offset": 61152,
+   "ptr": [
+    23528,
+    23556,
+    23584,
+    23612
+   ],
+   "jp": "穏やかな女性",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00eef3",
+   "offset": 61171,
+   "ptr": [
+    23536
+   ],
+   "jp": "先代勇者さまの活躍のおかげで、砂漠をこえて",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ef33",
+   "offset": 61235,
+   "ptr": [
+    23540
+   ],
+   "jp": "フェクダの街と交易ができるようになったの",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ef70",
+   "offset": 61296,
+   "ptr": [
+    23564
+   ],
+   "jp": "メラクの人たちは、みんな感謝してます",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00efa7",
+   "offset": 61351,
+   "ptr": [
+    23592
+   ],
+   "jp": "戦ってお亡くなりになったと聞いて",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00efd8",
+   "offset": 61400,
+   "ptr": [
+    23596
+   ],
+   "jp": "本当に悲しかったけど‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f000",
+   "offset": 61440,
+   "ptr": [
+    23620
+   ],
+   "jp": "その意志を受け継いだ勇者さまに、こうして",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f03d",
+   "offset": 61501,
+   "ptr": [
+    23624
+   ],
+   "jp": "また出会えるなんて、夢のようだわ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f06e",
+   "offset": 61550,
+   "ptr": [
+    23808
+   ],
+   "jp": "子供たち",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f07b",
+   "offset": 61563,
+   "ptr": [
+    23816
+   ],
+   "jp": "わぁーっ、ゆうしゃさまだ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f0a3",
+   "offset": 61603,
+   "ptr": [
+    23820
+   ],
+   "jp": "ゆうしゃさまぁ、握手してぇ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f0ce",
+   "offset": 61646,
+   "ptr": [
+    24088,
+    24116,
+    24144
+   ],
+   "jp": "紳士",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f0d5",
+   "offset": 61653,
+   "ptr": [
+    24096
+   ],
+   "jp": "他の街にもぜひ、足をお運びください",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f109",
+   "offset": 61705,
+   "ptr": [
+    24100
+   ],
+   "jp": "みな、きっと大喜びで迎えることでしょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f143",
+   "offset": 61763,
+   "ptr": [
+    24124
+   ],
+   "jp": "あなたのご両親とその仲間のみなさんが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f17a",
+   "offset": 61818,
+   "ptr": [
+    24128
+   ],
+   "jp": "どれだけの人々を救い、希望を与えたのか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f1b4",
+   "offset": 61876,
+   "ptr": [
+    24152
+   ],
+   "jp": "あなたがたに、確かめてほしいのです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f1e8",
+   "offset": 61928,
+   "ptr": [
+    24368,
+    24396
+   ],
+   "jp": "屋台のお兄さん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f1fe",
+   "offset": 61950,
+   "ptr": [
+    24376
+   ],
+   "jp": "さあさあ、みんなよっといで～！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f22c",
+   "offset": 61996,
+   "ptr": [
+    24380
+   ],
+   "jp": "メラク名物ウナギはいかが？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f254",
+   "offset": 62036,
+   "ptr": [
+    24404
+   ],
+   "jp": "先代の乙女さまも",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f26d",
+   "offset": 62061,
+   "ptr": [
+    24408
+   ],
+   "jp": "泣いてよろこんだって評判だよ～っ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f2a1",
+   "offset": 62113,
+   "ptr": [
+    24648,
+    24676,
+    24704
+   ],
+   "jp": "元気なおばあちゃん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f2bd",
+   "offset": 62141,
+   "ptr": [
+    24656
+   ],
+   "jp": "昔、気まぐれで買った「ナットウ」っていう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f2fa",
+   "offset": 62202,
+   "ptr": [
+    24660
+   ],
+   "jp": "食べ物にハマっちゃってねぇ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f322",
+   "offset": 62242,
+   "ptr": [
+    24684
+   ],
+   "jp": "見た目がちょっと悪いし、ニオイもきついけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f362",
+   "offset": 62306,
+   "ptr": [
+    24688
+   ],
+   "jp": "なんていうか、クセになるのよ～",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f390",
+   "offset": 62352,
+   "ptr": [
+    24712
+   ],
+   "jp": "勇者さまたちもいかが？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f3b2",
+   "offset": 62386,
+   "ptr": [
+    24716
+   ],
+   "jp": "ねばねばしててオイシイわよぉ～！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f3e3",
+   "offset": 62435,
+   "ptr": [
+    24928,
+    24956,
+    24984,
+    25012,
+    25040
+   ],
+   "jp": "神父",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f3ea",
+   "offset": 62442,
+   "ptr": [
+    25208,
+    25236,
+    25264,
+    25292
+   ],
+   "jp": "めがねの少年",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f3fd",
+   "offset": 62461,
+   "ptr": [
+    25216
+   ],
+   "jp": "「メルネ湖沼」を通って「樹海」をぬけたら",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f43a",
+   "offset": 62522,
+   "ptr": [
+    25220
+   ],
+   "jp": "その先が「ベルトナーシェの街」だよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f46e",
+   "offset": 62574,
+   "ptr": [
+    25244
+   ],
+   "jp": "でも、強い魔物がたくさんいるから",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f49f",
+   "offset": 62623,
+   "ptr": [
+    25248
+   ],
+   "jp": "わざわざ行こうなんて人はいないんだって",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f4d9",
+   "offset": 62681,
+   "ptr": [
+    25272
+   ],
+   "jp": "僕も、地図で見て知ってるだけなんだ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f50d",
+   "offset": 62733,
+   "ptr": [
+    25300
+   ],
+   "jp": "平和になったら、自分の足でいろんな街を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f547",
+   "offset": 62791,
+   "ptr": [
+    25304
+   ],
+   "jp": "めぐってみたいなあ‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f56c",
+   "offset": 62828,
+   "ptr": [
+    25488,
+    25516
+   ],
+   "jp": "精悍な青年",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f57c",
+   "offset": 62844,
+   "ptr": [
+    25496
+   ],
+   "jp": "フェクダは二度、勇者に助けられているんだ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f5b9",
+   "offset": 62905,
+   "ptr": [
+    25500
+   ],
+   "jp": "一人は「鏡の勇者」そしてもうひとりは‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f5f9",
+   "offset": 62969,
+   "ptr": [
+    25524
+   ],
+   "jp": "「光明の勇者」‥‥‥先代のレイン様だよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f633",
+   "offset": 63027,
+   "ptr": [
+    25768,
+    25796
+   ],
+   "jp": "広報官の女性",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f646",
+   "offset": 63046,
+   "ptr": [
+    25776
+   ],
+   "jp": "隠居されたこの街の先代領主さまは",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f677",
+   "offset": 63095,
+   "ptr": [
+    25780
+   ],
+   "jp": "勇者と乙女の婚儀で仲人をつとめたのよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f6ae",
+   "offset": 63150,
+   "ptr": [
+    25804
+   ],
+   "jp": "すごいわよね～　次の勇者さまの婚儀では",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f6e8",
+   "offset": 63208,
+   "ptr": [
+    25808
+   ],
+   "jp": "新しい領主さまが仲人をつとめるのかしら",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f722",
+   "offset": 63266,
+   "ptr": [
+    26048,
+    26076,
+    26104,
+    26132
+   ],
+   "jp": "陽気なお嬢さん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f738",
+   "offset": 63288,
+   "ptr": [
+    26056
+   ],
+   "jp": "「くるクル☆あいアイ」の永久名誉バナナ大使",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f778",
+   "offset": 63352,
+   "ptr": [
+    26060
+   ],
+   "jp": "薫華さま！　もちろん知ってるよね？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f7ac",
+   "offset": 63404,
+   "ptr": [
+    26084
+   ],
+   "jp": "薫華さまがチョコバナナを食べる様子は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f7e3",
+   "offset": 63459,
+   "ptr": [
+    26088
+   ],
+   "jp": "それはもう、幸せいっぱいかぶりつきで",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f81a",
+   "offset": 63514,
+   "ptr": [
+    26112
+   ],
+   "jp": "じつに「永久名誉バナナ大使」にふさわしい",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f857",
+   "offset": 63575,
+   "ptr": [
+    26116
+   ],
+   "jp": "食べっぷりだったそうですよ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f882",
+   "offset": 63618,
+   "ptr": [
+    26140
+   ],
+   "jp": "さあ、みなさんも１本、２本とどうですか？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f8bf",
+   "offset": 63679,
+   "ptr": [
+    26144
+   ],
+   "jp": "チョコバナナ、おいしいよ～っ！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f8ed",
+   "offset": 63725,
+   "ptr": [
+    26328,
+    26356,
+    26384
+   ],
+   "jp": "神父さん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f8fa",
+   "offset": 63738,
+   "ptr": [
+    26608,
+    26636
+   ],
+   "jp": "高名な占術師",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f90d",
+   "offset": 63757,
+   "ptr": [
+    26616
+   ],
+   "jp": "「嘆きのゆりかご」‥‥‥ああぁ‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f944",
+   "offset": 63812,
+   "ptr": [
+    26620
+   ],
+   "jp": "勇者の行くその先に待つのは、純粋なる悪意",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f981",
+   "offset": 63873,
+   "ptr": [
+    26644
+   ],
+   "jp": "他の何にもそまらぬ、強大なる暴力‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f9bb",
+   "offset": 63931,
+   "ptr": [
+    26648
+   ],
+   "jp": "ああ、なんと怖ろしい‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f9e3",
+   "offset": 63971,
+   "ptr": [
+    26888,
+    26916,
+    26944,
+    26972
+   ],
+   "jp": "元警備兵のお爺さん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00f9ff",
+   "offset": 63999,
+   "ptr": [
+    26896
+   ],
+   "jp": "先代の勇者さまに従う乙女さまも",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fa2d",
+   "offset": 64045,
+   "ptr": [
+    26900
+   ],
+   "jp": "街の者たちによくしてくれたものじゃ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fa61",
+   "offset": 64097,
+   "ptr": [
+    26924
+   ],
+   "jp": "ファルシアさまは、病気の者の治療に",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fa95",
+   "offset": 64149,
+   "ptr": [
+    26928
+   ],
+   "jp": "力をつくしてくれたし",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fab4",
+   "offset": 64180,
+   "ptr": [
+    26952
+   ],
+   "jp": "パニーニャさまは、その舞いで人々に",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fae8",
+   "offset": 64232,
+   "ptr": [
+    26956
+   ],
+   "jp": "笑顔をもたらしてくれた",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fb0a",
+   "offset": 64266,
+   "ptr": [
+    26980
+   ],
+   "jp": "薫華さまは‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fb23",
+   "offset": 64291,
+   "ptr": [
+    26984
+   ],
+   "jp": "ひたすらバナナを食べておられたのう‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fb60",
+   "offset": 64352,
+   "ptr": [
+    27168,
+    27196,
+    27224,
+    27252,
+    27280,
+    27308
+   ],
+   "jp": "元気なおばさん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fb76",
+   "offset": 64374,
+   "ptr": [
+    27176
+   ],
+   "jp": "ずいぶん昔に見かけてあきらめた",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fba4",
+   "offset": 64420,
+   "ptr": [
+    27180
+   ],
+   "jp": "銀色のクマのぬいぐるみに、また出会えたの！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fbe4",
+   "offset": 64484,
+   "ptr": [
+    27204
+   ],
+   "jp": "あの時、そばにいた女の子の娘さんかしら？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fc21",
+   "offset": 64545,
+   "ptr": [
+    27208
+   ],
+   "jp": "そっくりな子がまたクマさんを背負ってて",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fc5b",
+   "offset": 64603,
+   "ptr": [
+    27232
+   ],
+   "jp": "どうしても諦められなくて、その女の子に",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fc95",
+   "offset": 64661,
+   "ptr": [
+    27236
+   ],
+   "jp": "ゆずってくれないかお願いしたんだけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fccc",
+   "offset": 64716,
+   "ptr": [
+    27288
+   ],
+   "jp": "って、相変わらずナイスミドルな声で",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fd00",
+   "offset": 64768,
+   "ptr": [
+    27316
+   ],
+   "jp": "あぁ～！！　やっぱりあのクマさん",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fd31",
+   "offset": 64817,
+   "ptr": [
+    27320
+   ],
+   "jp": "欲しいわ～～～～！！！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fd53",
+   "offset": 64851,
+   "ptr": [
+    27448,
+    27476,
+    27504,
+    27532,
+    27560
+   ],
+   "jp": "占い師の娘",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fd63",
+   "offset": 64867,
+   "ptr": [
+    27456
+   ],
+   "jp": "「揺らぐことなき、強い想い」は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fd91",
+   "offset": 64913,
+   "ptr": [
+    27460
+   ],
+   "jp": "あなたの中に育まれていますか？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fdbf",
+   "offset": 64959,
+   "ptr": [
+    27484
+   ],
+   "jp": "もしもまだ、あなたがその想いを持てて",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fdf6",
+   "offset": 65014,
+   "ptr": [
+    27488
+   ],
+   "jp": "いないのであれば‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fe18",
+   "offset": 65048,
+   "ptr": [
+    27512
+   ],
+   "jp": "思い出してみて、今まで歩んできた道を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fe4f",
+   "offset": 65103,
+   "ptr": [
+    27516
+   ],
+   "jp": "大切な人との想い出を‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00fe77",
+   "offset": 65143,
+   "ptr": [
+    27568
+   ],
+   "jp": "あなたは一歩前に進むことができるの",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00feab",
+   "offset": 65195,
+   "ptr": [
+    27572
+   ],
+   "jp": "がんばって、勇者さま",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00feca",
+   "offset": 65226,
+   "ptr": [
+    27736
+   ],
+   "jp": "魔物の活性化によって、各地との交易が",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ff01",
+   "offset": 65281,
+   "ptr": [
+    27740
+   ],
+   "jp": "途絶えていましたけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ff20",
+   "offset": 65312,
+   "ptr": [
+    27764
+   ],
+   "jp": "勇者さまのご活躍により、最近それがまた",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ff5a",
+   "offset": 65370,
+   "ptr": [
+    27768
+   ],
+   "jp": "復交のきざしをみせているんです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ff88",
+   "offset": 65416,
+   "ptr": [
+    27792
+   ],
+   "jp": "昔ほど市場が賑わうには、まだ時間が",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ffbc",
+   "offset": 65468,
+   "ptr": [
+    27796
+   ],
+   "jp": "かかるでしょうけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_00ffd8",
+   "offset": 65496,
+   "ptr": [
+    27820
+   ],
+   "jp": "いつかまた、おいしい食べ物が",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010003",
+   "offset": 65539,
+   "ptr": [
+    27824
+   ],
+   "jp": "市場に並ぶと嬉しいな",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010022",
+   "offset": 65570,
+   "ptr": [
+    28008,
+    28036,
+    28064,
+    28092,
+    28120
+   ],
+   "jp": "穏やかな神父",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_010035",
+   "offset": 65589,
+   "ptr": [
+    28016
+   ],
+   "jp": "この世界にはいくつか「神々の聖地」と",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_01006c",
+   "offset": 65644,
+   "ptr": [
+    28020
+   ],
+   "jp": "呼ばれる場所が存在しています",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010097",
+   "offset": 65687,
+   "ptr": [
+    28044
+   ],
+   "jp": "また、「神殿」「聖域」「ほこら」など‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0100d7",
+   "offset": 65751,
+   "ptr": [
+    28048
+   ],
+   "jp": "形も大きさも様々ですが",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0100f9",
+   "offset": 65785,
+   "ptr": [
+    28072
+   ],
+   "jp": "これもまた、聖なる力に包まれた場所",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_01012d",
+   "offset": 65837,
+   "ptr": [
+    28076
+   ],
+   "jp": "「聖地」とよべるのではないでしょうか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010164",
+   "offset": 65892,
+   "ptr": [
+    28100
+   ],
+   "jp": "そういえば、この街の近くにも",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_01018f",
+   "offset": 65935,
+   "ptr": [
+    28104
+   ],
+   "jp": "「姫①イーリスさま」のほこらがあったはず",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0101cc",
+   "offset": 65996,
+   "ptr": [
+    28128
+   ],
+   "jp": "祈りを捧げにまいられてはいかがですか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010203",
+   "offset": 66051,
+   "ptr": [
+    28288,
+    28316,
+    28344
+   ],
+   "jp": "聡明な少年",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_010213",
+   "offset": 66067,
+   "ptr": [
+    28296
+   ],
+   "jp": "街の北東にある、半分崩れた塔に、時折黒い",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010250",
+   "offset": 66128,
+   "ptr": [
+    28300
+   ],
+   "jp": "雲のようなものがかかっているんだ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010281",
+   "offset": 66177,
+   "ptr": [
+    28324
+   ],
+   "jp": "何のためにつくられたかは知らないけれど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0102bb",
+   "offset": 66235,
+   "ptr": [
+    28328
+   ],
+   "jp": "闇の力の吹き溜まりになってるのか",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0102ec",
+   "offset": 66284,
+   "ptr": [
+    28352
+   ],
+   "jp": "どんどん魔物が集まってきてるみたいなんだ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010329",
+   "offset": 66345,
+   "ptr": [
+    28356
+   ],
+   "jp": "それで街の人も何人か被害にあったらしいよ",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010366",
+   "offset": 66406,
+   "ptr": [
+    28568,
+    28596,
+    28624
+   ],
+   "jp": "祈る尼僧",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_010373",
+   "offset": 66419,
+   "ptr": [
+    28576
+   ],
+   "jp": "私が昔つとめておりましたミザールの治療院は",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0103b3",
+   "offset": 66483,
+   "ptr": [
+    28580
+   ],
+   "jp": "金色の魔物に襲われ、壊滅してしまいました",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0103f0",
+   "offset": 66544,
+   "ptr": [
+    28604
+   ],
+   "jp": "この街に移り住んで以来ずっと、あの時亡くな",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010430",
+   "offset": 66608,
+   "ptr": [
+    28608
+   ],
+   "jp": "られた方たちのために祈りをささげています",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_01046d",
+   "offset": 66669,
+   "ptr": [
+    28632
+   ],
+   "jp": "あのような悲劇が二度と起きないように‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0104ad",
+   "offset": 66733,
+   "ptr": [
+    28848,
+    28876,
+    28904,
+    28932
+   ],
+   "jp": "純朴なお嬢さん",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_0104c3",
+   "offset": 66755,
+   "ptr": [
+    28856
+   ],
+   "jp": "あの、誰も信じてくれないんですけど‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010500",
+   "offset": 66816,
+   "ptr": [
+    28884
+   ],
+   "jp": "この前うっかり樹海に迷い込んだとき、わたし",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010540",
+   "offset": 66880,
+   "ptr": [
+    28888
+   ],
+   "jp": "オークさんに助けてもらったんです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010571",
+   "offset": 66929,
+   "ptr": [
+    28912
+   ],
+   "jp": "怪我したわたしを、お家まで連れて行って",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0105ab",
+   "offset": 66987,
+   "ptr": [
+    28916
+   ],
+   "jp": "治療してくれて‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0105ca",
+   "offset": 67018,
+   "ptr": [
+    28940
+   ],
+   "jp": "みんなブヒブヒ言っててコワイですけど",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010601",
+   "offset": 67073,
+   "ptr": [
+    28944
+   ],
+   "jp": "本当は良い方たちもいるんだって思うんです",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_01063e",
+   "offset": 67134,
+   "ptr": [
+    29128,
+    29156,
+    29408,
+    29436
+   ],
+   "jp": "頭の中に響く声",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_010654",
+   "offset": 67156,
+   "ptr": [
+    29136,
+    29416
+   ],
+   "jp": "天の願い‥‥‥いにしえの幻像‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010688",
+   "offset": 67208,
+   "ptr": [
+    29140,
+    29420
+   ],
+   "jp": "失われた光‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0106a1",
+   "offset": 67233,
+   "ptr": [
+    29164,
+    29444
+   ],
+   "jp": "真実の扉が、開かれる時‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0106cc",
+   "offset": 67276,
+   "ptr": [
+    29168,
+    29448
+   ],
+   "jp": "迷える魂‥‥‥虹の導き‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0106f7",
+   "offset": 67319,
+   "ptr": [
+    29192,
+    29472
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0106fe",
+   "offset": 67326,
+   "ptr": [
+    29196
+   ],
+   "jp": "何だったんだ、今のは‥‥‥？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010729",
+   "offset": 67369,
+   "ptr": [
+    29476
+   ],
+   "jp": "今の声‥‥‥なんだったの‥‥‥？",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_01075a",
+   "offset": 67418,
+   "ptr": [
+    29688,
+    29716,
+    29744
+   ],
+   "jp": "巡礼者たち",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_01076a",
+   "offset": 67434,
+   "ptr": [
+    29696
+   ],
+   "jp": "みなさん、祈りましょう‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010795",
+   "offset": 67477,
+   "ptr": [
+    29700
+   ],
+   "jp": "そして信じましょう",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0107b1",
+   "offset": 67505,
+   "ptr": [
+    29724
+   ],
+   "jp": "勇者が魔①を討ち",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0107ca",
+   "offset": 67530,
+   "ptr": [
+    29728
+   ],
+   "jp": "無事、この街へと戻ることを",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0107f2",
+   "offset": 67570,
+   "ptr": [
+    29752
+   ],
+   "jp": "彼らがこの世に、ほんとうの平穏を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010823",
+   "offset": 67619,
+   "ptr": [
+    29756
+   ],
+   "jp": "もたらしてくれることを‥‥‥",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_01084e",
+   "offset": 67662,
+   "ptr": [
+    29968,
+    29996,
+    30024
+   ],
+   "jp": "大富豪",
+   "en": "",
+   "box": "town_speaker",
+   "status": "todo"
+  },
+  {
+   "id": "town_010858",
+   "offset": 67672,
+   "ptr": [
+    29976
+   ],
+   "jp": "最近街を騒がせている「怪盗シャッフル」と",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010895",
+   "offset": 67733,
+   "ptr": [
+    29980
+   ],
+   "jp": "いうやつから予告状が届きよった！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0108c6",
+   "offset": 67782,
+   "ptr": [
+    30004
+   ],
+   "jp": "おのれ‥‥‥うちの大事な宝を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_0108f1",
+   "offset": 67825,
+   "ptr": [
+    30008
+   ],
+   "jp": "渡してたまるものか！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_010910",
+   "offset": 67856,
+   "ptr": [
+    30032
+   ],
+   "jp": "勇者さま！　どうか「怪盗シャッフル」を",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  },
+  {
+   "id": "town_01094a",
+   "offset": 67914,
+   "ptr": [
+    30036
+   ],
+   "jp": "こらしめてやってください！",
+   "en": "",
+   "box": "town_line",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,1278 @@
+{
+ "sources": [
+  "10.DAT[13][18]"
+ ],
+ "pool": 6484,
+ "entries": [
+  {
+   "id": "db18_001954",
+   "offset": 6484,
+   "ptr": [
+    84,
+    2004
+   ],
+   "jp": "イニシアティブ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00196a",
+   "offset": 6506,
+   "ptr": [
+    88,
+    2008
+   ],
+   "jp": "任意の味方1体の行動順を先頭に移動させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0019a6",
+   "offset": 6566,
+   "ptr": [
+    164,
+    2084
+   ],
+   "jp": "イラプションⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0019bc",
+   "offset": 6588,
+   "ptr": [
+    168,
+    2088
+   ],
+   "jp": "魔法攻撃／全体／火　トラップ　威力：400+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001a44",
+   "offset": 6724,
+   "ptr": [
+    244,
+    2164
+   ],
+   "jp": "ヴォルケーノⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001a5a",
+   "offset": 6746,
+   "ptr": [
+    248,
+    2168
+   ],
+   "jp": "魔法攻撃／全体／火　トラップ　威力：1200+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001ae3",
+   "offset": 6883,
+   "ptr": [
+    324,
+    2244
+   ],
+   "jp": "プロミネンスⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001af9",
+   "offset": 6905,
+   "ptr": [
+    328,
+    2248
+   ],
+   "jp": "魔法攻撃／全体／火　トラップ　威力：2000+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001b82",
+   "offset": 7042,
+   "ptr": [
+    404,
+    1364,
+    2324,
+    3284
+   ],
+   "jp": "ライフムーブ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001b95",
+   "offset": 7061,
+   "ptr": [
+    408,
+    1368,
+    2328,
+    3288
+   ],
+   "jp": "現在HP量の50％を任意の味方に移譲する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001bcb",
+   "offset": 7115,
+   "ptr": [
+    484,
+    3364
+   ],
+   "jp": "イーリスの抱擁",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001be1",
+   "offset": 7137,
+   "ptr": [
+    488,
+    3368
+   ],
+   "jp": "味方1体に消費GPを30％減少する効果を付加する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001c21",
+   "offset": 7201,
+   "ptr": [
+    564,
+    2484
+   ],
+   "jp": "オーバーウエイト",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001c3a",
+   "offset": 7226,
+   "ptr": [
+    568,
+    2488
+   ],
+   "jp": "任意の敵1体の行動順を遅らせる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001c67",
+   "offset": 7271,
+   "ptr": [
+    644,
+    2564
+   ],
+   "jp": "アースニードルⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001c80",
+   "offset": 7296,
+   "ptr": [
+    648
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：500+RLv×4[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001d1a",
+   "offset": 7450,
+   "ptr": [
+    724,
+    2644
+   ],
+   "jp": "アースランスⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001d30",
+   "offset": 7472,
+   "ptr": [
+    728
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：1400+RLv×4[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001dcb",
+   "offset": 7627,
+   "ptr": [
+    804,
+    2724
+   ],
+   "jp": "アースジャベリンⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001de7",
+   "offset": 7655,
+   "ptr": [
+    808
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：2400+RLv×4[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001e82",
+   "offset": 7810,
+   "ptr": [
+    884,
+    1844,
+    2804,
+    3604
+   ],
+   "jp": "マナムーブ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001e92",
+   "offset": 7826,
+   "ptr": [
+    888,
+    1848,
+    2808,
+    3608
+   ],
+   "jp": "現在MP量の50％を任意の味方に移譲する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001ec8",
+   "offset": 7880,
+   "ptr": [
+    964,
+    3684
+   ],
+   "jp": "消費MP減少",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001ed7",
+   "offset": 7895,
+   "ptr": [
+    968,
+    3688
+   ],
+   "jp": "味方1体に消費MPを20％減少する効果を付加する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001f17",
+   "offset": 7959,
+   "ptr": [
+    1044,
+    2964
+   ],
+   "jp": "シャッフル",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001f27",
+   "offset": 7975,
+   "ptr": [
+    1048,
+    2968
+   ],
+   "jp": "敵味方全ての行動順をシャッフルして並べ替える",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001f6b",
+   "offset": 8043,
+   "ptr": [
+    1124,
+    3044
+   ],
+   "jp": "サンダーミストⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_001f84",
+   "offset": 8068,
+   "ptr": [
+    1128,
+    3048
+   ],
+   "jp": "魔法攻撃／全体／風　トラップ　威力：400+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00200c",
+   "offset": 8204,
+   "ptr": [
+    1204,
+    3124
+   ],
+   "jp": "サンダーレインⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002025",
+   "offset": 8229,
+   "ptr": [
+    1208,
+    3128
+   ],
+   "jp": "魔法攻撃／全体／風　トラップ　威力：1200+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0020ae",
+   "offset": 8366,
+   "ptr": [
+    1284,
+    3204
+   ],
+   "jp": "サンダーストームⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0020ca",
+   "offset": 8394,
+   "ptr": [
+    1288,
+    3208
+   ],
+   "jp": "魔法攻撃／全体／風　トラップ　威力：2000+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002153",
+   "offset": 8531,
+   "ptr": [
+    1444,
+    2884
+   ],
+   "jp": "撤退",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00215a",
+   "offset": 8538,
+   "ptr": [
+    1448,
+    2888
+   ],
+   "jp": "ボス戦以外の通常戦闘において必ず逃げる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002195",
+   "offset": 8597,
+   "ptr": [
+    1524,
+    3444
+   ],
+   "jp": "チェンジ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0021a2",
+   "offset": 8610,
+   "ptr": [
+    1528,
+    3448
+   ],
+   "jp": "順番が隣接する任意の敵味方の行動順を入れ替える",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0021e9",
+   "offset": 8681,
+   "ptr": [
+    1604
+   ],
+   "jp": "コールドエッジⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002202",
+   "offset": 8706,
+   "ptr": [
+    1608
+   ],
+   "jp": "魔法攻撃／単体／水　異常：封印　トラップ　威力：500+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00229c",
+   "offset": 8860,
+   "ptr": [
+    1684
+   ],
+   "jp": "コールドスパイクⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0022b8",
+   "offset": 8888,
+   "ptr": [
+    1688
+   ],
+   "jp": "魔法攻撃／単体／水　異常：封印　トラップ　威力：1400+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002353",
+   "offset": 9043,
+   "ptr": [
+    1764
+   ],
+   "jp": "コールドブレイドⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00236f",
+   "offset": 9071,
+   "ptr": [
+    1768
+   ],
+   "jp": "魔法攻撃／単体／水　異常：封印　トラップ　威力：2400+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00240a",
+   "offset": 9226,
+   "ptr": [
+    1924,
+    2404
+   ],
+   "jp": "アイテムサーチ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002420",
+   "offset": 9248,
+   "ptr": [
+    1928,
+    2408
+   ],
+   "jp": "敵がドロップするアイテムを調べる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002452",
+   "offset": 9298,
+   "ptr": [
+    2568
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：500+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0024ec",
+   "offset": 9452,
+   "ptr": [
+    2648
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：1400+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002587",
+   "offset": 9607,
+   "ptr": [
+    2728
+   ],
+   "jp": "魔法攻撃／単体／地　異常：泥固　トラップ　威力：2400+RLv×5[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002622",
+   "offset": 9762,
+   "ptr": [
+    3524
+   ],
+   "jp": "フローズン・レイⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00263e",
+   "offset": 9790,
+   "ptr": [
+    3528
+   ],
+   "jp": "魔法攻撃／全体／水　異常：スロー　トラップ　威力：2400+RLv×4[n]敵がコマンドタイプのスキルを使用すると発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0026dc",
+   "offset": 9948,
+   "ptr": [
+    3764
+   ],
+   "jp": "ATKアップ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0026e9",
+   "offset": 9961,
+   "ptr": [
+    3768
+   ],
+   "jp": "【キュプラ】味方1体のATKを20％上昇させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002724",
+   "offset": 10020,
+   "ptr": [
+    3844
+   ],
+   "jp": "DEFアップ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002731",
+   "offset": 10033,
+   "ptr": [
+    3848
+   ],
+   "jp": "【キュプラ】味方1体のDEFを20％上昇させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00276c",
+   "offset": 10092,
+   "ptr": [
+    3924
+   ],
+   "jp": "MAGアップ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002779",
+   "offset": 10105,
+   "ptr": [
+    3928
+   ],
+   "jp": "【キュプラ】味方1体のMAGを20％上昇させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0027b4",
+   "offset": 10164,
+   "ptr": [
+    4004
+   ],
+   "jp": "RESアップ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0027c1",
+   "offset": 10177,
+   "ptr": [
+    4008
+   ],
+   "jp": "【キュプラ】味方1体のRESを20％上昇させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0027fc",
+   "offset": 10236,
+   "ptr": [
+    4084
+   ],
+   "jp": "AGIアップ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002809",
+   "offset": 10249,
+   "ptr": [
+    4088
+   ],
+   "jp": "【キュプラ】味方1体のAGIを15％上昇させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002844",
+   "offset": 10308,
+   "ptr": [
+    4164
+   ],
+   "jp": "ATKシフト",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002851",
+   "offset": 10321,
+   "ptr": [
+    4168
+   ],
+   "jp": "【キュプラ】味方1体のATKが30％上昇するが、DEFが30％低下する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0028a6",
+   "offset": 10406,
+   "ptr": [
+    4244
+   ],
+   "jp": "RESシフト",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0028b3",
+   "offset": 10419,
+   "ptr": [
+    4248
+   ],
+   "jp": "【キュプラ】味方1体のRESが30％上昇するが、MAGが30％低下する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002908",
+   "offset": 10504,
+   "ptr": [
+    4324
+   ],
+   "jp": "DEFシフト",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002915",
+   "offset": 10517,
+   "ptr": [
+    4328
+   ],
+   "jp": "【キュプラ】味方1体のDEFが30％上昇するが、RESが30％低下する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00296a",
+   "offset": 10602,
+   "ptr": [
+    4404
+   ],
+   "jp": "MAGシフト",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002977",
+   "offset": 10615,
+   "ptr": [
+    4408
+   ],
+   "jp": "【キュプラ】味方1体のMAGが30％上昇するが、ATKが30％低下する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0029cc",
+   "offset": 10700,
+   "ptr": [
+    4484
+   ],
+   "jp": "ALLアップ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0029d9",
+   "offset": 10713,
+   "ptr": [
+    4488
+   ],
+   "jp": "【キュプラ】味方1体のATK・DEF・MAG・RESが15％上昇する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002a23",
+   "offset": 10787,
+   "ptr": [
+    4564
+   ],
+   "jp": "ATK&DEFブレイク",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002a37",
+   "offset": 10807,
+   "ptr": [
+    4568
+   ],
+   "jp": "【ドーズ】敵1体のATKとDEFを20％低下させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002a72",
+   "offset": 10866,
+   "ptr": [
+    4644
+   ],
+   "jp": "DEF&RESブレイク",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002a86",
+   "offset": 10886,
+   "ptr": [
+    4648
+   ],
+   "jp": "【ドーズ】敵1体のDEFとRESを20％低下させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002ac1",
+   "offset": 10945,
+   "ptr": [
+    4724
+   ],
+   "jp": "ATK&MAGブレイク",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002ad5",
+   "offset": 10965,
+   "ptr": [
+    4728
+   ],
+   "jp": "【ドーズ】敵1体のATKとMAGを20％低下させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002b10",
+   "offset": 11024,
+   "ptr": [
+    4804
+   ],
+   "jp": "MAG&RESブレイク",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002b24",
+   "offset": 11044,
+   "ptr": [
+    4808
+   ],
+   "jp": "【ドーズ】敵1体のMAGとRESを20％低下させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002b5f",
+   "offset": 11103,
+   "ptr": [
+    4884
+   ],
+   "jp": "AGIブレイク",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002b6f",
+   "offset": 11119,
+   "ptr": [
+    4888
+   ],
+   "jp": "【ドーズ】敵1体のAGIを15％低下させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002ba4",
+   "offset": 11172,
+   "ptr": [
+    4964
+   ],
+   "jp": "ALLブレイク",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002bb4",
+   "offset": 11188,
+   "ptr": [
+    4968
+   ],
+   "jp": "【ドーズ】敵1体のATK・DEF・MAG・RESを15％低下させる",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002bfb",
+   "offset": 11259,
+   "ptr": [
+    5044
+   ],
+   "jp": "エレメントリセット",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002c17",
+   "offset": 11287,
+   "ptr": [
+    5048
+   ],
+   "jp": "【ドーズ】バトルフィールドの属性を自然状態に戻す",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002c61",
+   "offset": 11361,
+   "ptr": [
+    5124
+   ],
+   "jp": "セットブレイク",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002c77",
+   "offset": 11383,
+   "ptr": [
+    5128
+   ],
+   "jp": "【ドーズ】敵が設置したトラップを破壊する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002cb5",
+   "offset": 11445,
+   "ptr": [
+    5204
+   ],
+   "jp": "ワン・ツー・スリー",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002cd1",
+   "offset": 11473,
+   "ptr": [
+    5208
+   ],
+   "jp": "【リフル】マジックで対象のMP、お金、アイテムのいずれかを1つ盗む",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002d30",
+   "offset": 11568,
+   "ptr": [
+    5284,
+    5924
+   ],
+   "jp": "イレイザーⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002d43",
+   "offset": 11587,
+   "ptr": [
+    5288
+   ],
+   "jp": "【リフル】マジックでスキルを相殺するトラップを設置[n]敵が発動した魔法攻撃のスキルに対し発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002dd0",
+   "offset": 11728,
+   "ptr": [
+    5364,
+    6004
+   ],
+   "jp": "ヒールⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002ddd",
+   "offset": 11741,
+   "ptr": [
+    5368
+   ],
+   "jp": "【リフル】マジックで味方1体のHPを30％回復するトラップを設置[n]味方のいずれかのHP量が50％以下になることで発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002e7f",
+   "offset": 11903,
+   "ptr": [
+    5444,
+    6084
+   ],
+   "jp": "ハイ・ヒールⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002e95",
+   "offset": 11925,
+   "ptr": [
+    5448
+   ],
+   "jp": "【リフル】マジックで味方1体のHPを60％回復するトラップを設置[n]味方のいずれかのHP量が25％以下になることで発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002f37",
+   "offset": 12087,
+   "ptr": [
+    5524,
+    6164
+   ],
+   "jp": "ハーベストⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002f4a",
+   "offset": 12106,
+   "ptr": [
+    5528
+   ],
+   "jp": "【リフル】マジックで味方全体のHPを30％回復するトラップを設置[n]味方のいずれかのHP量が50％以下になることで発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_002fee",
+   "offset": 12270,
+   "ptr": [
+    5604,
+    6244
+   ],
+   "jp": "ハイ・ハーベストⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00300a",
+   "offset": 12298,
+   "ptr": [
+    5608
+   ],
+   "jp": "【リフル】マジックで味方全体のHPを50％回復するトラップを設置[n]味方のいずれかのHP量が25％以下になることで発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0030ae",
+   "offset": 12462,
+   "ptr": [
+    5684,
+    6324
+   ],
+   "jp": "リザレクションⅡ",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0030c7",
+   "offset": 12487,
+   "ptr": [
+    5688
+   ],
+   "jp": "【リフル】マジックで戦闘不能の味方1体をHP100％の状態で復帰させる[n]トラップを設置　味方のいずれかが戦闘不能になることで発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_003181",
+   "offset": 12673,
+   "ptr": [
+    5764
+   ],
+   "jp": "何が起こるかな？",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00319a",
+   "offset": 12698,
+   "ptr": [
+    5768
+   ],
+   "jp": "【リフル】練習中のマジック　何が起こるかわからない",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0031e7",
+   "offset": 12775,
+   "ptr": [
+    5844
+   ],
+   "jp": "やっておしまい！",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_003200",
+   "offset": 12800,
+   "ptr": [
+    5848
+   ],
+   "jp": "【ティタニア】戦闘員が対象のMP、お金、アイテムのいずれかを1つ盗む",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_003262",
+   "offset": 12898,
+   "ptr": [
+    5928
+   ],
+   "jp": "【ティタニア】戦闘員がスキルを相殺するトラップを設置[n]敵が発動した魔法攻撃のスキルに対し発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0032f2",
+   "offset": 13042,
+   "ptr": [
+    6008
+   ],
+   "jp": "【ティタニア】戦闘員が味方1体のHPを30％回復するトラップを設置[n]味方のいずれかのHP量が50％以下になることで発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_003397",
+   "offset": 13207,
+   "ptr": [
+    6088
+   ],
+   "jp": "【ティタニア】戦闘員が味方1体のHPを60％回復するトラップを設置[n]味方のいずれかのHP量が25％以下になることで発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00343c",
+   "offset": 13372,
+   "ptr": [
+    6168
+   ],
+   "jp": "【ティタニア】戦闘員が味方全体のHPを30％回復するトラップを設置[n]味方のいずれかのHP量が50％以下になることで発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_0034e3",
+   "offset": 13539,
+   "ptr": [
+    6248
+   ],
+   "jp": "【ティタニア】戦闘員が味方全体のHPを50％回復するトラップを設置[n]味方のいずれかのHP量が25％以下になることで発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_00358a",
+   "offset": 13706,
+   "ptr": [
+    6328
+   ],
+   "jp": "【ティタニア】戦闘員が戦闘不能の味方1体をHP100％の状態で復帰[n]させるトラップを設置　味方のいずれかが戦闘不能になることで発動する",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  },
+  {
+   "id": "db18_003647",
+   "offset": 13895,
+   "ptr": [
+    6404
+   ],
+   "jp": "戦闘員の皆さん！",
+   "en": "",
+   "box": "db18_name",
+   "status": "todo"
+  },
+  {
+   "id": "db18_003660",
+   "offset": 13920,
+   "ptr": [
+    6408
+   ],
+   "jp": "【ティタニア】戦闘員が何かやらかす",
+   "en": "",
+   "box": "db18_description",
+   "status": "todo"
+  }
+ ]
+}

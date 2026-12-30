@@ -1,0 +1,569 @@
+{
+ "sources": [
+  "00.DAT[197]"
+ ],
+ "pool": 1576,
+ "entries": [
+  {
+   "id": "vm197_00062a",
+   "offset": 1578,
+   "ptr": [
+    476
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000656",
+   "offset": 1622,
+   "ptr": [
+    504
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000684",
+   "offset": 1668,
+   "ptr": [
+    532
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_0006aa",
+   "offset": 1706,
+   "ptr": [
+    560
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_0006d8",
+   "offset": 1752,
+   "ptr": [
+    590
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000706",
+   "offset": 1798,
+   "ptr": [
+    620
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_00072c",
+   "offset": 1836,
+   "ptr": [
+    650
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_00075a",
+   "offset": 1882,
+   "ptr": [
+    762
+   ],
+   "jp": "ねぇ、レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000776",
+   "offset": 1910,
+   "ptr": [
+    770
+   ],
+   "jp": "さっきは、ホントにゴメンね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_0007a2",
+   "offset": 1954,
+   "ptr": [
+    792
+   ],
+   "jp": "勝手な行動とったりして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_0007c4",
+   "offset": 1988,
+   "ptr": [
+    814
+   ],
+   "jp": "反省してるんなら、もういいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_0007f0",
+   "offset": 2032,
+   "ptr": [
+    822
+   ],
+   "jp": "それによく考えたら、薫華はさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_00081c",
+   "offset": 2076,
+   "ptr": [
+    844
+   ],
+   "jp": "森で暮らしてる獣人族だもんな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000848",
+   "offset": 2120,
+   "ptr": [
+    852
+   ],
+   "jp": "昔のクセが、ついでちゃったんだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_00087c",
+   "offset": 2172,
+   "ptr": [
+    884
+   ],
+   "jp": "にゃはははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000898",
+   "offset": 2200,
+   "ptr": [
+    892
+   ],
+   "jp": "うん、そーかも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_0008b8",
+   "offset": 2232,
+   "ptr": [
+    914
+   ],
+   "jp": "ネオコロムって、好奇心おーせーだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_0008f0",
+   "offset": 2288,
+   "ptr": [
+    922
+   ],
+   "jp": "つい、ふらっと行動しちゃうんだよねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000928",
+   "offset": 2344,
+   "ptr": [
+    944
+   ],
+   "jp": "（どう見たって、ネコだもんな　落ち着きない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000968",
+   "offset": 2408,
+   "ptr": [
+    952
+   ],
+   "jp": "　のは仕方がないのかもしれない）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_00099a",
+   "offset": 2458,
+   "ptr": [
+    966
+   ],
+   "jp": "（薫華個人の性質のような気も、しないでは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_0009d8",
+   "offset": 2520,
+   "ptr": [
+    974
+   ],
+   "jp": "　ないんだけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_0009fa",
+   "offset": 2554,
+   "ptr": [
+    996
+   ],
+   "jp": "ん？　どったの？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000a1a",
+   "offset": 2586,
+   "ptr": [
+    1018
+   ],
+   "jp": "いや、その、なんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000a36",
+   "offset": 2614,
+   "ptr": [
+    1026
+   ],
+   "jp": "イーリス島の人たちってのは、みんな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000a6a",
+   "offset": 2666,
+   "ptr": [
+    1048
+   ],
+   "jp": "薫華みたいに「サムライ」なのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000a9c",
+   "offset": 2716,
+   "ptr": [
+    1078
+   ],
+   "jp": "うんにゃ、違うよ　「サムライ」になるのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000ada",
+   "offset": 2778,
+   "ptr": [
+    1086
+   ],
+   "jp": "島や集落を守るお仕事についてるコだけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000b12",
+   "offset": 2834,
+   "ptr": [
+    1108
+   ],
+   "jp": "一緒に島で暮らしてる人間の先生から、剣の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000b50",
+   "offset": 2896,
+   "ptr": [
+    1116
+   ],
+   "jp": "使い方を習って、訓練をするんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000b82",
+   "offset": 2946,
+   "ptr": [
+    1138
+   ],
+   "jp": "そういや、薫華の島には東方から移民して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000bbc",
+   "offset": 3004,
+   "ptr": [
+    1146
+   ],
+   "jp": "きた人間たちも、一緒に暮らしてるんだっけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000bfa",
+   "offset": 3066,
+   "ptr": [
+    1178
+   ],
+   "jp": "そーそー、みんな仲良しなのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000c26",
+   "offset": 3110,
+   "ptr": [
+    1200
+   ],
+   "jp": "（俺とは、まるで違う”剣術”なのは、きっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000c66",
+   "offset": 3174,
+   "ptr": [
+    1208
+   ],
+   "jp": "　その流れを汲んでるからなんだろうな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000ca0",
+   "offset": 3232,
+   "ptr": [
+    1238
+   ],
+   "jp": "乙女に選ばれなかったら、薫華は今も",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000cd4",
+   "offset": 3284,
+   "ptr": [
+    1246
+   ],
+   "jp": "島でみんなと暮らしてたんだろーなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000d08",
+   "offset": 3336,
+   "ptr": [
+    1268
+   ],
+   "jp": "‥‥‥後悔とか、してるか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000d30",
+   "offset": 3376,
+   "ptr": [
+    1300
+   ],
+   "jp": "んーん、ちっとも♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000d4c",
+   "offset": 3404,
+   "ptr": [
+    1322
+   ],
+   "jp": "島の外には何があるのかなーって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000d7a",
+   "offset": 3450,
+   "ptr": [
+    1330
+   ],
+   "jp": "ずぅーっと興味ジンジンだったし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000da8",
+   "offset": 3496,
+   "ptr": [
+    1352
+   ],
+   "jp": "ファルシアやパニーニャとも会えたんだもん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000de6",
+   "offset": 3558,
+   "ptr": [
+    1360
+   ],
+   "jp": "全然、さみしくなんかないよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000e0e",
+   "offset": 3598,
+   "ptr": [
+    1390
+   ],
+   "jp": "レインも、とってもいいヒトだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000e3c",
+   "offset": 3644,
+   "ptr": [
+    1398
+   ],
+   "jp": "毎日、ワクワクですっごく楽しいのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000e74",
+   "offset": 3700,
+   "ptr": [
+    1420
+   ],
+   "jp": "‥‥‥そっか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000e88",
+   "offset": 3720,
+   "ptr": [
+    1450
+   ],
+   "jp": "でも一番うれしいのは、師匠のお小言を聞かず",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000ec8",
+   "offset": 3784,
+   "ptr": [
+    1458
+   ],
+   "jp": "にすむことなんだけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000ef0",
+   "offset": 3824,
+   "ptr": [
+    1480
+   ],
+   "jp": "ん？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000efe",
+   "offset": 3838,
+   "ptr": [
+    1512
+   ],
+   "jp": "にゃんでもないでござるよっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm197_000f2a",
+   "offset": 3882,
+   "ptr": [
+    1520
+   ],
+   "jp": "にゃ、にゃはははは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

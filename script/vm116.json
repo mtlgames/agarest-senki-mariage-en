@@ -1,0 +1,96 @@
+{
+ "sources": [
+  "00.DAT[116]"
+ ],
+ "pool": 584,
+ "entries": [
+  {
+   "id": "vm116_00024a",
+   "offset": 586,
+   "ptr": [
+    388
+   ],
+   "jp": "‥‥‥探索範囲外に離脱移動を確認",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm116_00027c",
+   "offset": 636,
+   "ptr": [
+    412
+   ],
+   "jp": "どちらへお出かけでございますか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm116_0002aa",
+   "offset": 682,
+   "ptr": [
+    420
+   ],
+   "jp": "お坊ちゃま、お嬢様",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm116_0002c6",
+   "offset": 710,
+   "ptr": [
+    444
+   ],
+   "jp": "一度態勢を整えてから戻ってくるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm116_0002f8",
+   "offset": 760,
+   "ptr": [
+    476
+   ],
+   "jp": "左様でございますか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm116_00031e",
+   "offset": 798,
+   "ptr": [
+    484
+   ],
+   "jp": "では、私はここでお待ちいたしております",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm116_000358",
+   "offset": 856,
+   "ptr": [
+    508
+   ],
+   "jp": "行ってらっしゃいませ、お坊ちゃま、お嬢様",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm116_000396",
+   "offset": 918,
+   "ptr": [
+    532
+   ],
+   "jp": "お早いお帰りを‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

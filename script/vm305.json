@@ -1,0 +1,426 @@
+{
+ "sources": [
+  "00.DAT[305]"
+ ],
+ "pool": 2490,
+ "entries": [
+  {
+   "id": "vm305_0009bc",
+   "offset": 2492,
+   "ptr": [
+    1902
+   ],
+   "jp": "レイン、夕食できたぞ～っ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_0009e4",
+   "offset": 2532,
+   "ptr": [
+    1916
+   ],
+   "jp": "レインが食べてみたいって言ってた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000a16",
+   "offset": 2582,
+   "ptr": [
+    1924
+   ],
+   "jp": "お刺身、がんばって作ってみたのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000a48",
+   "offset": 2632,
+   "ptr": [
+    1938
+   ],
+   "jp": "おお、うまそうだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000a64",
+   "offset": 2660,
+   "ptr": [
+    1952
+   ],
+   "jp": "これって、たしかヤマト伝来の料理で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000a98",
+   "offset": 2712,
+   "ptr": [
+    1960
+   ],
+   "jp": "新鮮な魚じゃないとダメなんだよな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000acc",
+   "offset": 2764,
+   "ptr": [
+    1982
+   ],
+   "jp": "うん、島だったら釣ってくるんだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000b00",
+   "offset": 2816,
+   "ptr": [
+    1990
+   ],
+   "jp": "ここじゃ無理だったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000b22",
+   "offset": 2850,
+   "ptr": [
+    2022
+   ],
+   "jp": "チョー奮発して、一番新鮮なお魚を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000b54",
+   "offset": 2900,
+   "ptr": [
+    2030
+   ],
+   "jp": "買ってきたのだ　えっへん♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000b7c",
+   "offset": 2940,
+   "ptr": [
+    2044
+   ],
+   "jp": "ありがとう、感謝して食べるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000ba8",
+   "offset": 2984,
+   "ptr": [
+    2058
+   ],
+   "jp": "（もぐもぐ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000bc4",
+   "offset": 3012,
+   "ptr": [
+    2072
+   ],
+   "jp": "うん、もっと生臭いかと思ったけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000bf6",
+   "offset": 3062,
+   "ptr": [
+    2080
+   ],
+   "jp": "さっぱりしてて、すごく美味しい！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000c28",
+   "offset": 3112,
+   "ptr": [
+    2104
+   ],
+   "jp": "おしょーゆとワサビのおかげなのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000c5a",
+   "offset": 3162,
+   "ptr": [
+    2112
+   ],
+   "jp": "ワサビは殺菌もしてくれるのだぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000c8c",
+   "offset": 3212,
+   "ptr": [
+    2126
+   ],
+   "jp": "好きなだけ食べていいからね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000cb4",
+   "offset": 3252,
+   "ptr": [
+    2140
+   ],
+   "jp": "しかし、薫華って意外と料理上手だよな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000cec",
+   "offset": 3308,
+   "ptr": [
+    2148
+   ],
+   "jp": "旅の時でも、ささっと作ってたし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000d1a",
+   "offset": 3354,
+   "ptr": [
+    2188
+   ],
+   "jp": "切ったり焼いたりだけの簡単な料理は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000d4e",
+   "offset": 3406,
+   "ptr": [
+    2196
+   ],
+   "jp": "チョー得意なのだよ　えっへん！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000d7c",
+   "offset": 3452,
+   "ptr": [
+    2218
+   ],
+   "jp": "火加減とかは、ニオイでわかるしね～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000db4",
+   "offset": 3508,
+   "ptr": [
+    2232
+   ],
+   "jp": "料理の勘‥‥‥むしろ、野性の勘か",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000de6",
+   "offset": 3558,
+   "ptr": [
+    2240
+   ],
+   "jp": "たいしたもんだな、本当に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000e0c",
+   "offset": 3596,
+   "ptr": [
+    2254
+   ],
+   "jp": "で、せっかくのお刺身なのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000e34",
+   "offset": 3636,
+   "ptr": [
+    2262
+   ],
+   "jp": "薫華はやっぱり、バナナなのな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000e60",
+   "offset": 3680,
+   "ptr": [
+    2294
+   ],
+   "jp": "にゃははは♪　バナナがあれば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000e8c",
+   "offset": 3724,
+   "ptr": [
+    2302
+   ],
+   "jp": "薫華は大満足だからねえ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000eae",
+   "offset": 3758,
+   "ptr": [
+    2316
+   ],
+   "jp": "なんか、悪いな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000ec4",
+   "offset": 3780,
+   "ptr": [
+    2324
+   ],
+   "jp": "食べられないものを作らせてさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000ef0",
+   "offset": 3824,
+   "ptr": [
+    2346
+   ],
+   "jp": "いいんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000f00",
+   "offset": 3840,
+   "ptr": [
+    2360
+   ],
+   "jp": "レインが美味しそうに食べてる顔を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000f32",
+   "offset": 3890,
+   "ptr": [
+    2368
+   ],
+   "jp": "見るのが、薫華は好きなのだから③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000f64",
+   "offset": 3940,
+   "ptr": [
+    2382
+   ],
+   "jp": "だから、食べたいものがあったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000f92",
+   "offset": 3986,
+   "ptr": [
+    2390
+   ],
+   "jp": "遠慮せず、どさどさ言いつけてね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000fc4",
+   "offset": 4036,
+   "ptr": [
+    2414
+   ],
+   "jp": "あんまり難しいのだと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000fe4",
+   "offset": 4068,
+   "ptr": [
+    2422
+   ],
+   "jp": "困るけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm305_000ffa",
+   "offset": 4090,
+   "ptr": [
+    2436
+   ],
+   "jp": "うん、ありがとう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

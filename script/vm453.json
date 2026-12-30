@@ -1,0 +1,987 @@
+{
+ "sources": [
+  "00.DAT[453]"
+ ],
+ "pool": 4980,
+ "entries": [
+  {
+   "id": "vm453_001376",
+   "offset": 4982,
+   "ptr": [
+    2882
+   ],
+   "jp": "はぁ‥‥‥やっと到着したぜ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_00139e",
+   "offset": 5022,
+   "ptr": [
+    2910
+   ],
+   "jp": "ふぅ‥‥‥やっと到着したぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0013c6",
+   "offset": 5062,
+   "ptr": [
+    2948
+   ],
+   "jp": "もう‥‥‥だめ‥‥‥ぽ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0013ec",
+   "offset": 5100,
+   "ptr": [
+    3006
+   ],
+   "jp": "ほらっ、勇者さまもピアも元気出して！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001424",
+   "offset": 5156,
+   "ptr": [
+    3014
+   ],
+   "jp": "宿についたら、ゆっくり休めますから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001458",
+   "offset": 5208,
+   "ptr": [
+    3084
+   ],
+   "jp": "しゃんとしてください、ラルク",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001484",
+   "offset": 5252,
+   "ptr": [
+    3092
+   ],
+   "jp": "まがりなりにも「勇者」なんですから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0014b8",
+   "offset": 5304,
+   "ptr": [
+    3112
+   ],
+   "jp": "しゃんとしてください、シエラ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0014e4",
+   "offset": 5348,
+   "ptr": [
+    3120
+   ],
+   "jp": "まがりなりにも「勇者」なんですから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001518",
+   "offset": 5400,
+   "ptr": [
+    3172
+   ],
+   "jp": "そうですわよ、恥を知りなさい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001544",
+   "offset": 5444,
+   "ptr": [
+    3210
+   ],
+   "jp": "山道を降るまで、ずっと戦闘員たちに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001578",
+   "offset": 5496,
+   "ptr": [
+    3218
+   ],
+   "jp": "おんぶされてたのは誰じゃったかのう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0015b0",
+   "offset": 5552,
+   "ptr": [
+    3258
+   ],
+   "jp": "あ、ははは‥‥‥聞こえないですわ～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0015e8",
+   "offset": 5608,
+   "ptr": [
+    3274
+   ],
+   "jp": "ぶー！　ぶー！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0015fe",
+   "offset": 5630,
+   "ptr": [
+    3334
+   ],
+   "jp": "もう、みんな　仲良しなのはいいけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001632",
+   "offset": 5682,
+   "ptr": [
+    3342
+   ],
+   "jp": "ちょっとだけ自重しなくちゃダメよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001666",
+   "offset": 5734,
+   "ptr": [
+    3358
+   ],
+   "jp": "ほら、周りの人たちが注目してるし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001698",
+   "offset": 5784,
+   "ptr": [
+    3408
+   ],
+   "jp": "げ、ホントだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0016b4",
+   "offset": 5812,
+   "ptr": [
+    3446
+   ],
+   "jp": "うわ、ホントだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0016d4",
+   "offset": 5844,
+   "ptr": [
+    3496
+   ],
+   "jp": "あのう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0016e8",
+   "offset": 5864,
+   "ptr": [
+    3544
+   ],
+   "jp": "は、はい！　騒がしくしてすみません！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001720",
+   "offset": 5920,
+   "ptr": [
+    3572
+   ],
+   "jp": "は、はい！　騒がしくしてすみません！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001758",
+   "offset": 5976,
+   "ptr": [
+    3588
+   ],
+   "jp": "いや、そうではなくてな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_00177a",
+   "offset": 6010,
+   "ptr": [
+    3596
+   ],
+   "jp": "不躾な質問ですまんが、もしかしたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0017ae",
+   "offset": 6062,
+   "ptr": [
+    3622
+   ],
+   "jp": "お前さん‥‥‥いや、貴方さまは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0017dc",
+   "offset": 6108,
+   "ptr": [
+    3630
+   ],
+   "jp": "「虹の剣」の勇者さまではござらぬか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001814",
+   "offset": 6164,
+   "ptr": [
+    3666
+   ],
+   "jp": "え！？　いや、まあ‥‥‥そうですけど？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_00184e",
+   "offset": 6222,
+   "ptr": [
+    3694
+   ],
+   "jp": "え！？　いや、まあ‥‥‥そうですけど？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001888",
+   "offset": 6280,
+   "ptr": [
+    3742
+   ],
+   "jp": "やっぱりそうなのか！？　うぉーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0018bc",
+   "offset": 6332,
+   "ptr": [
+    3750
+   ],
+   "jp": "すっげぇ、すげえぞーっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0018e4",
+   "offset": 6372,
+   "ptr": [
+    3774
+   ],
+   "jp": "勇者レインさまの後継者が、この街を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001918",
+   "offset": 6424,
+   "ptr": [
+    3782
+   ],
+   "jp": "尋ねてくださるだなんて③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_00193e",
+   "offset": 6462,
+   "ptr": [
+    3806
+   ],
+   "jp": "こいつは大ニュースだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001960",
+   "offset": 6496,
+   "ptr": [
+    3814
+   ],
+   "jp": "ばっちゃんにも報せねえといけねえ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001998",
+   "offset": 6552,
+   "ptr": [
+    3838
+   ],
+   "jp": "ゆうしゃさまぁ、握手してぇ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0019c4",
+   "offset": 6596,
+   "ptr": [
+    3874
+   ],
+   "jp": "ちょ、ちょっと！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0019e0",
+   "offset": 6624,
+   "ptr": [
+    3882
+   ],
+   "jp": "あわわわわ‥‥‥！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001a06",
+   "offset": 6662,
+   "ptr": [
+    3910
+   ],
+   "jp": "ちょ、ちょっと！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001a22",
+   "offset": 6690,
+   "ptr": [
+    3918
+   ],
+   "jp": "あわわわわ‥‥‥！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001a48",
+   "offset": 6728,
+   "ptr": [
+    3982
+   ],
+   "jp": "これって、もしかしてメグレスの街と",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001a7c",
+   "offset": 6780,
+   "ptr": [
+    3990
+   ],
+   "jp": "おんなじ現象なんじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001aa4",
+   "offset": 6820,
+   "ptr": [
+    4026
+   ],
+   "jp": "でも私たちはまだ、このあたりでは特に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001adc",
+   "offset": 6876,
+   "ptr": [
+    4034
+   ],
+   "jp": "何もしていないのですが‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001b0a",
+   "offset": 6922,
+   "ptr": [
+    4094
+   ],
+   "jp": "何もしておらずとも、街の者たちは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001b3c",
+   "offset": 6972,
+   "ptr": [
+    4102
+   ],
+   "jp": "よく知っておるのじゃろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001b62",
+   "offset": 7010,
+   "ptr": [
+    4118
+   ],
+   "jp": "「勇者」と「乙女」というものが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001b90",
+   "offset": 7056,
+   "ptr": [
+    4126
+   ],
+   "jp": "　自分たちの味方であるということをな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001bc8",
+   "offset": 7112,
+   "ptr": [
+    4184
+   ],
+   "jp": "そうね‥‥‥だって、このメラクの街は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001c00",
+   "offset": 7168,
+   "ptr": [
+    4192
+   ],
+   "jp": "先代の勇者たちのがんばりによって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001c32",
+   "offset": 7218,
+   "ptr": [
+    4208
+   ],
+   "jp": "魔物の脅威から救われたことのある",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001c64",
+   "offset": 7268,
+   "ptr": [
+    4216
+   ],
+   "jp": "街のひとつなんだものね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001c86",
+   "offset": 7302,
+   "ptr": [
+    4282
+   ],
+   "jp": "おお、納得‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001ca0",
+   "offset": 7328,
+   "ptr": [
+    4386
+   ],
+   "jp": "風の噂で、当代の勇者さまが、再び",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001cd2",
+   "offset": 7378,
+   "ptr": [
+    4394
+   ],
+   "jp": "旅立たれたことは、聞いておりました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001d06",
+   "offset": 7430,
+   "ptr": [
+    4410
+   ],
+   "jp": "このメラクは、先代さまご夫婦とその仲間の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001d44",
+   "offset": 7492,
+   "ptr": [
+    4418
+   ],
+   "jp": "みなさまに救われたのですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001d6c",
+   "offset": 7532,
+   "ptr": [
+    4446
+   ],
+   "jp": "父さんや、母さんたちが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001d98",
+   "offset": 7576,
+   "ptr": [
+    4466
+   ],
+   "jp": "パパや、ママたちが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001dbe",
+   "offset": 7614,
+   "ptr": [
+    4482
+   ],
+   "jp": "レインさまたちが、砂漠を火炎地獄に変えた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001dfc",
+   "offset": 7676,
+   "ptr": [
+    4490
+   ],
+   "jp": "魔物を退治してくださらなかったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001e2e",
+   "offset": 7726,
+   "ptr": [
+    4506
+   ],
+   "jp": "今頃、この街は干からびて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001e54",
+   "offset": 7764,
+   "ptr": [
+    4514
+   ],
+   "jp": "滅びてしまっていたでしょう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001e7c",
+   "offset": 7804,
+   "ptr": [
+    4530
+   ],
+   "jp": "だから、この街の人たちは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001ea2",
+   "offset": 7842,
+   "ptr": [
+    4538
+   ],
+   "jp": "あんなにも歓迎してくれたんですね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001ed4",
+   "offset": 7892,
+   "ptr": [
+    4554
+   ],
+   "jp": "この街だけではございませんぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001f00",
+   "offset": 7936,
+   "ptr": [
+    4570
+   ],
+   "jp": "レインさまたちは、旅の途中で訪れた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001f34",
+   "offset": 7988,
+   "ptr": [
+    4578
+   ],
+   "jp": "多くの街を救ってくださいました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001f62",
+   "offset": 8034,
+   "ptr": [
+    4594
+   ],
+   "jp": "この地方一帯が、勇者さまのおかげで活気を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001fa0",
+   "offset": 8096,
+   "ptr": [
+    4602
+   ],
+   "jp": "取り戻し、こうして復興しつつあるのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_001fda",
+   "offset": 8154,
+   "ptr": [
+    4618
+   ],
+   "jp": "（先代の勇者たちの足跡が、こうやって今も",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_002018",
+   "offset": 8216,
+   "ptr": [
+    4626
+   ],
+   "jp": "　語り継がれて、感謝されてるんだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_002056",
+   "offset": 8278,
+   "ptr": [
+    4664
+   ],
+   "jp": "（父さんや母さんたちが、すごかったのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_002090",
+   "offset": 8336,
+   "ptr": [
+    4672
+   ],
+   "jp": "　なんとなく理解してたつもりだったけど）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0020ce",
+   "offset": 8398,
+   "ptr": [
+    4688
+   ],
+   "jp": "（改めて今、思い知らされた気がする",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_002102",
+   "offset": 8450,
+   "ptr": [
+    4696
+   ],
+   "jp": "「勇者」って‥‥‥すごいんだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_00213a",
+   "offset": 8506,
+   "ptr": [
+    4712
+   ],
+   "jp": "（俺も‥‥‥父さんのように‥‥‥！！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_002174",
+   "offset": 8564,
+   "ptr": [
+    4732
+   ],
+   "jp": "（パパやママたちが、すごかったのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0021a8",
+   "offset": 8616,
+   "ptr": [
+    4740
+   ],
+   "jp": "　なんとなく理解してたつもりだったけど）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0021e6",
+   "offset": 8678,
+   "ptr": [
+    4756
+   ],
+   "jp": "（改めて今、思い知らされた気がするよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_00221e",
+   "offset": 8734,
+   "ptr": [
+    4764
+   ],
+   "jp": "「勇者」って‥‥‥すごいんだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_002256",
+   "offset": 8790,
+   "ptr": [
+    4780
+   ],
+   "jp": "（あたしも、パパたちみたいに‥‥‥！！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_002294",
+   "offset": 8852,
+   "ptr": [
+    4814
+   ],
+   "jp": "他の街にもぜひ、足をお運びください",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0022c8",
+   "offset": 8904,
+   "ptr": [
+    4822
+   ],
+   "jp": "みな、きっと大喜びで迎えることでしょう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_002302",
+   "offset": 8962,
+   "ptr": [
+    4838
+   ],
+   "jp": "あなたのご両親とその仲間のみなさんが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_00233a",
+   "offset": 9018,
+   "ptr": [
+    4846
+   ],
+   "jp": "どれだけの人々を救い、希望を与えたのか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_002374",
+   "offset": 9076,
+   "ptr": [
+    4874
+   ],
+   "jp": "ご子息である貴方に、確かめてほしいのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0023b2",
+   "offset": 9138,
+   "ptr": [
+    4894
+   ],
+   "jp": "ご息女である貴方に、確かめてほしいのです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_0023f0",
+   "offset": 9200,
+   "ptr": [
+    4920
+   ],
+   "jp": "ええ、亡き父母に代わって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm453_002416",
+   "offset": 9238,
+   "ptr": [
+    4928
+   ],
+   "jp": "そうさせてもらいたいと思います",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

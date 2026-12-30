@@ -1,0 +1,1218 @@
+{
+ "sources": [
+  "00.DAT[138]"
+ ],
+ "pool": 4870,
+ "entries": [
+  {
+   "id": "vm138_001308",
+   "offset": 4872,
+   "ptr": [
+    2716
+   ],
+   "jp": "お邪魔させてもらうわよ、レイン？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00133a",
+   "offset": 4922,
+   "ptr": [
+    2738
+   ],
+   "jp": "‥‥‥パニーニャ、か",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00135a",
+   "offset": 4954,
+   "ptr": [
+    2760
+   ],
+   "jp": "すまないけど、今はまだひとりに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001388",
+   "offset": 5000,
+   "ptr": [
+    2768
+   ],
+   "jp": "しておいてくれないか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0013b0",
+   "offset": 5040,
+   "ptr": [
+    2800
+   ],
+   "jp": "ひとりで立ち直れるんだったら、もう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0013e4",
+   "offset": 5092,
+   "ptr": [
+    2808
+   ],
+   "jp": "とっくに立ち直っているでしょうが？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001418",
+   "offset": 5144,
+   "ptr": [
+    2830
+   ],
+   "jp": "貴方はそういう人だもの　間近で観察して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001452",
+   "offset": 5202,
+   "ptr": [
+    2838
+   ],
+   "jp": "きたから、それぐらいはわかってるわよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00148a",
+   "offset": 5258,
+   "ptr": [
+    2852
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00149e",
+   "offset": 5278,
+   "ptr": [
+    2882
+   ],
+   "jp": "ショックだった？　魔①のヤツに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0014cc",
+   "offset": 5324,
+   "ptr": [
+    2890
+   ],
+   "jp": "あんな無茶苦茶なこと言われちゃってさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001504",
+   "offset": 5380,
+   "ptr": [
+    2912
+   ],
+   "jp": "情けないのは承知で言うけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001536",
+   "offset": 5430,
+   "ptr": [
+    2920
+   ],
+   "jp": "正直、かなりひどく、こたえているよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00156a",
+   "offset": 5482,
+   "ptr": [
+    2942
+   ],
+   "jp": "自分のやってきたことどころか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001596",
+   "offset": 5526,
+   "ptr": [
+    2950
+   ],
+   "jp": "信じてきた全てをひっくり返されて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0015c8",
+   "offset": 5576,
+   "ptr": [
+    2972
+   ],
+   "jp": "頭の中がぐちゃぐちゃで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0015f4",
+   "offset": 5620,
+   "ptr": [
+    2980
+   ],
+   "jp": "なにがなんだか、わかんなくなってる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001628",
+   "offset": 5672,
+   "ptr": [
+    3010
+   ],
+   "jp": "ま、それもしょうがないよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001650",
+   "offset": 5712,
+   "ptr": [
+    3018
+   ],
+   "jp": "私だって、結構キツかったもん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00167c",
+   "offset": 5756,
+   "ptr": [
+    3040
+   ],
+   "jp": "パニーニャは、もう平気なのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0016aa",
+   "offset": 5802,
+   "ptr": [
+    3072
+   ],
+   "jp": "知ってるでしょ、おねーさんの特技",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0016dc",
+   "offset": 5852,
+   "ptr": [
+    3094
+   ],
+   "jp": "都合の悪いことは、とりあえず",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001708",
+   "offset": 5896,
+   "ptr": [
+    3102
+   ],
+   "jp": "ぽーいっ！　‥‥‥ってね♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001730",
+   "offset": 5936,
+   "ptr": [
+    3124
+   ],
+   "jp": "ははは、そうだったよな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001752",
+   "offset": 5970,
+   "ptr": [
+    3132
+   ],
+   "jp": "うん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001762",
+   "offset": 5986,
+   "ptr": [
+    3154
+   ],
+   "jp": "俺も、パニーニャみたいに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001788",
+   "offset": 6024,
+   "ptr": [
+    3162
+   ],
+   "jp": "できたらよかったんだけどな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0017b0",
+   "offset": 6064,
+   "ptr": [
+    3192
+   ],
+   "jp": "やっちゃえばいいじゃない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0017d8",
+   "offset": 6104,
+   "ptr": [
+    3224
+   ],
+   "jp": "「歯車」の使命なんか知るもんかー！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00180c",
+   "offset": 6156,
+   "ptr": [
+    3232
+   ],
+   "jp": "「勇者」なんて、やってられるかー！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001840",
+   "offset": 6208,
+   "ptr": [
+    3262
+   ],
+   "jp": "そうすれば、きっと楽になれちゃうよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001878",
+   "offset": 6264,
+   "ptr": [
+    3284
+   ],
+   "jp": "できもしないことを、そうやって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0018a6",
+   "offset": 6310,
+   "ptr": [
+    3292
+   ],
+   "jp": "無責任に煽らないでくれよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0018cc",
+   "offset": 6348,
+   "ptr": [
+    3314
+   ],
+   "jp": "できないって‥‥‥だから、どうして？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001904",
+   "offset": 6404,
+   "ptr": [
+    3336
+   ],
+   "jp": "決めるのは、貴方じゃないの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00192c",
+   "offset": 6444,
+   "ptr": [
+    3344
+   ],
+   "jp": "好きにしたらいいだけじゃない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00195a",
+   "offset": 6490,
+   "ptr": [
+    3366
+   ],
+   "jp": "だから、それができないことだって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00198c",
+   "offset": 6540,
+   "ptr": [
+    3374
+   ],
+   "jp": "言ってるんじゃないか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0019b2",
+   "offset": 6578,
+   "ptr": [
+    3396
+   ],
+   "jp": "俺は「勇者」なんだぞ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0019d8",
+   "offset": 6616,
+   "ptr": [
+    3404
+   ],
+   "jp": "魔①を倒す「使命」があるんだぞ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001a0c",
+   "offset": 6668,
+   "ptr": [
+    3426
+   ],
+   "jp": "それを放り出したら、この世界が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001a44",
+   "offset": 6724,
+   "ptr": [
+    3458
+   ],
+   "jp": "無茶苦茶になったりはしないわよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001a72",
+   "offset": 6770,
+   "ptr": [
+    3480
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001a7a",
+   "offset": 6778,
+   "ptr": [
+    3502
+   ],
+   "jp": "魔①だって、言っていたじゃない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001aa8",
+   "offset": 6824,
+   "ptr": [
+    3510
+   ],
+   "jp": "「勇者」は代わりのきく「部品」だって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001ae0",
+   "offset": 6880,
+   "ptr": [
+    3532
+   ],
+   "jp": "貴方が「歯車」として働かなくなったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001b18",
+   "offset": 6936,
+   "ptr": [
+    3540
+   ],
+   "jp": "別の誰かが、そこへと組み込まれるだけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001b50",
+   "offset": 6992,
+   "ptr": [
+    3570
+   ],
+   "jp": "イーリスが「永久機関」を維持したいなら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001b8a",
+   "offset": 7050,
+   "ptr": [
+    3578
+   ],
+   "jp": "絶対そうするに決まってるわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001bb2",
+   "offset": 7090,
+   "ptr": [
+    3600
+   ],
+   "jp": "だから、貴方が引け目を感じたりする",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001be6",
+   "offset": 7142,
+   "ptr": [
+    3608
+   ],
+   "jp": "必要なんてものはないのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001c0c",
+   "offset": 7180,
+   "ptr": [
+    3630
+   ],
+   "jp": "そんな‥‥‥そんなのは、屁理屈だ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001c44",
+   "offset": 7236,
+   "ptr": [
+    3652
+   ],
+   "jp": "そもそも、魔①が言ってたことだぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001c78",
+   "offset": 7288,
+   "ptr": [
+    3660
+   ],
+   "jp": "本当にそうかどうかなんて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001ca6",
+   "offset": 7334,
+   "ptr": [
+    3692
+   ],
+   "jp": "わかんない‥‥‥でしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001ccc",
+   "offset": 7372,
+   "ptr": [
+    3700
+   ],
+   "jp": "だけど、貴方はそれを信じてるじゃない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001d04",
+   "offset": 7428,
+   "ptr": [
+    3722
+   ],
+   "jp": "じゃなきゃ、そんなにも「勇者」って名前や",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001d42",
+   "offset": 7490,
+   "ptr": [
+    3730
+   ],
+   "jp": "「使命」に囚われちゃったりしないわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001d76",
+   "offset": 7542,
+   "ptr": [
+    3752
+   ],
+   "jp": "そんなことは‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001d96",
+   "offset": 7574,
+   "ptr": [
+    3784
+   ],
+   "jp": "気づきなさいよね、いい加減に！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001dc4",
+   "offset": 7620,
+   "ptr": [
+    3806
+   ],
+   "jp": "貴方はね、自分から魔①の口にした",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001df6",
+   "offset": 7670,
+   "ptr": [
+    3814
+   ],
+   "jp": "「永久機関」ってのを肯定してるのよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001e30",
+   "offset": 7728,
+   "ptr": [
+    3836
+   ],
+   "jp": "「勇者」だから、「使命」だからって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001e64",
+   "offset": 7780,
+   "ptr": [
+    3844
+   ],
+   "jp": "理屈を並べて納得しようとしてさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001e92",
+   "offset": 7826,
+   "ptr": [
+    3866
+   ],
+   "jp": "それが「部品」になるんだってことに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001ec6",
+   "offset": 7878,
+   "ptr": [
+    3874
+   ],
+   "jp": "どうして気がつかないのよっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001ef4",
+   "offset": 7924,
+   "ptr": [
+    3896
+   ],
+   "jp": "あ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001f02",
+   "offset": 7938,
+   "ptr": [
+    3928
+   ],
+   "jp": "貴方は「勇者」なの　それは変えられない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001f3c",
+   "offset": 7996,
+   "ptr": [
+    3936
+   ],
+   "jp": "でもね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001f50",
+   "offset": 8016,
+   "ptr": [
+    3958
+   ],
+   "jp": "どんな「勇者」になっていくのかは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001f82",
+   "offset": 8066,
+   "ptr": [
+    3966
+   ],
+   "jp": "貴方自身が決めることだって、私は思う",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001fba",
+   "offset": 8122,
+   "ptr": [
+    3988
+   ],
+   "jp": "俺自身が‥‥‥決める‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001fe6",
+   "offset": 8166,
+   "ptr": [
+    4010
+   ],
+   "jp": "そうよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_001ff0",
+   "offset": 8176,
+   "ptr": [
+    4040
+   ],
+   "jp": "義務感と責任感から、あえて「歯車」に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002028",
+   "offset": 8232,
+   "ptr": [
+    4048
+   ],
+   "jp": "徹したって、それはそれで立派だと思う",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002060",
+   "offset": 8288,
+   "ptr": [
+    4070
+   ],
+   "jp": "それとは逆に、もう知らないって放り出し",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00209a",
+   "offset": 8346,
+   "ptr": [
+    4078
+   ],
+   "jp": "ちゃっても、私は軽蔑したりなんかしない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0020d4",
+   "offset": 8404,
+   "ptr": [
+    4100
+   ],
+   "jp": "自分の意志で選んだ答えなら、ね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002102",
+   "offset": 8450,
+   "ptr": [
+    4122
+   ],
+   "jp": "きびしいな、パニーニャは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002130",
+   "offset": 8496,
+   "ptr": [
+    4154
+   ],
+   "jp": "そりゃまあ、他人事ですしー",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002158",
+   "offset": 8536,
+   "ptr": [
+    4184
+   ],
+   "jp": "代わってあげられないんだったら、せいぜい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002196",
+   "offset": 8598,
+   "ptr": [
+    4192
+   ],
+   "jp": "煽るくらいはしてあげなきゃ‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0021ce",
+   "offset": 8654,
+   "ptr": [
+    4214
+   ],
+   "jp": "ははっ、ひどく横暴なお姉さんっぷりだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002206",
+   "offset": 8710,
+   "ptr": [
+    4244
+   ],
+   "jp": "あら、ヒントはめいっぱいサービスして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00223e",
+   "offset": 8766,
+   "ptr": [
+    4252
+   ],
+   "jp": "あげたつもりなんだけどなぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002270",
+   "offset": 8816,
+   "ptr": [
+    4274
+   ],
+   "jp": "貴方だって、もう気づいてるんでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0022a8",
+   "offset": 8872,
+   "ptr": [
+    4296
+   ],
+   "jp": "ああ、多分‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0022c2",
+   "offset": 8898,
+   "ptr": [
+    4328
+   ],
+   "jp": "よーし、やっといつもの貴方らしい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0022f4",
+   "offset": 8948,
+   "ptr": [
+    4336
+   ],
+   "jp": "顔つきに戻ってきたわね　うんうん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002326",
+   "offset": 8998,
+   "ptr": [
+    4358
+   ],
+   "jp": "それじゃ、解答がまとまったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002352",
+   "offset": 9042,
+   "ptr": [
+    4366
+   ],
+   "jp": "答え合わせに来てちょーだいな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002380",
+   "offset": 9088,
+   "ptr": [
+    4388
+   ],
+   "jp": "正解だったら、お姉さんが特別な",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0023ae",
+   "offset": 9134,
+   "ptr": [
+    4396
+   ],
+   "jp": "ご褒美あげちゃう‥‥‥なーんてねっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0023e6",
+   "offset": 9190,
+   "ptr": [
+    4460
+   ],
+   "jp": "どんな「勇者」になるのかは、俺自身が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00241e",
+   "offset": 9246,
+   "ptr": [
+    4468
+   ],
+   "jp": "決めること‥‥‥か",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00243a",
+   "offset": 9274,
+   "ptr": [
+    4482
+   ],
+   "jp": "（つまり、全ては俺の気持ち次第‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002474",
+   "offset": 9332,
+   "ptr": [
+    4496
+   ],
+   "jp": "（だったら‥‥‥答えは、決まってる！！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0024b2",
+   "offset": 9394,
+   "ptr": [
+    4584
+   ],
+   "jp": "あらまあ　ずいぶんとすっきりした",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0024e4",
+   "offset": 9444,
+   "ptr": [
+    4592
+   ],
+   "jp": "顔つきになってるじゃない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00250a",
+   "offset": 9482,
+   "ptr": [
+    4624
+   ],
+   "jp": "愛の鞭が効いた、ってトコかしら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00253c",
+   "offset": 9532,
+   "ptr": [
+    4646
+   ],
+   "jp": "ああ、パニーニャのおかげだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002568",
+   "offset": 9576,
+   "ptr": [
+    4668
+   ],
+   "jp": "‥‥‥って、愛の鞭？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_00258e",
+   "offset": 9614,
+   "ptr": [
+    4700
+   ],
+   "jp": "あ‥‥‥はははっ♪　まあ、言葉のアヤよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0025c8",
+   "offset": 9672,
+   "ptr": [
+    4708
+   ],
+   "jp": "あんまり深く考えないでちょうだいな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0025fc",
+   "offset": 9724,
+   "ptr": [
+    4730
+   ],
+   "jp": "あ、ああ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002612",
+   "offset": 9746,
+   "ptr": [
+    4760
+   ],
+   "jp": "それじゃあ今度は、みんなのところに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002646",
+   "offset": 9798,
+   "ptr": [
+    4768
+   ],
+   "jp": "顔を見せにいってあげなくちゃね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_002674",
+   "offset": 9844,
+   "ptr": [
+    4790
+   ],
+   "jp": "すっごく心配かけていたんだからね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0026a8",
+   "offset": 9896,
+   "ptr": [
+    4798
+   ],
+   "jp": "心して、ちゃんと謝るよーに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm138_0026d0",
+   "offset": 9936,
+   "ptr": [
+    4820
+   ],
+   "jp": "うん、わかってるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

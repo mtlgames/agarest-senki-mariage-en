@@ -1,0 +1,52 @@
+{
+ "sources": [
+  "10.DAT[13][8]"
+ ],
+ "pool": 444,
+ "entries": [
+  {
+   "id": "db08_0001bc",
+   "offset": 444,
+   "ptr": [
+    92
+   ],
+   "jp": "イーリスの法衣",
+   "en": "",
+   "box": "db08_name",
+   "status": "todo"
+  },
+  {
+   "id": "db08_0001d2",
+   "offset": 466,
+   "ptr": [
+    180
+   ],
+   "jp": "イーリスの戦衣",
+   "en": "",
+   "box": "db08_name",
+   "status": "todo"
+  },
+  {
+   "id": "db08_0001e8",
+   "offset": 488,
+   "ptr": [
+    268
+   ],
+   "jp": "イーリスの舞衣",
+   "en": "",
+   "box": "db08_name",
+   "status": "todo"
+  },
+  {
+   "id": "db08_0001fe",
+   "offset": 510,
+   "ptr": [
+    356
+   ],
+   "jp": "虹の剣",
+   "en": "",
+   "box": "db08_name",
+   "status": "todo"
+  }
+ ]
+}

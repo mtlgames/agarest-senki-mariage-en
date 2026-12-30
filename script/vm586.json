@@ -1,0 +1,1878 @@
+{
+ "sources": [
+  "00.DAT[586]"
+ ],
+ "pool": 6660,
+ "entries": [
+  {
+   "id": "vm586_001a06",
+   "offset": 6662,
+   "ptr": [
+    2850
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001a32",
+   "offset": 6706,
+   "ptr": [
+    2878
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001a60",
+   "offset": 6752,
+   "ptr": [
+    2906
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001a86",
+   "offset": 6790,
+   "ptr": [
+    2934
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001ab4",
+   "offset": 6836,
+   "ptr": [
+    2964
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001ae2",
+   "offset": 6882,
+   "ptr": [
+    2994
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001b08",
+   "offset": 6920,
+   "ptr": [
+    3024
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001b36",
+   "offset": 6966,
+   "ptr": [
+    3136
+   ],
+   "jp": "催し物‥‥‥ですか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001b56",
+   "offset": 6998,
+   "ptr": [
+    3172
+   ],
+   "jp": "うん、なんだかよくわかんないんだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001b8e",
+   "offset": 7054,
+   "ptr": [
+    3180
+   ],
+   "jp": "街の広場でイベントやるらしくってさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001bc2",
+   "offset": 7106,
+   "ptr": [
+    3204
+   ],
+   "jp": "よかったら一緒に見に行かないか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001bf4",
+   "offset": 7156,
+   "ptr": [
+    3232
+   ],
+   "jp": "うん、なんだかよくわかんないけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001c26",
+   "offset": 7206,
+   "ptr": [
+    3240
+   ],
+   "jp": "街の広場でイベントやるらしいんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001c58",
+   "offset": 7256,
+   "ptr": [
+    3264
+   ],
+   "jp": "よかったら一緒に見に行かない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001c86",
+   "offset": 7302,
+   "ptr": [
+    3300
+   ],
+   "jp": "私、あまり人混みは得意ではないんですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001cc4",
+   "offset": 7364,
+   "ptr": [
+    3336
+   ],
+   "jp": "そんなこと言わないでさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001ce6",
+   "offset": 7398,
+   "ptr": [
+    3344
+   ],
+   "jp": "彩華、いつも修行ばっかりだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001d12",
+   "offset": 7442,
+   "ptr": [
+    3368
+   ],
+   "jp": "たまには俺の息抜きにつきあってくれても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001d4c",
+   "offset": 7500,
+   "ptr": [
+    3376
+   ],
+   "jp": "いいじゃん？　な、な？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001d6e",
+   "offset": 7534,
+   "ptr": [
+    3404
+   ],
+   "jp": "そんなこと言わないでよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001d90",
+   "offset": 7568,
+   "ptr": [
+    3412
+   ],
+   "jp": "彩華、いつも修行ばっかりだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001dbc",
+   "offset": 7612,
+   "ptr": [
+    3436
+   ],
+   "jp": "たまにはあたしの息抜きにつきあってくれても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001dfc",
+   "offset": 7676,
+   "ptr": [
+    3444
+   ],
+   "jp": "いいでしょ？　ねっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001e1c",
+   "offset": 7708,
+   "ptr": [
+    3480
+   ],
+   "jp": "わ、わかりました‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001e3e",
+   "offset": 7742,
+   "ptr": [
+    3488
+   ],
+   "jp": "そこまで貴方が仰るのでしたら、まあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001e72",
+   "offset": 7794,
+   "ptr": [
+    3512
+   ],
+   "jp": "おつきあいしてあげても‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001e9e",
+   "offset": 7838,
+   "ptr": [
+    3548
+   ],
+   "jp": "よし、そんじゃ早速行こうぜ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001eca",
+   "offset": 7882,
+   "ptr": [
+    3556
+   ],
+   "jp": "もう始まってるかもしれないしさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001ef8",
+   "offset": 7928,
+   "ptr": [
+    3584
+   ],
+   "jp": "よしっ、じゃあ早速行こっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001f20",
+   "offset": 7968,
+   "ptr": [
+    3592
+   ],
+   "jp": "もう始まってるかもしれないよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001f4e",
+   "offset": 8014,
+   "ptr": [
+    3640
+   ],
+   "jp": "ちょ‥‥‥っ、手‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001f70",
+   "offset": 8048,
+   "ptr": [
+    3648
+   ],
+   "jp": "引っ張らないでくださいっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001f9c",
+   "offset": 8092,
+   "ptr": [
+    3724
+   ],
+   "jp": "すごい人混み‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001fb8",
+   "offset": 8120,
+   "ptr": [
+    3732
+   ],
+   "jp": "いったい、なにが始まるのでしょう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_001fec",
+   "offset": 8172,
+   "ptr": [
+    3768
+   ],
+   "jp": "お？　あそこに看板を発見！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002014",
+   "offset": 8212,
+   "ptr": [
+    3776
+   ],
+   "jp": "どれどれ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00202a",
+   "offset": 8234,
+   "ptr": [
+    3804
+   ],
+   "jp": "あ？　あそこに看板を発見！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002052",
+   "offset": 8274,
+   "ptr": [
+    3812
+   ],
+   "jp": "えーと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002066",
+   "offset": 8294,
+   "ptr": [
+    3828
+   ],
+   "jp": "（「くるクル☆あいアイ」プレゼンツ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0020a4",
+   "offset": 8356,
+   "ptr": [
+    3836
+   ],
+   "jp": "　「バナナ大使」選抜・早食い大会‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0020e2",
+   "offset": 8418,
+   "ptr": [
+    3872
+   ],
+   "jp": "ばっ、バナぁ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0020fc",
+   "offset": 8444,
+   "ptr": [
+    3900
+   ],
+   "jp": "（やらかしちまった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002122",
+   "offset": 8482,
+   "ptr": [
+    3908
+   ],
+   "jp": "　まさか、こんな展開だとは‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002156",
+   "offset": 8534,
+   "ptr": [
+    3936
+   ],
+   "jp": "（やっちゃった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002176",
+   "offset": 8566,
+   "ptr": [
+    3944
+   ],
+   "jp": "　まさか、こんな展開だなんて‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0021ae",
+   "offset": 8622,
+   "ptr": [
+    3968
+   ],
+   "jp": "えーと‥‥‥さ、彩華さん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0021d6",
+   "offset": 8662,
+   "ptr": [
+    4004
+   ],
+   "jp": "帰るっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0021e6",
+   "offset": 8678,
+   "ptr": [
+    4040
+   ],
+   "jp": "ちょ、ワザとじゃないんだって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002218",
+   "offset": 8728,
+   "ptr": [
+    4068
+   ],
+   "jp": "わ、ワザとじゃないんだって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002246",
+   "offset": 8774,
+   "ptr": [
+    4104
+   ],
+   "jp": "うるさいっ、この「変態勇者」っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00227a",
+   "offset": 8826,
+   "ptr": [
+    4132
+   ],
+   "jp": "いいわけなんて、聞きませんっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0022ac",
+   "offset": 8876,
+   "ptr": [
+    4156
+   ],
+   "jp": "断るのもかわいそうだから、今日ぐらい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0022e4",
+   "offset": 8932,
+   "ptr": [
+    4164
+   ],
+   "jp": "一緒に楽しんであげてもいいかなって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002318",
+   "offset": 8984,
+   "ptr": [
+    4188
+   ],
+   "jp": "‥‥‥思ってたのにぃ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00233a",
+   "offset": 9018,
+   "ptr": [
+    4196
+   ],
+   "jp": "バカバカバカぁ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00235c",
+   "offset": 9052,
+   "ptr": [
+    4232
+   ],
+   "jp": "ちょ‥‥‥っ、周りが見てるっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00238e",
+   "offset": 9102,
+   "ptr": [
+    4240
+   ],
+   "jp": "めっちゃ失笑されてるってば！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0023bc",
+   "offset": 9148,
+   "ptr": [
+    4260
+   ],
+   "jp": "（ああっ、周りが見てる～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0023ea",
+   "offset": 9194,
+   "ptr": [
+    4268
+   ],
+   "jp": "　すっごい失笑されてる～っ！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00241c",
+   "offset": 9244,
+   "ptr": [
+    4292
+   ],
+   "jp": "あのぉ‥‥‥痴話喧嘩してるところ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00244e",
+   "offset": 9294,
+   "ptr": [
+    4300
+   ],
+   "jp": "大変に失礼なんですが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002476",
+   "offset": 9334,
+   "ptr": [
+    4336
+   ],
+   "jp": "な‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00248c",
+   "offset": 9356,
+   "ptr": [
+    4360
+   ],
+   "jp": "もしかして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0024a6",
+   "offset": 9382,
+   "ptr": [
+    4368
+   ],
+   "jp": "そこのアナタは「勇者」さま？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0024d2",
+   "offset": 9426,
+   "ptr": [
+    4416
+   ],
+   "jp": "は、はあ‥‥‥、一応は、まあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002506",
+   "offset": 9478,
+   "ptr": [
+    4440
+   ],
+   "jp": "てことは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00251c",
+   "offset": 9500,
+   "ptr": [
+    4448
+   ],
+   "jp": "こちらのお嬢さんは「乙女」さま？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00254e",
+   "offset": 9550,
+   "ptr": [
+    4484
+   ],
+   "jp": "そう‥‥‥です‥‥‥けど？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002576",
+   "offset": 9590,
+   "ptr": [
+    4508
+   ],
+   "jp": "おおっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002586",
+   "offset": 9606,
+   "ptr": [
+    4516
+   ],
+   "jp": "なんというイーリスさまの思し召しっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0025be",
+   "offset": 9662,
+   "ptr": [
+    4540
+   ],
+   "jp": "ささ、こちらへ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0025d8",
+   "offset": 9688,
+   "ptr": [
+    4548
+   ],
+   "jp": "是非ともこちらへ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0025f8",
+   "offset": 9720,
+   "ptr": [
+    4596
+   ],
+   "jp": "ちょ‥‥‥っ！？　え？　え？　ええっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002632",
+   "offset": 9778,
+   "ptr": [
+    4648
+   ],
+   "jp": "さあーっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002640",
+   "offset": 9792,
+   "ptr": [
+    4656
+   ],
+   "jp": "ここでみなさまに、サプライズです！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002674",
+   "offset": 9844,
+   "ptr": [
+    4664
+   ],
+   "jp": "司会者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00267e",
+   "offset": 9854,
+   "ptr": [
+    4684
+   ],
+   "jp": "初代にして永久名誉「バナナ大使」である",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0026b8",
+   "offset": 9912,
+   "ptr": [
+    4692
+   ],
+   "jp": "薫華嬢は、勇者と共に戦う「乙女」でした",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0026f2",
+   "offset": 9970,
+   "ptr": [
+    4700
+   ],
+   "jp": "司会者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0026fc",
+   "offset": 9980,
+   "ptr": [
+    4720
+   ],
+   "jp": "今宵、このバトルになんと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00272a",
+   "offset": 10026,
+   "ptr": [
+    4728
+   ],
+   "jp": "その継承者が、電撃参戦決定～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00275e",
+   "offset": 10078,
+   "ptr": [
+    4736
+   ],
+   "jp": "司会者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002768",
+   "offset": 10088,
+   "ptr": [
+    4776
+   ],
+   "jp": "（なん‥‥‥だと‥‥‥！！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002796",
+   "offset": 10134,
+   "ptr": [
+    4804
+   ],
+   "jp": "（え？‥‥‥ちょ、ウソおぉ～っ！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0027ce",
+   "offset": 10190,
+   "ptr": [
+    4828
+   ],
+   "jp": "えーでは、飛び入りの彩華嬢を迎えた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002802",
+   "offset": 10242,
+   "ptr": [
+    4836
+   ],
+   "jp": "ところで、改めまして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00282a",
+   "offset": 10282,
+   "ptr": [
+    4844
+   ],
+   "jp": "司会者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002834",
+   "offset": 10292,
+   "ptr": [
+    4864
+   ],
+   "jp": "「情け無用のタイムアタック・チョコバナナ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002872",
+   "offset": 10354,
+   "ptr": [
+    4872
+   ],
+   "jp": "　トライアル　～ポロリもあるかもっ！？～」",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0028b2",
+   "offset": 10418,
+   "ptr": [
+    4880
+   ],
+   "jp": "司会者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0028bc",
+   "offset": 10428,
+   "ptr": [
+    4900
+   ],
+   "jp": "スタートぉ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0028d8",
+   "offset": 10456,
+   "ptr": [
+    4908
+   ],
+   "jp": "司会者",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0028e2",
+   "offset": 10466,
+   "ptr": [
+    4940
+   ],
+   "jp": "無理無理無理無理いぃぃ～～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002914",
+   "offset": 10516,
+   "ptr": [
+    4984
+   ],
+   "jp": "やだぁっ！？　バナナっ、バナナぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002946",
+   "offset": 10566,
+   "ptr": [
+    4992
+   ],
+   "jp": "見るのも、ダメなのにぃぃ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00297e",
+   "offset": 10622,
+   "ptr": [
+    5016
+   ],
+   "jp": "ん、んむぅ‥‥‥っ！？　た‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0029b2",
+   "offset": 10674,
+   "ptr": [
+    5024
+   ],
+   "jp": "食べられないんですうぅ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0029e6",
+   "offset": 10726,
+   "ptr": [
+    5048
+   ],
+   "jp": "近づけないでぇっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002a06",
+   "offset": 10758,
+   "ptr": [
+    5056
+   ],
+   "jp": "やだっ、やだやだやあぁぁ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002a3e",
+   "offset": 10814,
+   "ptr": [
+    5080
+   ],
+   "jp": "ひっく、ひっく、ひっく‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002a6c",
+   "offset": 10860,
+   "ptr": [
+    5104
+   ],
+   "jp": "べとべと‥‥‥っやだあぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002a9e",
+   "offset": 10910,
+   "ptr": [
+    5112
+   ],
+   "jp": "ぬるぬるぅ‥‥‥やああぁぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002ad2",
+   "offset": 10962,
+   "ptr": [
+    5136
+   ],
+   "jp": "すりつけないでぇ！？　ホントにぃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002b04",
+   "offset": 11012,
+   "ptr": [
+    5144
+   ],
+   "jp": "ホントにぃ‥‥‥ヤなのぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002b36",
+   "offset": 11062,
+   "ptr": [
+    5168
+   ],
+   "jp": "ひ‥‥‥っ！？　そんな、大きな‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002b70",
+   "offset": 11120,
+   "ptr": [
+    5192
+   ],
+   "jp": "無理無理無理無理いぃ‥‥‥っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002ba2",
+   "offset": 11170,
+   "ptr": [
+    5200
+   ],
+   "jp": "そんなの、絶対、入らないぃ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002bdc",
+   "offset": 11228,
+   "ptr": [
+    5224
+   ],
+   "jp": "むぐぐ‥‥‥っ、んっ、ぐむむ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002c14",
+   "offset": 11284,
+   "ptr": [
+    5248
+   ],
+   "jp": "げほっ！　げほげほっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002c36",
+   "offset": 11318,
+   "ptr": [
+    5256
+   ],
+   "jp": "ふぇ‥‥‥っ、ふえええぇぇ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002c6a",
+   "offset": 11370,
+   "ptr": [
+    5280
+   ],
+   "jp": "ぐす‥‥‥っ、堪忍してぇ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002c9c",
+   "offset": 11420,
+   "ptr": [
+    5288
+   ],
+   "jp": "もぉ、いじめないでえぇぇ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002cce",
+   "offset": 11470,
+   "ptr": [
+    5312
+   ],
+   "jp": "うえぇ～んっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002ce8",
+   "offset": 11496,
+   "ptr": [
+    5376
+   ],
+   "jp": "ひっく、ひっく‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002d08",
+   "offset": 11528,
+   "ptr": [
+    5412
+   ],
+   "jp": "もう泣くなよ、彩華",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002d24",
+   "offset": 11556,
+   "ptr": [
+    5420
+   ],
+   "jp": "向こうも悪ノリはしてたけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002d4c",
+   "offset": 11596,
+   "ptr": [
+    5444
+   ],
+   "jp": "悪気があったわけじゃないんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002d78",
+   "offset": 11640,
+   "ptr": [
+    5452
+   ],
+   "jp": "土下座して謝ってくれてただろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002daa",
+   "offset": 11690,
+   "ptr": [
+    5480
+   ],
+   "jp": "ごめんね　助けてあげられなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002dd8",
+   "offset": 11736,
+   "ptr": [
+    5488
+   ],
+   "jp": "すごい人混みだったから入れなくて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002e12",
+   "offset": 11794,
+   "ptr": [
+    5512
+   ],
+   "jp": "は、恥ずかしいぃ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002e38",
+   "offset": 11832,
+   "ptr": [
+    5520
+   ],
+   "jp": "あんな姿‥‥‥みんなに見られてぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002e72",
+   "offset": 11890,
+   "ptr": [
+    5544
+   ],
+   "jp": "もぉ‥‥‥お嫁にいけないよぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002eaa",
+   "offset": 11946,
+   "ptr": [
+    5580
+   ],
+   "jp": "その時は、俺が責任とるからっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002edc",
+   "offset": 11996,
+   "ptr": [
+    5616
+   ],
+   "jp": "‥‥‥え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002eec",
+   "offset": 12012,
+   "ptr": [
+    5640
+   ],
+   "jp": "もとはといえば、俺が彩華を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002f14",
+   "offset": 12052,
+   "ptr": [
+    5648
+   ],
+   "jp": "ここに連れてきたせいなんだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002f40",
+   "offset": 12096,
+   "ptr": [
+    5672
+   ],
+   "jp": "この件については、俺が責任とるから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002f78",
+   "offset": 12152,
+   "ptr": [
+    5680
+   ],
+   "jp": "彩華を笑うヤツはぶっとばしてやるし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002fac",
+   "offset": 12204,
+   "ptr": [
+    5704
+   ],
+   "jp": "絶対、もう泣かせたりしないから！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_002fe0",
+   "offset": 12256,
+   "ptr": [
+    5728
+   ],
+   "jp": "ほん‥‥‥っとに‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003006",
+   "offset": 12294,
+   "ptr": [
+    5752
+   ],
+   "jp": "こんな情けなくて、みっともない私を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00303a",
+   "offset": 12346,
+   "ptr": [
+    5760
+   ],
+   "jp": "ラルクは‥‥‥嫌いにならない、の？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00306e",
+   "offset": 12398,
+   "ptr": [
+    5784
+   ],
+   "jp": "なるかよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00307e",
+   "offset": 12414,
+   "ptr": [
+    5808
+   ],
+   "jp": "あ、いや‥‥‥今のは、あくまで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0030ac",
+   "offset": 12460,
+   "ptr": [
+    5816
+   ],
+   "jp": "俺の身勝手な独断でしかなくってさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0030de",
+   "offset": 12510,
+   "ptr": [
+    5840
+   ],
+   "jp": "彩華の気持ちをないがしろにするとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003112",
+   "offset": 12562,
+   "ptr": [
+    5848
+   ],
+   "jp": "そ、そういうつもりなんじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003144",
+   "offset": 12612,
+   "ptr": [
+    5884
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003158",
+   "offset": 12632,
+   "ptr": [
+    5908
+   ],
+   "jp": "さ、彩華さん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00316e",
+   "offset": 12654,
+   "ptr": [
+    5944
+   ],
+   "jp": "‥‥‥ぷっ、くくく‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003196",
+   "offset": 12694,
+   "ptr": [
+    5952
+   ],
+   "jp": "あはっ、あははははははははっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0031c4",
+   "offset": 12740,
+   "ptr": [
+    5976
+   ],
+   "jp": "彩華‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0031d4",
+   "offset": 12756,
+   "ptr": [
+    6010
+   ],
+   "jp": "わかってるよ、ちゃんと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003200",
+   "offset": 12800,
+   "ptr": [
+    6018
+   ],
+   "jp": "ラルクが悪いんじゃないんだもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00322e",
+   "offset": 12846,
+   "ptr": [
+    6042
+   ],
+   "jp": "でも‥‥‥ちゃんと守ってくれるよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003266",
+   "offset": 12902,
+   "ptr": [
+    6066
+   ],
+   "jp": "お、おう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00327c",
+   "offset": 12924,
+   "ptr": [
+    6102
+   ],
+   "jp": "じゃあ、許してあげます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00329e",
+   "offset": 12958,
+   "ptr": [
+    6110
+   ],
+   "jp": "そのかわり‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0032b8",
+   "offset": 12984,
+   "ptr": [
+    6134
+   ],
+   "jp": "美味しいご飯、ご馳走してくださいね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0032ec",
+   "offset": 13036,
+   "ptr": [
+    6142
+   ],
+   "jp": "なるだけ高くて、幸せな気分になれるのを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003326",
+   "offset": 13094,
+   "ptr": [
+    6166
+   ],
+   "jp": "いいっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003336",
+   "offset": 13110,
+   "ptr": [
+    6202
+   ],
+   "jp": "し、知ってるんだから‥‥‥貴方も‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003370",
+   "offset": 13168,
+   "ptr": [
+    6210
+   ],
+   "jp": "だらしない顔して‥‥‥見てたでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0033a8",
+   "offset": 13224,
+   "ptr": [
+    6234
+   ],
+   "jp": "あ‥‥‥う‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0033c2",
+   "offset": 13250,
+   "ptr": [
+    6268
+   ],
+   "jp": "へ・ん・た・い・ゆ・う・し・ゃ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0033f4",
+   "offset": 13300,
+   "ptr": [
+    6276
+   ],
+   "jp": "みんなに、言っちゃおうかな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003426",
+   "offset": 13350,
+   "ptr": [
+    6300
+   ],
+   "jp": "お、おごらせていただきますっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003454",
+   "offset": 13396,
+   "ptr": [
+    6336
+   ],
+   "jp": "うふふっ、よろしい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003474",
+   "offset": 13428,
+   "ptr": [
+    6364
+   ],
+   "jp": "‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003484",
+   "offset": 13444,
+   "ptr": [
+    6388
+   ],
+   "jp": "わかった！　これからずっと彩華の前に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0034bc",
+   "offset": 13500,
+   "ptr": [
+    6396
+   ],
+   "jp": "出されたバナナはあたしが食べてあげる！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0034f6",
+   "offset": 13558,
+   "ptr": [
+    6430
+   ],
+   "jp": "シエラ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00350a",
+   "offset": 13578,
+   "ptr": [
+    6454
+   ],
+   "jp": "もうあんな目に遭わせたりしないから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00353e",
+   "offset": 13630,
+   "ptr": [
+    6462
+   ],
+   "jp": "ずーっと、彩華のこと守るからねっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003572",
+   "offset": 13682,
+   "ptr": [
+    6498
+   ],
+   "jp": "もぉ‥‥‥ほんとに、貴方って人は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0035ac",
+   "offset": 13740,
+   "ptr": [
+    6532
+   ],
+   "jp": "それじゃあ、口直しに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_0035d4",
+   "offset": 13780,
+   "ptr": [
+    6540
+   ],
+   "jp": "何か、おいしいものを食べさせて？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_003606",
+   "offset": 13830,
+   "ptr": [
+    6564
+   ],
+   "jp": "うんうんっ、何でもおごっちゃうよ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm586_00363a",
+   "offset": 13882,
+   "ptr": [
+    6600
+   ],
+   "jp": "うふふ‥‥‥何にしようかな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

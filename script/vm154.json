@@ -1,0 +1,30 @@
+{
+ "sources": [
+  "00.DAT[154]"
+ ],
+ "pool": 108,
+ "entries": [
+  {
+   "id": "vm154_00006e",
+   "offset": 110,
+   "ptr": [
+    50
+   ],
+   "jp": "S1_10_1B",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm154_000078",
+   "offset": 120,
+   "ptr": [
+    58
+   ],
+   "jp": "「ラウエア山　突入前会話Ｂ」",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  }
+ ]
+}

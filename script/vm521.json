@@ -1,0 +1,668 @@
+{
+ "sources": [
+  "00.DAT[521]"
+ ],
+ "pool": 1940,
+ "entries": [
+  {
+   "id": "vm521_000796",
+   "offset": 1942,
+   "ptr": [
+    386
+   ],
+   "jp": "来ちゃったんだね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0007b8",
+   "offset": 1976,
+   "ptr": [
+    394
+   ],
+   "jp": "とうとう、ここまで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0007de",
+   "offset": 2014,
+   "ptr": [
+    418
+   ],
+   "jp": "来ないで、ってあんなにも、",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000806",
+   "offset": 2054,
+   "ptr": [
+    426
+   ],
+   "jp": "たくさん、たくさん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_00082c",
+   "offset": 2092,
+   "ptr": [
+    460
+   ],
+   "jp": "たくさん、たくさん、たくさん、たくさん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000866",
+   "offset": 2150,
+   "ptr": [
+    468
+   ],
+   "jp": "たくさん！たくさん！！たくさんッ！！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0008a0",
+   "offset": 2208,
+   "ptr": [
+    516
+   ],
+   "jp": "警告してやったのにさァ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0008c8",
+   "offset": 2248,
+   "ptr": [
+    524
+   ],
+   "jp": "ギャハッ、ぎゃはははハハハハはははっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000906",
+   "offset": 2310,
+   "ptr": [
+    560
+   ],
+   "jp": "そんなに死にてェのか！！　あァ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_00093a",
+   "offset": 2362,
+   "ptr": [
+    568
+   ],
+   "jp": "しみったれた生命を削って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000968",
+   "offset": 2408,
+   "ptr": [
+    592
+   ],
+   "jp": "クソ勇者どもがァッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_00098a",
+   "offset": 2442,
+   "ptr": [
+    628
+   ],
+   "jp": "悪いけどさ、俺たちはそんなつもりで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0009be",
+   "offset": 2494,
+   "ptr": [
+    636
+   ],
+   "jp": "ここまでやって来たわけじゃないぜ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0009f0",
+   "offset": 2544,
+   "ptr": [
+    664
+   ],
+   "jp": "悪いけど、あたしたち、そんなつもりで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000a28",
+   "offset": 2600,
+   "ptr": [
+    672
+   ],
+   "jp": "ここまでやって来たんじゃないから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000a5a",
+   "offset": 2650,
+   "ptr": [
+    708
+   ],
+   "jp": "‥‥‥あァ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000a6e",
+   "offset": 2670,
+   "ptr": [
+    744
+   ],
+   "jp": "俺たちは、ただ「終わらせたい」んだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000aa6",
+   "offset": 2726,
+   "ptr": [
+    772
+   ],
+   "jp": "あたしたちはね、ただ「終わらせたい」の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000ae0",
+   "offset": 2784,
+   "ptr": [
+    816
+   ],
+   "jp": "姫①と人間の間に生まれし、愛し児が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000b14",
+   "offset": 2836,
+   "ptr": [
+    824
+   ],
+   "jp": "禁忌の非情を以て、この大地へと堕とされ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000b4e",
+   "offset": 2894,
+   "ptr": [
+    848
+   ],
+   "jp": "憤怒の眼で天を仰ぎ、慨嘆と憎悪の呪いを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000b88",
+   "offset": 2952,
+   "ptr": [
+    856
+   ],
+   "jp": "撒き散らすようになってしまったことも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000bc0",
+   "offset": 3008,
+   "ptr": [
+    880
+   ],
+   "jp": "幽閉されし母親の嘆きへと応え、代わりに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000bfa",
+   "offset": 3066,
+   "ptr": [
+    888
+   ],
+   "jp": "その子を救うべく、延々と永きにわたって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000c34",
+   "offset": 3124,
+   "ptr": [
+    912
+   ],
+   "jp": "親から子へと連なる、数多の魂を捧げてきた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000c72",
+   "offset": 3186,
+   "ptr": [
+    920
+   ],
+   "jp": "「勇者」と「乙女」の系譜に連なる者たち",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000cac",
+   "offset": 3244,
+   "ptr": [
+    944
+   ],
+   "jp": "尊くて、哀しい‥‥‥その「連鎖」も‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000cea",
+   "offset": 3306,
+   "ptr": [
+    972
+   ],
+   "jp": "姫①と人間の間に生まれし、愛し児が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000d1e",
+   "offset": 3358,
+   "ptr": [
+    980
+   ],
+   "jp": "禁忌の非情を以て、この大地へと堕とされ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000d58",
+   "offset": 3416,
+   "ptr": [
+    1004
+   ],
+   "jp": "憤怒の眼で天を仰ぎ、慨嘆と憎悪の呪いを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000d92",
+   "offset": 3474,
+   "ptr": [
+    1012
+   ],
+   "jp": "撒き散らすようになってしまったことも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000dca",
+   "offset": 3530,
+   "ptr": [
+    1036
+   ],
+   "jp": "幽閉されし母親の嘆きへと応え、代わりに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000e04",
+   "offset": 3588,
+   "ptr": [
+    1044
+   ],
+   "jp": "その子を救うべく、延々と永きにわたって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000e3e",
+   "offset": 3646,
+   "ptr": [
+    1068
+   ],
+   "jp": "親から子へと連なる、数多の魂を捧げてきた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000e7c",
+   "offset": 3708,
+   "ptr": [
+    1076
+   ],
+   "jp": "「勇者」と「乙女」の系譜に連なる者たち",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000eb6",
+   "offset": 3766,
+   "ptr": [
+    1100
+   ],
+   "jp": "尊くて、哀しい‥‥‥その「連鎖」も‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000ef4",
+   "offset": 3828,
+   "ptr": [
+    1148
+   ],
+   "jp": "終わらせるために、俺はここに来たんだ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000f32",
+   "offset": 3890,
+   "ptr": [
+    1156
+   ],
+   "jp": "もうこれ以上、誰かが流す涙は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000f66",
+   "offset": 3942,
+   "ptr": [
+    1180
+   ],
+   "jp": "必要ない！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000f7a",
+   "offset": 3962,
+   "ptr": [
+    1208
+   ],
+   "jp": "終わらせるために、あたしはここに来た！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000fb8",
+   "offset": 4024,
+   "ptr": [
+    1216
+   ],
+   "jp": "もうこれ以上、誰かが流す涙は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_000fec",
+   "offset": 4076,
+   "ptr": [
+    1240
+   ],
+   "jp": "必要ないよ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_001002",
+   "offset": 4098,
+   "ptr": [
+    1288
+   ],
+   "jp": "くっ、クハハハハ‥‥‥っ♪　なんだそれ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_001040",
+   "offset": 4160,
+   "ptr": [
+    1296
+   ],
+   "jp": "本気で、そんなこと思ってんのかァ？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_00107a",
+   "offset": 4218,
+   "ptr": [
+    1332
+   ],
+   "jp": "ふざけんじゃねェぞッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0010a0",
+   "offset": 4256,
+   "ptr": [
+    1356
+   ],
+   "jp": "勝手に終わらされてたまるかよッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0010d4",
+   "offset": 4308,
+   "ptr": [
+    1364
+   ],
+   "jp": "ボクの心の痛み‥‥‥苦しみを‥‥‥ッ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_00110c",
+   "offset": 4364,
+   "ptr": [
+    1388
+   ],
+   "jp": "あの空の向こうで、ふんぞり返ってやがる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_001146",
+   "offset": 4422,
+   "ptr": [
+    1396
+   ],
+   "jp": "最高の「神」とやらに思い知らせるまでは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_001180",
+   "offset": 4480,
+   "ptr": [
+    1432
+   ],
+   "jp": "この憎悪は、消えやしないんだよッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0011b8",
+   "offset": 4536,
+   "ptr": [
+    1440
+   ],
+   "jp": "この嘆きは、乾きやしないんだよぉッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0011f2",
+   "offset": 4594,
+   "ptr": [
+    1476
+   ],
+   "jp": "絶対に、絶対に、絶対に、絶対に、絶対に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_00122c",
+   "offset": 4652,
+   "ptr": [
+    1484
+   ],
+   "jp": "絶対に、絶対に、絶対にだァアァ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_001266",
+   "offset": 4710,
+   "ptr": [
+    1708
+   ],
+   "jp": "エクリプス‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_001280",
+   "offset": 4736,
+   "ptr": [
+    1788
+   ],
+   "jp": "「終わらせる」のは、ボクのほうだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0012b2",
+   "offset": 4786,
+   "ptr": [
+    1812
+   ],
+   "jp": "同じ無間地獄を、味わい続けてきた者同士",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_0012ec",
+   "offset": 4844,
+   "ptr": [
+    1820
+   ],
+   "jp": "憐憫の情さえ、感じてもいたけれど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_001326",
+   "offset": 4902,
+   "ptr": [
+    1844
+   ],
+   "jp": "もう、そんなものは捨てるよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_001358",
+   "offset": 4952,
+   "ptr": [
+    1852
+   ],
+   "jp": "今ここで‥‥‥完全に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm521_001380",
+   "offset": 4992,
+   "ptr": [
+    1888
+   ],
+   "jp": "消えてなくなれェッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

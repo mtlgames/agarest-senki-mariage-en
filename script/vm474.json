@@ -1,0 +1,602 @@
+{
+ "sources": [
+  "00.DAT[474]"
+ ],
+ "pool": 3086,
+ "entries": [
+  {
+   "id": "vm474_000c10",
+   "offset": 3088,
+   "ptr": [
+    1302
+   ],
+   "jp": "う～っ、なんだかどんどん暗いところに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000c48",
+   "offset": 3144,
+   "ptr": [
+    1310
+   ],
+   "jp": "入りこんでっちゃってるような‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000c7c",
+   "offset": 3196,
+   "ptr": [
+    1348
+   ],
+   "jp": "これは本気で遭難しちゃわないか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000caa",
+   "offset": 3242,
+   "ptr": [
+    1356
+   ],
+   "jp": "心配になってきちゃったかも～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000cd6",
+   "offset": 3286,
+   "ptr": [
+    1432
+   ],
+   "jp": "勇者くん、今の！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000cf2",
+   "offset": 3314,
+   "ptr": [
+    1460
+   ],
+   "jp": "勇者ちゃん、今の！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000d12",
+   "offset": 3346,
+   "ptr": [
+    1508
+   ],
+   "jp": "ああ、宝珠の光だ！　間違いない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000d44",
+   "offset": 3396,
+   "ptr": [
+    1528
+   ],
+   "jp": "うん、宝珠の光だ！　間違いない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000d76",
+   "offset": 3446,
+   "ptr": [
+    1580
+   ],
+   "jp": "‥‥‥って、なんですの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000d9e",
+   "offset": 3486,
+   "ptr": [
+    1588
+   ],
+   "jp": "この真っ黒で、汚らしいドブ沼は！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000dd2",
+   "offset": 3538,
+   "ptr": [
+    1624
+   ],
+   "jp": "ぶくぶく泡だって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000df4",
+   "offset": 3572,
+   "ptr": [
+    1632
+   ],
+   "jp": "まるで、生きているよう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000e20",
+   "offset": 3616,
+   "ptr": [
+    1702
+   ],
+   "jp": "浮き島になってる部分に、うまいこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000e54",
+   "offset": 3668,
+   "ptr": [
+    1710
+   ],
+   "jp": "のっかってくれていたんだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000e7c",
+   "offset": 3708,
+   "ptr": [
+    1730
+   ],
+   "jp": "浮き島になってる部分に、うまいこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000eb0",
+   "offset": 3760,
+   "ptr": [
+    1738
+   ],
+   "jp": "のっかってくれていたんだね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000ed8",
+   "offset": 3800,
+   "ptr": [
+    1804
+   ],
+   "jp": "でも‥‥‥どーやって確保？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000f00",
+   "offset": 3840,
+   "ptr": [
+    1864
+   ],
+   "jp": "ボクがいく　あれくらいの距離だったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000f38",
+   "offset": 3896,
+   "ptr": [
+    1872
+   ],
+   "jp": "ぴょーんって、ひとっ飛びしちゃうから♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000f72",
+   "offset": 3954,
+   "ptr": [
+    1926
+   ],
+   "jp": "せーの‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000f88",
+   "offset": 3976,
+   "ptr": [
+    1962
+   ],
+   "jp": "よせえィッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000f9e",
+   "offset": 3998,
+   "ptr": [
+    2010
+   ],
+   "jp": "あわっ！？　あわあわあわあわぁ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_000fd8",
+   "offset": 4056,
+   "ptr": [
+    2060
+   ],
+   "jp": "危ないっ！？　ふぬぬぬぬ‥‥‥っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001010",
+   "offset": 4112,
+   "ptr": [
+    2120
+   ],
+   "jp": "きゃあっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001024",
+   "offset": 4132,
+   "ptr": [
+    2166
+   ],
+   "jp": "ちょっと、ふたりとも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001044",
+   "offset": 4164,
+   "ptr": [
+    2174
+   ],
+   "jp": "だいじょうぶですか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001066",
+   "offset": 4198,
+   "ptr": [
+    2212
+   ],
+   "jp": "あいたたた‥‥‥ティタニアのおかげで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_00109e",
+   "offset": 4254,
+   "ptr": [
+    2220
+   ],
+   "jp": "なんとか、落っこちずにはすんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_0010d0",
+   "offset": 4304,
+   "ptr": [
+    2280
+   ],
+   "jp": "パストラムさんっ！　いきなり大声を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001104",
+   "offset": 4356,
+   "ptr": [
+    2288
+   ],
+   "jp": "あげるだなんて、どうしたんですの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_00113c",
+   "offset": 4412,
+   "ptr": [
+    2342
+   ],
+   "jp": "いいから！　すぐに逃げるのだッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001170",
+   "offset": 4464,
+   "ptr": [
+    2350
+   ],
+   "jp": "それは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001184",
+   "offset": 4484,
+   "ptr": [
+    2386
+   ],
+   "jp": "「闇の坩堝」だッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_0011a4",
+   "offset": 4516,
+   "ptr": [
+    2436
+   ],
+   "jp": "なんと！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_0011b4",
+   "offset": 4532,
+   "ptr": [
+    2486
+   ],
+   "jp": "「星の岩棚」で見た「記憶」に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_0011e0",
+   "offset": 4576,
+   "ptr": [
+    2494
+   ],
+   "jp": "出てきた、アレのことかッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_00120c",
+   "offset": 4620,
+   "ptr": [
+    2514
+   ],
+   "jp": "「星の岩棚」で見た「記憶」に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001238",
+   "offset": 4664,
+   "ptr": [
+    2522
+   ],
+   "jp": "　出てきた、アレのことっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001264",
+   "offset": 4708,
+   "ptr": [
+    2702
+   ],
+   "jp": "グキュルゲエエエエエェェェ～～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_00129c",
+   "offset": 4764,
+   "ptr": [
+    2740
+   ],
+   "jp": "巨大なトカゲの魔物！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_0012be",
+   "offset": 4798,
+   "ptr": [
+    2778
+   ],
+   "jp": "間違いないわ、そいつは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_0012e0",
+   "offset": 4832,
+   "ptr": [
+    2786
+   ],
+   "jp": "「魔①の尖兵」よ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_0012fc",
+   "offset": 4860,
+   "ptr": [
+    2802
+   ],
+   "jp": "先代たちに倒されたものを、きっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_00132e",
+   "offset": 4910,
+   "ptr": [
+    2810
+   ],
+   "jp": "この場所で再生させていたんだわ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001362",
+   "offset": 4962,
+   "ptr": [
+    2870
+   ],
+   "jp": "やれやれ、寝た子を起こしてしもうた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001396",
+   "offset": 5014,
+   "ptr": [
+    2878
+   ],
+   "jp": "というわけか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_0013b2",
+   "offset": 5042,
+   "ptr": [
+    2950
+   ],
+   "jp": "いや、むしろ今ここで始末できるって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_0013e6",
+   "offset": 5094,
+   "ptr": [
+    2958
+   ],
+   "jp": "考えれば、ラッキーかもしれないぜ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_00141a",
+   "offset": 5146,
+   "ptr": [
+    2974
+   ],
+   "jp": "魔①が、しゃしゃり出てくる前に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001448",
+   "offset": 5192,
+   "ptr": [
+    2982
+   ],
+   "jp": "一気に始末をつけてしまおう！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001476",
+   "offset": 5238,
+   "ptr": [
+    3002
+   ],
+   "jp": "ううん、むしろ今ここで始末できるって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_0014ae",
+   "offset": 5294,
+   "ptr": [
+    3010
+   ],
+   "jp": "考えれば、ラッキーかもしれないよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_0014e2",
+   "offset": 5346,
+   "ptr": [
+    3026
+   ],
+   "jp": "魔①が、しゃしゃり出てくる前に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm474_001510",
+   "offset": 5392,
+   "ptr": [
+    3034
+   ],
+   "jp": "一気に始末をつけちゃおう！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

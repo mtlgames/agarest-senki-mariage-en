@@ -1,0 +1,3924 @@
+{
+ "sources": [
+  "03.DAT[2][15]"
+ ],
+ "pool": 26348,
+ "entries": [
+  {
+   "id": "bestiary_0066ec",
+   "offset": 26348,
+   "ptr": [
+    4
+   ],
+   "jp": "ネコリス",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0066fa",
+   "offset": 26362,
+   "ptr": [
+    8
+   ],
+   "jp": "最も種類の多いモンスター。モンスターの割には愛らしい姿をしているが[n]人間にとって脅威であることに変わりはない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00679f",
+   "offset": 26527,
+   "ptr": [
+    152
+   ],
+   "jp": "ナキ草",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0067aa",
+   "offset": 26538,
+   "ptr": [
+    156
+   ],
+   "jp": "下級の植物モンスター。特筆する能力は持っていないが、油断すると[n]思わぬ痛手を被ることもある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006834",
+   "offset": 26676,
+   "ptr": [
+    300
+   ],
+   "jp": "スライム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006842",
+   "offset": 26690,
+   "ptr": [
+    304
+   ],
+   "jp": "粘液状のモンスター。世界の至る所で見かけるが、生息している場所ごと[n]に様々な特性を持つ。粘性が高く、物理攻撃に強い。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0068f0",
+   "offset": 26864,
+   "ptr": [
+    448
+   ],
+   "jp": "フェアリー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006901",
+   "offset": 26881,
+   "ptr": [
+    452
+   ],
+   "jp": "魔に染まった妖精モンスター。小さい体とは裏腹に、強烈な一撃と魔法で[n]襲いかかってくる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006982",
+   "offset": 27010,
+   "ptr": [
+    596
+   ],
+   "jp": "マンイーター",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006996",
+   "offset": 27030,
+   "ptr": [
+    600
+   ],
+   "jp": "中級の食人植物モンスター。長い触手で獲物を捕らえ、丸呑みする[n]危険なモンスター。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006a0e",
+   "offset": 27150,
+   "ptr": [
+    744
+   ],
+   "jp": "吸血コウモリ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006a22",
+   "offset": 27170,
+   "ptr": [
+    748
+   ],
+   "jp": "暗い場所に生息する吸血モンスター。特殊な音波は感覚を狂わす効果[n]がある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006a8e",
+   "offset": 27278,
+   "ptr": [
+    892
+   ],
+   "jp": "オーク",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006a99",
+   "offset": 27289,
+   "ptr": [
+    896
+   ],
+   "jp": "ブタモンスターであるオーク種のなかでも、最下層の種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006b32",
+   "offset": 27442,
+   "ptr": [
+    1040
+   ],
+   "jp": "ロックスネーク",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006b49",
+   "offset": 27465,
+   "ptr": [
+    1044
+   ],
+   "jp": "岩の裂け目を住処にするモンスター。猛毒の毒腺を持ち、獲物の体内に[n]毒を送り、徐々に弱らせてからゆっくりと狩る。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006bee",
+   "offset": 27630,
+   "ptr": [
+    1188
+   ],
+   "jp": "アースエレメント",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006c08",
+   "offset": 27656,
+   "ptr": [
+    1192
+   ],
+   "jp": "世界に満ちる地の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006ca7",
+   "offset": 27815,
+   "ptr": [
+    1336
+   ],
+   "jp": "風の下級悪魔",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006cbb",
+   "offset": 27835,
+   "ptr": [
+    1340
+   ],
+   "jp": "風の元素を操る下級の悪魔モンスター。その強大な力から発せられる[n]魔法は、一瞬にして全滅する危険がある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006d54",
+   "offset": 27988,
+   "ptr": [
+    1484
+   ],
+   "jp": "ピクシー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006d62",
+   "offset": 28002,
+   "ptr": [
+    1488
+   ],
+   "jp": "暴走した風の妖精モンスター。小さい体とは裏腹に、強烈な一撃と魔法で[n]襲いかかってくる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006de3",
+   "offset": 28131,
+   "ptr": [
+    1632
+   ],
+   "jp": "スケルトン",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006df4",
+   "offset": 28148,
+   "ptr": [
+    1636
+   ],
+   "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006e75",
+   "offset": 28277,
+   "ptr": [
+    1780
+   ],
+   "jp": "ウィンドウルフ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006e8c",
+   "offset": 28300,
+   "ptr": [
+    1784
+   ],
+   "jp": "狼タイプの大型モンスター。大型でも獣特有の俊敏さは健在で、獲物に[n]気づかれるまえに仕留める。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006f16",
+   "offset": 28438,
+   "ptr": [
+    1928
+   ],
+   "jp": "スペクター",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006f27",
+   "offset": 28455,
+   "ptr": [
+    1932
+   ],
+   "jp": "魔法により作り出された風を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006fe7",
+   "offset": 28647,
+   "ptr": [
+    2076
+   ],
+   "jp": "地を這う顎",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_006ff8",
+   "offset": 28664,
+   "ptr": [
+    2080
+   ],
+   "jp": "大型の蜘蛛モンスター。粘着性のある糸は、行動速度を遅くする効果が[n]ある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007064",
+   "offset": 28772,
+   "ptr": [
+    2224
+   ],
+   "jp": "ミズネコ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007072",
+   "offset": 28786,
+   "ptr": [
+    2228
+   ],
+   "jp": "水辺を住処としたネコリス種。モンスターの割には愛らしい姿をしている[n]が、人間にとって脅威であることに変わりはない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00711d",
+   "offset": 28957,
+   "ptr": [
+    2372
+   ],
+   "jp": "ヴェパル",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00712b",
+   "offset": 28971,
+   "ptr": [
+    2376
+   ],
+   "jp": "水辺を住処にしている魚タイプのモンスター。獲物が群れている所を襲う[n]ことが多く、全体攻撃には注意が必要。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0071c7",
+   "offset": 29127,
+   "ptr": [
+    2520
+   ],
+   "jp": "クラブ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0071d2",
+   "offset": 29138,
+   "ptr": [
+    2524
+   ],
+   "jp": "甲殻タイプの小型モンスター。獲物を柔らかくする特殊な攻撃を仕掛けて[n]から襲いかかってくる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007259",
+   "offset": 29273,
+   "ptr": [
+    2668
+   ],
+   "jp": "水妖花",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007264",
+   "offset": 29284,
+   "ptr": [
+    2672
+   ],
+   "jp": "水辺に咲く花に擬態した中級の植物モンスター。長い触手で獲物を捕ら[n]え、丸呑みする危険なモンスター。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0072f7",
+   "offset": 29431,
+   "ptr": [
+    2816
+   ],
+   "jp": "燃える鎧",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007305",
+   "offset": 29445,
+   "ptr": [
+    2820
+   ],
+   "jp": "灼熱の鎧型モンスター。重量級の鎧から繰り出される攻撃は、一撃で相手[n]を叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0073bc",
+   "offset": 29628,
+   "ptr": [
+    2964
+   ],
+   "jp": "マンドレイク",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0073d0",
+   "offset": 29648,
+   "ptr": [
+    2968
+   ],
+   "jp": "乾燥した地域に適応した下級の植物モンスター。特筆する能力は持って[n]いないが、油断すると思わぬ痛手を被ることもある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00747b",
+   "offset": 29819,
+   "ptr": [
+    3112
+   ],
+   "jp": "砂蛇",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007483",
+   "offset": 29827,
+   "ptr": [
+    3116
+   ],
+   "jp": "砂漠を住処にするモンスター。猛毒の毒腺を持ち、獲物の体内に毒を[n]送り、徐々に弱らせてからゆっくりと狩る。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00751f",
+   "offset": 29983,
+   "ptr": [
+    3260
+   ],
+   "jp": "大王サソリ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007530",
+   "offset": 30000,
+   "ptr": [
+    3264
+   ],
+   "jp": "甲殻タイプの大型モンスター。大きなハサミと毒の針で、獲物を追い[n]詰める。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00759c",
+   "offset": 30108,
+   "ptr": [
+    3408
+   ],
+   "jp": "ボーンソルジャー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0075b6",
+   "offset": 30134,
+   "ptr": [
+    3412
+   ],
+   "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007637",
+   "offset": 30263,
+   "ptr": [
+    3556
+   ],
+   "jp": "風の使者",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007645",
+   "offset": 30277,
+   "ptr": [
+    3560
+   ],
+   "jp": "魔法により作り出された風を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007705",
+   "offset": 30469,
+   "ptr": [
+    3704
+   ],
+   "jp": "サラマンダー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007719",
+   "offset": 30489,
+   "ptr": [
+    3708
+   ],
+   "jp": "暴走した火の妖精モンスター。小さい体とは裏腹に、強烈な一撃と魔法で[n]襲いかかってくる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00779a",
+   "offset": 30618,
+   "ptr": [
+    3852
+   ],
+   "jp": "レッドヴェパル",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0077b1",
+   "offset": 30641,
+   "ptr": [
+    3856
+   ],
+   "jp": "火山を住処にする魚タイプの亜種モンスター。獲物が群れている所を襲う[n]ことが多く、全体攻撃には注意が必要。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00784d",
+   "offset": 30797,
+   "ptr": [
+    4000
+   ],
+   "jp": "スライムルビー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007864",
+   "offset": 30820,
+   "ptr": [
+    4004
+   ],
+   "jp": "火山を住処とすることで、火の性質を持つようになったスライム種。[n]粘性が高く、物理攻撃に強い。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0078ee",
+   "offset": 30958,
+   "ptr": [
+    4148
+   ],
+   "jp": "フレイムウルフ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007905",
+   "offset": 30981,
+   "ptr": [
+    4152
+   ],
+   "jp": "狼タイプの大型モンスター。大型でも獣特有の俊敏さは健在で、獲物に[n]気づかれるまえに仕留める。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00798f",
+   "offset": 31119,
+   "ptr": [
+    4296
+   ],
+   "jp": "キングスライム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0079a6",
+   "offset": 31142,
+   "ptr": [
+    4300
+   ],
+   "jp": "動物の腐敗した死骸を取り込んで巨大化した、水の性質を持つスライム。[n]粘性の高さが自己修復に寄っているため、比較的物理攻撃は効きやすい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007a6f",
+   "offset": 31343,
+   "ptr": [
+    4444
+   ],
+   "jp": "ヒカリネコ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007a80",
+   "offset": 31360,
+   "ptr": [
+    4448
+   ],
+   "jp": "神殿を住処としたネコリス種。モンスターの割には愛らしい姿をしている[n]が、人間にとって脅威であることに変わりはない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007b2b",
+   "offset": 31531,
+   "ptr": [
+    4592
+   ],
+   "jp": "ライトエレメント",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007b45",
+   "offset": 31557,
+   "ptr": [
+    4596
+   ],
+   "jp": "世界に満ちる光の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007be4",
+   "offset": 31716,
+   "ptr": [
+    4740
+   ],
+   "jp": "ヒドラ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007bef",
+   "offset": 31727,
+   "ptr": [
+    4744
+   ],
+   "jp": "中級の植物モンスター。長い触手で獲物を捕らえ、丸呑みする危険な[n]モンスター。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007c61",
+   "offset": 31841,
+   "ptr": [
+    4888
+   ],
+   "jp": "アークナイト",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007c75",
+   "offset": 31861,
+   "ptr": [
+    4892
+   ],
+   "jp": "鎧型のモンスター。重量級の鎧から繰り出される攻撃は、一撃で相手を[n]叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007d26",
+   "offset": 32038,
+   "ptr": [
+    5036
+   ],
+   "jp": "闇夜の捕食者",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007d3a",
+   "offset": 32058,
+   "ptr": [
+    5040
+   ],
+   "jp": "大型の翼をもつ肉食モンスター。獲物の死角となる頭上から鋭い爪と牙で[n]襲いかかり、一瞬にして生命を食いちぎる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007ddc",
+   "offset": 32220,
+   "ptr": [
+    5184
+   ],
+   "jp": "レッサーバット",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007df3",
+   "offset": 32243,
+   "ptr": [
+    5188
+   ],
+   "jp": "暗い場所に生息する吸血モンスター。特殊な音波は感覚を狂わす効果[n]がある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007e5f",
+   "offset": 32351,
+   "ptr": [
+    5332
+   ],
+   "jp": "オークファイター",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007e79",
+   "offset": 32377,
+   "ptr": [
+    5336
+   ],
+   "jp": "ブタモンスターであるオーク種における戦士タイプの種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007f12",
+   "offset": 32530,
+   "ptr": [
+    5480
+   ],
+   "jp": "ボーンウォーリア",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007f2c",
+   "offset": 32556,
+   "ptr": [
+    5484
+   ],
+   "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007fad",
+   "offset": 32685,
+   "ptr": [
+    5628
+   ],
+   "jp": "ファントム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_007fbe",
+   "offset": 32702,
+   "ptr": [
+    5632
+   ],
+   "jp": "魔法により作り出された闇を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00807e",
+   "offset": 32894,
+   "ptr": [
+    5776
+   ],
+   "jp": "天蠍",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008086",
+   "offset": 32902,
+   "ptr": [
+    5780
+   ],
+   "jp": "金色に輝く甲殻を持つ天の蠍。大きなハサミが獲物を追い詰める。[n]毒の針を受けて生きていられるものはいない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008122",
+   "offset": 33058,
+   "ptr": [
+    5924
+   ],
+   "jp": "ファイアキャット",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00813c",
+   "offset": 33084,
+   "ptr": [
+    5928
+   ],
+   "jp": "火山を住処としたネコリス種。モンスターの割には愛らしい姿をしている[n]が、人間にとって脅威であることに変わりはない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0081e7",
+   "offset": 33255,
+   "ptr": [
+    6072
+   ],
+   "jp": "熱血オーク",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0081f8",
+   "offset": 33272,
+   "ptr": [
+    6076
+   ],
+   "jp": "ブタモンスターであるオーク種のなかでも、好戦的な種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008291",
+   "offset": 33425,
+   "ptr": [
+    6220
+   ],
+   "jp": "エビン",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00829c",
+   "offset": 33436,
+   "ptr": [
+    6224
+   ],
+   "jp": "甲殻タイプの小型モンスター。獲物を柔らかくする特殊な攻撃を仕掛けて[n]から襲いかかってくる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008323",
+   "offset": 33571,
+   "ptr": [
+    6368
+   ],
+   "jp": "フレイムナイト",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00833a",
+   "offset": 33594,
+   "ptr": [
+    6372
+   ],
+   "jp": "灼熱の鎧型モンスター。重量級の鎧から繰り出される攻撃は、一撃で相手[n]を叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0083f1",
+   "offset": 33777,
+   "ptr": [
+    6516
+   ],
+   "jp": "嘆きの主",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0083ff",
+   "offset": 33791,
+   "ptr": [
+    6520
+   ],
+   "jp": "魔力を自在に操る巨大な魔法モンスター。あまりに強い嘆きは、世界の[n]バランスをも変動させる。やはり、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0084b9",
+   "offset": 33977,
+   "ptr": [
+    6664
+   ],
+   "jp": "サンドスライム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0084d0",
+   "offset": 34000,
+   "ptr": [
+    6668
+   ],
+   "jp": "暗い洞窟を住処とすることで、地の性質を持つようになったスライム種。[n]粘性が高く、物理攻撃に強い。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008560",
+   "offset": 34144,
+   "ptr": [
+    6812
+   ],
+   "jp": "ベラドンナ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008571",
+   "offset": 34161,
+   "ptr": [
+    6816
+   ],
+   "jp": "中級の植物モンスター。長い触手で獲物を捕らえ、丸呑みする危険な[n]モンスター。羽衣の力を削ぐ力も持っている。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008610",
+   "offset": 34320,
+   "ptr": [
+    6960
+   ],
+   "jp": "デスストーカー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008627",
+   "offset": 34343,
+   "ptr": [
+    6964
+   ],
+   "jp": "甲殻タイプの大型モンスター。大きなハサミと毒の針で、獲物を追い[n]詰める。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008693",
+   "offset": 34451,
+   "ptr": [
+    7108
+   ],
+   "jp": "アラクネ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0086a1",
+   "offset": 34465,
+   "ptr": [
+    7112
+   ],
+   "jp": "大型の蜘蛛モンスター。粘着性のある糸は、行動速度を遅くする効果が[n]ある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00870d",
+   "offset": 34573,
+   "ptr": [
+    7256
+   ],
+   "jp": "ワーム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008718",
+   "offset": 34584,
+   "ptr": [
+    7260
+   ],
+   "jp": "あらゆるものを溶かす酸を吐き、なんでも飲み込むミミズタイプの[n]モンスター。見た目からは想像できない魔法に注意。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0087bd",
+   "offset": 34749,
+   "ptr": [
+    7404
+   ],
+   "jp": "ブルーエレメント",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0087d7",
+   "offset": 34775,
+   "ptr": [
+    7408
+   ],
+   "jp": "世界に満ちる水の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008876",
+   "offset": 34934,
+   "ptr": [
+    7552
+   ],
+   "jp": "ボーンナイト",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00888a",
+   "offset": 34954,
+   "ptr": [
+    7556
+   ],
+   "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00890b",
+   "offset": 35083,
+   "ptr": [
+    7700
+   ],
+   "jp": "レイス",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008916",
+   "offset": 35094,
+   "ptr": [
+    7704
+   ],
+   "jp": "魔法により作り出された水を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0089d6",
+   "offset": 35286,
+   "ptr": [
+    7848
+   ],
+   "jp": "ブリザードドラゴン",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0089f3",
+   "offset": 35315,
+   "ptr": [
+    7852
+   ],
+   "jp": "モンスターの中でも最上位種に属する竜種のモンスター。並大抵の力では[n]抵抗することすらままならない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008a86",
+   "offset": 35462,
+   "ptr": [
+    7996
+   ],
+   "jp": "怒りの獣王",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008a97",
+   "offset": 35479,
+   "ptr": [
+    8000
+   ],
+   "jp": "怒り猛る巨獣モンスター。自慢の両腕からの力任せの攻撃だけでなく[n]魔法も使いこなす。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008b12",
+   "offset": 35602,
+   "ptr": [
+    8144
+   ],
+   "jp": "風鳴き草",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008b20",
+   "offset": 35616,
+   "ptr": [
+    8148
+   ],
+   "jp": "下級の植物モンスター。特筆する能力は持っていないが、油断すると[n]思わぬ痛手を被ることもある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008baa",
+   "offset": 35754,
+   "ptr": [
+    8292
+   ],
+   "jp": "テトロドン",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008bbb",
+   "offset": 35771,
+   "ptr": [
+    8296
+   ],
+   "jp": "岩山を住処にする魚タイプの変種モンスター。獲物が群れている所を襲う[n]ことが多く、全体攻撃には注意が必要。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008c57",
+   "offset": 35927,
+   "ptr": [
+    8440
+   ],
+   "jp": "風殻蟲",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008c62",
+   "offset": 35938,
+   "ptr": [
+    8444
+   ],
+   "jp": "甲殻タイプの小型モンスター。獲物を柔らかくする特殊な攻撃を仕掛けて[n]から襲いかかってくる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008ce9",
+   "offset": 36073,
+   "ptr": [
+    8588
+   ],
+   "jp": "フリューギル",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008cfd",
+   "offset": 36093,
+   "ptr": [
+    8592
+   ],
+   "jp": "大型の翼をもつ肉食モンスター。獲物の死角となる頭上から鋭い爪と牙で[n]襲いかかり、一瞬にして生命を食いちぎる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008d9f",
+   "offset": 36255,
+   "ptr": [
+    8736
+   ],
+   "jp": "牛鬼",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008da7",
+   "offset": 36263,
+   "ptr": [
+    8740
+   ],
+   "jp": "巨大な牛頭モンスター。見た目通りのパワーファイターで、その斧から[n]繰り出される一撃は、一瞬にして全滅の危機に陥る。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008e52",
+   "offset": 36434,
+   "ptr": [
+    8884
+   ],
+   "jp": "マブ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008e5a",
+   "offset": 36442,
+   "ptr": [
+    8888
+   ],
+   "jp": "暴走した光の妖精モンスター。小さい体とは裏腹に、強烈な一撃と魔法で[n]襲いかかってくる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008edb",
+   "offset": 36571,
+   "ptr": [
+    9032
+   ],
+   "jp": "ナーガ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008ee6",
+   "offset": 36582,
+   "ptr": [
+    9036
+   ],
+   "jp": "樹海を住処にするモンスター。猛毒の毒腺を持ち、獲物の体内に毒を[n]送り、徐々に弱らせてからゆっくりと狩る。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008f82",
+   "offset": 36738,
+   "ptr": [
+    9180
+   ],
+   "jp": "シャイニングドッグ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_008f9f",
+   "offset": 36767,
+   "ptr": [
+    9184
+   ],
+   "jp": "狼タイプの大型モンスター。大型でも獣特有の俊敏さは健在で、獲物に[n]気づかれるまえに仕留める。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009029",
+   "offset": 36905,
+   "ptr": [
+    9328
+   ],
+   "jp": "トール",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009034",
+   "offset": 36916,
+   "ptr": [
+    9332
+   ],
+   "jp": "樹海に生息する巨獣モンスター。自慢の両腕からの力任せの攻撃だけで[n]なく、魔法も使いこなす。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0090bb",
+   "offset": 37051,
+   "ptr": [
+    9476
+   ],
+   "jp": "デススティンガー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0090d5",
+   "offset": 37077,
+   "ptr": [
+    9480
+   ],
+   "jp": "鈍く光る甲殻を持つ死の蠍。大きなハサミが獲物を追い詰める。毒の針を[n]受けて生きていられるものはいない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00916e",
+   "offset": 37230,
+   "ptr": [
+    9624
+   ],
+   "jp": "ダークキャット",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009185",
+   "offset": 37253,
+   "ptr": [
+    9628
+   ],
+   "jp": "廃墟を住処としたネコリス種。モンスターの割には愛らしい姿をしている[n]が、人間にとって脅威であることに変わりはない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009230",
+   "offset": 37424,
+   "ptr": [
+    9772
+   ],
+   "jp": "ダークオーク",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009244",
+   "offset": 37444,
+   "ptr": [
+    9776
+   ],
+   "jp": "ブタモンスターであるオーク種のなかでも、陰湿的な種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0092dd",
+   "offset": 37597,
+   "ptr": [
+    9920
+   ],
+   "jp": "ダークナイト",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0092f1",
+   "offset": 37617,
+   "ptr": [
+    9924
+   ],
+   "jp": "漆黒の鎧型モンスター。重量級の鎧から繰り出される攻撃は、一撃で相手[n]を叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0093a8",
+   "offset": 37800,
+   "ptr": [
+    10068
+   ],
+   "jp": "カイザースライム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0093c2",
+   "offset": 37826,
+   "ptr": [
+    10072
+   ],
+   "jp": "動物の腐敗した死骸を取り込んで巨大化した、闇の性質を持つスライム。[n]粘性の高さが自己修復に寄っているため、比較的物理攻撃は効きやすい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00948b",
+   "offset": 38027,
+   "ptr": [
+    10216
+   ],
+   "jp": "メルクリウス",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00949f",
+   "offset": 38047,
+   "ptr": [
+    10220
+   ],
+   "jp": "魔法により作り出された光を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00955f",
+   "offset": 38239,
+   "ptr": [
+    10364
+   ],
+   "jp": "グローブフィッシュ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00957c",
+   "offset": 38268,
+   "ptr": [
+    10368
+   ],
+   "jp": "神殿に住み着いた魚タイプのモンスター。獲物が群れている所を襲うこと[n]が多く、全体攻撃には注意が必要。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009612",
+   "offset": 38418,
+   "ptr": [
+    10512
+   ],
+   "jp": "シャインエレメント",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00962f",
+   "offset": 38447,
+   "ptr": [
+    10516
+   ],
+   "jp": "世界に満ちる光の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0096ce",
+   "offset": 38606,
+   "ptr": [
+    10660
+   ],
+   "jp": "タイラント",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0096df",
+   "offset": 38623,
+   "ptr": [
+    10664
+   ],
+   "jp": "魔力を自在に操る巨大な魔法モンスター。あまりに強い魔力は、世界の[n]バランスをも変動させる。やはり、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009799",
+   "offset": 38809,
+   "ptr": [
+    10808
+   ],
+   "jp": "アークドラゴン",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0097b0",
+   "offset": 38832,
+   "ptr": [
+    10812
+   ],
+   "jp": "モンスターの中でも最上位種に属する竜種のモンスター。並大抵の力では[n]抵抗することすらままならない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009843",
+   "offset": 38979,
+   "ptr": [
+    10956
+   ],
+   "jp": "ボーンルーク",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009857",
+   "offset": 38999,
+   "ptr": [
+    10960
+   ],
+   "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0098d8",
+   "offset": 39128,
+   "ptr": [
+    11104
+   ],
+   "jp": "ベールカ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_0098e6",
+   "offset": 39142,
+   "ptr": [
+    11108
+   ],
+   "jp": "最も種類の多いモンスター。モンスターの割には愛らしい姿をしているが[n]人間にとっては脅威であることに変わりはない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00998e",
+   "offset": 39310,
+   "ptr": [
+    11252
+   ],
+   "jp": "デーモン",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00999c",
+   "offset": 39324,
+   "ptr": [
+    11256
+   ],
+   "jp": "悪魔タイプのモンスター。その強大な力から発せられる魔法は、一瞬に[n]して全滅する危険がある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009a23",
+   "offset": 39459,
+   "ptr": [
+    11400
+   ],
+   "jp": "デスサイズ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009a34",
+   "offset": 39476,
+   "ptr": [
+    11404
+   ],
+   "jp": "魔法により作り出されたモンスター。強力な魔法を操り、すべてを灰燼に[n]帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009aeb",
+   "offset": 39659,
+   "ptr": [
+    11548
+   ],
+   "jp": "タランチュラ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009aff",
+   "offset": 39679,
+   "ptr": [
+    11552
+   ],
+   "jp": "大型の蜘蛛モンスター。粘着性のある糸は、行動速度を遅くする効果が[n]ある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009b6b",
+   "offset": 39787,
+   "ptr": [
+    11696
+   ],
+   "jp": "シャドーフェンリル",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009b88",
+   "offset": 39816,
+   "ptr": [
+    11700
+   ],
+   "jp": "狼タイプの大型モンスター。大型でも獣特有の俊敏さは健在で、獲物に[n]気づかれるまえに仕留める。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009c12",
+   "offset": 39954,
+   "ptr": [
+    11844
+   ],
+   "jp": "フューリー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009c23",
+   "offset": 39971,
+   "ptr": [
+    11848
+   ],
+   "jp": "暴走した光の妖精モンスター。小さい体とは裏腹に、強烈な一撃と魔法で[n]襲いかかってくる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009ca4",
+   "offset": 40100,
+   "ptr": [
+    11992
+   ],
+   "jp": "グロボー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009cb2",
+   "offset": 40114,
+   "ptr": [
+    11996
+   ],
+   "jp": "魚タイプのモンスター。獲物が群れている所を襲うことが多く、全体攻撃[n]には注意が必要。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009d30",
+   "offset": 40240,
+   "ptr": [
+    12140
+   ],
+   "jp": "ゴールドスライム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009d4a",
+   "offset": 40266,
+   "ptr": [
+    12144
+   ],
+   "jp": "金色に輝く、光の性質を持つスライム種。粘性が高く、物理攻撃に強い。[n]名前にゴールドがついているが、別に金でできているわけではない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009e0d",
+   "offset": 40461,
+   "ptr": [
+    12288
+   ],
+   "jp": "アークフェンリル",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009e27",
+   "offset": 40487,
+   "ptr": [
+    12292
+   ],
+   "jp": "狼タイプの大型モンスター。大型でも獣特有の俊敏さは健在で、獲物に[n]気づかれるまえに仕留める。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009eb1",
+   "offset": 40625,
+   "ptr": [
+    12436
+   ],
+   "jp": "ヘルキャット",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009ec5",
+   "offset": 40645,
+   "ptr": [
+    12440
+   ],
+   "jp": "闇を住処としたネコリス種。モンスターの割には愛らしい姿をしている[n]が、人間にとって脅威であることに変わりはない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009f6d",
+   "offset": 40813,
+   "ptr": [
+    12584
+   ],
+   "jp": "ダークエレメント",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_009f87",
+   "offset": 40839,
+   "ptr": [
+    12588
+   ],
+   "jp": "世界に満ちる闇の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a026",
+   "offset": 40998,
+   "ptr": [
+    12732
+   ],
+   "jp": "ラフレシア",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a037",
+   "offset": 41015,
+   "ptr": [
+    12736
+   ],
+   "jp": "中級の植物モンスター。長い触手で獲物を捕らえ、丸呑みする危険な[n]モンスター。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a0a9",
+   "offset": 41129,
+   "ptr": [
+    12880
+   ],
+   "jp": "漆黒の騎士",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a0ba",
+   "offset": 41146,
+   "ptr": [
+    12884
+   ],
+   "jp": "漆黒の鎧型モンスター。重量級の鎧から繰り出される攻撃は、一撃で相手[n]を叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a171",
+   "offset": 41329,
+   "ptr": [
+    13028
+   ],
+   "jp": "ファイアバット",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a188",
+   "offset": 41352,
+   "ptr": [
+    13032
+   ],
+   "jp": "高熱の場所に生息する吸血モンスター。特殊な音波は感覚を狂わす効果[n]がある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a1f7",
+   "offset": 41463,
+   "ptr": [
+    13176
+   ],
+   "jp": "オークナイト",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a20b",
+   "offset": 41483,
+   "ptr": [
+    13180
+   ],
+   "jp": "ブタモンスターであるオーク種における戦士タイプの上位種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a2aa",
+   "offset": 41642,
+   "ptr": [
+    13324
+   ],
+   "jp": "マスタースケルトン",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a2c7",
+   "offset": 41671,
+   "ptr": [
+    13328
+   ],
+   "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a348",
+   "offset": 41800,
+   "ptr": [
+    13472
+   ],
+   "jp": "悪魔の瞳",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a356",
+   "offset": 41814,
+   "ptr": [
+    13476
+   ],
+   "jp": "魔法により作り出された火を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a416",
+   "offset": 42006,
+   "ptr": [
+    13620
+   ],
+   "jp": "エスキーロ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a427",
+   "offset": 42023,
+   "ptr": [
+    13624
+   ],
+   "jp": "地を住処としたネコリス種。モンスターの割には愛らしい姿をしている[n]が、人間にとって脅威であることに変わりはない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a4cf",
+   "offset": 42191,
+   "ptr": [
+    13768
+   ],
+   "jp": "アルラウネ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a4e0",
+   "offset": 42208,
+   "ptr": [
+    13772
+   ],
+   "jp": "下級の植物モンスター。特筆する能力は持っていないが、油断すると[n]思わぬ痛手を被ることもある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a56a",
+   "offset": 42346,
+   "ptr": [
+    13916
+   ],
+   "jp": "ロックシェル",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a57e",
+   "offset": 42366,
+   "ptr": [
+    13920
+   ],
+   "jp": "甲殻タイプの小型モンスター。獲物を柔らかくする特殊な攻撃を仕掛けて[n]から襲いかかってくる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a605",
+   "offset": 42501,
+   "ptr": [
+    14064
+   ],
+   "jp": "ストーンナイト",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a61c",
+   "offset": 42524,
+   "ptr": [
+    14068
+   ],
+   "jp": "鎧型のモンスター。重量級の鎧から繰り出される攻撃は、一撃で相手を[n]叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a6cd",
+   "offset": 42701,
+   "ptr": [
+    14212
+   ],
+   "jp": "スライムジェル",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a6e4",
+   "offset": 42724,
+   "ptr": [
+    14216
+   ],
+   "jp": "同じスライム種の中でも最も粘性の高い、水の性質を持つスライム種。[n]粘性が高く、物理攻撃に強い。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a771",
+   "offset": 42865,
+   "ptr": [
+    14360
+   ],
+   "jp": "ブルーイーター",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a788",
+   "offset": 42888,
+   "ptr": [
+    14364
+   ],
+   "jp": "中級の植物モンスター。長い触手で獲物を捕らえ、丸呑みする危険な[n]モンスター。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a7fa",
+   "offset": 43002,
+   "ptr": [
+    14508
+   ],
+   "jp": "アクアシェイド",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a811",
+   "offset": 43025,
+   "ptr": [
+    14512
+   ],
+   "jp": "甲殻タイプの大型モンスター。大きなハサミと毒の針で、獲物を追い[n]詰める。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a87d",
+   "offset": 43133,
+   "ptr": [
+    14656
+   ],
+   "jp": "アイスエレメント",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a897",
+   "offset": 43159,
+   "ptr": [
+    14660
+   ],
+   "jp": "世界に満ちる水の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a936",
+   "offset": 43318,
+   "ptr": [
+    14804
+   ],
+   "jp": "スケルトンキング",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a950",
+   "offset": 43344,
+   "ptr": [
+    14808
+   ],
+   "jp": "骸骨タイプのモンスター。死霊らしく、攻撃を仕掛けた相手の動きを鈍ら[n]せる呪いを発する。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a9d1",
+   "offset": 43473,
+   "ptr": [
+    14952
+   ],
+   "jp": "ガーゴイル",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00a9e2",
+   "offset": 43490,
+   "ptr": [
+    14956
+   ],
+   "jp": "魔法により作り出された風を操るモンスター。強力な魔法を操り、全てを[n]灰燼に帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00aaa2",
+   "offset": 43682,
+   "ptr": [
+    15100
+   ],
+   "jp": "オークロード",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00aab6",
+   "offset": 43702,
+   "ptr": [
+    15104
+   ],
+   "jp": "ブタモンスターであるオーク種における最上位種族。[n]持ち前の厚い脂肪で周りのモンスターの盾となる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ab46",
+   "offset": 43846,
+   "ptr": [
+    15248
+   ],
+   "jp": "クーゲルフィッシュ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ab63",
+   "offset": 43875,
+   "ptr": [
+    15252
+   ],
+   "jp": "空中を泳ぐ魚タイプのモンスター。獲物が群れている所を襲うこと[n]が多く、全体攻撃には注意が必要。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00abf0",
+   "offset": 44016,
+   "ptr": [
+    15396
+   ],
+   "jp": "光殻蟲",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00abfb",
+   "offset": 44027,
+   "ptr": [
+    15400
+   ],
+   "jp": "甲殻タイプの小型モンスター。獲物を柔らかくする特殊な攻撃を仕掛けて[n]から襲いかかってくる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ac82",
+   "offset": 44162,
+   "ptr": [
+    15544
+   ],
+   "jp": "神霊草",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ac8d",
+   "offset": 44173,
+   "ptr": [
+    15548
+   ],
+   "jp": "下級の植物モンスター。特筆する能力は持っていないが、油断すると[n]思わぬ痛手を被ることもある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ad17",
+   "offset": 44311,
+   "ptr": [
+    15692
+   ],
+   "jp": "ステンノ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ad25",
+   "offset": 44325,
+   "ptr": [
+    15696
+   ],
+   "jp": "伝説の名を冠する蛇モンスター。猛毒の毒腺を持ち、獲物の体内に毒を[n]送り、徐々に弱らせてからゆっくりと狩る。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00adc4",
+   "offset": 44484,
+   "ptr": [
+    15840
+   ],
+   "jp": "神狼",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00adcc",
+   "offset": 44492,
+   "ptr": [
+    15844
+   ],
+   "jp": "狼タイプの大型モンスター。大型でも獣特有の俊敏さは健在で、獲物に[n]気づかれるまえに仕留める。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ae56",
+   "offset": 44630,
+   "ptr": [
+    15988
+   ],
+   "jp": "キリングバット",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ae6d",
+   "offset": 44653,
+   "ptr": [
+    15992
+   ],
+   "jp": "暗い場所に生息する吸血モンスター。特殊な音波は感覚を狂わす効果[n]がある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00aed9",
+   "offset": 44761,
+   "ptr": [
+    16136
+   ],
+   "jp": "ダークミスティカ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00aef3",
+   "offset": 44787,
+   "ptr": [
+    16140
+   ],
+   "jp": "闇を自在に操る妖精モンスター。小さい体とは裏腹に、強烈な一撃と[n]魔法で襲いかかってくる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00af77",
+   "offset": 44919,
+   "ptr": [
+    16284
+   ],
+   "jp": "深淵の鎧",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00af85",
+   "offset": 44933,
+   "ptr": [
+    16288
+   ],
+   "jp": "漆黒の鎧型モンスター。重量級の鎧から繰り出される攻撃は、一撃で相手[n]を叩き潰す。元が硬い鎧だけに、物理攻撃はまず効かない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b03c",
+   "offset": 45116,
+   "ptr": [
+    16432
+   ],
+   "jp": "ヘドロスライム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b053",
+   "offset": 45139,
+   "ptr": [
+    16436
+   ],
+   "jp": "暗く劣悪な環境に好んで生息するために、、闇の性質を持つようになった[n]スライム種。粘性が高く、物理攻撃に強い。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b0f5",
+   "offset": 45301,
+   "ptr": [
+    16580
+   ],
+   "jp": "ファイアエレメント",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b112",
+   "offset": 45330,
+   "ptr": [
+    16584
+   ],
+   "jp": "世界に満ちる火の元素の力を取り込んだ結晶タイプのモンスター。[n]魔法力に優れ、生半可な物理攻撃は通用しない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b1b1",
+   "offset": 45489,
+   "ptr": [
+    16728
+   ],
+   "jp": "ギガース",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b1bf",
+   "offset": 45503,
+   "ptr": [
+    16732
+   ],
+   "jp": "魔力を自在に操る巨大な魔法モンスター。あまりに強い魔力は、世界の[n]バランスをも変動させる。やはり、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b279",
+   "offset": 45689,
+   "ptr": [
+    16876
+   ],
+   "jp": "レッドキラー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b28d",
+   "offset": 45709,
+   "ptr": [
+    16880
+   ],
+   "jp": "この世界のものではない、どこからか来た、赤い殺人機械。[n]これを前にして生き延びるのは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b317",
+   "offset": 45847,
+   "ptr": [
+    17024
+   ],
+   "jp": "パピヨンルージュ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b331",
+   "offset": 45873,
+   "ptr": [
+    17028
+   ],
+   "jp": "火の元素を司る妖精モンスター。纏う炎は触れた者を焼き続け、放たれる[n]怒りは一瞬にして全てを灰にする。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b3c7",
+   "offset": 46023,
+   "ptr": [
+    17172
+   ],
+   "jp": "地の上級悪魔",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b3db",
+   "offset": 46043,
+   "ptr": [
+    17176
+   ],
+   "jp": "地の元素を司る上位の悪魔モンスター。その強大な力から発せられる[n]魔法は一瞬にして、全滅する危険がある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b474",
+   "offset": 46196,
+   "ptr": [
+    17320
+   ],
+   "jp": "シルフィード",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b488",
+   "offset": 46216,
+   "ptr": [
+    17324
+   ],
+   "jp": "風の元素を司る風の女王騎士。かのものが操る風を前にして、己の力を[n]十全に発揮するのは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b512",
+   "offset": 46354,
+   "ptr": [
+    17468
+   ],
+   "jp": "ヨトゥン",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b520",
+   "offset": 46368,
+   "ptr": [
+    17472
+   ],
+   "jp": "水の元素を司る巨獣モンスター。自慢の両腕からの力任せの攻撃だけで[n]なく、全てを凍らせる冷気を前に命の灯は長くは持たない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b5d4",
+   "offset": 46548,
+   "ptr": [
+    17616
+   ],
+   "jp": "暴れる巨人",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b5e5",
+   "offset": 46565,
+   "ptr": [
+    17620
+   ],
+   "jp": "森の出口で待ち受けていた魔物の一団の強者。[n]乙女と勇者たちの活躍により倒された。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b65d",
+   "offset": 46685,
+   "ptr": [
+    17764
+   ],
+   "jp": "レッサーデーモン",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b677",
+   "offset": 46711,
+   "ptr": [
+    17768
+   ],
+   "jp": "魔物の群れのボスで、獲物をいたぶることを好む。[n]ヌシを殺して、森一帯を魔物のすみかにしてしまった。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b70a",
+   "offset": 46858,
+   "ptr": [
+    17912
+   ],
+   "jp": "奈落の主",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b718",
+   "offset": 46872,
+   "ptr": [
+    17916
+   ],
+   "jp": "地面に巣を作って潜み、近付く者を捕食する巨大なクモの魔物。[n]醜い外見とは裏腹に、その糸は極上の品として取引される。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b7c3",
+   "offset": 47043,
+   "ptr": [
+    18060
+   ],
+   "jp": "恨みのルグレ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b7d7",
+   "offset": 47063,
+   "ptr": [
+    18064
+   ],
+   "jp": "「魔①の尖兵」の一体で、「恨み」の思念の化身。[n]魔①に逆らった者たちの魂を集めて作られている。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b864",
+   "offset": 47204,
+   "ptr": [
+    18208
+   ],
+   "jp": "マスタースライム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b87e",
+   "offset": 47230,
+   "ptr": [
+    18212
+   ],
+   "jp": "「雨祈の雫」を核に、水の精霊をとりこんで変異した魔物。[n]周囲の水分を吸収し、体力を回復する能力を持っている。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b920",
+   "offset": 47392,
+   "ptr": [
+    18356
+   ],
+   "jp": "怒りの巨人ノーヴァ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b93d",
+   "offset": 47421,
+   "ptr": [
+    18360
+   ],
+   "jp": "「魔①の尖兵」の一体で、「怒り」の思念の化身。[n]大地の熱を操り、砂漠を灼熱地獄に変えていた。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b9c7",
+   "offset": 47559,
+   "ptr": [
+    18504
+   ],
+   "jp": "アグリオス",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00b9d8",
+   "offset": 47576,
+   "ptr": [
+    18508
+   ],
+   "jp": "溶岩地帯に生息する飛竜の魔物。[n]魔①に操られ、ラウエア山を噴火させた。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ba41",
+   "offset": 47681,
+   "ptr": [
+    18652
+   ],
+   "jp": "嘆きのエギーユ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ba58",
+   "offset": 47704,
+   "ptr": [
+    18656
+   ],
+   "jp": "「魔①の尖兵」の一体で、「嘆き」の思念の化身。[n]尖兵の中では一番知能が高く、聖域の番人を任されている。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00baf1",
+   "offset": 47857,
+   "ptr": [
+    18800
+   ],
+   "jp": "魔①エクリプス",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bb08",
+   "offset": 47880,
+   "ptr": [
+    18804
+   ],
+   "jp": "通称「覇王体」　勇者たちに倒されるが、その身体は器にしかすぎず[n]復活を予言して消えていった‥‥‥。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bb9b",
+   "offset": 48027,
+   "ptr": [
+    18948
+   ],
+   "jp": "闇の絶叫",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bba9",
+   "offset": 48041,
+   "ptr": [
+    18952
+   ],
+   "jp": "魔①の命で、魂の継承直前の勇者たちを襲った魔物。[n]魔①の影響で強い闇の力に染まっている。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bc2d",
+   "offset": 48173,
+   "ptr": [
+    19096
+   ],
+   "jp": "グロウハウンド",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bc44",
+   "offset": 48196,
+   "ptr": [
+    19100
+   ],
+   "jp": "魔①の命で、魂の継承直前の勇者たちを襲った魔物。[n]魔①の影響で強い闇の力に染まっている。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bcc8",
+   "offset": 48328,
+   "ptr": [
+    19244
+   ],
+   "jp": "先遣隊リーダー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bcdf",
+   "offset": 48351,
+   "ptr": [
+    19248
+   ],
+   "jp": "街を襲った魔物の一団のボス。[n]人々を処刑することで勇者を誘い出し抹殺しようとした。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bd5a",
+   "offset": 48474,
+   "ptr": [
+    19392
+   ],
+   "jp": "メイガス",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bd68",
+   "offset": 48488,
+   "ptr": [
+    19396
+   ],
+   "jp": "「宝珠」の行方を追って放たれた魔物の一体。[n]宝珠を求めてやってくる勇者たちを迎え撃つ役目も担う。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bdf8",
+   "offset": 48632,
+   "ptr": [
+    19540
+   ],
+   "jp": "フォレストイーター",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00be15",
+   "offset": 48661,
+   "ptr": [
+    19544
+   ],
+   "jp": "樹を食い荒らす害虫が魔物化したもの。[n]窮地に追い込まれるほど荒ぶって怖ろしい力を発揮する。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00be9c",
+   "offset": 48796,
+   "ptr": [
+    19688
+   ],
+   "jp": "憤怒のノーヴァ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00beb3",
+   "offset": 48819,
+   "ptr": [
+    19692
+   ],
+   "jp": "再生・強化された「魔①の尖兵」[n]とんでもなく頑強なうえ、強烈な灼熱の一撃には用心が必要。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bf37",
+   "offset": 48951,
+   "ptr": [
+    19836
+   ],
+   "jp": "メガロスラングラー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bf54",
+   "offset": 48980,
+   "ptr": [
+    19840
+   ],
+   "jp": "正体不明の機械兵器。[n]「槍氷連峰」に異常寒波をもたらしていた。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bfb1",
+   "offset": 49073,
+   "ptr": [
+    19984
+   ],
+   "jp": "ムネーモシュネー",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00bfcb",
+   "offset": 49099,
+   "ptr": [
+    19988
+   ],
+   "jp": "「星の岩棚」の番人。[n]「管理者」の命により、勇者たちの力量を試すために襲い掛かった。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c049",
+   "offset": 49225,
+   "ptr": [
+    20132
+   ],
+   "jp": "怨嗟のルグレ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c05d",
+   "offset": 49245,
+   "ptr": [
+    20136
+   ],
+   "jp": "再生・強化された「魔①の尖兵」[n]樹海の闇のるつぼから出現し、主人公たちに襲いかかった。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c0de",
+   "offset": 49374,
+   "ptr": [
+    20280
+   ],
+   "jp": "慨嘆のエギーユ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c0f5",
+   "offset": 49397,
+   "ptr": [
+    20284
+   ],
+   "jp": "再生・強化された「魔①の尖兵」[n]最後の宝珠をえさに、塔の最上階へ主人公たちをおびきよせた。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c17c",
+   "offset": 49532,
+   "ptr": [
+    20428
+   ],
+   "jp": "終のヴァラファール",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c199",
+   "offset": 49561,
+   "ptr": [
+    20432
+   ],
+   "jp": "倒された尖兵たちを融合・再生した「堕ちたる聖域」の最後の番人。[n]おぞましくも怖ろしい姿をしている。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c22c",
+   "offset": 49708,
+   "ptr": [
+    20576
+   ],
+   "jp": "ダークゴーレム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c243",
+   "offset": 49731,
+   "ptr": [
+    20580
+   ],
+   "jp": "「魔①の尖兵」を模して造られた魔物。元となった尖兵ほどの力はないが[n]それでも脅威であることには変わりない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c2e2",
+   "offset": 49890,
+   "ptr": [
+    20724
+   ],
+   "jp": "ルカ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c2ea",
+   "offset": 49898,
+   "ptr": [
+    20728
+   ],
+   "jp": "「魔①の尖兵」を模して造られた魔物。元となった尖兵ほどの力はないが[n]それでも脅威であることには変わりない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c389",
+   "offset": 50057,
+   "ptr": [
+    20872
+   ],
+   "jp": "マルバス",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c397",
+   "offset": 50071,
+   "ptr": [
+    20876
+   ],
+   "jp": "「魔①の尖兵」を模して造られた魔物。元となった尖兵ほどの力はないが[n]それでも脅威であることには変わりない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c436",
+   "offset": 50230,
+   "ptr": [
+    21020
+   ],
+   "jp": "変貌リフル",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c447",
+   "offset": 50247,
+   "ptr": [
+    21024
+   ],
+   "jp": "魔①の呪いにより、魔物と化してしまった有翅妖精（レムロリアン）。[n]ミザールの治療院を壊滅させた。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c4d7",
+   "offset": 50391,
+   "ptr": [
+    21168
+   ],
+   "jp": "魔①エクリプス",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c4ee",
+   "offset": 50414,
+   "ptr": [
+    21172
+   ],
+   "jp": "通称「憑依体」　少女の身体を憑代に復活し、暴虐の限りをつくした。[n]その言動は不安定で狂気に満ちている。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c587",
+   "offset": 50567,
+   "ptr": [
+    21316
+   ],
+   "jp": "魔①エクリプス",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c59e",
+   "offset": 50590,
+   "ptr": [
+    21320
+   ],
+   "jp": "通称「魂（ソウル）体」　憑代から引きはがされた魔①の魂そのもの。[n]負の感情をほとばしらせ荒ぶっている。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c637",
+   "offset": 50743,
+   "ptr": [
+    21464
+   ],
+   "jp": "マーダービット",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c64e",
+   "offset": 50766,
+   "ptr": [
+    21468
+   ],
+   "jp": "この世界のものではない、どこからか来た、白い殺人機械。[n]これを前にして生き延びるのは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c6d8",
+   "offset": 50904,
+   "ptr": [
+    21612
+   ],
+   "jp": "フリッグ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c6e6",
+   "offset": 50918,
+   "ptr": [
+    21616
+   ],
+   "jp": "妖精の頂点に君臨する女王。その魔力は全てを飲み込み、あらゆるものを[n]寄せ付けない。どのような強者も、女王の前では跪く。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c797",
+   "offset": 51095,
+   "ptr": [
+    21760
+   ],
+   "jp": "ダークロード",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c7ab",
+   "offset": 51115,
+   "ptr": [
+    21764
+   ],
+   "jp": "悪魔モンスターの最高位。その強大な力から発せられる魔法は、一瞬に[n]して全滅する危険がある。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c832",
+   "offset": 51250,
+   "ptr": [
+    21908
+   ],
+   "jp": "パラスアテネ",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c846",
+   "offset": 51270,
+   "ptr": [
+    21912
+   ],
+   "jp": "戦いにおいて常に先陣を切る戦乙女。敵陣に切り込み、相手を蹂躙する。[n]その勇ましさにおいて右に出る者はいない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c8e8",
+   "offset": 51432,
+   "ptr": [
+    22056
+   ],
+   "jp": "ドラゴンロード",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c8ff",
+   "offset": 51455,
+   "ptr": [
+    22060
+   ],
+   "jp": "竜種モンスターの最高位。この世界において最強の生物。見事討伐できた[n]なら、それは世界最強の証。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c98c",
+   "offset": 51596,
+   "ptr": [
+    22204
+   ],
+   "jp": "岩狼",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00c994",
+   "offset": 51604,
+   "ptr": [
+    22208
+   ],
+   "jp": "狼タイプの大型モンスター。大型でも獣特有の俊敏さは健在で、獲物に[n]気づかれるまえに仕留める。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ca1e",
+   "offset": 51742,
+   "ptr": [
+    22352
+   ],
+   "jp": "アイスナイト",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ca32",
+   "offset": 51762,
+   "ptr": [
+    22356
+   ],
+   "jp": "凍てついた鎧を持つモンスター。突然変異か、物理攻撃だけでなく魔法[n]攻撃もかなり効きにくい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cab9",
+   "offset": 51897,
+   "ptr": [
+    22500
+   ],
+   "jp": "唱える者",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cac7",
+   "offset": 51911,
+   "ptr": [
+    22504
+   ],
+   "jp": "魔法により作り出されたモンスター。強力な魔法を操り、すべてを灰燼に[n]帰す。強力な魔法障壁を備え、魔法で滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cb7e",
+   "offset": 52094,
+   "ptr": [
+    22648
+   ],
+   "jp": "溶岩獣",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cb89",
+   "offset": 52105,
+   "ptr": [
+    22652
+   ],
+   "jp": "灼熱の巨獣モンスター。自慢の両腕からの力任せの攻撃だけでなく[n]魔法も使いこなす。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cc01",
+   "offset": 52225,
+   "ptr": [
+    22796
+   ],
+   "jp": "氷の女王",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cc0f",
+   "offset": 52239,
+   "ptr": [
+    22800
+   ],
+   "jp": "魔力を自在に操る巨大な魔法モンスター。あまりに強い冷気は、世界の[n]バランスをも変動させる。魔法だけでなく物理でも滅することは難しい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ccd5",
+   "offset": 52437,
+   "ptr": [
+    22944
+   ],
+   "jp": "深淵の狩人",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cce6",
+   "offset": 52454,
+   "ptr": [
+    22948
+   ],
+   "jp": "大型の翼をもつ肉食モンスター。獲物の死角となる頭上から鋭い爪と牙で[n]襲いかかり、一瞬にして生命を食いちぎる。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cd88",
+   "offset": 52616,
+   "ptr": [
+    23092
+   ],
+   "jp": "行動隊長パストラム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cda5",
+   "offset": 52645,
+   "ptr": [
+    23096
+   ],
+   "jp": "悪の秘密結社「BUTCHER」の行動隊長。[n]オーク族にして人間の言葉を操るほか、変装が得意。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ce21",
+   "offset": 52769,
+   "ptr": [
+    23240
+   ],
+   "jp": "行動隊長パストラム",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00ce3e",
+   "offset": 52798,
+   "ptr": [
+    23244
+   ],
+   "jp": "悪の秘密結社「NEO-BUTCHER」の行動隊長。[n]首領ティタニアを補佐し、先代首領の仇討ちを悲願とする。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cec7",
+   "offset": 52935,
+   "ptr": [
+    23388
+   ],
+   "jp": "ブッチャー1号",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cedc",
+   "offset": 52956,
+   "ptr": [
+    23392
+   ],
+   "jp": "悪の秘密結社「BUTCHER」の構成員。[n]鍛え抜かれた肉体派精鋭。イモが好物。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cf43",
+   "offset": 53059,
+   "ptr": [
+    23536
+   ],
+   "jp": "ブッチャー2号",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cf58",
+   "offset": 53080,
+   "ptr": [
+    23540
+   ],
+   "jp": "悪の秘密結社「BUTCHER」の構成員。[n]鍛え抜かれた肉体派精鋭。早寝早起きを欠かさない。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cfd1",
+   "offset": 53201,
+   "ptr": [
+    23684
+   ],
+   "jp": "ブッチャー3号",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00cfe6",
+   "offset": 53222,
+   "ptr": [
+    23688
+   ],
+   "jp": "悪の秘密結社「BUTCHER」の構成員。[n]鍛え抜かれた肉体派精鋭。好きなタイプはぽっちゃり型。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d065",
+   "offset": 53349,
+   "ptr": [
+    23832
+   ],
+   "jp": "ブッチャー4号",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d07a",
+   "offset": 53370,
+   "ptr": [
+    23836
+   ],
+   "jp": "悪の秘密結社「BUTCHER」の構成員。[n]鍛え抜かれた肉体派精鋭。得意な運動は反復横跳び。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d0f3",
+   "offset": 53491,
+   "ptr": [
+    23980
+   ],
+   "jp": "ブッチャー5号",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d108",
+   "offset": 53512,
+   "ptr": [
+    23984
+   ],
+   "jp": "悪の秘密結社「BUTCHER」の構成員。[n]鍛え抜かれた肉体派精鋭。飲み水にはちょっとうるさい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d187",
+   "offset": 53639,
+   "ptr": [
+    24128
+   ],
+   "jp": "ブッチャー6号",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d19c",
+   "offset": 53660,
+   "ptr": [
+    24132
+   ],
+   "jp": "悪の秘密結社「BUTCHER」の構成員。[n]鍛え抜かれた肉体派精鋭。趣味は半身浴。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d206",
+   "offset": 53766,
+   "ptr": [
+    24276
+   ],
+   "jp": "ブッチャー7号",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d21b",
+   "offset": 53787,
+   "ptr": [
+    24280
+   ],
+   "jp": "悪の秘密結社「BUTCHER」の構成員。[n]鍛え抜かれた肉体派精鋭。最近少しやせ気味なのが悩み。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d29a",
+   "offset": 53914,
+   "ptr": [
+    24424
+   ],
+   "jp": "ブッチャー8号",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d2af",
+   "offset": 53935,
+   "ptr": [
+    24428
+   ],
+   "jp": "悪の秘密結社「BUTCHER」の構成員。[n]魔法も使える秀才メンバー。かけ算が得意。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d31c",
+   "offset": 54044,
+   "ptr": [
+    24572
+   ],
+   "jp": "ブッチャー9号",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d331",
+   "offset": 54065,
+   "ptr": [
+    24576
+   ],
+   "jp": "悪の秘密結社「NEO-BUTCHER」の構成員。[n]自慢のボディーに磨きをかけた肉体派精鋭。好きな筋肉は大胸筋。　　",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d3c6",
+   "offset": 54214,
+   "ptr": [
+    24720
+   ],
+   "jp": "ブッチャー10号",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d3dc",
+   "offset": 54236,
+   "ptr": [
+    24724
+   ],
+   "jp": "悪の秘密結社「NEO-BUTCHER」の構成員。[n]魔法を操る秀才メンバー。暗算のエキスパート。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d453",
+   "offset": 54355,
+   "ptr": [
+    24868
+   ],
+   "jp": "ブッチャー11号",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d469",
+   "offset": 54377,
+   "ptr": [
+    24872
+   ],
+   "jp": "悪の秘密結社「NEO-BUTCHER」の構成員。[n]魔法を操る秀才メンバー。分数の計算という偉業を達成した。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d4f2",
+   "offset": 54514,
+   "ptr": [
+    25016
+   ],
+   "jp": "グリーンクック",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d509",
+   "offset": 54537,
+   "ptr": [
+    25020
+   ],
+   "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d5b7",
+   "offset": 54711,
+   "ptr": [
+    25164
+   ],
+   "jp": "アースクック",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d5cb",
+   "offset": 54731,
+   "ptr": [
+    25168
+   ],
+   "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d679",
+   "offset": 54905,
+   "ptr": [
+    25312
+   ],
+   "jp": "ダーククック",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d68d",
+   "offset": 54925,
+   "ptr": [
+    25316
+   ],
+   "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d73b",
+   "offset": 55099,
+   "ptr": [
+    25460
+   ],
+   "jp": "ブルークック",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d74f",
+   "offset": 55119,
+   "ptr": [
+    25464
+   ],
+   "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d7fd",
+   "offset": 55293,
+   "ptr": [
+    25608
+   ],
+   "jp": "イエロークック",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d814",
+   "offset": 55316,
+   "ptr": [
+    25612
+   ],
+   "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d8c2",
+   "offset": 55490,
+   "ptr": [
+    25756
+   ],
+   "jp": "レッドクック",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d8d6",
+   "offset": 55510,
+   "ptr": [
+    25760
+   ],
+   "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d984",
+   "offset": 55684,
+   "ptr": [
+    25904
+   ],
+   "jp": "ジャンボクック",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00d99b",
+   "offset": 55707,
+   "ptr": [
+    25908
+   ],
+   "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00da49",
+   "offset": 55881,
+   "ptr": [
+    26052
+   ],
+   "jp": "サイクロンクック",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00da63",
+   "offset": 55907,
+   "ptr": [
+    26056
+   ],
+   "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00db11",
+   "offset": 56081,
+   "ptr": [
+    26200
+   ],
+   "jp": "フレイムクック",
+   "en": "",
+   "box": "bestiary_name",
+   "status": "todo"
+  },
+  {
+   "id": "bestiary_00db28",
+   "offset": 56104,
+   "ptr": [
+    26204
+   ],
+   "jp": "固定数しか生息していない希少なモンスター。見た目以上に凶暴で、[n]見事討伐できたなら、大きな幸運が舞い降りる…らしい。",
+   "en": "",
+   "box": "bestiary_description",
+   "status": "todo"
+  }
+ ]
+}

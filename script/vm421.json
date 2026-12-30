@@ -1,0 +1,481 @@
+{
+ "sources": [
+  "00.DAT[421]"
+ ],
+ "pool": 3620,
+ "entries": [
+  {
+   "id": "vm421_000e26",
+   "offset": 3622,
+   "ptr": [
+    2650
+   ],
+   "jp": "（もう少しだけ、がんばるんだ！　お前は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_000e60",
+   "offset": 3680,
+   "ptr": [
+    2658
+   ],
+   "jp": "　未来の「勇者」‥‥‥なあ、そうだろ？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_000e9e",
+   "offset": 3742,
+   "ptr": [
+    2680
+   ],
+   "jp": "（父さんもがんばるから、絶対に元気に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_000ed6",
+   "offset": 3798,
+   "ptr": [
+    2688
+   ],
+   "jp": "　なって、一緒に取り戻すんだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_000f0e",
+   "offset": 3854,
+   "ptr": [
+    2710
+   ],
+   "jp": "（母さんの‥‥‥笑顔を‥‥‥！）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_000f40",
+   "offset": 3904,
+   "ptr": [
+    2748
+   ],
+   "jp": "（あの後‥‥‥お前は、すぐ元気になって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_000f7a",
+   "offset": 3962,
+   "ptr": [
+    2756
+   ],
+   "jp": "　母さんに笑顔を取り戻してくれた‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_000fb8",
+   "offset": 4024,
+   "ptr": [
+    2778
+   ],
+   "jp": "（ちっちゃい身体で、俺の呼びかけに応えて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_000ff6",
+   "offset": 4086,
+   "ptr": [
+    2786
+   ],
+   "jp": "　一生懸命に戦ってくれたんだよな？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_00102e",
+   "offset": 4142,
+   "ptr": [
+    2808
+   ],
+   "jp": "（そんなお前を、父親として、勇者として",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001068",
+   "offset": 4200,
+   "ptr": [
+    2816
+   ],
+   "jp": "　俺は、誇らしく思ったよ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_00109a",
+   "offset": 4250,
+   "ptr": [
+    2838
+   ],
+   "jp": "（ずっと見守って‥‥‥やりたかった‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0010da",
+   "offset": 4314,
+   "ptr": [
+    2936
+   ],
+   "jp": "レイン、どうしよう‥‥‥ラルクの熱が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001112",
+   "offset": 4370,
+   "ptr": [
+    2944
+   ],
+   "jp": "全然‥‥‥下がらないよぉ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_00114a",
+   "offset": 4426,
+   "ptr": [
+    2970
+   ],
+   "jp": "レイン、どうしよう‥‥‥シエラの熱が",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001182",
+   "offset": 4482,
+   "ptr": [
+    2978
+   ],
+   "jp": "全然‥‥‥下がらないよぉ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0011ba",
+   "offset": 4538,
+   "ptr": [
+    3000
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0011ce",
+   "offset": 4558,
+   "ptr": [
+    3022
+   ],
+   "jp": "強い治癒の魔法は、赤ちゃんにかけちゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001206",
+   "offset": 4614,
+   "ptr": [
+    3030
+   ],
+   "jp": "毒になるって言われてるし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001234",
+   "offset": 4660,
+   "ptr": [
+    3062
+   ],
+   "jp": "外もこんな、嵐だし‥‥‥お医者さま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001272",
+   "offset": 4722,
+   "ptr": [
+    3070
+   ],
+   "jp": "こんな場所まで、来られないよ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0012aa",
+   "offset": 4778,
+   "ptr": [
+    3092
+   ],
+   "jp": "ねえっ、どうしたらいいのっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0012d8",
+   "offset": 4824,
+   "ptr": [
+    3114
+   ],
+   "jp": "落ち着いて、ファルシア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0012fa",
+   "offset": 4858,
+   "ptr": [
+    3146
+   ],
+   "jp": "こ‥‥‥この子、死んじゃったら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001332",
+   "offset": 4914,
+   "ptr": [
+    3154
+   ],
+   "jp": "わた‥‥‥っ、私ぃ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_00135a",
+   "offset": 4954,
+   "ptr": [
+    3186
+   ],
+   "jp": "しっかりするんだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001376",
+   "offset": 4982,
+   "ptr": [
+    3228
+   ],
+   "jp": "‥‥‥っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001386",
+   "offset": 4998,
+   "ptr": [
+    3268
+   ],
+   "jp": "だいじょうぶ‥‥‥この子は、絶対に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0013ba",
+   "offset": 5050,
+   "ptr": [
+    3276
+   ],
+   "jp": "死なせたりなんかさせないよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0013ec",
+   "offset": 5100,
+   "ptr": [
+    3298
+   ],
+   "jp": "俺たちの大切な子供なんだもんな！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_00141e",
+   "offset": 5150,
+   "ptr": [
+    3306
+   ],
+   "jp": "なんとしてでも、助けてみせるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001450",
+   "offset": 5200,
+   "ptr": [
+    3328
+   ],
+   "jp": "俺を信じてくれるか、ファルシア？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001482",
+   "offset": 5250,
+   "ptr": [
+    3350
+   ],
+   "jp": "う‥‥‥うん‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0014a2",
+   "offset": 5282,
+   "ptr": [
+    3382
+   ],
+   "jp": "毛織りの大きな布を用意してくれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0014d0",
+   "offset": 5328,
+   "ptr": [
+    3390
+   ],
+   "jp": "この子を、すっぽりと包めるような",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001502",
+   "offset": 5378,
+   "ptr": [
+    3422
+   ],
+   "jp": "え‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001512",
+   "offset": 5394,
+   "ptr": [
+    3444
+   ],
+   "jp": "今から俺が、医者のところまで走るから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_00154a",
+   "offset": 5450,
+   "ptr": [
+    3466
+   ],
+   "jp": "でも、外は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001564",
+   "offset": 5476,
+   "ptr": [
+    3496
+   ],
+   "jp": "だいじょうぶ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_00157a",
+   "offset": 5498,
+   "ptr": [
+    3504
+   ],
+   "jp": "‥‥‥俺は「勇者」だよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0015a0",
+   "offset": 5536,
+   "ptr": [
+    3526
+   ],
+   "jp": "君の「勇者さま」で、この子のパパなんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_0015da",
+   "offset": 5594,
+   "ptr": [
+    3534
+   ],
+   "jp": "きっと、やり遂げて見せるから！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm421_001608",
+   "offset": 5640,
+   "ptr": [
+    3564
+   ],
+   "jp": "レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

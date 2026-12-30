@@ -1,0 +1,2115 @@
+{
+ "sources": [
+  "10.DAT[13][10]"
+ ],
+ "pool": 16372,
+ "entries": [
+  {
+   "id": "db10_003ff4",
+   "offset": 16372,
+   "ptr": [
+    92
+   ],
+   "jp": "バトルインナー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00400a",
+   "offset": 16394,
+   "ptr": [
+    180
+   ],
+   "jp": "アーモンドポルカ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004023",
+   "offset": 16419,
+   "ptr": [
+    268
+   ],
+   "jp": "スイートアンバー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00403c",
+   "offset": 16444,
+   "ptr": [
+    356
+   ],
+   "jp": "スプライトサマー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004055",
+   "offset": 16469,
+   "ptr": [
+    444
+   ],
+   "jp": "スパークバブル",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00406b",
+   "offset": 16491,
+   "ptr": [
+    532
+   ],
+   "jp": "ルビーブラッド",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004081",
+   "offset": 16513,
+   "ptr": [
+    620
+   ],
+   "jp": "レッドエース",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004094",
+   "offset": 16532,
+   "ptr": [
+    708
+   ],
+   "jp": "ミントグリーン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0040aa",
+   "offset": 16554,
+   "ptr": [
+    796
+   ],
+   "jp": "フォレストグリーン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0040c6",
+   "offset": 16582,
+   "ptr": [
+    884
+   ],
+   "jp": "ホワイトエンジェル",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0040e2",
+   "offset": 16610,
+   "ptr": [
+    972
+   ],
+   "jp": "ミルキーウェイ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0040f8",
+   "offset": 16632,
+   "ptr": [
+    1060
+   ],
+   "jp": "ナイトメアゲーム",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004111",
+   "offset": 16657,
+   "ptr": [
+    1064
+   ],
+   "jp": "自分よりLvが高い敵へのダメージが1.1倍になる",
+   "en": "",
+   "box": "db10_description",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004151",
+   "offset": 16721,
+   "ptr": [
+    1148
+   ],
+   "jp": "クロウブラック",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004167",
+   "offset": 16743,
+   "ptr": [
+    1236
+   ],
+   "jp": "パンプキンベアー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004180",
+   "offset": 16768,
+   "ptr": [
+    1324
+   ],
+   "jp": "マロンポルカ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004193",
+   "offset": 16787,
+   "ptr": [
+    1412
+   ],
+   "jp": "ブルーアイ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0041a3",
+   "offset": 16803,
+   "ptr": [
+    1500
+   ],
+   "jp": "ブルースカイ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0041b6",
+   "offset": 16822,
+   "ptr": [
+    1588
+   ],
+   "jp": "ダンシングアップル",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0041d2",
+   "offset": 16850,
+   "ptr": [
+    1676
+   ],
+   "jp": "レッドスコルピオ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0041eb",
+   "offset": 16875,
+   "ptr": [
+    1764
+   ],
+   "jp": "グラフィティミント",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004207",
+   "offset": 16903,
+   "ptr": [
+    1852
+   ],
+   "jp": "クローバーグラス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004220",
+   "offset": 16928,
+   "ptr": [
+    1856,
+    15760,
+    16024,
+    16112,
+    16200,
+    16288
+   ],
+   "jp": "戦闘不能以外の状態異常を全て無効化する",
+   "en": "",
+   "box": "db10_description",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00425b",
+   "offset": 16987,
+   "ptr": [
+    1940
+   ],
+   "jp": "ホワイトダイヤ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004271",
+   "offset": 17009,
+   "ptr": [
+    2028
+   ],
+   "jp": "ピュアホワイト",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004287",
+   "offset": 17031,
+   "ptr": [
+    2116
+   ],
+   "jp": "ヴァンパイアハート",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0042a3",
+   "offset": 17059,
+   "ptr": [
+    2204
+   ],
+   "jp": "ブラックナイツ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0042b9",
+   "offset": 17081,
+   "ptr": [
+    2292
+   ],
+   "jp": "レグルス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0042c6",
+   "offset": 17094,
+   "ptr": [
+    2380
+   ],
+   "jp": "ベアトリクス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0042d9",
+   "offset": 17113,
+   "ptr": [
+    2468
+   ],
+   "jp": "アスミディスケ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0042ef",
+   "offset": 17135,
+   "ptr": [
+    2556
+   ],
+   "jp": "デネブ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0042f9",
+   "offset": 17145,
+   "ptr": [
+    2644
+   ],
+   "jp": "ヒアデス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004306",
+   "offset": 17158,
+   "ptr": [
+    2732
+   ],
+   "jp": "アルリシャー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004319",
+   "offset": 17177,
+   "ptr": [
+    2820
+   ],
+   "jp": "アルタイル",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004329",
+   "offset": 17193,
+   "ptr": [
+    2908
+   ],
+   "jp": "ハマル",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004333",
+   "offset": 17203,
+   "ptr": [
+    2996
+   ],
+   "jp": "フォーマルハウト",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00434c",
+   "offset": 17228,
+   "ptr": [
+    3084
+   ],
+   "jp": "アルクトゥス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00435f",
+   "offset": 17247,
+   "ptr": [
+    3172
+   ],
+   "jp": "アルバリ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00436c",
+   "offset": 17260,
+   "ptr": [
+    3260
+   ],
+   "jp": "プレアデス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00437c",
+   "offset": 17276,
+   "ptr": [
+    3348
+   ],
+   "jp": "スピカ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004386",
+   "offset": 17286,
+   "ptr": [
+    3436
+   ],
+   "jp": "レサト",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004390",
+   "offset": 17296,
+   "ptr": [
+    3524
+   ],
+   "jp": "ポラリス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00439d",
+   "offset": 17309,
+   "ptr": [
+    3612
+   ],
+   "jp": "リゲル",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0043a7",
+   "offset": 17319,
+   "ptr": [
+    3700
+   ],
+   "jp": "ジュバ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0043b1",
+   "offset": 17329,
+   "ptr": [
+    3788
+   ],
+   "jp": "アルファルド",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0043c4",
+   "offset": 17348,
+   "ptr": [
+    3876
+   ],
+   "jp": "フリルブラウン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0043da",
+   "offset": 17370,
+   "ptr": [
+    3964
+   ],
+   "jp": "ストライプブラウン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0043f6",
+   "offset": 17398,
+   "ptr": [
+    4052
+   ],
+   "jp": "プティミルフィーユ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004412",
+   "offset": 17426,
+   "ptr": [
+    4140
+   ],
+   "jp": "ブルーストライプ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00442b",
+   "offset": 17451,
+   "ptr": [
+    4228
+   ],
+   "jp": "ブルーガールズ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004441",
+   "offset": 17473,
+   "ptr": [
+    4232,
+    11800
+   ],
+   "jp": "バトル後のアイテム入手率が上昇する",
+   "en": "",
+   "box": "db10_description",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004476",
+   "offset": 17526,
+   "ptr": [
+    4316
+   ],
+   "jp": "ハーモニーブルー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00448f",
+   "offset": 17551,
+   "ptr": [
+    4404
+   ],
+   "jp": "ヴァージンローズ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0044a8",
+   "offset": 17576,
+   "ptr": [
+    4492
+   ],
+   "jp": "レッドスリット",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0044be",
+   "offset": 17598,
+   "ptr": [
+    4580
+   ],
+   "jp": "プリティピーチ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0044d4",
+   "offset": 17620,
+   "ptr": [
+    4668
+   ],
+   "jp": "グリーンライム",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0044ea",
+   "offset": 17642,
+   "ptr": [
+    4756
+   ],
+   "jp": "フローラルグラス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004503",
+   "offset": 17667,
+   "ptr": [
+    4844
+   ],
+   "jp": "グリーンストライプ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00451f",
+   "offset": 17695,
+   "ptr": [
+    4932
+   ],
+   "jp": "ホワイトウィンク",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004538",
+   "offset": 17720,
+   "ptr": [
+    4936
+   ],
+   "jp": "通常バトルにおいて、必ず逃走が成功する",
+   "en": "",
+   "box": "db10_description",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004573",
+   "offset": 17779,
+   "ptr": [
+    5020
+   ],
+   "jp": "スノーウエディング",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00458f",
+   "offset": 17807,
+   "ptr": [
+    5108
+   ],
+   "jp": "プリンセスホワイト",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0045ab",
+   "offset": 17835,
+   "ptr": [
+    5196
+   ],
+   "jp": "ブラックバード",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0045c1",
+   "offset": 17857,
+   "ptr": [
+    5284
+   ],
+   "jp": "ストライプブラック",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0045dd",
+   "offset": 17885,
+   "ptr": [
+    5372
+   ],
+   "jp": "スターユニバース",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0045f6",
+   "offset": 17910,
+   "ptr": [
+    5460
+   ],
+   "jp": "蜜柑",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0045fd",
+   "offset": 17917,
+   "ptr": [
+    5548
+   ],
+   "jp": "山茶花",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004607",
+   "offset": 17927,
+   "ptr": [
+    5636
+   ],
+   "jp": "撫子",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00460e",
+   "offset": 17934,
+   "ptr": [
+    5724
+   ],
+   "jp": "棗",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004612",
+   "offset": 17938,
+   "ptr": [
+    5812
+   ],
+   "jp": "鳶尾",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004619",
+   "offset": 17945,
+   "ptr": [
+    5900
+   ],
+   "jp": "金鳳花",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004623",
+   "offset": 17955,
+   "ptr": [
+    5988
+   ],
+   "jp": "紅桜",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00462a",
+   "offset": 17962,
+   "ptr": [
+    6076
+   ],
+   "jp": "緋衣草",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004634",
+   "offset": 17972,
+   "ptr": [
+    6164
+   ],
+   "jp": "珊瑚閣",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00463e",
+   "offset": 17982,
+   "ptr": [
+    6252
+   ],
+   "jp": "銀杏",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004645",
+   "offset": 17989,
+   "ptr": [
+    6340
+   ],
+   "jp": "仙人掌",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00464f",
+   "offset": 17999,
+   "ptr": [
+    6428
+   ],
+   "jp": "蒲公英",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004659",
+   "offset": 18009,
+   "ptr": [
+    6516
+   ],
+   "jp": "薺",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00465d",
+   "offset": 18013,
+   "ptr": [
+    6604
+   ],
+   "jp": "山法師",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004667",
+   "offset": 18023,
+   "ptr": [
+    6692
+   ],
+   "jp": "無花果",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004671",
+   "offset": 18033,
+   "ptr": [
+    6780
+   ],
+   "jp": "水蝋樹",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00467b",
+   "offset": 18043,
+   "ptr": [
+    6868
+   ],
+   "jp": "紫蘭",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004682",
+   "offset": 18050,
+   "ptr": [
+    6956
+   ],
+   "jp": "金雀枝",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00468c",
+   "offset": 18060,
+   "ptr": [
+    7044
+   ],
+   "jp": "ゴールドブラウン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0046a5",
+   "offset": 18085,
+   "ptr": [
+    7132
+   ],
+   "jp": "ハニービー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0046b5",
+   "offset": 18101,
+   "ptr": [
+    7220
+   ],
+   "jp": "クイーンパンプキン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0046d1",
+   "offset": 18129,
+   "ptr": [
+    7308
+   ],
+   "jp": "スプラッシュクール",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0046ed",
+   "offset": 18157,
+   "ptr": [
+    7396
+   ],
+   "jp": "ブルーオーシャン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004706",
+   "offset": 18182,
+   "ptr": [
+    7484
+   ],
+   "jp": "ブルーセイレーン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00471f",
+   "offset": 18207,
+   "ptr": [
+    7572
+   ],
+   "jp": "スカーレットラブ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004738",
+   "offset": 18232,
+   "ptr": [
+    7660
+   ],
+   "jp": "セクシーアップル",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004751",
+   "offset": 18257,
+   "ptr": [
+    7748
+   ],
+   "jp": "クリムゾンダンサー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00476d",
+   "offset": 18285,
+   "ptr": [
+    7836
+   ],
+   "jp": "ライムウィンド",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004783",
+   "offset": 18307,
+   "ptr": [
+    7924
+   ],
+   "jp": "タートルジャック",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00479c",
+   "offset": 18332,
+   "ptr": [
+    8012
+   ],
+   "jp": "グラスグリーン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0047b2",
+   "offset": 18354,
+   "ptr": [
+    8100
+   ],
+   "jp": "ヴァージンホワイト",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0047ce",
+   "offset": 18382,
+   "ptr": [
+    8188
+   ],
+   "jp": "パールヴィーナス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0047e7",
+   "offset": 18407,
+   "ptr": [
+    8276
+   ],
+   "jp": "シンデレラホワイト",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004803",
+   "offset": 18435,
+   "ptr": [
+    8364
+   ],
+   "jp": "リリスブラック",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004819",
+   "offset": 18457,
+   "ptr": [
+    8452
+   ],
+   "jp": "ナイトパンサー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00482f",
+   "offset": 18479,
+   "ptr": [
+    8540
+   ],
+   "jp": "アダルトブラック",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004848",
+   "offset": 18504,
+   "ptr": [
+    8628
+   ],
+   "jp": "カペラ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004852",
+   "offset": 18514,
+   "ptr": [
+    8716
+   ],
+   "jp": "サビク",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00485c",
+   "offset": 18524,
+   "ptr": [
+    8804
+   ],
+   "jp": "アルデバラン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00486f",
+   "offset": 18543,
+   "ptr": [
+    8892
+   ],
+   "jp": "アルニャート",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004882",
+   "offset": 18562,
+   "ptr": [
+    8980
+   ],
+   "jp": "ベガ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004889",
+   "offset": 18569,
+   "ptr": [
+    9068
+   ],
+   "jp": "シリウス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004896",
+   "offset": 18582,
+   "ptr": [
+    9156
+   ],
+   "jp": "グラフィアス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0048a9",
+   "offset": 18601,
+   "ptr": [
+    9244
+   ],
+   "jp": "ベテルギウス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0048bc",
+   "offset": 18620,
+   "ptr": [
+    9332
+   ],
+   "jp": "アンタレス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0048cc",
+   "offset": 18636,
+   "ptr": [
+    9420
+   ],
+   "jp": "プロシオン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0048dc",
+   "offset": 18652,
+   "ptr": [
+    9508
+   ],
+   "jp": "エルナト",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0048e9",
+   "offset": 18665,
+   "ptr": [
+    9596
+   ],
+   "jp": "プレセペ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0048f6",
+   "offset": 18678,
+   "ptr": [
+    9684
+   ],
+   "jp": "アルフェラツ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004909",
+   "offset": 18697,
+   "ptr": [
+    9772
+   ],
+   "jp": "アリア",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004913",
+   "offset": 18707,
+   "ptr": [
+    9860
+   ],
+   "jp": "アルシャイン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004926",
+   "offset": 18726,
+   "ptr": [
+    9948
+   ],
+   "jp": "アルゴル",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004933",
+   "offset": 18739,
+   "ptr": [
+    10036
+   ],
+   "jp": "デネボラ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004940",
+   "offset": 18752,
+   "ptr": [
+    10124
+   ],
+   "jp": "アルドラ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_00494d",
+   "offset": 18765,
+   "ptr": [
+    10212
+   ],
+   "jp": "シュガーブラウン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004966",
+   "offset": 18790,
+   "ptr": [
+    10216
+   ],
+   "jp": "移動中にHPが少しずつ回復する",
+   "en": "",
+   "box": "db10_description",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004991",
+   "offset": 18833,
+   "ptr": [
+    10300
+   ],
+   "jp": "リトルブラウン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0049a7",
+   "offset": 18855,
+   "ptr": [
+    10388
+   ],
+   "jp": "アンバーレイン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0049bd",
+   "offset": 18877,
+   "ptr": [
+    10476
+   ],
+   "jp": "マリンコーラル",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0049d3",
+   "offset": 18899,
+   "ptr": [
+    10564
+   ],
+   "jp": "スカイハイ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0049e3",
+   "offset": 18915,
+   "ptr": [
+    10652
+   ],
+   "jp": "ブルーホエール",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_0049f9",
+   "offset": 18937,
+   "ptr": [
+    10740
+   ],
+   "jp": "ストロベリーライト",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004a15",
+   "offset": 18965,
+   "ptr": [
+    10828
+   ],
+   "jp": "クリムゾンレッド",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004a2e",
+   "offset": 18990,
+   "ptr": [
+    10916
+   ],
+   "jp": "ワインローズ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004a41",
+   "offset": 19009,
+   "ptr": [
+    11004
+   ],
+   "jp": "エメラルドリーフ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004a5a",
+   "offset": 19034,
+   "ptr": [
+    11092
+   ],
+   "jp": "マスカットキュア",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004a73",
+   "offset": 19059,
+   "ptr": [
+    11180
+   ],
+   "jp": "ナイトオブフロッグ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004a8f",
+   "offset": 19087,
+   "ptr": [
+    11268
+   ],
+   "jp": "ラビットラビット",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004aa8",
+   "offset": 19112,
+   "ptr": [
+    11356
+   ],
+   "jp": "クリスタルピュア",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004ac1",
+   "offset": 19137,
+   "ptr": [
+    11444
+   ],
+   "jp": "エンゼルフェザー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004ada",
+   "offset": 19162,
+   "ptr": [
+    11532
+   ],
+   "jp": "ガールズブラック",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004af3",
+   "offset": 19187,
+   "ptr": [
+    11620
+   ],
+   "jp": "クロウシャウト",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b09",
+   "offset": 19209,
+   "ptr": [
+    11708
+   ],
+   "jp": "コスモブラック",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b1f",
+   "offset": 19231,
+   "ptr": [
+    11796
+   ],
+   "jp": "秋桜",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b26",
+   "offset": 19238,
+   "ptr": [
+    11884
+   ],
+   "jp": "金木犀",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b30",
+   "offset": 19248,
+   "ptr": [
+    11972
+   ],
+   "jp": "杏",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b34",
+   "offset": 19252,
+   "ptr": [
+    12060
+   ],
+   "jp": "朝顔",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b3b",
+   "offset": 19259,
+   "ptr": [
+    12148
+   ],
+   "jp": "水仙",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b42",
+   "offset": 19266,
+   "ptr": [
+    12236
+   ],
+   "jp": "杜若",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b49",
+   "offset": 19273,
+   "ptr": [
+    12324
+   ],
+   "jp": "花梨",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b50",
+   "offset": 19280,
+   "ptr": [
+    12412
+   ],
+   "jp": "石楠花",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b5a",
+   "offset": 19290,
+   "ptr": [
+    12500
+   ],
+   "jp": "皐月",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b61",
+   "offset": 19297,
+   "ptr": [
+    12588
+   ],
+   "jp": "霞草",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b68",
+   "offset": 19304,
+   "ptr": [
+    12676
+   ],
+   "jp": "唐糸草",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b72",
+   "offset": 19314,
+   "ptr": [
+    12764
+   ],
+   "jp": "楓",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b76",
+   "offset": 19318,
+   "ptr": [
+    12852
+   ],
+   "jp": "百合",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b7d",
+   "offset": 19325,
+   "ptr": [
+    12940
+   ],
+   "jp": "白牡丹",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b87",
+   "offset": 19335,
+   "ptr": [
+    13028
+   ],
+   "jp": "芙蓉",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b8e",
+   "offset": 19342,
+   "ptr": [
+    13116
+   ],
+   "jp": "花車",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b95",
+   "offset": 19349,
+   "ptr": [
+    13204
+   ],
+   "jp": "紫陽花",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004b9f",
+   "offset": 19359,
+   "ptr": [
+    13292
+   ],
+   "jp": "柳蘭",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004ba6",
+   "offset": 19366,
+   "ptr": [
+    13380
+   ],
+   "jp": "ブラウンロック",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004bbc",
+   "offset": 19388,
+   "ptr": [
+    13468
+   ],
+   "jp": "ハニーベアー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004bcf",
+   "offset": 19407,
+   "ptr": [
+    13556
+   ],
+   "jp": "ウィッチハロウィン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004beb",
+   "offset": 19435,
+   "ptr": [
+    13644
+   ],
+   "jp": "ドルフィンアイズ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004c04",
+   "offset": 19460,
+   "ptr": [
+    13732
+   ],
+   "jp": "ミスティサファイア",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004c20",
+   "offset": 19488,
+   "ptr": [
+    13820
+   ],
+   "jp": "タイダルブルー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004c36",
+   "offset": 19510,
+   "ptr": [
+    13908
+   ],
+   "jp": "スカーレットワルツ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004c52",
+   "offset": 19538,
+   "ptr": [
+    13996
+   ],
+   "jp": "サキュバスレッド",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004c6b",
+   "offset": 19563,
+   "ptr": [
+    14084
+   ],
+   "jp": "レディ・ルージュ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004c84",
+   "offset": 19588,
+   "ptr": [
+    14088
+   ],
+   "jp": "アタッカースキルの魔法威力が1.2倍になる",
+   "en": "",
+   "box": "db10_description",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004cbf",
+   "offset": 19647,
+   "ptr": [
+    14172
+   ],
+   "jp": "グリーンリーフ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004cd5",
+   "offset": 19669,
+   "ptr": [
+    14260
+   ],
+   "jp": "グリーンガールズ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004cee",
+   "offset": 19694,
+   "ptr": [
+    14348
+   ],
+   "jp": "エメラルドクイーン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004d0a",
+   "offset": 19722,
+   "ptr": [
+    14436
+   ],
+   "jp": "リリエルスワン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004d20",
+   "offset": 19744,
+   "ptr": [
+    14524
+   ],
+   "jp": "ミルヒシュトラーセ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004d3c",
+   "offset": 19772,
+   "ptr": [
+    14612
+   ],
+   "jp": "スノーホワイト",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004d52",
+   "offset": 19794,
+   "ptr": [
+    14700
+   ],
+   "jp": "ブラックキス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004d65",
+   "offset": 19813,
+   "ptr": [
+    14788
+   ],
+   "jp": "シャノワール",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004d78",
+   "offset": 19832,
+   "ptr": [
+    14876
+   ],
+   "jp": "リザリスブラック",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004d91",
+   "offset": 19857,
+   "ptr": [
+    14964
+   ],
+   "jp": "タウラス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004d9e",
+   "offset": 19870,
+   "ptr": [
+    15052
+   ],
+   "jp": "キャンサー",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004dae",
+   "offset": 19886,
+   "ptr": [
+    15140
+   ],
+   "jp": "スコーピオン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004dc1",
+   "offset": 19905,
+   "ptr": [
+    15228
+   ],
+   "jp": "サジタリアス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004dd4",
+   "offset": 19924,
+   "ptr": [
+    15316
+   ],
+   "jp": "アリエス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004de1",
+   "offset": 19937,
+   "ptr": [
+    15404
+   ],
+   "jp": "ジェミニ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004dee",
+   "offset": 19950,
+   "ptr": [
+    15492
+   ],
+   "jp": "レオ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004df5",
+   "offset": 19957,
+   "ptr": [
+    15580
+   ],
+   "jp": "アクエリアス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004e08",
+   "offset": 19976,
+   "ptr": [
+    15668
+   ],
+   "jp": "ピスケス",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004e15",
+   "offset": 19989,
+   "ptr": [
+    15756
+   ],
+   "jp": "バルゴ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004e1f",
+   "offset": 19999,
+   "ptr": [
+    15844
+   ],
+   "jp": "ライブラ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004e2c",
+   "offset": 20012,
+   "ptr": [
+    15932
+   ],
+   "jp": "カプリコーン",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004e3f",
+   "offset": 20031,
+   "ptr": [
+    16020
+   ],
+   "jp": "ぶーめらんぱんつ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004e58",
+   "offset": 20056,
+   "ptr": [
+    16108
+   ],
+   "jp": "せくしぃなしたぎ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004e71",
+   "offset": 20081,
+   "ptr": [
+    16196
+   ],
+   "jp": "しょうぶぱんつ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  },
+  {
+   "id": "db10_004e87",
+   "offset": 20103,
+   "ptr": [
+    16284
+   ],
+   "jp": "きわどいしたぎ",
+   "en": "",
+   "box": "db10_name",
+   "status": "todo"
+  }
+ ]
+}

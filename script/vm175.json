@@ -1,0 +1,987 @@
+{
+ "sources": [
+  "00.DAT[175]"
+ ],
+ "pool": 4608,
+ "entries": [
+  {
+   "id": "vm175_001202",
+   "offset": 4610,
+   "ptr": [
+    2418
+   ],
+   "jp": "ミザールの街？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001218",
+   "offset": 4632,
+   "ptr": [
+    2442
+   ],
+   "jp": "うん　そこの治療院に入れば、きっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_00124c",
+   "offset": 4684,
+   "ptr": [
+    2450
+   ],
+   "jp": "ペルチェちゃんの病気もよくなるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_00127e",
+   "offset": 4734,
+   "ptr": [
+    2510
+   ],
+   "jp": "ファルシアがネ、ペルチェのためニ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0012b0",
+   "offset": 4784,
+   "ptr": [
+    2518
+   ],
+   "jp": "特別にお願いしてくれたんだヨ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0012de",
+   "offset": 4830,
+   "ptr": [
+    2554
+   ],
+   "jp": "う、うん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0012f4",
+   "offset": 4852,
+   "ptr": [
+    2630
+   ],
+   "jp": "ありがとう、ファルシアお姉ちゃん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001326",
+   "offset": 4902,
+   "ptr": [
+    2688
+   ],
+   "jp": "‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001330",
+   "offset": 4912,
+   "ptr": [
+    2786
+   ],
+   "jp": "本当は、魔①と決着をつけてから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_00135e",
+   "offset": 4958,
+   "ptr": [
+    2794
+   ],
+   "jp": "お見送りしてあげたかったんですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001392",
+   "offset": 5010,
+   "ptr": [
+    2816
+   ],
+   "jp": "万が一のことを考えて、先に手続きを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0013c6",
+   "offset": 5062,
+   "ptr": [
+    2824
+   ],
+   "jp": "済ませておきたかったんでしょう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0013f8",
+   "offset": 5112,
+   "ptr": [
+    2856
+   ],
+   "jp": "はい‥‥‥負けるつもりはないですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001430",
+   "offset": 5168,
+   "ptr": [
+    2864
+   ],
+   "jp": "それでも、絶対とは言い切れないから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001464",
+   "offset": 5220,
+   "ptr": [
+    2886
+   ],
+   "jp": "せめて、できることだけは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001492",
+   "offset": 5266,
+   "ptr": [
+    2948
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0014a6",
+   "offset": 5286,
+   "ptr": [
+    3018
+   ],
+   "jp": "ねえ　リフルは、ペルチェと一緒に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0014d8",
+   "offset": 5336,
+   "ptr": [
+    3026
+   ],
+   "jp": "ついてってあげてもいいんだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001506",
+   "offset": 5382,
+   "ptr": [
+    3048
+   ],
+   "jp": "レインたちには、薫華がうまいこと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001538",
+   "offset": 5432,
+   "ptr": [
+    3056
+   ],
+   "jp": "言っといてあげるから‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001566",
+   "offset": 5478,
+   "ptr": [
+    3090
+   ],
+   "jp": "ダメだヨ、薫華　それじゃア、約束を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_00159a",
+   "offset": 5530,
+   "ptr": [
+    3098
+   ],
+   "jp": "破っちゃうことになるもノ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0015c0",
+   "offset": 5568,
+   "ptr": [
+    3132
+   ],
+   "jp": "うにゃ、でもぉ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0015e0",
+   "offset": 5600,
+   "ptr": [
+    3164
+   ],
+   "jp": "それにネ、そのことについてハ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_00160c",
+   "offset": 5644,
+   "ptr": [
+    3172
+   ],
+   "jp": "もう、ペルチェと話をしてあるんだヨ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001640",
+   "offset": 5696,
+   "ptr": [
+    3196
+   ],
+   "jp": "リフルは最後まデ、みんなを手伝うヨ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001674",
+   "offset": 5748,
+   "ptr": [
+    3204
+   ],
+   "jp": "お手伝いしたくてモ、できない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0016a8",
+   "offset": 5800,
+   "ptr": [
+    3238
+   ],
+   "jp": "ペルチェのぶんまで、がんばるノ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0016da",
+   "offset": 5850,
+   "ptr": [
+    3246
+   ],
+   "jp": "それが、あの子のお願いだったかラ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_00170c",
+   "offset": 5900,
+   "ptr": [
+    3278
+   ],
+   "jp": "そっか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001720",
+   "offset": 5920,
+   "ptr": [
+    3378
+   ],
+   "jp": "‥‥‥ねぇ、勇者さま‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_00174c",
+   "offset": 5964,
+   "ptr": [
+    3402
+   ],
+   "jp": "なんだい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_00175c",
+   "offset": 5980,
+   "ptr": [
+    3424
+   ],
+   "jp": "ペルチェ‥‥‥どうしても、治療院に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001790",
+   "offset": 6032,
+   "ptr": [
+    3432
+   ],
+   "jp": "行かなくちゃ、ダメなのかな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0017c2",
+   "offset": 6082,
+   "ptr": [
+    3466
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0017d6",
+   "offset": 6102,
+   "ptr": [
+    3500
+   ],
+   "jp": "ずっと、ここにいたら‥‥‥ダメなのかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001814",
+   "offset": 6164,
+   "ptr": [
+    3508
+   ],
+   "jp": "発作で苦しくっても、ガマンするから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001852",
+   "offset": 6226,
+   "ptr": [
+    3532
+   ],
+   "jp": "知らない場所になんて、行きたくない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_00188a",
+   "offset": 6282,
+   "ptr": [
+    3540
+   ],
+   "jp": "みんなと一緒じゃなきゃ、やだ！　って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0018c2",
+   "offset": 6338,
+   "ptr": [
+    3576
+   ],
+   "jp": "泣いて‥‥‥ダダこねたら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0018f0",
+   "offset": 6384,
+   "ptr": [
+    3584
+   ],
+   "jp": "ダメ‥‥‥だよねぇ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001918",
+   "offset": 6424,
+   "ptr": [
+    3608
+   ],
+   "jp": "どうして、そう思うんだい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001940",
+   "offset": 6464,
+   "ptr": [
+    3642
+   ],
+   "jp": "だってぇ‥‥‥ペルチェは、迷惑ばかり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001978",
+   "offset": 6520,
+   "ptr": [
+    3650
+   ],
+   "jp": "ずっと、ずっとかけてるからぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0019b0",
+   "offset": 6576,
+   "ptr": [
+    3674
+   ],
+   "jp": "ワガママいっちゃ、ダメなんだもん！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0019e4",
+   "offset": 6628,
+   "ptr": [
+    3682
+   ],
+   "jp": "そんなこと‥‥‥したらぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001a16",
+   "offset": 6678,
+   "ptr": [
+    3706
+   ],
+   "jp": "イヤな子に、なっちゃう‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001a44",
+   "offset": 6724,
+   "ptr": [
+    3714
+   ],
+   "jp": "きっと、嫌われちゃうよぉ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001a7c",
+   "offset": 6780,
+   "ptr": [
+    3746
+   ],
+   "jp": "そうか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001a90",
+   "offset": 6800,
+   "ptr": [
+    3754
+   ],
+   "jp": "だから、ペルチェはずっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001ab6",
+   "offset": 6838,
+   "ptr": [
+    3776
+   ],
+   "jp": "俺たちの前では、いつも笑顔でいようと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001aee",
+   "offset": 6894,
+   "ptr": [
+    3784
+   ],
+   "jp": "していたんだな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001b08",
+   "offset": 6920,
+   "ptr": [
+    3806
+   ],
+   "jp": "（嫌われるのがこわくて、必死で‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001b42",
+   "offset": 6978,
+   "ptr": [
+    3840
+   ],
+   "jp": "ひっく、ひっく‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001b64",
+   "offset": 7012,
+   "ptr": [
+    3872
+   ],
+   "jp": "ほら、おいで？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001b7a",
+   "offset": 7034,
+   "ptr": [
+    3934
+   ],
+   "jp": "おにぃ‥‥‥ちゃあん‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001ba6",
+   "offset": 7078,
+   "ptr": [
+    3942
+   ],
+   "jp": "ぐすっ、うっううう‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001bce",
+   "offset": 7118,
+   "ptr": [
+    3974
+   ],
+   "jp": "ペルチェが、いい子でいようとしたのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001c06",
+   "offset": 7174,
+   "ptr": [
+    3982
+   ],
+   "jp": "間違ってないし、すごいなって思うよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001c3a",
+   "offset": 7226,
+   "ptr": [
+    4004
+   ],
+   "jp": "でも、そのためにペルチェが無理をして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001c72",
+   "offset": 7282,
+   "ptr": [
+    4012
+   ],
+   "jp": "笑えなくなるのは‥‥‥俺は、イヤだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001caa",
+   "offset": 7338,
+   "ptr": [
+    4034
+   ],
+   "jp": "それぐらいなら、ワガママを言われたり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001ce2",
+   "offset": 7394,
+   "ptr": [
+    4042
+   ],
+   "jp": "ダダをこねられたほうが、ずっといい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001d16",
+   "offset": 7446,
+   "ptr": [
+    4076
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001d1e",
+   "offset": 7454,
+   "ptr": [
+    4100
+   ],
+   "jp": "お互いのイヤな部分や、弱い部分も隠さず",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001d58",
+   "offset": 7512,
+   "ptr": [
+    4108
+   ],
+   "jp": "見せあって、お互いに許しあって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001d90",
+   "offset": 7568,
+   "ptr": [
+    4130
+   ],
+   "jp": "こうやって甘えたり、甘えられたりして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001dc8",
+   "offset": 7624,
+   "ptr": [
+    4138
+   ],
+   "jp": "「家族」って、そうなんじゃないのかな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001e02",
+   "offset": 7682,
+   "ptr": [
+    4160
+   ],
+   "jp": "かぞく‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001e18",
+   "offset": 7704,
+   "ptr": [
+    4192
+   ],
+   "jp": "ああ、俺はペルチェの「家族」だよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001e4a",
+   "offset": 7754,
+   "ptr": [
+    4200
+   ],
+   "jp": "みんなだってきっと、そのつもりでいる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001e82",
+   "offset": 7810,
+   "ptr": [
+    4222
+   ],
+   "jp": "だから、遠慮しなくてもいいんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001eb0",
+   "offset": 7856,
+   "ptr": [
+    4230
+   ],
+   "jp": "ずっと、いい子でいなくてもいいんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001ee4",
+   "offset": 7908,
+   "ptr": [
+    4260
+   ],
+   "jp": "本当に行きたくないのなら、無理なんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001f1c",
+   "offset": 7964,
+   "ptr": [
+    4268
+   ],
+   "jp": "しなくたっていいんだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001f42",
+   "offset": 8002,
+   "ptr": [
+    4300
+   ],
+   "jp": "ううん‥‥‥もう、いいの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001f68",
+   "offset": 8040,
+   "ptr": [
+    4324
+   ],
+   "jp": "お兄ちゃんに言われて、わかったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001f9a",
+   "offset": 8090,
+   "ptr": [
+    4332
+   ],
+   "jp": "ペルチェは、ホントの気持ちを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001fc6",
+   "offset": 8134,
+   "ptr": [
+    4366
+   ],
+   "jp": "ただ、誰かに聞いてほしかったの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_001ff4",
+   "offset": 8180,
+   "ptr": [
+    4374
+   ],
+   "jp": "それだけなんだって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_00201a",
+   "offset": 8218,
+   "ptr": [
+    4398
+   ],
+   "jp": "そっか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_002024",
+   "offset": 8228,
+   "ptr": [
+    4420
+   ],
+   "jp": "ねえ、お兄ちゃん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_002046",
+   "offset": 8262,
+   "ptr": [
+    4428
+   ],
+   "jp": "もうひとつ、ワガママいっていい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_002078",
+   "offset": 8312,
+   "ptr": [
+    4452
+   ],
+   "jp": "いってごらん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_00208e",
+   "offset": 8334,
+   "ptr": [
+    4474
+   ],
+   "jp": "今夜だけ、一緒に寝てほしいの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0020ba",
+   "offset": 8378,
+   "ptr": [
+    4482
+   ],
+   "jp": "ずっと、手をつないでてほしいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0020e8",
+   "offset": 8424,
+   "ptr": [
+    4516
+   ],
+   "jp": "ああ、いいよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_0020fc",
+   "offset": 8444,
+   "ptr": [
+    4548
+   ],
+   "jp": "ありがとう、お兄ちゃん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm175_002128",
+   "offset": 8488,
+   "ptr": [
+    4556
+   ],
+   "jp": "大好きだよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

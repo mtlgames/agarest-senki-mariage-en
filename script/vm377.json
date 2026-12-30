@@ -1,0 +1,437 @@
+{
+ "sources": [
+  "00.DAT[377]"
+ ],
+ "pool": 1732,
+ "entries": [
+  {
+   "id": "vm377_0006c6",
+   "offset": 1734,
+   "ptr": [
+    452
+   ],
+   "jp": "なんとか、倒せたな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_0006ec",
+   "offset": 1772,
+   "ptr": [
+    480
+   ],
+   "jp": "なんとか、倒せたね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000712",
+   "offset": 1810,
+   "ptr": [
+    526
+   ],
+   "jp": "うむ　初陣にしては、まあまあかのう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000746",
+   "offset": 1862,
+   "ptr": [
+    592
+   ],
+   "jp": "お世辞にも「勇者さま」の戦いぶりとは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_00077e",
+   "offset": 1918,
+   "ptr": [
+    600
+   ],
+   "jp": "思えませんでしたけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_0007a0",
+   "offset": 1952,
+   "ptr": [
+    672
+   ],
+   "jp": "な！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_0007aa",
+   "offset": 1962,
+   "ptr": [
+    738
+   ],
+   "jp": "かんべんしてやれ、彩華とやら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_0007d6",
+   "offset": 2006,
+   "ptr": [
+    746
+   ],
+   "jp": "こやつは、まだヒヨッコなのじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000804",
+   "offset": 2052,
+   "ptr": [
+    770
+   ],
+   "jp": "なればこそ、そなたたち「乙女」の助けが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_00083e",
+   "offset": 2110,
+   "ptr": [
+    778
+   ],
+   "jp": "必要となる‥‥‥わかるであろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_00086c",
+   "offset": 2156,
+   "ptr": [
+    794
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000880",
+   "offset": 2176,
+   "ptr": [
+    858
+   ],
+   "jp": "（悪かったな‥‥‥ヒヨッコで‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_0008b8",
+   "offset": 2232,
+   "ptr": [
+    878
+   ],
+   "jp": "（どーせ、ヒヨッコですよーだ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_0008f0",
+   "offset": 2288,
+   "ptr": [
+    956
+   ],
+   "jp": "それよりも、そなた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_00090c",
+   "offset": 2316,
+   "ptr": [
+    964
+   ],
+   "jp": "キュプラと一緒ではないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000938",
+   "offset": 2360,
+   "ptr": [
+    988
+   ],
+   "jp": "キュプラ殿とは、この街で合流する段取り",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000972",
+   "offset": 2418,
+   "ptr": [
+    996
+   ],
+   "jp": "でしたが、待ち合わせの刻限になっても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_0009aa",
+   "offset": 2474,
+   "ptr": [
+    1020
+   ],
+   "jp": "お見えにならず、そのうちに魔物たちが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_0009e2",
+   "offset": 2530,
+   "ptr": [
+    1028
+   ],
+   "jp": "攻めてきたので‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000a02",
+   "offset": 2562,
+   "ptr": [
+    1052
+   ],
+   "jp": "いてもたってもいられずに、一人で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000a34",
+   "offset": 2612,
+   "ptr": [
+    1060
+   ],
+   "jp": "立ち向かったというワケか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000a62",
+   "offset": 2658,
+   "ptr": [
+    1108
+   ],
+   "jp": "ふふっ、そなたとまるっきり同じじゃな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000a9a",
+   "offset": 2714,
+   "ptr": [
+    1116
+   ],
+   "jp": "のう、ラルクよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000ab4",
+   "offset": 2740,
+   "ptr": [
+    1144
+   ],
+   "jp": "ふふっ、そなたとまるっきり同じじゃな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000aec",
+   "offset": 2796,
+   "ptr": [
+    1152
+   ],
+   "jp": "のう、シエラよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000b06",
+   "offset": 2822,
+   "ptr": [
+    1188
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000b0e",
+   "offset": 2830,
+   "ptr": [
+    1268
+   ],
+   "jp": "そ、そんなことより、先を急ごうぜ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000b42",
+   "offset": 2882,
+   "ptr": [
+    1292
+   ],
+   "jp": "こうしている間にも、魔物は街の人たちを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000b7c",
+   "offset": 2940,
+   "ptr": [
+    1300
+   ],
+   "jp": "襲っているんだからな！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000ba2",
+   "offset": 2978,
+   "ptr": [
+    1328
+   ],
+   "jp": "そ、そんなことより、先を急ごうよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000bd6",
+   "offset": 3030,
+   "ptr": [
+    1352
+   ],
+   "jp": "こうしてる間にも、魔物は街の人たちを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000c0e",
+   "offset": 3086,
+   "ptr": [
+    1360
+   ],
+   "jp": "襲っているんだもん！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000c30",
+   "offset": 3120,
+   "ptr": [
+    1472
+   ],
+   "jp": "おぼっちゃま、お待ちくださいませ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000c64",
+   "offset": 3172,
+   "ptr": [
+    1500
+   ],
+   "jp": "おじょうさま、お待ちくださいませ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000c98",
+   "offset": 3224,
+   "ptr": [
+    1574
+   ],
+   "jp": "やれやれ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000cae",
+   "offset": 3246,
+   "ptr": [
+    1582
+   ],
+   "jp": "本当に無鉄砲なヤツじゃのう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000cd6",
+   "offset": 3286,
+   "ptr": [
+    1638
+   ],
+   "jp": "以後も面倒かけると思うが、なんとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000d0a",
+   "offset": 3338,
+   "ptr": [
+    1646
+   ],
+   "jp": "よしなに支えてやってくりゃれ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm377_000d38",
+   "offset": 3384,
+   "ptr": [
+    1680
+   ],
+   "jp": "‥‥‥御意！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

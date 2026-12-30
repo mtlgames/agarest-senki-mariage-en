@@ -1,0 +1,745 @@
+{
+ "sources": [
+  "00.DAT[376]"
+ ],
+ "pool": 3320,
+ "entries": [
+  {
+   "id": "vm376_000cfa",
+   "offset": 3322,
+   "ptr": [
+    498
+   ],
+   "jp": "ちぇりゃああぁッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000d1a",
+   "offset": 3354,
+   "ptr": [
+    646
+   ],
+   "jp": "グエエエェェェ‥‥‥ッ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000d3c",
+   "offset": 3388,
+   "ptr": [
+    682
+   ],
+   "jp": "フン、他愛もありませんね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000d62",
+   "offset": 3426,
+   "ptr": [
+    690
+   ],
+   "jp": "そのくせ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000d78",
+   "offset": 3448,
+   "ptr": [
+    716
+   ],
+   "jp": "ギャルオオォ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000d98",
+   "offset": 3480,
+   "ptr": [
+    752
+   ],
+   "jp": "しつこいったらありゃしない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000dc4",
+   "offset": 3524,
+   "ptr": [
+    790
+   ],
+   "jp": "でええぇいっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000dde",
+   "offset": 3550,
+   "ptr": [
+    818
+   ],
+   "jp": "てええぇいっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000df8",
+   "offset": 3576,
+   "ptr": [
+    980
+   ],
+   "jp": "‥‥‥え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000e08",
+   "offset": 3592,
+   "ptr": [
+    1040
+   ],
+   "jp": "こいつらは普通の武器じゃ滅ぼせない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000e3c",
+   "offset": 3644,
+   "ptr": [
+    1048
+   ],
+   "jp": "「姫①」の加護を得た武器でなくちゃな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000e74",
+   "offset": 3700,
+   "ptr": [
+    1072
+   ],
+   "jp": "俺にはそれがある‥‥‥「虹の剣」を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000ea8",
+   "offset": 3752,
+   "ptr": [
+    1080
+   ],
+   "jp": "受け継いだ「勇者」なんだからな！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000eda",
+   "offset": 3802,
+   "ptr": [
+    1108
+   ],
+   "jp": "こいつらは普通の武器じゃ滅ぼせないの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000f12",
+   "offset": 3858,
+   "ptr": [
+    1116
+   ],
+   "jp": "「姫①」の加護を得た武器でないと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000f44",
+   "offset": 3908,
+   "ptr": [
+    1140
+   ],
+   "jp": "あたしはそれを持ってる‥‥‥「虹の剣」を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000f82",
+   "offset": 3970,
+   "ptr": [
+    1148
+   ],
+   "jp": "受け継いだ「勇者」なんだからね！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000fb4",
+   "offset": 4020,
+   "ptr": [
+    1184
+   ],
+   "jp": "「勇者」‥‥‥あ、貴方が？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000fe2",
+   "offset": 4066,
+   "ptr": [
+    1210
+   ],
+   "jp": "モゲロオォォッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_000ffe",
+   "offset": 4094,
+   "ptr": [
+    1282
+   ],
+   "jp": "あぶないっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001014",
+   "offset": 4116,
+   "ptr": [
+    1462
+   ],
+   "jp": "きゃんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001028",
+   "offset": 4136,
+   "ptr": [
+    1566
+   ],
+   "jp": "ふうっ、なんとか間一髪よけ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_00105a",
+   "offset": 4186,
+   "ptr": [
+    1738
+   ],
+   "jp": "あいでぇっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001070",
+   "offset": 4208,
+   "ptr": [
+    1774
+   ],
+   "jp": "どこ触っているんですかっ、バカあっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0010aa",
+   "offset": 4266,
+   "ptr": [
+    1826
+   ],
+   "jp": "ワザとじゃないって！　俺はただ、お前を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0010e4",
+   "offset": 4324,
+   "ptr": [
+    1834
+   ],
+   "jp": "助けようとして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001104",
+   "offset": 4356,
+   "ptr": [
+    1858
+   ],
+   "jp": "うるさい！　だまれ！！　この変態っ！！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001142",
+   "offset": 4418,
+   "ptr": [
+    1888
+   ],
+   "jp": "あいたぁっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001158",
+   "offset": 4440,
+   "ptr": [
+    1924
+   ],
+   "jp": "余計なことしないで、このバカ勇者っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001190",
+   "offset": 4496,
+   "ptr": [
+    1932
+   ],
+   "jp": "あれぐらいなら、後の先で迎撃できました！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0011ce",
+   "offset": 4558,
+   "ptr": [
+    1958
+   ],
+   "jp": "むーっ、なによぉ！？　あたしは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0011fc",
+   "offset": 4604,
+   "ptr": [
+    1966
+   ],
+   "jp": "よかれと思って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_00121c",
+   "offset": 4636,
+   "ptr": [
+    2002
+   ],
+   "jp": "足手まといだと言ってるんです！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_00124a",
+   "offset": 4682,
+   "ptr": [
+    2040
+   ],
+   "jp": "ぐぎぎ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001260",
+   "offset": 4704,
+   "ptr": [
+    2120
+   ],
+   "jp": "おぬしら、何を甘酸っぱくも恥ずかしげな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_00129a",
+   "offset": 4762,
+   "ptr": [
+    2128
+   ],
+   "jp": "痴話喧嘩をしとるんじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0012c6",
+   "offset": 4806,
+   "ptr": [
+    2156
+   ],
+   "jp": "おぬしら、何を幼稚な喧嘩をしとるんじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001300",
+   "offset": 4864,
+   "ptr": [
+    2204
+   ],
+   "jp": "だって、ドーズ！　助けたこいつがいきなり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_00133e",
+   "offset": 4926,
+   "ptr": [
+    2212
+   ],
+   "jp": "引っぱたいてくるから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001366",
+   "offset": 4966,
+   "ptr": [
+    2252
+   ],
+   "jp": "だって、ドーズ！　この子が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001398",
+   "offset": 5016,
+   "ptr": [
+    2332
+   ],
+   "jp": "む、胸をワシ掴みにしてくる変態になんかっ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0013d6",
+   "offset": 5078,
+   "ptr": [
+    2340
+   ],
+   "jp": "助けてもらいたくありませんっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001408",
+   "offset": 5128,
+   "ptr": [
+    2370
+   ],
+   "jp": "本当のことを言ったまでです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001430",
+   "offset": 5168,
+   "ptr": [
+    2378
+   ],
+   "jp": "己の未熟さを自覚なさい！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001456",
+   "offset": 5206,
+   "ptr": [
+    2416
+   ],
+   "jp": "なんだとぉ‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001478",
+   "offset": 5240,
+   "ptr": [
+    2456
+   ],
+   "jp": "あったまきたぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_00149a",
+   "offset": 5274,
+   "ptr": [
+    2514
+   ],
+   "jp": "わかった、わかった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0014b6",
+   "offset": 5302,
+   "ptr": [
+    2522
+   ],
+   "jp": "まあ、ケンカの続きは後にしやれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0014e4",
+   "offset": 5348,
+   "ptr": [
+    2558
+   ],
+   "jp": "魔物たちが列を作って、すっかり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001512",
+   "offset": 5394,
+   "ptr": [
+    2566
+   ],
+   "jp": "お待ちかねのようだからのう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_00153e",
+   "offset": 5438,
+   "ptr": [
+    2616
+   ],
+   "jp": "モゲロロロ‥‥‥モゲエエェッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001570",
+   "offset": 5488,
+   "ptr": [
+    2662
+   ],
+   "jp": "おぞましい魔物共‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001592",
+   "offset": 5522,
+   "ptr": [
+    2670
+   ],
+   "jp": "片っ端から、叩き斬ってやります！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0015c4",
+   "offset": 5572,
+   "ptr": [
+    2730
+   ],
+   "jp": "だから、キミに魔物の相手は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0015f6",
+   "offset": 5622,
+   "ptr": [
+    2758
+   ],
+   "jp": "だから、貴方に魔物の相手は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001628",
+   "offset": 5672,
+   "ptr": [
+    2792
+   ],
+   "jp": "「乙女」ですから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001642",
+   "offset": 5698,
+   "ptr": [
+    2866
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_00164a",
+   "offset": 5706,
+   "ptr": [
+    2890
+   ],
+   "jp": "私は彩華　イーリスの島から来た",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001678",
+   "offset": 5752,
+   "ptr": [
+    2898
+   ],
+   "jp": "「姫①の羽衣」に選ばれし「乙女」！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0016ac",
+   "offset": 5804,
+   "ptr": [
+    2966
+   ],
+   "jp": "なんと！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0016bc",
+   "offset": 5820,
+   "ptr": [
+    2974
+   ],
+   "jp": "では、おぬしが薫華の‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0016e4",
+   "offset": 5860,
+   "ptr": [
+    3022
+   ],
+   "jp": "説明は後で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0016f4",
+   "offset": 5876,
+   "ptr": [
+    3030
+   ],
+   "jp": "今は‥‥‥推して参ります！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001720",
+   "offset": 5920,
+   "ptr": [
+    3152
+   ],
+   "jp": "ついてきなさい、変態勇者！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001748",
+   "offset": 5960,
+   "ptr": [
+    3180
+   ],
+   "jp": "ついてきなさい、バカ勇者！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_001770",
+   "offset": 6000,
+   "ptr": [
+    3228
+   ],
+   "jp": "だから、俺は変態じゃねえーっ！！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm376_0017a4",
+   "offset": 6052,
+   "ptr": [
+    3268
+   ],
+   "jp": "だから、バカって言うなぁ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

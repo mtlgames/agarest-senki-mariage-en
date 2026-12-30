@@ -1,0 +1,734 @@
+{
+ "sources": [
+  "00.DAT[433]"
+ ],
+ "pool": 2096,
+ "entries": [
+  {
+   "id": "vm433_000832",
+   "offset": 2098,
+   "ptr": [
+    428
+   ],
+   "jp": "ここがミザールか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000854",
+   "offset": 2132,
+   "ptr": [
+    436
+   ],
+   "jp": "新築の多かったアリオトと比べると",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000886",
+   "offset": 2182,
+   "ptr": [
+    464
+   ],
+   "jp": "古い家が多くて、ちょっとくすんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_0008b8",
+   "offset": 2232,
+   "ptr": [
+    472
+   ],
+   "jp": "印象に感じるな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_0008ce",
+   "offset": 2254,
+   "ptr": [
+    492
+   ],
+   "jp": "古い家が多くて、ちょっとくすんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000900",
+   "offset": 2304,
+   "ptr": [
+    500
+   ],
+   "jp": "印象に感じるね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000916",
+   "offset": 2326,
+   "ptr": [
+    536
+   ],
+   "jp": "風情があって、いいじゃないですか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000948",
+   "offset": 2376,
+   "ptr": [
+    544
+   ],
+   "jp": "私はこちらのほうが好みです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000970",
+   "offset": 2416,
+   "ptr": [
+    602
+   ],
+   "jp": "歴史の重み、というヤツじゃな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_00099c",
+   "offset": 2460,
+   "ptr": [
+    652
+   ],
+   "jp": "古いだけあって、文化的にも成熟？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_0009ce",
+   "offset": 2510,
+   "ptr": [
+    660
+   ],
+   "jp": "大図書館とか、劇場とか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_0009fa",
+   "offset": 2554,
+   "ptr": [
+    684
+   ],
+   "jp": "ピア的には、色々と‥‥‥捗るかも♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000a2e",
+   "offset": 2606,
+   "ptr": [
+    730
+   ],
+   "jp": "えーっ、本なんて読んだりしたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000a5c",
+   "offset": 2652,
+   "ptr": [
+    738
+   ],
+   "jp": "あっという間に、ぐーすかぴーだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000a8e",
+   "offset": 2702,
+   "ptr": [
+    798
+   ],
+   "jp": "ジオレットちゃん、それはさすがに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000ac0",
+   "offset": 2752,
+   "ptr": [
+    806
+   ],
+   "jp": "マズイと思うわよ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000adc",
+   "offset": 2780,
+   "ptr": [
+    870
+   ],
+   "jp": "にしても、例の異常寒波の件",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000b04",
+   "offset": 2820,
+   "ptr": [
+    878
+   ],
+   "jp": "こっちでも困っていたとはな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000b2c",
+   "offset": 2860,
+   "ptr": [
+    898
+   ],
+   "jp": "にしても、例の異常寒波の件",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000b54",
+   "offset": 2900,
+   "ptr": [
+    906
+   ],
+   "jp": "こっちでも困っていたんだね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000b7c",
+   "offset": 2940,
+   "ptr": [
+    942
+   ],
+   "jp": "街の人たち、ぼやいてましたよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000baa",
+   "offset": 2986,
+   "ptr": [
+    950
+   ],
+   "jp": "山頂からの吹き下ろしがひどすぎて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000bdc",
+   "offset": 3036,
+   "ptr": [
+    966
+   ],
+   "jp": "峠を越える道のあたりで、引き返す",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000c0e",
+   "offset": 3086,
+   "ptr": [
+    974
+   ],
+   "jp": "ハメになっちゃった‥‥‥って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000c3a",
+   "offset": 3130,
+   "ptr": [
+    1032
+   ],
+   "jp": "登れるだけマシです　向こう側からじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000c72",
+   "offset": 3186,
+   "ptr": [
+    1040
+   ],
+   "jp": "麓に近づくことさえできなかったもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000ca6",
+   "offset": 3238,
+   "ptr": [
+    1106
+   ],
+   "jp": "それなんだけどね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000cc8",
+   "offset": 3272,
+   "ptr": [
+    1114
+   ],
+   "jp": "ちょっと、思い出したことがあるのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000cfc",
+   "offset": 3324,
+   "ptr": [
+    1130
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000d04",
+   "offset": 3332,
+   "ptr": [
+    1156
+   ],
+   "jp": "先代のみんなと旅をした時、砂漠を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000d36",
+   "offset": 3382,
+   "ptr": [
+    1164
+   ],
+   "jp": "越えようとしたんだけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000d5c",
+   "offset": 3420,
+   "ptr": [
+    1180
+   ],
+   "jp": "炎を噴きあげるくらいに熱くなってて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000d90",
+   "offset": 3472,
+   "ptr": [
+    1188
+   ],
+   "jp": "困ったことがあったのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000db2",
+   "offset": 3506,
+   "ptr": [
+    1248
+   ],
+   "jp": "おお、ズーラ砂漠の時じゃな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000dda",
+   "offset": 3546,
+   "ptr": [
+    1264
+   ],
+   "jp": "あれを渡るための品を求めて、そなたらは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000e14",
+   "offset": 3604,
+   "ptr": [
+    1272
+   ],
+   "jp": "わらわを目覚めさせたのであったなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000e48",
+   "offset": 3656,
+   "ptr": [
+    1298
+   ],
+   "jp": "ええ、懐かしいわ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000e64",
+   "offset": 3684,
+   "ptr": [
+    1358
+   ],
+   "jp": "思い出したのって、そのこと？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000e90",
+   "offset": 3728,
+   "ptr": [
+    1384
+   ],
+   "jp": "ああっ、ごめんなさいっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000eb6",
+   "offset": 3766,
+   "ptr": [
+    1392
+   ],
+   "jp": "え～っと、結局その原因だったのはね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000eea",
+   "offset": 3818,
+   "ptr": [
+    1408
+   ],
+   "jp": "魔①の「尖兵」と呼ばれていた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000f16",
+   "offset": 3862,
+   "ptr": [
+    1416
+   ],
+   "jp": "特別な魔物の仕業だったのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000f3e",
+   "offset": 3902,
+   "ptr": [
+    1444
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000f46",
+   "offset": 3910,
+   "ptr": [
+    1502
+   ],
+   "jp": "もしかして‥‥‥今回の件も？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000f72",
+   "offset": 3954,
+   "ptr": [
+    1530
+   ],
+   "jp": "そこまではわからないわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000f94",
+   "offset": 3988,
+   "ptr": [
+    1538
+   ],
+   "jp": "でも、可能性はあると思うし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000fbc",
+   "offset": 4028,
+   "ptr": [
+    1554
+   ],
+   "jp": "なんらかの原因で、精霊力の均衡が崩れて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_000ff6",
+   "offset": 4086,
+   "ptr": [
+    1562
+   ],
+   "jp": "しまった結果なのは、間違いないと思うの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_001030",
+   "offset": 4144,
+   "ptr": [
+    1630
+   ],
+   "jp": "じゃあ、それを戻してあげなくちゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_001062",
+   "offset": 4194,
+   "ptr": [
+    1638
+   ],
+   "jp": "ず～っとこのままってことなの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_001094",
+   "offset": 4244,
+   "ptr": [
+    1666
+   ],
+   "jp": "多分‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_0010a4",
+   "offset": 4260,
+   "ptr": [
+    1738
+   ],
+   "jp": "魔①の仕業であろうと、なかろうと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_0010d6",
+   "offset": 4310,
+   "ptr": [
+    1746
+   ],
+   "jp": "放っておくわけにはいかないな、それは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_00110e",
+   "offset": 4366,
+   "ptr": [
+    1762
+   ],
+   "jp": "せめて、原因だけでもつきとめないと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_001142",
+   "offset": 4418,
+   "ptr": [
+    1770
+   ],
+   "jp": "街同士の交流が途絶えちまう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_00116a",
+   "offset": 4458,
+   "ptr": [
+    1790
+   ],
+   "jp": "魔①の仕業であろうと、なかろうと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_00119c",
+   "offset": 4508,
+   "ptr": [
+    1798
+   ],
+   "jp": "放っておくわけにはいかないね、それは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_0011d4",
+   "offset": 4564,
+   "ptr": [
+    1814
+   ],
+   "jp": "せめて、原因だけでもつきとめないと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_001208",
+   "offset": 4616,
+   "ptr": [
+    1822
+   ],
+   "jp": "街同士の交流が途絶えちゃうよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_001234",
+   "offset": 4660,
+   "ptr": [
+    1880
+   ],
+   "jp": "無理を承知で、あの岩洞を通ったりしたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_00126e",
+   "offset": 4718,
+   "ptr": [
+    1888
+   ],
+   "jp": "大惨事にだってなりかねませんし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_0012a6",
+   "offset": 4774,
+   "ptr": [
+    1954
+   ],
+   "jp": "宝珠の探索の必要も‥‥‥ある？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_0012d4",
+   "offset": 4820,
+   "ptr": [
+    2000
+   ],
+   "jp": "ああ、回り道になるかもしれないけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_001308",
+   "offset": 4872,
+   "ptr": [
+    2008
+   ],
+   "jp": "とりあえず、向かってみよう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_001334",
+   "offset": 4916,
+   "ptr": [
+    2036
+   ],
+   "jp": "うん、回り道になるかもしれないけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm433_001368",
+   "offset": 4968,
+   "ptr": [
+    2044
+   ],
+   "jp": "とりあえず、向かってみよう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

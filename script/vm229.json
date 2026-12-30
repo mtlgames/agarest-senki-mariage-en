@@ -1,0 +1,767 @@
+{
+ "sources": [
+  "00.DAT[229]"
+ ],
+ "pool": 4572,
+ "entries": [
+  {
+   "id": "vm229_0011de",
+   "offset": 4574,
+   "ptr": [
+    2882
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00120a",
+   "offset": 4618,
+   "ptr": [
+    2910
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001238",
+   "offset": 4664,
+   "ptr": [
+    2938
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00125e",
+   "offset": 4702,
+   "ptr": [
+    2966
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00128c",
+   "offset": 4748,
+   "ptr": [
+    2996
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0012ba",
+   "offset": 4794,
+   "ptr": [
+    3026
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0012e0",
+   "offset": 4832,
+   "ptr": [
+    3056
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00130e",
+   "offset": 4878,
+   "ptr": [
+    3160
+   ],
+   "jp": "（ファルシアの「ダイエット大作戦」は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001346",
+   "offset": 4934,
+   "ptr": [
+    3168
+   ],
+   "jp": "　まだ続行中らしいな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001372",
+   "offset": 4978,
+   "ptr": [
+    3192
+   ],
+   "jp": "（前みたいに、よろけたりはしなくなったけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0013b2",
+   "offset": 5042,
+   "ptr": [
+    3200
+   ],
+   "jp": "　なんとなく雰囲気も暗くて、元気がないし）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0013f2",
+   "offset": 5106,
+   "ptr": [
+    3214
+   ],
+   "jp": "（そろそろ強めに叱ってでも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00141a",
+   "offset": 5146,
+   "ptr": [
+    3222
+   ],
+   "jp": "　やめさせないと）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001436",
+   "offset": 5174,
+   "ptr": [
+    3244
+   ],
+   "jp": "（‥‥‥って、あれ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001456",
+   "offset": 5206,
+   "ptr": [
+    3252
+   ],
+   "jp": "　ドアが開いてる‥‥‥？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00147e",
+   "offset": 5246,
+   "ptr": [
+    3312
+   ],
+   "jp": "（こんな遅い時間にひとりで外出したのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0014bc",
+   "offset": 5308,
+   "ptr": [
+    3320
+   ],
+   "jp": "　いや、しかし‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0014de",
+   "offset": 5342,
+   "ptr": [
+    3356
+   ],
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0014e6",
+   "offset": 5350,
+   "ptr": [
+    3370
+   ],
+   "jp": "（炊事場の方角だ‥‥‥まさか！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00151a",
+   "offset": 5402,
+   "ptr": [
+    3462
+   ],
+   "jp": "誰だっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00152a",
+   "offset": 5418,
+   "ptr": [
+    3514
+   ],
+   "jp": "‥‥‥んがぐっぐ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00154a",
+   "offset": 5450,
+   "ptr": [
+    3546
+   ],
+   "jp": "ファルシア！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001560",
+   "offset": 5472,
+   "ptr": [
+    3588
+   ],
+   "jp": "んーっ！　んぐぐーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001586",
+   "offset": 5510,
+   "ptr": [
+    3620
+   ],
+   "jp": "水か！？　よし、待ってろ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0015b4",
+   "offset": 5556,
+   "ptr": [
+    3718
+   ],
+   "jp": "んっ、んっ、ん‥‥‥っ、ぷはぁーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0015ec",
+   "offset": 5612,
+   "ptr": [
+    3740
+   ],
+   "jp": "助かったぁ‥‥‥ありがとう、レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00162a",
+   "offset": 5674,
+   "ptr": [
+    3770
+   ],
+   "jp": "まあ、改めて言わなくても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001650",
+   "offset": 5712,
+   "ptr": [
+    3778
+   ],
+   "jp": "周囲の状況を見ればわかるけどさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00167e",
+   "offset": 5758,
+   "ptr": [
+    3800
+   ],
+   "jp": "「乙女」が夜中につまみ食いだなんて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0016b2",
+   "offset": 5810,
+   "ptr": [
+    3808
+   ],
+   "jp": "ちょっと眉をひそめちまうぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0016de",
+   "offset": 5854,
+   "ptr": [
+    3840
+   ],
+   "jp": "お願いっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0016ee",
+   "offset": 5870,
+   "ptr": [
+    3848
+   ],
+   "jp": "他のみんなには言わないでぇ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001722",
+   "offset": 5922,
+   "ptr": [
+    3870
+   ],
+   "jp": "約束してもいいけどさ、それにはまず",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001756",
+   "offset": 5974,
+   "ptr": [
+    3878
+   ],
+   "jp": "こんなになるまで無茶をして続けてた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00178a",
+   "offset": 6026,
+   "ptr": [
+    3900
+   ],
+   "jp": "「ダイエット大作戦」を終了すること！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0017c2",
+   "offset": 6082,
+   "ptr": [
+    3908
+   ],
+   "jp": "わかったな、ファルシア？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0017e8",
+   "offset": 6120,
+   "ptr": [
+    3940
+   ],
+   "jp": "はぃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0017f8",
+   "offset": 6136,
+   "ptr": [
+    3962
+   ],
+   "jp": "だいたい、そこまでつらい思いをしてまで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001832",
+   "offset": 6194,
+   "ptr": [
+    3970
+   ],
+   "jp": "体型を気にする必要なんてないんだって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00186a",
+   "offset": 6250,
+   "ptr": [
+    4002
+   ],
+   "jp": "レインは男の子だから、割り切れるんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0018a4",
+   "offset": 6308,
+   "ptr": [
+    4010
+   ],
+   "jp": "女の子からしたら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0018c6",
+   "offset": 6342,
+   "ptr": [
+    4032
+   ],
+   "jp": "男の子の視線とか、すっごくすっごく",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0018fa",
+   "offset": 6394,
+   "ptr": [
+    4040
+   ],
+   "jp": "気になっちゃうんだから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001926",
+   "offset": 6438,
+   "ptr": [
+    4062
+   ],
+   "jp": "うーん‥‥‥でも、すくなくとも俺は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_00195a",
+   "offset": 6490,
+   "ptr": [
+    4070
+   ],
+   "jp": "ファルシアが太ってるとか思ってないし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001992",
+   "offset": 6546,
+   "ptr": [
+    4092
+   ],
+   "jp": "そもそもお尻が大きめなのって、魅力の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_0019ca",
+   "offset": 6602,
+   "ptr": [
+    4100
+   ],
+   "jp": "ひとつに数えられるもんじゃないのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001a02",
+   "offset": 6658,
+   "ptr": [
+    4132
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001a0a",
+   "offset": 6666,
+   "ptr": [
+    4154
+   ],
+   "jp": "ほれ、安産型とかっていうだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001a38",
+   "offset": 6712,
+   "ptr": [
+    4162
+   ],
+   "jp": "子宝に恵まれやすいとかさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001a5e",
+   "offset": 6750,
+   "ptr": [
+    4184
+   ],
+   "jp": "お嫁さんにもらうんだったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001a86",
+   "offset": 6790,
+   "ptr": [
+    4192
+   ],
+   "jp": "そういうのも大事なんじゃないかなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001aba",
+   "offset": 6842,
+   "ptr": [
+    4214
+   ],
+   "jp": "そ、それ‥‥‥ホントっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001ae2",
+   "offset": 6882,
+   "ptr": [
+    4236
+   ],
+   "jp": "ああ、俺はそう思うけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001b0e",
+   "offset": 6926,
+   "ptr": [
+    4268
+   ],
+   "jp": "安産型は‥‥‥お嫁さん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001b3a",
+   "offset": 6970,
+   "ptr": [
+    4276
+   ],
+   "jp": "うん‥‥‥うんっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001b56",
+   "offset": 6998,
+   "ptr": [
+    4298
+   ],
+   "jp": "あの‥‥‥もしもし？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001b76",
+   "offset": 7030,
+   "ptr": [
+    4306
+   ],
+   "jp": "ファルシアさん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001b90",
+   "offset": 7056,
+   "ptr": [
+    4336
+   ],
+   "jp": "ありがとうね、レインっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001bb6",
+   "offset": 7094,
+   "ptr": [
+    4344
+   ],
+   "jp": "そっか、そっかぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001bd8",
+   "offset": 7128,
+   "ptr": [
+    4366
+   ],
+   "jp": "私、がんばるねっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001bf4",
+   "offset": 7156,
+   "ptr": [
+    4374
+   ],
+   "jp": "元気な赤ちゃん、絶対に産むからね！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001c28",
+   "offset": 7208,
+   "ptr": [
+    4396
+   ],
+   "jp": "あ、ああ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001c3e",
+   "offset": 7230,
+   "ptr": [
+    4428
+   ],
+   "jp": "ああ、やっとぐっすり眠れそう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001c72",
+   "offset": 7282,
+   "ptr": [
+    4436
+   ],
+   "jp": "おやすみなさい、勇者さまっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001c9e",
+   "offset": 7326,
+   "ptr": [
+    4480
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001cb2",
+   "offset": 7346,
+   "ptr": [
+    4494
+   ],
+   "jp": "（なにがなんだか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001cd4",
+   "offset": 7380,
+   "ptr": [
+    4502
+   ],
+   "jp": "　ワケがわからないけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm229_001d02",
+   "offset": 7426,
+   "ptr": [
+    4516
+   ],
+   "jp": "（まあ、めでたしめでたし？　かな）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

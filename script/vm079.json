@@ -1,0 +1,789 @@
+{
+ "sources": [
+  "00.DAT[79]"
+ ],
+ "pool": 5180,
+ "entries": [
+  {
+   "id": "vm079_00143e",
+   "offset": 5182,
+   "ptr": [
+    2976
+   ],
+   "jp": "やっぱり、薫華さんの剣術はすごいですね！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00147c",
+   "offset": 5244,
+   "ptr": [
+    3008
+   ],
+   "jp": "にゃはははっ、照れるにゃ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0014a4",
+   "offset": 5284,
+   "ptr": [
+    3016
+   ],
+   "jp": "ま、一応はサムライの端くれってヤツなのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0014e2",
+   "offset": 5346,
+   "ptr": [
+    3076
+   ],
+   "jp": "（剣術というより、どう見ても好き勝手に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00151c",
+   "offset": 5404,
+   "ptr": [
+    3084
+   ],
+   "jp": "　暴れてるだけに見えるんだけどな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00155a",
+   "offset": 5466,
+   "ptr": [
+    3114
+   ],
+   "jp": "ね、ね、レイン？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001574",
+   "offset": 5492,
+   "ptr": [
+    3122
+   ],
+   "jp": "今ので、許してくれる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001596",
+   "offset": 5526,
+   "ptr": [
+    3178
+   ],
+   "jp": "ふぎゃっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0015aa",
+   "offset": 5546,
+   "ptr": [
+    3200
+   ],
+   "jp": "二度とあんな勝手なことはするなよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0015dc",
+   "offset": 5596,
+   "ptr": [
+    3232
+   ],
+   "jp": "うにゃ‥‥‥ゴメンなさい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00160a",
+   "offset": 5642,
+   "ptr": [
+    3262
+   ],
+   "jp": "わかってくれたのなら、それでいい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00163c",
+   "offset": 5692,
+   "ptr": [
+    3284
+   ],
+   "jp": "さて、あとは別行動をとっている",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00166a",
+   "offset": 5738,
+   "ptr": [
+    3292
+   ],
+   "jp": "パニーニャと合流しないとな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001692",
+   "offset": 5778,
+   "ptr": [
+    3352
+   ],
+   "jp": "だいじょうぶでしょうか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0016b8",
+   "offset": 5816,
+   "ptr": [
+    3374
+   ],
+   "jp": "彼女は俺たちの中で一番、実戦経験が豊富だ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0016f6",
+   "offset": 5878,
+   "ptr": [
+    3382
+   ],
+   "jp": "修行で魔物退治の旅をしていたそうだし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00172e",
+   "offset": 5934,
+   "ptr": [
+    3404
+   ],
+   "jp": "でも、心配です‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00174e",
+   "offset": 5966,
+   "ptr": [
+    3426
+   ],
+   "jp": "そうだな。用心にこしたことはない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001780",
+   "offset": 6016,
+   "ptr": [
+    3486
+   ],
+   "jp": "この森、ちょびっとだけ、おかしいもんね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0017ba",
+   "offset": 6074,
+   "ptr": [
+    3494
+   ],
+   "jp": "鳥も虫もじっと息をひそめているし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0017ec",
+   "offset": 6124,
+   "ptr": [
+    3516
+   ],
+   "jp": "なんか、イヤぁなカンジ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001818",
+   "offset": 6168,
+   "ptr": [
+    3538
+   ],
+   "jp": "下手に探し回るより、森の出口に向かおう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001852",
+   "offset": 6226,
+   "ptr": [
+    3546
+   ],
+   "jp": "なにかあった時の、打ち合わせどおりに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00188a",
+   "offset": 6282,
+   "ptr": [
+    3604
+   ],
+   "jp": "急ぎましょう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0018a0",
+   "offset": 6304,
+   "ptr": [
+    3678
+   ],
+   "jp": "ブシュルルルゥ‥‥‥ッ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0018c2",
+   "offset": 6338,
+   "ptr": [
+    3758
+   ],
+   "jp": "そんな‥‥‥待ち伏せしてるなんて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0018fc",
+   "offset": 6396,
+   "ptr": [
+    3780
+   ],
+   "jp": "アイツが親玉みたいだね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00191e",
+   "offset": 6430,
+   "ptr": [
+    3788
+   ],
+   "jp": "さすがに、手強そうなのだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00194c",
+   "offset": 6476,
+   "ptr": [
+    3836
+   ],
+   "jp": "（相手に気づかれてない今なら、奇襲はできる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00198c",
+   "offset": 6540,
+   "ptr": [
+    3844
+   ],
+   "jp": "　けど、今の俺たちだけで‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0019be",
+   "offset": 6590,
+   "ptr": [
+    3858
+   ],
+   "jp": "（あのデカブツを倒せるのか？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_0019ec",
+   "offset": 6636,
+   "ptr": [
+    3898
+   ],
+   "jp": "なぁにコチコチになっちゃってるのよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001a24",
+   "offset": 6692,
+   "ptr": [
+    3906
+   ],
+   "jp": "ゆ・う・し・ゃ・サ・マ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001a4a",
+   "offset": 6730,
+   "ptr": [
+    3938
+   ],
+   "jp": "な‥‥‥っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001a60",
+   "offset": 6752,
+   "ptr": [
+    3996
+   ],
+   "jp": "あ、パニーニャっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001a7c",
+   "offset": 6780,
+   "ptr": [
+    4054
+   ],
+   "jp": "ご無事だったんですね、パニーニャさん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001ab4",
+   "offset": 6836,
+   "ptr": [
+    4084
+   ],
+   "jp": "もちろん、このとおりピチピチしてるわよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001aee",
+   "offset": 6894,
+   "ptr": [
+    4092
+   ],
+   "jp": "心配してくれてありがとね、ファルシア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001b26",
+   "offset": 6950,
+   "ptr": [
+    4160
+   ],
+   "jp": "薫華は、ちゃんと反省すること",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001b52",
+   "offset": 6994,
+   "ptr": [
+    4168
+   ],
+   "jp": "‥‥‥いいわね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001b6c",
+   "offset": 7020,
+   "ptr": [
+    4200
+   ],
+   "jp": "はぁい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001b80",
+   "offset": 7040,
+   "ptr": [
+    4282
+   ],
+   "jp": "さあ、これで乙女たちは全員集合したわよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001bba",
+   "offset": 7098,
+   "ptr": [
+    4290
+   ],
+   "jp": "あとは、勇者さまの決断次第‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001bec",
+   "offset": 7148,
+   "ptr": [
+    4312
+   ],
+   "jp": "俺の？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001bf6",
+   "offset": 7158,
+   "ptr": [
+    4334
+   ],
+   "jp": "ええ、そうよ　だって、私たち乙女の役目は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001c34",
+   "offset": 7220,
+   "ptr": [
+    4342
+   ],
+   "jp": "勇者につき従って、その戦いを助けること",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001c6e",
+   "offset": 7278,
+   "ptr": [
+    4412
+   ],
+   "jp": "はい、私たちはそのために「姫①の羽衣」を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001cac",
+   "offset": 7340,
+   "ptr": [
+    4420
+   ],
+   "jp": "あずかり、こうして一同に集ったんですもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001cea",
+   "offset": 7402,
+   "ptr": [
+    4488
+   ],
+   "jp": "レインが望むんだったら、薫華たちは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001d1e",
+   "offset": 7454,
+   "ptr": [
+    4496
+   ],
+   "jp": "どんな敵にだって、ひるんだりしないのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001d5c",
+   "offset": 7516,
+   "ptr": [
+    4526
+   ],
+   "jp": "みんな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001d70",
+   "offset": 7536,
+   "ptr": [
+    4584
+   ],
+   "jp": "さあ、示してちょうだい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001d92",
+   "offset": 7570,
+   "ptr": [
+    4592
+   ],
+   "jp": "レイン",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001d9c",
+   "offset": 7580,
+   "ptr": [
+    4614
+   ],
+   "jp": "私たち乙女が、貴方と共に進むべき道を！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001dd6",
+   "offset": 7638,
+   "ptr": [
+    4636
+   ],
+   "jp": "わかった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001dec",
+   "offset": 7660,
+   "ptr": [
+    4668
+   ],
+   "jp": "あのモンスターたちを倒そう！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001e18",
+   "offset": 7704,
+   "ptr": [
+    4676
+   ],
+   "jp": "そして、この森から脱出するんだ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001e4c",
+   "offset": 7756,
+   "ptr": [
+    4718
+   ],
+   "jp": "はいっ、勇者さま！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001e68",
+   "offset": 7784,
+   "ptr": [
+    4726
+   ],
+   "jp": "乙女たち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001e76",
+   "offset": 7798,
+   "ptr": [
+    4944
+   ],
+   "jp": "こ‥‥‥これは！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001e92",
+   "offset": 7826,
+   "ptr": [
+    4966
+   ],
+   "jp": "羽衣が、ぴかぴか光ってるでござる！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001eca",
+   "offset": 7882,
+   "ptr": [
+    4988
+   ],
+   "jp": "身体が熱い‥‥‥ううん、魂が‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001efe",
+   "offset": 7934,
+   "ptr": [
+    4996
+   ],
+   "jp": "まぶしく輝いて‥‥‥燃えている‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001f36",
+   "offset": 7990,
+   "ptr": [
+    5018
+   ],
+   "jp": "これが「姫①の羽衣」と‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001f62",
+   "offset": 8034,
+   "ptr": [
+    5026
+   ],
+   "jp": "選ばれし「乙女」たちの秘めたる力‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001f9c",
+   "offset": 8092,
+   "ptr": [
+    5048
+   ],
+   "jp": "受けとってください、勇者さま‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001fd0",
+   "offset": 8144,
+   "ptr": [
+    5056
+   ],
+   "jp": "私たち「乙女」の魂を‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_001ff8",
+   "offset": 8184,
+   "ptr": [
+    5078
+   ],
+   "jp": "この輝きの全てを「虹の剣」に込めて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00202c",
+   "offset": 8236,
+   "ptr": [
+    5086
+   ],
+   "jp": "貴方の中へ‥‥‥受け入れて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_00205e",
+   "offset": 8286,
+   "ptr": [
+    5108
+   ],
+   "jp": "力に替えて、一緒に戦うのだぁっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm079_002090",
+   "offset": 8336,
+   "ptr": [
+    5130
+   ],
+   "jp": "うおおぉ‥‥‥ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

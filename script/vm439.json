@@ -1,0 +1,613 @@
+{
+ "sources": [
+  "00.DAT[439]"
+ ],
+ "pool": 3284,
+ "entries": [
+  {
+   "id": "vm439_000cd6",
+   "offset": 3286,
+   "ptr": [
+    1262
+   ],
+   "jp": "見てください、あそこ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000cf8",
+   "offset": 3320,
+   "ptr": [
+    1304
+   ],
+   "jp": "きっと宝珠だよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000d12",
+   "offset": 3346,
+   "ptr": [
+    1312
+   ],
+   "jp": "雪の中に埋もれていたんだね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000d3a",
+   "offset": 3386,
+   "ptr": [
+    1370
+   ],
+   "jp": "凍りついてなくて、本当によかったわぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000d72",
+   "offset": 3442,
+   "ptr": [
+    1420
+   ],
+   "jp": "‥‥‥不可解？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000d88",
+   "offset": 3464,
+   "ptr": [
+    1476
+   ],
+   "jp": "どうしたんだ、ピア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000da4",
+   "offset": 3492,
+   "ptr": [
+    1504
+   ],
+   "jp": "どうしたの、ピア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000dbe",
+   "offset": 3518,
+   "ptr": [
+    1520
+   ],
+   "jp": "この山からの寒波のせいで、ピアたち",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000df2",
+   "offset": 3570,
+   "ptr": [
+    1528
+   ],
+   "jp": "ぐるっと回り道してきた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000e1e",
+   "offset": 3614,
+   "ptr": [
+    1544
+   ],
+   "jp": "その原因が不明のまま？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000e40",
+   "offset": 3648,
+   "ptr": [
+    1584
+   ],
+   "jp": "言われてみれば、たしかにそうだな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000e72",
+   "offset": 3698,
+   "ptr": [
+    1604
+   ],
+   "jp": "言われてみれば、たしかにそうかも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000ea4",
+   "offset": 3748,
+   "ptr": [
+    1620
+   ],
+   "jp": "「宝珠」が原因かと思ってた‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000ed6",
+   "offset": 3798,
+   "ptr": [
+    1628
+   ],
+   "jp": "けど、そうじゃなかった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000f02",
+   "offset": 3842,
+   "ptr": [
+    1644
+   ],
+   "jp": "それに、魔物がいない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000f24",
+   "offset": 3876,
+   "ptr": [
+    1652
+   ],
+   "jp": "他の場所には、見張りがいたのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000f52",
+   "offset": 3922,
+   "ptr": [
+    1680
+   ],
+   "jp": "不自然‥‥‥イヤな予感‥‥‥ひしひし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000f8a",
+   "offset": 3978,
+   "ptr": [
+    1738
+   ],
+   "jp": "気にしすぎじゃありませんの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000fb6",
+   "offset": 4022,
+   "ptr": [
+    1746
+   ],
+   "jp": "まあ、仮にそうだったとしても",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_000fe2",
+   "offset": 4066,
+   "ptr": [
+    1762
+   ],
+   "jp": "ちゃっちゃと取ってきてしまえば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001010",
+   "offset": 4112,
+   "ptr": [
+    1770
+   ],
+   "jp": "問題ないですわよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_00102a",
+   "offset": 4138,
+   "ptr": [
+    1832
+   ],
+   "jp": "ティタちんっ、軽率‥‥‥！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001056",
+   "offset": 4182,
+   "ptr": [
+    1848
+   ],
+   "jp": "だいじょ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_00106c",
+   "offset": 4204,
+   "ptr": [
+    2030
+   ],
+   "jp": "きゃああぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001088",
+   "offset": 4232,
+   "ptr": [
+    2090
+   ],
+   "jp": "お嬢ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001098",
+   "offset": 4248,
+   "ptr": [
+    2136
+   ],
+   "jp": "間に合えええぇぇ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0010be",
+   "offset": 4286,
+   "ptr": [
+    2228
+   ],
+   "jp": "ティタニア、だいじょうぶ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0010e6",
+   "offset": 4326,
+   "ptr": [
+    2244
+   ],
+   "jp": "た、助かりましたわぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_00110e",
+   "offset": 4366,
+   "ptr": [
+    2284
+   ],
+   "jp": "しっかりつかまっててね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001134",
+   "offset": 4404,
+   "ptr": [
+    2292
+   ],
+   "jp": "‥‥‥たあぁぁーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001154",
+   "offset": 4436,
+   "ptr": [
+    2328
+   ],
+   "jp": "ひゃわわっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_00116a",
+   "offset": 4458,
+   "ptr": [
+    2398
+   ],
+   "jp": "よくやってくれたよ、ジオレット",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001198",
+   "offset": 4504,
+   "ptr": [
+    2418
+   ],
+   "jp": "でかしたわよ、ジオレット♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0011c0",
+   "offset": 4544,
+   "ptr": [
+    2464
+   ],
+   "jp": "えへへ、あとでもっと褒めてね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0011ee",
+   "offset": 4590,
+   "ptr": [
+    2516
+   ],
+   "jp": "見て！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0011fc",
+   "offset": 4604,
+   "ptr": [
+    2754
+   ],
+   "jp": "なんなの、この不気味な鉄の塊は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_00122a",
+   "offset": 4650,
+   "ptr": [
+    2814
+   ],
+   "jp": "「自律式拠点防衛兵器」‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001256",
+   "offset": 4694,
+   "ptr": [
+    2860
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_00125e",
+   "offset": 4702,
+   "ptr": [
+    2888
+   ],
+   "jp": "ははっ‥‥‥当然の帰結ではないか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001292",
+   "offset": 4754,
+   "ptr": [
+    2896
+   ],
+   "jp": "わらわが、ここで稼動している以上",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0012c4",
+   "offset": 4804,
+   "ptr": [
+    2912
+   ],
+   "jp": "「来た道」が存在しておらぬほうが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0012f6",
+   "offset": 4854,
+   "ptr": [
+    2920
+   ],
+   "jp": "論理的には不自然じゃもの、な",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001322",
+   "offset": 4898,
+   "ptr": [
+    2948
+   ],
+   "jp": "ドーズ‥‥‥もしかして、これ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001356",
+   "offset": 4950,
+   "ptr": [
+    2984
+   ],
+   "jp": "言うな、キュプラ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001372",
+   "offset": 4978,
+   "ptr": [
+    3000
+   ],
+   "jp": "わらわの事情は、わらわの事情じゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0013a4",
+   "offset": 5028,
+   "ptr": [
+    3008
+   ],
+   "jp": "あやつらの事情とは関係ないのじゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0013d6",
+   "offset": 5078,
+   "ptr": [
+    3036
+   ],
+   "jp": "それでよい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0013e6",
+   "offset": 5094,
+   "ptr": [
+    3060
+   ],
+   "jp": "ドーズ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0013fa",
+   "offset": 5114,
+   "ptr": [
+    3144
+   ],
+   "jp": "ラルクよ、そいつは魔物ではない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_00142c",
+   "offset": 5164,
+   "ptr": [
+    3152
+   ],
+   "jp": "じゃがな‥‥間違いなく「敵」じゃ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001464",
+   "offset": 5220,
+   "ptr": [
+    3172
+   ],
+   "jp": "シエラよ、そいつは魔物ではない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001496",
+   "offset": 5270,
+   "ptr": [
+    3180
+   ],
+   "jp": "じゃがな‥‥間違いなく「敵」じゃ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_0014ce",
+   "offset": 5326,
+   "ptr": [
+    3196
+   ],
+   "jp": "放っておけば、この世界に必ず害を為す",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_001506",
+   "offset": 5382,
+   "ptr": [
+    3204
+   ],
+   "jp": "遠慮はいらん！　徹底的に叩き潰せ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm439_00153e",
+   "offset": 5438,
+   "ptr": [
+    3232
+   ],
+   "jp": "‥‥‥わかった！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

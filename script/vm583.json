@@ -1,0 +1,734 @@
+{
+ "sources": [
+  "00.DAT[583]"
+ ],
+ "pool": 2090,
+ "entries": [
+  {
+   "id": "vm583_00082c",
+   "offset": 2092,
+   "ptr": [
+    562
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000858",
+   "offset": 2136,
+   "ptr": [
+    590
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000886",
+   "offset": 2182,
+   "ptr": [
+    618
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0008ac",
+   "offset": 2220,
+   "ptr": [
+    646
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0008da",
+   "offset": 2266,
+   "ptr": [
+    676
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000908",
+   "offset": 2312,
+   "ptr": [
+    706
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_00092e",
+   "offset": 2350,
+   "ptr": [
+    736
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_00095c",
+   "offset": 2396,
+   "ptr": [
+    852
+   ],
+   "jp": "ポプリができたって、ホントか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000988",
+   "offset": 2440,
+   "ptr": [
+    872
+   ],
+   "jp": "ポプリができたって、ホント？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0009b4",
+   "offset": 2484,
+   "ptr": [
+    908
+   ],
+   "jp": "バッチリできてますよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0009d4",
+   "offset": 2516,
+   "ptr": [
+    916
+   ],
+   "jp": "はい、どうぞ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0009f0",
+   "offset": 2544,
+   "ptr": [
+    944
+   ],
+   "jp": "へえ‥‥‥この袋も、ジオレットが？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000a24",
+   "offset": 2596,
+   "ptr": [
+    972
+   ],
+   "jp": "わあ‥‥‥この袋も、ジオレットのお手製？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000a62",
+   "offset": 2658,
+   "ptr": [
+    998
+   ],
+   "jp": "勇者さまの髪をイメージして、赤い布で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000a9a",
+   "offset": 2714,
+   "ptr": [
+    1006
+   ],
+   "jp": "作ってみちゃいました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000aba",
+   "offset": 2746,
+   "ptr": [
+    1022
+   ],
+   "jp": "ほら、ボクのとは‥‥‥色違い",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000ae6",
+   "offset": 2790,
+   "ptr": [
+    1050
+   ],
+   "jp": "ハチミツ色か‥‥‥うん、お揃いだな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000b1e",
+   "offset": 2846,
+   "ptr": [
+    1070
+   ],
+   "jp": "ハチミツ色か‥‥‥うん、お揃いだね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000b56",
+   "offset": 2902,
+   "ptr": [
+    1106
+   ],
+   "jp": "えへへっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000b66",
+   "offset": 2918,
+   "ptr": [
+    1122
+   ],
+   "jp": "さ～て、どこにつけようかなあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000b9a",
+   "offset": 2970,
+   "ptr": [
+    1150
+   ],
+   "jp": "あ、帰っちゃダメです！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000bbc",
+   "offset": 3004,
+   "ptr": [
+    1166
+   ],
+   "jp": "へ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000bc4",
+   "offset": 3012,
+   "ptr": [
+    1194
+   ],
+   "jp": "あ、その‥‥‥勇者さま、癒しを求めてる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000bfe",
+   "offset": 3070,
+   "ptr": [
+    1202
+   ],
+   "jp": "気がしたから、ボクなりに考えまして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000c32",
+   "offset": 3122,
+   "ptr": [
+    1218
+   ],
+   "jp": "ハーブティとか、用意してあるんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000c66",
+   "offset": 3174,
+   "ptr": [
+    1226
+   ],
+   "jp": "よかったら‥‥‥お茶会しませんか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000c9a",
+   "offset": 3226,
+   "ptr": [
+    1254
+   ],
+   "jp": "ああ、喜んでっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000cb4",
+   "offset": 3252,
+   "ptr": [
+    1282
+   ],
+   "jp": "うん、喜んでっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000cce",
+   "offset": 3278,
+   "ptr": [
+    1356
+   ],
+   "jp": "おお、なんか本格的っぽい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000cfc",
+   "offset": 3324,
+   "ptr": [
+    1376
+   ],
+   "jp": "うわぁ、なんか本格的っぽい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000d2e",
+   "offset": 3374,
+   "ptr": [
+    1392
+   ],
+   "jp": "カップとかは借り物ですけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000d5a",
+   "offset": 3418,
+   "ptr": [
+    1400
+   ],
+   "jp": "旅してると、割れちゃいますし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000d86",
+   "offset": 3462,
+   "ptr": [
+    1416
+   ],
+   "jp": "カフェのおばさんに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000da2",
+   "offset": 3490,
+   "ptr": [
+    1424
+   ],
+   "jp": "お願いして、揃えちゃいました",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000dce",
+   "offset": 3534,
+   "ptr": [
+    1464
+   ],
+   "jp": "へえ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000dde",
+   "offset": 3550,
+   "ptr": [
+    1498
+   ],
+   "jp": "お湯を注いで‥‥‥蒸らして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000e10",
+   "offset": 3600,
+   "ptr": [
+    1534
+   ],
+   "jp": "なあ、こっちのお皿に載ってる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000e3c",
+   "offset": 3644,
+   "ptr": [
+    1542
+   ],
+   "jp": "クッキーも、まさか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000e62",
+   "offset": 3682,
+   "ptr": [
+    1562
+   ],
+   "jp": "ねえ、こっちのお皿に載ってる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000e8e",
+   "offset": 3726,
+   "ptr": [
+    1570
+   ],
+   "jp": "クッキーも、まさか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000eb4",
+   "offset": 3764,
+   "ptr": [
+    1596
+   ],
+   "jp": "恥ずかしながら、お手製なんです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000ee2",
+   "offset": 3810,
+   "ptr": [
+    1604
+   ],
+   "jp": "ジンジャーとオレンジピールで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000f0e",
+   "offset": 3854,
+   "ptr": [
+    1620
+   ],
+   "jp": "ボク、甘いの大好きですけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000f36",
+   "offset": 3894,
+   "ptr": [
+    1628
+   ],
+   "jp": "お茶の時は、どっちかっていうと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000f64",
+   "offset": 3940,
+   "ptr": [
+    1656
+   ],
+   "jp": "こういう素朴で、穀物の甘みがわかる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000f98",
+   "offset": 3992,
+   "ptr": [
+    1664
+   ],
+   "jp": "優しいお菓子がいいかなあって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000fc4",
+   "offset": 4036,
+   "ptr": [
+    1692
+   ],
+   "jp": "なるほどなあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000fe0",
+   "offset": 4064,
+   "ptr": [
+    1720
+   ],
+   "jp": "すごいなあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_000ffa",
+   "offset": 4090,
+   "ptr": [
+    1748
+   ],
+   "jp": "（ジオレットって、自分じゃ女の子",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_00102c",
+   "offset": 4140,
+   "ptr": [
+    1756
+   ],
+   "jp": "　らしくないって気にしてるけどさ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_001060",
+   "offset": 4192,
+   "ptr": [
+    1776
+   ],
+   "jp": "（ジオレットって、自分じゃ女の子",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_001092",
+   "offset": 4242,
+   "ptr": [
+    1784
+   ],
+   "jp": "　らしくないって気にしてるけど）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0010c4",
+   "offset": 4292,
+   "ptr": [
+    1800
+   ],
+   "jp": "（こういうの見てると、充分に女の子",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0010f8",
+   "offset": 4344,
+   "ptr": [
+    1808
+   ],
+   "jp": "　してるって思うんだよなあ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_00112c",
+   "offset": 4396,
+   "ptr": [
+    1824
+   ],
+   "jp": "（‥‥‥まあ、無自覚なのがカワイイ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_001160",
+   "offset": 4448,
+   "ptr": [
+    1832
+   ],
+   "jp": "　とこなのかもしれないけどさ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_001198",
+   "offset": 4504,
+   "ptr": [
+    1866
+   ],
+   "jp": "はい、どうぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0011ac",
+   "offset": 4524,
+   "ptr": [
+    1874
+   ],
+   "jp": "熱いですから、気をつけてください",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0011de",
+   "offset": 4574,
+   "ptr": [
+    1910
+   ],
+   "jp": "うん、いい香りだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_001200",
+   "offset": 4608,
+   "ptr": [
+    1918
+   ],
+   "jp": "すごく、くつろいだ気分になるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_00122e",
+   "offset": 4654,
+   "ptr": [
+    1934
+   ],
+   "jp": "ありがとな、ジオレット",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_001250",
+   "offset": 4688,
+   "ptr": [
+    1962
+   ],
+   "jp": "すっごく、いい香り‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_001276",
+   "offset": 4726,
+   "ptr": [
+    1970
+   ],
+   "jp": "これだけで、くつろいだ気分になるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0012aa",
+   "offset": 4778,
+   "ptr": [
+    1986
+   ],
+   "jp": "ありがとうね、ジオレット",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0012d0",
+   "offset": 4816,
+   "ptr": [
+    2022
+   ],
+   "jp": "うん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm583_0012e0",
+   "offset": 4832,
+   "ptr": [
+    2030
+   ],
+   "jp": "さ、クッキーも召し上がれ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

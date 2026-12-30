@@ -1,0 +1,943 @@
+{
+ "sources": [
+  "00.DAT[160]"
+ ],
+ "pool": 6800,
+ "entries": [
+  {
+   "id": "vm160_001a92",
+   "offset": 6802,
+   "ptr": [
+    3170
+   ],
+   "jp": "おのれぇ‥‥‥ッ！　おのれっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001ac4",
+   "offset": 6852,
+   "ptr": [
+    3178
+   ],
+   "jp": "おのれおのれ！！　おのぉーれェーッ！！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001b02",
+   "offset": 6914,
+   "ptr": [
+    3202
+   ],
+   "jp": "観念しろ、首領・リベロス！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001b2a",
+   "offset": 6954,
+   "ptr": [
+    3210
+   ],
+   "jp": "お前たちの野望はかなわない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001b5c",
+   "offset": 7004,
+   "ptr": [
+    3242
+   ],
+   "jp": "「BUTCHER」は、今ここで壊滅するんだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001b92",
+   "offset": 7058,
+   "ptr": [
+    3276
+   ],
+   "jp": "ぶふっ、ぶふふふふふ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001bbe",
+   "offset": 7102,
+   "ptr": [
+    3284
+   ],
+   "jp": "ぶひははははははははははは‥‥‥っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001bf8",
+   "offset": 7160,
+   "ptr": [
+    3318
+   ],
+   "jp": "そのとおりだ「虹の剣」の勇者よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001c26",
+   "offset": 7206,
+   "ptr": [
+    3326
+   ],
+   "jp": "だが、滅びるのならば‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001c4e",
+   "offset": 7246,
+   "ptr": [
+    3362
+   ],
+   "jp": "貴様たちも道連れだ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001c70",
+   "offset": 7280,
+   "ptr": [
+    3398
+   ],
+   "jp": "ポオオォォークッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001c90",
+   "offset": 7312,
+   "ptr": [
+    3662
+   ],
+   "jp": "にゃ、にゃんかキターっ！？！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001cc4",
+   "offset": 7364,
+   "ptr": [
+    3722
+   ],
+   "jp": "リベロス　貴方、なにをしたの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001cf6",
+   "offset": 7414,
+   "ptr": [
+    3744
+   ],
+   "jp": "仕掛けておいた爆弾を魔力で起動させた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001d2e",
+   "offset": 7470,
+   "ptr": [
+    3752
+   ],
+   "jp": "じきに、ここは砂の海に沈むだろう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001d60",
+   "offset": 7520,
+   "ptr": [
+    3788
+   ],
+   "jp": "ふはははははっ！　全て滅びろッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001d94",
+   "offset": 7572,
+   "ptr": [
+    3796
+   ],
+   "jp": "滅びてしまえばいいのだぁーッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001dc6",
+   "offset": 7622,
+   "ptr": [
+    3856
+   ],
+   "jp": "なんてことを！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001de0",
+   "offset": 7648,
+   "ptr": [
+    3902
+   ],
+   "jp": "精霊たちも、危険だって言ってるヨ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001e14",
+   "offset": 7700,
+   "ptr": [
+    3910
+   ],
+   "jp": "急いでここを脱出しないト！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001e40",
+   "offset": 7744,
+   "ptr": [
+    3978
+   ],
+   "jp": "こっちじゃ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001e54",
+   "offset": 7764,
+   "ptr": [
+    4060
+   ],
+   "jp": "ほら、ファルシアも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001e7a",
+   "offset": 7802,
+   "ptr": [
+    4112
+   ],
+   "jp": "どうして‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001e90",
+   "offset": 7824,
+   "ptr": [
+    4134
+   ],
+   "jp": "どうして、こんな自暴自棄なことを",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001ec2",
+   "offset": 7874,
+   "ptr": [
+    4142
+   ],
+   "jp": "したんですか、リベロスさんっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001ef4",
+   "offset": 7924,
+   "ptr": [
+    4200
+   ],
+   "jp": "なん‥‥‥だと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001f14",
+   "offset": 7956,
+   "ptr": [
+    4224
+   ],
+   "jp": "乙女よ‥‥‥貴様、まさか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001f42",
+   "offset": 8002,
+   "ptr": [
+    4232
+   ],
+   "jp": "我らのために、泣いて‥‥‥？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001f6e",
+   "offset": 8046,
+   "ptr": [
+    4312
+   ],
+   "jp": "哀れみのつもりかッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001f90",
+   "offset": 8080,
+   "ptr": [
+    4356
+   ],
+   "jp": "そんなんじゃないっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001fb0",
+   "offset": 8112,
+   "ptr": [
+    4558
+   ],
+   "jp": "ぬゥ‥‥‥ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001fca",
+   "offset": 8138,
+   "ptr": [
+    4638
+   ],
+   "jp": "ぬおおお‥‥‥ッ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_001fe6",
+   "offset": 8166,
+   "ptr": [
+    4800
+   ],
+   "jp": "（「虹の剣」も‥‥‥光ってる‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00201e",
+   "offset": 8222,
+   "ptr": [
+    4814
+   ],
+   "jp": "（ファルシアの「羽衣」と共鳴してるのか？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00205e",
+   "offset": 8286,
+   "ptr": [
+    4916
+   ],
+   "jp": "貴方たちは許せないけれど、だからって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002096",
+   "offset": 8342,
+   "ptr": [
+    4924
+   ],
+   "jp": "見捨てていいってことじゃない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0020c4",
+   "offset": 8388,
+   "ptr": [
+    4956
+   ],
+   "jp": "さあ、一緒に逃げましょう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0020ec",
+   "offset": 8428,
+   "ptr": [
+    4964
+   ],
+   "jp": "貴方たちにだって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00210e",
+   "offset": 8462,
+   "ptr": [
+    4986
+   ],
+   "jp": "心配してくれる人たちは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002130",
+   "offset": 8496,
+   "ptr": [
+    4994
+   ],
+   "jp": "いるんでしょう！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00214c",
+   "offset": 8524,
+   "ptr": [
+    5016
+   ],
+   "jp": "‥‥‥ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002160",
+   "offset": 8544,
+   "ptr": [
+    5040
+   ],
+   "jp": "情けなど‥‥‥いらぬッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002188",
+   "offset": 8584,
+   "ptr": [
+    5102
+   ],
+   "jp": "きゃあぁっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00219c",
+   "offset": 8604,
+   "ptr": [
+    5160
+   ],
+   "jp": "ファルシアっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0021b6",
+   "offset": 8630,
+   "ptr": [
+    5222
+   ],
+   "jp": "我が悪の墓標を、甘ったるい綺麗事で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0021ea",
+   "offset": 8682,
+   "ptr": [
+    5230
+   ],
+   "jp": "汚すでないわ‥‥‥失せよッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002218",
+   "offset": 8728,
+   "ptr": [
+    5288
+   ],
+   "jp": "リベロス‥‥‥さん‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002240",
+   "offset": 8768,
+   "ptr": [
+    5330
+   ],
+   "jp": "さあ、ファルシア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00225a",
+   "offset": 8794,
+   "ptr": [
+    5338
+   ],
+   "jp": "急ぐんだ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00226e",
+   "offset": 8814,
+   "ptr": [
+    5360
+   ],
+   "jp": "は、はい‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002288",
+   "offset": 8840,
+   "ptr": [
+    5610
+   ],
+   "jp": "パストラム‥‥‥いや、我が親友よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0022ba",
+   "offset": 8890,
+   "ptr": [
+    5634
+   ],
+   "jp": "今の光で、君も思い出したんだろう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0022ee",
+   "offset": 8942,
+   "ptr": [
+    5658
+   ],
+   "jp": "僕たちが本当に望んでいた夢を‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002322",
+   "offset": 8994,
+   "ptr": [
+    5682
+   ],
+   "jp": "おお、思い出したとも！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002344",
+   "offset": 9028,
+   "ptr": [
+    5690
+   ],
+   "jp": "我が一族の恩人、リベロスよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00236c",
+   "offset": 9068,
+   "ptr": [
+    5714
+   ],
+   "jp": "あの娘の涙と光が‥‥‥我らの悪夢を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0023a0",
+   "offset": 9120,
+   "ptr": [
+    5722
+   ],
+   "jp": "消し去ってくれたんだな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0023cc",
+   "offset": 9164,
+   "ptr": [
+    5746
+   ],
+   "jp": "だが‥‥‥遅すぎた‥‥‥ッ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0023f4",
+   "offset": 9204,
+   "ptr": [
+    5754
+   ],
+   "jp": "オレが、お前を巻き込んでしまった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002426",
+   "offset": 9254,
+   "ptr": [
+    5778
+   ],
+   "jp": "すまない、リベロス‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00244e",
+   "offset": 9294,
+   "ptr": [
+    5786
+   ],
+   "jp": "無力なオレを、許してくれ‥‥‥ッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002482",
+   "offset": 9346,
+   "ptr": [
+    5810
+   ],
+   "jp": "いや、まだだよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0024a2",
+   "offset": 9378,
+   "ptr": [
+    5818
+   ],
+   "jp": "まだひとつだけ、できることがある",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0024d4",
+   "offset": 9428,
+   "ptr": [
+    5842
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0024dc",
+   "offset": 9436,
+   "ptr": [
+    5866
+   ],
+   "jp": "僕の、唯一の心残りなんだよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00250e",
+   "offset": 9486,
+   "ptr": [
+    5874
+   ],
+   "jp": "君に託しても‥‥‥いいかい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00253a",
+   "offset": 9530,
+   "ptr": [
+    6186
+   ],
+   "jp": "終わったんだネ、これデ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002566",
+   "offset": 9574,
+   "ptr": [
+    6230
+   ],
+   "jp": "ええ‥‥‥「BUTCHER」は滅んだわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002592",
+   "offset": 9618,
+   "ptr": [
+    6296
+   ],
+   "jp": "悪の信念を突き通しての散り様‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0025c6",
+   "offset": 9670,
+   "ptr": [
+    6304
+   ],
+   "jp": "敵ながら、天晴れであったわ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0025f8",
+   "offset": 9720,
+   "ptr": [
+    6366
+   ],
+   "jp": "でも結局、最期の幕を引いたのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002626",
+   "offset": 9766,
+   "ptr": [
+    6374
+   ],
+   "jp": "俺たちじゃなくて、彼ら自身だった",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002658",
+   "offset": 9816,
+   "ptr": [
+    6396
+   ],
+   "jp": "勝っただなんて、正直、言えないよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00268a",
+   "offset": 9866,
+   "ptr": [
+    6404
+   ],
+   "jp": "なんだが、すごく虚しい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0026b6",
+   "offset": 9910,
+   "ptr": [
+    6470
+   ],
+   "jp": "レインくん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0026d0",
+   "offset": 9936,
+   "ptr": [
+    6564
+   ],
+   "jp": "どうして‥‥‥っ、死んじゃったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002702",
+   "offset": 9986,
+   "ptr": [
+    6572
+   ],
+   "jp": "それで、終わりなのに‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00272e",
+   "offset": 10030,
+   "ptr": [
+    6594
+   ],
+   "jp": "ファルシア、泣かないで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_00275a",
+   "offset": 10074,
+   "ptr": [
+    6650
+   ],
+   "jp": "こうして、ハイオークによる世界征服を企む",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002798",
+   "offset": 10136,
+   "ptr": [
+    6658
+   ],
+   "jp": "悪の秘密結社「BUTCHER」は滅んだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0027ce",
+   "offset": 10190,
+   "ptr": [
+    6682
+   ],
+   "jp": "自らの手で、全てを砂の奥底へと葬った",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002806",
+   "offset": 10246,
+   "ptr": [
+    6690
+   ],
+   "jp": "首領・リベロスの矜持と共に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002838",
+   "offset": 10296,
+   "ptr": [
+    6714
+   ],
+   "jp": "魔①の暴虐の影で、密かに暗躍していた",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_002870",
+   "offset": 10352,
+   "ptr": [
+    6722
+   ],
+   "jp": "第二の悪は、ここに完全に潰えたのである",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm160_0028aa",
+   "offset": 10410,
+   "ptr": [
+    6746
+   ],
+   "jp": "そう、きっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

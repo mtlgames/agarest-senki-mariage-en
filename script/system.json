@@ -1,0 +1,6694 @@
+{
+ "sources": [
+  "EBOOT.ELF"
+ ],
+ "pool": null,
+ "entries": [
+  {
+   "id": "system_17dd58",
+   "offset": 1563992,
+   "ptr": [
+    [
+     69152,
+     69188
+    ]
+   ],
+   "jp": "装備なし",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17dd68",
+   "offset": 1564008,
+   "ptr": [
+    [
+     72856,
+     72960
+    ]
+   ],
+   "jp": "未定",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e160",
+   "offset": 1565024,
+   "ptr": [
+    [
+     89624,
+     89628
+    ]
+   ],
+   "jp": "名称不正",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e638",
+   "offset": 1566264,
+   "ptr": [
+    [
+     137744,
+     137752
+    ]
+   ],
+   "jp": "番号不正",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e648",
+   "offset": 1566280,
+   "ptr": [
+    [
+     138080,
+     138088
+    ],
+    [
+     143732,
+     143740
+    ]
+   ],
+   "jp": "行動番号不正",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e65c",
+   "offset": 1566300,
+   "ptr": [
+    1655940,
+    1656184
+   ],
+   "jp": "HP",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e660",
+   "offset": 1566304,
+   "ptr": [
+    1655944,
+    1656188
+   ],
+   "jp": "MP",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e664",
+   "offset": 1566308,
+   "ptr": [
+    1655948,
+    1656192
+   ],
+   "jp": "GP",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e66c",
+   "offset": 1566316,
+   "ptr": [
+    1655952,
+    1656196
+   ],
+   "jp": "ATK",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e670",
+   "offset": 1566320,
+   "ptr": [
+    1655956,
+    1656200
+   ],
+   "jp": "DEF",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e674",
+   "offset": 1566324,
+   "ptr": [
+    1655960,
+    1656204
+   ],
+   "jp": "MAG",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e678",
+   "offset": 1566328,
+   "ptr": [
+    1655964,
+    1656208
+   ],
+   "jp": "RES",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e67c",
+   "offset": 1566332,
+   "ptr": [
+    1655968,
+    1656212
+   ],
+   "jp": "STR",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e680",
+   "offset": 1566336,
+   "ptr": [
+    1655972,
+    1656216
+   ],
+   "jp": "VIT",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e684",
+   "offset": 1566340,
+   "ptr": [
+    1655976,
+    1656220
+   ],
+   "jp": "INT",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e688",
+   "offset": 1566344,
+   "ptr": [
+    1655980,
+    1656224
+   ],
+   "jp": "MND",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e68c",
+   "offset": 1566348,
+   "ptr": [
+    1655984,
+    1656228
+   ],
+   "jp": "AGI",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e690",
+   "offset": 1566352,
+   "ptr": [
+    1655988,
+    1656232
+   ],
+   "jp": "LUC",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e694",
+   "offset": 1566356,
+   "ptr": [
+    1655992,
+    1656236
+   ],
+   "jp": "クリティカル",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6a8",
+   "offset": 1566376,
+   "ptr": [
+    [
+     141408,
+     141440
+    ],
+    [
+     143856,
+     143888
+    ]
+   ],
+   "jp": "+",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6b0",
+   "offset": 1566384,
+   "ptr": [
+    [
+     141412,
+     141444
+    ],
+    [
+     143860,
+     143892
+    ]
+   ],
+   "jp": "％",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6b4",
+   "offset": 1566388,
+   "ptr": [
+    [
+     141416,
+     141448
+    ],
+    [
+     143864,
+     143896
+    ]
+   ],
+   "jp": "-",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6b8",
+   "offset": 1566392,
+   "ptr": [
+    [
+     141728,
+     141732
+    ],
+    [
+     144184,
+     144188
+    ]
+   ],
+   "jp": "無",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6bc",
+   "offset": 1566396,
+   "ptr": [
+    [
+     141740,
+     141744
+    ],
+    [
+     144196,
+     144200
+    ]
+   ],
+   "jp": "地",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6c0",
+   "offset": 1566400,
+   "ptr": [
+    [
+     141752,
+     141756
+    ],
+    [
+     144208,
+     144212
+    ]
+   ],
+   "jp": "水",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6c4",
+   "offset": 1566404,
+   "ptr": [
+    [
+     141764,
+     141768
+    ],
+    [
+     144220,
+     144224
+    ]
+   ],
+   "jp": "火",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6c8",
+   "offset": 1566408,
+   "ptr": [
+    [
+     141776,
+     141780
+    ],
+    [
+     144232,
+     144236
+    ]
+   ],
+   "jp": "風",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6cc",
+   "offset": 1566412,
+   "ptr": [
+    [
+     141788,
+     141792
+    ],
+    [
+     144244,
+     144248
+    ]
+   ],
+   "jp": "光",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6d0",
+   "offset": 1566416,
+   "ptr": [
+    [
+     141800,
+     141804
+    ],
+    [
+     144256,
+     144260
+    ]
+   ],
+   "jp": "闇",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6d4",
+   "offset": 1566420,
+   "ptr": [
+    [
+     141420,
+     141452
+    ],
+    [
+     143868,
+     143900
+    ]
+   ],
+   "jp": ".",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6d8",
+   "offset": 1566424,
+   "ptr": [
+    [
+     141400,
+     141404
+    ],
+    [
+     143848,
+     143852
+    ]
+   ],
+   "jp": "耐",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6dc",
+   "offset": 1566428,
+   "ptr": [
+    [
+     141808,
+     141828
+    ],
+    [
+     144264,
+     144284
+    ]
+   ],
+   "jp": "ランクアップ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e6f0",
+   "offset": 1566448,
+   "ptr": [
+    [
+     142080,
+     142096
+    ],
+    [
+     144544,
+     144560
+    ]
+   ],
+   "jp": "ランクダウン",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e704",
+   "offset": 1566468,
+   "ptr": [
+    1656040
+   ],
+   "jp": "主人公専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e714",
+   "offset": 1566484,
+   "ptr": [
+    1656044
+   ],
+   "jp": "ヒロイン専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e728",
+   "offset": 1566504,
+   "ptr": [
+    1656048
+   ],
+   "jp": "第一世代ヒロイン専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e748",
+   "offset": 1566536,
+   "ptr": [
+    1656052
+   ],
+   "jp": "第二世代女性専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e764",
+   "offset": 1566564,
+   "ptr": [
+    1656056
+   ],
+   "jp": "第一世代専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e778",
+   "offset": 1566584,
+   "ptr": [
+    1656060
+   ],
+   "jp": "第二世代専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e78c",
+   "offset": 1566604,
+   "ptr": [
+    1656064
+   ],
+   "jp": "レイン専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e79c",
+   "offset": 1566620,
+   "ptr": [
+    [
+     142592,
+     142596
+    ],
+    1656068
+   ],
+   "jp": "ファルシア専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e7b4",
+   "offset": 1566644,
+   "ptr": [
+    [
+     142604,
+     142608
+    ],
+    1656072
+   ],
+   "jp": "薫華専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e7c4",
+   "offset": 1566660,
+   "ptr": [
+    [
+     142616,
+     142620
+    ],
+    1656076
+   ],
+   "jp": "パニーニャ専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e7dc",
+   "offset": 1566684,
+   "ptr": [
+    [
+     142536,
+     142540
+    ],
+    1656080
+   ],
+   "jp": "ラルク専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e7ec",
+   "offset": 1566700,
+   "ptr": [
+    [
+     142560,
+     142564
+    ],
+    1656084
+   ],
+   "jp": "シエラ専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e7fc",
+   "offset": 1566716,
+   "ptr": [
+    [
+     142632,
+     142636
+    ],
+    1656088
+   ],
+   "jp": "ジオレット専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e814",
+   "offset": 1566740,
+   "ptr": [
+    [
+     142644,
+     142648
+    ],
+    1656092
+   ],
+   "jp": "彩華専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e824",
+   "offset": 1566756,
+   "ptr": [
+    [
+     142656,
+     142660
+    ],
+    1656096
+   ],
+   "jp": "ピアディナ専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e83c",
+   "offset": 1566780,
+   "ptr": [
+    1656100
+   ],
+   "jp": "ラルク・シエラ専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e858",
+   "offset": 1566808,
+   "ptr": [
+    1656104
+   ],
+   "jp": "ファルシア・ジオレット専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e880",
+   "offset": 1566848,
+   "ptr": [
+    1656108
+   ],
+   "jp": "薫華・彩華専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e898",
+   "offset": 1566872,
+   "ptr": [
+    1656112
+   ],
+   "jp": "パニーニャ・ピアディナ専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e8c0",
+   "offset": 1566912,
+   "ptr": [
+    1656116
+   ],
+   "jp": "初期装備",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e8d0",
+   "offset": 1566928,
+   "ptr": [
+    1656120
+   ],
+   "jp": "第二世代ヒロイン専用",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e8f0",
+   "offset": 1566960,
+   "ptr": [
+    [
+     142840,
+     142844
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "box": "system",
+   "status": "data"
+  },
+  {
+   "id": "system_17e8f4",
+   "offset": 1566964,
+   "ptr": [
+    [
+     142896,
+     142900
+    ]
+   ],
+   "jp": " ",
+   "en": "",
+   "box": "system",
+   "status": "data"
+  },
+  {
+   "id": "system_17e8f8",
+   "offset": 1566968,
+   "ptr": [
+    [
+     143404,
+     143408
+    ]
+   ],
+   "jp": "武器の形態が一段階進化します",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e960",
+   "offset": 1567072,
+   "ptr": [
+    [
+     147084,
+     147092
+    ],
+    [
+     149840,
+     149848
+    ],
+    [
+     153572,
+     153580
+    ]
+   ],
+   "jp": "未定",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e968",
+   "offset": 1567080,
+   "ptr": [
+    [
+     152040,
+     152056
+    ],
+    [
+     152580,
+     152596
+    ]
+   ],
+   "jp": "別に・・・・・・・",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e984",
+   "offset": 1567108,
+   "ptr": [
+    [
+     152044,
+     152060
+    ],
+    [
+     152584,
+     152600
+    ]
+   ],
+   "jp": "名無しの依頼人",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e99c",
+   "offset": 1567132,
+   "ptr": [
+    [
+     152048,
+     152064
+    ],
+    [
+     152588,
+     152604
+    ]
+   ],
+   "jp": "たいした用事では無い",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e9e0",
+   "offset": 1567200,
+   "ptr": [
+    [
+     193144,
+     193152
+    ]
+   ],
+   "jp": "ありません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17e9f0",
+   "offset": 1567216,
+   "ptr": [
+    [
+     190892,
+     190904
+    ],
+    [
+     211464,
+     211476
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "box": "system",
+   "status": "data"
+  },
+  {
+   "id": "system_17e9f4",
+   "offset": 1567220,
+   "ptr": [
+    [
+     190952,
+     190960
+    ]
+   ],
+   "jp": "条件なし",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ea04",
+   "offset": 1567236,
+   "ptr": [
+    [
+     190964,
+     190972
+    ]
+   ],
+   "jp": "地属性の攻撃で撃破する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ea28",
+   "offset": 1567272,
+   "ptr": [
+    [
+     190976,
+     190984
+    ]
+   ],
+   "jp": "水属性の攻撃で撃破する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ea4c",
+   "offset": 1567308,
+   "ptr": [
+    [
+     190988,
+     190996
+    ]
+   ],
+   "jp": "火属性の攻撃で撃破する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ea70",
+   "offset": 1567344,
+   "ptr": [
+    [
+     191000,
+     191008
+    ]
+   ],
+   "jp": "風属性の攻撃で撃破する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ea94",
+   "offset": 1567380,
+   "ptr": [
+    [
+     191012,
+     191016
+    ]
+   ],
+   "jp": "残りHP5倍ダメージ撃破",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eab8",
+   "offset": 1567416,
+   "ptr": [
+    [
+     193168,
+     193172
+    ]
+   ],
+   "jp": "誰もいません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eacc",
+   "offset": 1567436,
+   "ptr": [
+    [
+     193672,
+     193692
+    ]
+   ],
+   "jp": "ダミー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ead8",
+   "offset": 1567448,
+   "ptr": [
+    [
+     194152,
+     194160
+    ],
+    [
+     196988,
+     196992
+    ],
+    [
+     198716,
+     198724
+    ]
+   ],
+   "jp": "名称不正",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eae8",
+   "offset": 1567464,
+   "ptr": [
+    [
+     194344,
+     194360
+    ],
+    [
+     211504,
+     211512
+    ]
+   ],
+   "jp": "アタッカー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eaf8",
+   "offset": 1567480,
+   "ptr": [
+    [
+     194396,
+     194408
+    ],
+    [
+     211544,
+     211552
+    ],
+    [
+     211500,
+     211552
+    ]
+   ],
+   "jp": "ディフェンダー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb10",
+   "offset": 1567504,
+   "ptr": [
+    [
+     194444,
+     194456
+    ],
+    [
+     211556,
+     211564
+    ]
+   ],
+   "jp": "サポーター",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb20",
+   "offset": 1567520,
+   "ptr": [
+    [
+     194492,
+     194504
+    ],
+    [
+     211532,
+     211568
+    ]
+   ],
+   "jp": "コンダクター",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb34",
+   "offset": 1567540,
+   "ptr": [
+    [
+     194540,
+     194552
+    ]
+   ],
+   "jp": "①器",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb3c",
+   "offset": 1567548,
+   "ptr": [
+    [
+     194584,
+     194600
+    ]
+   ],
+   "jp": "連携",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb44",
+   "offset": 1567556,
+   "ptr": [
+    [
+     195204,
+     195208
+    ],
+    [
+     212208,
+     212220
+    ]
+   ],
+   "jp": " ",
+   "en": "",
+   "box": "system",
+   "status": "data"
+  },
+  {
+   "id": "system_17eb48",
+   "offset": 1567560,
+   "ptr": [
+    [
+     195212,
+     195220
+    ],
+    [
+     212264,
+     212272
+    ]
+   ],
+   "jp": "ATK",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb4c",
+   "offset": 1567564,
+   "ptr": [
+    [
+     195224,
+     195228
+    ],
+    [
+     212276,
+     212284
+    ]
+   ],
+   "jp": "DEF",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb50",
+   "offset": 1567568,
+   "ptr": [
+    [
+     195236,
+     195244
+    ],
+    [
+     212288,
+     212296
+    ]
+   ],
+   "jp": "MAG",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb54",
+   "offset": 1567572,
+   "ptr": [
+    [
+     195248,
+     195252
+    ],
+    [
+     212300,
+     212308
+    ]
+   ],
+   "jp": "RES",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb58",
+   "offset": 1567576,
+   "ptr": [
+    [
+     195260,
+     195268
+    ],
+    [
+     212312,
+     212316
+    ]
+   ],
+   "jp": "AGI",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb5c",
+   "offset": 1567580,
+   "ptr": [
+    [
+     195272,
+     195276
+    ]
+   ],
+   "jp": "+",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb60",
+   "offset": 1567584,
+   "ptr": [
+    [
+     196384,
+     196400
+    ],
+    [
+     196612,
+     196628
+    ],
+    [
+     198292,
+     198308
+    ],
+    [
+     198472,
+     198488
+    ]
+   ],
+   "jp": "アイテム",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb70",
+   "offset": 1567600,
+   "ptr": [
+    [
+     196436,
+     196448
+    ],
+    [
+     196664,
+     196676
+    ]
+   ],
+   "jp": "素材",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb78",
+   "offset": 1567608,
+   "ptr": [
+    [
+     196484,
+     196496
+    ],
+    [
+     196708,
+     196724
+    ],
+    [
+     198388,
+     198404
+    ],
+    [
+     198520,
+     198536
+    ]
+   ],
+   "jp": "インナー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb88",
+   "offset": 1567624,
+   "ptr": [
+    [
+     196528,
+     196544
+    ]
+   ],
+   "jp": "貴重品",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eb94",
+   "offset": 1567636,
+   "ptr": [
+    [
+     197568,
+     197584
+    ],
+    [
+     200308,
+     200320
+    ]
+   ],
+   "jp": "？？？？？？？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ebb0",
+   "offset": 1567664,
+   "ptr": [
+    [
+     197800,
+     197816
+    ]
+   ],
+   "jp": "受注する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ebc0",
+   "offset": 1567680,
+   "ptr": [
+    [
+     197852,
+     197864
+    ]
+   ],
+   "jp": "報告する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ebd0",
+   "offset": 1567696,
+   "ptr": [
+    [
+     197896,
+     197912
+    ]
+   ],
+   "jp": "解除する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ebe0",
+   "offset": 1567712,
+   "ptr": [
+    [
+     197980,
+     197996
+    ]
+   ],
+   "jp": "①器強化",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ebf0",
+   "offset": 1567728,
+   "ptr": [
+    [
+     198028,
+     198044
+    ]
+   ],
+   "jp": "マリオネイト",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ec04",
+   "offset": 1567748,
+   "ptr": [
+    [
+     198112,
+     198128
+    ]
+   ],
+   "jp": "購入する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ec14",
+   "offset": 1567764,
+   "ptr": [
+    [
+     198164,
+     198176
+    ]
+   ],
+   "jp": "売却する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ec24",
+   "offset": 1567780,
+   "ptr": [
+    [
+     198208,
+     198224
+    ]
+   ],
+   "jp": "合成する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ec34",
+   "offset": 1567796,
+   "ptr": [
+    [
+     198344,
+     198356
+    ]
+   ],
+   "jp": "素材　　",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ec44",
+   "offset": 1567812,
+   "ptr": [],
+   "jp": "　",
+   "en": "",
+   "box": "system",
+   "status": "data"
+  },
+  {
+   "id": "system_17ec48",
+   "offset": 1567816,
+   "ptr": [
+    [
+     200724,
+     200736
+    ]
+   ],
+   "jp": "ダミー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ec54",
+   "offset": 1567828,
+   "ptr": [
+    [
+     200836,
+     200848
+    ],
+    [
+     200912,
+     200924
+    ]
+   ],
+   "jp": "カテゴリを選択してください。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ec84",
+   "offset": 1567876,
+   "ptr": [
+    [
+     200936,
+     200948
+    ]
+   ],
+   "jp": "★★デバッグ所持品増減★★　カテゴリを選択してください。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ecdc",
+   "offset": 1567964,
+   "ptr": [
+    [
+     201052,
+     201064
+    ]
+   ],
+   "jp": "クエストを受注します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ed00",
+   "offset": 1568000,
+   "ptr": [
+    [
+     201048,
+     201124
+    ]
+   ],
+   "jp": "受注しているクエストを取り消します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ed3c",
+   "offset": 1568060,
+   "ptr": [
+    [
+     201080,
+     201144
+    ]
+   ],
+   "jp": "達成したクエストを報告します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ed6c",
+   "offset": 1568108,
+   "ptr": [
+    [
+     201092,
+     201104
+    ]
+   ],
+   "jp": "街の施設に戻ります。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ed90",
+   "offset": 1568144,
+   "ptr": [
+    [
+     201180,
+     201192
+    ]
+   ],
+   "jp": "①器を強化します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17edb0",
+   "offset": 1568176,
+   "ptr": [
+    [
+     201208,
+     201220
+    ]
+   ],
+   "jp": "人間と人形を入れ替えます。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eddc",
+   "offset": 1568220,
+   "ptr": [
+    [
+     201256,
+     201268
+    ]
+   ],
+   "jp": "アイテムやインナーを購入します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ee10",
+   "offset": 1568272,
+   "ptr": [
+    [
+     201284,
+     201328
+    ]
+   ],
+   "jp": "アイテムやインナーを売却します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ee44",
+   "offset": 1568324,
+   "ptr": [
+    [
+     201296,
+     201308
+    ]
+   ],
+   "jp": "アイテムやインナーの合成を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ee80",
+   "offset": 1568384,
+   "ptr": [
+    [
+     201364,
+     201376
+    ]
+   ],
+   "jp": "アイテムを購入します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eea4",
+   "offset": 1568420,
+   "ptr": [
+    [
+     201392,
+     201436
+    ]
+   ],
+   "jp": "素材を購入します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eec4",
+   "offset": 1568452,
+   "ptr": [
+    [
+     201404,
+     201416
+    ]
+   ],
+   "jp": "インナーを購入します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17eee8",
+   "offset": 1568488,
+   "ptr": [
+    [
+     201472,
+     201484
+    ]
+   ],
+   "jp": "アイテムを売却します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ef0c",
+   "offset": 1568524,
+   "ptr": [
+    [
+     201500,
+     201544
+    ]
+   ],
+   "jp": "素材を売却します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ef2c",
+   "offset": 1568556,
+   "ptr": [
+    [
+     201512,
+     201524
+    ]
+   ],
+   "jp": "インナーを売却します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ef50",
+   "offset": 1568592,
+   "ptr": [
+    [
+     201580,
+     201592
+    ]
+   ],
+   "jp": "素材を合成しアイテムを生成します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17ef88",
+   "offset": 1568648,
+   "ptr": [
+    [
+     201608,
+     201620
+    ]
+   ],
+   "jp": "素材を合成しインナーを生成します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17efc4",
+   "offset": 1568708,
+   "ptr": [
+    [
+     211588,
+     211628
+    ]
+   ],
+   "jp": "は",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17efc8",
+   "offset": 1568712,
+   "ptr": [
+    [
+     211596,
+     211632
+    ]
+   ],
+   "jp": "の",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17efcc",
+   "offset": 1568716,
+   "ptr": [
+    [
+     212860,
+     212900
+    ]
+   ],
+   "jp": "が",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17efd0",
+   "offset": 1568720,
+   "ptr": [
+    [
+     212908,
+     212928
+    ]
+   ],
+   "jp": "上昇した！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17efe0",
+   "offset": 1568736,
+   "ptr": [
+    [
+     213436,
+     213460
+    ],
+    [
+     213824,
+     213848
+    ]
+   ],
+   "jp": "を",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17efe4",
+   "offset": 1568740,
+   "ptr": [
+    [
+     213528,
+     213552
+    ]
+   ],
+   "jp": "使えるようになった！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17f004",
+   "offset": 1568772,
+   "ptr": [
+    [
+     213960,
+     213964
+    ]
+   ],
+   "jp": "盗んだ！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17f014",
+   "offset": 1568788,
+   "ptr": [
+    [
+     214040,
+     214052
+    ]
+   ],
+   "jp": "個手に入れた！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17f02c",
+   "offset": 1568812,
+   "ptr": [
+    [
+     214092,
+     214096
+    ]
+   ],
+   "jp": "手に入れた！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17f040",
+   "offset": 1568832,
+   "ptr": [
+    [
+     214228,
+     214244
+    ]
+   ],
+   "jp": "アイテムを手に入れました！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17f068",
+   "offset": 1568872,
+   "ptr": [
+    [
+     216060,
+     216064
+    ]
+   ],
+   "jp": "回復しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17f080",
+   "offset": 1568896,
+   "ptr": [
+    [
+     216172,
+     216192
+    ]
+   ],
+   "jp": "は　い",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17f08c",
+   "offset": 1568908,
+   "ptr": [
+    [
+     216348,
+     216372
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17f098",
+   "offset": 1568920,
+   "ptr": [
+    [
+     216568,
+     216584
+    ]
+   ],
+   "jp": "報酬を受け取りました！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17f0bc",
+   "offset": 1568956,
+   "ptr": [
+    [
+     217312,
+     217332
+    ]
+   ],
+   "jp": "報酬金",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17fb50",
+   "offset": 1571664,
+   "ptr": [
+    [
+     251544,
+     251552
+    ]
+   ],
+   "jp": "マジックに失敗した…",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17fb70",
+   "offset": 1571696,
+   "ptr": [
+    [
+     251540,
+     251556
+    ]
+   ],
+   "jp": "戦闘員が泣いて帰ってきた…",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17fb9c",
+   "offset": 1571740,
+   "ptr": [
+    [
+     252068,
+     252096
+    ]
+   ],
+   "jp": "逃走に失敗しました…",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17fbc4",
+   "offset": 1571780,
+   "ptr": [
+    [
+     272688,
+     272700
+    ]
+   ],
+   "jp": "？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17fc28",
+   "offset": 1571880,
+   "ptr": [
+    [
+     284836,
+     284852
+    ]
+   ],
+   "jp": "MPを盗んだ！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_17fc3c",
+   "offset": 1571900,
+   "ptr": [
+    [
+     284536,
+     284552
+    ]
+   ],
+   "jp": "%dG 盗んだ！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180250",
+   "offset": 1573456,
+   "ptr": [
+    [
+     338464,
+     338472
+    ]
+   ],
+   "jp": "アタッカー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180260",
+   "offset": 1573472,
+   "ptr": [
+    [
+     338500,
+     338508
+    ],
+    [
+     338460,
+     338508
+    ]
+   ],
+   "jp": "ディフェンダー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180278",
+   "offset": 1573496,
+   "ptr": [
+    [
+     338512,
+     338520
+    ]
+   ],
+   "jp": "サポーター",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180288",
+   "offset": 1573512,
+   "ptr": [
+    [
+     338488,
+     338524
+    ]
+   ],
+   "jp": "コンダクター",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18029c",
+   "offset": 1573532,
+   "ptr": [
+    [
+     338556,
+     338576
+    ]
+   ],
+   "jp": "①器",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1802a4",
+   "offset": 1573540,
+   "ptr": [
+    [
+     338592,
+     338612
+    ]
+   ],
+   "jp": "連携",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1802b8",
+   "offset": 1573560,
+   "ptr": [
+    [
+     355740,
+     355760
+    ]
+   ],
+   "jp": "この戦闘は逃走できません！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1802e4",
+   "offset": 1573604,
+   "ptr": [
+    [
+     361708,
+     361740
+    ]
+   ],
+   "jp": "撤退しますか？[n]は　い[n]いいえ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1805f8",
+   "offset": 1574392,
+   "ptr": [
+    [
+     389360,
+     389368
+    ]
+   ],
+   "jp": "HP吸収",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180604",
+   "offset": 1574404,
+   "ptr": [
+    [
+     389540,
+     389548
+    ],
+    [
+     389356,
+     389548
+    ]
+   ],
+   "jp": "MP吸収",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180610",
+   "offset": 1574416,
+   "ptr": [
+    [
+     389392,
+     389400
+    ]
+   ],
+   "jp": "魔力充填",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180620",
+   "offset": 1574432,
+   "ptr": [
+    [
+     389412,
+     389420
+    ]
+   ],
+   "jp": "根性",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180628",
+   "offset": 1574440,
+   "ptr": [
+    [
+     389460,
+     389468
+    ]
+   ],
+   "jp": "緊急行動",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180638",
+   "offset": 1574456,
+   "ptr": [
+    [
+     389480,
+     389488
+    ]
+   ],
+   "jp": "自然治癒",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180648",
+   "offset": 1574472,
+   "ptr": [
+    [
+     389476,
+     389556
+    ]
+   ],
+   "jp": "自然充填",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180658",
+   "offset": 1574488,
+   "ptr": [
+    [
+     389512,
+     389520
+    ]
+   ],
+   "jp": "息吹",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180660",
+   "offset": 1574496,
+   "ptr": [
+    [
+     389528,
+     389560
+    ]
+   ],
+   "jp": "努力",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180960",
+   "offset": 1575264,
+   "ptr": [
+    [
+     448212,
+     448232
+    ],
+    [
+     448404,
+     448424
+    ]
+   ],
+   "jp": "別に・・・・・・・",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18097c",
+   "offset": 1575292,
+   "ptr": [
+    [
+     448216,
+     448236
+    ],
+    [
+     448408,
+     448428
+    ]
+   ],
+   "jp": "名無しの依頼人",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180994",
+   "offset": 1575316,
+   "ptr": [
+    [
+     448220,
+     448240
+    ],
+    [
+     448412,
+     448432
+    ]
+   ],
+   "jp": "たいした用事では無い",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1809b8",
+   "offset": 1575352,
+   "ptr": [
+    [
+     446368,
+     446376
+    ]
+   ],
+   "jp": "未定",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180aa0",
+   "offset": 1575584,
+   "ptr": [
+    [
+     494364,
+     494384
+    ],
+    [
+     495996,
+     496016
+    ]
+   ],
+   "jp": "「",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180aa4",
+   "offset": 1575588,
+   "ptr": [
+    [
+     494368,
+     494392
+    ],
+    [
+     496000,
+     496024
+    ]
+   ],
+   "jp": "」に入りますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180ac0",
+   "offset": 1575616,
+   "ptr": [
+    [
+     494404,
+     494420
+    ],
+    [
+     494544,
+     494560
+    ],
+    [
+     494684,
+     494700
+    ],
+    [
+     494824,
+     494840
+    ],
+    [
+     495076,
+     495092
+    ],
+    [
+     496052,
+     496060
+    ]
+   ],
+   "jp": "は　い",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180acc",
+   "offset": 1575628,
+   "ptr": [
+    [
+     494432,
+     494448
+    ],
+    [
+     494572,
+     494588
+    ],
+    [
+     494712,
+     494728
+    ],
+    [
+     494852,
+     494868
+    ],
+    [
+     495104,
+     495120
+    ],
+    [
+     496068,
+     496076
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180ad8",
+   "offset": 1575640,
+   "ptr": [
+    [
+     494516,
+     494532
+    ]
+   ],
+   "jp": "ワールドマップに戻りますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180b04",
+   "offset": 1575684,
+   "ptr": [
+    [
+     494656,
+     494672
+    ]
+   ],
+   "jp": "イベントへ進みますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180b28",
+   "offset": 1575720,
+   "ptr": [
+    [
+     494796,
+     494812
+    ]
+   ],
+   "jp": "バトルへ進みますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180b48",
+   "offset": 1575752,
+   "ptr": [
+    [
+     494968,
+     494988
+    ]
+   ],
+   "jp": "を使用しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180b64",
+   "offset": 1575780,
+   "ptr": [
+    [
+     495000,
+     495020
+    ]
+   ],
+   "jp": "所持数(",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180b70",
+   "offset": 1575792,
+   "ptr": [
+    [
+     495040,
+     495064
+    ]
+   ],
+   "jp": ")",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180b74",
+   "offset": 1575796,
+   "ptr": [
+    [
+     495160,
+     495168
+    ]
+   ],
+   "jp": "HP,MP,状態異常が回復しました",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180ba0",
+   "offset": 1575840,
+   "ptr": [
+    [
+     495172,
+     495180
+    ]
+   ],
+   "jp": "今は通行できません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180bc0",
+   "offset": 1575872,
+   "ptr": [
+    [
+     495184,
+     495192
+    ]
+   ],
+   "jp": "「毒の沼地」は通行できません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180bf0",
+   "offset": 1575920,
+   "ptr": [
+    [
+     495196,
+     495204
+    ]
+   ],
+   "jp": "「凍った道」は通行できません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180c20",
+   "offset": 1575968,
+   "ptr": [
+    [
+     495208,
+     495216
+    ]
+   ],
+   "jp": "「炎の道」は通行できません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180c4c",
+   "offset": 1576012,
+   "ptr": [
+    [
+     495220,
+     495228
+    ]
+   ],
+   "jp": "「電気が流れる道」は通行できません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180c84",
+   "offset": 1576068,
+   "ptr": [
+    [
+     495288,
+     495308
+    ]
+   ],
+   "jp": "を持っていません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180ca0",
+   "offset": 1576096,
+   "ptr": [
+    [
+     496248,
+     496264
+    ]
+   ],
+   "jp": "やめる",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180cac",
+   "offset": 1576108,
+   "ptr": [
+    [
+     496344,
+     496352
+    ]
+   ],
+   "jp": " ",
+   "en": "",
+   "box": "system",
+   "status": "data"
+  },
+  {
+   "id": "system_180de0",
+   "offset": 1576416,
+   "ptr": [
+    [
+     533556,
+     533564
+    ]
+   ],
+   "jp": "？？？？？？？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180e20",
+   "offset": 1576480,
+   "ptr": [
+    [
+     545568,
+     545584
+    ]
+   ],
+   "jp": "音声再生",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180eb0",
+   "offset": 1576624,
+   "ptr": [
+    [
+     578624,
+     578660
+    ],
+    [
+     578652,
+     578660
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "box": "system",
+   "status": "data"
+  },
+  {
+   "id": "system_180eb4",
+   "offset": 1576628,
+   "ptr": [
+    [
+     578976,
+     578980
+    ]
+   ],
+   "jp": "？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180f60",
+   "offset": 1576800,
+   "ptr": [
+    [
+     597464,
+     597476
+    ]
+   ],
+   "jp": "エラーの愛情度が上がった！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180f8c",
+   "offset": 1576844,
+   "ptr": [
+    [
+     597488,
+     597496
+    ]
+   ],
+   "jp": "レインの愛情度が上がった！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180fb8",
+   "offset": 1576888,
+   "ptr": [
+    [
+     597556,
+     597564
+    ]
+   ],
+   "jp": "ファルシアの愛情度が上がった！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_180fe8",
+   "offset": 1576936,
+   "ptr": [
+    [
+     597568,
+     597576
+    ]
+   ],
+   "jp": "薫華の愛情度が上がった！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181010",
+   "offset": 1576976,
+   "ptr": [
+    [
+     597580,
+     597588
+    ]
+   ],
+   "jp": "パニーニャの愛情度が上がった！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181040",
+   "offset": 1577024,
+   "ptr": [
+    [
+     597516,
+     597592
+    ]
+   ],
+   "jp": "二人の愛情度が上がった！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181198",
+   "offset": 1577368,
+   "ptr": [
+    [
+     618136,
+     618144
+    ]
+   ],
+   "jp": "状態確認・装備変更を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1811cc",
+   "offset": 1577420,
+   "ptr": [
+    [
+     618148,
+     618156
+    ]
+   ],
+   "jp": "道具の使用と確認を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1811fc",
+   "offset": 1577468,
+   "ptr": [
+    [
+     618160,
+     618168
+    ]
+   ],
+   "jp": "装備変更を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181220",
+   "offset": 1577504,
+   "ptr": [
+    [
+     618172,
+     618180
+    ]
+   ],
+   "jp": "スキルの使用と確認を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181254",
+   "offset": 1577556,
+   "ptr": [
+    [
+     618184,
+     618192
+    ]
+   ],
+   "jp": "ロールの変更を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18127c",
+   "offset": 1577596,
+   "ptr": [
+    [
+     618196,
+     618204
+    ]
+   ],
+   "jp": "クエストの確認を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1812a8",
+   "offset": 1577640,
+   "ptr": [
+    [
+     618208,
+     618216
+    ]
+   ],
+   "jp": "モンスター図鑑の確認及び[n]イラスト、エンディング鑑賞を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18130c",
+   "offset": 1577740,
+   "ptr": [
+    [
+     618220,
+     618228
+    ]
+   ],
+   "jp": "セーブを行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18132c",
+   "offset": 1577772,
+   "ptr": [
+    [
+     618232,
+     618236
+    ]
+   ],
+   "jp": "各種設定の変更を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181358",
+   "offset": 1577816,
+   "ptr": [
+    [
+     618248,
+     618256
+    ]
+   ],
+   "jp": "ロードを行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181378",
+   "offset": 1577848,
+   "ptr": [
+    [
+     618260,
+     618268
+    ]
+   ],
+   "jp": "宿に泊まって休息します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1813a0",
+   "offset": 1577888,
+   "ptr": [
+    [
+     618272,
+     618280
+    ]
+   ],
+   "jp": "アイテムとインナーの売買・合成を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1813e4",
+   "offset": 1577956,
+   "ptr": [
+    [
+     618284,
+     618292
+    ]
+   ],
+   "jp": "①器の強化を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18140c",
+   "offset": 1577996,
+   "ptr": [
+    [
+     618296,
+     618304
+    ]
+   ],
+   "jp": "クエストの受注・報告を行います。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181440",
+   "offset": 1578048,
+   "ptr": [
+    [
+     618308,
+     618312
+    ]
+   ],
+   "jp": "街の人たちと交流します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181468",
+   "offset": 1578088,
+   "ptr": [
+    [
+     618428,
+     618444
+    ]
+   ],
+   "jp": "キャラクターを選択してください。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18149c",
+   "offset": 1578140,
+   "ptr": [
+    [
+     632920,
+     632940
+    ]
+   ],
+   "jp": "Gで宿に泊まりますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1814bc",
+   "offset": 1578172,
+   "ptr": [
+    [
+     632840,
+     632848
+    ]
+   ],
+   "jp": "は　い",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1814c8",
+   "offset": 1578184,
+   "ptr": [
+    [
+     632844,
+     632852
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1814d4",
+   "offset": 1578196,
+   "ptr": [
+    [
+     633084,
+     633100
+    ]
+   ],
+   "jp": "終了してもよろしいですか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1814fc",
+   "offset": 1578236,
+   "ptr": [
+    [
+     633188,
+     633196
+    ]
+   ],
+   "jp": "宿泊費が足りません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18151c",
+   "offset": 1578268,
+   "ptr": [
+    [
+     633044,
+     633200
+    ]
+   ],
+   "jp": "バトルの準備をしてください",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1815d8",
+   "offset": 1578456,
+   "ptr": [
+    [
+     647112,
+     647140
+    ],
+    [
+     650320,
+     650348
+    ]
+   ],
+   "jp": "メニュー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1815e8",
+   "offset": 1578472,
+   "ptr": [
+    [
+     647296,
+     647320
+    ]
+   ],
+   "jp": "形状変更",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1815f8",
+   "offset": 1578488,
+   "ptr": [
+    [
+     647448,
+     647472
+    ]
+   ],
+   "jp": "インナー変更",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18160c",
+   "offset": 1578508,
+   "ptr": [
+    [
+     647596,
+     647620
+    ]
+   ],
+   "jp": "①器スキル",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18161c",
+   "offset": 1578524,
+   "ptr": [
+    [
+     647728,
+     647752
+    ],
+    [
+     648796,
+     648824
+    ]
+   ],
+   "jp": "ロール変更",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18162c",
+   "offset": 1578540,
+   "ptr": [
+    [
+     647868,
+     647892
+    ],
+    [
+     648060,
+     648088
+    ],
+    [
+     648260,
+     648288
+    ],
+    [
+     648460,
+     648488
+    ],
+    [
+     648940,
+     648968
+    ],
+    [
+     649728,
+     649752
+    ],
+    [
+     650036,
+     650060
+    ],
+    [
+     651088,
+     651112
+    ],
+    [
+     651396,
+     651420
+    ]
+   ],
+   "jp": "キャラクター変更",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181648",
+   "offset": 1578568,
+   "ptr": [
+    [
+     648656,
+     648684
+    ]
+   ],
+   "jp": "スキル確認",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181658",
+   "offset": 1578584,
+   "ptr": [
+    [
+     649152,
+     649164
+    ]
+   ],
+   "jp": "回転",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181664",
+   "offset": 1578596,
+   "ptr": [
+    [
+     649308,
+     649324
+    ]
+   ],
+   "jp": "＋",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181668",
+   "offset": 1578600,
+   "ptr": [
+    [
+     649448,
+     649472
+    ]
+   ],
+   "jp": "拡縮",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181670",
+   "offset": 1578608,
+   "ptr": [
+    [
+     649584,
+     649608
+    ]
+   ],
+   "jp": "移動",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181678",
+   "offset": 1578616,
+   "ptr": [
+    [
+     649896,
+     649916
+    ]
+   ],
+   "jp": "揺れ確認",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181688",
+   "offset": 1578632,
+   "ptr": [
+    [
+     650484,
+     650512
+    ]
+   ],
+   "jp": "報酬・条件",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181698",
+   "offset": 1578648,
+   "ptr": [
+    [
+     650624,
+     650652
+    ]
+   ],
+   "jp": "依頼内容",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1816a8",
+   "offset": 1578664,
+   "ptr": [
+    [
+     650808,
+     650832
+    ]
+   ],
+   "jp": "ステータス",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1816b8",
+   "offset": 1578680,
+   "ptr": [
+    [
+     650956,
+     650976
+    ],
+    [
+     651256,
+     651276
+    ]
+   ],
+   "jp": "強化情報",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1816c8",
+   "offset": 1578696,
+   "ptr": [
+    [
+     651528,
+     651556
+    ],
+    [
+     651920,
+     651944
+    ],
+    [
+     652304,
+     652328
+    ]
+   ],
+   "jp": "次へ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1816d0",
+   "offset": 1578704,
+   "ptr": [
+    [
+     651692,
+     651712
+    ]
+   ],
+   "jp": "母親スキル",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1816e0",
+   "offset": 1578720,
+   "ptr": [
+    [
+     651808,
+     651832
+    ],
+    [
+     652192,
+     652216
+    ]
+   ],
+   "jp": "選択",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1816e8",
+   "offset": 1578728,
+   "ptr": [
+    [
+     652076,
+     652096
+    ]
+   ],
+   "jp": "父親スキル",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1816f8",
+   "offset": 1578744,
+   "ptr": [
+    [
+     652460,
+     652480
+    ],
+    [
+     652848,
+     652872
+    ]
+   ],
+   "jp": "戻る",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181700",
+   "offset": 1578752,
+   "ptr": [
+    [
+     652576,
+     652600
+    ]
+   ],
+   "jp": "決定",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181708",
+   "offset": 1578760,
+   "ptr": [
+    [
+     652732,
+     652752
+    ]
+   ],
+   "jp": "詳細",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181710",
+   "offset": 1578768,
+   "ptr": [
+    [
+     653004,
+     653024
+    ]
+   ],
+   "jp": "所持スキル情報",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181728",
+   "offset": 1578792,
+   "ptr": [
+    [
+     653120,
+     653144
+    ],
+    [
+     653392,
+     653416
+    ]
+   ],
+   "jp": "リストに戻る",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18173c",
+   "offset": 1578812,
+   "ptr": [
+    [
+     653276,
+     653296
+    ]
+   ],
+   "jp": "ドロップ情報",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181750",
+   "offset": 1578832,
+   "ptr": [
+    [
+     653524,
+     653552
+    ]
+   ],
+   "jp": "SE再生",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18175c",
+   "offset": 1578844,
+   "ptr": [
+    [
+     653664,
+     653692
+    ]
+   ],
+   "jp": "VOICE再生",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181768",
+   "offset": 1578856,
+   "ptr": [
+    [
+     653804,
+     653832
+    ]
+   ],
+   "jp": "表示",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181770",
+   "offset": 1578864,
+   "ptr": [
+    [
+     653944,
+     653972
+    ]
+   ],
+   "jp": "再生",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1818b0",
+   "offset": 1579184,
+   "ptr": [
+    [
+     688056,
+     688064
+    ]
+   ],
+   "jp": "ロールを変更するキャラクターを選択してください。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1818fc",
+   "offset": 1579260,
+   "ptr": [
+    [
+     688080,
+     688084
+    ]
+   ],
+   "jp": "ロールを選択してください。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181b40",
+   "offset": 1579840,
+   "ptr": [
+    [
+     1539240,
+     1539260
+    ]
+   ],
+   "jp": "エラー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181b50",
+   "offset": 1579856,
+   "ptr": [
+    [
+     740576,
+     740584
+    ]
+   ],
+   "jp": "アガレスト戦記 Mariage",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181b70",
+   "offset": 1579888,
+   "ptr": [
+    [
+     742440,
+     742516
+    ]
+   ],
+   "jp": " ",
+   "en": "",
+   "box": "system",
+   "status": "data"
+  },
+  {
+   "id": "system_181b7c",
+   "offset": 1579900,
+   "ptr": [
+    [
+     750652,
+     750664
+    ]
+   ],
+   "jp": "？？？？？？？？？？？？？？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181bb0",
+   "offset": 1579952,
+   "ptr": [
+    [
+     751612,
+     751628
+    ]
+   ],
+   "jp": "ノーマルエンドルート",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181bd0",
+   "offset": 1579984,
+   "ptr": [
+    [
+     751636,
+     751652
+    ]
+   ],
+   "jp": "真エンドルート",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181be8",
+   "offset": 1580008,
+   "ptr": [
+    [
+     751924,
+     751940
+    ]
+   ],
+   "jp": "母親がファルシア",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181c04",
+   "offset": 1580036,
+   "ptr": [
+    [
+     751948,
+     751964
+    ]
+   ],
+   "jp": "母親が薫華",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181c14",
+   "offset": 1580052,
+   "ptr": [
+    [
+     751972,
+     751988
+    ]
+   ],
+   "jp": "母親がパニーニャ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181cd0",
+   "offset": 1580240,
+   "ptr": [
+    [
+     764996,
+     765012
+    ]
+   ],
+   "jp": "ページ切替",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181ce4",
+   "offset": 1580260,
+   "ptr": [
+    [
+     765032,
+     765048
+    ]
+   ],
+   "jp": "ヘルプ非表示",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181cfc",
+   "offset": 1580284,
+   "ptr": [
+    [
+     765068,
+     765084
+    ]
+   ],
+   "jp": "ズーム",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181d08",
+   "offset": 1580296,
+   "ptr": [
+    [
+     765104,
+     765120
+    ]
+   ],
+   "jp": "移動",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181d14",
+   "offset": 1580308,
+   "ptr": [
+    [
+     765140,
+     765156
+    ]
+   ],
+   "jp": "再生",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181d20",
+   "offset": 1580320,
+   "ptr": [
+    [
+     765176,
+     765192
+    ]
+   ],
+   "jp": "＋",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181d28",
+   "offset": 1580328,
+   "ptr": [
+    [
+     765208,
+     765224
+    ]
+   ],
+   "jp": "高速移動",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181d3c",
+   "offset": 1580348,
+   "ptr": [
+    [
+     768884,
+     768896
+    ]
+   ],
+   "jp": "？？？？？？？？？？？？？？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181e14",
+   "offset": 1580564,
+   "ptr": [
+    [
+     790620,
+     790652
+    ],
+    [
+     810932,
+     810936
+    ]
+   ],
+   "jp": "？？？？？？？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181e30",
+   "offset": 1580592,
+   "ptr": [
+    [
+     791108,
+     791116
+    ]
+   ],
+   "jp": "アルコル",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181e40",
+   "offset": 1580608,
+   "ptr": [
+    [
+     791120,
+     791128
+    ]
+   ],
+   "jp": "うたたねの森",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181e58",
+   "offset": 1580632,
+   "ptr": [
+    [
+     791132,
+     791140
+    ]
+   ],
+   "jp": "ドゥーベ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181e68",
+   "offset": 1580648,
+   "ptr": [
+    [
+     791144,
+     791152
+    ]
+   ],
+   "jp": "奈落の顎",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181e78",
+   "offset": 1580664,
+   "ptr": [
+    [
+     791156,
+     791164
+    ]
+   ],
+   "jp": "ラスタ・バレー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181e90",
+   "offset": 1580688,
+   "ptr": [
+    [
+     791168,
+     791176
+    ]
+   ],
+   "jp": "メラク",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181e9c",
+   "offset": 1580700,
+   "ptr": [
+    [
+     791180,
+     791188
+    ]
+   ],
+   "jp": "メルネ湖沼",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181eb0",
+   "offset": 1580720,
+   "ptr": [
+    [
+     791192,
+     791200
+    ]
+   ],
+   "jp": "ズーラ砂漠",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181ec4",
+   "offset": 1580740,
+   "ptr": [
+    [
+     791204,
+     791212
+    ]
+   ],
+   "jp": "フェクダ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181ed4",
+   "offset": 1580756,
+   "ptr": [
+    [
+     791216,
+     791224
+    ]
+   ],
+   "jp": "ラウエア山",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181ee8",
+   "offset": 1580776,
+   "ptr": [
+    [
+     791228,
+     791236
+    ]
+   ],
+   "jp": "堕ちたる聖域",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181f00",
+   "offset": 1580800,
+   "ptr": [
+    [
+     791240,
+     791248
+    ]
+   ],
+   "jp": "怨望の玉座",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181f14",
+   "offset": 1580820,
+   "ptr": [
+    [
+     791252,
+     791260
+    ]
+   ],
+   "jp": "メグレス",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181f24",
+   "offset": 1580836,
+   "ptr": [
+    [
+     791264,
+     791272
+    ]
+   ],
+   "jp": "虹織の神殿",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181f38",
+   "offset": 1580856,
+   "ptr": [
+    [
+     791276,
+     791284
+    ]
+   ],
+   "jp": "クリーユの森",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181f50",
+   "offset": 1580880,
+   "ptr": [
+    [
+     791288,
+     791296
+    ]
+   ],
+   "jp": "アリオト",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181f60",
+   "offset": 1580896,
+   "ptr": [
+    [
+     791300,
+     791308
+    ]
+   ],
+   "jp": "ゲデヒト台地",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181f78",
+   "offset": 1580920,
+   "ptr": [
+    [
+     791312,
+     791320
+    ]
+   ],
+   "jp": "ベルデ岩洞",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181f8c",
+   "offset": 1580940,
+   "ptr": [
+    [
+     791324,
+     791332
+    ]
+   ],
+   "jp": "ミザール",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181f9c",
+   "offset": 1580956,
+   "ptr": [
+    [
+     791336,
+     791344
+    ]
+   ],
+   "jp": "槍氷連峰",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181fac",
+   "offset": 1580972,
+   "ptr": [
+    [
+     791348,
+     791356
+    ]
+   ],
+   "jp": "星の岩棚",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181fbc",
+   "offset": 1580988,
+   "ptr": [
+    [
+     791360,
+     791368
+    ]
+   ],
+   "jp": "ゲルシア樹海",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181fd4",
+   "offset": 1581012,
+   "ptr": [
+    [
+     791372,
+     791380
+    ]
+   ],
+   "jp": "ベルトナーシェ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_181fec",
+   "offset": 1581036,
+   "ptr": [
+    [
+     791384,
+     791392
+    ]
+   ],
+   "jp": "賢しき愚者の塔",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182004",
+   "offset": 1581060,
+   "ptr": [
+    [
+     791396,
+     791404
+    ]
+   ],
+   "jp": "嘆きのゆりかご",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18201c",
+   "offset": 1581084,
+   "ptr": [
+    [
+     791408,
+     791416
+    ]
+   ],
+   "jp": "虹の尖塔",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18202c",
+   "offset": 1581100,
+   "ptr": [
+    [
+     791080,
+     791420
+    ]
+   ],
+   "jp": "？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182038",
+   "offset": 1581112,
+   "ptr": [
+    [
+     810844,
+     810848
+    ]
+   ],
+   "jp": "条件なし",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182048",
+   "offset": 1581128,
+   "ptr": [
+    [
+     810852,
+     810860
+    ]
+   ],
+   "jp": "地属性の攻撃で撃破する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18206c",
+   "offset": 1581164,
+   "ptr": [
+    [
+     810864,
+     810868
+    ]
+   ],
+   "jp": "水属性の攻撃で撃破する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182090",
+   "offset": 1581200,
+   "ptr": [
+    [
+     810876,
+     810884
+    ]
+   ],
+   "jp": "火属性の攻撃で撃破する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1820b4",
+   "offset": 1581236,
+   "ptr": [
+    [
+     810888,
+     810892
+    ]
+   ],
+   "jp": "風属性の攻撃で撃破する",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182260",
+   "offset": 1581664,
+   "ptr": [
+    [
+     818808,
+     818816
+    ]
+   ],
+   "jp": "一度見たエンディングを再生します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182298",
+   "offset": 1581720,
+   "ptr": [
+    [
+     818848,
+     818856
+    ]
+   ],
+   "jp": "一度見たイラストを閲覧します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1822c8",
+   "offset": 1581768,
+   "ptr": [
+    [
+     818836,
+     818860
+    ]
+   ],
+   "jp": "モンスターの詳細を確認します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1822f8",
+   "offset": 1581816,
+   "ptr": [
+    [
+     1546936,
+     1546940
+    ],
+    [
+     1548264,
+     1548268
+    ]
+   ],
+   "jp": "エラー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182304",
+   "offset": 1581828,
+   "ptr": [
+    [
+     1546980,
+     1547012
+    ],
+    [
+     1548300,
+     1548328
+    ]
+   ],
+   "jp": "ゆっくり休む",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182318",
+   "offset": 1581848,
+   "ptr": [
+    [
+     1546968,
+     1546976
+    ],
+    [
+     1548308,
+     1548336
+    ]
+   ],
+   "jp": "と話す",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1823d4",
+   "offset": 1582036,
+   "ptr": [
+    [
+     841452,
+     841476
+    ]
+   ],
+   "jp": "インストールデータの読み込みに失敗しました。[lf]オプションのインストールデータ使用をオフに[lf]します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182464",
+   "offset": 1582180,
+   "ptr": [
+    [
+     841732,
+     841760
+    ]
+   ],
+   "jp": "すでにインストールデータがあります。[n]上書きしますか？[n]は　い[n]いいえ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1824cc",
+   "offset": 1582284,
+   "ptr": [
+    [
+     841872,
+     841884
+    ]
+   ],
+   "jp": "インストールが中断されました。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1824fc",
+   "offset": 1582332,
+   "ptr": [
+    [
+     842060,
+     842080
+    ]
+   ],
+   "jp": "アガレスト戦記 Mariage",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18251c",
+   "offset": 1582364,
+   "ptr": [
+    [
+     842084,
+     842104
+    ]
+   ],
+   "jp": "インストールデータ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182538",
+   "offset": 1582392,
+   "ptr": [
+    [
+     842108,
+     842128
+    ]
+   ],
+   "jp": "アガレスト戦記 Mariage の インストールデータです",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182580",
+   "offset": 1582464,
+   "ptr": [
+    [
+     853580,
+     853600
+    ]
+   ],
+   "jp": "ワールドマップに戻りますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1825ac",
+   "offset": 1582508,
+   "ptr": [
+    [
+     853604,
+     853624
+    ]
+   ],
+   "jp": "は　い",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1825b8",
+   "offset": 1582520,
+   "ptr": [
+    [
+     853628,
+     853648
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1825c4",
+   "offset": 1582532,
+   "ptr": [
+    [
+     854552,
+     854564
+    ]
+   ],
+   "jp": "L1",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1825c8",
+   "offset": 1582536,
+   "ptr": [
+    [
+     854856,
+     854868
+    ]
+   ],
+   "jp": "R1",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1825d0",
+   "offset": 1582544,
+   "ptr": [
+    [
+     859800,
+     859808
+    ]
+   ],
+   "jp": "BGMの音量を設定します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1825f4",
+   "offset": 1582580,
+   "ptr": [
+    [
+     859812,
+     859820
+    ]
+   ],
+   "jp": "SEの音量を設定します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182618",
+   "offset": 1582616,
+   "ptr": [
+    [
+     859824,
+     859832
+    ]
+   ],
+   "jp": "VOICEの音量を設定します。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182640",
+   "offset": 1582656,
+   "ptr": [
+    [
+     859844,
+     859852
+    ]
+   ],
+   "jp": "初心者向けの難易度です。[n]敵が弱く設定されます。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18268c",
+   "offset": 1582732,
+   "ptr": [
+    [
+     859864,
+     859872
+    ]
+   ],
+   "jp": "通常の難易度です。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1826ac",
+   "offset": 1582764,
+   "ptr": [
+    [
+     859860,
+     859880
+    ]
+   ],
+   "jp": "上級者向けの難易度です。[n]敵が強く設定されます。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1826f8",
+   "offset": 1582840,
+   "ptr": [
+    [
+     859892,
+     859900
+    ]
+   ],
+   "jp": "インストールデータを無効にします。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182730",
+   "offset": 1582896,
+   "ptr": [
+    [
+     859888,
+     859904
+    ]
+   ],
+   "jp": "インストールデータを有効にします。[n]インストールデータがある場合、読み込み速度が上がります。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1827c0",
+   "offset": 1583040,
+   "ptr": [
+    [
+     894720,
+     894728
+    ]
+   ],
+   "jp": "行動番号不正",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1827d4",
+   "offset": 1583060,
+   "ptr": [
+    [
+     896788,
+     896792
+    ]
+   ],
+   "jp": "？？？？？？？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1827f0",
+   "offset": 1583088,
+   "ptr": [
+    [
+     898648,
+     898656
+    ]
+   ],
+   "jp": "満たしています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182808",
+   "offset": 1583112,
+   "ptr": [
+    [
+     898640,
+     898740
+    ]
+   ],
+   "jp": "不足しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182820",
+   "offset": 1583136,
+   "ptr": [
+    [
+     901216,
+     901232
+    ]
+   ],
+   "jp": "強化しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182838",
+   "offset": 1583160,
+   "ptr": [
+    [
+     901244,
+     901260
+    ]
+   ],
+   "jp": "は　い",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182844",
+   "offset": 1583172,
+   "ptr": [
+    [
+     901272,
+     901288
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182850",
+   "offset": 1583184,
+   "ptr": [
+    [
+     901332,
+     901340
+    ]
+   ],
+   "jp": "強化済みです",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182868",
+   "offset": 1583208,
+   "ptr": [
+    [
+     901344,
+     901352
+    ]
+   ],
+   "jp": "経路が到達していません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18288c",
+   "offset": 1583244,
+   "ptr": [
+    [
+     901356,
+     901364
+    ]
+   ],
+   "jp": "素材が不足しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1828b0",
+   "offset": 1583280,
+   "ptr": [
+    [
+     901372,
+     901384
+    ]
+   ],
+   "jp": "好感度が不足しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1828d4",
+   "offset": 1583316,
+   "ptr": [
+    [
+     901412,
+     901420
+    ]
+   ],
+   "jp": "ファルシアの好感度が不足しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18290c",
+   "offset": 1583372,
+   "ptr": [
+    [
+     901424,
+     901432
+    ]
+   ],
+   "jp": "薫華の好感度が不足しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18293c",
+   "offset": 1583420,
+   "ptr": [
+    [
+     901436,
+     901444
+    ]
+   ],
+   "jp": "パニーニャの好感度が不足しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182974",
+   "offset": 1583476,
+   "ptr": [
+    [
+     901448,
+     901456
+    ]
+   ],
+   "jp": "ジオレットの好感度が不足しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1829ac",
+   "offset": 1583532,
+   "ptr": [
+    [
+     901460,
+     901468
+    ]
+   ],
+   "jp": "彩華の好感度が不足しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1829dc",
+   "offset": 1583580,
+   "ptr": [
+    [
+     901472,
+     901476
+    ]
+   ],
+   "jp": "ピアディナの好感度が不足しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182a14",
+   "offset": 1583636,
+   "ptr": [
+    [
+     901488,
+     901496
+    ]
+   ],
+   "jp": "所持金が不足しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182a3c",
+   "offset": 1583676,
+   "ptr": [
+    [
+     901512,
+     901532
+    ],
+    [
+     901824,
+     901844
+    ],
+    [
+     902136,
+     902156
+    ],
+    [
+     902448,
+     902468
+    ]
+   ],
+   "jp": "「",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182a40",
+   "offset": 1583680,
+   "ptr": [
+    [
+     901516,
+     901540
+    ],
+    [
+     901828,
+     901852
+    ],
+    [
+     902140,
+     902164
+    ],
+    [
+     902452,
+     902476
+    ]
+   ],
+   "jp": "」の効果により",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182a58",
+   "offset": 1583704,
+   "ptr": [
+    [
+     901776,
+     901792
+    ]
+   ],
+   "jp": "「毒の沼地」が通行可能になった！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182a8c",
+   "offset": 1583756,
+   "ptr": [
+    [
+     902088,
+     902104
+    ]
+   ],
+   "jp": "「炎の道」が通行可能になった！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182abc",
+   "offset": 1583804,
+   "ptr": [
+    [
+     902400,
+     902416
+    ]
+   ],
+   "jp": "「凍った道」が通行可能になった！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182af0",
+   "offset": 1583856,
+   "ptr": [
+    [
+     902712,
+     902728
+    ]
+   ],
+   "jp": "「電気が流れる道」が通行可能になった！",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182c20",
+   "offset": 1584160,
+   "ptr": [
+    [
+     909164,
+     909168
+    ],
+    [
+     911324,
+     911332
+    ],
+    [
+     911720,
+     911740
+    ]
+   ],
+   "jp": "？？？？？？？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182c3c",
+   "offset": 1584188,
+   "ptr": [
+    [
+     909204,
+     909208
+    ]
+   ],
+   "jp": "キュプラ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182c4c",
+   "offset": 1584204,
+   "ptr": [],
+   "jp": "　",
+   "en": "",
+   "box": "system",
+   "status": "data"
+  },
+  {
+   "id": "system_182c50",
+   "offset": 1584208,
+   "ptr": [
+    [
+     909372,
+     909380
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "box": "system",
+   "status": "data"
+  },
+  {
+   "id": "system_182c58",
+   "offset": 1584216,
+   "ptr": [
+    [
+     909368,
+     909384
+    ]
+   ],
+   "jp": "？？？？？？？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182c78",
+   "offset": 1584248,
+   "ptr": [
+    [
+     910040,
+     910048
+    ]
+   ],
+   "jp": "ティタニアの父の身に",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182c98",
+   "offset": 1584280,
+   "ptr": [
+    [
+     910164,
+     910188
+    ]
+   ],
+   "jp": "起きた真実を掴む",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182cb4",
+   "offset": 1584308,
+   "ptr": [
+    [
+     910400,
+     910408
+    ]
+   ],
+   "jp": "毒キノコ駆除",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182cc8",
+   "offset": 1584328,
+   "ptr": [
+    [
+     910580,
+     910588
+    ]
+   ],
+   "jp": "天変地異の調査",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182ce0",
+   "offset": 1584352,
+   "ptr": [
+    [
+     910760,
+     910768
+    ]
+   ],
+   "jp": "強盗団退治",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182cf0",
+   "offset": 1584368,
+   "ptr": [
+    [
+     910940,
+     910948
+    ]
+   ],
+   "jp": "貯水池警備",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182d00",
+   "offset": 1584384,
+   "ptr": [
+    [
+     911144,
+     911152
+    ]
+   ],
+   "jp": "冒険者捜索",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182d10",
+   "offset": 1584400,
+   "ptr": [
+    [
+     911376,
+     911384
+    ]
+   ],
+   "jp": "モンスター討伐",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182d28",
+   "offset": 1584424,
+   "ptr": [
+    [
+     911388,
+     911392
+    ]
+   ],
+   "jp": "アイテム納品",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182d3c",
+   "offset": 1584444,
+   "ptr": [
+    [
+     914708,
+     914724
+    ]
+   ],
+   "jp": "報酬金",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182d48",
+   "offset": 1584456,
+   "ptr": [
+    [
+     920432,
+     920452
+    ],
+    [
+     920588,
+     920608
+    ],
+    [
+     920744,
+     920764
+    ],
+    [
+     920888,
+     920908
+    ],
+    [
+     920964,
+     920984
+    ],
+    [
+     921068,
+     921088
+    ],
+    [
+     921144,
+     921164
+    ],
+    [
+     921244,
+     921264
+    ]
+   ],
+   "jp": "「",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182d4c",
+   "offset": 1584460,
+   "ptr": [
+    [
+     920436,
+     920460
+    ]
+   ],
+   "jp": "」を受注しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182d68",
+   "offset": 1584488,
+   "ptr": [
+    [
+     920472,
+     920488
+    ],
+    [
+     920628,
+     920644
+    ],
+    [
+     920784,
+     920800
+    ]
+   ],
+   "jp": "は　い",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182d74",
+   "offset": 1584500,
+   "ptr": [
+    [
+     920500,
+     920516
+    ],
+    [
+     920656,
+     920672
+    ],
+    [
+     920812,
+     920828
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182d80",
+   "offset": 1584512,
+   "ptr": [
+    [
+     920592,
+     920616
+    ]
+   ],
+   "jp": "」を解除しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182d9c",
+   "offset": 1584540,
+   "ptr": [
+    [
+     920748,
+     920772
+    ]
+   ],
+   "jp": "」を報告しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182db8",
+   "offset": 1584568,
+   "ptr": [
+    [
+     920892,
+     920916
+    ]
+   ],
+   "jp": "」は報告済みです",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182dd4",
+   "offset": 1584596,
+   "ptr": [
+    [
+     920968,
+     920992
+    ]
+   ],
+   "jp": "」は達成しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182df0",
+   "offset": 1584624,
+   "ptr": [
+    [
+     921004,
+     921020
+    ]
+   ],
+   "jp": "報告してください",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182e0c",
+   "offset": 1584652,
+   "ptr": [
+    [
+     921072,
+     921096
+    ]
+   ],
+   "jp": "」は受注していません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182e2c",
+   "offset": 1584684,
+   "ptr": [
+    [
+     921148,
+     921172
+    ]
+   ],
+   "jp": "」は達成していません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182e4c",
+   "offset": 1584716,
+   "ptr": [
+    [
+     921192,
+     921200
+    ]
+   ],
+   "jp": "受注しているクエストはありません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182e80",
+   "offset": 1584768,
+   "ptr": [
+    [
+     921204,
+     921212
+    ]
+   ],
+   "jp": "クエストがありません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182ea4",
+   "offset": 1584804,
+   "ptr": [
+    [
+     921248,
+     921272
+    ]
+   ],
+   "jp": "」は受注中です",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182ebc",
+   "offset": 1584828,
+   "ptr": [
+    [
+     921292,
+     921300
+    ]
+   ],
+   "jp": "これ以上受注できません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182ee0",
+   "offset": 1584864,
+   "ptr": [
+    [
+     921304,
+     921312
+    ]
+   ],
+   "jp": "生意気な自称破滅の魔導人形に報告してください",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182f28",
+   "offset": 1584936,
+   "ptr": [
+    [
+     921316,
+     921320
+    ]
+   ],
+   "jp": "このクエストは取り消せません",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_182fe8",
+   "offset": 1585128,
+   "ptr": [
+    1657288
+   ],
+   "jp": "アガレスト戦記 Mariage",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183008",
+   "offset": 1585160,
+   "ptr": [
+    1657296
+   ],
+   "jp": "システムデータ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183020",
+   "offset": 1585184,
+   "ptr": [
+    1657300
+   ],
+   "jp": "セーブデータ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183034",
+   "offset": 1585204,
+   "ptr": [
+    1657304
+   ],
+   "jp": "クリアデータ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18304c",
+   "offset": 1585228,
+   "ptr": [
+    1657316
+   ],
+   "jp": "１章　虹の剣の勇者と羽衣の乙女たち",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183080",
+   "offset": 1585280,
+   "ptr": [
+    1657320
+   ],
+   "jp": "２章　蜜月の時 ～ひとときの安らぎ～",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1830b8",
+   "offset": 1585336,
+   "ptr": [
+    1657324
+   ],
+   "jp": "３章　希望の虹をかける者",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1830e0",
+   "offset": 1585376,
+   "ptr": [
+    1657336
+   ],
+   "jp": "ワールドマップ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1830f8",
+   "offset": 1585400,
+   "ptr": [
+    1657340
+   ],
+   "jp": "ダンジョンマップ／うたたねの森",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183128",
+   "offset": 1585448,
+   "ptr": [
+    1657344
+   ],
+   "jp": "ダンジョンマップ／奈落の顎",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183150",
+   "offset": 1585488,
+   "ptr": [
+    1657348
+   ],
+   "jp": "ダンジョンマップ／ラスタ・バレー",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183184",
+   "offset": 1585540,
+   "ptr": [
+    1657352
+   ],
+   "jp": "ダンジョンマップ／メルネ湖沼",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1831b0",
+   "offset": 1585584,
+   "ptr": [
+    1657356
+   ],
+   "jp": "ダンジョンマップ／ズーラ砂漠",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1831dc",
+   "offset": 1585628,
+   "ptr": [
+    1657360
+   ],
+   "jp": "ダンジョンマップ／ラウエア山",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183208",
+   "offset": 1585672,
+   "ptr": [
+    1657364
+   ],
+   "jp": "ダンジョンマップ／堕ちたる聖域",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183238",
+   "offset": 1585720,
+   "ptr": [
+    1657368
+   ],
+   "jp": "ダンジョンマップ／怨望の玉座",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183264",
+   "offset": 1585764,
+   "ptr": [
+    1657372
+   ],
+   "jp": "ダンジョンマップ／虹織の神殿",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183290",
+   "offset": 1585808,
+   "ptr": [
+    1657376
+   ],
+   "jp": "ダンジョンマップ／クリーユの森",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1832c0",
+   "offset": 1585856,
+   "ptr": [
+    1657380
+   ],
+   "jp": "ダンジョンマップ／ゲデヒト台地",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1832f0",
+   "offset": 1585904,
+   "ptr": [
+    1657384
+   ],
+   "jp": "ダンジョンマップ／ベルデ岩洞",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18331c",
+   "offset": 1585948,
+   "ptr": [
+    1657388
+   ],
+   "jp": "ダンジョンマップ／槍氷連峰",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183344",
+   "offset": 1585988,
+   "ptr": [
+    1657392
+   ],
+   "jp": "ダンジョンマップ／星の岩棚",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18336c",
+   "offset": 1586028,
+   "ptr": [
+    1657396
+   ],
+   "jp": "ダンジョンマップ／ゲルシア樹海",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18339c",
+   "offset": 1586076,
+   "ptr": [
+    1657400
+   ],
+   "jp": "ダンジョンマップ／賢しき愚者の塔",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1833d0",
+   "offset": 1586128,
+   "ptr": [
+    1657404
+   ],
+   "jp": "ダンジョンマップ／嘆きのゆりかご",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183404",
+   "offset": 1586180,
+   "ptr": [
+    1657408
+   ],
+   "jp": "ダンジョンマップ／虹の尖塔",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18342c",
+   "offset": 1586220,
+   "ptr": [
+    1657420
+   ],
+   "jp": "街／アルコル",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183440",
+   "offset": 1586240,
+   "ptr": [
+    1657424
+   ],
+   "jp": "街／ドゥーベ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183454",
+   "offset": 1586260,
+   "ptr": [
+    1657428
+   ],
+   "jp": "街／メラク",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183464",
+   "offset": 1586276,
+   "ptr": [
+    1657432
+   ],
+   "jp": "街／フェクダ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183478",
+   "offset": 1586296,
+   "ptr": [
+    1657436
+   ],
+   "jp": "街／メグレス",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_18348c",
+   "offset": 1586316,
+   "ptr": [
+    1657440
+   ],
+   "jp": "街／アリオト",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1834a0",
+   "offset": 1586336,
+   "ptr": [
+    1657444
+   ],
+   "jp": "街／ミザール",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1834b4",
+   "offset": 1586356,
+   "ptr": [
+    1657448
+   ],
+   "jp": "街／ベルトナーシェ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1834d0",
+   "offset": 1586384,
+   "ptr": [
+    1657460
+   ],
+   "jp": "♥",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1834d4",
+   "offset": 1586388,
+   "ptr": [
+    1657464
+   ],
+   "jp": "♥♥",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1834dc",
+   "offset": 1586396,
+   "ptr": [
+    1657468
+   ],
+   "jp": "♥♥♥",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1834e8",
+   "offset": 1586408,
+   "ptr": [
+    1657472
+   ],
+   "jp": "♥♥♥♥",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1834f8",
+   "offset": 1586424,
+   "ptr": [
+    1657496
+   ],
+   "jp": "ジオレット　～ぎゅーっと幸せ～",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183528",
+   "offset": 1586472,
+   "ptr": [
+    1657500
+   ],
+   "jp": "彩華　～当たり前の幸せ～",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183550",
+   "offset": 1586512,
+   "ptr": [
+    1657504
+   ],
+   "jp": "ピアディナ　～てんこ盛りの幸せ～",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183584",
+   "offset": 1586564,
+   "ptr": [
+    1657508
+   ],
+   "jp": "ジオレット　～明るく笑って～",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1835b0",
+   "offset": 1586608,
+   "ptr": [
+    1657512
+   ],
+   "jp": "彩華　～心を踊らせ～",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1835d0",
+   "offset": 1586640,
+   "ptr": [
+    1657516
+   ],
+   "jp": "ピアディナ　～ずっと一緒に～",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1835fc",
+   "offset": 1586684,
+   "ptr": [
+    1657520
+   ],
+   "jp": "みんなで♥マリアージュ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183620",
+   "offset": 1586720,
+   "ptr": [
+    1657524
+   ],
+   "jp": "みんなで♥マリアージュ？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183648",
+   "offset": 1586760,
+   "ptr": [
+    [
+     924016,
+     924040
+    ],
+    1657532
+   ],
+   "jp": "記録メディアを調べています。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183674",
+   "offset": 1586804,
+   "ptr": [
+    1657536
+   ],
+   "jp": "このままゲームを開始しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1836a4",
+   "offset": 1586852,
+   "ptr": [
+    1657540
+   ],
+   "jp": "記録メディアが差し込まれていません。[lf]データを保存するには320KB以上の[lf]空き容量が必要です。[lf][lf]このままゲームを開始しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183758",
+   "offset": 1587032,
+   "ptr": [
+    1657544
+   ],
+   "jp": "[lf]データを保存するには320KB以上の[lf]空き容量が必要です。[lf][lf]このままゲームを開始しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1837d4",
+   "offset": 1587156,
+   "ptr": [
+    1657548
+   ],
+   "jp": "記録メディアの空き容量が不足しています。[lf]データを保存するには320KB以上の[lf]空き容量が必要です。[lf]不要なセーブデータを削除しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183894",
+   "offset": 1587348,
+   "ptr": [
+    1657552
+   ],
+   "jp": "データを保存するには320KB以上の[lf]空き容量が必要です。[lf]不要なセーブデータを削除しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183914",
+   "offset": 1587476,
+   "ptr": [
+    1657556
+   ],
+   "jp": "クリアデータを保存するには320KB以上の[lf]空き容量が必要です。[lf]不要なセーブデータを削除しますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_1839a0",
+   "offset": 1587616,
+   "ptr": [
+    1657560
+   ],
+   "jp": "クリアデータをセーブしておくと、[lf]「ＮＥＷ　ＧＡＭＥ」を選んだ時に[lf]データの一部を引き継いだ状態で[lf]ゲームを開始する事ができます。[lf][lf]クリアデータをセーブしますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183a90",
+   "offset": 1587856,
+   "ptr": [
+    1657564
+   ],
+   "jp": "記録メディアにクリアデータ[lf]が見つかりました。[lf]クリアデータをロードすると、[lf]データの一部を引き継いだ状態で[lf]ゲームを開始する事ができます。[lf][lf]クリアデータをロードしますか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183b8c",
+   "offset": 1588108,
+   "ptr": [
+    1657568
+   ],
+   "jp": "このデータはクリアデータです。[lf]セーブデータを選択してください。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183bec",
+   "offset": 1588204,
+   "ptr": [
+    1657572
+   ],
+   "jp": "ロードに失敗しました。[lf]古い形式のセーブデータです。",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183c48",
+   "offset": 1588296,
+   "ptr": [
+    [
+     923876,
+     923896
+    ]
+   ],
+   "jp": "セーブしますか？[n]は　い[n]いいえ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183ca0",
+   "offset": 1588384,
+   "ptr": [
+    [
+     930548,
+     930564
+    ]
+   ],
+   "jp": "クリア回数 %d回",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183cb8",
+   "offset": 1588408,
+   "ptr": [
+    [
+     930988,
+     931008
+    ],
+    [
+     930996,
+     931008
+    ]
+   ],
+   "jp": "%sと%s%s",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183cc4",
+   "offset": 1588420,
+   "ptr": [
+    [
+     931124,
+     931136
+    ]
+   ],
+   "jp": "%sの旅立ち",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183cd4",
+   "offset": 1588436,
+   "ptr": [
+    [
+     931308,
+     931320
+    ]
+   ],
+   "jp": "%s Lv%d　所持金 %dG",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183cec",
+   "offset": 1588460,
+   "ptr": [
+    [
+     931444,
+     931524
+    ]
+   ],
+   "jp": "プレイ時間 %3d:%02d:%02d",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183db0",
+   "offset": 1588656,
+   "ptr": [
+    [
+     939348,
+     939352
+    ]
+   ],
+   "jp": "？？？？？？？？？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183df8",
+   "offset": 1588728,
+   "ptr": [
+    [
+     968040,
+     968044
+    ]
+   ],
+   "jp": "両親から子供に継承させるスキルを[n]選択して下さい",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183e44",
+   "offset": 1588804,
+   "ptr": [
+    [
+     968084,
+     968100
+    ]
+   ],
+   "jp": "父親から継承可能なスキルが残っていますが",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183e84",
+   "offset": 1588868,
+   "ptr": [
+    [
+     968112,
+     968128
+    ],
+    [
+     968284,
+     968300
+    ],
+    [
+     968456,
+     968472
+    ],
+    [
+     968772,
+     968788
+    ]
+   ],
+   "jp": "よろしいですか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183ea0",
+   "offset": 1588896,
+   "ptr": [
+    [
+     968140,
+     968156
+    ],
+    [
+     968312,
+     968328
+    ],
+    [
+     968484,
+     968500
+    ],
+    [
+     968628,
+     968644
+    ],
+    [
+     968800,
+     968816
+    ]
+   ],
+   "jp": "は　い",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183eac",
+   "offset": 1588908,
+   "ptr": [
+    [
+     968168,
+     968184
+    ],
+    [
+     968340,
+     968356
+    ],
+    [
+     968512,
+     968528
+    ],
+    [
+     968656,
+     968672
+    ],
+    [
+     968828,
+     968844
+    ]
+   ],
+   "jp": "いいえ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183eb8",
+   "offset": 1588920,
+   "ptr": [
+    [
+     968256,
+     968272
+    ]
+   ],
+   "jp": "母親から継承可能なスキルが残っていますが",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183ef8",
+   "offset": 1588984,
+   "ptr": [
+    [
+     968428,
+     968444
+    ]
+   ],
+   "jp": "両親とも継承可能なスキルが残っていますが",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183f38",
+   "offset": 1589048,
+   "ptr": [
+    [
+     968600,
+     968616
+    ]
+   ],
+   "jp": "継承させるスキルは以上でよろしいですか？",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183f78",
+   "offset": 1589112,
+   "ptr": [
+    [
+     968744,
+     968760
+    ]
+   ],
+   "jp": "継承させるスキルがありませんが",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183fa8",
+   "offset": 1589160,
+   "ptr": [
+    [
+     968888,
+     968892
+    ]
+   ],
+   "jp": "ポイントが不足しています",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_183ff0",
+   "offset": 1589232,
+   "ptr": [
+    [
+     988096,
+     988100
+    ]
+   ],
+   "jp": "チュートリアルを終了しますか？[n]は　い[n]いいえ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_184034",
+   "offset": 1589300,
+   "ptr": [
+    [
+     990796,
+     990812
+    ]
+   ],
+   "jp": "　",
+   "en": "",
+   "box": "system",
+   "status": "data"
+  },
+  {
+   "id": "system_184038",
+   "offset": 1589304,
+   "ptr": [
+    [
+     992448,
+     992480
+    ],
+    [
+     992808,
+     992828
+    ]
+   ],
+   "jp": "終了",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_184040",
+   "offset": 1589312,
+   "ptr": [
+    [
+     992680,
+     992696
+    ],
+    [
+     993208,
+     993224
+    ]
+   ],
+   "jp": "戻る",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_184048",
+   "offset": 1589320,
+   "ptr": [
+    [
+     992900,
+     992912
+    ]
+   ],
+   "jp": "次へ",
+   "en": "",
+   "box": "system",
+   "status": "todo"
+  },
+  {
+   "id": "system_184960",
+   "offset": 1591648,
+   "ptr": [
+    [
+     1283824,
+     1283840
+    ],
+    [
+     1284324,
+     1284340
+    ]
+   ],
+   "jp": "、",
+   "en": "",
+   "box": "punctuation",
+   "status": "data"
+  },
+  {
+   "id": "system_184964",
+   "offset": 1591652,
+   "ptr": [
+    [
+     1283856,
+     1283868
+    ],
+    [
+     1284112,
+     1284132
+    ]
+   ],
+   "jp": "・",
+   "en": "",
+   "box": "punctuation",
+   "status": "data"
+  },
+  {
+   "id": "system_184968",
+   "offset": 1591656,
+   "ptr": [
+    [
+     1283892,
+     1283900
+    ]
+   ],
+   "jp": "…",
+   "en": "",
+   "box": "punctuation",
+   "status": "data"
+  },
+  {
+   "id": "system_18496c",
+   "offset": 1591660,
+   "ptr": [
+    [
+     1284348,
+     1284360
+    ]
+   ],
+   "jp": "。",
+   "en": "",
+   "box": "punctuation",
+   "status": "data"
+  },
+  {
+   "id": "system_184970",
+   "offset": 1591664,
+   "ptr": [
+    [
+     1284368,
+     1284380
+    ]
+   ],
+   "jp": "！",
+   "en": "",
+   "box": "punctuation",
+   "status": "data"
+  },
+  {
+   "id": "system_184974",
+   "offset": 1591668,
+   "ptr": [
+    [
+     1284388,
+     1284400
+    ]
+   ],
+   "jp": "？",
+   "en": "",
+   "box": "punctuation",
+   "status": "data"
+  }
+ ]
+}

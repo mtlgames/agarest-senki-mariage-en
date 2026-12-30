@@ -1,0 +1,426 @@
+{
+ "sources": [
+  "00.DAT[409]"
+ ],
+ "pool": 1450,
+ "entries": [
+  {
+   "id": "vm409_0005ac",
+   "offset": 1452,
+   "ptr": [
+    428
+   ],
+   "jp": "さて、次はどこに向かうべきかな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_0005da",
+   "offset": 1498,
+   "ptr": [
+    464
+   ],
+   "jp": "街でいえば、一番近いのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000600",
+   "offset": 1536,
+   "ptr": [
+    472
+   ],
+   "jp": "ミザールでございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000620",
+   "offset": 1568,
+   "ptr": [
+    488
+   ],
+   "jp": "本来の予定では、ミザールから海路で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000654",
+   "offset": 1620,
+   "ptr": [
+    496
+   ],
+   "jp": "ベルトナーシェ、フェクダを経由して",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000688",
+   "offset": 1672,
+   "ptr": [
+    524
+   ],
+   "jp": "魔①の根城たる「堕ちたる聖域」へ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_0006ba",
+   "offset": 1722,
+   "ptr": [
+    532
+   ],
+   "jp": "向かう目算でございましたが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_0006ec",
+   "offset": 1772,
+   "ptr": [
+    592
+   ],
+   "jp": "魔物たちのせいで、定期船も止まって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000720",
+   "offset": 1824,
+   "ptr": [
+    600
+   ],
+   "jp": "しまっているのよねぇ～",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000742",
+   "offset": 1858,
+   "ptr": [
+    660
+   ],
+   "jp": "うーん‥‥‥ボートなら、漕ぐけど？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000776",
+   "offset": 1910,
+   "ptr": [
+    706
+   ],
+   "jp": "ジオたん‥‥‥色々と、無茶すぎ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_0007ae",
+   "offset": 1966,
+   "ptr": [
+    786
+   ],
+   "jp": "いいさ、陸路で行こう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_0007ce",
+   "offset": 1998,
+   "ptr": [
+    794
+   ],
+   "jp": "「宝珠」探しもしなきゃいけないし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000800",
+   "offset": 2048,
+   "ptr": [
+    810
+   ],
+   "jp": "それにまだ、今の俺たちの実力じゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000832",
+   "offset": 2098,
+   "ptr": [
+    818
+   ],
+   "jp": "魔①と戦うのは、早いって思う",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_00085e",
+   "offset": 2142,
+   "ptr": [
+    834
+   ],
+   "jp": "実戦で、修練を積まなくちゃな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_00088a",
+   "offset": 2186,
+   "ptr": [
+    854
+   ],
+   "jp": "いいよ、陸路で行こう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_0008aa",
+   "offset": 2218,
+   "ptr": [
+    862
+   ],
+   "jp": "「宝珠」探しもしなきゃいけないし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_0008dc",
+   "offset": 2268,
+   "ptr": [
+    878
+   ],
+   "jp": "それにまだ、今のあたしたちの実力じゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000914",
+   "offset": 2324,
+   "ptr": [
+    886
+   ],
+   "jp": "魔①と戦うのは、早いって思う",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000940",
+   "offset": 2368,
+   "ptr": [
+    902
+   ],
+   "jp": "実戦で、修練を積まなくっちゃ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_00096c",
+   "offset": 2412,
+   "ptr": [
+    980
+   ],
+   "jp": "ラルクに賛成です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000986",
+   "offset": 2438,
+   "ptr": [
+    988
+   ],
+   "jp": "このあたりにも魔物は多いようですし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_0009ba",
+   "offset": 2490,
+   "ptr": [
+    1008
+   ],
+   "jp": "シエラに賛成です",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_0009d4",
+   "offset": 2516,
+   "ptr": [
+    1016
+   ],
+   "jp": "このあたりにも魔物は多いようですし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000a08",
+   "offset": 2568,
+   "ptr": [
+    1032
+   ],
+   "jp": "始末していくのも大事な務めでしょう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000a3c",
+   "offset": 2620,
+   "ptr": [
+    1102
+   ],
+   "jp": "ふむ、とすると‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000a5c",
+   "offset": 2652,
+   "ptr": [
+    1110
+   ],
+   "jp": "Ａ－ＫＵＭＡよ、道程は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000a82",
+   "offset": 2690,
+   "ptr": [
+    1144
+   ],
+   "jp": "承知しました‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000a9e",
+   "offset": 2718,
+   "ptr": [
+    1200
+   ],
+   "jp": "２パターンございます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000abe",
+   "offset": 2750,
+   "ptr": [
+    1208
+   ],
+   "jp": "最短は「ベルデ岩洞」経由",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000ae4",
+   "offset": 2788,
+   "ptr": [
+    1224
+   ],
+   "jp": "もう一方は「槍氷連峰」を越えます",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000b16",
+   "offset": 2838,
+   "ptr": [
+    1232
+   ],
+   "jp": "雪中行軍が予想されますな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000b3c",
+   "offset": 2876,
+   "ptr": [
+    1292
+   ],
+   "jp": "うう‥‥‥寒いのは苦手なんだけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000b76",
+   "offset": 2934,
+   "ptr": [
+    1362
+   ],
+   "jp": "とりあえず、近い方から当たってみて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000baa",
+   "offset": 2986,
+   "ptr": [
+    1370
+   ],
+   "jp": "最終的なルートを決めることにしようか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000be2",
+   "offset": 3042,
+   "ptr": [
+    1390
+   ],
+   "jp": "とりあえず、近い方から当たってみて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm409_000c16",
+   "offset": 3094,
+   "ptr": [
+    1398
+   ],
+   "jp": "最終的なルートを決めることにしよっか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

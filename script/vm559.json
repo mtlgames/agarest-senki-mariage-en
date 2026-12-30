@@ -1,0 +1,844 @@
+{
+ "sources": [
+  "00.DAT[559]"
+ ],
+ "pool": 4724,
+ "entries": [
+  {
+   "id": "vm559_001276",
+   "offset": 4726,
+   "ptr": [
+    2492
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0012a2",
+   "offset": 4770,
+   "ptr": [
+    2520
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0012d0",
+   "offset": 4816,
+   "ptr": [
+    2548
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0012f6",
+   "offset": 4854,
+   "ptr": [
+    2576
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001324",
+   "offset": 4900,
+   "ptr": [
+    2606
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001352",
+   "offset": 4946,
+   "ptr": [
+    2636
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001378",
+   "offset": 4984,
+   "ptr": [
+    2666
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0013a6",
+   "offset": 5030,
+   "ptr": [
+    2790
+   ],
+   "jp": "ジオレット、散歩にでも行かないか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0013da",
+   "offset": 5082,
+   "ptr": [
+    2818
+   ],
+   "jp": "ジオレット、お散歩に行かない？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001408",
+   "offset": 5128,
+   "ptr": [
+    2842
+   ],
+   "jp": "いいですよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001418",
+   "offset": 5144,
+   "ptr": [
+    2914
+   ],
+   "jp": "気持ちのいい風ですねぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001444",
+   "offset": 5188,
+   "ptr": [
+    2950
+   ],
+   "jp": "こうやって　緑の多いところを歩いてると",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_00147e",
+   "offset": 5246,
+   "ptr": [
+    2958
+   ],
+   "jp": "ゆったりしてていいよな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0014a0",
+   "offset": 5280,
+   "ptr": [
+    2986
+   ],
+   "jp": "こうやって　緑の多いところを歩いてると",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0014da",
+   "offset": 5338,
+   "ptr": [
+    2994
+   ],
+   "jp": "ゆったりしてていいよねえ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001500",
+   "offset": 5376,
+   "ptr": [
+    3028
+   ],
+   "jp": "うん、風の匂いも爽やかです",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001528",
+   "offset": 5416,
+   "ptr": [
+    3064
+   ],
+   "jp": "青葉の頃合いだからな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001550",
+   "offset": 5456,
+   "ptr": [
+    3092
+   ],
+   "jp": "青葉の頃合いだからかも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_00157c",
+   "offset": 5500,
+   "ptr": [
+    3140
+   ],
+   "jp": "‥‥‥ひゃっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001596",
+   "offset": 5526,
+   "ptr": [
+    3176
+   ],
+   "jp": "どうした、ジオレット？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0015b8",
+   "offset": 5560,
+   "ptr": [
+    3204
+   ],
+   "jp": "どうしたの、ジオレット？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0015de",
+   "offset": 5598,
+   "ptr": [
+    3228
+   ],
+   "jp": "背中に、なにかが‥‥‥葉っぱ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_00160c",
+   "offset": 5644,
+   "ptr": [
+    3276
+   ],
+   "jp": "ひうッ！？　もぞって、動いたぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001646",
+   "offset": 5702,
+   "ptr": [
+    3324
+   ],
+   "jp": "それって、もしかして‥‥‥毛虫？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001678",
+   "offset": 5752,
+   "ptr": [
+    3372
+   ],
+   "jp": "ヤだああぁ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001694",
+   "offset": 5780,
+   "ptr": [
+    3420
+   ],
+   "jp": "じ、ジオレット‥‥‥落ち着けっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0016c8",
+   "offset": 5832,
+   "ptr": [
+    3428
+   ],
+   "jp": "暴れたら、とってやれないって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0016fa",
+   "offset": 5882,
+   "ptr": [
+    3456
+   ],
+   "jp": "じ、ジオレット‥‥‥落ち着いて！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_00172e",
+   "offset": 5934,
+   "ptr": [
+    3464
+   ],
+   "jp": "暴れたら、とってあげられないよ～！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001766",
+   "offset": 5990,
+   "ptr": [
+    3512
+   ],
+   "jp": "うえええぇ～んっ！　毛虫ヤだぁ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0017a0",
+   "offset": 6048,
+   "ptr": [
+    3520
+   ],
+   "jp": "こわいっ、こわいよおぉぉ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0017d2",
+   "offset": 6098,
+   "ptr": [
+    3680
+   ],
+   "jp": "木を叩いたらダメだって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0017fa",
+   "offset": 6138,
+   "ptr": [
+    3688
+   ],
+   "jp": "余計に、上から‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_00181a",
+   "offset": 6170,
+   "ptr": [
+    3716
+   ],
+   "jp": "木を叩いたらダメだって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001842",
+   "offset": 6210,
+   "ptr": [
+    3724
+   ],
+   "jp": "余計に、上から‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001862",
+   "offset": 6242,
+   "ptr": [
+    3796
+   ],
+   "jp": "い‥‥‥ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001878",
+   "offset": 6264,
+   "ptr": [
+    3820
+   ],
+   "jp": "イヤあああああぁぁぁぁぁぁぁ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0018b0",
+   "offset": 6320,
+   "ptr": [
+    3888
+   ],
+   "jp": "ほら、全部追い払ったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0018d6",
+   "offset": 6358,
+   "ptr": [
+    3896
+   ],
+   "jp": "泣きやんでくれよ、ジオレット",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001902",
+   "offset": 6402,
+   "ptr": [
+    3924
+   ],
+   "jp": "ほら、全部追い払ったから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001928",
+   "offset": 6440,
+   "ptr": [
+    3932
+   ],
+   "jp": "泣きやんで、ジオレット",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_00194a",
+   "offset": 6474,
+   "ptr": [
+    3956
+   ],
+   "jp": "ひっく、えぐぅ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_00196c",
+   "offset": 6508,
+   "ptr": [
+    3984
+   ],
+   "jp": "（季節がら、木の下を通るのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001998",
+   "offset": 6552,
+   "ptr": [
+    3992
+   ],
+   "jp": "　避けるべきだったな‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0019c4",
+   "offset": 6596,
+   "ptr": [
+    4016
+   ],
+   "jp": "しかし、ジオレットって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_0019e6",
+   "offset": 6630,
+   "ptr": [
+    4024
+   ],
+   "jp": "毛虫が苦手だったんだなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001a0c",
+   "offset": 6668,
+   "ptr": [
+    4044
+   ],
+   "jp": "（季節がら、木の下を通るのは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001a38",
+   "offset": 6712,
+   "ptr": [
+    4052
+   ],
+   "jp": "　避けるべきだったかも‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001a66",
+   "offset": 6758,
+   "ptr": [
+    4076
+   ],
+   "jp": "けど、ジオレットって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001a86",
+   "offset": 6790,
+   "ptr": [
+    4084
+   ],
+   "jp": "毛虫が苦手だったのね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001aa6",
+   "offset": 6822,
+   "ptr": [
+    4108
+   ],
+   "jp": "毛虫だけは‥‥‥ダメなんですぅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001ade",
+   "offset": 6878,
+   "ptr": [
+    4144
+   ],
+   "jp": "ちっちゃい頃、男の子たちに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001b06",
+   "offset": 6918,
+   "ptr": [
+    4152
+   ],
+   "jp": "イジワルされて‥‥‥それ以来、ずっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001b3e",
+   "offset": 6974,
+   "ptr": [
+    4188
+   ],
+   "jp": "そっか‥‥‥よしよし、こわかったよな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001b78",
+   "offset": 7032,
+   "ptr": [
+    4216
+   ],
+   "jp": "そっか‥‥‥よしよし、こわかったよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001bb2",
+   "offset": 7090,
+   "ptr": [
+    4252
+   ],
+   "jp": "勇者さまぁ‥‥‥っ、ふえぇぇ～ん！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001be6",
+   "offset": 7142,
+   "ptr": [
+    4288
+   ],
+   "jp": "ほら、立って？　あっちのベンチまで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001c1a",
+   "offset": 7194,
+   "ptr": [
+    4296
+   ],
+   "jp": "いって、ちょっと休もう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001c3c",
+   "offset": 7228,
+   "ptr": [
+    4320
+   ],
+   "jp": "そしたら後で、ジオレットの好きな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001c6e",
+   "offset": 7278,
+   "ptr": [
+    4328
+   ],
+   "jp": "甘いキャンディ買ってやるからさ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001ca0",
+   "offset": 7328,
+   "ptr": [
+    4356
+   ],
+   "jp": "ほら、立って？　あっちのベンチまで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001cd4",
+   "offset": 7380,
+   "ptr": [
+    4364
+   ],
+   "jp": "いって、ちょっと休もう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001cf6",
+   "offset": 7414,
+   "ptr": [
+    4388
+   ],
+   "jp": "そしたら後で、ジオレットの好きな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001d28",
+   "offset": 7464,
+   "ptr": [
+    4396
+   ],
+   "jp": "甘いキャンディ買ってあげるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001d56",
+   "offset": 7510,
+   "ptr": [
+    4420
+   ],
+   "jp": "はい‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001d6a",
+   "offset": 7530,
+   "ptr": [
+    4468
+   ],
+   "jp": "（女の子‥‥‥っていうよりは、なんだか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001da4",
+   "offset": 7588,
+   "ptr": [
+    4476
+   ],
+   "jp": "　ちっちゃい子の相手してるみたいだけど）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001de2",
+   "offset": 7650,
+   "ptr": [
+    4492
+   ],
+   "jp": "（こういう時のジオレットって、無性に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001e1a",
+   "offset": 7706,
+   "ptr": [
+    4500
+   ],
+   "jp": "　保護欲をそそるんだよなあ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001e4e",
+   "offset": 7758,
+   "ptr": [
+    4520
+   ],
+   "jp": "（あはは‥‥‥なんだか、ちっちゃい子の",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001e88",
+   "offset": 7816,
+   "ptr": [
+    4528
+   ],
+   "jp": "　相手してるみたいだけど‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001eba",
+   "offset": 7866,
+   "ptr": [
+    4544
+   ],
+   "jp": "（こういう時のジオレットって、無性に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001ef2",
+   "offset": 7922,
+   "ptr": [
+    4552
+   ],
+   "jp": "　保護欲をそそるんだよね‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001f24",
+   "offset": 7972,
+   "ptr": [
+    4608
+   ],
+   "jp": "えへへへ♪　勇者さま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001f44",
+   "offset": 8004,
+   "ptr": [
+    4616
+   ],
+   "jp": "キャンディ、すっごく甘いですっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm559_001f76",
+   "offset": 8054,
+   "ptr": [
+    4664
+   ],
+   "jp": "やれやれ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "sources": [
+  "00.DAT[76]"
+ ],
+ "pool": 108,
+ "entries": [
+  {
+   "id": "vm076_00006e",
+   "offset": 110,
+   "ptr": [
+    50
+   ],
+   "jp": "S1_NA_1",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  },
+  {
+   "id": "vm076_000076",
+   "offset": 118,
+   "ptr": [
+    58
+   ],
+   "jp": "「ＯＰナレーション」",
+   "en": "",
+   "box": "notice",
+   "status": "todo"
+  }
+ ]
+}

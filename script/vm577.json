@@ -1,0 +1,778 @@
+{
+ "sources": [
+  "00.DAT[577]"
+ ],
+ "pool": 2456,
+ "entries": [
+  {
+   "id": "vm577_00099a",
+   "offset": 2458,
+   "ptr": [
+    532
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0009c6",
+   "offset": 2502,
+   "ptr": [
+    560
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0009f4",
+   "offset": 2548,
+   "ptr": [
+    588
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000a1a",
+   "offset": 2586,
+   "ptr": [
+    616
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000a48",
+   "offset": 2632,
+   "ptr": [
+    646
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000a76",
+   "offset": 2678,
+   "ptr": [
+    676
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000a9c",
+   "offset": 2716,
+   "ptr": [
+    706
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000aca",
+   "offset": 2762,
+   "ptr": [
+    828
+   ],
+   "jp": "‥‥‥すぅ‥‥‥すぅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000af2",
+   "offset": 2802,
+   "ptr": [
+    844
+   ],
+   "jp": "‥‥‥すぅ‥‥‥すぅ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000b1a",
+   "offset": 2842,
+   "ptr": [
+    860
+   ],
+   "jp": "（‥‥‥ん？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000b30",
+   "offset": 2864,
+   "ptr": [
+    938
+   ],
+   "jp": "わわわっ！？　ピアっ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000b52",
+   "offset": 2898,
+   "ptr": [
+    946
+   ],
+   "jp": "なんで、俺のベッドにいるんだよ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000b8c",
+   "offset": 2956,
+   "ptr": [
+    962
+   ],
+   "jp": "（しかも‥‥‥は、はいていない",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000bba",
+   "offset": 3002,
+   "ptr": [
+    970
+   ],
+   "jp": "　どころか、すっぽんぽ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000be8",
+   "offset": 3048,
+   "ptr": [
+    998
+   ],
+   "jp": "え、ピア‥‥‥いつの間にっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000c16",
+   "offset": 3094,
+   "ptr": [
+    1014
+   ],
+   "jp": "（ていうか、なんで何も着てないの～！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000c54",
+   "offset": 3156,
+   "ptr": [
+    1050
+   ],
+   "jp": "ん‥‥‥勇者くん‥‥‥おはよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000c82",
+   "offset": 3202,
+   "ptr": [
+    1078
+   ],
+   "jp": "ん‥‥‥勇者ちゃん‥‥‥おはよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000cb4",
+   "offset": 3252,
+   "ptr": [
+    1126
+   ],
+   "jp": "おはようじゃないって！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000cd6",
+   "offset": 3286,
+   "ptr": [
+    1134
+   ],
+   "jp": "今は、まだ夜だし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000cf8",
+   "offset": 3320,
+   "ptr": [
+    1158
+   ],
+   "jp": "ていうか、なんでここにいるんだよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000d2c",
+   "offset": 3372,
+   "ptr": [
+    1166
+   ],
+   "jp": "鍵はかけておいて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000d4e",
+   "offset": 3406,
+   "ptr": [
+    1194
+   ],
+   "jp": "おはようじゃないってば！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000d74",
+   "offset": 3444,
+   "ptr": [
+    1202
+   ],
+   "jp": "今は、まだ夜だし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000d96",
+   "offset": 3478,
+   "ptr": [
+    1226
+   ],
+   "jp": "ていうか、なんでここにいるのよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000dc8",
+   "offset": 3528,
+   "ptr": [
+    1234
+   ],
+   "jp": "鍵はかけておいて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000dea",
+   "offset": 3562,
+   "ptr": [
+    1258
+   ],
+   "jp": "ヘアピンあれば‥‥‥勝つる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000e16",
+   "offset": 3606,
+   "ptr": [
+    1306
+   ],
+   "jp": "そういう「芸」は自慢したらダメっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000e4a",
+   "offset": 3658,
+   "ptr": [
+    1334
+   ],
+   "jp": "そういう「芸」は自慢しちゃダメっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000e7e",
+   "offset": 3710,
+   "ptr": [
+    1358
+   ],
+   "jp": "便利なのに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000e98",
+   "offset": 3736,
+   "ptr": [
+    1406
+   ],
+   "jp": "まったく、これじゃ完全に不法侵入だぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000ed2",
+   "offset": 3794,
+   "ptr": [
+    1434
+   ],
+   "jp": "もうっ、これじゃ完全に不法侵入だよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000f0a",
+   "offset": 3850,
+   "ptr": [
+    1458
+   ],
+   "jp": "夜這い‥‥‥って、いったほうが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000f38",
+   "offset": 3896,
+   "ptr": [
+    1466
+   ],
+   "jp": "ロマンティック‥‥‥増し増し？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000f66",
+   "offset": 3942,
+   "ptr": [
+    1526
+   ],
+   "jp": "ロマン増量しても、ダメなものはダメっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000fa0",
+   "offset": 4000,
+   "ptr": [
+    1550
+   ],
+   "jp": "ロマンキャンセル‥‥‥ひどい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_000fd4",
+   "offset": 4052,
+   "ptr": [
+    1586
+   ],
+   "jp": "とにかく、自分の部屋に戻るんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001002",
+   "offset": 4098,
+   "ptr": [
+    1614
+   ],
+   "jp": "とにかく、自分の部屋に戻りなさい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001034",
+   "offset": 4148,
+   "ptr": [
+    1638
+   ],
+   "jp": "どうしても‥‥‥ダメ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001056",
+   "offset": 4182,
+   "ptr": [
+    1698
+   ],
+   "jp": "う‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001066",
+   "offset": 4198,
+   "ptr": [
+    1722
+   ],
+   "jp": "ピア、ずっと‥‥‥お姉さまに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001092",
+   "offset": 4242,
+   "ptr": [
+    1730
+   ],
+   "jp": "抱っこされて、寝てたから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0010c0",
+   "offset": 4288,
+   "ptr": [
+    1754
+   ],
+   "jp": "思い出すと‥‥‥人肌恋しくて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0010f4",
+   "offset": 4340,
+   "ptr": [
+    1790
+   ],
+   "jp": "わかるけど‥‥‥一応、俺は男なんだしさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_00112e",
+   "offset": 4398,
+   "ptr": [
+    1798
+   ],
+   "jp": "そういうのは、やっぱダメなんだよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001160",
+   "offset": 4448,
+   "ptr": [
+    1822
+   ],
+   "jp": "ごめん‥‥‥本当に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001186",
+   "offset": 4486,
+   "ptr": [
+    1846
+   ],
+   "jp": "勇者くん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_00119c",
+   "offset": 4508,
+   "ptr": [
+    1880
+   ],
+   "jp": "とにかく、まずは服を着てくれ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0011c8",
+   "offset": 4552,
+   "ptr": [
+    1888
+   ],
+   "jp": "部屋まで送っていくから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0011ea",
+   "offset": 4586,
+   "ptr": [
+    1912
+   ],
+   "jp": "‥‥‥ん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001200",
+   "offset": 4608,
+   "ptr": [
+    1936
+   ],
+   "jp": "そしたらさ、眠るまでの間",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001226",
+   "offset": 4646,
+   "ptr": [
+    1944
+   ],
+   "jp": "手だけは、つないでてやるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_00124e",
+   "offset": 4686,
+   "ptr": [
+    1968
+   ],
+   "jp": "‥‥‥いいの！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001268",
+   "offset": 4712,
+   "ptr": [
+    1992
+   ],
+   "jp": "それぐらいなら、な",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001284",
+   "offset": 4740,
+   "ptr": [
+    2016
+   ],
+   "jp": "ありがと‥‥‥勇者くん、優しい‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0012bc",
+   "offset": 4796,
+   "ptr": [
+    2054
+   ],
+   "jp": "さみしくなっちゃったんだね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0012e8",
+   "offset": 4840,
+   "ptr": [
+    2062
+   ],
+   "jp": "なら、しょうがない‥‥‥か",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001310",
+   "offset": 4880,
+   "ptr": [
+    2096
+   ],
+   "jp": "いいよ、一緒に寝てあげる",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001336",
+   "offset": 4918,
+   "ptr": [
+    2120
+   ],
+   "jp": "わ～い♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001344",
+   "offset": 4932,
+   "ptr": [
+    2144
+   ],
+   "jp": "あ、でも服はちゃんと着てよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001372",
+   "offset": 4978,
+   "ptr": [
+    2168
+   ],
+   "jp": "え？　裸同士でくっついて寝るのが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0013a4",
+   "offset": 5028,
+   "ptr": [
+    2176
+   ],
+   "jp": "当たり前の習慣だったのに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0013d2",
+   "offset": 5074,
+   "ptr": [
+    2212
+   ],
+   "jp": "服を着なさい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0013e6",
+   "offset": 5094,
+   "ptr": [
+    2220
+   ],
+   "jp": "イヤなら、帰りなさい",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001406",
+   "offset": 5126,
+   "ptr": [
+    2244
+   ],
+   "jp": "妥協‥‥‥やむなし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_00142c",
+   "offset": 5164,
+   "ptr": [
+    2310
+   ],
+   "jp": "ピアだって女の子だもんね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_001452",
+   "offset": 5202,
+   "ptr": [
+    2318
+   ],
+   "jp": "さみしい時だってあるだろうし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_00147e",
+   "offset": 5246,
+   "ptr": [
+    2342
+   ],
+   "jp": "でも、そういう時はちゃんと言ってね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0014b6",
+   "offset": 5302,
+   "ptr": [
+    2350
+   ],
+   "jp": "拒んだりとか、しないから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm577_0014e4",
+   "offset": 5348,
+   "ptr": [
+    2374
+   ],
+   "jp": "ん‥‥‥ありがと、勇者ちゃん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

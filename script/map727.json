@@ -1,0 +1,63 @@
+{
+ "sources": [
+  "02.DAT[727][0]"
+ ],
+ "pool": 4052,
+ "entries": [
+  {
+   "id": "map727_000fd4",
+   "offset": 4052,
+   "ptr": [
+    180
+   ],
+   "jp": "メルネ湖沼・西",
+   "en": "",
+   "box": "map727_area",
+   "status": "todo"
+  },
+  {
+   "id": "map727_000fea",
+   "offset": 4074,
+   "ptr": [
+    2116
+   ],
+   "jp": "エリア2へ",
+   "en": "",
+   "box": "map727_area",
+   "status": "todo"
+  },
+  {
+   "id": "map727_000ff8",
+   "offset": 4088,
+   "ptr": [
+    2292
+   ],
+   "jp": "エリア1へ",
+   "en": "",
+   "box": "map727_area",
+   "status": "todo"
+  },
+  {
+   "id": "map727_001006",
+   "offset": 4102,
+   "ptr": [
+    2468
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map727_area",
+   "status": "todo"
+  },
+  {
+   "id": "map727_001013",
+   "offset": 4115,
+   "ptr": [
+    3876
+   ],
+   "jp": "メルネ湖沼・東",
+   "en": "",
+   "box": "map727_area",
+   "status": "todo"
+  }
+ ]
+}

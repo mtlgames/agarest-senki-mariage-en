@@ -1,0 +1,723 @@
+{
+ "sources": [
+  "00.DAT[132]"
+ ],
+ "pool": 3716,
+ "entries": [
+  {
+   "id": "vm132_000e86",
+   "offset": 3718,
+   "ptr": [
+    1264
+   ],
+   "jp": "はぁっ、はっ、はぁ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_000eae",
+   "offset": 3758,
+   "ptr": [
+    1338
+   ],
+   "jp": "うにゃあぁぁ‥‥‥ねえ、キュプラぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_000ee2",
+   "offset": 3810,
+   "ptr": [
+    1346
+   ],
+   "jp": "お水あったら、わけてぇ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_000f08",
+   "offset": 3848,
+   "ptr": [
+    1360
+   ],
+   "jp": "ごめんなさ～い　私の水筒もとっくに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_000f3c",
+   "offset": 3900,
+   "ptr": [
+    1368
+   ],
+   "jp": "空っぽになっちゃってて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_000f68",
+   "offset": 3944,
+   "ptr": [
+    1430
+   ],
+   "jp": "覚悟のうえではあったけど、これは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_000f9a",
+   "offset": 3994,
+   "ptr": [
+    1438
+   ],
+   "jp": "本当にきっつい行軍になったわねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_000fcc",
+   "offset": 4044,
+   "ptr": [
+    1484
+   ],
+   "jp": "みんな、もう少しだ　地図によれば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_000ffe",
+   "offset": 4094,
+   "ptr": [
+    1492
+   ],
+   "jp": "そろそろ砂漠を抜けられるはずだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001032",
+   "offset": 4146,
+   "ptr": [
+    1514
+   ],
+   "jp": "すまないが、もう少しだけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001058",
+   "offset": 4184,
+   "ptr": [
+    1522
+   ],
+   "jp": "がんばってくれ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001072",
+   "offset": 4210,
+   "ptr": [
+    1586
+   ],
+   "jp": "ＺＺＺＺＺＺ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_00108e",
+   "offset": 4238,
+   "ptr": [
+    1624
+   ],
+   "jp": "う～っ、こういう時だけはドーズちゃんの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0010c8",
+   "offset": 4296,
+   "ptr": [
+    1632
+   ],
+   "jp": "身体構造が、心底うらやましいわぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0010fa",
+   "offset": 4346,
+   "ptr": [
+    1648
+   ],
+   "jp": "汗ひとつかかないし、寝たままで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001128",
+   "offset": 4392,
+   "ptr": [
+    1656
+   ],
+   "jp": "移動できちゃうし‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_00114a",
+   "offset": 4426,
+   "ptr": [
+    1672
+   ],
+   "jp": "魔力充填のためのスリープモードにつき",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001182",
+   "offset": 4482,
+   "ptr": [
+    1680
+   ],
+   "jp": "ご容赦くださいませ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_00119e",
+   "offset": 4510,
+   "ptr": [
+    1696
+   ],
+   "jp": "歩行動作は、私めが管理しておりますゆえ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0011d8",
+   "offset": 4568,
+   "ptr": [
+    1754
+   ],
+   "jp": "うーっ、ズルイのだぁ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001200",
+   "offset": 4608,
+   "ptr": [
+    1936
+   ],
+   "jp": "‥‥‥‥‥‥ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_00121c",
+   "offset": 4636,
+   "ptr": [
+    1998
+   ],
+   "jp": "ど、どうしたんですかっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001244",
+   "offset": 4676,
+   "ptr": [
+    2020
+   ],
+   "jp": "前方に気圧の急激な変動を感知したぞよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_00127c",
+   "offset": 4732,
+   "ptr": [
+    2028
+   ],
+   "jp": "これは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001290",
+   "offset": 4752,
+   "ptr": [
+    2112
+   ],
+   "jp": "砂嵐だ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0012a0",
+   "offset": 4768,
+   "ptr": [
+    2120
+   ],
+   "jp": "こっちに向かってくるぞ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0012c8",
+   "offset": 4808,
+   "ptr": [
+    2162
+   ],
+   "jp": "そんな、どうしていきなりっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0012f6",
+   "offset": 4854,
+   "ptr": [
+    2170
+   ],
+   "jp": "理不尽すぎでしょうに！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_00131c",
+   "offset": 4892,
+   "ptr": [
+    2202
+   ],
+   "jp": "ぼやいてる暇があったら、少しでも身を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001354",
+   "offset": 4948,
+   "ptr": [
+    2210
+   ],
+   "jp": "低くして、掴まる岩とかを探すんだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001388",
+   "offset": 5000,
+   "ptr": [
+    2232
+   ],
+   "jp": "吹き飛ばされるぞッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0013a8",
+   "offset": 5032,
+   "ptr": [
+    2292
+   ],
+   "jp": "あわわわわわわっ！？！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0013ce",
+   "offset": 5070,
+   "ptr": [
+    2642
+   ],
+   "jp": "‥‥‥っぷはぁ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0013e8",
+   "offset": 5096,
+   "ptr": [
+    2650
+   ],
+   "jp": "ぺっ‥‥‥ぺっ、ぺっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_00140a",
+   "offset": 5130,
+   "ptr": [
+    2672
+   ],
+   "jp": "口の中、じゃりじゃりぃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001436",
+   "offset": 5174,
+   "ptr": [
+    2724
+   ],
+   "jp": "みんな、無事か？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001450",
+   "offset": 5200,
+   "ptr": [
+    2784
+   ],
+   "jp": "な、なんとかぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001470",
+   "offset": 5232,
+   "ptr": [
+    2844
+   ],
+   "jp": "衣の中まで、すっかり砂まみれだけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0014a8",
+   "offset": 5288,
+   "ptr": [
+    2906
+   ],
+   "jp": "う～っ、シャワーが恋しいわぁ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0014dc",
+   "offset": 5340,
+   "ptr": [
+    2962
+   ],
+   "jp": "よかった　誰も吹き飛ばされてなくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001510",
+   "offset": 5392,
+   "ptr": [
+    2970
+   ],
+   "jp": "これも、ドーズの警告のおか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001542",
+   "offset": 5442,
+   "ptr": [
+    3024
+   ],
+   "jp": "‥‥‥ドーズ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001558",
+   "offset": 5464,
+   "ptr": [
+    3046
+   ],
+   "jp": "おい、勇者とやら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001572",
+   "offset": 5490,
+   "ptr": [
+    3054
+   ],
+   "jp": "ひとつ、たずねたいが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001592",
+   "offset": 5522,
+   "ptr": [
+    3078
+   ],
+   "jp": "おぬしらが打倒を目的としている",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0015c0",
+   "offset": 5568,
+   "ptr": [
+    3086
+   ],
+   "jp": "魔①とやらは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0015dc",
+   "offset": 5596,
+   "ptr": [
+    3110
+   ],
+   "jp": "そこの、禍々しいエナジーの塊のことかえ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_00161a",
+   "offset": 5658,
+   "ptr": [
+    3144
+   ],
+   "jp": "な‥‥‥ッ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001630",
+   "offset": 5680,
+   "ptr": [
+    3210
+   ],
+   "jp": "ふははははははっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001650",
+   "offset": 5712,
+   "ptr": [
+    3234
+   ],
+   "jp": "気分はいかがかね？　勇者たちよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_00167e",
+   "offset": 5758,
+   "ptr": [
+    3258
+   ],
+   "jp": "汗にまみれ疲れた君たちをねぎらおうと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0016b6",
+   "offset": 5814,
+   "ptr": [
+    3266
+   ],
+   "jp": "我が贈った、心づくしの涼風の具合は？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0016ee",
+   "offset": 5870,
+   "ptr": [
+    3302
+   ],
+   "jp": "‥‥‥ぐはははははっ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001714",
+   "offset": 5908,
+   "ptr": [
+    3368
+   ],
+   "jp": "余計なことすんにゃぁ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001740",
+   "offset": 5952,
+   "ptr": [
+    3376
+   ],
+   "jp": "魔①のバカバカぁ～っ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001766",
+   "offset": 5990,
+   "ptr": [
+    3418
+   ],
+   "jp": "ほんっとに、ムっカつくわねぇ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001798",
+   "offset": 6040,
+   "ptr": [
+    3478
+   ],
+   "jp": "薫華さんも、パニーニャさんも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0017c4",
+   "offset": 6084,
+   "ptr": [
+    3486
+   ],
+   "jp": "熱くなったら、相手の思うつぼですよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0017fe",
+   "offset": 6142,
+   "ptr": [
+    3548
+   ],
+   "jp": "わざわざ、イヤがらせのためだけに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001830",
+   "offset": 6192,
+   "ptr": [
+    3556
+   ],
+   "jp": "姿を見せにきたのか、魔①よ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_00185c",
+   "offset": 6236,
+   "ptr": [
+    3588
+   ],
+   "jp": "それほど暇ではないわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_00187c",
+   "offset": 6268,
+   "ptr": [
+    3596
+   ],
+   "jp": "無論、目的は貴様らの抹殺よ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0018a4",
+   "offset": 6308,
+   "ptr": [
+    3620
+   ],
+   "jp": "大地より出でよ、我が「尖兵」‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_0018d8",
+   "offset": 6360,
+   "ptr": [
+    3628
+   ],
+   "jp": "怒りの巨人「ノーヴァ」よ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm132_001906",
+   "offset": 6406,
+   "ptr": [
+    3664
+   ],
+   "jp": "勇者どもを粉砕せよッ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

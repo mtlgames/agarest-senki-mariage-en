@@ -1,0 +1,2590 @@
+{
+ "sources": [
+  "10.DAT[13][19]"
+ ],
+ "pool": 11124,
+ "entries": [
+  {
+   "id": "db19_002b74",
+   "offset": 11124,
+   "ptr": [
+    84
+   ],
+   "jp": "風の守護紋章",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002b87",
+   "offset": 11143,
+   "ptr": [
+    88
+   ],
+   "jp": "自分の風耐性が50以上の時、MPが毎ターン10％回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002bd1",
+   "offset": 11217,
+   "ptr": [
+    164
+   ],
+   "jp": "火の守護紋章",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002be4",
+   "offset": 11236,
+   "ptr": [
+    168
+   ],
+   "jp": "自分の火耐性が50以上の時、与ダメージが50％上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002c2f",
+   "offset": 11311,
+   "ptr": [
+    244
+   ],
+   "jp": "地の守護紋章",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002c42",
+   "offset": 11330,
+   "ptr": [
+    248
+   ],
+   "jp": "自分の地耐性が50以上の時、被ダメージが30％減少する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002c8d",
+   "offset": 11405,
+   "ptr": [
+    324
+   ],
+   "jp": "水の守護紋章",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002ca0",
+   "offset": 11424,
+   "ptr": [
+    328
+   ],
+   "jp": "自分の水耐性が50以上の時、次の行動までの待ち時間が20％減少する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002cfd",
+   "offset": 11517,
+   "ptr": [
+    404
+   ],
+   "jp": "祝福",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002d04",
+   "offset": 11524,
+   "ptr": [
+    408
+   ],
+   "jp": "取得経験値が上昇する[n]ロールレベルアップに必要な経験値量は変化しない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002d6a",
+   "offset": 11626,
+   "ptr": [
+    488
+   ],
+   "jp": "戦闘フィールドの地属性度がプラスの時パラメータが度数により上昇",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002dc9",
+   "offset": 11721,
+   "ptr": [
+    568
+   ],
+   "jp": "戦闘フィールドの水属性度がプラスの時パラメータが度数により上昇",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002e28",
+   "offset": 11816,
+   "ptr": [
+    648
+   ],
+   "jp": "戦闘フィールドの火属性度がプラスの時パラメータが度数により上昇",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002e87",
+   "offset": 11911,
+   "ptr": [
+    728
+   ],
+   "jp": "戦闘フィールドの風属性度がプラスの時パラメータが度数により上昇",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002ee6",
+   "offset": 12006,
+   "ptr": [
+    804
+   ],
+   "jp": "イーリスの加護",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002efc",
+   "offset": 12028,
+   "ptr": [
+    808
+   ],
+   "jp": "GPへダメージを一定確率で0にする",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002f2b",
+   "offset": 12075,
+   "ptr": [
+    884
+   ],
+   "jp": "値切り",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002f35",
+   "offset": 12085,
+   "ptr": [
+    888
+   ],
+   "jp": "ショップでの購入・合成、神殿での強化の値段が安くなる[n]効果は重複する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002f9b",
+   "offset": 12187,
+   "ptr": [
+    964
+   ],
+   "jp": "沼地歩行術",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002fab",
+   "offset": 12203,
+   "ptr": [
+    968
+   ],
+   "jp": "毒の沼地が通行可能になる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002fd1",
+   "offset": 12241,
+   "ptr": [
+    1044
+   ],
+   "jp": "炎道歩行術",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_002fe1",
+   "offset": 12257,
+   "ptr": [
+    1048
+   ],
+   "jp": "炎の道が通行可能になる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003004",
+   "offset": 12292,
+   "ptr": [
+    1124
+   ],
+   "jp": "凍結道歩行術",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003017",
+   "offset": 12311,
+   "ptr": [
+    1128
+   ],
+   "jp": "凍った道が通行可能になる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00303d",
+   "offset": 12349,
+   "ptr": [
+    1204
+   ],
+   "jp": "電磁道歩行術",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003050",
+   "offset": 12368,
+   "ptr": [
+    1208
+   ],
+   "jp": "電気が流れる道が通行可能になる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00307f",
+   "offset": 12415,
+   "ptr": [
+    1284,
+    3124,
+    5124,
+    7524
+   ],
+   "jp": "ATK+",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003084",
+   "offset": 12420,
+   "ptr": [
+    1288,
+    3128,
+    5128,
+    7528
+   ],
+   "jp": "ATKが上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003098",
+   "offset": 12440,
+   "ptr": [
+    1364,
+    3204,
+    5204,
+    7604
+   ],
+   "jp": "DEF+",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00309d",
+   "offset": 12445,
+   "ptr": [
+    1368,
+    3208,
+    5208,
+    7608
+   ],
+   "jp": "DEFが上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0030b1",
+   "offset": 12465,
+   "ptr": [
+    1444,
+    3284,
+    5284,
+    7684
+   ],
+   "jp": "MAG+",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0030b6",
+   "offset": 12470,
+   "ptr": [
+    1448,
+    3288,
+    5288,
+    7688
+   ],
+   "jp": "MAGが上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0030ca",
+   "offset": 12490,
+   "ptr": [
+    1524,
+    3364,
+    5364,
+    7764
+   ],
+   "jp": "RES+",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0030cf",
+   "offset": 12495,
+   "ptr": [
+    1528,
+    3368,
+    5368,
+    7768
+   ],
+   "jp": "RESが上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0030e3",
+   "offset": 12515,
+   "ptr": [
+    1604
+   ],
+   "jp": "戦士の技",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0030f0",
+   "offset": 12528,
+   "ptr": [
+    1608
+   ],
+   "jp": "物理攻撃スキルのダメージ量が上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003128",
+   "offset": 12584,
+   "ptr": [
+    1684
+   ],
+   "jp": "魔法の知識",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003138",
+   "offset": 12600,
+   "ptr": [
+    1688
+   ],
+   "jp": "魔法攻撃スキルのダメージ量が上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003170",
+   "offset": 12656,
+   "ptr": [
+    1764
+   ],
+   "jp": "極め",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003177",
+   "offset": 12663,
+   "ptr": [
+    1768
+   ],
+   "jp": "攻撃のクリティカル率が上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0031a6",
+   "offset": 12710,
+   "ptr": [
+    1844
+   ],
+   "jp": "威圧",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0031ad",
+   "offset": 12717,
+   "ptr": [
+    1848
+   ],
+   "jp": "攻撃後、敵に反撃をさせない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0031d6",
+   "offset": 12758,
+   "ptr": [
+    1924
+   ],
+   "jp": "連撃",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0031dd",
+   "offset": 12765,
+   "ptr": [
+    1928
+   ],
+   "jp": "通常攻撃後、同じ敵に対して一定確率で再度通常攻撃を行う",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003230",
+   "offset": 12848,
+   "ptr": [
+    2004
+   ],
+   "jp": "先制",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003237",
+   "offset": 12855,
+   "ptr": [
+    2008
+   ],
+   "jp": "バトル開始時に行動順が一定確率で先頭になる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003278",
+   "offset": 12920,
+   "ptr": [
+    2084
+   ],
+   "jp": "反撃",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00327f",
+   "offset": 12927,
+   "ptr": [
+    2088
+   ],
+   "jp": "敵の攻撃を受けた時、一定確率で通常攻撃で反撃する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0032c9",
+   "offset": 13001,
+   "ptr": [
+    2164
+   ],
+   "jp": "HP吸収",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0032d2",
+   "offset": 13010,
+   "ptr": [
+    2168
+   ],
+   "jp": "与えたダメージの一定割合分HPが回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00330c",
+   "offset": 13068,
+   "ptr": [
+    2244
+   ],
+   "jp": "MP吸収",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003315",
+   "offset": 13077,
+   "ptr": [
+    2248
+   ],
+   "jp": "与えたダメージの一定割合分MPが回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00334f",
+   "offset": 13135,
+   "ptr": [
+    2324
+   ],
+   "jp": "追撃",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003356",
+   "offset": 13142,
+   "ptr": [
+    2328
+   ],
+   "jp": "味方の通常攻撃後、行動順に関係なく低確率で通常攻撃で攻撃する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0033b2",
+   "offset": 13234,
+   "ptr": [
+    2404
+   ],
+   "jp": "力の抵抗",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0033bf",
+   "offset": 13247,
+   "ptr": [
+    2408
+   ],
+   "jp": "ATK、MAGのパラメータダウンにかかる確率が低下する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003406",
+   "offset": 13318,
+   "ptr": [
+    2484
+   ],
+   "jp": "痛撃",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00340d",
+   "offset": 13325,
+   "ptr": [
+    2488
+   ],
+   "jp": "攻撃対象の中で最も弱い属性で攻撃した場合に、クリティカル率が上がる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003472",
+   "offset": 13426,
+   "ptr": [
+    2564
+   ],
+   "jp": "抜け駆け",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00347f",
+   "offset": 13439,
+   "ptr": [
+    2568
+   ],
+   "jp": "瀕死状態になるとAGIが上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0034ab",
+   "offset": 13483,
+   "ptr": [
+    2644
+   ],
+   "jp": "魔力充填1",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0034b9",
+   "offset": 13497,
+   "ptr": [
+    2648
+   ],
+   "jp": "サポーターのHP回復スキルを受けるとMPも3回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0034ff",
+   "offset": 13567,
+   "ptr": [
+    2724
+   ],
+   "jp": "魔力充填2",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00350d",
+   "offset": 13581,
+   "ptr": [
+    2728
+   ],
+   "jp": "サポーターのHP回復スキルを受けるとMPも6回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003553",
+   "offset": 13651,
+   "ptr": [
+    2804
+   ],
+   "jp": "魔力充填3",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003561",
+   "offset": 13665,
+   "ptr": [
+    2808
+   ],
+   "jp": "サポーターのHP回復スキルを受けるとMPも9回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0035a7",
+   "offset": 13735,
+   "ptr": [
+    2884
+   ],
+   "jp": "魔力充填4",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0035b5",
+   "offset": 13749,
+   "ptr": [
+    2888
+   ],
+   "jp": "サポーターのHP回復スキルを受けるとMPも12回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0035fc",
+   "offset": 13820,
+   "ptr": [
+    2964
+   ],
+   "jp": "魔力充填5",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00360a",
+   "offset": 13834,
+   "ptr": [
+    2968
+   ],
+   "jp": "サポーターのHP回復スキルを受けるとMPも15回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003651",
+   "offset": 13905,
+   "ptr": [
+    3044
+   ],
+   "jp": "修羅",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003658",
+   "offset": 13912,
+   "ptr": [
+    3048
+   ],
+   "jp": "自分以外の味方2人以上が瀕死以上の時に一定確率で発生[n]与ダメージが3倍になる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0036c6",
+   "offset": 14022,
+   "ptr": [
+    3444
+   ],
+   "jp": "硬気功",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0036d0",
+   "offset": 14032,
+   "ptr": [
+    3448
+   ],
+   "jp": "物理攻撃によるダメージを軽減する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003702",
+   "offset": 14082,
+   "ptr": [
+    3524
+   ],
+   "jp": "魔法結界",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00370f",
+   "offset": 14095,
+   "ptr": [
+    3528
+   ],
+   "jp": "魔法攻撃によるダメージを軽減する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003741",
+   "offset": 14145,
+   "ptr": [
+    3604
+   ],
+   "jp": "決死",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003748",
+   "offset": 14152,
+   "ptr": [
+    3608
+   ],
+   "jp": "残りHPが低くなるほどパラメータが上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003785",
+   "offset": 14213,
+   "ptr": [
+    3684
+   ],
+   "jp": "封殺",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00378c",
+   "offset": 14220,
+   "ptr": [
+    3688
+   ],
+   "jp": "攻撃を受ける際に、相手の「連撃」「追撃」「痛撃」「極め」のスキル[n]効果を発生させない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00380a",
+   "offset": 14346,
+   "ptr": [
+    3764
+   ],
+   "jp": "見切",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003811",
+   "offset": 14353,
+   "ptr": [
+    3768
+   ],
+   "jp": "攻撃を受けた時、クリティカルが発生しない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00384f",
+   "offset": 14415,
+   "ptr": [
+    3844
+   ],
+   "jp": "命の抵抗",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00385c",
+   "offset": 14428,
+   "ptr": [
+    3848
+   ],
+   "jp": "HPの吸収を一定確率で抵抗する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003887",
+   "offset": 14471,
+   "ptr": [
+    3924
+   ],
+   "jp": "魔力の抵抗",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003897",
+   "offset": 14487,
+   "ptr": [
+    3928
+   ],
+   "jp": "MPの吸収を一定確率で抵抗する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0038c2",
+   "offset": 14530,
+   "ptr": [
+    4004
+   ],
+   "jp": "緊急ガード",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0038d2",
+   "offset": 14546,
+   "ptr": [
+    4008
+   ],
+   "jp": "ディフェンダースキル未使用時に攻撃を受けると一定確率でガードする",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003934",
+   "offset": 14644,
+   "ptr": [
+    4084
+   ],
+   "jp": "危機脱出",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003941",
+   "offset": 14657,
+   "ptr": [
+    4088
+   ],
+   "jp": "瀕死時に逃走成功率が上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00396d",
+   "offset": 14701,
+   "ptr": [
+    4164
+   ],
+   "jp": "守りの抵抗",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00397d",
+   "offset": 14717,
+   "ptr": [
+    4168
+   ],
+   "jp": "DEF、RESのパラメータダウンにかかる確率が低下する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0039c4",
+   "offset": 14788,
+   "ptr": [
+    4244
+   ],
+   "jp": "根性1",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0039cc",
+   "offset": 14796,
+   "ptr": [
+    4248,
+    4328,
+    4408,
+    4488,
+    4568,
+    4648,
+    4728,
+    4808,
+    4888,
+    4968
+   ],
+   "jp": "戦闘不能になるダメージを受けた時、一定確率でHP1で耐える[n]1戦闘につき1回だけ発動　毒・泥固・凍結・炎傷・電痺には無効",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003a76",
+   "offset": 14966,
+   "ptr": [
+    4324
+   ],
+   "jp": "根性2",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003a7e",
+   "offset": 14974,
+   "ptr": [
+    4404
+   ],
+   "jp": "根性3",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003a86",
+   "offset": 14982,
+   "ptr": [
+    4484
+   ],
+   "jp": "根性4",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003a8e",
+   "offset": 14990,
+   "ptr": [
+    4564
+   ],
+   "jp": "根性5",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003a96",
+   "offset": 14998,
+   "ptr": [
+    4644
+   ],
+   "jp": "根性6",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003a9e",
+   "offset": 15006,
+   "ptr": [
+    4724
+   ],
+   "jp": "根性7",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003aa6",
+   "offset": 15014,
+   "ptr": [
+    4804
+   ],
+   "jp": "根性8",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003aae",
+   "offset": 15022,
+   "ptr": [
+    4884
+   ],
+   "jp": "根性9",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003ab6",
+   "offset": 15030,
+   "ptr": [
+    4964
+   ],
+   "jp": "根性10",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003abf",
+   "offset": 15039,
+   "ptr": [
+    5044
+   ],
+   "jp": "超根性",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003ac9",
+   "offset": 15049,
+   "ptr": [
+    5048
+   ],
+   "jp": "自分以外の味方2人以上瀕死以上の時に一定確率で発生[n]あらゆる攻撃を受け付けない　効果は次の行動まで持続する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003b66",
+   "offset": 15206,
+   "ptr": [
+    5444
+   ],
+   "jp": "消費MP減少",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003b75",
+   "offset": 15221,
+   "ptr": [
+    5448
+   ],
+   "jp": "MPの消費量が20％低下する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003b99",
+   "offset": 15257,
+   "ptr": [
+    5524
+   ],
+   "jp": "付加知識",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003ba6",
+   "offset": 15270,
+   "ptr": [
+    5528
+   ],
+   "jp": "状態異常に成功する確率が上がる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003bd5",
+   "offset": 15317,
+   "ptr": [
+    5604
+   ],
+   "jp": "異常耐性",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003be2",
+   "offset": 15330,
+   "ptr": [
+    5608
+   ],
+   "jp": "状態異常に抵抗する確率が上がる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003c11",
+   "offset": 15377,
+   "ptr": [
+    5684
+   ],
+   "jp": "アイテム博士",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003c24",
+   "offset": 15396,
+   "ptr": [
+    5688
+   ],
+   "jp": "スキル所持者がバトル時に使用するアイテムの効果が25％上がる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003c7c",
+   "offset": 15484,
+   "ptr": [
+    5764
+   ],
+   "jp": "緊急行動1",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003c8a",
+   "offset": 15498,
+   "ptr": [
+    5768,
+    5848,
+    5928,
+    6008,
+    6088
+   ],
+   "jp": "仲間が瀕死状態になると低確率で行動順が先頭に割り込む[n]自身が瀕死状態や行動順が先頭のときは効果は発生しない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003d29",
+   "offset": 15657,
+   "ptr": [
+    5844
+   ],
+   "jp": "緊急行動2",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003d37",
+   "offset": 15671,
+   "ptr": [
+    5924
+   ],
+   "jp": "緊急行動3",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003d45",
+   "offset": 15685,
+   "ptr": [
+    6004
+   ],
+   "jp": "緊急行動4",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003d53",
+   "offset": 15699,
+   "ptr": [
+    6084
+   ],
+   "jp": "緊急行動5",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003d61",
+   "offset": 15713,
+   "ptr": [
+    6164
+   ],
+   "jp": "自然治癒1",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003d6f",
+   "offset": 15727,
+   "ptr": [
+    6168
+   ],
+   "jp": "自分に行動順が回ってくるたびに、HPが1％回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003db6",
+   "offset": 15798,
+   "ptr": [
+    6244
+   ],
+   "jp": "自然治癒2",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003dc4",
+   "offset": 15812,
+   "ptr": [
+    6248
+   ],
+   "jp": "自分に行動順が回ってくるたびに、HPが2％回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003e0b",
+   "offset": 15883,
+   "ptr": [
+    6324
+   ],
+   "jp": "自然治癒3",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003e19",
+   "offset": 15897,
+   "ptr": [
+    6328
+   ],
+   "jp": "自分に行動順が回ってくるたびに、HPが3％回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003e60",
+   "offset": 15968,
+   "ptr": [
+    6404
+   ],
+   "jp": "自然充填1",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003e6e",
+   "offset": 15982,
+   "ptr": [
+    6408
+   ],
+   "jp": "自分に行動順が回ってくるたびに、MPが1％回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003eb5",
+   "offset": 16053,
+   "ptr": [
+    6484
+   ],
+   "jp": "自然充填2",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003ec3",
+   "offset": 16067,
+   "ptr": [
+    6488
+   ],
+   "jp": "自分に行動順が回ってくるたびに、MPが2％回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003f0a",
+   "offset": 16138,
+   "ptr": [
+    6564
+   ],
+   "jp": "自然充填3",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003f18",
+   "offset": 16152,
+   "ptr": [
+    6568
+   ],
+   "jp": "自分に行動順が回ってくるたびに、MPが3％回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003f5f",
+   "offset": 16223,
+   "ptr": [
+    6644
+   ],
+   "jp": "息吹1",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003f67",
+   "offset": 16231,
+   "ptr": [
+    6648
+   ],
+   "jp": "HPを回復させるサポータースキルの回復量が1％上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003fb4",
+   "offset": 16308,
+   "ptr": [
+    6724
+   ],
+   "jp": "息吹2",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_003fbc",
+   "offset": 16316,
+   "ptr": [
+    6728
+   ],
+   "jp": "HPを回復させるサポータースキルの回復量が2％上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004009",
+   "offset": 16393,
+   "ptr": [
+    6804
+   ],
+   "jp": "息吹3",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004011",
+   "offset": 16401,
+   "ptr": [
+    6808
+   ],
+   "jp": "HPを回復させるサポータースキルの回復量が3％上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00405e",
+   "offset": 16478,
+   "ptr": [
+    6884
+   ],
+   "jp": "息吹4",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004066",
+   "offset": 16486,
+   "ptr": [
+    6888
+   ],
+   "jp": "HPを回復させるサポータースキルの回復量が4％上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0040b3",
+   "offset": 16563,
+   "ptr": [
+    6964
+   ],
+   "jp": "息吹5",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0040bb",
+   "offset": 16571,
+   "ptr": [
+    6968
+   ],
+   "jp": "HPを回復させるサポータースキルの回復量が5％上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004108",
+   "offset": 16648,
+   "ptr": [
+    7044
+   ],
+   "jp": "息吹6",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004110",
+   "offset": 16656,
+   "ptr": [
+    7048
+   ],
+   "jp": "HPを回復させるサポータースキルの回復量が6％上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00415d",
+   "offset": 16733,
+   "ptr": [
+    7124
+   ],
+   "jp": "息吹7",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004165",
+   "offset": 16741,
+   "ptr": [
+    7128
+   ],
+   "jp": "HPを回復させるサポータースキルの回復量が7％上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0041b2",
+   "offset": 16818,
+   "ptr": [
+    7204
+   ],
+   "jp": "息吹8",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0041ba",
+   "offset": 16826,
+   "ptr": [
+    7208
+   ],
+   "jp": "HPを回復させるサポータースキルの回復量が8％上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004207",
+   "offset": 16903,
+   "ptr": [
+    7284
+   ],
+   "jp": "息吹9",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00420f",
+   "offset": 16911,
+   "ptr": [
+    7288
+   ],
+   "jp": "HPを回復させるサポータースキルの回復量が9％上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00425c",
+   "offset": 16988,
+   "ptr": [
+    7364
+   ],
+   "jp": "息吹10",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004265",
+   "offset": 16997,
+   "ptr": [
+    7368
+   ],
+   "jp": "HPを回復させるサポータースキルの回復量が10％上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0042b3",
+   "offset": 17075,
+   "ptr": [
+    7444
+   ],
+   "jp": "広域治癒",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0042c0",
+   "offset": 17088,
+   "ptr": [
+    7448
+   ],
+   "jp": "自分以外の味方2人以上が瀕死以上の時に一定確率で発生[n]サポータースキルの回復効果が味方全員対象となる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004354",
+   "offset": 17236,
+   "ptr": [
+    7844
+   ],
+   "jp": "AGI+",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004359",
+   "offset": 17241,
+   "ptr": [
+    7848
+   ],
+   "jp": "AGIが上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00436d",
+   "offset": 17261,
+   "ptr": [
+    7924
+   ],
+   "jp": "奇襲",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004374",
+   "offset": 17268,
+   "ptr": [
+    7928
+   ],
+   "jp": "ADVANTAGE ATTACKが発生し、味方のバトル開始時における行動順が有利に[n]なる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0043d8",
+   "offset": 17368,
+   "ptr": [
+    8004
+   ],
+   "jp": "金運",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0043df",
+   "offset": 17375,
+   "ptr": [
+    8008
+   ],
+   "jp": "バトル後のお金の入手量が増える",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00440e",
+   "offset": 17422,
+   "ptr": [
+    8084
+   ],
+   "jp": "気配殺し",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00441b",
+   "offset": 17435,
+   "ptr": [
+    8088
+   ],
+   "jp": "敵とのエンカウント率が低下する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00444a",
+   "offset": 17482,
+   "ptr": [
+    8164
+   ],
+   "jp": "全方位警戒",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00445a",
+   "offset": 17498,
+   "ptr": [
+    8168
+   ],
+   "jp": "SURPRISE ATTACKされなくなる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00447d",
+   "offset": 17533,
+   "ptr": [
+    8244
+   ],
+   "jp": "逃げ足",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004487",
+   "offset": 17543,
+   "ptr": [
+    8248
+   ],
+   "jp": "バトルから逃走できる確率が上がる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0044b9",
+   "offset": 17593,
+   "ptr": [
+    8324
+   ],
+   "jp": "努力1",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0044c1",
+   "offset": 17601,
+   "ptr": [
+    8328,
+    8408,
+    8488,
+    8568,
+    8648
+   ],
+   "jp": "全員の取得経験値量がアップする",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0044f0",
+   "offset": 17648,
+   "ptr": [
+    8404
+   ],
+   "jp": "努力2",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0044f8",
+   "offset": 17656,
+   "ptr": [
+    8484
+   ],
+   "jp": "努力3",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004500",
+   "offset": 17664,
+   "ptr": [
+    8564
+   ],
+   "jp": "努力4",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004508",
+   "offset": 17672,
+   "ptr": [
+    8644
+   ],
+   "jp": "努力5",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004510",
+   "offset": 17680,
+   "ptr": [
+    8724
+   ],
+   "jp": "鈍重",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004517",
+   "offset": 17687,
+   "ptr": [
+    8728
+   ],
+   "jp": "攻撃を受けた時、低確率で攻撃者の待ち時間を倍にする",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004564",
+   "offset": 17764,
+   "ptr": [
+    8804
+   ],
+   "jp": "戦闘支配",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004571",
+   "offset": 17777,
+   "ptr": [
+    8808
+   ],
+   "jp": "自分以外の味方2人以上が瀕死以上の時に一定確率で発生[n]味方全員を行動状態にし、かつ自分は連続で行動できる",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00460b",
+   "offset": 17931,
+   "ptr": [
+    8884
+   ],
+   "jp": "幸運",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004612",
+   "offset": 17938,
+   "ptr": [
+    8888
+   ],
+   "jp": "バトル後のアイテム入手率が上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004647",
+   "offset": 17991,
+   "ptr": [
+    8964
+   ],
+   "jp": "マジックバースト",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004660",
+   "offset": 18016,
+   "ptr": [
+    8968
+   ],
+   "jp": "魔法攻撃に分類されるアタッカースキルの威力が上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0046b0",
+   "offset": 18096,
+   "ptr": [
+    9044
+   ],
+   "jp": "森の営み",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0046bd",
+   "offset": 18109,
+   "ptr": [
+    9048
+   ],
+   "jp": "戦闘不能を除く状態異常をすべて無効化する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0046fb",
+   "offset": 18171,
+   "ptr": [
+    9124
+   ],
+   "jp": "撤退",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004702",
+   "offset": 18178,
+   "ptr": [
+    9128
+   ],
+   "jp": "通常バトルにおいて、必ず逃走が成功する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00473d",
+   "offset": 18237,
+   "ptr": [
+    9204
+   ],
+   "jp": "バトルマニア",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004750",
+   "offset": 18256,
+   "ptr": [
+    9208
+   ],
+   "jp": "自身よりレベルが高い敵に対してダメージが上昇する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00479a",
+   "offset": 18330,
+   "ptr": [
+    9284
+   ],
+   "jp": "代謝促進",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0047a7",
+   "offset": 18343,
+   "ptr": [
+    9288
+   ],
+   "jp": "移動中にHPが少しずつ回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0047d2",
+   "offset": 18386,
+   "ptr": [
+    9364
+   ],
+   "jp": "極みの波動",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0047e2",
+   "offset": 18402,
+   "ptr": [
+    9368
+   ],
+   "jp": "同等の強さの相手以外からのいかなる行動効果も受け付けない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004838",
+   "offset": 18488,
+   "ptr": [
+    9444
+   ],
+   "jp": "神の領域",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004845",
+   "offset": 18501,
+   "ptr": [
+    9448
+   ],
+   "jp": "神に匹敵する力を持たないもの以外からの攻撃とパラメータダウンを[n]受け付けない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0048b7",
+   "offset": 18615,
+   "ptr": [
+    9524
+   ],
+   "jp": "オールキャンセラー",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0048d3",
+   "offset": 18643,
+   "ptr": [
+    9528
+   ],
+   "jp": "いかなる行動効果も受け付けない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004902",
+   "offset": 18690,
+   "ptr": [
+    9604
+   ],
+   "jp": "即死無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_00490f",
+   "offset": 18703,
+   "ptr": [
+    9608
+   ],
+   "jp": "即死の効果を無効化する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004932",
+   "offset": 18738,
+   "ptr": [
+    9684
+   ],
+   "jp": "バーサーク無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004948",
+   "offset": 18760,
+   "ptr": [
+    9688
+   ],
+   "jp": "バーサークの状態異常にならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004977",
+   "offset": 18807,
+   "ptr": [
+    9764
+   ],
+   "jp": "眠り無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004984",
+   "offset": 18820,
+   "ptr": [
+    9768
+   ],
+   "jp": "眠りの状態異常にならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0049aa",
+   "offset": 18858,
+   "ptr": [
+    9844
+   ],
+   "jp": "封印無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0049b7",
+   "offset": 18871,
+   "ptr": [
+    9848
+   ],
+   "jp": "封印の状態異常にならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0049dd",
+   "offset": 18909,
+   "ptr": [
+    9924
+   ],
+   "jp": "スロー無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_0049ed",
+   "offset": 18925,
+   "ptr": [
+    9928
+   ],
+   "jp": "スローの状態異常にならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004a16",
+   "offset": 18966,
+   "ptr": [
+    10004
+   ],
+   "jp": "毒無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004a20",
+   "offset": 18976,
+   "ptr": [
+    10008
+   ],
+   "jp": "毒の状態異常にならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004a43",
+   "offset": 19011,
+   "ptr": [
+    10084
+   ],
+   "jp": "泥固無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004a50",
+   "offset": 19024,
+   "ptr": [
+    10088
+   ],
+   "jp": "泥固の状態異常にならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004a76",
+   "offset": 19062,
+   "ptr": [
+    10164
+   ],
+   "jp": "炎傷無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004a83",
+   "offset": 19075,
+   "ptr": [
+    10168
+   ],
+   "jp": "炎傷の状態異常にならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004aa9",
+   "offset": 19113,
+   "ptr": [
+    10244
+   ],
+   "jp": "凍結無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004ab6",
+   "offset": 19126,
+   "ptr": [
+    10248
+   ],
+   "jp": "凍結の状態異常にならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004adc",
+   "offset": 19164,
+   "ptr": [
+    10324
+   ],
+   "jp": "電痺無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004ae9",
+   "offset": 19177,
+   "ptr": [
+    10328
+   ],
+   "jp": "電痺の状態異常にならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004b0f",
+   "offset": 19215,
+   "ptr": [
+    10404
+   ],
+   "jp": "全異常無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004b1f",
+   "offset": 19231,
+   "ptr": [
+    10408
+   ],
+   "jp": "全ての状態異常にならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004b45",
+   "offset": 19269,
+   "ptr": [
+    10484
+   ],
+   "jp": "ATKダウン無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004b58",
+   "offset": 19288,
+   "ptr": [
+    10488
+   ],
+   "jp": "ATKダウンにならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004b75",
+   "offset": 19317,
+   "ptr": [
+    10564
+   ],
+   "jp": "DEFダウン無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004b88",
+   "offset": 19336,
+   "ptr": [
+    10568
+   ],
+   "jp": "DEFダウンにならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004ba5",
+   "offset": 19365,
+   "ptr": [
+    10644
+   ],
+   "jp": "MAGダウン無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004bb8",
+   "offset": 19384,
+   "ptr": [
+    10648
+   ],
+   "jp": "MAGダウンにならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004bd5",
+   "offset": 19413,
+   "ptr": [
+    10724
+   ],
+   "jp": "RESダウン無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004be8",
+   "offset": 19432,
+   "ptr": [
+    10728
+   ],
+   "jp": "RESダウンにならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004c05",
+   "offset": 19461,
+   "ptr": [
+    10804
+   ],
+   "jp": "AGIダウン無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004c18",
+   "offset": 19480,
+   "ptr": [
+    10808
+   ],
+   "jp": "AGIダウンにならない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004c35",
+   "offset": 19509,
+   "ptr": [
+    10884
+   ],
+   "jp": "全ダウン無効",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004c48",
+   "offset": 19528,
+   "ptr": [
+    10888
+   ],
+   "jp": "全てのパラメータダウン効果を受け付けない",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004c86",
+   "offset": 19590,
+   "ptr": [
+    10964
+   ],
+   "jp": "オートヒール",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004c99",
+   "offset": 19609,
+   "ptr": [
+    10968
+   ],
+   "jp": "自分に行動順が回ってくるたびに、HPが10％回復する",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004ce1",
+   "offset": 19681,
+   "ptr": [
+    11044
+   ],
+   "jp": "GPダメージ",
+   "en": "",
+   "box": "db19_name",
+   "status": "todo"
+  },
+  {
+   "id": "db19_004cf0",
+   "offset": 19696,
+   "ptr": [
+    11048
+   ],
+   "jp": "与えたダメージの一定割合分、相手のGPを減らす",
+   "en": "",
+   "box": "db19_description",
+   "status": "todo"
+  }
+ ]
+}

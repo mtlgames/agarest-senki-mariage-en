@@ -1,0 +1,75 @@
+{
+ "sources": [
+  "02.DAT[737][0]"
+ ],
+ "pool": 5812,
+ "entries": [
+  {
+   "id": "map737_0016b4",
+   "offset": 5812,
+   "ptr": [
+    180
+   ],
+   "jp": "星の岩棚・南",
+   "en": "",
+   "box": "map737_area",
+   "status": "todo"
+  },
+  {
+   "id": "map737_0016c7",
+   "offset": 5831,
+   "ptr": [
+    1940,
+    4052
+   ],
+   "jp": "エリア2へ",
+   "en": "",
+   "box": "map737_area",
+   "status": "todo"
+  },
+  {
+   "id": "map737_0016d5",
+   "offset": 5845,
+   "ptr": [
+    2116
+   ],
+   "jp": "エリア1へ",
+   "en": "",
+   "box": "map737_area",
+   "status": "todo"
+  },
+  {
+   "id": "map737_0016e3",
+   "offset": 5859,
+   "ptr": [
+    2820
+   ],
+   "jp": "癒しの光",
+   "en": "",
+   "box": "map737_area",
+   "status": "todo"
+  },
+  {
+   "id": "map737_0016f0",
+   "offset": 5872,
+   "ptr": [
+    3876
+   ],
+   "jp": "エリア3へ",
+   "en": "",
+   "box": "map737_area",
+   "status": "todo"
+  },
+  {
+   "id": "map737_0016fe",
+   "offset": 5886,
+   "ptr": [
+    5636
+   ],
+   "jp": "星の岩棚・北",
+   "en": "",
+   "box": "map737_area",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,525 @@
+{
+ "sources": [
+  "00.DAT[131]"
+ ],
+ "pool": 2294,
+ "entries": [
+  {
+   "id": "vm131_0008f8",
+   "offset": 2296,
+   "ptr": [
+    970
+   ],
+   "jp": "今日はここで野営しようか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_00091e",
+   "offset": 2334,
+   "ptr": [
+    1012
+   ],
+   "jp": "何だか‥‥‥すごく冷え込んできましたね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000958",
+   "offset": 2392,
+   "ptr": [
+    1020
+   ],
+   "jp": "大丈夫なんでしょうか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000978",
+   "offset": 2424,
+   "ptr": [
+    1078
+   ],
+   "jp": "大丈夫じゃないわよ　一人で寝てると",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_0009ac",
+   "offset": 2476,
+   "ptr": [
+    1086
+   ],
+   "jp": "凍えてカチコチになっちゃうわよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_0009de",
+   "offset": 2526,
+   "ptr": [
+    1146
+   ],
+   "jp": "にゃんですとっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_0009fa",
+   "offset": 2554,
+   "ptr": [
+    1160
+   ],
+   "jp": "まあ、しっかり防寒に気をつけていれば",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000a32",
+   "offset": 2610,
+   "ptr": [
+    1168
+   ],
+   "jp": "よっぽど大丈夫だろうけどね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000a5a",
+   "offset": 2650,
+   "ptr": [
+    1182
+   ],
+   "jp": "でも「旅団」では、こういう寒い時には",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000a92",
+   "offset": 2706,
+   "ptr": [
+    1190
+   ],
+   "jp": "人同士、くっついて暖を取っていたのよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000aca",
+   "offset": 2762,
+   "ptr": [
+    1242
+   ],
+   "jp": "うふふっ、ひよこが固まって寝てるみたいで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000b08",
+   "offset": 2824,
+   "ptr": [
+    1250
+   ],
+   "jp": "何だか、ちょっとカワイイですよね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000b3a",
+   "offset": 2874,
+   "ptr": [
+    1310
+   ],
+   "jp": "‥‥‥ってことで、私は薫華を抱っこして",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000b74",
+   "offset": 2932,
+   "ptr": [
+    1318
+   ],
+   "jp": "寝ちゃおーっと♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000b8e",
+   "offset": 2958,
+   "ptr": [
+    1350
+   ],
+   "jp": "うーん、もふもふぅ～♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000bb0",
+   "offset": 2992,
+   "ptr": [
+    1392
+   ],
+   "jp": "うにゃあ‥‥‥っ、くすぐったくて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000be2",
+   "offset": 3042,
+   "ptr": [
+    1400
+   ],
+   "jp": "ぽにょぽにょ、ぬくぬくなのだぁ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000c14",
+   "offset": 3092,
+   "ptr": [
+    1448
+   ],
+   "jp": "ちょ、ちょっと２人とも！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000c3c",
+   "offset": 3132,
+   "ptr": [
+    1456
+   ],
+   "jp": "くっつきすぎじゃ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000c5e",
+   "offset": 3166,
+   "ptr": [
+    1490
+   ],
+   "jp": "じゃあ、私はファルシアちゃんをぎゅーっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000c9c",
+   "offset": 3228,
+   "ptr": [
+    1516
+   ],
+   "jp": "きゅ、キュプラさんまでぇ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000cca",
+   "offset": 3274,
+   "ptr": [
+    1542
+   ],
+   "jp": "うーん、ホントにぬくぬくだわぁ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000cf8",
+   "offset": 3320,
+   "ptr": [
+    1586
+   ],
+   "jp": "あ、あう‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000d0e",
+   "offset": 3342,
+   "ptr": [
+    1634
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000d22",
+   "offset": 3362,
+   "ptr": [
+    1666
+   ],
+   "jp": "レインは、ドーズと寝たらどう？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000d50",
+   "offset": 3408,
+   "ptr": [
+    1698
+   ],
+   "jp": "え、いや‥‥‥俺は‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000d76",
+   "offset": 3446,
+   "ptr": [
+    1750
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000d8a",
+   "offset": 3466,
+   "ptr": [
+    1774
+   ],
+   "jp": "その、えっと‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000da6",
+   "offset": 3494,
+   "ptr": [
+    1800
+   ],
+   "jp": "言うまでもないが、わらわには",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000dd2",
+   "offset": 3538,
+   "ptr": [
+    1808
+   ],
+   "jp": "機体の温度を自己調節する機構がある",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000e06",
+   "offset": 3590,
+   "ptr": [
+    1824
+   ],
+   "jp": "なので、同衾のメリットは皆無じゃな",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000e3a",
+   "offset": 3642,
+   "ptr": [
+    1858
+   ],
+   "jp": "で、ですよね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000e56",
+   "offset": 3670,
+   "ptr": [
+    1884
+   ],
+   "jp": "じゃが、どうしても添い寝を希望するのなら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000e94",
+   "offset": 3732,
+   "ptr": [
+    1892
+   ],
+   "jp": "応じてやらぬこともないぞよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000ec0",
+   "offset": 3776,
+   "ptr": [
+    1908
+   ],
+   "jp": "人肌恋しいのなら、素直に言うがよい♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000ef8",
+   "offset": 3832,
+   "ptr": [
+    1924
+   ],
+   "jp": "いや、いいです　ひとりで寝られますから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000f32",
+   "offset": 3890,
+   "ptr": [
+    1972
+   ],
+   "jp": "（誰かに添い寝してほしかったってわけ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000f6a",
+   "offset": 3946,
+   "ptr": [
+    1980
+   ],
+   "jp": "　じゃないけどさ、こういう時って‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000fa8",
+   "offset": 4008,
+   "ptr": [
+    1994
+   ],
+   "jp": "（男としての疎外感‥‥‥感じるよなあ）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000fe2",
+   "offset": 4066,
+   "ptr": [
+    2058
+   ],
+   "jp": "‥‥‥ん？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_000ff2",
+   "offset": 4082,
+   "ptr": [
+    2092
+   ],
+   "jp": "お坊ちゃま、もしよろしければですが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_001026",
+   "offset": 4134,
+   "ptr": [
+    2100
+   ],
+   "jp": "不肖、このＡ－ＫＵＭＡめが‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_001058",
+   "offset": 4184,
+   "ptr": [
+    2116
+   ],
+   "jp": "一夜の伽を務めさせていただきますが、如何？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_001098",
+   "offset": 4248,
+   "ptr": [
+    2142
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_0010ac",
+   "offset": 4268,
+   "ptr": [
+    2156
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_0010c0",
+   "offset": 4288,
+   "ptr": [
+    2182
+   ],
+   "jp": "遠慮しとく‥‥‥おやすみ、アクマさん",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm131_0010f8",
+   "offset": 4344,
+   "ptr": [
+    2216
+   ],
+   "jp": "‥‥‥おやすみなさいませ、良い夢を‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

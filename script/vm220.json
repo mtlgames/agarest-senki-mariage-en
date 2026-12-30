@@ -1,0 +1,899 @@
+{
+ "sources": [
+  "00.DAT[220]"
+ ],
+ "pool": 2258,
+ "entries": [
+  {
+   "id": "vm220_0008d4",
+   "offset": 2260,
+   "ptr": [
+    476
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000900",
+   "offset": 2304,
+   "ptr": [
+    504
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_00092e",
+   "offset": 2350,
+   "ptr": [
+    532
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000954",
+   "offset": 2388,
+   "ptr": [
+    560
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000982",
+   "offset": 2434,
+   "ptr": [
+    590
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0009b0",
+   "offset": 2480,
+   "ptr": [
+    620
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0009d6",
+   "offset": 2518,
+   "ptr": [
+    650
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000a04",
+   "offset": 2564,
+   "ptr": [
+    762
+   ],
+   "jp": "謝りたいことがあるって言ってたけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000a38",
+   "offset": 2616,
+   "ptr": [
+    770
+   ],
+   "jp": "いったい、なんなんだ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000a5a",
+   "offset": 2650,
+   "ptr": [
+    792
+   ],
+   "jp": "つまみ食いとか、ド忘れだったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000a88",
+   "offset": 2696,
+   "ptr": [
+    800
+   ],
+   "jp": "今さら驚いたりしないぞ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000aaa",
+   "offset": 2730,
+   "ptr": [
+    832
+   ],
+   "jp": "違う、違う！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000abe",
+   "offset": 2750,
+   "ptr": [
+    840
+   ],
+   "jp": "もっと重要なコトなのだぁ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000ae6",
+   "offset": 2790,
+   "ptr": [
+    862
+   ],
+   "jp": "ふむ‥‥‥言ってみろよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000b0c",
+   "offset": 2828,
+   "ptr": [
+    894
+   ],
+   "jp": "無理だった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000b26",
+   "offset": 2854,
+   "ptr": [
+    916
+   ],
+   "jp": "なにが？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000b34",
+   "offset": 2868,
+   "ptr": [
+    958
+   ],
+   "jp": "だーかーらぁーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000b54",
+   "offset": 2900,
+   "ptr": [
+    990
+   ],
+   "jp": "ばいんばいんにならないのだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000b86",
+   "offset": 2950,
+   "ptr": [
+    998
+   ],
+   "jp": "がんばったんだけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000bac",
+   "offset": 2988,
+   "ptr": [
+    1020
+   ],
+   "jp": "薫華のおっぱい、ぺったんこのままで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000be0",
+   "offset": 3040,
+   "ptr": [
+    1028
+   ],
+   "jp": "うんともすんとも言わないのだぁ～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000c18",
+   "offset": 3096,
+   "ptr": [
+    1050
+   ],
+   "jp": "‥‥‥って、お前、あれからずっと",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000c4a",
+   "offset": 3146,
+   "ptr": [
+    1058
+   ],
+   "jp": "おっきくしようとしてたのか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000c78",
+   "offset": 3192,
+   "ptr": [
+    1080
+   ],
+   "jp": "うん‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000c88",
+   "offset": 3208,
+   "ptr": [
+    1112
+   ],
+   "jp": "バナナミルクをごくごくしたり",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000cb4",
+   "offset": 3252,
+   "ptr": [
+    1120
+   ],
+   "jp": "毎日、寄せてあげたりしてたのに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000ce2",
+   "offset": 3298,
+   "ptr": [
+    1142
+   ],
+   "jp": "おっきくなんにゃいよぉ‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000d10",
+   "offset": 3344,
+   "ptr": [
+    1164
+   ],
+   "jp": "そりゃ、体質とかだってあるだろうし",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000d44",
+   "offset": 3396,
+   "ptr": [
+    1172
+   ],
+   "jp": "そう簡単には‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000d60",
+   "offset": 3424,
+   "ptr": [
+    1204
+   ],
+   "jp": "ばいんばいんで、ゆさゆさってしたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000d94",
+   "offset": 3476,
+   "ptr": [
+    1212
+   ],
+   "jp": "男の人は、みんなデロデロになるって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000dc8",
+   "offset": 3528,
+   "ptr": [
+    1234
+   ],
+   "jp": "パニーニャが言ってたから、だから薫華も",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000e02",
+   "offset": 3586,
+   "ptr": [
+    1242
+   ],
+   "jp": "レインを喜ばせたかったのに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000e34",
+   "offset": 3636,
+   "ptr": [
+    1256
+   ],
+   "jp": "（そっか‥‥‥薫華が悲しんでるのは、俺を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000e72",
+   "offset": 3698,
+   "ptr": [
+    1264
+   ],
+   "jp": "　喜ばせたいのに、無理だったからなのか）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000eb0",
+   "offset": 3760,
+   "ptr": [
+    1294
+   ],
+   "jp": "でもねっ！　最後の手段があるんだよっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000eea",
+   "offset": 3818,
+   "ptr": [
+    1326
+   ],
+   "jp": "ちょっと恥ずかしいんだけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000f1c",
+   "offset": 3868,
+   "ptr": [
+    1334
+   ],
+   "jp": "その、す、好きな男の人に‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000f4a",
+   "offset": 3914,
+   "ptr": [
+    1356
+   ],
+   "jp": "揉んでもらえば、すぐだって‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000f7c",
+   "offset": 3964,
+   "ptr": [
+    1378
+   ],
+   "jp": "な！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000f86",
+   "offset": 3974,
+   "ptr": [
+    1410
+   ],
+   "jp": "薫華、レインのことが大好きだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000fb8",
+   "offset": 4024,
+   "ptr": [
+    1418
+   ],
+   "jp": "きっと、絶対、おっきくなるはずなのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_000ff2",
+   "offset": 4082,
+   "ptr": [
+    1450
+   ],
+   "jp": "だから、レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001012",
+   "offset": 4114,
+   "ptr": [
+    1458
+   ],
+   "jp": "好きなだけおっきく、して‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001040",
+   "offset": 4160,
+   "ptr": [
+    1480
+   ],
+   "jp": "ちょっと待った～っ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001060",
+   "offset": 4192,
+   "ptr": [
+    1488
+   ],
+   "jp": "いいから胸元を直せって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001088",
+   "offset": 4232,
+   "ptr": [
+    1520
+   ],
+   "jp": "ううっ、でも‥‥‥っ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0010a8",
+   "offset": 4264,
+   "ptr": [
+    1528
+   ],
+   "jp": "レインは、おっきいのが好きだから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0010da",
+   "offset": 4314,
+   "ptr": [
+    1550
+   ],
+   "jp": "ぺたんこじゃ‥‥‥キライになっちゃう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001112",
+   "offset": 4370,
+   "ptr": [
+    1558
+   ],
+   "jp": "薫華、そんなのはイヤなのだぁ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001140",
+   "offset": 4416,
+   "ptr": [
+    1580
+   ],
+   "jp": "ならない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001150",
+   "offset": 4432,
+   "ptr": [
+    1612
+   ],
+   "jp": "へ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001158",
+   "offset": 4440,
+   "ptr": [
+    1634
+   ],
+   "jp": "ああ、たしかに俺は",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001174",
+   "offset": 4468,
+   "ptr": [
+    1642
+   ],
+   "jp": "おっきな胸が好きだよっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_00119a",
+   "offset": 4506,
+   "ptr": [
+    1664
+   ],
+   "jp": "だけど、それだけで好きとかキライとか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0011d2",
+   "offset": 4562,
+   "ptr": [
+    1672
+   ],
+   "jp": "そんな色眼鏡なんかで、区別したりしない！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001210",
+   "offset": 4624,
+   "ptr": [
+    1702
+   ],
+   "jp": "どーゆーこと？？？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_00122c",
+   "offset": 4652,
+   "ptr": [
+    1724
+   ],
+   "jp": "好きにも、色々あるってことだよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001264",
+   "offset": 4708,
+   "ptr": [
+    1746
+   ],
+   "jp": "ぺたんこだからって、薫華を好きな気持ちが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0012a2",
+   "offset": 4770,
+   "ptr": [
+    1754
+   ],
+   "jp": "それで、へっちゃうわけじゃないんだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0012d6",
+   "offset": 4822,
+   "ptr": [
+    1776
+   ],
+   "jp": "それに、キュプラも言ってただろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001308",
+   "offset": 4872,
+   "ptr": [
+    1784
+   ],
+   "jp": "その‥‥‥おっきいせいで‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001336",
+   "offset": 4918,
+   "ptr": [
+    1806
+   ],
+   "jp": "うまく飛べなくて、困ってるって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001364",
+   "offset": 4964,
+   "ptr": [
+    1838
+   ],
+   "jp": "あ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_00136c",
+   "offset": 4972,
+   "ptr": [
+    1860
+   ],
+   "jp": "薫華の自慢は、すばしっこくて、駆けっこで",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0013aa",
+   "offset": 5034,
+   "ptr": [
+    1868
+   ],
+   "jp": "誰にも負けないことなんだろ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0013d6",
+   "offset": 5078,
+   "ptr": [
+    1890
+   ],
+   "jp": "おっきくなったら‥‥‥走れなくなるぞ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001410",
+   "offset": 5136,
+   "ptr": [
+    1922
+   ],
+   "jp": "そ、それはイヤなのだぁーっ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_00143e",
+   "offset": 5182,
+   "ptr": [
+    1944
+   ],
+   "jp": "うん、だったら今のままでいいじゃないか",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001478",
+   "offset": 5240,
+   "ptr": [
+    1952
+   ],
+   "jp": "ばいんばいんで、ゆさゆさしてくれなくたって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0014b8",
+   "offset": 5304,
+   "ptr": [
+    1974
+   ],
+   "jp": "ちょこまか元気に動いてる薫華のことが",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0014f0",
+   "offset": 5360,
+   "ptr": [
+    1982
+   ],
+   "jp": "俺は、その‥‥‥好きなんだからさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001522",
+   "offset": 5410,
+   "ptr": [
+    2014
+   ],
+   "jp": "にゃははははっ、そっかぁ‥‥‥♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001554",
+   "offset": 5460,
+   "ptr": [
+    2044
+   ],
+   "jp": "んじゃ、気にするのはオシマイなのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_00158c",
+   "offset": 5516,
+   "ptr": [
+    2052
+   ],
+   "jp": "ありがとね、レイン‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0015b2",
+   "offset": 5554,
+   "ptr": [
+    2074
+   ],
+   "jp": "薫華‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0015c2",
+   "offset": 5570,
+   "ptr": [
+    2120
+   ],
+   "jp": "安心したら、お腹すいちゃった♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_0015f0",
+   "offset": 5616,
+   "ptr": [
+    2128
+   ],
+   "jp": "チョコバナナ、買ってくるのだーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001624",
+   "offset": 5668,
+   "ptr": [
+    2150
+   ],
+   "jp": "またねーっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001638",
+   "offset": 5688,
+   "ptr": [
+    2194
+   ],
+   "jp": "（やれやれ‥‥‥薫華にとっちゃ、まだまだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm220_001676",
+   "offset": 5750,
+   "ptr": [
+    2202
+   ],
+   "jp": "　色気よりも食い気ってことかな？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

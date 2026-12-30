@@ -1,0 +1,877 @@
+{
+ "sources": [
+  "00.DAT[94]"
+ ],
+ "pool": 2826,
+ "entries": [
+  {
+   "id": "vm094_000b0c",
+   "offset": 2828,
+   "ptr": [
+    840
+   ],
+   "jp": "わ！　辺り一面、紫色のキノコがぎっしり！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000b4c",
+   "offset": 2892,
+   "ptr": [
+    882
+   ],
+   "jp": "これだけあったら食べ放題だねぇ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000b7a",
+   "offset": 2938,
+   "ptr": [
+    890
+   ],
+   "jp": "じゅるり‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000b90",
+   "offset": 2960,
+   "ptr": [
+    940
+   ],
+   "jp": "お腹壊すどころか、死んじゃうわよ　確実に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000bce",
+   "offset": 3022,
+   "ptr": [
+    992
+   ],
+   "jp": "そんなにも危険なキノコなのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000bfc",
+   "offset": 3068,
+   "ptr": [
+    1024
+   ],
+   "jp": "ソエルダケは猛毒よ　胞子そのものに",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000c30",
+   "offset": 3120,
+   "ptr": [
+    1032
+   ],
+   "jp": "毒素がたっぷりと含まれてるから",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000c5e",
+   "offset": 3166,
+   "ptr": [
+    1046
+   ],
+   "jp": "多量に吸い込むと、肺が灼けただれて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000c92",
+   "offset": 3218,
+   "ptr": [
+    1054
+   ],
+   "jp": "息ができなくなって死んじゃうの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000cc0",
+   "offset": 3264,
+   "ptr": [
+    1106
+   ],
+   "jp": "うぇ～っ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000cd4",
+   "offset": 3284,
+   "ptr": [
+    1128
+   ],
+   "jp": "だいじょうぶよ　今はまだ傘が開いて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000d08",
+   "offset": 3336,
+   "ptr": [
+    1136
+   ],
+   "jp": "いないから　でも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000d2a",
+   "offset": 3370,
+   "ptr": [
+    1150
+   ],
+   "jp": "本来は、こんなとこに群生するような",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000d5e",
+   "offset": 3422,
+   "ptr": [
+    1158
+   ],
+   "jp": "キノコじゃないんだけどな‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000d8c",
+   "offset": 3468,
+   "ptr": [
+    1210
+   ],
+   "jp": "どうであれ、そんな物騒なシロモノは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000dc0",
+   "offset": 3520,
+   "ptr": [
+    1218
+   ],
+   "jp": "放ってはおけないよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000ddc",
+   "offset": 3548,
+   "ptr": [
+    1232
+   ],
+   "jp": "風向きに注意しながら、焼き払おう",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000e0e",
+   "offset": 3598,
+   "ptr": [
+    1284
+   ],
+   "jp": "待ってください、勇者さま",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000e34",
+   "offset": 3636,
+   "ptr": [
+    1298
+   ],
+   "jp": "あそこ、ほら‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000e50",
+   "offset": 3664,
+   "ptr": [
+    1306
+   ],
+   "jp": "キノコ地帯の真ん中に人が立ってます！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000e88",
+   "offset": 3720,
+   "ptr": [
+    1330
+   ],
+   "jp": "なんだって！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000e9e",
+   "offset": 3742,
+   "ptr": [
+    1370
+   ],
+   "jp": "ぶひひひひひ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000eba",
+   "offset": 3770,
+   "ptr": [
+    1378
+   ],
+   "jp": "ここは、ワシの畑ですぞい？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000ee2",
+   "offset": 3810,
+   "ptr": [
+    1396
+   ],
+   "jp": "部外者は、とっとと出ていってくだされ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000f1a",
+   "offset": 3866,
+   "ptr": [
+    1404
+   ],
+   "jp": "ぶひひひひひ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000f36",
+   "offset": 3894,
+   "ptr": [
+    1450
+   ],
+   "jp": "そうはいかないわ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000f50",
+   "offset": 3920,
+   "ptr": [
+    1458
+   ],
+   "jp": "貴方、これがなんだかわかってるの？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000f84",
+   "offset": 3972,
+   "ptr": [
+    1472
+   ],
+   "jp": "猛毒を撒き散らすキノコなのよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000fb6",
+   "offset": 4022,
+   "ptr": [
+    1494
+   ],
+   "jp": "ぶひひひひ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_000fd0",
+   "offset": 4048,
+   "ptr": [
+    1502
+   ],
+   "jp": "全て承知のうえで、育ててると言ったら？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_00100a",
+   "offset": 4106,
+   "ptr": [
+    1528
+   ],
+   "jp": "な！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001014",
+   "offset": 4116,
+   "ptr": [
+    1560
+   ],
+   "jp": "この畑のキノコたちはねぇ、加工されて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_00104c",
+   "offset": 4172,
+   "ptr": [
+    1568
+   ],
+   "jp": "空飛ぶ爆弾へと変わるんですよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001080",
+   "offset": 4224,
+   "ptr": [
+    1594
+   ],
+   "jp": "ふわふわと風に乗って、人間の街の上で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0010b8",
+   "offset": 4280,
+   "ptr": [
+    1602
+   ],
+   "jp": "ぱぁんと破裂し、毒を撒き散らす‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0010f0",
+   "offset": 4336,
+   "ptr": [
+    1628
+   ],
+   "jp": "ぶひひひひひひひひっ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001112",
+   "offset": 4370,
+   "ptr": [
+    1636
+   ],
+   "jp": "さぞや楽しい騒ぎになるでしょうなぁ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_00114c",
+   "offset": 4428,
+   "ptr": [
+    1674
+   ],
+   "jp": "楽しいって‥‥‥そんなこと、冗談でも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001184",
+   "offset": 4484,
+   "ptr": [
+    1682
+   ],
+   "jp": "口にしたらいけないことですよ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0011b6",
+   "offset": 4534,
+   "ptr": [
+    1734
+   ],
+   "jp": "違うよ、ファルシア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0011d2",
+   "offset": 4562,
+   "ptr": [
+    1742
+   ],
+   "jp": "こいつ、本気で言ってるのだ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0011fa",
+   "offset": 4602,
+   "ptr": [
+    1756
+   ],
+   "jp": "それに、このおぞましい気配‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_00122c",
+   "offset": 4652,
+   "ptr": [
+    1764
+   ],
+   "jp": "どう考えても、人のものじゃないよ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001260",
+   "offset": 4704,
+   "ptr": [
+    1820
+   ],
+   "jp": "あんた、いったい何者なんだ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_00128e",
+   "offset": 4750,
+   "ptr": [
+    1842
+   ],
+   "jp": "ぶっひっひっひっひ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0012b4",
+   "offset": 4788,
+   "ptr": [
+    1950
+   ],
+   "jp": "我らは、悪の秘密結社「BUTCHER」！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0012e4",
+   "offset": 4836,
+   "ptr": [
+    1958
+   ],
+   "jp": "傲慢な人間どもを滅ぼし、この世界を",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001318",
+   "offset": 4888,
+   "ptr": [
+    1974
+   ],
+   "jp": "選ばれし民‥‥‥ハイオークによる覇権",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001350",
+   "offset": 4944,
+   "ptr": [
+    1982
+   ],
+   "jp": "によって、支配する地獄の軍団なのだ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001388",
+   "offset": 5000,
+   "ptr": [
+    2030
+   ],
+   "jp": "ブヒハハハハハハッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0013aa",
+   "offset": 5034,
+   "ptr": [
+    2098
+   ],
+   "jp": "‥‥‥‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0013be",
+   "offset": 5054,
+   "ptr": [
+    2106
+   ],
+   "jp": "レインたち",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0013ce",
+   "offset": 5070,
+   "ptr": [
+    2164
+   ],
+   "jp": "な、なんて恐ろしいことを‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0013fc",
+   "offset": 5116,
+   "ptr": [
+    2178
+   ],
+   "jp": "我らを狙う、ブタさんの影",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001422",
+   "offset": 5154,
+   "ptr": [
+    2186
+   ],
+   "jp": "侮りがたしなのだ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001444",
+   "offset": 5188,
+   "ptr": [
+    2246
+   ],
+   "jp": "いや、あのさ　二人とも‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001470",
+   "offset": 5232,
+   "ptr": [
+    2254
+   ],
+   "jp": "それ、もしかして本気で言ってる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0014a2",
+   "offset": 5282,
+   "ptr": [
+    2276
+   ],
+   "jp": "当たり前じゃないですか！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0014ca",
+   "offset": 5322,
+   "ptr": [
+    2290
+   ],
+   "jp": "相手は、世界征服なんかを企む",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0014f6",
+   "offset": 5366,
+   "ptr": [
+    2298
+   ],
+   "jp": "悪の軍団なんですよ？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001516",
+   "offset": 5398,
+   "ptr": [
+    2312
+   ],
+   "jp": "いや、けどさ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001532",
+   "offset": 5426,
+   "ptr": [
+    2372
+   ],
+   "jp": "ううん、レイン　もしかしたら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_00155e",
+   "offset": 5470,
+   "ptr": [
+    2380
+   ],
+   "jp": "私たちのほうが間違ってるのかも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_00158c",
+   "offset": 5516,
+   "ptr": [
+    2404
+   ],
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001594",
+   "offset": 5524,
+   "ptr": [
+    2428
+   ],
+   "jp": "言ってることはおバカでも、毒キノコは",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0015cc",
+   "offset": 5580,
+   "ptr": [
+    2436
+   ],
+   "jp": "こうして目の前にあるってこと！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0015fa",
+   "offset": 5626,
+   "ptr": [
+    2460
+   ],
+   "jp": "あ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001604",
+   "offset": 5636,
+   "ptr": [
+    2474
+   ],
+   "jp": "すくなくとも、コイツらは本気で",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001632",
+   "offset": 5682,
+   "ptr": [
+    2482
+   ],
+   "jp": "人間を滅ぼすための活動をしている",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001664",
+   "offset": 5732,
+   "ptr": [
+    2496
+   ],
+   "jp": "放っておくのは危険だわ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_00168a",
+   "offset": 5770,
+   "ptr": [
+    2544
+   ],
+   "jp": "ブヒッ、我らに刃向かおうとは‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0016be",
+   "offset": 5822,
+   "ptr": [
+    2552
+   ],
+   "jp": "つくづく、おバカなヤツらめ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0016f0",
+   "offset": 5872,
+   "ptr": [
+    2588
+   ],
+   "jp": "戦闘員の野郎どもォ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001710",
+   "offset": 5904,
+   "ptr": [
+    2612
+   ],
+   "jp": "ブヒイイィィ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001730",
+   "offset": 5936,
+   "ptr": [
+    2656
+   ],
+   "jp": "ぶ、ブタさんが増えましたぁ！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_00175e",
+   "offset": 5982,
+   "ptr": [
+    2708
+   ],
+   "jp": "（この動き‥‥‥確かに、よく訓練された",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_001798",
+   "offset": 6040,
+   "ptr": [
+    2716
+   ],
+   "jp": "　兵隊のものとしか思えない‥‥‥！？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_0017d2",
+   "offset": 6098,
+   "ptr": [
+    2750
+   ],
+   "jp": "野郎ども、そいつらを始末してしまえ！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm094_00180a",
+   "offset": 6154,
+   "ptr": [
+    2774
+   ],
+   "jp": "ブヒイイィィ～ッ！！",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}

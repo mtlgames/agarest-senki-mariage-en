@@ -81,5 +81,34 @@ All use 32-bit relative byte offsets to tail UTF-8 string pools:
 - `03.DAT[4][0]`: Ending / CG Gallery titles (11 entries, stride `0x1c`)
 
 ### E. `EBOOT.ELF` — Hardcoded System & Battle Strings (383 UTF-8 JP strings)
-- Located in `SH[39]` `.rodata` (`vaddr 0x17d7d0..0x185dc8`): battle popups (`クリティカル`, `ランクアップ`, `%dG 盗んだ！`), equip restrictions (`レイン専用`, `第一世代ヒロイン専用`), menu/shop/guild prompts, save/load/install messages, save-slot titles.
+- The initial two-character scan of `SH[39]` `.rodata` (`vaddr 0x17d7d0..0x185dc8`) found 383 strings including battle popups (`クリティカル`, `ランクアップ`, `%dG 盗んだ！`), equip restrictions (`レイン専用`, `第一世代ヒロイン専用`), menu/shop/guild prompts, save/load/install messages and save-slot titles. See §4 for the full count.
 - Referenced via PRX relocations (`R_MIPS_HI16`/`R_MIPS_LO16` and `R_MIPS_32` in `PH[2]`). Can patch in place (within NUL padding) or relocate into an appended `PH[1]` blob by rewriting the PRX relocations.
+
+## 4. Extraction and verification
+
+Run `python -X utf8 tools/extract.py --out work/fresh-script` to reproduce the JSON. The default directory is `script/`. The command refuses a directory containing JSON. Both the extractor and `python -X utf8 -m pytest -q tests/test_extract.py` require the ISO checked by `rom.sha1` and the corresponding original plaintext `work/re/EBOOT.ELF` (SHA-1 `a33cfaa0c03c62db34c0159387bd286485be28ac`). Keep both inputs local. No cached `work/iso` files are read.
+
+| JSON | Files | Entries | Location |
+|---|---:|---:|---|
+| vmNNN | 508 | 37,893 | NNN is the actual 00.DAT slot. 073 and 539 have empty pools. |
+| dbNN | 14 | 2,099 | 10.DAT[13] sub-table NN |
+| tutorial, speakers, quests, credits, town, dungeon0/1, mapNNN | 26 | 1,689 | 02.DAT, with all physical locations in `sources` |
+| bestiary, events, endings | 3 | 408 | 03.DAT |
+| system | 1 | 461 | ELF virtual addresses, including ASCII labels and data rows |
+| title | 1 | 1 | PARAM.SFO TITLE, 127 bytes plus terminator |
+
+The 42,551 logical entries cover 48,489 physical entries. For tables with several `sources`, the extractor compares the complete original leaves and lists each path. Reinsert into every path. Within a pool, each unique address gets one row with every referring pointer. Equal words at different addresses keep distinct IDs.
+
+### Row fields and reinsertion notes
+
+- `id` combines the file stem and original hex offset. Keep IDs fixed across builds. `pool`, `offset` and `ptr` are **byte** offsets in the original unpacked leaf, decimal in JSON. `pool` is null for the ELF and SFO.
+- In VM files each pointer names the PUSH instruction. The high nibble and following low word encode a 20-bit **word** offset from the pool. Retain two-byte alignment. In the other DATs each pointer is the address of a 32-bit relative byte offset from the leaf start. `tools/mariage_text.py:tables` specifies the record strides and pointer fields. Tutorial pages begin at 0x60 with 22 page records of stride 0x418. The gallery tables have image data between their records and title pools.
+- In the executable, each pointer is a virtual address of a relocated word or a pair of HI16 and LO16 instruction addresses. These are relocation references, not a guarantee of safe independent relocation. Check shared high halves and indirect use before moving strings. For SFO, the pointer field is relative to the value table. Update the used size at pointer field minus eight.
+- `jp` preserves whitespace and custom glyph codepoints. `[n]` encodes an embedded NUL and `[lf]` encodes a line feed. There are 805 embedded NULs and 30 LFs. A prompt can include answer labels in the same record. Preserve line order, final terminators, alignment and printf conversions. The final NUL and following zero bytes are outside the row. Use the original span to the next pointer target to recover the trailing zeros for tables. Descriptions and gallery entries often have two. Check final padding separately when resizing.
+- `en` is empty on extraction. `--lang` changes the target field. `box` is a provisional usage group for marker testing. For `status: data`, preserve the 11 blank layout strings and six punctuation constants at 0x184960..0x184974 used by executable code. Confirm those uses in phase 5. The two blanks at 0x17ec44 and 0x182c4c have no direct relocation. Player-facing punctuation elsewhere is included.
+
+### Coverage
+
+The gate decodes each span through the UTF-8 table, checks the committed source and pointers, re-encodes it and rebuilds every VM and table tail from a zero buffer. In the string section of the ELF it accounts for every three-byte UTF-8 candidate apart from binary bytes at 0x184f2e. Two strings start directly after binary data at 0x180f60 and 0x182fe8. Nine executable records contain additional unpointed lines.
+
+The independent scan checks kana runs and known names against all leaves of 10.DAT and 00–03.DAT, including compressed entries, plus the executable and SFO. It cannot establish which boxes are visible at runtime or detect text assembled by code. Rasterized Japanese, movies and the redundant install bundle are outside this text gate.

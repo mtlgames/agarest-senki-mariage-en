@@ -1,0 +1,679 @@
+{
+ "sources": [
+  "00.DAT[227]"
+ ],
+ "pool": 3680,
+ "entries": [
+  {
+   "id": "vm227_000e62",
+   "offset": 3682,
+   "ptr": [
+    2408
+   ],
+   "jp": "乙女たちの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_000e8e",
+   "offset": 3726,
+   "ptr": [
+    2436
+   ],
+   "jp": "ファルシアの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_000ebc",
+   "offset": 3772,
+   "ptr": [
+    2464
+   ],
+   "jp": "薫華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_000ee2",
+   "offset": 3810,
+   "ptr": [
+    2492
+   ],
+   "jp": "パニーニャの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_000f10",
+   "offset": 3856,
+   "ptr": [
+    2522
+   ],
+   "jp": "ジオレットの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_000f3e",
+   "offset": 3902,
+   "ptr": [
+    2552
+   ],
+   "jp": "彩華の好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_000f64",
+   "offset": 3940,
+   "ptr": [
+    2582
+   ],
+   "jp": "ピアディナの好感度が上がった！",
+   "en": "",
+   "box": "event",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_000f92",
+   "offset": 3986,
+   "ptr": [
+    2670
+   ],
+   "jp": "（ファルシアのやつ‥‥‥遊びにいったら",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_000fcc",
+   "offset": 4044,
+   "ptr": [
+    2678
+   ],
+   "jp": "　部屋に戻って待ってろ、って言っといて）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00100a",
+   "offset": 4106,
+   "ptr": [
+    2692
+   ],
+   "jp": "（ずいぶんと時間が経つけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00103c",
+   "offset": 4156,
+   "ptr": [
+    2700
+   ],
+   "jp": "　まさか、忘れちゃいないだろうな？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001074",
+   "offset": 4212,
+   "ptr": [
+    2738
+   ],
+   "jp": "レイン、ドア開けてくれる？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00109c",
+   "offset": 4252,
+   "ptr": [
+    2746
+   ],
+   "jp": "ちょっと両手が塞がってて‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0010ca",
+   "offset": 4298,
+   "ptr": [
+    2760
+   ],
+   "jp": "ああ、ちょっと待って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0010ea",
+   "offset": 4330,
+   "ptr": [
+    2804
+   ],
+   "jp": "ごめんね、手間取っちゃって",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001112",
+   "offset": 4370,
+   "ptr": [
+    2812
+   ],
+   "jp": "仕上げをするから、少しだけ外に出てて？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00114c",
+   "offset": 4428,
+   "ptr": [
+    2826
+   ],
+   "jp": "おいおい、今度は追い出されるのか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001180",
+   "offset": 4480,
+   "ptr": [
+    2850
+   ],
+   "jp": "もう少しだから、ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0011a0",
+   "offset": 4512,
+   "ptr": [
+    2864
+   ],
+   "jp": "はいはい、わかったよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0011c0",
+   "offset": 4544,
+   "ptr": [
+    2928
+   ],
+   "jp": "（甘い匂いがしたから、お菓子とか作って",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0011fa",
+   "offset": 4602,
+   "ptr": [
+    2936
+   ],
+   "jp": "　きたことぐらいは、わかるけどさ‥‥‥）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001238",
+   "offset": 4664,
+   "ptr": [
+    2950
+   ],
+   "jp": "（でも‥‥‥急に、どうしたんだろう？）",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001272",
+   "offset": 4722,
+   "ptr": [
+    2990
+   ],
+   "jp": "お待たせ！　入ってもいいよー？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0012a0",
+   "offset": 4768,
+   "ptr": [
+    3004
+   ],
+   "jp": "それじゃ、入るぞ‥‥‥って！？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0012ce",
+   "offset": 4814,
+   "ptr": [
+    3080
+   ],
+   "jp": "お誕生日おめでとう、レインっ♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0012fc",
+   "offset": 4860,
+   "ptr": [
+    3094
+   ],
+   "jp": "あ‥‥‥そっか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00131c",
+   "offset": 4892,
+   "ptr": [
+    3102
+   ],
+   "jp": "今日は、俺の誕生日‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001342",
+   "offset": 4930,
+   "ptr": [
+    3124
+   ],
+   "jp": "旅してると、日付の感覚とか曖昧に",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001374",
+   "offset": 4980,
+   "ptr": [
+    3132
+   ],
+   "jp": "なっちゃうからね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00138e",
+   "offset": 5006,
+   "ptr": [
+    3146
+   ],
+   "jp": "絶対、忘れてると思って‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0013ba",
+   "offset": 5050,
+   "ptr": [
+    3154
+   ],
+   "jp": "こっそりお祝いの準備をしてたの♪",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0013ec",
+   "offset": 5100,
+   "ptr": [
+    3168
+   ],
+   "jp": "そうだったのか‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00140c",
+   "offset": 5132,
+   "ptr": [
+    3182
+   ],
+   "jp": "ありがとう、ファルシア",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00142e",
+   "offset": 5166,
+   "ptr": [
+    3190
+   ],
+   "jp": "うれしいよ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001448",
+   "offset": 5192,
+   "ptr": [
+    3212
+   ],
+   "jp": "お手製ケーキで恥ずかしいけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001474",
+   "offset": 5236,
+   "ptr": [
+    3220
+   ],
+   "jp": "ふたりっきりだから、いいよね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0014a2",
+   "offset": 5282,
+   "ptr": [
+    3234
+   ],
+   "jp": "てことは、他のみんなには‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0014d0",
+   "offset": 5328,
+   "ptr": [
+    3266
+   ],
+   "jp": "な・い・し・ょ③",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0014ea",
+   "offset": 5354,
+   "ptr": [
+    3280
+   ],
+   "jp": "幼馴染みだから知ってることだもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00151c",
+   "offset": 5404,
+   "ptr": [
+    3288
+   ],
+   "jp": "わいわいパーティもいいけど‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00154e",
+   "offset": 5454,
+   "ptr": [
+    3310
+   ],
+   "jp": "今だけは、レインのこと独り占めさせて",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001586",
+   "offset": 5510,
+   "ptr": [
+    3318
+   ],
+   "jp": "昔みたいに‥‥‥ね？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0015a6",
+   "offset": 5542,
+   "ptr": [
+    3332
+   ],
+   "jp": "うん、わかった‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0015c6",
+   "offset": 5574,
+   "ptr": [
+    3346
+   ],
+   "jp": "えへへ♪　それじゃ、お茶を淹れるね",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0015fa",
+   "offset": 5626,
+   "ptr": [
+    3388
+   ],
+   "jp": "なあ、ファルシア‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00161c",
+   "offset": 5660,
+   "ptr": [
+    3402
+   ],
+   "jp": "なぁに？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00162a",
+   "offset": 5674,
+   "ptr": [
+    3416
+   ],
+   "jp": "今日のお礼にさ、ファルシアの誕生日にも",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001664",
+   "offset": 5732,
+   "ptr": [
+    3424
+   ],
+   "jp": "お祝いのお返しをしたいんだけど",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001692",
+   "offset": 5778,
+   "ptr": [
+    3438
+   ],
+   "jp": "何か欲しいものとか‥‥‥あるか？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0016c4",
+   "offset": 5828,
+   "ptr": [
+    3446
+   ],
+   "jp": "がんばって、用意するからさ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0016ec",
+   "offset": 5868,
+   "ptr": [
+    3468
+   ],
+   "jp": "うーん‥‥‥それじゃあ‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001718",
+   "offset": 5912,
+   "ptr": [
+    3490
+   ],
+   "jp": "誕生日には、子供の頃に約束したもの",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00174c",
+   "offset": 5964,
+   "ptr": [
+    3498
+   ],
+   "jp": "くれるとうれしいなあ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_00176c",
+   "offset": 5996,
+   "ptr": [
+    3512
+   ],
+   "jp": "子供の頃の約束？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001786",
+   "offset": 6022,
+   "ptr": [
+    3526
+   ],
+   "jp": "ごめん‥‥‥覚えてない‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0017b2",
+   "offset": 6066,
+   "ptr": [
+    3548
+   ],
+   "jp": "じゃあ、思い出してほしいな？",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_0017de",
+   "offset": 6110,
+   "ptr": [
+    3556
+   ],
+   "jp": "次の誕生日までに‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001800",
+   "offset": 6144,
+   "ptr": [
+    3570
+   ],
+   "jp": "私‥‥‥待ってるから‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001828",
+   "offset": 6184,
+   "ptr": [
+    3584
+   ],
+   "jp": "わかった‥‥‥努力してみるよ",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001854",
+   "offset": 6228,
+   "ptr": [
+    3592
+   ],
+   "jp": "がっかりさせないよう、なんとかする",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  },
+  {
+   "id": "vm227_001888",
+   "offset": 6280,
+   "ptr": [
+    3624
+   ],
+   "jp": "うん、楽しみにしてるね‥‥‥",
+   "en": "",
+   "box": "dialogue",
+   "status": "todo"
+  }
+ ]
+}
