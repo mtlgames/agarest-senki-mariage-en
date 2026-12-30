@@ -12,3 +12,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `setup.md`: windowed PPSSPP v2.0.2 started minimized stops at "Failed initializing graphics ... No backbuffers" and writes `FailedGraphicsBackends.txt` (delete it); start it with SW_SHOWNOACTIVATE instead.
 - `setup.md`: commit PPSSPP's `controls.ini`, not `ppsspp.ini`: the latter holds a MAC address and local paths.
 - `emulator-qa.md` §PPSSPP: `psp.Run.wait_stop` resets the socket timeout on every incoming WebSocket event (such as game log messages), so a hung route never trips `s.settimeout`; track a wall-clock deadline inside `Game.run()` after `super().__init__` acquires the emulator slot.
+- `platform-psp.md` §Image: verify by full ISO path. The firmware updater in SYSDIR/UPDATE has its own EBOOT.BIN and PARAM.SFO and can silently replace the game entries in a basename lookup.
+- `pipeline.md` §Width gate: Mariage has 32 decoded glyph slots per dialogue line at 0x8f5a0 and 64 glyph objects per box at 0x8f598. The half-width font alone lets a single 42-letter probe look plausible and the second line crash.

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started (4. Extract passed 2026-12-30). Last build matches the Japanese dump.
+- **Phase:** 5. Engine spike and marker build in progress. Keep the Japanese identity image separate from `build/marker3.iso`.
 - **Done:**
   - Phase 0: repo wired (hook, guard, doctor gate), build/check/smoke commands, PPSSPP headless selfcheck, boot route to prologue text, owner's rulings in `docs/decisions.md`.
   - Phase 1: full verified RE in `docs/re/` (`disc-and-archives.md`, `compression.md`, `text.md`, `font.md`, `graphics.md`) and initial official English spellings in `glossary.md`:
@@ -25,8 +25,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - The no-edit path preserves the signed EBOOT and stored PGD extents. Updating these for changed executable strings or install data remains insertion work. Keep `build_identity` independent of translated builds.
   - Phase 4: `python -X utf8 -m pytest -q tests/test_extract.py` passed 5/5. Committed source format in `script/` has 42,551 entries (48,489 counting duplicate tables) in 553 files. All 1,793,286 source bytes roundtrip. The original ISO and the matching local `work/re/EBOOT.ELF` are required for this gate.
     - `tools/extract.py`, `tools/mariage_text.py` and `tools/tbl.py` cover 508 VM scripts, 43 distinct tables (81 physical), 461 executable entries and the XMB title. See `docs/re/text.md` §4 for the JSON, pointer units, [n] vs [lf], aliases and 17 data rows. The 383-string recon count missed short labels, punctuation, and text adjacent to binary data.
-- **Next:** phase 5. Read the skill's pipeline marker and width sections and PSP notes. Keep the identity build separate. Implement insertion and a cold-boot marker build, verify the native ASCII font and measure each box in-game. Refine provisional box groups (especially VM event and system), verify multi-line layouts, and review the data exclusions. Keep all copies in sync. No English translations yet.
-- **Open bugs:** none.
+  - Phase 5 in progress. `python -X utf8 tools/markers.py build` uses the local ELF and pyeboot, updates UMD resources only and leaves the install bundle alone. Boot with a fresh memstick. Both marker ISOs read back all 551 logical pools, including all copies, and the XMB title. 42,534 unique markers plus 17 preserved constants. Four marker regression tests and 24/24 project tests passed. Initial measurements in `docs/boxes.tsv` are provisional until the tour passes. See `docs/re/markers.md`.
+- **Next:** finish phase 5 marker tour, verify the native ASCII font and measure each variant in-game. No English translations yet.
+- **Open bugs:** earlier marker images stalled in the town tutorial and at two 42-character dialogue lines. See the PCs, test images and renderer limits in `docs/re/markers.md`. Re-test on marker3.
 - **Waiting on the user:**
   - Not blocking: windowed PPSSPP boots the game and its keyboard bindings are set, but no key press was tested: that needs the window in front, which takes over the desktop. Start `tools/ppsspp/PPSSPPWindows64.exe`, load the ISO, press X or Space once.
   - Not blocking: the dump's SHA-1 was not compared with Redump.

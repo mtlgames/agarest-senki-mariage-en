@@ -183,6 +183,8 @@ class Game(psp.Run):
     def run(self, frames):
         """Advance FRAMES 60Hz frames, dispatching breakpoint hooks and scheduled self.later callbacks."""
         self.f += frames
+        last_stop = None
+        repeats = 0
         while True:
             if time.monotonic() > self.deadline:
                 raise TimeoutError(f"Game.run exceeded wall deadline at frame {self.f}")
@@ -206,6 +208,11 @@ class Game(psp.Run):
             st2 = self.ws.call("cpu.status")
             if st2["stepping"]:
                 pc = st2.get("pc")
+                here = (pc, st2["us"])
+                repeats = repeats + 1 if here == last_stop else 0
+                last_stop = here
+                if repeats >= 12:
+                    raise RuntimeError(f"CPU stuck at {pc:#x} f={self.f}, files={self.files[-8:]}")
                 if pc in self.hooks:
                     r = self.regs()
                     fn = self.hooks.get(r["pc"])

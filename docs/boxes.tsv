@@ -1,0 +1,33 @@
+# PROVISIONAL stress widths. A dash means this group still needs a marker shot.
+# group	wrap	line_max	shot	note
+dialogue	none	32	-	32 decoded characters per line, 2 lines
+tag	none	12	-	-
+choice	none	30	-	-
+notice	none	36	-	-
+area	none	18	-	-
+party	none	10	-	-
+enemy	none	18	-	-
+item	none	18	-	-
+trait	none	18	-	-
+detail	stored	64	-	-
+bestiary_name	none	18	-	-
+bestiary_description	stored	66	-	-
+credit_left	none	18	-	Paired
+credit_right	none	26	-	Paired
+credit_single	none	46	-	Solo
+endings_title	none	32	-	-
+events_title	none	28	-	-
+quests_title	none	18	-	-
+quests_client	none	24	-	-
+quests_description	stored	28	-	-
+tutorial_page	stored	50	-	-
+answer	none	6	-	-
+button	none	12	-	-
+help	stored	60	-	-
+stat	none	3	-	-
+condition	none	24	-	-
+category	none	14	-	-
+firmware	stored	36	-	-
+prompt	stored	38	-	-
+label	none	18	-	-
+xmb	none	32	-	-

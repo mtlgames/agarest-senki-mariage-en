@@ -54,7 +54,7 @@ def run_viewer(entries, iso, out, state=None, one_per_box=False, donor_script=77
     os.makedirs(out, exist_ok=True)
     log_path = os.path.join(out, "log.txt")
     tsv_path = os.path.join(out, "viewer.tsv")
-    g = mariage.Game(iso=iso, out=out, state=state, timeout=300)
+    g = mariage.Game(iso=iso, out=out, state=state, timeout=3000)
     shown = []
     try:
         g.watch_files()

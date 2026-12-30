@@ -92,6 +92,11 @@ def run_keys(g, keys):
             g.run(int(step.split()[1]))
         elif step.startswith("tut "):
             g.dismiss_tutorial(int(step.split()[1]))
+        elif step.startswith("shot "):
+            name = step.split()[1]
+            if not re.fullmatch(r"[a-zA-Z0-9_-]+", name):
+                raise ValueError("invalid shot name")
+            g.shot(name + ".png")
         else:
             g.tap(step, 6, 22)
 
@@ -124,10 +129,10 @@ def warp_after_ng(g, mode_id, extra_g=None, dungeon=None, battle_id=None, unlock
     return ok
 
 
-def run_scene(spec, iso, out, state_out=None, text_log=False, shots=False, god=False, sav=None):
+def run_scene(spec, iso, out, state_out=None, text_log=False, shots=False, god=False, sav=None, game=None):
     os.makedirs(out, exist_ok=True)
     plain = bool(sav)
-    g = mariage.Game(iso=iso, out=out, sav=sav, plain_save=plain, timeout=240)
+    g = game or mariage.Game(iso=iso, out=out, sav=sav, plain_save=plain, timeout=3000)
     log_fh = None
     try:
         g.watch_files()
@@ -217,7 +222,8 @@ def run_scene(spec, iso, out, state_out=None, text_log=False, shots=False, god=F
     finally:
         if log_fh:
             log_fh.close()
-        g.close()
+        if game is None:
+            g.close()
 
 
 def make_base_save(iso, dst_parent):
