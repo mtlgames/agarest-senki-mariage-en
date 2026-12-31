@@ -591,12 +591,16 @@ def check_reviews():
     from skill import SKILL
     story_ = ROOT / "work/qa/story"
     manifest = story_ / "manifest.tsv"
-    judged = {Path(r[1]).name for r in read_tsv(manifest)} if manifest.exists() else set()
+    rows = read_tsv(manifest) if manifest.exists() else []
+    judged = {Path(r[1]).name for r in rows}
+    # a verdict counts only for the file checked below, not a same-named copy elsewhere
+    elsewhere = [f"{r[0]}: manifest points at {r[1]}, not work/qa/story/chapters/" for r in rows
+                 if (ROOT / r[1]).resolve() != (story_ / "chapters" / f"{r[0]}.txt").resolve()]
     texts, lost = chapter_texts(ROOT / "docs/synopsis.md")
     files = {p.name: p.read_text(encoding="utf-8") for p in (story_ / "chapters").glob("*.txt")}
     bad = [f"{name}: chapter file is not the script of today" for name in sorted(texts.keys() | files.keys())
            if texts.get(name) != files.get(name)]
-    bad += [f"{key}: in no chapter" for key in lost]
+    bad += [f"{key}: in no chapter" for key in lost] + elsewhere
     bad += [f"{name}: chapter not in the manifest" for name in sorted(texts.keys() - judged)]
     bad += [f"{name}: in the manifest, but no such chapter" for name in sorted(judged - texts.keys())]
     bad += [f"{p.name}: no finished report" for p in unreported()]

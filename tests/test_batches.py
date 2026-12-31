@@ -77,6 +77,17 @@ def test_a_repeat_with_other_english_is_read_too(repo):
     assert batches.unseen() == {"vm002_a"}
 
 
+def test_a_manifest_on_a_copy_of_a_chapter_is_refused(repo, capsys):
+    (repo / "docs").mkdir(exist_ok=True)
+    (repo / "docs/synopsis.md").write_text("## One\nscripts: vm001-vm002 db06\n", encoding="utf-8")
+    story = repo / "work/qa/story"
+    story.mkdir(parents=True, exist_ok=True)
+    for folder, refused in (("work/qa/old", True), ("work/qa/story/chapters", False)):
+        (story / "manifest.tsv").write_text(f"01_one\t{folder}/01_one.txt\tx\t0\n", encoding="utf-8")
+        batches.check_reviews()
+        assert ("manifest points at" in capsys.readouterr().out) == refused
+
+
 def test_width(repo):
     entries = batches.index()
     talk, item = entries["vm001_a"], entries["db06_a"]
