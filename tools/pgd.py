@@ -43,6 +43,48 @@ def mac_with(data, vkey):
     return e(KEY38, xor(bbmac(data), vkey))
 
 
+def block_macs(data, bs, vkey):
+    """Vectorized mac_with for every bs-byte block in data (matching CMAC for exact 16-byte-multiple blocks)."""
+    assert bs >= 16 and bs % 16 == 0
+    ecb = AES.new(KEY38, AES.MODE_ECB)
+    sub = int.from_bytes(ecb.encrypt(bytes(16)), "big")
+    k1 = ((sub << 1) & ((1 << 128) - 1)) ^ (0x87 if (sub >> 127) else 0)
+    k1_arr = np.frombuffer(k1.to_bytes(16, "big"), dtype=np.uint8)
+    xor_tail = np.frombuffer(xor(LOC_CD4, vkey), dtype=np.uint8)
+    nfull = len(data) // bs
+    chunks = bs // 16
+    out = bytearray(((len(data) + bs - 1) // bs) * 16)
+    batch = 8192
+    for start in range(0, nfull, batch):
+        m = min(batch, nfull - start)
+        arr = np.frombuffer(data, dtype=np.uint8, count=m * bs, offset=start * bs).reshape(m, chunks, 16)
+        state = np.zeros((m, 16), dtype=np.uint8)
+        for c in range(chunks - 1):
+            state ^= arr[:, c, :]
+            state = np.frombuffer(ecb.encrypt(state.tobytes()), dtype=np.uint8).reshape(m, 16).copy()
+        state ^= arr[:, chunks - 1, :] ^ k1_arr
+        state = np.frombuffer(ecb.encrypt(state.tobytes()), dtype=np.uint8).reshape(m, 16).copy()
+        state ^= xor_tail
+        out[start * 16:(start + m) * 16] = ecb.encrypt(state.tobytes())
+    if len(data) % bs:
+        out[nfull * 16:(nfull + 1) * 16] = mac_with(bytes(data[nfull * bs:]), vkey)
+    return bytes(out)
+
+
+def verify_macs(bundle):
+    """Verify PGD header mac80, block-table MAC, and every per-block MAC. Returns block_nr."""
+    p = parse(bundle[:0x90])
+    if not p.mac80_ok:
+        raise ValueError("PGD mac80 check failed")
+    table = bundle[p.table_offset:]
+    if mac_with(table, p.vkey) != bundle[0x60:0x70]:
+        raise ValueError("PGD block table MAC check failed")
+    expected = block_macs(memoryview(bundle)[p.data_offset:p.table_offset], p.block_size, p.vkey)
+    if expected != table:
+        raise ValueError("PGD per-block MAC check failed")
+    return p.block_nr
+
+
 def vkey_from(data, mac):
     return xor(bbmac(data), d(KEY38, mac))
 

@@ -13,6 +13,9 @@ import sys
 import tempfile
 from pathlib import Path
 
+import numpy as np
+from PIL import Image
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import cells
@@ -219,6 +222,7 @@ def check_leaves(orig_iso, new_iso):
         for n, i, *_ in index[key]["places"]:
             allowed_slots.add((n, i))
 
+    new_ext_parts = {}
     for n in (0, 1, 2, 3):
         name = dat.EXTERNAL[n]
         o_idx = dat.Index.read(orig_master[4 + n], external=True)
@@ -227,6 +231,7 @@ def check_leaves(orig_iso, new_iso):
             raise ValueError(f"{name}: entry count or archive size changed")
         o_parts = o_idx.unpack(orig_usr[name])
         n_parts = n_idx.unpack(new_usr[name])
+        new_ext_parts[n] = n_parts
         changed = 0
         for i, (op, np_) in enumerate(zip(o_parts, n_parts)):
             if n == 0 and op[:8] == lz.MAGIC:
@@ -237,13 +242,64 @@ def check_leaves(orig_iso, new_iso):
                 changed += 1
         print(f"leaf check {name}: {len(o_parts)} slots, {changed} changed (all allowed)")
 
-    # Verify PGD header MACs too (insert.verify already verified plaintext decryption)
-    bundle = new_iso["/PSP_GAME/INSDIR/GAME.DAT"]
-    p = pgd.parse(bundle[:0x90])
-    if not p.mac80_ok:
-        raise ValueError("INSDIR/GAME.DAT mac80 check failed")
-    if pgd.mac_with(bundle[p.table_offset:], p.vkey) != bundle[0x60:0x70]:
-        raise ValueError("INSDIR/GAME.DAT block table MAC check failed")
+    # Verify PGD header mac80, block-table MAC, and every per-block MAC (insert.verify checks plaintext decryption)
+    n_blocks = pgd.verify_macs(new_iso["/PSP_GAME/INSDIR/GAME.DAT"])
+    print(f"PGD MAC check INSDIR/GAME.DAT: mac80, table MAC, and {n_blocks:,} block MACs ok")
+    return {10: new_master, **new_ext_parts}
+
+
+def check_tutorial_colors(new_parts, docs, texts):
+    """Read back every tutorial page's 256-entry highlight color table from 02.DAT[1][0] on disc."""
+    leaf = dat.Index.read(new_parts[2][1]).unpack(new_parts[2][1])[0]
+    entries = docs["tutorial"]["entries"]
+    for i, row in enumerate(entries):
+        want = insert.expected_tutorial_colors(row, texts[row["id"]])
+        if want is None:
+            raise ValueError(f"{row['id']}: tutorial color table was skipped")
+        rec = 0x60 + i * 0x418
+        got = list(struct.unpack_from("<256I", leaf, rec + 0x18))
+        if got != want:
+            raise ValueError(f"{row['id']}: tutorial color table readback mismatch on disc")
+    print(f"tutorial color tables: {len(entries)}/{len(entries)} verified on disc")
+
+
+def check_graphics_readback(new_parts):
+    """Decode every redrawn texture at every disc place in gfx/index.json and compare against its PNG."""
+    index = json.loads(gfx.INDEX.read_text(encoding="utf-8"))
+    drawn = gfx.drawn()
+    cache = {}
+    places = 0
+    for key, png in drawn.items():
+        want = np.array(Image.open(png).convert("RGBA"))
+        want[want[..., 3] == 0] = 0
+        w_pm = want.astype(np.float32)
+        w_pm[..., :3] *= w_pm[..., 3:] / 255.0
+        for n, i, *path, at in index[key]["places"]:
+            if (n, i) not in cache:
+                cache[n, i] = new_parts[10][i] if n == 10 else gfx.unpacked(dat.EXTERNAL[n], i, new_parts[n][i])[0]
+            chunk = gfx.chunk_at(gfx.leaf_at(cache[n, i], path), at)
+            if struct.unpack_from("<I", chunk, 12)[0] != lz.checksum(chunk[16:]):
+                raise ValueError(f"{key} at {(n, i, *path, at)}: bad texture checksum on disc")
+            tex = gfx.Texture(chunk)
+            got = np.array(tex.image().convert("RGBA"))
+            got[got[..., 3] == 0] = 0
+            if got.shape != want.shape:
+                raise ValueError(f"{key} at {(n, i, *path, at)}: size mismatch {got.shape} != {want.shape}")
+            if tex.bits == 32:
+                if not (got == want).all():
+                    raise ValueError(f"{key} at {(n, i, *path, at)}: 32bpp pixel mismatch on disc")
+            else:
+                g_pm = got.astype(np.float32)
+                g_pm[..., :3] *= g_pm[..., 3:] / 255.0
+                diff = np.abs(g_pm - w_pm).max(2)
+                bad_frac = float((diff > 48).mean())
+                if bad_frac > 0.01 or float(diff.mean()) > 5.0:
+                    raise ValueError(
+                        f"{key} at {(n, i, *path, at)}: indexed readback mismatch "
+                        f"({bad_frac:.2%} > 48, mean {diff.mean():.2f})"
+                    )
+            places += 1
+    print(f"graphics readback: {len(drawn)} redraws verified across {places:,} disc places")
 
 
 def check_japanese(iso_path, docs, texts, font, patched_elf):
@@ -333,7 +389,9 @@ def main(argv=None):
     texts = english.finish(docs, font)
     patched_elf, n_writes = check_eboot_romdiff(new_iso, docs, texts)
     n_moved = check_relocated_strings(docs, texts, patched_elf)
-    check_leaves(orig_iso, new_iso)
+    new_parts = check_leaves(orig_iso, new_iso)
+    check_tutorial_colors(new_parts, docs, texts)
+    check_graphics_readback(new_parts)
     check_japanese(iso_path, docs, texts, font, patched_elf)
     check_boxes(docs, texts)
     print(f"phase 7 verify ok: {n_writes} EBOOT writes logged/checked, {n_moved} relocated ELF strings audited, 0 leftover JP")

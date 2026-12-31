@@ -102,29 +102,37 @@ TUTORIAL_COLORS = {
 }
 
 
+def expected_tutorial_colors(row, text):
+    """256-entry per-character highlight color table for a translated tutorial page, or None if not English."""
+    shown = "[n]".join("" if line == " " else line for line in text.split("[n]"))
+    if shown != row.get("en"):
+        return None  # marker or untouched Japanese build
+    colors = [0] * 256
+    flat = "".join(text.split("[n]"))
+    if len(flat) > 256:
+        raise ValueError(f"{row['id']}: tutorial text exceeds 256-char color table ({len(flat)})")
+    pos = 0
+    for color, phrase in TUTORIAL_COLORS[row["id"]]:
+        at = flat.find(phrase, pos)
+        if at < 0:
+            at = flat.find(phrase)
+        if at < 0:
+            raise ValueError(f"{row['id']}: tutorial highlight phrase not found: {phrase!r}")
+        for k in range(at, at + len(phrase)):
+            colors[k] = color
+        pos = at + len(phrase)
+    return colors
+
+
 def patch_tutorial_colors(data, doc, texts):
     """Rewrite the 256-entry per-character highlight color table of each tutorial page in 02.DAT[1][0]."""
     for i, row in enumerate(doc["entries"]):
-        text = texts[row["id"]]
-        if text != row.get("en"):
-            continue  # marker or untouched Japanese build
+        colors = expected_tutorial_colors(row, texts[row["id"]])
+        if colors is None:
+            continue
         rec = 0x60 + i * 0x418
         if mt.u32(data, rec) == 0:
             raise ValueError(f"{row['id']}: missing tutorial record pointer")
-        colors = [0] * 256
-        flat = "".join(text.split("[n]"))
-        if len(flat) > 256:
-            raise ValueError(f"{row['id']}: tutorial text exceeds 256-char color table ({len(flat)})")
-        pos = 0
-        for color, phrase in TUTORIAL_COLORS[row["id"]]:
-            at = flat.find(phrase, pos)
-            if at < 0:
-                at = flat.find(phrase)
-            if at < 0:
-                raise ValueError(f"{row['id']}: tutorial highlight phrase not found: {phrase!r}")
-            for k in range(at, at + len(phrase)):
-                colors[k] = color
-            pos = at + len(phrase)
         struct.pack_into("<256I", data, rec + 0x18, *colors)
 
 

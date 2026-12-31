@@ -92,7 +92,7 @@ def test_quests_title_room_leaves_event_badge_margin():
     assert english.limits(row) == [17]
 
 
-def test_tutorial_colors_cover_all_22_pages_and_clear_stray_entries():
+def test_tutorial_colors_cover_all_22_pages_and_clear_stray_entries(font):
     doc = json.loads((Path(__file__).resolve().parents[1] / "script/tutorial.json").read_text(encoding="utf-8"))
     assert set(insert.TUTORIAL_COLORS) == {r["id"] for r in doc["entries"]}
     buf = bytearray(0x60 + len(doc["entries"]) * 0x418)
@@ -100,12 +100,25 @@ def test_tutorial_colors_cover_all_22_pages_and_clear_stray_entries():
         rec = 0x60 + i * 0x418
         struct.pack_into("<I", buf, rec, 1)
         struct.pack_into("<256I", buf, rec + 0x18, *([0xdeadbeef] * 256))
-    texts = {r["id"]: r["en"] for r in doc["entries"]}
+    texts = english.finish({"tutorial": doc}, font)
+    assert "[n] [n]" in texts["tutorial_0075cc"]  # blank-line filler preserved by english.finish
     insert.patch_tutorial_colors(buf, doc, texts)
+    # Every page must be rewritten (no sentinel left behind on any of the 22 pages)
+    for i, row in enumerate(doc["entries"]):
+        cols = struct.unpack_from("<256I", buf, 0x60 + i * 0x418 + 0x18)
+        assert 0xdeadbeef not in cols, f"{row['id']} color table was skipped"
     # Page 13 (Town Facilities): "About Town Facilities" cyan, "<Inn>" orange, "New talks:" white (0)
     cols13 = struct.unpack_from("<256I", buf, 0x60 + 13 * 0x418 + 0x18)
-    flat13 = "".join(doc["entries"][13]["en"].split("[n]"))
+    flat13 = "".join(texts["tutorial_00721f"].split("[n]"))
     assert cols13[0] == insert._CYAN and cols13[20] == insert._CYAN
     assert cols13[21] == insert._ORANGE and cols13[25] == insert._ORANGE
     nt = flat13.index("New talks:")
     assert all(c == 0 for c in cols13[nt:])
+    # Page 15 (Guild / Cafe, with blank-line filler): "<Guild>" and "<Cafe>" orange, all else white
+    cols15 = struct.unpack_from("<256I", buf, 0x60 + 15 * 0x418 + 0x18)
+    flat15 = "".join(texts["tutorial_0075cc"].split("[n]"))
+    g_at, c_at = flat15.index("<Guild>"), flat15.index("<Cafe>")
+    want15 = [insert._ORANGE if (g_at <= k < g_at + 7 or c_at <= k < c_at + 6) else 0 for k in range(256)]
+    assert list(cols15) == want15
+    # Marker / untouched JP text is skipped
+    assert insert.expected_tutorial_colors(doc["entries"][15], doc["entries"][15]["jp"]) is None

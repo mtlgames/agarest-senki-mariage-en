@@ -11,6 +11,18 @@ sys.path.insert(0, str(ROOT / "tools"))
 import build  # noqa: E402
 import check_rom  # noqa: E402
 import iso9660  # noqa: E402
+import pgd  # noqa: E402
+
+
+def test_pgd_block_macs_matches_scalar_mac_with():
+    vkey = bytes(range(16))
+    bs = 64
+    data = bytes((i * 37 + 11) & 0xff for i in range(bs * 5 + 19))
+    want = b"".join(pgd.mac_with(data[i:i + bs], vkey) for i in range(0, len(data), bs))
+    assert pgd.block_macs(data, bs, vkey) == want
+    exact = data[:bs * 5]
+    want_exact = b"".join(pgd.mac_with(exact[i:i + bs], vkey) for i in range(0, len(exact), bs))
+    assert pgd.block_macs(exact, bs, vkey) == want_exact
 
 
 def test_check_rom_refuses_wrong_dump(tmp_path, monkeypatch):
