@@ -1,4 +1,5 @@
 """English fitting: packed dialogue lines, squeezed labels, the second line of a one-string box."""
+import json
 import struct
 import sys
 from pathlib import Path
@@ -84,3 +85,27 @@ def test_handler_patch_keeps_every_relocated_jump():
     for address in (0x84a0, 0x84ac, 0x84b8):
         assert insert.TWO_LINES[address][1] >> 26 in (2, 3)
     assert not {0x8478, 0x847c, 0x8490} & insert.TWO_LINES.keys()
+
+
+def test_quests_title_room_leaves_event_badge_margin():
+    row = {"id": "quests_000afc", "offset": 0, "jp": "材料調達依頼１", "box": "quests_title", "status": "done"}
+    assert english.limits(row) == [17]
+
+
+def test_tutorial_colors_cover_all_22_pages_and_clear_stray_entries():
+    doc = json.loads((Path(__file__).resolve().parents[1] / "script/tutorial.json").read_text(encoding="utf-8"))
+    assert set(insert.TUTORIAL_COLORS) == {r["id"] for r in doc["entries"]}
+    buf = bytearray(0x60 + len(doc["entries"]) * 0x418)
+    for i in range(len(doc["entries"])):
+        rec = 0x60 + i * 0x418
+        struct.pack_into("<I", buf, rec, 1)
+        struct.pack_into("<256I", buf, rec + 0x18, *([0xdeadbeef] * 256))
+    texts = {r["id"]: r["en"] for r in doc["entries"]}
+    insert.patch_tutorial_colors(buf, doc, texts)
+    # Page 13 (Town Facilities): "About Town Facilities" cyan, "<Inn>" orange, "New talks:" white (0)
+    cols13 = struct.unpack_from("<256I", buf, 0x60 + 13 * 0x418 + 0x18)
+    flat13 = "".join(doc["entries"][13]["en"].split("[n]"))
+    assert cols13[0] == insert._CYAN and cols13[20] == insert._CYAN
+    assert cols13[21] == insert._ORANGE and cols13[25] == insert._ORANGE
+    nt = flat13.index("New talks:")
+    assert all(c == 0 for c in cols13[nt:])

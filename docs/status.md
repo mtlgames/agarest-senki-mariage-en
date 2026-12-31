@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Phase 6 is done.
+- **Phase:** 8. QA in the emulator: not started. Phase 7 is done.
 - **Done:**
   - Phase 0: repo wired (hook, guard, doctor gate), build/check/smoke commands, PPSSPP headless selfcheck, boot route to prologue text, owner's rulings in `docs/decisions.md`.
   - Phase 1: full verified RE in `docs/re/` (`disc-and-archives.md`, `compression.md`, `text.md`, `font.md`, `graphics.md`) and initial official English spellings in `glossary.md`:
@@ -33,18 +33,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Chapter files label what only one choice of the player shows (`-- lead ラルク`, from the bytecode: `extract.py --context`).
     - Graphics: `python -X utf8 tools/gfx.py check` reports 137 redrawn, 11 kept, 0 wrong, 0 of the survey left; `gfx/text.tsv` and `gfx/kept.tsv` cover every surveyed item (D12). New: tutorial thumbnails, school sign, opening film (`tools/opmovie.py`).
     - English pilot in the emulator: `docs/pilot.md`. The pre-commit hook runs the tests, the lint of the real script and `gfx.py check`.
-- **Next (phase 7):**
-  1. `python -X utf8 tools/english.py OUT.iso` builds the whole English disc (~45 s; the film is made once, ~2 min): script, EBOOT strings (long ones moved into free slot space), font, graphics, icons, film. 1,544 of 1,559 squeezed cells are used: a new squeezed line may not fit. Set the phase's check in `docs/status.json`.
-  2. Tutorial pages: the highlight colours still cover the Japanese character ranges.
-  3. Quest list: the EVENT badge touches names of 18 columns. Talk list: faint seams in squeezed names.
-  4. `build.py` still writes the untouched disc to `build/agarest_mariage_en.iso`: make it the English build and keep `build_identity` for its test.
-  5. The optional install bundle `INSDIR/GAME.DAT` still holds the Japanese archives (`docs/re/disc-and-archives.md` §3).
-  6. Phase 9: the film is now part of the patch; measure it against `patchaudit.py`'s 16 MB carry limit.
-  7. Open Minor of the second phase 6 review: record the rectangle each redraw may change and compare against the original (`rectcover.py --new`) in `gfx.py check`.
-  8. Limits in `docs/boxes.tsv` that may be only the marker's own length: `button` (8) and the town names (12). Measure them again; the shortened buttons and town names waived in `docs/polish.md` may then fit in full.
-  9. Not seen in the emulator: the notice "Craft a Frozen Prayer Stone 1" (late in script 72) and the install data's description, which only the PSP's own menu shows.
-- **Limits to keep:** no button hint over 18 columns (text cache, the game stops; `docs/re/font.md`, section 5); dialogue 2 lines of 42 columns, 32 stored characters a line. Descriptions, quest text and tutorial pages are never squeezed (`english.PLAIN`): squeezing them needed 5,841 cells. Tutorial lines count 30 characters in a 50-column box, so their indents stay full-width blanks. The backslash code draws a yen sign.
-- **Open bugs:** none beyond items 2 and 3. Still to check on the English build: resident data growth and assembled prompts. `menu_equip` and `menu_item`, which stopped the CPU on a stress disc (text cache overflow), run fine.
+  - Phase 7 passed (31 Dec 2026). `python -X utf8 build.py && python -X utf8 tools/verify_build.py && python -X utf8 tools/check.py` exited 0 (43/43 tests, `batches.py lint` 0 problems, `gfx.py check` incl. `rectcover` `gfx/rects.tsv` 0 wrong, `romdiff.py --writes` 488 EBOOT writes, 45 relocated ELF strings audited, branch-target hook audit ±4 KB, archive leaf diff on `10.DAT` and `00..03.DAT`, `jp_left.py` 0 leftover JP, `boxes.py` 0 problems, `docs/polish.md` fully ticked).
+    - `build.py` builds the full English ISO (`build/agarest_mariage_en.iso`, keeping `build_identity` for `tests/test_identity.py`), including the re-encrypted PGD Data Install bundle `INSDIR/GAME.DAT` (`tools/pgd.py`, incremental block-MAC update) and `INSDIR/ICON0.PNG`.
+    - `00..03.DAT` keep their exact original archive sizes: `00.DAT` keeps `00.DAT[0..69]` (57 MB BGM) in place and repacks the modified tail `70..620` using VM pool dedup + optimal window-256 LZ77 (`0x12a2a4`); inline packs use `keep=True` (with tight NULs when needed, e.g. `map736`); `gfx.py` preserves original CLUT indices on partial-art indexed textures (`>= 40%` unchanged). Verified with `xdelta3` + `patchaudit.py`: **15.4 MB** carried (patch 13.7 MB, under 16 MB limit, 0 original data found; `08.DAT` 5.1 MB, `GAME.DAT` 4.8 MB).
+    - Fixed all open pilot visual bugs and verified in cold-boot PPSSPP shots (`work/qa/phase7/shots/`):
+      - Tutorial page highlights (`02.DAT[1][0]`, 22 pages): rewritten `256 x u32` colour tables at `record+0x18` in `insert.patch_tutorial_colors`, clearing stray template colours past the JP end.
+      - Quest list EVENT badge: `quests_title` capped at 17 cols (`english.GROUP_ROOM`) so 18-col titles squeeze cleanly with ~16 px margin before `EVENT`.
+      - Cafe Talk list seams: `insert.TALK_LIST` (`0x17ba1c`, `0x17bb44`) sets `per_char_buf = 0` so `0x136bd0` uses whole-string blit (`0x101ce8`), removing cell-boundary seams on squeezed town speaker names.
+      - Font capacity: `english.make_font` excludes `"page"` continuation rows from `busy`, raising available kanji slots from 1,559 to 3,091 (1,572 of 3,091 used).
+    - Resident `10.DAT[13]` database shrank by 20,192 B (no resident growth); assembled system prompts audited; `emu.py --smoke` passed (1,668 frames).
+- **Next (phase 8):**
+  1. Full emulator QA tour on `build/agarest_mariage_en.iso` (cold boot after Phase 7 code/font/art changes: regenerate `work/states/` and capture contact sheets, dialogue box crops at `--zoom 2`, zoomed cold-boot shots of every redrawn graphic incl. chapter cards, game over, credits, opening movie).
+  2. Run independent visual-QA verdicts via `vqa.py` / `review_agent.py` (review agent: `claude:claude-sonnet-5-6`) and pass `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`.
+  3. Choice and centred boxes through `inkbox.py`; stress saves (`work/saves/test_rich`, `work/saves/test_max`) menu sheets; `textcover.py` coverage gate.
+  4. Verify late-game notice `"Craft a Frozen Prayer Stone 1"` (script 72 / 115 / 122) in-game during the tour; install data description only shows in PSP XMB.
+  5. Note for Phase 8/9: `button` (8) and town `tag` (12) limits remain as measured (`docs/boxes.tsv`, `docs/pilot.md`); `system_1816b8/d0/e8` already use full English labels and `system_181688` ("Terms") is waived in `docs/polish.md`.
+- **Limits to keep:** no button hint over 18 columns (text cache, the game stops; `docs/re/font.md`, section 5); dialogue 2 lines of 42 columns, 32 stored characters a line. Descriptions, quest text and tutorial pages are never squeezed (`english.PLAIN`). Tutorial lines count 30 characters in a 50-column box, so their indents stay full-width blanks. The backslash code draws a yen sign.
+- **Open bugs:** none.
 - **Waiting on the user:**
   - Not blocking: windowed PPSSPP boots the game and its keyboard bindings are set, but no key press was tested: that needs the window in front, which takes over the desktop. Start `tools/ppsspp/PPSSPPWindows64.exe`, load the ISO, press X or Space once.
   - Not blocking: the dump's SHA-1 was not compared with Redump.

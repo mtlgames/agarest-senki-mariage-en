@@ -73,8 +73,43 @@ def decompress(src, key):
     return bytes(out), seed
 
 
-def compress(data, key, seed):
-    """Greedy longest, nearest on ties. The encoder searches only 255 bytes."""
+def longest(data, pos, window=255):
+    """(length, start) of the longest match before pos, nearest on ties; length 1 when there is none."""
+    # Find the nearest pair. Only an earlier start can improve on that match. Include lookahead for
+    # distance < match length.
+    first = max(0, pos - window)
+    stop = pos
+    length = 1
+    limit = min(17, len(data) - pos)
+    while length < limit:
+        hit = data.rfind(data[pos:pos + length + 1], first, stop + length)
+        if hit < 0:
+            break
+        stop = hit
+        length += 1
+        while length < limit and data[hit + length] == data[pos + length]:
+            length += 1
+    return length, stop
+
+
+def parse_optimal(data):
+    """{position: (length, start)} of the fewest bits: a literal takes 9, a match of any length 13."""
+    size = len(data)
+    best = [0] * (size + 1)
+    steps = {}
+    for pos in range(size - 1, -1, -1):
+        length, start = longest(data, pos, window=256)
+        cost, use = best[pos + 1] + 9, 1
+        for n in range(2, length + 1):  # a shorter match sits at the same start
+            if best[pos + n] + 13 < cost:
+                cost, use = best[pos + n] + 13, n
+        best[pos] = cost
+        steps[pos] = use, start
+    return steps
+
+
+def compress(data, key, seed, optimal=False):
+    """Greedy longest (the original's bytes, window 255), or optimal (smaller, window 256 as decoded at 0x12a2a4)."""
     size = len(data)
     if not 0 < size <= LIMIT:
         raise ValueError(f"invalid input size {size}")
@@ -85,26 +120,14 @@ def compress(data, key, seed):
     out.extend([seed ^ mask, c ^ seed ^ hi, a ^ seed ^ lo, d ^ seed ^ hi, b ^ seed ^ lo])
     pending = None
     pos = 0
+    steps = parse_optimal(data) if optimal else None
     while pos < size:
         flag_at = len(out)
         out.append(mask)
         for bit in range(8):
             if pos == size:
                 break
-            # Find the nearest pair. Only an earlier start can improve on
-            # that match. Include lookahead for distance < match length.
-            first = max(0, pos - 255)
-            stop = pos
-            length = 1
-            limit = min(17, size - pos)
-            while length < limit:
-                hit = data.rfind(data[pos:pos + length + 1], first, stop + length)
-                if hit < 0:
-                    break
-                stop = hit
-                length += 1
-                while length < limit and data[hit + length] == data[pos + length]:
-                    length += 1
+            length, stop = steps[pos] if optimal else longest(data, pos)
             if length == 1:
                 out.append(data[pos] ^ hi ^ (~pos & 255))
             else:

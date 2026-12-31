@@ -81,7 +81,11 @@ def build_identity(out):
 
 
 def build(out=OUT):
-    return build_identity(out)
+    """The English disc."""
+    check_rom.check()
+    import english
+    english.build(out)
+    return out
 
 
 if __name__ == "__main__":

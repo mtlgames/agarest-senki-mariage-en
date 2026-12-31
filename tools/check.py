@@ -9,7 +9,8 @@ files = sorted((ROOT / "tests").glob("test_*.py"))
 commands = {}
 if (ROOT / "rom" / "Agarest Senki Mariage.iso").exists():
     # the tests use a script of their own: these read the real one
-    commands = {"batches.py lint": ["tools/batches.py", "lint"], "gfx.py check": ["tools/gfx.py", "check"]}
+    commands = {"batches.py lint": ["tools/batches.py", "lint"], "gfx.py check": ["tools/gfx.py", "check"],
+                "verify_build.py": ["tools/verify_build.py", "--static"]}
 else:
     files = [f for f in files if f.name not in ("test_identity.py", "test_extract.py")]
 commands |= {f.name: ["-m", "pytest", "-q", "-p", "no:cacheprovider", str(f)] for f in files}

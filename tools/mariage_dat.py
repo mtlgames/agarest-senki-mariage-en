@@ -70,16 +70,60 @@ class Index:
         view = memoryview(data)
         return [view[e.start:e.start + e.size] for e in self.entries]
 
-    def pack(self, parts):
-        """Return (standalone table or None, packed data), rebuilding offsets and sizes."""
+    def pack(self, parts, keep=False, tail_from=None):
+        """Return (standalone table or None, packed data), rebuilding offsets and sizes.
+
+        keep: every entry that fits stays at its original offset so unchanged data does not shift (crucial for
+        the PGD install bundle and patch carry size). For external archives, the archive keeps its exact size
+        (with optional tail_from repacking entries >= tail_from within self.size). For inline archives, any
+        entry that grew past its original slot is appended at the end while all other entries stay in place."""
         if len(parts) != len(self.entries):
             raise ValueError("wrong archive entry count")
         header = bytearray(self.header)
-        data = bytearray() if self.external else header
+        if keep and not self.external:
+            if all(not len(p) or (e.start >= len(header) and len(p) <= -(-e.size // self.unit) * self.unit)
+                   for e, p in zip(self.entries, parts)):
+                data = bytearray(self.size)
+                data[:len(header)] = header
+                for i, (entry, part) in enumerate(zip(self.entries, parts)):
+                    start = entry.start // self.unit if len(part) else 0
+                    if len(part):
+                        data[entry.start:entry.start + len(part)] = part
+                    length = len(part) if entry.flags & 1 else (len(part) + self.unit - 1) // self.unit
+                    p = self.table + i * 8
+                    header[p:p + 3] = start.to_bytes(3, "big")
+                    header[p + 3:p + 6] = length.to_bytes(3, "big")
+                data[:len(header)] = header
+                return None, data
+            keep = False  # fallback to monotonic pack if an inline entry grew past its original slot
+        data = bytearray(self.size) if keep else bytearray() if self.external else header
+        repack_tail = (
+            keep and tail_from is not None
+            and any(len(p) > -(-e.size // self.unit) * self.unit
+                    for e, p in zip(self.entries[tail_from:], parts[tail_from:]))
+        )
+        cursor = self.entries[tail_from].start if repack_tail else 0
         for i, (entry, part) in enumerate(zip(self.entries, parts)):
-            start = len(data) // self.unit if len(part) else 0
-            data.extend(part)
-            data.extend(bytes(-len(data) % self.unit))
+            if keep and repack_tail and i >= tail_from:
+                if len(part):
+                    end = cursor + -(-len(part) // self.unit) * self.unit
+                    if end > self.size:
+                        raise ValueError(f"entry {i}: tail overflow {end} > {self.size}")
+                    start = cursor // self.unit
+                    data[cursor:cursor + len(part)] = part
+                    cursor = end
+                else:
+                    start = 0
+            elif keep:
+                room = -(-entry.size // self.unit) * self.unit
+                if len(part) > room:
+                    raise ValueError(f"entry {i}: {len(part)} bytes, its place holds {room}")
+                start = entry.start // self.unit if len(part) else 0
+                data[entry.start:entry.start + len(part)] = part
+            else:
+                start = len(data) // self.unit if len(part) else 0
+                data.extend(part)
+                data.extend(bytes(-len(data) % self.unit))
             length = len(part) if entry.flags & 1 else (len(part) + self.unit - 1) // self.unit
             if self.external and (start > 0x7FFFF or length > 0x1FFF):
                 raise ValueError(f"entry {i} exceeds the game's packed RAM index")

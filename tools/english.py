@@ -26,6 +26,7 @@ WIDTHS = {line.split("\t")[0]: int(line.split("\t")[2])
 # The PSP's own save screen draws "firmware" texts with its own font.
 PLAIN = {"bestiary_description", "detail", "quests_description", "tutorial_page", "firmware", "firmware_title"}
 EVENT_NAME = 21  # an event's name plate grows with the name (docs/re/font.md, section 5); a town's talk list doesn't
+GROUP_ROOM = {"quests_title": 17}  # keep a clear margin before the Quest list EVENT badge
 ROOM = {"system_18160c": 18,  # insert.HINTS moves its icon; the menus' text cache has no strip over 18 columns
         "system_182538": 42}  # the PSP's own screen: 6 px letters, 300 px
 
@@ -37,7 +38,7 @@ def load():
 def limits(row):
     """Columns of 8 px for each stored line of a row that isn't VM dialogue."""
     key = markers.group(row)
-    width = EVENT_NAME if key == "tag" and row["box"] == "event" else ROOM.get(row["id"], WIDTHS[key])
+    width = EVENT_NAME if key == "tag" and row["box"] == "event" else ROOM.get(row["id"], GROUP_ROOM.get(key, WIDTHS[key]))
     out = []
     for i, line in enumerate(re.split(r"\[n\]|\[lf\]", row["jp"])):
         limit = width
@@ -109,7 +110,7 @@ def finish(docs, font):
 
 def make_font(docs, full, half):
     """Glyphs that a row still in Japanese shows are not up for reuse."""
-    busy = {c for doc in docs.values() for row in doc["entries"] if not row["en"] for c in row["jp"]}
+    busy = {c for doc in docs.values() for row in doc["entries"] if not row["en"] and "page" not in row for c in row["jp"]}
     font = cells.Font(ELF.read_bytes(), full, half)
     font.symbols = [cp for cp in font.symbols if chr(cp) not in busy]
     font.kanji = [cp for cp in font.kanji if chr(cp) not in busy]

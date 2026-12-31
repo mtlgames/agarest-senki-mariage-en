@@ -10,6 +10,7 @@ import iso9660
 import mariage_dat as dat
 import mariage_lz as lz
 import mariage_text as mt
+import pgd
 
 
 def encode(text):
@@ -56,41 +57,138 @@ TWO_LINES = {
 # The Status screen's header gives each button hint the room of its Japanese (docs/re/font.md, section 5). "Sacred Treasure
 # Skill" takes 18 columns of 6 px: start its icon 101 px left of where the next hint's room begins instead of 54.
 HINTS = {0x9e180: (0x3c044258, 0x3c0442ca)}  # lui a0,54.0f -> 101.0f
+# Cafe Talk list (0x17b79c, 0x17ba60): pass per_char_buf=0 so 0x136bd0 uses whole-string blit (0x101ce8),
+# eliminating vertical quad seams on squeezed 12-column town speaker names.
+TALK_LIST = {
+    0x17ba1c: (0xafa5000c, 0xafa0000c),  # sw a1,0xc(sp) -> sw zero,0xc(sp)
+    0x17bb44: (0xafa5000c, 0xafa0000c),  # sw a1,0xc(sp) -> sw zero,0xc(sp)
+}
+CODE_PATCHES = TWO_LINES | HINTS | TALK_LIST
+
+# Tutorial page highlight colors (02.DAT[1][0], 256 x u32 at record+0x18, indexed by char index excluding [n]).
+# Colors are 0x00BBGGRR, matching the original Japanese highlights on every page.
+_CYAN, _ORANGE, _PINK, _PURPLE, _GREEN, _RED = 0x00ccff00, 0x0000c0ff, 0x00cc66ff, 0x00ff00cc, 0x0000ff00, 0x000033ff
+TUTORIAL_COLORS = {
+    "tutorial_005a70": [(_CYAN, "About Turn Order"), (_PINK, "What you do decides your"),
+                        (_PINK, "next turn: stronger"), (_PINK, "skills delay it more.")],
+    "tutorial_005c65": [(_CYAN, "About Battle Commands"), (_ORANGE, "<Attack>"), (_ORANGE, "<Skill>")],
+    "tutorial_005db6": [(_ORANGE, "<Item>"), (_ORANGE, "<Guard>"), (_ORANGE, "<Escape>")],
+    "tutorial_005f6c": [(_CYAN, "About Number Colors"), (_PURPLE, "Purple"), (_ORANGE, "Orange"), (_GREEN, "Green")],
+    "tutorial_006106": [(_CYAN, "About Roles"), (_PINK, "A Role's effects work"), (_PINK, "only while it is assigned.")],
+    "tutorial_00628f": [(_ORANGE, "<Attacker>"), (_ORANGE, "<Defender>")],
+    "tutorial_006466": [(_ORANGE, "<Supporter>"), (_ORANGE, "<Conductor>")],
+    "tutorial_006655": [(_CYAN, "About Link Skills"), (_PINK, "Each one who joins in"), (_PINK, "pays MP.")],
+    "tutorial_006861": [(_PINK, "A Link with the Hero in"), (_PINK, "it raises affection with"),
+                        (_PINK, "the heroines who joined.")],
+    "tutorial_0069f4": [(_CYAN, "About Sacred Treasure Skills"), (_PINK, "They cost GP.")],
+    "tutorial_006b6d": [(_PINK, "Special Attacks are"), (_PINK, "powerful Sacred"), (_PINK, "Treasure Skills."),
+                        (_PINK, "Each user pays GP."), (_PINK, "Only heroines who take part"), (_PINK, "gain affection.")],
+    "tutorial_006da6": [(_CYAN, "About the Rite of Unification")],
+    "tutorial_006fde": [(_PINK, "Press up or down to"), (_PINK, "aim your Sacred"), (_PINK, "Treasure's power."),
+                        (_PINK, "Press O to confirm."), (_PINK, "and gains an"), (_PINK, "extra stage in battle.")],
+    "tutorial_00721f": [(_CYAN, "About Town Facilities"), (_ORANGE, "<Inn>"),
+                        (_PINK, "talk to raise her"), (_PINK, "affection.")],
+    "tutorial_00740c": [(_ORANGE, "<Shop>"), (_ORANGE, "<Temple>"), (_PINK, "with G"), (_PINK, "and materials")],
+    "tutorial_0075cc": [(_ORANGE, "<Guild>"), (_ORANGE, "<Cafe>")],
+    "tutorial_00774c": [(_CYAN, "About Innerwear"), (_PINK, "Worn, it alters"),
+                        (_PINK, "element resistance"), (_PINK, "or triggers skills.")],
+    "tutorial_007962": [(_CYAN, "About Elements"), (_PINK, "Higher means more resistance.")],
+    "tutorial_007b66": [(_GREEN, "up"), (_RED, "down"), (_ORANGE, "<Quick Tip>"),
+                        (_PINK, "Pick Innerwear and"), (_PINK, "Roles to counter enemy attacks"),
+                        (_PINK, "and exploit their weaknesses.")],
+    "tutorial_007d7f": [],
+    "tutorial_007fc8": [(_CYAN, "About Traps"), (_PINK, "Once set, a trap"), (_PINK, "triggers on a set condition.")],
+    "tutorial_00818c": [(_PINK, "enemies may set"), (_PINK, "traps as well.")],
+}
 
 
-def pool(data, doc, texts, vm):
+def patch_tutorial_colors(data, doc, texts):
+    """Rewrite the 256-entry per-character highlight color table of each tutorial page in 02.DAT[1][0]."""
+    for i, row in enumerate(doc["entries"]):
+        text = texts[row["id"]]
+        if text != row.get("en"):
+            continue  # marker or untouched Japanese build
+        rec = 0x60 + i * 0x418
+        if mt.u32(data, rec) == 0:
+            raise ValueError(f"{row['id']}: missing tutorial record pointer")
+        colors = [0] * 256
+        flat = "".join(text.split("[n]"))
+        if len(flat) > 256:
+            raise ValueError(f"{row['id']}: tutorial text exceeds 256-char color table ({len(flat)})")
+        pos = 0
+        for color, phrase in TUTORIAL_COLORS[row["id"]]:
+            at = flat.find(phrase, pos)
+            if at < 0:
+                at = flat.find(phrase)
+            if at < 0:
+                raise ValueError(f"{row['id']}: tutorial highlight phrase not found: {phrase!r}")
+            for k in range(at, at + len(phrase)):
+                colors[k] = color
+            pos = at + len(phrase)
+        struct.pack_into("<256I", data, rec + 0x18, *colors)
+
+
+def pool(data, doc, texts, vm, dedup=False, sort_key=None, tight=False):
     base = doc["pool"]
     out = bytearray(data[:base])
     rows = doc["entries"]
     if not rows:
         return data
     out.extend(data[base:rows[0]["offset"]])
-    for i, row in enumerate(rows):
-        start = row["offset"]
-        end = rows[i + 1]["offset"] if i + 1 < len(rows) else len(data)
-        original = encode(row["jp"])
-        if data[start:end].tobytes().rstrip(b"\0") != original:
-            raise ValueError(f"{row['id']}: wrong source bytes")
-        if vm:
-            lines = vm_payload(row, texts[row["id"]])
-            if len(lines) == 2:
-                out.extend((0, len(lines[0]) + 1))  # TWO_LINES reads the byte before the string
-        for p in row["ptr"]:
-            if vm:
-                off = (len(out) - base) // 2
+    if vm and dedup:
+        groups = {}
+        for i, row in enumerate(rows):
+            start = row["offset"]
+            end = rows[i + 1]["offset"] if i + 1 < len(rows) else len(data)
+            original = encode(row["jp"])
+            if data[start:end].tobytes().rstrip(b"\0") != original:
+                raise ValueError(f"{row['id']}: wrong source bytes")
+            for p in row["ptr"]:
                 prev = mt.u32(data, p)
                 if (prev & 0xfff) != 0x172 or base + 2 * ((prev >> 16) | (prev & 0xf000) << 4) != start:
                     raise ValueError(f"{row['id']}: wrong VM reference")
-                struct.pack_into("<HH", out, p, 0x172 | (off >> 16) << 12, off & 65535)
-            else:
-                if mt.u32(data, p) != start:
-                    raise ValueError(f"{row['id']}: wrong pointer")
-                struct.pack_into("<I", out, p, len(out))
-        out.extend(b"\0".join(lines) if vm else payload(row, texts[row["id"]]))
-        if vm:
+            lines = tuple(vm_payload(row, texts[row["id"]]))
+            groups.setdefault(lines, []).append(row)
+        items = list(groups.items())
+        if sort_key is not None:
+            items.sort(key=lambda kv: sort_key(kv[0]))
+        for lines, group_rows in items:
+            if len(lines) == 2:
+                out.extend((0, len(lines[0]) + 1))  # TWO_LINES reads the byte before the string
+            pos = len(out)
+            out.extend(b"\0".join(lines))
             out.extend(bytes(1 + (len(out) + 1) % 2))
-        else:
-            out.extend(bytes(end - start - len(original)))
+            off = (pos - base) // 2
+            for row in group_rows:
+                for p in row["ptr"]:
+                    struct.pack_into("<HH", out, p, 0x172 | (off >> 16) << 12, off & 65535)
+    else:
+        for i, row in enumerate(rows):
+            start = row["offset"]
+            end = rows[i + 1]["offset"] if i + 1 < len(rows) else len(data)
+            original = encode(row["jp"])
+            if data[start:end].tobytes().rstrip(b"\0") != original:
+                raise ValueError(f"{row['id']}: wrong source bytes")
+            if vm:
+                lines = vm_payload(row, texts[row["id"]])
+                if len(lines) == 2:
+                    out.extend((0, len(lines[0]) + 1))  # TWO_LINES reads the byte before the string
+            for p in row["ptr"]:
+                if vm:
+                    off = (len(out) - base) // 2
+                    prev = mt.u32(data, p)
+                    if (prev & 0xfff) != 0x172 or base + 2 * ((prev >> 16) | (prev & 0xf000) << 4) != start:
+                        raise ValueError(f"{row['id']}: wrong VM reference")
+                    struct.pack_into("<HH", out, p, 0x172 | (off >> 16) << 12, off & 65535)
+                else:
+                    if mt.u32(data, p) != start:
+                        raise ValueError(f"{row['id']}: wrong pointer")
+                    struct.pack_into("<I", out, p, len(out))
+            out.extend(b"\0".join(lines) if vm else payload(row, texts[row["id"]]))
+            if vm:
+                out.extend(bytes(1 + (len(out) + 1) % 2))
+            else:
+                out.extend(b"\0" if tight else bytes(end - start - len(original)))
     out.extend(bytes(-len(out) % 4))
     if vm:
         struct.pack_into("<II", out, 8, len(out), lz.checksum(out[20:]))
@@ -123,11 +221,12 @@ def point(elf, row, to):
             struct.pack_into("<H", elf, mt.PH0 + p[1], to & 0xffff)
 
 
-def patch_elf(doc, texts):
-    elf = bytearray(extract.ELF.read_bytes())
+def patch_elf(doc, texts, writes=None):
+    orig = extract.ELF.read_bytes()
+    elf = bytearray(orig)
     if hashlib.sha1(elf).hexdigest() != "a33cfaa0c03c62db34c0159387bd286485be28ac":
         raise ValueError("expected original v1.01 EBOOT.ELF")
-    room, moved = [], []  # room: (start, end) left over in the slots
+    room, moved, touched_slots, ptr_writes = [], [], [], []  # room: (start, end) left over in the slots
     for row in doc["entries"]:
         start = mt.PH0 + row["offset"]
         original = encode(row["jp"])
@@ -139,6 +238,7 @@ def patch_elf(doc, texts):
             moved.append((raw + b"\0", row))
             raw, used = b"", 0
         elf[start:start + len(original)] = raw.ljust(len(original), b"\0")
+        touched_slots.append((start, start + len(original) + 1, f"str:{row['id']}"))
         room.append((start + used + -(start + used) % 4, start + len(original) + 1))
     for raw, row in sorted(moved, key=lambda m: (-len(m[0]), m[1]["offset"])):
         fits = [(b - a, a, b) for a, b in room if b - a >= len(raw)]
@@ -148,6 +248,11 @@ def patch_elf(doc, texts):
         room[room.index((a, b))] = (a + len(raw) + -len(raw) % 4, b)
         elf[a:a + len(raw)] = raw
         point(elf, row, a - mt.PH0)
+        for p in row["ptr"]:
+            if isinstance(p, int):
+                ptr_writes.append((mt.PH0 + p, mt.PH0 + p + 4, f"ptr:{row['id']}"))
+            else:
+                ptr_writes.append((mt.PH0 + p[1], mt.PH0 + p[1] + 2, f"lo16:{row['id']}"))
     for row in doc["entries"]:
         raw = payload(row, texts[row["id"]]) + b"\0"
         for p in row["ptr"]:
@@ -158,10 +263,18 @@ def patch_elf(doc, texts):
                 at = (hi << 16) + (lo ^ 0x8000) - 0x8000
             if elf[mt.PH0 + at:mt.PH0 + at + len(raw)] != raw:
                 raise ValueError(f"{row['id']}: executable readback mismatch")
-    for address, (old, new) in (TWO_LINES | HINTS).items():
+    hook_writes = []
+    for address, (old, new) in CODE_PATCHES.items():
         if struct.unpack_from("<I", elf, mt.PH0 + address)[0] != old:
             raise ValueError(f"unexpected code at {address:#x}")
         struct.pack_into("<I", elf, mt.PH0 + address, new)
+        hook_writes.append((mt.PH0 + address, mt.PH0 + address + 4, f"code:{address:#x}"))
+    if writes is not None:
+        seen = set()
+        for lo, hi, label in sorted(touched_slots + ptr_writes + hook_writes):
+            if (lo, hi) not in seen and orig[lo:hi] != elf[lo:hi]:
+                seen.add((lo, hi))
+                writes.append(f"{lo:X} {orig[lo:hi].hex()} {bytes(elf[lo:hi]).hex()} {label}")
     return bytes(elf)
 
 
@@ -208,8 +321,18 @@ def archives(files, docs, texts, font=None, art=False):
             continue
         key = lz.chunk_key("00.DAT", i)
         raw, seed = lz.decompress(part, key)
-        new = pool(memoryview(raw), docs[f"vm{i:03}"], texts, True)
-        parts[0][i] = lz.compress(bytes(new), key, seed)
+        doc = docs[f"vm{i:03}"]
+        new = bytes(pool(memoryview(raw), doc, texts, True, dedup=True))
+        if new != raw:
+            comp = lz.compress(new, key, seed, optimal=True)
+            room = -(-indexes[0].entries[i].size // indexes[0].unit) * indexes[0].unit
+            if len(comp) > room:
+                for sk in (lambda ls: ls, lambda ls: b"".join(ls)[::-1]):
+                    alt = bytes(pool(memoryview(raw), doc, texts, True, dedup=True, sort_key=sk))
+                    cand = lz.compress(alt, key, seed, optimal=True)
+                    if len(cand) < len(comp):
+                        comp = cand
+            parts[0][i] = comp
 
     def edit(part, path, doc, stride, fields, name):
         if path:
@@ -217,8 +340,14 @@ def archives(files, docs, texts, font=None, art=False):
             children = pack.unpack(part)
             i = path[0]
             children[i] = edit(children[i], path[1:], doc, stride, fields, name)
-            return pack.pack(children)[1]
+            return pack.pack(children, keep=True)[1]
         new = pool(part, doc, texts, False)
+        if len(new) > len(part):
+            alt = pool(part, doc, texts, False, tight=True)
+            if len(alt) < len(new):
+                new = alt
+        if name == "tutorial":
+            patch_tutorial_colors(new, doc, texts)
         _, spans = mt.table_spans(bytes(new), name, stride, fields)
         for span, row in zip(spans, doc["entries"], strict=True):
             if span.ptr != row["ptr"] or new[span.start:span.end] != encode(texts[row["id"]]):
@@ -246,12 +375,32 @@ def archives(files, docs, texts, font=None, art=False):
         parts[0][gfx.ICON_SLOT] = gfx.patch_icons(parts[0][gfx.ICON_SLOT])
     result = {}
     for n, index in indexes.items():
-        slots[4 + n], result[dat.EXTERNAL[n]] = index.pack(parts[n])
+        tail_from = 70 if n == 0 else None  # keep 00.DAT[0..69] BGM at original offsets; repack modified tail 70..620
+        slots[4 + n], result[dat.EXTERNAL[n]] = index.pack(parts[n], keep=True, tail_from=tail_from)
     if art:
         import opmovie
         result[opmovie.MOVIE] = opmovie.build(files[opmovie.MOVIE])
     result["10.DAT"] = master.pack(slots)[1]
     return {"/PSP_GAME/USRDIR/" + k: v for k, v in result.items()}
+
+
+INSTALL = "/PSP_GAME/INSDIR/GAME.DAT"
+
+
+def installed(files, changes):
+    """What Data Install puts on the memory stick: 00.DAT..03.DAT end to end, as they are on the built disc."""
+    return b"".join(changes.get("/PSP_GAME/USRDIR/" + name, files[name]) for name in dat.EXTERNAL[:4])
+
+
+def install_bundle(files, changes):
+    with extract.ISO.open("rb") as f:
+        sector, size = next((s, n) for path, s, n, _ in iso9660.listing(f) if path == INSTALL)
+        f.seek(2048 * sector)
+        orig = f.read(size)
+    new = pgd.build(orig[:0x90], installed(files, changes), orig_bundle=orig)
+    if len(new) != size:
+        raise ValueError("install bundle changed size")
+    return new
 
 
 def build(out, docs, texts, font=None, art=False):
@@ -272,6 +421,8 @@ def build(out, docs, texts, font=None, art=False):
     if art:
         import gfx
         changes["/PSP_GAME/ICON0.PNG"] = (gfx.ICONS / "icon_game.png").read_bytes()
+        changes["/PSP_GAME/INSDIR/ICON0.PNG"] = (gfx.ICONS / "icon_install.png").read_bytes()
+    changes[INSTALL] = install_bundle(files, changes)
     changes["/PSP_GAME/PARAM.SFO"] = sfo
     changes["/PSP_GAME/SYSDIR/EBOOT.BIN"] = executable(docs["system"], texts)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -285,10 +436,18 @@ def verify(iso, docs, texts, scan=None):
     with iso.open("rb") as f:
         for path, sector, size, _ in iso9660.listing(f):
             name = path.split("/")[-1]
-            if (path in ("/PSP_GAME/PARAM.SFO", "/PSP_GAME/SYSDIR/EBOOT.BIN")
-                    or path == "/PSP_GAME/USRDIR/" + name and name in {"00.DAT", "02.DAT", "03.DAT", "10.DAT"}):
+            if (path in ("/PSP_GAME/PARAM.SFO", "/PSP_GAME/SYSDIR/EBOOT.BIN", INSTALL)
+                    or path == "/PSP_GAME/USRDIR/" + name and name in {*dat.EXTERNAL[:4], "10.DAT"}):
                 f.seek(2048 * sector)
                 files[name] = f.read(size)
+    bundle = files["GAME.DAT"]
+    head = pgd.parse(bundle[:0x90])
+    plain = b"".join(files[n] for n in dat.EXTERNAL[:4])
+    step = 1 << 24
+    if head.data_size != len(plain) or any(
+            pgd.cipher(bundle[head.data_offset + at:head.data_offset + at + len(plain[at:at + step])],
+                       head.key, (at >> 4) + 1) != plain[at:at + step] for at in range(0, len(plain), step)):
+        raise ValueError("the install bundle is not the disc's archives")
     sfo = files["PARAM.SFO"]
     span = mt.title_span(sfo)
     title, = docs["title"]["entries"]

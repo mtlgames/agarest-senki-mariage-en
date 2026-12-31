@@ -5,9 +5,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 Run `git config core.hooksPath tools/hooks` once per clone.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 build.py` -> build/agarest_mariage_en.iso (verified dump, no edits yet). Identity test: `python -X utf8 -m pytest -q tests/test_identity.py`.
+- Build:    `python -X utf8 build.py` -> build/agarest_mariage_en.iso (full English disc + updated `INSDIR/GAME.DAT`; ~40 s). Identity test: `python -X utf8 -m pytest -q tests/test_identity.py`.
 - Markers: `python -X utf8 tools/markers.py build`, capture the three routes in `docs/re/markers.md`, then `python -X utf8 tools/markers.py check`. Box limits in `docs/boxes.tsv`.
-- Check:    `python -X utf8 tools/check.py` (the pre-commit hook runs this: tests, `batches.py lint` on the real script, `gfx.py check`)
+- Check:    `python -X utf8 tools/check.py` (pre-commit hook: tests, `batches.py lint`, `gfx.py check` incl. `rectcover`, `verify_build.py --static`). Full build audit: `python -X utf8 tools/verify_build.py`.
 - Script and graphics: `python -X utf8 tools/batches.py check` is the whole phase 6 (lint, story chapters and verdicts, review reports, graphics survey). After an edit: `batches.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, `review.py recheck CHAPTER ..` for what `qa_gate.py todo` lists (with no chapter named it re-reads all 25).
 - English:  `python -X utf8 tools/english.py OUT.iso` (script, font, graphics, icons, opening film; ~35 s). `tools/gen_gfx.py [CLASS]` redraws from `gfx/text.tsv`; `tools/opmovie.py` makes the film once per change (~2 min, needs ffmpeg and opencv-python).
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/agarest_mariage_en.iso --out work/qa/smoke --timeout 3000 --route tools/routes/boot.txt --smoke` (ends on the prologue text, 1,668 frames, ~10 s)

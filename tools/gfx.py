@@ -22,6 +22,7 @@ import mariage_lz as lz
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "gfx/index.json"
+RECTS = ROOT / "gfx/rects.tsv"
 OUT = ROOT / "gfx/out"
 ICONS = ROOT / "gfx/icons"
 ORIG = ROOT / "work/gfx/orig"
@@ -66,7 +67,10 @@ class Texture:
         return Image.fromarray(colours[grid[:, :self.w]])
 
     def replace(self, image):
-        """The chunk with this picture: same size, new pixels, palette and checksum."""
+        """The chunk with this picture: same size, new pixels, palette and checksum.
+
+        When >= 40% of pixels are unchanged on an indexed texture, keep their original palette indices and CLUT
+        entries so unchanged art stays byte-identical (cutting PGD and xdelta carry size dramatically)."""
         image = image.convert("RGBA")
         if image.size != (self.w, self.h):
             raise ValueError(f"picture is {image.size}, texture {self.w}x{self.h}")
@@ -75,9 +79,21 @@ class Texture:
         if self.bits == 32:
             grid[:self.h, :4 * self.w] = pixels.reshape(self.h, -1)
         else:
-            colours, index = palette(pixels, 1 << self.bits)
+            limit = 1 << self.bits
             if self.bits == 4:
                 wide = np.stack([grid & 15, grid >> 4], 2).reshape(self.rows, -1)
+                orig_idx = wide[:self.h, :self.w].copy()
+            else:
+                orig_idx = grid[:self.h, :self.w].copy()
+            orig_clut = np.frombuffer(self.raw, np.uint8, 4 * limit, self.clut).reshape(-1, 4).copy()
+            orig_rgba = orig_clut[orig_idx].copy()
+            orig_rgba[orig_rgba[..., 3] == 0] = 0
+            same = (pixels == orig_rgba).all(2)
+            if same.mean() >= 0.40:
+                colours, index = preserve_palette(pixels, orig_clut, orig_idx, same)
+            else:
+                colours, index = palette(pixels, limit)
+            if self.bits == 4:
                 wide[:self.h, :self.w] = index
                 grid = wide[:, ::2] | wide[:, 1::2] << 4
             else:
@@ -88,6 +104,43 @@ class Texture:
         out[self.at:self.at + self.size] = grid.astype(np.uint8).tobytes()
         struct.pack_into("<I", out, 12, lz.checksum(out[16:]))
         return bytes(out)
+
+
+def preserve_palette(pixels, orig_clut, orig_idx, same):
+    """Keep orig_idx and orig_clut for unchanged pixels; fit changed pixels into unused CLUT slots + existing colours."""
+    limit = len(orig_clut)
+    colours = orig_clut.copy()
+    index = orig_idx.copy()
+    changed = ~same
+    if not changed.any():
+        return colours, index
+    used = set(np.unique(orig_idx[same]).tolist())
+    free = [i for i in range(limit) if i not in used]
+    # Exact matches already in used CLUT entries need no new slot
+    used_list = sorted(used)
+    chg_px = pixels[changed]
+    if free:
+        uniq = np.unique(chg_px, axis=0)
+        # Filter out colours already present verbatim in used CLUT slots
+        used_set = {tuple(colours[i].tolist()) for i in used_list}
+        novel = np.array([c for c in uniq if tuple(c.tolist()) not in used_set], np.uint8)
+        if len(novel):
+            if len(novel) <= len(free):
+                chosen = novel
+            else:
+                # k-means only on pixels whose colour is not already in used_set
+                novel_mask = np.array([tuple(p.tolist()) not in used_set for p in chg_px])
+                chosen, _ = palette(chg_px[novel_mask].reshape(-1, 1, 4), len(free))
+                chosen = chosen[:len(free)]
+            for slot, col in zip(free, chosen):
+                colours[slot] = col
+    # Map every changed pixel to nearest entry in the updated CLUT (alpha-weighted)
+    pal_f = colours.astype(np.float32)
+    pal_f[:, :3] *= pal_f[:, 3:] / 255
+    pts = chg_px.astype(np.float32)
+    pts[:, :3] *= pts[:, 3:] / 255
+    index[changed] = nearest(pts, pal_f).astype(np.uint8)
+    return colours, index
 
 
 def palette(pixels, limit):
@@ -237,7 +290,7 @@ def patch(part, changes):
     children = pack.unpack(part)
     for i in {path[0] for path in changes}:
         children[i] = patch(children[i], {p[1:]: c for p, c in changes.items() if p[0] == i})
-    return pack.pack(children)[1]
+    return pack.pack(children, keep=True)[1]
 
 
 def patch_packed(name, i, part, changes):
@@ -327,9 +380,68 @@ def cropped(index, out):
     return bad
 
 
+def rect_bounds(index, out):
+    """Compare each redrawn texture and icon against its original outside its declared rects in gfx/rects.tsv."""
+    import extract
+    if not RECTS.exists():
+        return ["missing gfx/rects.tsv"]
+    rects = {}
+    for line in RECTS.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        key, spec = line.split("\t")
+        rects[key] = [tuple(int(v) for v in r.split(",")) for r in spec.split(";")]
+    all_new = dict(out)
+    for path in sorted(ICONS.glob("*.png")):
+        all_new[path.stem] = path
+    bad = []
+    missing_orig = [k for k in all_new if not (ORIG / f"{k}.png").exists()]
+    orig_map = {}
+    if missing_orig:
+        want = {}
+        for k in missing_orig:
+            if k in index:
+                n, i, *path = index[k]["places"][0]
+                want.setdefault((n, i), []).append((k, path))
+        if want:
+            for n, i, part in disc(extract.read_disc(), want):
+                for k, (*path, at) in want.get((n, i), ()):
+                    orig_map[k] = Texture(chunk_at(leaf_at(part, path), at)).image().convert("RGBA")
+        if any(k not in index for k in missing_orig):
+            import io
+            for k, raw in icons().items():
+                if k in missing_orig:
+                    orig_map[k] = Image.open(io.BytesIO(raw)).convert("RGBA")
+    for key, path in sorted(all_new.items()):
+        if key not in rects:
+            bad.append(f"{key}: missing from gfx/rects.tsv")
+            continue
+        new_im = Image.open(path).convert("RGBA")
+        orig_im = Image.open(ORIG / f"{key}.png").convert("RGBA") if (ORIG / f"{key}.png").exists() else orig_map.get(key)
+        if orig_im is None:
+            bad.append(f"{key}: missing original image for rectcover check")
+            continue
+        if new_im.size != orig_im.size:
+            continue  # size error already reported by check()
+        w, h = orig_im.size
+        a, b = np.array(orig_im), np.array(new_im)
+        a[a[..., 3] == 0] = 0
+        b[b[..., 3] == 0] = 0
+        diff = (a != b).any(2)
+        for rx, ry, rw, rh in rects[key]:
+            if rx < 0 or ry < 0 or rx + rw > w or ry + rh > h:
+                bad.append(f"{key}: rect {(rx, ry, rw, rh)} outside {w}x{h}")
+            else:
+                diff[ry:ry + rh, rx:rx + rw] = False
+        if (outside := int(diff.sum())):
+            bad.append(f"{key}: {outside} pixels changed outside gfx/rects.tsv")
+    return bad
+
+
 def check():
     index, bad, out = json.loads(INDEX.read_text(encoding="utf-8")), [], drawn()
     bad += cropped(index, out)
+    bad += rect_bounds(index, out)
     for key, path in out.items():
         if key not in index:
             bad.append(f"{key}: no such texture")
