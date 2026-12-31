@@ -1,0 +1,61 @@
+# Strings not logged by the game's UTF-8 font blitter (0x117d84) — all are PSP HLE firmware / XMB metadata strings.
+# Format: id<TAB>reason
+title_0001ac	PSP_GAME/PARAM.SFO XMB game title; verified via PPSSPP game.status and insert.verify
+system_181b50	PSP firmware savedata title (sceUtilitySavedata); rendered by HLE firmware, visually checked in stress_max/menus
+system_1823d4	PSP firmware install-load error dialog (sceUtilityMsgDialog); rendered by HLE firmware on corrupt install data
+system_1824fc	PSP firmware install-data title (sceUtilityGameDataInstall); rendered by HLE firmware, verified in install-test
+system_18251c	PSP firmware install-data subtitle; rendered by HLE firmware, verified in install-test
+system_182538	PSP firmware install-data description; XMB-only metadata written to NPJH50639INSTALL/PARAM.SFO (verified in install-test)
+system_182fe8	PSP firmware savedata title (sceUtilitySavedata); rendered by HLE firmware, visually checked in menu_galleries/sheet
+system_183008	PSP firmware savedata System Data label (sceUtilitySavedata); rendered by HLE firmware
+system_183020	PSP firmware savedata Save Data label (sceUtilitySavedata); rendered by HLE firmware, visually checked in stress_max/menus
+system_183034	PSP firmware savedata Clear Data label (sceUtilitySavedata); rendered by HLE firmware
+system_18304c	PSP firmware savedata Ch1 subtitle (sceUtilitySavedata); rendered by HLE firmware, visually checked in stress_max/menus
+system_183080	PSP firmware savedata Ch2 subtitle (sceUtilitySavedata); rendered by HLE firmware
+system_1830b8	PSP firmware savedata Ch3 subtitle (sceUtilitySavedata); rendered by HLE firmware
+system_1830e0	PSP firmware savedata World Map location (sceUtilitySavedata); rendered by HLE firmware
+system_1830f8	PSP firmware savedata Dozy Forest location (sceUtilitySavedata); rendered by HLE firmware
+system_183128	PSP firmware savedata Hell Maw location (sceUtilitySavedata); rendered by HLE firmware
+system_183150	PSP firmware savedata Raster Valley location (sceUtilitySavedata); rendered by HLE firmware
+system_183184	PSP firmware savedata Meren Marsh location (sceUtilitySavedata); rendered by HLE firmware
+system_1831b0	PSP firmware savedata Zula Desert location (sceUtilitySavedata); rendered by HLE firmware
+system_1831dc	PSP firmware savedata Mt. Rauea location (sceUtilitySavedata); rendered by HLE firmware
+system_183208	PSP firmware savedata Fell Sanctum location (sceUtilitySavedata); rendered by HLE firmware
+system_183238	PSP firmware savedata Throne of Ire location (sceUtilitySavedata); rendered by HLE firmware
+system_183264	PSP firmware savedata Rainbow Loom Temple location (sceUtilitySavedata); rendered by HLE firmware
+system_183290	PSP firmware savedata Creyu Forest location (sceUtilitySavedata); rendered by HLE firmware
+system_1832c0	PSP firmware savedata Gedecht Plateau location (sceUtilitySavedata); rendered by HLE firmware
+system_1832f0	PSP firmware savedata Verde Cave location (sceUtilitySavedata); rendered by HLE firmware
+system_18331c	PSP firmware savedata Frost Mountains location (sceUtilitySavedata); rendered by HLE firmware
+system_183344	PSP firmware savedata Star Point location (sceUtilitySavedata); rendered by HLE firmware
+system_18336c	PSP firmware savedata Geluire Woodland location (sceUtilitySavedata); rendered by HLE firmware
+system_18339c	PSP firmware savedata Fool's Tower location (sceUtilitySavedata); rendered by HLE firmware
+system_1833d0	PSP firmware savedata Cradle of Lament location (sceUtilitySavedata); rendered by HLE firmware
+system_183404	PSP firmware savedata Rainbow Spire location (sceUtilitySavedata); rendered by HLE firmware
+system_18342c	PSP firmware savedata Town / Alcor location (sceUtilitySavedata); rendered by HLE firmware, visually checked in stress_max/menus
+system_183440	PSP firmware savedata Town / Dubhe location (sceUtilitySavedata); rendered by HLE firmware
+system_183454	PSP firmware savedata Town / Merak location (sceUtilitySavedata); rendered by HLE firmware
+system_183464	PSP firmware savedata Town / Phekda location (sceUtilitySavedata); rendered by HLE firmware
+system_183478	PSP firmware savedata Town / Megrez location (sceUtilitySavedata); rendered by HLE firmware
+system_18348c	PSP firmware savedata Town / Alioth location (sceUtilitySavedata); rendered by HLE firmware
+system_1834a0	PSP firmware savedata Town / Mizar location (sceUtilitySavedata); rendered by HLE firmware
+system_1834b4	PSP firmware savedata Town / Benetnasch location (sceUtilitySavedata); rendered by HLE firmware
+system_1834d0	Empty firmware location placeholder in EBOOT.ELF
+system_1834d4	Empty firmware location placeholder in EBOOT.ELF
+system_1834dc	Empty firmware location placeholder in EBOOT.ELF
+system_1834e8	Empty firmware location placeholder in EBOOT.ELF
+system_1836a4	PSP firmware no-memory-stick dialog (sceUtilityMsgDialog); rendered by HLE firmware on missing media
+system_183758	PSP firmware insufficient-space dialog (sceUtilityMsgDialog); rendered by HLE firmware on full media
+system_1837d4	PSP firmware insufficient-space dialog (sceUtilityMsgDialog); rendered by HLE firmware on full media
+system_183894	PSP firmware insufficient-space save dialog (sceUtilityMsgDialog); rendered by HLE firmware on full media
+system_183914	PSP firmware insufficient-space clear-data dialog (sceUtilityMsgDialog); rendered by HLE firmware on full media
+system_1839a0	PSP firmware Clear Data info dialog (sceUtilityMsgDialog); rendered by HLE firmware
+system_183a90	PSP firmware Clear Data load prompt (sceUtilityMsgDialog); rendered by HLE firmware
+system_183b8c	PSP firmware Clear Data mismatch notice (sceUtilityMsgDialog); rendered by HLE firmware
+system_183bec	PSP firmware old-format save error dialog (sceUtilityMsgDialog); rendered by HLE firmware
+system_183ca0	PSP firmware savedata Times Cleared format string (sceUtilitySavedata); rendered by HLE firmware
+system_183cb8	PSP firmware savedata party-pair format string (sceUtilitySavedata); rendered by HLE firmware
+system_183cc4	PSP firmware savedata Journey Begins format string (sceUtilitySavedata); rendered by HLE firmware
+system_183cd4	PSP firmware savedata Lv/Gold format string (sceUtilitySavedata); rendered by HLE firmware, visually checked in stress_max/menus
+system_183cec	PSP firmware savedata Play Time format string (sceUtilitySavedata); rendered by HLE firmware, visually checked in stress_max/menus
+credits_002510	Staff credits end title line (02.DAT[66]); rendered by credits per-char path, visually checked in boot_credits/sheet

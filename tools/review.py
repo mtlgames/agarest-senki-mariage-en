@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 from skill import SCRIPTS
 
-AGENT = "codex"
+AGENT = "claude:claude-sonnet-5-6"
 JOBS = 8  # the agent works on its own servers
 STORY = ROOT / "work/qa/story"
 POLISH = ROOT / "docs/polish.md"

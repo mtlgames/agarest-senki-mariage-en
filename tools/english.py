@@ -27,7 +27,10 @@ WIDTHS = {line.split("\t")[0]: int(line.split("\t")[2])
 PLAIN = {"bestiary_description", "detail", "quests_description", "tutorial_page", "firmware", "firmware_title"}
 EVENT_NAME = 21  # an event's name plate grows with the name (docs/re/font.md, section 5); a town's talk list doesn't
 GROUP_ROOM = {"quests_title": 17}  # keep a clear margin before the Quest list EVENT badge
-ROOM = {"system_18160c": 18,  # insert.HINTS moves its icon; the menus' text cache has no strip over 18 columns
+ROOM = {"system_17eb70": 8,  # Main Menu -> Item submenu popup is 8 cols wide beside the Item list panel
+        "system_17eb78": 8,
+        "system_17eb88": 8,
+        "system_18160c": 18,  # insert.HINTS moves its icon; the menus' text cache has no strip over 18 columns
         "system_182538": 42}  # the PSP's own screen: 6 px letters, 300 px
 
 

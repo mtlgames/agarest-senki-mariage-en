@@ -148,7 +148,7 @@ def green(image, arg, en):
 
 def banner(image, arg, en):
     out = Image.new("RGBA", image.size, CLEAR)
-    cover = mask(image.size, en[0], (1, 1, 110, 21), SANS if len(en[0]) < 15 else NARROW, 14 if len(en[0]) < 19 else 12)
+    cover = mask(image.size, en[0], (1, 1, 102, 21), SANS if len(en[0]) < 15 else NARROW, 14 if len(en[0]) < 19 else 12)
     paint(out, glow(grown(cover), 1.0, 1.7), (36, 31, 128))
     paint(out, cover, gradient([(225, 255, 60), (255, 240, 60), (255, 255, 255), (255, 235, 70), (255, 200, 30)], 5, 18, 24))
     return out
@@ -261,7 +261,7 @@ def chapter(key, image, en):
         size = 26 if n == 0 else 24 if len(en) == 2 or key != "x0192" or n == 1 else 19
         font = typeset.font(SERIF, size)
         total = font.getlength(line)
-        x = (480 - total) / 2 + (512 - 480) / 2
+        x = (480 - total) / 2 + 14
         for word in line.split(" "):
             plain = word.strip("~,.")
             fill, edge = ((225, 225, 225), (95, 95, 95)) if n == 0 else marks.get(plain, (cream, rim))

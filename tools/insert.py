@@ -241,13 +241,15 @@ def patch_elf(doc, texts, writes=None):
         raw = payload(row, texts[row["id"]])
         if elf[start:start + len(original) + 1] != original + b"\0":
             raise ValueError(f"{row['id']}: wrong ELF source")
-        used = len(raw) + 1
+        used = len(raw) + 2  # keep at least two NULs: help-bar strings use double-NUL line-2 terminators
         if len(raw) > len(original):
-            moved.append((raw + b"\0", row))
+            moved.append((raw + b"\0\0", row))
             raw, used = b"", 0
         elf[start:start + len(original)] = raw.ljust(len(original), b"\0")
         touched_slots.append((start, start + len(original) + 1, f"str:{row['id']}"))
-        room.append((start + used + -(start + used) % 4, start + len(original) + 1))
+        free_start = start + used + -(start + used) % 4
+        if free_start < start + len(original) + 1:
+            room.append((free_start, start + len(original) + 1))
     for raw, row in sorted(moved, key=lambda m: (-len(m[0]), m[1]["offset"])):
         fits = [(b - a, a, b) for a, b in room if b - a >= len(raw)]
         if not fits or not row["ptr"]:

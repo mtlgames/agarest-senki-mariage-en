@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Phase 7 is done.
+- **Phase:** 9. Release: not started. Phase 8 is done.
 - **Done:**
   - Phase 0: repo wired (hook, guard, doctor gate), build/check/smoke commands, PPSSPP headless selfcheck, boot route to prologue text, owner's rulings in `docs/decisions.md`.
   - Phase 1: full verified RE in `docs/re/` (`disc-and-archives.md`, `compression.md`, `text.md`, `font.md`, `graphics.md`) and initial official English spellings in `glossary.md`:
@@ -43,12 +43,27 @@ Updated at the end of every session. Keep it to what the next session needs; his
       - Cafe Talk list seams: `insert.TALK_LIST` (`0x17ba1c`, `0x17bb44`) sets `per_char_buf = 0` so `0x136bd0` uses whole-string blit (`0x101ce8`), removing cell-boundary seams on squeezed town speaker names.
       - Font capacity: `english.make_font` excludes `"page"` continuation rows from `busy`, raising available kanji slots from 1,559 to 3,091 (1,572 of 3,091 used).
     - Resident `10.DAT[13]` database shrank by 20,192 B (no resident growth); assembled system prompts audited; `emu.py --smoke` passed (1,668 frames, 1.6 s).
-- **Next (phase 8):**
-  1. Full emulator QA tour on `build/agarest_mariage_en.iso` (cold boot after Phase 7 code/font/art changes: regenerate `work/states/` and capture contact sheets, dialogue box crops at `--zoom 2`, zoomed cold-boot shots of every redrawn graphic incl. chapter cards, game over, credits, opening movie).
-  2. Run independent visual-QA verdicts via `vqa.py` / `review_agent.py` (review agent: `claude:claude-sonnet-5-6`, D13) and pass `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`.
-  3. Choice and centred boxes through `inkbox.py`; stress saves (`work/saves/test_rich`, `work/saves/test_max`) menu sheets; `textcover.py` coverage gate.
-  4. Run Data Install in an emulator to verify `INSDIR/GAME.DAT` end-to-end in-game, and verify late-game notice `"Craft a Frozen Prayer Stone 1"` (script 72 / 115 / 122) in-game during the tour; install data description only shows in PSP XMB.
-  5. Note for Phase 8/9: fixed-column wording waivers (`button` 8, town `tag` 12, squeezed item/skill 18, quest title 17) are recorded in `docs/decisions.md` D14 and `docs/polish.md`.
+  - Phase 8 passed (31 Dec 2026) on `build/agarest_mariage_en.iso` (SHA-1 `d9f47da9fcc5ea49de11297e7ecd21ec15a9efd7`).
+    - `tools/tour.py`: 26-scene EN & JP reference QA tours (37 contact sheets in `work/qa/tour/` paired 1:1 with `work/qa/tour_jp/`), covering boot/legal/title/difficulty/option/install, full prologue scroll (`e0227`+`e0228`), opening movie (`08.DAT` cast/song/logo), chapter 1–3 cards + Game Over, full staff credits + end logo (`e0219`), all 8 town headers, all 5 facilities (Inn/Shop/Temple/Reinforce/Marioneit/Guild/Cafe), Main Menu + all subscreens + Character View + Quest Memo + Galleries + Save/Load, all 13 party cards (`x0034..x0046`), all 22 tutorial pages (incl. all 4 role badges & 8 redrawn screenshots via `0x25e18` hook), all 18 dungeon banners + HUD/map, Pre-Battle/Battle Command/Skill/Item/Resist/Drop Condition/Battle Result, dialogue box crops (`--zoom 2`), choice boxes, Ultra-Elite Agarest Academy school sign (`t0665`/`x0204`), and stress saves (`work/saves/stress_max`, `work/saves/stress_min`, rebuilt from EN `work/saves/base_alcor`).
+    - Independent visual QA (`vqa.py claude:claude-sonnet-5-6`, D13) across all 37 EN|JP sheets; `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts --polish docs/polish.md` exited 0 (37/37 ok/fixed, 0 stale, 0 polish unticked).
+    - Bugs found by Phase 8 visual QA, `inkbox.py`, `ocr_jp.py`, and chapter-25 recheck — all fixed, rebuilt, verified, and re-toured:
+      - ELF double-NUL bleed (`tools/insert.py:patch_elf`): single-line help strings (`system_1825d0` BGM volume, `system_1818b0` Role help) drew relocated strings ("No conditions", "Defeat with Earth attacks") as a stale 2nd footer line because `(4k-1)`-byte slots left only 1 NUL before relocated tails; fixed by reserving 2 NULs on all ELF strings (+ regression test in `tests/test_build.py`).
+      - Main Menu Item submenu clipping (`tools/english.py:ROOM`): `system_17eb70/78/88` (`Materials`, `Innerwear`, `Valuables`) clipped their last letter behind the Item list panel; capped to 8 columns to squeeze cleanly inside the popup.
+      - `Rainbow Loom Temple` dungeon banner (`tools/gen_gfx.py:banner`): narrowed text box width `110 -> 102` px so it clears `Area 1`.
+      - Chapter 1–3 cards (`tools/gen_gfx.py:chapter`): shifted `x` left by 2 px (`+16 -> +14`); all 3 cards pass `inkbox.py` (0–1 px centering).
+      - Credits spacing (`script/credits.json`): `credits_001a9f` `"Music, Arrangement"` -> `"Music & Arrange"` for clean column gap before `Takago Azuma`.
+      - Dialogue orphan/continuation lines (`script/vm171.json`, `vm182.json`, `vm187.json`) and Chapter-25 recheck (`db19_004845` Divine Realm immunity polarity, `map723_003b72` & `map736_0016b4` `"Frost Foothills"`); `batches.py check` exited 0 (25/25 chapters ok).
+      - `work/saves/base_alcor` regenerated on the English ISO after `ocr_jp.py` flagged Japanese save `PARAM.SFO` metadata on the Phase 2 JP-made save.
+    - Alignment (`inkbox.py`): verified EN vs JP on Inn prompt (0 px), Guild confirm (0 px), choice lozenges (`s182`), and Chapter 1–3 cards (0–1 px).
+    - Text coverage (`textcover.py`): `29,463/29,522` strings shown (888 via tour hooks + 28,575 via 8.5 s batched MIPS `blit_utf8_to_cache` sweep in `tools/tour.py viewer-cover`), 59 PSP HLE firmware/XMB strings explicitly waived in `docs/text_unshown.tsv`, 0 failing.
+    - Data Install (`tools/tour.py install-test`): verified `INSDIR/GAME.DAT` PGD installation end-to-end in PPSSPP (installed `NPJH50639INSTALL/{GAME.DAT,ICON0.PNG,PARAM.SFO,PIC1.PNG}` and booted cleanly into Town).
+    - Smoke (`emu.py --smoke`) passed (1,668 frames), `tools/verify_build.py` and `tools/check.py` (45/45 tests) exited 0, and `work/states/` refreshed on the final ISO.
+- **Next (phase 9):**
+  1. Write `tools/release.py` (from `$SKILL/assets/release.py`: build, tests, smoke, `jp_left.py`, every QA manifest incl. story pass, 4 project-page screenshots committed in `docs/screenshots/`, `textcover.py`, `boxes.py`, `docs/polish.md` ticked, README placeholders + base ISO SHA-1/CRC32/MD5, debug tool off, `xdelta3 -B` patch, `patchaudit.py`, patch re-apply & SHA-1 compare, release zip).
+  2. Run `qa_gate.py scope work/qa/manifest.tsv` (0 scenes stale) and `--passes 2` visual-QA check if any release-candidate changes occur.
+  3. Dispatch agent playtesters across all chapters on the release candidate (`references/emulator-qa.md` §Agent playtest) and fix/rule every finding in `docs/bugs.md`.
+  4. Stop at the built and verified release zip (D9: never `gh release create`, never change repo visibility).
+  5. Note: fixed-column wording waivers (`docs/decisions.md` D14 / `docs/polish.md`) remain recorded for owner review.
 - **Limits to keep:** no button hint over 18 columns (text cache, the game stops; `docs/re/font.md`, section 5); dialogue 2 lines of 42 columns, 32 stored characters a line. Descriptions, quest text and tutorial pages are never squeezed (`english.PLAIN`). Tutorial lines count 30 characters in a 50-column box, so their indents stay full-width blanks. The backslash code draws a yen sign.
 - **Open bugs:** none.
 - **Waiting on the user:**

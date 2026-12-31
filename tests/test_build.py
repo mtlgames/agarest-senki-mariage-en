@@ -42,3 +42,19 @@ def test_dump_listing():
         files = {p: size for p, _, size, _ in iso9660.listing(f)}
     assert files["/PSP_GAME/SYSDIR/EBOOT.BIN"] == 2084960
     assert files["/PSP_GAME/INSDIR/GAME.DAT"] == 481378704
+
+
+@pytest.mark.skipif(not (ROOT / "work/re/EBOOT.ELF").exists(), reason="no EBOOT.ELF")
+def test_elf_help_strings_double_nul_terminated():
+    import english
+    import insert
+    import mariage_text as mt
+    docs = english.load()
+    font = english.make_font(docs, *insert.fonts(insert.extract.read_disc()))
+    texts = english.finish(docs, font)
+    elf = insert.patch_elf(docs["system"], texts)
+    for sid in ("system_1825d0", "system_1818b0"):
+        row = next(r for r in docs["system"]["entries"] if r["id"] == sid)
+        raw = insert.payload(row, texts[sid])
+        start = mt.PH0 + row["offset"]
+        assert elf[start:start + len(raw) + 2] == raw + b"\0\0", f"{sid} missing double-NUL terminator"
