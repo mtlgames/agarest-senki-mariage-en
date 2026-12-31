@@ -366,8 +366,28 @@ def check_polish():
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
     static_only = "--static" in argv
-    argv = [a for a in argv if a != "--static"]
+    debug_off = "--debug-off" in argv
+    argv = [a for a in argv if a not in ("--static", "--debug-off")]
     iso_path = Path(argv[0]) if argv else ISO_DEFAULT
+    if debug_off:
+        if not iso_path.exists():
+            raise SystemExit(f"missing built ISO: {iso_path} (run python -X utf8 build.py first)")
+        docs = english.load()
+        orig_iso = read_iso_map(extract.ISO)
+        new_iso = read_iso_map(iso_path)
+        if set(orig_iso) != set(new_iso):
+            raise ValueError("ISO file inventory differs from original (unexpected files present)")
+        eboot = new_iso["/PSP_GAME/SYSDIR/EBOOT.BIN"]
+        if not eboot.startswith(b"~PSP") or eboot[:4] == b"\x7fELF":
+            raise ValueError("EBOOT.BIN is not a signed ~PSP binary")
+        orig_usr = {k.split("/")[-1]: v for k, v in orig_iso.items() if k.startswith("/PSP_GAME/USRDIR/")}
+        font = english.make_font(docs, *insert.fonts(orig_usr))
+        texts = english.finish(docs, font)
+        expected = insert.patch_elf(docs["system"], texts)
+        if decrypt_eboot(eboot) != expected:
+            raise ValueError("decrypted EBOOT.BIN does not match release insert.patch_elf() (debug code present?)")
+        print("debug-off ok: signed ~PSP EBOOT matches release patch_elf and ISO has no extra files")
+        return
     check_polish()
     check_code_hooks()
     docs = english.load()

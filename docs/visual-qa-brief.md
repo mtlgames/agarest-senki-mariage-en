@@ -42,7 +42,8 @@ Standing non-bugs, `ok`:
 - a map or scene still loading after a warp;
 - anything identical in the original's sheet;
 - in the opening movie (`08.DAT`) artwork, the original decorative English lettering `FALCIA` and `PANINIA` stays as drawn (D10), while all Japanese credits/lyrics/logo are translated;
-- the Shrine swap header spells `MARIONEIT` (kept from the game's own original English header; matches `glossary.md`);
+- the Temple facility (`神殿`) is intentionally translated as `Temple` everywhere across town menus, headers, tutorials and dialogue (matching `gfx/text.tsv` and `script/tutorial.json`);
+- the Temple swap header spells `MARIONEIT` (kept from the game's own original English header; matches `glossary.md`);
 - the Resist panel labels `Null` and `ABS/ORB` (stacked `ABS`/`ORB` inside the narrow original column);
 - PSP firmware Save/Load/Install system dialogs are rendered by PPSSPP's HLE firmware UI (English text inside the game's save description/title is checked, while firmware buttons/frames belong to the emulator);
 - fixed-column whole-word wording recorded in `docs/decisions.md` D14 (`Terms` on 8-col button, `Guard Captain` / `Archaeologist` / `Scholar's Brother` / `Old Ex-Adventurer` / `Expert's Aide` on 12-col town plates, `Frozen Prayer Stone 1` / `2` and `Star Point Hunt` on 17-col quest list titles);

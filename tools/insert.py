@@ -54,9 +54,23 @@ TWO_LINES = {
     0x84c8: (0x8fb10010, 0x34020001),  # li v0,1
     0x84cc: (0x8fbf0014, 0x8fb10010),  # lw s1,16(sp)
 }
-# The Status screen's header gives each button hint the room of its Japanese (docs/re/font.md, section 5). "Sacred Treasure
-# Skill" takes 18 columns of 6 px: start its icon 101 px left of where the next hint's room begins instead of 54.
-HINTS = {0x9e180: (0x3c044258, 0x3c0442ca)}  # lui a0,54.0f -> 101.0f
+# Header button hints give each label the room of its Japanese (docs/re/font.md, section 5).
+# - 0x9e180: "Sacred Treasure Skill" (18 cols of 6 px) starts 101 px left of the next hint instead of 54.
+# - 0x9e738/0x9e800: Character View "Rotate" (6 cols = 36 px) collided with the Square+Zoom icon at 24 px;
+#   widen the per-label slot 24->36 px (2.0f->3.0f) and shift the strip left by 24 px (-55.0f->-79.0f).
+# - 0x9f208/0x9f244 & 0x9f388/0x9f3c4: "Select" (6 cols = 36 px) had 30 px before "Next"; shift left 11 px.
+# - 0x9f59c/0x9f5e4: "Details" (7 cols = 42 px) had 33 px before "Back"; shift left 16 px.
+HINTS = {
+    0x9e180: (0x3c044258, 0x3c0442ca),  # lui a0,54.0f -> 101.0f
+    0x9e738: (0x3c08c25c, 0x3c08c29e),  # lui t0,-55.0f -> -79.0f
+    0x9e800: (0x3c044000, 0x3c044040),  # lui a0,2.0f -> 3.0f (36.0f per label)
+    0x9f208: (0x3c0542f6, 0x3c0542e0),  # lui a1,123.0f -> 112.0f (Select icon, Mother Skill)
+    0x9f244: (0x3c05430b, 0x3c054300),  # lui a1,139.0f -> 128.0f (Select text, Mother Skill)
+    0x9f388: (0x3c0542f6, 0x3c0542e0),  # lui a1,123.0f -> 112.0f (Select icon, Father Skill)
+    0x9f3c4: (0x3c05430b, 0x3c054300),  # lui a1,139.0f -> 128.0f (Select text, Father Skill)
+    0x9f59c: (0x3c05430e, 0x3c0542fc),  # lui a1,142.0f -> 126.0f (Details icon)
+    0x9f5e4: (0x3c05431f, 0x3c05430f),  # lui a1,159.0f -> 143.0f (Details text)
+}
 # Cafe Talk list (0x17b79c, 0x17ba60): pass per_char_buf=0 so 0x136bd0 uses whole-string blit (0x101ce8),
 # eliminating vertical quad seams on squeezed 12-column town speaker names.
 TALK_LIST = {

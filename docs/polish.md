@@ -17,8 +17,8 @@ script fail while a line is open. Findings fixed the day they were raised are no
 - [x] vm119_000b38, vm122_0027d6, vm131_0010c0, vm168_0014be - waived: the bear is A-KUMA everywhere (`glossary.md`).
 - [x] vm481_001682 - waived: Almana's title follows in the next box.
 - [x] town_00aa2d - waived: "Captain of the Guard" needs 14 of 12 columns; "Guard Captain" says the same.
-- [x] system_181688, system_1816b8, system_1816d0, system_1816e8 - waived: buttons of 8 columns; "Terms" covers reward and
-  conditions.
+- [x] system_181688, system_1816b8, system_1816d0, system_1816e8 - waived/fixed: buttons of 8 columns; "Terms" covers reward and
+  conditions (`system_1816b8` updated in 8b5711fc to un-squeezed "Info").
 - [x] town_007ee3, town_0080c7, town_008352, town_009124 - waived: name plates of 12 columns; whole words, no abbreviation.
 
 Item and skill names where the suggested one does not fit 18 columns even at the narrowest letters. Each is complete words
