@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started. Phase 8 is done.
+- **Phase:** 9. Release complete (v1.0 built and verified; awaiting owner publish).
 - **Done:**
   - Phase 0: repo wired (hook, guard, doctor gate), build/check/smoke commands, PPSSPP headless selfcheck, boot route to prologue text, owner's rulings in `docs/decisions.md`.
   - Phase 1: full verified RE in `docs/re/` (`disc-and-archives.md`, `compression.md`, `text.md`, `font.md`, `graphics.md`) and initial official English spellings in `glossary.md`:
@@ -58,15 +58,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Text coverage (`textcover.py`): `29,463/29,522` strings shown (888 via tour hooks + 28,575 via 8.5 s batched MIPS `blit_utf8_to_cache` sweep in `tools/tour.py viewer-cover`), 59 PSP HLE firmware/XMB strings explicitly waived in `docs/text_unshown.tsv`, 0 failing.
     - Data Install (`tools/tour.py install-test`): verified `INSDIR/GAME.DAT` PGD installation end-to-end in PPSSPP (installed `NPJH50639INSTALL/{GAME.DAT,ICON0.PNG,PARAM.SFO,PIC1.PNG}` and booted cleanly into Town).
     - Smoke (`emu.py --smoke`) passed (1,668 frames), `tools/verify_build.py` and `tools/check.py` (45/45 tests) exited 0, and `work/states/` refreshed on the final ISO.
-- **Next (phase 9):**
-  1. Write `tools/release.py` (from `$SKILL/assets/release.py`: build, tests, smoke, `jp_left.py`, every QA manifest incl. story pass, 4 project-page screenshots committed in `docs/screenshots/`, `textcover.py`, `boxes.py`, `docs/polish.md` ticked, README placeholders + base ISO SHA-1/CRC32/MD5, debug tool off, `xdelta3 -B` patch, `patchaudit.py`, patch re-apply & SHA-1 compare, release zip).
-  2. Run `qa_gate.py scope work/qa/manifest.tsv` (0 scenes stale) and `--passes 2` visual-QA check if any release-candidate changes occur.
-  3. Dispatch agent playtesters across all chapters on the release candidate (`references/emulator-qa.md` §Agent playtest) and fix/rule every finding in `docs/bugs.md`.
-  4. Stop at the built and verified release zip (D9: never `gh release create`, never change repo visibility).
-  5. Note: fixed-column wording waivers (`docs/decisions.md` D14 / `docs/polish.md`) remain recorded for owner review.
+  - Phase 9 passed (1 Jan 2027) on `build/agarest_mariage_en.iso` (1,640,071,168 bytes, CRC32 `9E415B3A`, SHA-1 `8b5711fc023e4354c5c1f59e52b2e78045d1c014`):
+    - Agent playtesting (`docs/playtester-brief.md`, 6 sessions across Chapter 1 cold boot/prologue/tutorials/battles, Chapter 1 Town facilities/Main Menu, Battle/Results, Chapter 2 card/opening, Chapter 3 card/Gen 2 intro, and Chapter 3 ending) filed 7 findings in `docs/bugs.md`, all fixed or ruled (`docs/decisions.md` D15):
+      - Fixed Character View `[Analog] Rotate` collision with `[□]+` (`tools/insert.py:HINTS`, widened slot 24→36 px and shifted strip left 24 px) and swept all header hints, fixing sibling `Select` (`0x9f208`/`0x9f388`) and `Details` (`0x9f59c`) overlaps too.
+      - Changed `system_1816b8` (`強化情報`) from cramped `"Reinforcing"` to un-squeezed `"Info"`.
+      - Rewrote `tutorial_006466` (`<Supporter>`) for natural non-repetitive wording and `vm375_000e66`/`vm375_000ea6` (`ド‥‥‥`) from `"D..."` to `"Do..."`.
+      - Verified against the original Japanese ISO that Main Menu > Quest `□ Terms` (`□ 報酬・条件`), `Chain`, and `Anti body` match the original game (D15).
+    - Rebuilt and re-verified: story recheck passed for chapters 12, 24, 25 (`batches.py check`: 25/25 chapters ok, 29,522 entries 0 problems); full 26-scene QA re-tour passed (26/26 ok); 2-pass visual QA (`claude:claude-sonnet-5-6`) passed all 4 changed sheets (`qa_gate.py check`: 37/37 ok, 0 stale; `qa_gate.py scope`: 0 scenes to re-tour); `textcover.py`: 29,463/29,522 shown, 59 waived, 0 failing.
+    - Committed 4 project-page screenshots (`docs/screenshots/01-title.png`, `02-dialogue.png`, `03-battle.png`, `04-menu.png`), filled `README.md` and `docs/release/README.md` (with base/patched hashes, cold-boot + Data Install `NPJH50639INSTALL` delete note, PPSSPP-only testing note, accepted waivers D10/D14/D15), added `--debug-off` to `tools/verify_build.py`, and implemented `tools/release.py`.
+    - `python -X utf8 tools/release.py --version 1.0 --force` exited 0 (build, 45/45 tests + lint + gfx + static verify, smoke 1,668 frames in 1.4 s, full `verify_build.py` 497 EBOOT writes / 46 relocated strings / 462,864 PGD MACs / 137 redraws across 1,178 places / 0 leftover JP, `qa_gate` 37+25 ok, 4 page shots, `textcover`, `boxes`, `polish` + `bugs`, `readme`, `debug_off`, `xdelta3 -B` patch, clean re-apply byte-exact match, `patchaudit.py`: 15.5 MB carried, 13.5 MB patch, 0 original data found).
+    - Release artifacts built locally (gitignored): `release/Agarest_Senki_Mariage_EN_v1.0.xdelta` (14,127,527 bytes, SHA-1 `233ec1d3269e7867c35d2c215ea284797a3e3757`) and `release/Agarest_Senki_Mariage_EN_v1.0.zip` (SHA-1 `185b07d8092f0646460f4b252951050a03097063`).
+- **Next:**
+  - Owner review and publish (D9: never `gh release create` or change repo visibility autonomously): review `release/Agarest_Senki_Mariage_EN_v1.0.zip`, test on real PSP/Vita hardware if available, and publish when ready.
 - **Limits to keep:** no button hint over 18 columns (text cache, the game stops; `docs/re/font.md`, section 5); dialogue 2 lines of 42 columns, 32 stored characters a line. Descriptions, quest text and tutorial pages are never squeezed (`english.PLAIN`). Tutorial lines count 30 characters in a 50-column box, so their indents stay full-width blanks. The backslash code draws a yen sign.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Not blocking: windowed PPSSPP boots the game and its keyboard bindings are set, but no key press was tested: that needs the window in front, which takes over the desktop. Start `tools/ppsspp/PPSSPPWindows64.exe`, load the ISO, press X or Space once.
   - Not blocking: the dump's SHA-1 was not compared with Redump.
-  - Not blocking: review player-visible fixed-column wording waivers listed in `docs/decisions.md` D14 (`docs/polish.md`).
+  - Not blocking: review player-visible fixed-column wording waivers listed in `docs/decisions.md` D14 (`docs/polish.md`) and D15 (`docs/bugs.md`).
+  - Not blocking: boot `build/agarest_mariage_en.iso` on real PSP or PS Vita (Adrenaline) hardware if available (both READMEs currently state "tested in PPSSPP only").
