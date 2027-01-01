@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release complete (v1.0 built and verified; awaiting owner publish).
+- **Phase:** 9. v1.0 published 1 Jan 2027: https://github.com/mtlgames/agarest-senki-mariage-en/releases/tag/v1.0 (D16).
 - **Done:**
   - Phase 0: repo wired (hook, guard, doctor gate), build/check/smoke commands, PPSSPP headless selfcheck, boot route to prologue text, owner's rulings in `docs/decisions.md`.
   - Phase 1: full verified RE in `docs/re/` (`disc-and-archives.md`, `compression.md`, `text.md`, `font.md`, `graphics.md`) and initial official English spellings in `glossary.md`:
@@ -69,11 +69,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `python -X utf8 tools/release.py --version 1.0 --force` exited 0 (build, 45/45 tests + lint + gfx + static verify, smoke 1,668 frames in 1.4 s, full `verify_build.py` 497 EBOOT writes / 46 relocated strings / 462,864 PGD MACs / 137 redraws across 1,178 places / 0 leftover JP, `qa_gate` 37+25 ok, 4 page shots, `textcover`, `boxes`, `polish` + `bugs`, `readme`, `debug_off`, `xdelta3 -B` patch, clean re-apply byte-exact match, `patchaudit.py`: 15.5 MB carried, 13.5 MB patch, 0 original data found).
     - Release artifacts built locally (gitignored): `release/Agarest_Senki_Mariage_EN_v1.0.xdelta` (14,127,527 bytes, SHA-1 `233ec1d3269e7867c35d2c215ea284797a3e3757`) and `release/Agarest_Senki_Mariage_EN_v1.0.zip` (SHA-1 `185b07d8092f0646460f4b252951050a03097063`).
 - **Next:**
-  - Owner review and publish (D9: never `gh release create` or change repo visibility autonomously): review `release/Agarest_Senki_Mariage_EN_v1.0.zip`, test on real PSP/Vita hardware if available, and publish when ready.
+  - Player bug reports (`gh issue list --label bug`). The disk was cleaned after the release (`clean.py`): rebuild with `build.py` before any emulator work.
 - **Limits to keep:** no button hint over 18 columns (text cache, the game stops; `docs/re/font.md`, section 5); dialogue 2 lines of 42 columns, 32 stored characters a line. Descriptions, quest text and tutorial pages are never squeezed (`english.PLAIN`). Tutorial lines count 30 characters in a 50-column box, so their indents stay full-width blanks. The backslash code draws a yen sign.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Not blocking: windowed PPSSPP boots the game and its keyboard bindings are set, but no key press was tested: that needs the window in front, which takes over the desktop. Start `tools/ppsspp/PPSSPPWindows64.exe`, load the ISO, press X or Space once.
   - Not blocking: the dump's SHA-1 was not compared with Redump.
-  - Not blocking: review player-visible fixed-column wording waivers listed in `docs/decisions.md` D14 (`docs/polish.md`) and D15 (`docs/bugs.md`).
   - Not blocking: boot `build/agarest_mariage_en.iso` on real PSP or PS Vita (Adrenaline) hardware if available (both READMEs currently state "tested in PPSSPP only").
